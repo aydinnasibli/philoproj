@@ -1,56 +1,52 @@
 "use server";
 
 import { auth } from "@clerk/nextjs/server";
-import { connectToDatabase } from "@/db/mongoose";
-import UserProgress from "@/db/models/UserProgress";
+import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { db, t } from "@/db";
 import { checkRateLimit } from "@/lib/rateLimit";
-
-async function requireUser() {
-  const { userId } = await auth();
-  if (!userId) throw new Error("Unauthorized");
-  return userId;
-}
-
-const MAX_TRACKED_PHILOSOPHERS = 1000;
+import { isUuid, requireUser } from "@/lib/server-utils";
 
 export async function trackPhilosopherView(philosopherId: string, slug: string): Promise<void> {
-  // Fire-and-forget analytics: silently no-op for anonymous visitors or bad input
-  // rather than throwing (which would surface as a 500 on every anonymous pageview).
+  // Fire-and-forget: silently no-op for anonymous visitors or bad input rather
+  // than throwing (which would surface as a 500 on every anonymous pageview).
   const { userId } = await auth();
   if (!userId) return;
-
-  if (
-    typeof philosopherId !== "string" || philosopherId.length === 0 || philosopherId.length > 100 ||
-    typeof slug !== "string" || slug.length === 0 || slug.length > 200
-  ) {
-    return;
-  }
+  if (!isUuid(philosopherId) || typeof slug !== "string" || slug.length === 0 || slug.length > 200) return;
 
   await checkRateLimit(`${userId}:trackView`, 120, 60, { failOpen: true });
-  await connectToDatabase();
-  const now = Date.now();
 
-  const result = await UserProgress.updateOne(
-    { userId, "viewedPhilosophers.philosopherId": philosopherId },
-    { $inc: { "viewedPhilosophers.$.viewCount": 1 }, $set: { "viewedPhilosophers.$.lastViewedAt": now, "stats.lastActiveAt": now } },
-  );
-
-  if (result.matchedCount === 0) {
-    await UserProgress.updateOne(
-      { userId },
-      {
-        $push: {
-          viewedPhilosophers: {
-            $each: [{ philosopherId, slug, firstViewedAt: now, viewCount: 1, lastViewedAt: now }],
-            $slice: -MAX_TRACKED_PHILOSOPHERS,
-          },
+  try {
+    await db
+      .insert(t.philosopherViews)
+      .values({ userId, philosopherId })
+      .onConflictDoUpdate({
+        target: [t.philosopherViews.userId, t.philosopherViews.philosopherId],
+        set: {
+          viewCount: sql`${t.philosopherViews.viewCount} + 1`,
+          lastViewedAt: sql`now()`,
         },
-        $inc: { "stats.totalPhilosophersViewed": 1 },
-        $set: { "stats.lastActiveAt": now },
-      },
-      { upsert: true },
-    );
+      });
+  } catch {
+    // The philosopher may have been deleted between render and this call (FK violation). Ignore.
   }
+}
+
+/** Ordered step ids of a published path, or null if the path doesn't exist. */
+async function getPathStepIds(pathSlug: string): Promise<{ pathId: string; stepIds: string[] } | null> {
+  const [path] = await db
+    .select({ id: t.learningPaths.id })
+    .from(t.learningPaths)
+    .where(and(eq(t.learningPaths.slug, pathSlug), eq(t.learningPaths.status, "published")))
+    .limit(1);
+  if (!path) return null;
+
+  const steps = await db
+    .select({ id: t.learningPathSteps.id })
+    .from(t.learningPathSteps)
+    .where(eq(t.learningPathSteps.pathId, path.id))
+    .orderBy(asc(t.learningPathSteps.position));
+
+  return { pathId: path.id, stepIds: steps.map((s) => s.id) };
 }
 
 export async function markStepComplete(
@@ -58,57 +54,29 @@ export async function markStepComplete(
   stepIndex: number,
   totalSteps: number,
 ): Promise<{ completed: true }> {
-  if (typeof pathSlug !== "string" || pathSlug.trim().length === 0) {
+  if (typeof pathSlug !== "string" || pathSlug.trim().length === 0 || pathSlug.length > 200) {
     throw new Error("Invalid pathSlug");
   }
-  if (!Number.isInteger(totalSteps) || totalSteps <= 0) {
-    throw new Error("Invalid totalSteps");
-  }
-  if (!Number.isInteger(stepIndex) || stepIndex < 0 || stepIndex >= totalSteps) {
-    throw new Error("Invalid stepIndex");
-  }
+  if (!Number.isInteger(totalSteps) || totalSteps <= 0) throw new Error("Invalid totalSteps");
+  if (!Number.isInteger(stepIndex) || stepIndex < 0 || stepIndex >= totalSteps) throw new Error("Invalid stepIndex");
 
   const userId = await requireUser();
   await checkRateLimit(`${userId}:markStep`, 60, 60, { failOpen: true });
-  await connectToDatabase();
-  const now = Date.now();
 
-  await UserProgress.updateOne(
-    { userId },
-    {
-      $addToSet: { completedPathSteps: { pathSlug, stepIndex, completedAt: now } },
-      $set: { "stats.lastActiveAt": now },
-    },
-    { upsert: true },
-  );
+  const path = await getPathStepIds(pathSlug);
+  if (!path) throw new Error("Path not found");
+  const stepId = path.stepIds[stepIndex];
+  if (!stepId) throw new Error("Invalid stepIndex");
 
-  const doc = await UserProgress.findOne({ userId }).lean();
-  const completedForPath = new Set(
-    (doc?.completedPathSteps ?? [])
-      .filter((s) => s.pathSlug === pathSlug)
-      .map((s) => s.stepIndex),
-  );
+  await db.insert(t.pathStepCompletions).values({ userId, stepId }).onConflictDoNothing();
 
-  let allComplete = true;
-  for (let i = 0; i < totalSteps; i++) {
-    if (!completedForPath.has(i)) {
-      allComplete = false;
-      break;
-    }
-  }
+  const done = await db
+    .select({ stepId: t.pathStepCompletions.stepId })
+    .from(t.pathStepCompletions)
+    .where(and(eq(t.pathStepCompletions.userId, userId), inArray(t.pathStepCompletions.stepId, path.stepIds)));
 
-  if (allComplete) {
-    const alreadyCompleted = (doc?.completedPaths ?? []).some((p) => p.pathSlug === pathSlug);
-    if (!alreadyCompleted) {
-      await UserProgress.updateOne(
-        { userId, "completedPaths.pathSlug": { $ne: pathSlug } },
-        {
-          $addToSet: { completedPaths: { pathSlug, completedAt: now } },
-          $inc: { "stats.totalPathsCompleted": 1 },
-          $set: { "stats.lastActiveAt": now },
-        },
-      );
-    }
+  if (done.length === path.stepIds.length) {
+    await db.insert(t.pathCompletions).values({ userId, pathId: path.pathId }).onConflictDoNothing();
   }
 
   return { completed: true };
@@ -116,16 +84,17 @@ export async function markStepComplete(
 
 export async function getPathProgress(pathSlug: string): Promise<{ completedSteps: number[] }> {
   const { userId } = await auth();
-  if (!userId) return { completedSteps: [] };
+  if (!userId || typeof pathSlug !== "string") return { completedSteps: [] };
 
-  await connectToDatabase();
-  const doc = await UserProgress.findOne({ userId }).lean();
-  if (!doc) return { completedSteps: [] };
+  const path = await getPathStepIds(pathSlug);
+  if (!path || path.stepIds.length === 0) return { completedSteps: [] };
 
-  const completedSteps = (doc.completedPathSteps ?? [])
-    .filter((s) => s.pathSlug === pathSlug)
-    .map((s) => s.stepIndex);
+  const done = await db
+    .select({ stepId: t.pathStepCompletions.stepId })
+    .from(t.pathStepCompletions)
+    .where(and(eq(t.pathStepCompletions.userId, userId), inArray(t.pathStepCompletions.stepId, path.stepIds)));
 
+  const doneSet = new Set(done.map((d) => d.stepId));
+  const completedSteps = path.stepIds.flatMap((id, i) => (doneSet.has(id) ? [i] : []));
   return { completedSteps };
 }
-

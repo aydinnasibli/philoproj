@@ -1,227 +1,294 @@
 "use client";
-/* eslint-disable react-hooks/set-state-in-effect -- imperative canvas with intentional effect-driven state */
 
 import "./NetworkCanvas.css";
 import Image from "next/image";
-import { useState, useRef, useEffect, useCallback, useMemo } from "react";
-
+import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, useSyncExternalStore } from "react";
 
 import type { LineageNode, InfluenceLink, SchoolWithPhilosophers } from "@/lib/types";
 import PhilosopherPanel from "@/components/network/PhilosopherPanel";
+import { HERO_CHANGE_EVENT, HERO_START_EVENT, takeStart } from "@/lib/hero-events";
+import { shortName } from "@/lib/thinker-names";
 
-type Props     = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[]; viewedIds?: string[] };
-type Edge      = { from: LineageNode; to: LineageNode; strength: number; kind: "lineage" | "influence" };
-type Pos       = { x: number; y: number };
-type Viewport  = { zoom: number; panX: number; panY: number };
+/* The home map, built to design-mockups/r4-3.html (engine r4-home.js, styles r4-home.css): thinkers laid out
+ * oldest to newest, the hover and selection focus, the thinker panel, and a camera that slides the chosen
+ * thinker clear of the panel. Pan, zoom and node dragging come on top. Hover and selection are written
+ * straight to data-* attributes (styled in NetworkCanvas.css), so they never re-render the map. */
 
-const INFLUENCE_STRENGTH: Record<InfluenceLink["strength"], number> = {
-  strong: 0.9,
-  medium: 0.6,
-  weak:   0.3,
-};
+type Props    = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[]; viewedIds?: string[] };
+type Kind     = "lineage" | "influence";
+type Edge     = { key: string; from: LineageNode; to: LineageNode; strength: number; kind: Kind };
+type Pos      = { x: number; y: number };
+type Viewport = { zoom: number; panX: number; panY: number };
+type Size     = 38 | 46 | 54;
 
+/** Line weight per link strength, as in the mockup. */
+const STRENGTH: Record<InfluenceLink["strength"], number> = { strong: 1, medium: 0.66, weak: 0.4 };
+
+/** One line per pair of thinkers; teaching wins over influence (as in the mockup's data). */
 function buildEdges(nodes: LineageNode[]): Edge[] {
-  const map = new Map(nodes.map((n) => [n._id, n]));
+  const byId = new Map(nodes.map((n) => [n._id, n]));
   const seen = new Set<string>();
   const edges: Edge[] = [];
-  for (const n of nodes) {
-    for (const student of n.students) {
-      const s = map.get(student.id);
-      if (!s) continue;
-      const key = [n._id, student.id].sort().join("--");
-      if (seen.has(key)) continue;
-      seen.add(key);
-      edges.push({ from: n, to: s, strength: INFLUENCE_STRENGTH[student.strength], kind: "lineage" });
-    }
-    for (const link of n.influences) {
-      const influencer = map.get(link.id);
-      if (!influencer) continue;
-      const key = [influencer._id, n._id].sort().join("~~");
-      if (seen.has(key)) continue;
-      seen.add(key);
-      edges.push({ from: influencer, to: n, strength: INFLUENCE_STRENGTH[link.strength], kind: "influence" });
-    }
-  }
+  const add = (from: LineageNode | undefined, to: LineageNode | undefined, strength: InfluenceLink["strength"], kind: Kind) => {
+    if (!from || !to || from === to) return;
+    const pair = from._id < to._id ? `${from._id}|${to._id}` : `${to._id}|${from._id}`;
+    if (seen.has(pair)) return;
+    seen.add(pair);
+    edges.push({ key: `${from._id}>${to._id}`, from, to, strength: STRENGTH[strength] ?? 0.66, kind });
+  };
+  for (const n of nodes) for (const s of n.students) add(n, byId.get(s.id), s.strength, "lineage");
+  for (const n of nodes) for (const m of n.mentors) add(byId.get(m.id), n, m.strength, "lineage");
+  // Youngest first, so a mutual influence (Sartre ↔ de Beauvoir) is drawn from the older thinker, as in the mockup.
+  const youngestFirst = [...nodes].sort((a, b) => b.birthYear - a.birthYear);
+  for (const n of youngestFirst) for (const l of n.influences) add(byId.get(l.id), n, l.strength, "influence");
   return edges;
 }
 
-function curvePath(x1: number, y1: number, x2: number, y2: number): string {
-  const mx = (x1 + x2) / 2 + (y1 - y2) * 0.12;
-  const my = (y1 + y2) / 2 + (x2 - x1) * 0.12;
-  return `M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`;
+/** Portrait size from teaching links on the map, as in the mockup: 54 with two or more, 46 with one, else 38. */
+function buildSizes(edges: Edge[]): Map<string, Size> {
+  const degree = new Map<string, number>();
+  for (const e of edges) {
+    if (e.kind !== "lineage") continue;
+    for (const id of [e.from._id, e.to._id]) degree.set(id, (degree.get(id) ?? 0) + 1);
+  }
+  return new Map([...degree].map(([id, d]) => [id, d >= 2 ? 54 : 46]));
 }
 
-function influencePath(x1: number, y1: number, x2: number, y2: number): string {
-  const mx = (x1 + x2) / 2 + (y1 - y2) * 0.48;
-  const my = (y1 + y2) / 2 + (x2 - x1) * 0.48;
-  return `M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`;
+/** Today's stagger (db/seed), with thinkers spread evenly by birth order: the mockup's layout, in % of the map. */
+const NET_Y = [30, 58, 78, 44, 66, 20, 52, 84, 36, 70];
+function layoutByBirth(ordered: LineageNode[]): Record<string, Pos> {
+  const span = Math.max(ordered.length - 1, 1);
+  return Object.fromEntries(ordered.map((n, i) => [n._id, { x: 6 + (i * 88) / span, y: NET_Y[i % NET_Y.length] * 0.92 + 1 }]));
 }
 
-// circleSize only returns 3 values — precompute Tailwind classes for each
-function circleSize(n: LineageNode): 38 | 46 | 54 {
-  const deg = n.mentors.length + n.students.length;
-  if (deg >= 2) return 54;
-  if (deg === 1) return 46;
-  return 38;
+function edgePath(kind: Kind, a: Pos, b: Pos, w: number, h: number): string {
+  const k = kind === "influence" ? 0.22 : 0.12;
+  const x1 = (a.x / 100) * w, y1 = (a.y / 100) * h, x2 = (b.x / 100) * w, y2 = (b.y / 100) * h;
+  const mx = (x1 + x2) / 2 + (y1 - y2) * k, my = (y1 + y2) / 2 + (x2 - x1) * k;
+  return `M${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
 }
 
-// Tailwind size class lookups — full strings so the scanner picks them up
-const PORTRAIT_CLS: Record<38 | 46 | 54, string> = {
+/** Line style while a thinker is hovered or selected (the mockup's path.act). */
+const ACTIVE_EDGE: Record<Kind, { opacity: string; width: string }> = {
+  lineage:   { opacity: "0.9", width: "1.6" },
+  influence: { opacity: "0.6", width: "1.3" },
+};
+function paintEdge(el: SVGPathElement | undefined, kind: Kind | null) {
+  if (!el) return;
+  el.style.opacity = kind ? ACTIVE_EDGE[kind].opacity : "";
+  el.style.strokeWidth = kind ? ACTIVE_EDGE[kind].width : "";
+}
+
+// Full class strings, so Tailwind's scanner sees them.
+const PORTRAIT_CLS: Record<Size, string> = {
   54: "w-[54px] h-[54px] -top-[27px] -left-[27px]",
   46: "w-[46px] h-[46px] -top-[23px] -left-[23px]",
   38: "w-[38px] h-[38px] -top-[19px] -left-[19px]",
 };
-const RING_CLS: Record<38 | 46 | 54, string> = {
-  54: "w-[66px] h-[66px] -top-[33px] -left-[33px]",
-  46: "w-[58px] h-[58px] -top-[29px] -left-[29px]",
-  38: "w-[50px] h-[50px] -top-[25px] -left-[25px]",
-};
-const LABEL_TOP_CLS: Record<38 | 46 | 54, string> = {
-  54: "top-[37px]",
-  46: "top-[33px]",
-  38: "top-[29px]",
-};
-const INITIALS_CLS: Record<38 | 46 | 54, string> = {
-  54: "text-xl",
-  46: "text-lg",
-  38: "text-base",
-};
+const LABEL_TOP_CLS: Record<Size, string> = { 54: "top-[35px]", 46: "top-[31px]", 38: "top-[27px]" };
+const INITIAL_CLS: Record<Size, string> = { 54: "text-[22px]", 46: "text-[19px]", 38: "text-[16px]" };
 
+/** "428 – 348 BC", "354 BC – AD 430", "1724 – 1804": the map's year style. */
+function mapYears(b: number, d: number): string {
+  if (!b && !d) return "";
+  if (b < 0 && d < 0) return `${-b} – ${-d} BC`;
+  if (b < 0) return `${-b} BC – AD ${d}`;
+  return `${b} – ${d}`;
+}
+const fullYear = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
+
+/** Width of the thinker panel on the right (PhilosopherPanel on desktop: min(400px, 40vw)). */
+const panelWidth = (viewportW: number) => Math.min(400, viewportW * 0.4);
+/** Height of the tips bar along the bottom (desktop) until it is measured. The panel, the hover card and
+ * the camera stay above it. */
+const BAR_H = 68;
+
+const CAMERA_MS = 1100;
+const CAMERA_EASE = "cubic-bezier(0.22, 1, 0.36, 1)";
 const MIN_ZOOM = 0.2;
 const MAX_ZOOM = 4;
+const DRAG_PX = 5;
+
+const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
+const viewportTransform = (v: Viewport) => `translate(${v.panX}px, ${v.panY}px) scale(${v.zoom})`;
+const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** The title screen is up and not on its way out: the map's own chrome waits for it, as in the mockup. */
+const heroIsUp = () => document.querySelector("[data-hero-overlay]:not([data-hero-leaving])") !== null;
+const heroIsUpOnServer = () => true;
+function subscribeHero(onChange: () => void) {
+  window.addEventListener(HERO_CHANGE_EVENT, onChange);
+  return () => window.removeEventListener(HERO_CHANGE_EVENT, onChange);
+}
+
+/** Tiny external store for the hovered thinker, so hovering re-renders only the hover card. */
+function createHoverStore() {
+  let value: LineageNode | null = null;
+  const listeners = new Set<() => void>();
+  return {
+    get: () => value,
+    set: (next: LineageNode | null) => {
+      if (next === value) return;
+      value = next;
+      listeners.forEach((l) => l());
+    },
+    subscribe: (l: () => void) => { listeners.add(l); return () => { listeners.delete(l); }; },
+  };
+}
+type HoverStore = ReturnType<typeof createHoverStore>;
+
+function HoverCard({ store, selectedId, bottom }: { store: HoverStore; selectedId: string | null; bottom: number }) {
+  const n = useSyncExternalStore(store.subscribe, store.get, store.get);
+  // The selected thinker is already described in the panel.
+  if (!n || n._id === selectedId) return null;
+  return (
+    <div
+      key={n._id}
+      style={{ bottom }}
+      className="animate-[rise_0.25s_cubic-bezier(0.22,1,0.36,1)] leading-[normal] absolute left-4 right-4 md:left-auto md:right-4 md:w-[300px] bg-stone-50/98 dark:bg-stone-900/98 rounded-md px-5 py-4 shadow-[0_4px_6px_rgba(26,28,25,0.05),0_16px_48px_rgba(26,28,25,0.16)] border border-zinc-700/18 dark:border-zinc-500/18 pointer-events-none z-50"
+    >
+      {n.coreBranch && (
+        <span className="inline-block font-sans text-[10px] leading-[normal] font-semibold tracking-[0.14em] uppercase text-zinc-700 dark:text-zinc-300 bg-zinc-700/7 dark:bg-zinc-400/8 border border-zinc-700/16 dark:border-zinc-400/18 px-[7px] py-0.5 rounded-xs">
+          {n.coreBranch}
+        </span>
+      )}
+      <h4 className="mt-[9px] mb-1.5 font-serif text-[19px] font-medium leading-[1.15] text-zinc-950 dark:text-stone-100">{n.name}</h4>
+      {n.hookQuote && (
+        <q className="block font-serif italic text-[15px] leading-[1.4] text-zinc-900 dark:text-stone-100">{n.hookQuote}</q>
+      )}
+      {n.shortSummary && (
+        <p className="mt-2 mb-0 font-sans text-[12.5px] leading-[1.55] text-zinc-700 dark:text-stone-300">{n.shortSummary}</p>
+      )}
+      <div className="mt-2.5 font-sans text-[11px] leading-[normal] tracking-[0.1em] text-zinc-600 dark:text-stone-400">
+        {fullYear(n.birthYear)} — {fullYear(n.deathYear)}
+      </div>
+    </div>
+  );
+}
+
+/** "Start here" beside the first thinker after a plain "Enter": names the chain they began. */
+function StartHere({ node, nodeMap }: { node: LineageNode; nodeMap: Map<string, LineageNode> }) {
+  const student = node.students.map((s) => nodeMap.get(s.id)).find(Boolean);
+  const grand = student?.students.map((s) => nodeMap.get(s.id)).find(Boolean);
+  const name = shortName(node);
+  const chain = student
+    ? `${name} taught ${shortName(student)}${grand ? `, who taught ${shortName(grand)}` : ""}.`
+    : `${name} is one of the oldest thinkers on the map.`;
+  return (
+    <div
+      role="note"
+      style={{ left: 40, top: -30 }}
+      className="absolute w-max max-w-[230px] px-3.5 py-3 rounded-[4px] bg-zinc-900 text-stone-50 shadow-[0_10px_30px_rgba(9,9,11,0.25)] pointer-events-none animate-[rise_0.5s_cubic-bezier(0.22,1,0.36,1)_both] before:content-[''] before:absolute before:-left-1.5 before:top-[22px] before:w-3 before:h-3 before:bg-zinc-900 before:rotate-45"
+    >
+      <b className="block font-serif italic font-medium text-[19px] leading-[normal]">Start here</b>
+      <span className="block mt-1 font-sans text-[13px] leading-[1.45] text-stone-200">
+        {chain} {node.slug === "socrates" ? "Click him to begin." : "Click to begin."}
+      </span>
+    </div>
+  );
+}
 
 export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props) {
-  const [hoveredNode, setHoveredNode]  = useState<LineageNode | null>(null);
-  const [imgErrors, setImgErrors]     = useState<Set<string>>(new Set());
-  const [isDragging, setIsDragging]   = useState(false);
-  const [dims, setDims]               = useState({ w: 1440, h: 900 });
-  const dimsRef                       = useRef({ w: 1440, h: 900 });
-  const [nodePos, setNodePos]         = useState<Record<string, Pos>>(
-    () => Object.fromEntries(nodes.map((n) => [n._id, { x: n.networkX, y: n.networkY }]))
-  );
-  // Lazy init reads window once on mount — no extra re-render, safe because this component is ssr:false
-  const [isTouch] = useState(
-    () => typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches
-  );
+  const [hoverStore] = useState(createHoverStore);
+  const [imgErrors, setImgErrors] = useState<Set<string>>(() => new Set());
+  const [dims, setDims] = useState({ w: 1440, h: 900 });
+  const dimsRef = useRef({ w: 1440, h: 900 });
 
-  const [selectedId, setSelectedId]         = useState<string | null>(null);
-  const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
-  const nodeDragRef    = useRef<{ id: string; startMx: number; startMy: number; startDx: number; startDy: number } | null>(null);
+  // Oldest first: the order the mockup lays thinkers out, draws them (later ones on top) and tabs through them.
+  const ordered = useMemo(() => [...nodes].sort((a, b) => a.birthYear - b.birthYear), [nodes]);
+  const [nodePos, setNodePos] = useState<Record<string, Pos>>(() => layoutByBirth(ordered));
+  // Read once on mount (this component is ssr:false).
+  const [isTouch] = useState(() => typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches);
+
+  const [selectedId, setSelectedId]   = useState<string | null>(null);
   const [searchOpen, setSearchOpen]   = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
-  const [pulsingId, setPulsingId]     = useState<string | null>(null);
-  const searchRef          = useRef<HTMLInputElement>(null);
-  const searchOriginRef    = useRef<Viewport | null>(null);
-  const prevSearchQueryRef = useRef("");
+  // "Start here" note on the first thinker after a plain "Enter"; gone at the first selection.
+  const [startHereId, setStartHereId] = useState<string | null>(null);
+  // Thinkers opened this visit, so the panel's "Next from…" suggests somewhere new.
+  const [trail, setTrail]             = useState<string[]>([]);
+  // The map's title, tips bar and notes fade in once the title screen starts to leave.
+  const entered = !useSyncExternalStore(subscribeHero, heroIsUp, heroIsUpOnServer);
 
-  // Hover state stored in refs — no React re-render on hover, CSS data-attrs drive visuals
-  const hoveredIdRef          = useRef<string | null>(null);
-  const hoveredConnectedRef   = useRef<Map<string, "lineage" | "influence">>(new Map());
-  const willChangeTimerRef    = useRef<ReturnType<typeof setTimeout> | null>(null);
-  // Latest-ref pattern: keeps stable [] deps on pointer handlers while always calling current version
-  const applyHoverRef              = useRef<(id: string | null) => void>(() => {});
-  const selectNodeRef              = useRef<(id: string | null) => void>(() => {});
-  const nodeClickRef               = useRef<(id: string) => void>(() => {});
-  const hoveredActiveEdgesRef = useRef<Set<string>>(new Set());
-  // Selection highlight refs — persist connected highlight while a node is selected
-  const selActiveEdgesRef     = useRef<Set<string>>(new Set());
-  const selConnectedRef       = useRef<Set<string>>(new Set());
+  const searchRef     = useRef<HTMLInputElement>(null);
+  const searchOpenRef = useRef(false);
+  const barRef        = useRef<HTMLDivElement>(null);
+  const barHRef       = useRef(BAR_H);
+  const [barH, setBarH] = useState(BAR_H);
+
+  // Hover and selection live in refs and data-* attributes: no React render on hover.
+  const hoveredIdRef     = useRef<string | null>(null);
+  const hoverActiveRef   = useRef(false);
+  const hoverConnRef     = useRef<string[]>([]);
+  const hoverEdgesRef    = useRef<string[]>([]);
+  const selIdRef         = useRef<string | null>(null);
+  const selConnRef       = useRef<string[]>([]);
+  const selEdgesRef      = useRef<string[]>([]);
 
   const containerRef   = useRef<HTMLDivElement>(null);
   const canvasLayerRef = useRef<HTMLDivElement>(null);
   const nodeElsRef     = useRef<Map<string, HTMLDivElement>>(new Map());
-  const nodePosRef     = useRef<Record<string, Pos>>(nodePos);
   const pathElsRef     = useRef<Map<string, SVGPathElement>>(new Map());
-  const nodeEdgeAdjRef = useRef<Map<string, Array<{ key: string; fromId: string; toId: string; kind: "lineage" | "influence" }>>>(new Map());
+  const nodePosRef     = useRef<Record<string, Pos>>(nodePos);
 
-  // Viewport is fully imperative: no React state, no re-renders during pan/zoom.
-  // commitViewport is the single write path — updates ref, CSS vars, and zoom display atomically.
-  // Lazy init (same pattern as isTouch): on touch, offset so the canvas midpoint lands at screen center.
+  // The viewport is imperative: pan and zoom never re-render. commitViewport is its single write path.
+  // On touch the map opens zoomed out, with the canvas midpoint at the screen centre.
   const [initialViewport] = useState<Viewport>(() => {
     const zoom = isTouch ? 0.72 : 1;
     if (!isTouch || typeof window === "undefined") return { zoom, panX: 0, panY: 0 };
-    return {
-      zoom,
-      panX: window.innerWidth  * (1 - zoom) / 2,
-      panY: window.innerHeight * (1 - zoom) / 2,
-    };
+    const canvasW = window.innerWidth - (window.innerWidth >= 768 ? 80 : 0); // right of the sidebar
+    return { zoom, panX: (canvasW * (1 - zoom)) / 2, panY: (window.innerHeight * (1 - zoom)) / 2 };
   });
-  const viewportRef    = useRef<Viewport>(initialViewport);
-  const zoomDisplayRef = useRef<HTMLSpanElement>(null);
-  const isDraggingRef  = useRef(false);
-  const didDragRef     = useRef(false);
-  const handledByPointerRef = useRef(false);
-  const dragStart      = useRef({ x: 0, y: 0, panX: 0, panY: 0 });
+  const viewportRef     = useRef<Viewport>(initialViewport);
+  const zoomDisplayRef  = useRef<HTMLSpanElement>(null);
+  const cameraTimerRef  = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const willChangeRef   = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // How far the camera slid sideways to keep the chosen thinker clear of the panel; undone when it closes.
+  const shiftRef        = useRef(0);
+  const zoomAnimRef     = useRef<{ target: number; x: number; y: number; raf: number } | null>(null);
+
   const activePointers = useRef(new Map<number, { x: number; y: number }>());
   const pinchRef       = useRef<{ dist: number } | null>(null);
+  const panRef         = useRef<{ x: number; y: number; panX: number; panY: number } | null>(null);
+  const nodeDragRef    = useRef<{ id: string; startMx: number; startMy: number; startDx: number; startDy: number } | null>(null);
+  const didDragRef     = useRef(false);
 
-  const commitViewport = useCallback((v: Viewport) => {
-    viewportRef.current = v;
-    const el = canvasLayerRef.current;
-    if (el) {
-      el.style.setProperty("--tx", `${v.panX}px`);
-      el.style.setProperty("--ty", `${v.panY}px`);
-      el.style.setProperty("--s", String(v.zoom));
-    }
-    if (zoomDisplayRef.current) {
-      zoomDisplayRef.current.textContent = `${Math.round(v.zoom * 100)}%`;
-    }
-  }, []);
-
-  // Add will-change only during active interaction, auto-remove after idle
-  const activateWillChange = useCallback(() => {
-    const el = canvasLayerRef.current;
-    if (!el) return;
-    el.style.willChange = "transform";
-    if (willChangeTimerRef.current) clearTimeout(willChangeTimerRef.current);
-    willChangeTimerRef.current = setTimeout(() => {
-      if (canvasLayerRef.current) canvasLayerRef.current.style.willChange = "auto";
-      willChangeTimerRef.current = null;
-    }, 300);
-  }, []);
+  // Latest-function refs: the node handlers are created once and always call the current version.
+  const applyHoverRef = useRef<(id: string | null) => void>(() => {});
+  const selectRef     = useRef<(id: string | null) => void>(() => {});
+  const focusNodeRef  = useRef<(id: string) => void>(() => {});
 
   const viewedSet = useMemo(() => new Set(viewedIds), [viewedIds]);
-  const edges   = useMemo(() => buildEdges(nodes), [nodes]);
-  // Pre-built map for O(1) node lookup in applyHover and navigateToNode
-  const nodeMap = useMemo(() => new Map(nodes.map((n) => [n._id, n])), [nodes]);
-
-  useEffect(() => { nodePosRef.current = nodePos; }, [nodePos]);
-
-  useEffect(() => {
-    if (zoomDisplayRef.current) {
-      zoomDisplayRef.current.textContent = `${Math.round(viewportRef.current.zoom * 100)}%`;
-    }
-  }, []);
-
-  useEffect(() => {
-    const adj = new Map<string, Array<{ key: string; fromId: string; toId: string; kind: "lineage" | "influence" }>>();
-    for (const edge of edges) {
-      const key = `${edge.from._id}-${edge.to._id}-${edge.kind}`;
-      for (const id of [edge.from._id, edge.to._id]) {
-        if (!adj.has(id)) adj.set(id, []);
-        adj.get(id)!.push({ key, fromId: edge.from._id, toId: edge.to._id, kind: edge.kind });
-      }
-    }
-    nodeEdgeAdjRef.current = adj;
+  const edges     = useMemo(() => buildEdges(nodes), [nodes]);
+  const edgeByKey = useMemo(() => new Map(edges.map((e) => [e.key, e])), [edges]);
+  const sizes     = useMemo(() => buildSizes(edges), [edges]);
+  const nodeMap   = useMemo(() => new Map(nodes.map((n) => [n._id, n])), [nodes]);
+  const adjacency = useMemo(() => {
+    const adj = new Map<string, Edge[]>();
+    for (const e of edges) for (const id of [e.from._id, e.to._id]) adj.set(id, [...(adj.get(id) ?? []), e]);
+    return adj;
   }, [edges]);
 
-  // Imperatively push node positions — avoids per-node style props
-  useEffect(() => {
+  useEffect(() => { nodePosRef.current = nodePos; }, [nodePos]);
+  useEffect(() => { searchOpenRef.current = searchOpen; }, [searchOpen]);
+
+  // Positions go to CSS variables before paint (no per-node style props, no jump on load).
+  useLayoutEffect(() => {
     for (const [id, el] of nodeElsRef.current) {
-      const pos = nodePos[id];
-      if (!pos) continue;
-      el.style.setProperty("--nx", `${pos.x}%`);
-      el.style.setProperty("--ny", `${pos.y}%`);
+      const p = nodePos[id];
+      if (!p) continue;
+      el.style.setProperty("--nx", `${p.x}%`);
+      el.style.setProperty("--ny", `${p.y}%`);
     }
   }, [nodePos]);
 
-  useEffect(() => {
+  // Measured before paint, so lines aren't first drawn for the 1440×900 default.
+  useLayoutEffect(() => {
     const update = () => {
       const rect = containerRef.current?.getBoundingClientRect();
-      if (rect) {
-        dimsRef.current = { w: rect.width, h: rect.height };
-        setDims({ w: rect.width, h: rect.height });
-      }
+      if (!rect) return;
+      dimsRef.current = { w: rect.width, h: rect.height };
+      setDims({ w: rect.width, h: rect.height });
     };
     update();
     const ro = new ResizeObserver(update);
@@ -229,556 +296,706 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     return () => ro.disconnect();
   }, []);
 
-  useEffect(() => {
-    const el = containerRef.current;
+  // The tips bar wraps on narrow screens; everything that sits above it follows its real height.
+  useLayoutEffect(() => {
+    const el = barRef.current;
     if (!el) return;
-    const onWheel = (e: WheelEvent) => {
-      if ((e.target as HTMLElement).closest("[data-panel]")) return;
-      e.preventDefault();
-      activateWillChange();
-      const rect = el.getBoundingClientRect();
-      const mouseX = e.clientX - rect.left;
-      const mouseY = e.clientY - rect.top;
-      const v = viewportRef.current;
-      const factor = 1 - e.deltaY * 0.001;
-      const newZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, v.zoom * factor));
-      const ratio = newZoom / v.zoom;
-      commitViewport({ zoom: newZoom, panX: mouseX * (1 - ratio) + v.panX * ratio, panY: mouseY * (1 - ratio) + v.panY * ratio });
-    };
-    el.addEventListener("wheel", onWheel, { passive: false });
-    return () => el.removeEventListener("wheel", onWheel);
-  }, [commitViewport, activateWillChange]);
-
-  const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if ((e.target as HTMLElement).closest("a, button")) return;
-    if ((e.target as HTMLElement).closest("[data-panel]")) return;
-    e.currentTarget.setPointerCapture(e.pointerId);
-    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
-
-    if (activePointers.current.size === 2) {
-      activateWillChange();
-      const pts = [...activePointers.current.values()];
-      pinchRef.current = { dist: Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) };
-      nodeDragRef.current = null; isDraggingRef.current = false; setIsDragging(false); setDraggingNodeId(null);
-      return;
-    }
-
-    didDragRef.current = false;
-    activateWillChange();
-    const nodeEl = !isTouch ? (e.target as HTMLElement).closest("[data-nodeid]") as HTMLElement | null : null;
-    if (!nodeEl) applyHoverRef.current(null);
-    if (nodeEl) {
-      const id = nodeEl.dataset.nodeid!;
-      const pos = nodePosRef.current[id] ?? { x: 0, y: 0 };
-      nodeDragRef.current = { id, startMx: e.clientX, startMy: e.clientY, startDx: pos.x, startDy: pos.y };
-      setDraggingNodeId(id);
-    } else {
-      isDraggingRef.current = true; setIsDragging(true);
-      const v = viewportRef.current;
-      dragStart.current = { x: e.clientX, y: e.clientY, panX: v.panX, panY: v.panY };
-    }
-  }, [activateWillChange, isTouch]);
-
-  const handlePointerMove = useCallback((e: React.PointerEvent) => {
-    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
-
-    if (activePointers.current.size === 2 && pinchRef.current) {
-      const pts = [...activePointers.current.values()];
-      const newDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
-      const rect = containerRef.current?.getBoundingClientRect();
-      if (!rect) return;
-      const mx = (pts[0].x + pts[1].x) / 2 - rect.left;
-      const my = (pts[0].y + pts[1].y) / 2 - rect.top;
-      const v = viewportRef.current;
-      const newZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, v.zoom * (newDist / pinchRef.current.dist)));
-      const ratio = newZoom / v.zoom;
-      commitViewport({ zoom: newZoom, panX: mx * (1 - ratio) + v.panX * ratio, panY: my * (1 - ratio) + v.panY * ratio });
-      pinchRef.current.dist = newDist;
-      return;
-    }
-
-    if (nodeDragRef.current) {
-      const { id, startMx, startMy, startDx, startDy } = nodeDragRef.current;
-      const rawDx = e.clientX - startMx, rawDy = e.clientY - startMy;
-      if (!didDragRef.current && Math.hypot(rawDx, rawDy) < 5) return;
-      didDragRef.current = true;
-      const { zoom } = viewportRef.current;
-      const { w, h } = dimsRef.current;
-      const newX = startDx + (rawDx / zoom / w) * 100;
-      const newY = startDy + (rawDy / zoom / h) * 100;
-      nodePosRef.current = { ...nodePosRef.current, [id]: { x: newX, y: newY } };
-      // Imperatively move node — no React re-render
-      const nodeEl = nodeElsRef.current.get(id);
-      if (nodeEl) { nodeEl.style.setProperty("--nx", `${newX}%`); nodeEl.style.setProperty("--ny", `${newY}%`); }
-      // Imperatively update only connected SVG paths — skips full SVG reconciliation
-      for (const { key, fromId, toId, kind } of nodeEdgeAdjRef.current.get(id) ?? []) {
-        const pathEl = pathElsRef.current.get(key);
-        if (!pathEl) continue;
-        const fp = nodePosRef.current[fromId], tp = nodePosRef.current[toId];
-        if (!fp || !tp) continue;
-        const x1 = (fp.x / 100) * dimsRef.current.w, y1 = (fp.y / 100) * dimsRef.current.h;
-        const x2 = (tp.x / 100) * dimsRef.current.w, y2 = (tp.y / 100) * dimsRef.current.h;
-        pathEl.setAttribute("d", kind === "influence" ? influencePath(x1, y1, x2, y2) : curvePath(x1, y1, x2, y2));
-      }
-      return;
-    }
-
-    if (isDraggingRef.current) {
-      const rawDx = e.clientX - dragStart.current.x;
-      const rawDy = e.clientY - dragStart.current.y;
-      if (Math.hypot(rawDx, rawDy) >= 8) didDragRef.current = true;
-      const v = viewportRef.current;
-      commitViewport({
-        zoom: v.zoom,
-        panX: dragStart.current.panX + rawDx,
-        panY: dragStart.current.panY + rawDy,
-      });
-    }
-  }, [commitViewport]);
-
-  const handlePointerUp = useCallback((e: React.PointerEvent) => {
-    activePointers.current.delete(e.pointerId);
-    if (activePointers.current.size < 2) pinchRef.current = null;
-    if (activePointers.current.size === 0) {
-      const clickedNodeId = nodeDragRef.current?.id;
-      if (nodeDragRef.current && didDragRef.current) setNodePos({ ...nodePosRef.current });
-      if (clickedNodeId && !didDragRef.current) {
-        nodeClickRef.current(clickedNodeId);
-        handledByPointerRef.current = true;
-      }
-      nodeDragRef.current = null; isDraggingRef.current = false; setIsDragging(false); setDraggingNodeId(null);
-      if (canvasLayerRef.current) canvasLayerRef.current.style.willChange = "auto";
-    }
+    const update = () => { barHRef.current = el.offsetHeight; setBarH(el.offsetHeight); };
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
   }, []);
 
-  const handlePointerLeave = useCallback(() => {
-    // With pointer capture active, this only fires when no drag is in progress — safe to clean up
-    if (isDraggingRef.current || nodeDragRef.current) return;
-    applyHoverRef.current(null);
-    if (canvasLayerRef.current) canvasLayerRef.current.style.willChange = "auto";
-    activePointers.current.clear();
-    pinchRef.current = null;
-    didDragRef.current = false;
+  // ---------- camera ----------
+  const commitViewport = useCallback((v: Viewport) => {
+    viewportRef.current = v;
+    if (canvasLayerRef.current) canvasLayerRef.current.style.transform = viewportTransform(v);
+    if (zoomDisplayRef.current) zoomDisplayRef.current.textContent = `${Math.round(v.zoom * 100)}%`;
   }, []);
 
   useEffect(() => {
-    const fn = (e: KeyboardEvent) => {
-      if (e.key === "/" && !(e.target instanceof HTMLInputElement) && !(e.target instanceof HTMLTextAreaElement)) { e.preventDefault(); setSearchOpen(true); }
-      if (e.key === "Escape") { e.preventDefault(); setSearchOpen(false); setSearchQuery(""); setPulsingId(null); selectNodeRef.current(null); }
-    };
-    window.addEventListener("keydown", fn);
-    return () => window.removeEventListener("keydown", fn);
+    if (zoomDisplayRef.current) zoomDisplayRef.current.textContent = `${Math.round(viewportRef.current.zoom * 100)}%`;
   }, []);
 
-  useEffect(() => { if (searchOpen) searchRef.current?.focus(); }, [searchOpen]);
+  // A compositor layer only while the user pans or zooms; dropped when idle so the map re-renders sharp.
+  const activateWillChange = useCallback(() => {
+    const el = canvasLayerRef.current;
+    if (!el) return;
+    el.style.willChange = "transform";
+    if (willChangeRef.current) clearTimeout(willChangeRef.current);
+    willChangeRef.current = setTimeout(() => {
+      if (canvasLayerRef.current) canvasLayerRef.current.style.willChange = "auto";
+      willChangeRef.current = null;
+    }, 300);
+  }, []);
 
+  // The mockup's camera move: 1.1s on its ease. A new move picks up from wherever the last one is.
   const animateViewportTo = useCallback((target: Viewport) => {
     const el = canvasLayerRef.current;
     if (!el) return;
-    el.style.transition = "transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)";
+    if (reduceMotion()) { el.style.transition = ""; commitViewport(target); return; }
+    el.style.transition = `transform ${CAMERA_MS}ms ${CAMERA_EASE}`;
     commitViewport(target);
-    setTimeout(() => { if (canvasLayerRef.current) canvasLayerRef.current.style.transition = ""; }, 750);
+    if (cameraTimerRef.current) clearTimeout(cameraTimerRef.current);
+    cameraTimerRef.current = setTimeout(() => {
+      cameraTimerRef.current = null;
+      if (canvasLayerRef.current) canvasLayerRef.current.style.transition = "";
+    }, CAMERA_MS + 50);
   }, [commitViewport]);
 
-  // Imperatively apply hover — zero React re-renders; CSS data-attrs drive all visuals.
-  // Non-active edge opacity is handled by the [data-has-hover] svg path CSS rule;
-  // only the O(active_edges) connected paths receive imperative inline style updates.
+  // The user grabs or zooms mid-move: the camera stops where it is (no jump to the move's end).
+  const stopCameraAnimation = useCallback(() => {
+    if (!cameraTimerRef.current) return;
+    clearTimeout(cameraTimerRef.current);
+    cameraTimerRef.current = null;
+    const el = canvasLayerRef.current;
+    if (!el) return;
+    const m = new DOMMatrixReadOnly(getComputedStyle(el).transform);
+    el.style.transition = "";
+    commitViewport({ zoom: m.a, panX: m.e, panY: m.f });
+  }, [commitViewport]);
+
+  useEffect(() => () => {
+    if (cameraTimerRef.current) clearTimeout(cameraTimerRef.current);
+    if (willChangeRef.current) clearTimeout(willChangeRef.current);
+  }, []);
+
+  /** Height of the map left free above the tips bar. */
+  const freeHeight = useCallback(() => dimsRef.current.h - (isTouch ? 0 : barHRef.current), [isTouch]);
+
+  // As in the mockup: a thinker who would sit under the panel slides to the middle of the space left of it;
+  // anyone else stays put (and a slide from the last choice is undone). Closing slides back. A thinker out of
+  // sight after panning or zooming is brought to the middle of the free space.
+  const moveCameraFor = useCallback((id: string | null) => {
+    const v = viewportRef.current;
+    const baseX = v.panX - shiftRef.current;
+    if (!id) {
+      if (shiftRef.current) { shiftRef.current = 0; animateViewportTo({ ...v, panX: baseX }); }
+      return;
+    }
+    const pos = nodePosRef.current[id];
+    if (!pos) return;
+    const { w, h } = dimsRef.current;
+    const pw = panelWidth(window.innerWidth);
+    const freeH = freeHeight();
+    const nx = (pos.x / 100) * w * v.zoom;
+    const ny = (pos.y / 100) * h * v.zoom;
+    const x = nx + baseX;
+    const y = ny + v.panY;
+    if (x < 30 || y < 30 || y > freeH - 30) {
+      shiftRef.current = 0;
+      animateViewportTo({ zoom: v.zoom, panX: (w - pw) / 2 - nx, panY: freeH / 2 - ny });
+      return;
+    }
+    const shift = x > w - pw - 90 ? (w - pw) / 2 - x : 0;
+    if (shift === shiftRef.current) return;
+    shiftRef.current = shift;
+    animateViewportTo({ zoom: v.zoom, panX: baseX + shift, panY: v.panY });
+  }, [animateViewportTo, freeHeight]);
+
+  // Keyboard focus and search: pan a thinker into view only if it's out of sight.
+  const revealNode = useCallback((id: string) => {
+    const pos = nodePosRef.current[id];
+    if (!pos) return;
+    const v = viewportRef.current;
+    const { w, h } = dimsRef.current;
+    const freeW = w - (selIdRef.current ? panelWidth(window.innerWidth) : 0);
+    const freeH = freeHeight();
+    const nx = (pos.x / 100) * w * v.zoom;
+    const ny = (pos.y / 100) * h * v.zoom;
+    const x = nx + v.panX;
+    const y = ny + v.panY;
+    if (x >= 60 && x <= freeW - 60 && y >= 60 && y <= freeH - 60) return;
+    shiftRef.current = 0;
+    animateViewportTo({ zoom: v.zoom, panX: freeW / 2 - nx, panY: freeH / 2 - ny });
+  }, [animateViewportTo, freeHeight]);
+
+  // Wheel zoom (and trackpad pinch, which arrives as ctrl + wheel), eased toward its target a frame at a time.
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const step = () => {
+      const a = zoomAnimRef.current;
+      if (!a) return;
+      const v = viewportRef.current;
+      let zoom = v.zoom + (a.target - v.zoom) * 0.35;
+      const done = Math.abs(a.target - zoom) < 0.0005;
+      if (done) zoom = a.target;
+      const r = zoom / v.zoom;
+      commitViewport({ zoom, panX: a.x * (1 - r) + v.panX * r, panY: a.y * (1 - r) + v.panY * r });
+      if (done) zoomAnimRef.current = null;
+      else a.raf = requestAnimationFrame(step);
+    };
+    const onWheel = (e: WheelEvent) => {
+      if ((e.target as HTMLElement).closest("[data-panel]")) return;
+      e.preventDefault();
+      stopCameraAnimation();
+      shiftRef.current = 0;
+      activateWillChange();
+      const rect = el.getBoundingClientRect();
+      const delta = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * rect.height : e.deltaY;
+      const from = zoomAnimRef.current?.target ?? viewportRef.current.zoom;
+      const target = clamp(from * Math.exp(-delta * (e.ctrlKey ? 0.01 : 0.001)), MIN_ZOOM, MAX_ZOOM);
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      if (zoomAnimRef.current) Object.assign(zoomAnimRef.current, { target, x, y });
+      else zoomAnimRef.current = { target, x, y, raf: requestAnimationFrame(step) };
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => {
+      el.removeEventListener("wheel", onWheel);
+      if (zoomAnimRef.current) cancelAnimationFrame(zoomAnimRef.current.raf);
+      zoomAnimRef.current = null;
+    };
+  }, [commitViewport, activateWillChange, stopCameraAnimation]);
+
+  // ---------- hover and selection ----------
+  // Hovering lights the hovered thinker's lines and neighbours. While someone is selected, the selection's
+  // lines step back until the pointer leaves, and the selected thinker stays in full (as in the mockup).
   const applyHover = useCallback((id: string | null) => {
-    const canvasEl = canvasLayerRef.current;
-    if (!canvasEl) return;
+    const layer = canvasLayerRef.current;
+    if (!layer) return;
     const prevId = hoveredIdRef.current;
     if (prevId) {
       const prevEl = nodeElsRef.current.get(prevId);
       if (prevEl) { prevEl.removeAttribute("data-hovered"); prevEl.style.zIndex = ""; }
-      for (const connId of hoveredConnectedRef.current.keys()) nodeElsRef.current.get(connId)?.removeAttribute("data-connected");
-      // Clear inline styles only on previously-active edges, but preserve selection edges
-      for (const key of hoveredActiveEdgesRef.current) {
-        if (selActiveEdgesRef.current.has(key)) continue;
-        const pathEl = pathElsRef.current.get(key);
-        if (pathEl) { pathEl.style.opacity = ""; pathEl.style.strokeWidth = ""; }
-      }
-      hoveredActiveEdgesRef.current = new Set();
+      for (const c of hoverConnRef.current) nodeElsRef.current.get(c)?.removeAttribute("data-connected");
+      for (const k of hoverEdgesRef.current) paintEdge(pathElsRef.current.get(k), null);
+      hoverConnRef.current = [];
+      hoverEdgesRef.current = [];
     }
     hoveredIdRef.current = id;
+    hoverActiveRef.current = !!id;
     if (!id) {
-      hoveredConnectedRef.current = new Map();
-      canvasEl.removeAttribute("data-has-hover");
-      setHoveredNode(null);
+      layer.removeAttribute("data-has-hover");
+      for (const k of selEdgesRef.current) paintEdge(pathElsRef.current.get(k), edgeByKey.get(k)?.kind ?? null);
+      hoverStore.set(null);
       return;
     }
-    canvasEl.setAttribute("data-has-hover", "");
-    const hovEl = nodeElsRef.current.get(id);
-    if (hovEl) { hovEl.setAttribute("data-hovered", ""); hovEl.style.zIndex = "100"; }
-    const connected = new Map<string, "lineage" | "influence">();
-    const activeKeys = new Set<string>();
-    for (const edge of edges) {
-      const isActive = edge.from._id === id || edge.to._id === id;
-      if (!isActive) continue;
-      const key = `${edge.from._id}-${edge.to._id}-${edge.kind}`;
-      if (edge.from._id === id) { nodeElsRef.current.get(edge.to._id)?.setAttribute("data-connected", edge.kind); connected.set(edge.to._id, edge.kind); }
-      else { nodeElsRef.current.get(edge.from._id)?.setAttribute("data-connected", edge.kind); connected.set(edge.from._id, edge.kind); }
-      const pathEl = pathElsRef.current.get(key);
-      if (pathEl) {
-        pathEl.style.opacity = edge.kind === "influence" ? String(edge.strength * 0.82) : String(edge.strength * 0.88);
-        pathEl.style.strokeWidth = edge.kind === "influence" ? String(0.6 + edge.strength * 1.1) : "1.6";
-        activeKeys.add(key);
-      }
+    layer.setAttribute("data-has-hover", "");
+    for (const k of selEdgesRef.current) paintEdge(pathElsRef.current.get(k), null);
+    const el = nodeElsRef.current.get(id);
+    if (el) { el.setAttribute("data-hovered", ""); el.style.zIndex = "100"; }
+    for (const e of adjacency.get(id) ?? []) {
+      const other = e.from._id === id ? e.to._id : e.from._id;
+      nodeElsRef.current.get(other)?.setAttribute("data-connected", "");
+      hoverConnRef.current.push(other);
+      paintEdge(pathElsRef.current.get(e.key), e.kind);
+      hoverEdgesRef.current.push(e.key);
     }
-    hoveredConnectedRef.current = connected;
-    hoveredActiveEdgesRef.current = activeKeys;
-    // O(1) lookup via pre-built map
-    setHoveredNode(nodeMap.get(id) ?? null);
-  }, [edges, nodeMap]);
-
-  // Keep applyHoverRef current so pointer handlers with [] deps always call the latest version
+    hoverStore.set(nodeMap.get(id) ?? null);
+  }, [adjacency, edgeByKey, nodeMap, hoverStore]);
   useEffect(() => { applyHoverRef.current = applyHover; }, [applyHover]);
 
-  // Cleanup will-change timer on unmount
-  useEffect(() => () => { if (willChangeTimerRef.current) clearTimeout(willChangeTimerRef.current); }, []);
+  // After the panel closes under the pointer, that thinker keeps its hover look, without the fade, until
+  // the pointer leaves it (as in the mockup).
+  const softHover = useCallback((id: string) => {
+    applyHover(null);
+    const el = nodeElsRef.current.get(id);
+    if (!el) return;
+    el.setAttribute("data-hovered", "");
+    el.style.zIndex = "100";
+    hoveredIdRef.current = id;
+  }, [applyHover]);
 
-  // Imperatively apply selection highlight — mirrors applyHover but persists while selected
-  const applySelectionHighlight = useCallback((id: string | null) => {
-    const canvasEl = canvasLayerRef.current;
-    if (!canvasEl) return;
-    // Clear previous selection highlight
-    for (const connId of selConnectedRef.current) nodeElsRef.current.get(connId)?.removeAttribute("data-sel-connected");
-    for (const key of selActiveEdgesRef.current) {
-      const pathEl = pathElsRef.current.get(key);
-      if (pathEl) { pathEl.style.opacity = ""; pathEl.style.strokeWidth = ""; }
-    }
-    selConnectedRef.current = new Set();
-    selActiveEdgesRef.current = new Set();
-
-    for (const [nid, el] of nodeElsRef.current) {
-      if (nid === id) el.setAttribute("data-selected", "");
-      else el.removeAttribute("data-selected");
-    }
-
-    if (!id) {
-      canvasEl.removeAttribute("data-has-selection");
-      return;
-    }
-    canvasEl.setAttribute("data-has-selection", "");
-    for (const edge of edges) {
-      const isActive = edge.from._id === id || edge.to._id === id;
-      if (!isActive) continue;
-      const key = `${edge.from._id}-${edge.to._id}-${edge.kind}`;
-      const otherId = edge.from._id === id ? edge.to._id : edge.from._id;
-      nodeElsRef.current.get(otherId)?.setAttribute("data-sel-connected", edge.kind);
-      selConnectedRef.current.add(otherId);
-      const pathEl = pathElsRef.current.get(key);
-      if (pathEl) {
-        pathEl.style.opacity = edge.kind === "influence" ? String(edge.strength * 0.82) : String(edge.strength * 0.88);
-        pathEl.style.strokeWidth = edge.kind === "influence" ? String(0.6 + edge.strength * 1.1) : "1.6";
-        selActiveEdgesRef.current.add(key);
+  const applySelection = useCallback((id: string | null) => {
+    const layer = canvasLayerRef.current;
+    if (!layer) return;
+    const prevEl = selIdRef.current ? nodeElsRef.current.get(selIdRef.current) : undefined;
+    if (prevEl) { prevEl.removeAttribute("data-selected"); prevEl.setAttribute("aria-pressed", "false"); }
+    for (const c of selConnRef.current) nodeElsRef.current.get(c)?.removeAttribute("data-sel-connected");
+    for (const k of selEdgesRef.current) paintEdge(pathElsRef.current.get(k), null);
+    selConnRef.current = [];
+    selEdgesRef.current = [];
+    selIdRef.current = id;
+    if (id) {
+      layer.setAttribute("data-has-selection", "");
+      const el = nodeElsRef.current.get(id);
+      if (el) { el.setAttribute("data-selected", ""); el.setAttribute("aria-pressed", "true"); }
+      for (const e of adjacency.get(id) ?? []) {
+        const other = e.from._id === id ? e.to._id : e.from._id;
+        nodeElsRef.current.get(other)?.setAttribute("data-sel-connected", "");
+        selConnRef.current.push(other);
+        selEdgesRef.current.push(e.key);
+        if (!hoverActiveRef.current) paintEdge(pathElsRef.current.get(e.key), e.kind);
       }
+    } else {
+      layer.removeAttribute("data-has-selection");
     }
-  }, [edges]);
-  // Wrapper that updates state AND applies visual highlight in the same tick (prevents flash)
-  const selectNode = useCallback((id: string | null) => {
+    // A hover in progress keeps its own lines (some may have been shared with the old selection).
+    if (hoverActiveRef.current) for (const k of hoverEdgesRef.current) paintEdge(pathElsRef.current.get(k), edgeByKey.get(k)?.kind ?? null);
+  }, [adjacency, edgeByKey]);
+
+  /** The mockup's select(): open (or close, with null) a thinker, light it, and move the camera if needed. */
+  const select = useCallback((id: string | null) => {
     setSelectedId(id);
-    applySelectionHighlight(id);
-    if (id) applyHoverRef.current(null);
-  }, [applySelectionHighlight]);
-  useEffect(() => { selectNodeRef.current = selectNode; }, [selectNode]);
-  useEffect(() => { nodeClickRef.current = (id: string) => {
-    selectNode(selectedId === id ? null : id);
-  }; }, [selectNode, selectedId]);
+    setStartHereId(null);
+    if (id) setTrail((t) => (t.at(-1) === id ? t : [...t.filter((x) => x !== id), id]));
+    applySelection(id);
+    const hovered = hoveredIdRef.current;
+    if (!id && hovered && nodeElsRef.current.get(hovered)?.matches(":hover")) softHover(hovered);
+    else applyHover(null);
+    moveCameraFor(id);
+  }, [applySelection, applyHover, softHover, moveCameraFor]);
+  useEffect(() => { selectRef.current = select; }, [select]);
 
+  const closePanel = useCallback(() => select(null), [select]);
 
-  const navigateToNode = useCallback((id: string) => {
-    const pos = nodePosRef.current[id];
-    if (pos) {
-      const { zoom } = viewportRef.current;
-      const nodeX = (pos.x / 100) * dims.w;
-      const nodeY = (pos.y / 100) * dims.h;
-      animateViewportTo({ zoom, panX: dims.w / 2 - nodeX * zoom, panY: dims.h / 2 - nodeY * zoom });
+  const focusNode = useCallback((id: string) => { applyHover(id); revealNode(id); }, [applyHover, revealNode]);
+  useEffect(() => { focusNodeRef.current = focusNode; }, [focusNode]);
+
+  // ---------- pointer: pan, pinch, node drag ----------
+  const closeSearch = useCallback(() => { setSearchOpen(false); setSearchQuery(""); }, []);
+
+  const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
+    const target = e.target as HTMLElement;
+    if (target.closest("[data-search]")) return;
+    // Touch screens have no ESC key: tapping outside the search box closes it.
+    if (isTouch && searchOpenRef.current) closeSearch();
+    if (target.closest("a, button, [data-panel], [data-bar]")) return;
+    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (activePointers.current.size === 2) {
+      const pts = [...activePointers.current.values()];
+      pinchRef.current = { dist: Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) };
+      nodeDragRef.current = null;
+      panRef.current = null;
+      return;
     }
-    setTimeout(() => selectNode(id), 80);
-  }, [animateViewportTo, dims.w, dims.h, selectNode]);
 
-  // Debounced search navigation — skip intermediate matches while backspacing
-  useEffect(() => {
-    const prevQuery = prevSearchQueryRef.current;
-    prevSearchQueryRef.current = searchQuery;
+    didDragRef.current = false;
+    const nodeEl = !isTouch ? (target.closest("[data-nodeid]") as HTMLElement | null) : null;
+    if (nodeEl) {
+      const id = nodeEl.dataset.nodeid!;
+      const pos = nodePosRef.current[id] ?? { x: 0, y: 0 };
+      nodeDragRef.current = { id, startMx: e.clientX, startMy: e.clientY, startDx: pos.x, startDy: pos.y };
+    } else {
+      const v = viewportRef.current;
+      panRef.current = { x: e.clientX, y: e.clientY, panX: v.panX, panY: v.panY };
+    }
+  }, [isTouch, closeSearch]);
 
-    if (!searchQuery.trim()) {
-      setPulsingId(null);
-      if (searchOriginRef.current) {
-        const origin = searchOriginRef.current;
-        searchOriginRef.current = null;
-        animateViewportTo(origin);
+  // A press becomes a drag past a few pixels. Only then is the pointer captured, so a plain click keeps
+  // its hover and lands on the thinker it was meant for.
+  const startDrag = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
+    didDragRef.current = true;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    e.currentTarget.setAttribute("data-dragging", "");
+  }, []);
+
+  const handlePointerMove = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
+    if (!activePointers.current.has(e.pointerId)) return;
+    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    if (activePointers.current.size === 2 && pinchRef.current) {
+      const pts = [...activePointers.current.values()];
+      const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      const rect = containerRef.current?.getBoundingClientRect();
+      if (!rect) return;
+      stopCameraAnimation();
+      shiftRef.current = 0;
+      activateWillChange();
+      const mx = (pts[0].x + pts[1].x) / 2 - rect.left;
+      const my = (pts[0].y + pts[1].y) / 2 - rect.top;
+      const v = viewportRef.current;
+      const zoom = clamp(v.zoom * (dist / pinchRef.current.dist), MIN_ZOOM, MAX_ZOOM);
+      const r = zoom / v.zoom;
+      commitViewport({ zoom, panX: mx * (1 - r) + v.panX * r, panY: my * (1 - r) + v.panY * r });
+      pinchRef.current.dist = dist;
+      return;
+    }
+
+    const drag = nodeDragRef.current;
+    if (drag) {
+      const dx = e.clientX - drag.startMx;
+      const dy = e.clientY - drag.startMy;
+      if (!didDragRef.current) {
+        if (Math.hypot(dx, dy) < DRAG_PX) return;
+        startDrag(e);
+      }
+      const { zoom } = viewportRef.current;
+      const { w, h } = dimsRef.current;
+      const x = drag.startDx + (dx / zoom / w) * 100;
+      const y = drag.startDy + (dy / zoom / h) * 100;
+      nodePosRef.current = { ...nodePosRef.current, [drag.id]: { x, y } };
+      const nodeEl = nodeElsRef.current.get(drag.id);
+      if (nodeEl) { nodeEl.style.setProperty("--nx", `${x}%`); nodeEl.style.setProperty("--ny", `${y}%`); }
+      // Only this thinker's lines are redrawn.
+      for (const edge of adjacency.get(drag.id) ?? []) {
+        const a = nodePosRef.current[edge.from._id];
+        const b = nodePosRef.current[edge.to._id];
+        if (a && b) pathElsRef.current.get(edge.key)?.setAttribute("d", edgePath(edge.kind, a, b, w, h));
       }
       return;
     }
 
-    // User is deleting — don't hop through intermediate matches
-    if (searchQuery.length < prevQuery.length) return;
+    const pan = panRef.current;
+    if (pan) {
+      const dx = e.clientX - pan.x;
+      const dy = e.clientY - pan.y;
+      if (!didDragRef.current) {
+        if (Math.hypot(dx, dy) < DRAG_PX) return;
+        startDrag(e);
+        stopCameraAnimation();
+        shiftRef.current = 0;
+        applyHoverRef.current(null);
+        // Carry on from wherever a camera move was stopped.
+        const v = viewportRef.current;
+        pan.panX = v.panX - dx;
+        pan.panY = v.panY - dy;
+      }
+      activateWillChange();
+      commitViewport({ zoom: viewportRef.current.zoom, panX: pan.panX + dx, panY: pan.panY + dy });
+    }
+  }, [adjacency, commitViewport, activateWillChange, stopCameraAnimation, startDrag]);
 
-    const timer = setTimeout(() => {
-      const match = nodes.find(n => n.name.toLowerCase().includes(searchQuery.toLowerCase()));
-      if (!match) { setPulsingId(null); return; }
-      if (!searchOriginRef.current) searchOriginRef.current = { ...viewportRef.current };
-      const pos = nodePos[match._id];
-      const targetZoom = 1.3;
-      const nodeX = (pos.x / 100) * dims.w;
-      const nodeY = (pos.y / 100) * dims.h;
-      animateViewportTo({ zoom: targetZoom, panX: dims.w / 2 - nodeX * targetZoom, panY: dims.h / 2 - nodeY * targetZoom });
-      setPulsingId(match._id);
-    }, 450);
-    return () => clearTimeout(timer);
-  }, [searchQuery, nodes, nodePos, dims.w, dims.h, animateViewportTo]);
+  const handlePointerUp = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
+    activePointers.current.delete(e.pointerId);
+    if (activePointers.current.size < 2) pinchRef.current = null;
+    if (activePointers.current.size > 0) return;
+    if (nodeDragRef.current && didDragRef.current) setNodePos({ ...nodePosRef.current });
+    nodeDragRef.current = null;
+    panRef.current = null;
+    e.currentTarget.removeAttribute("data-dragging");
+    // The click that follows a drag is ignored; anything after it counts again.
+    if (didDragRef.current) setTimeout(() => { didDragRef.current = false; }, 0);
+  }, []);
+
+  const handlePointerLeave = useCallback(() => {
+    if (didDragRef.current) return; // a drag holds the pointer; pointerup tidies up
+    applyHoverRef.current(null);
+    activePointers.current.clear();
+    pinchRef.current = null;
+    panRef.current = null;
+    nodeDragRef.current = null;
+  }, []);
+
+  // Created once: every node shares these, so the node list never needs re-rendering for hover or selection.
+  const nodeHandlers = useMemo(() => ({
+    enter: (id: string) => { if (!panRef.current && !nodeDragRef.current) applyHoverRef.current(id); },
+    leave: (id: string) => {
+      if (nodeDragRef.current?.id === id) return; // the thinker being dragged keeps its hover look
+      if (hoveredIdRef.current === id) applyHoverRef.current(null);
+    },
+    click: (id: string, e: React.MouseEvent) => {
+      e.stopPropagation();
+      if (didDragRef.current) return;
+      selectRef.current(selIdRef.current === id ? null : id);
+    },
+    key: (e: React.KeyboardEvent<HTMLDivElement>) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); }
+    },
+    focus: (id: string, e: React.FocusEvent<HTMLDivElement>) => {
+      if (e.currentTarget.matches(":focus-visible")) focusNodeRef.current(id);
+    },
+    blur: (id: string) => { if (hoveredIdRef.current === id) applyHoverRef.current(null); },
+    imgError: (id: string) => setImgErrors((prev) => new Set(prev).add(id)),
+  }), []);
+
+  // ---------- keys, search, deep links, the title screen ----------
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      const typing = t instanceof HTMLInputElement || t instanceof HTMLTextAreaElement || !!t?.isContentEditable;
+      if (e.key === "/" && !typing && !heroIsUp()) { e.preventDefault(); setSearchOpen(true); }
+      if (e.key === "Escape") { closeSearch(); selectRef.current(null); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [closeSearch]);
+
+  useEffect(() => { if (searchOpen) searchRef.current?.focus(); }, [searchOpen]);
+
+  const searchHit = useCallback((q: string) => {
+    const f = q.trim().toLowerCase();
+    return f ? ordered.find((n) => n.name.toLowerCase().includes(f)) : undefined;
+  }, [ordered]);
+
+  // Typing lights the first match, as hovering would; Enter opens it.
+  const onSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setSearchQuery(e.target.value);
+    const hit = searchHit(e.target.value);
+    if (!hit) { applyHover(null); return; }
+    applyHover(hit._id);
+    revealNode(hit._id);
+  };
+  const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter") return;
+    // Without this the same key press would go on to "click" the panel's close button, which takes focus.
+    e.preventDefault();
+    const hit = searchHit(e.currentTarget.value);
+    if (hit) { closeSearch(); select(hit._id); }
+  };
+
+  // Deep link from a thinker page: /?focus=<slug> opens the map on that thinker, a frame after mount.
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get("focus");
+    const node = slug ? nodes.find((n) => n.slug === slug) : undefined;
+    if (!node) return;
+    const raf = requestAnimationFrame(() => selectRef.current(node._id));
+    return () => cancelAnimationFrame(raf);
+  }, [nodes]);
+
+  // Leaving the title screen, as in the mockup: 0.7s later a picked thinker opens, or "Start here" appears.
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const onStart = () => {
+      const slug = takeStart();
+      if (slug === undefined) return;
+      const picked = slug ? nodes.find((n) => n.slug === slug) : undefined;
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (picked) { selectRef.current(picked._id); return; }
+        const first = nodes.find((n) => n.slug === "socrates") ?? ordered[0];
+        if (first) setStartHereId(first._id);
+      }, reduceMotion() ? 0 : 700);
+    };
+    onStart(); // the title screen may have closed before the map finished loading
+    window.addEventListener(HERO_START_EVENT, onStart);
+    return () => { window.removeEventListener(HERO_START_EVENT, onStart); clearTimeout(timer); };
+  }, [nodes, ordered]);
+
+  // ---------- render ----------
+  // Lines and nodes are memoised: selecting, hovering and panning never rebuild them.
+  const edgeEls = useMemo(() => edges.map((edge) => {
+    const a = nodePos[edge.from._id];
+    const b = nodePos[edge.to._id];
+    if (!a || !b) return null;
+    const teaching = edge.kind === "lineage";
+    return (
+      <path
+        key={edge.key}
+        ref={(el) => { if (el) pathElsRef.current.set(edge.key, el); else pathElsRef.current.delete(edge.key); }}
+        d={edgePath(edge.kind, a, b, dims.w, dims.h)}
+        fill="none"
+        strokeWidth={teaching ? 1.2 : 0.5 + edge.strength * 0.6}
+        opacity={teaching ? 0.55 : 0.12 + edge.strength * 0.22}
+        className="stroke-zinc-950 dark:stroke-zinc-100"
+      />
+    );
+  }), [edges, nodePos, dims.w, dims.h]);
+
+  const nodeEls = useMemo(() => ordered.map((n) => {
+    const size = sizes.get(n._id) ?? 38;
+    const photo = !!n.avatarUrl && !imgErrors.has(n._id);
+    const years = mapYears(n.birthYear, n.deathYear);
+    const h = nodeHandlers;
+    return (
+      <div
+        key={n._id}
+        ref={(el) => { if (el) nodeElsRef.current.set(n._id, el); else nodeElsRef.current.delete(n._id); }}
+        role="button"
+        tabIndex={0}
+        aria-label={years ? `${n.name}, ${years}` : n.name}
+        aria-pressed="false"
+        className="absolute left-(--nx) top-(--ny) z-10 cursor-pointer focus-visible:outline-none"
+        data-nodeid={n._id}
+        {...(viewedSet.has(n._id) ? { "data-viewed": "" } : undefined)}
+        {...(startHereId === n._id ? { "data-start-here": "" } : undefined)}
+        onPointerEnter={isTouch ? undefined : () => h.enter(n._id)}
+        onPointerLeave={isTouch ? undefined : () => h.leave(n._id)}
+        onClick={(e) => h.click(n._id, e)}
+        onKeyDown={h.key}
+        onFocus={(e) => h.focus(n._id, e)}
+        onBlur={() => h.blur(n._id)}
+      >
+        <div
+          data-portrait
+          className={`absolute rounded-full overflow-hidden border ${PORTRAIT_CLS[size]} ${
+            photo
+              ? "bg-zinc-900 border-zinc-950/16 dark:border-stone-100/14 shadow-[0_1px_8px_rgba(26,28,25,0.07)]"
+              : "grid place-items-center bg-[#f1efea] dark:bg-stone-800 border-zinc-950/28 dark:border-stone-100/25 shadow-[inset_0_0_0_3px_#f1efea,inset_0_0_0_4px_rgba(9,9,11,0.14),0_1px_8px_rgba(26,28,25,0.06)] dark:shadow-[inset_0_0_0_3px_var(--color-stone-800),inset_0_0_0_4px_rgba(250,250,249,0.16)]"
+          }`}
+        >
+          {photo ? (
+            <Image
+              src={n.avatarUrl} alt="" fill sizes={`${size}px`}
+              draggable={false}
+              onError={() => h.imgError(n._id)}
+              className="object-cover filter-[grayscale(0.7)_brightness(0.93)_contrast(1.08)] [transition:filter_0.4s]"
+            />
+          ) : (
+            <span className={`font-serif italic leading-none text-zinc-800 dark:text-stone-200 select-none ${INITIAL_CLS[size]}`}>
+              {n.name.replace(/^The /, "").charAt(0)}
+            </span>
+          )}
+        </div>
+
+        <div data-label className={`absolute left-0 -translate-x-1/2 text-center whitespace-nowrap pointer-events-none ${LABEL_TOP_CLS[size]}`}>
+          <div data-label-name className="font-serif italic text-[13.5px] leading-[1.25] text-zinc-900 dark:text-stone-100 canvas-label-shadow">
+            {shortName(n)}
+          </div>
+          <div data-label-years className="hidden md:block mt-0.5 font-sans text-[11px] leading-[normal] tracking-[0.06em] text-zinc-600 dark:text-stone-400 canvas-label-shadow-sm">
+            {years}
+          </div>
+        </div>
+      </div>
+    );
+  }), [ordered, sizes, imgErrors, viewedSet, startHereId, isTouch, nodeHandlers]);
 
   const selectedNode = selectedId ? (nodeMap.get(selectedId) ?? null) : null;
+  const startNode = startHereId && entered ? nodeMap.get(startHereId) : undefined;
+  const startPos = startHereId ? nodePos[startHereId] : undefined;
+  const chromeFade = "transition-opacity duration-600 delay-300 ease-[cubic-bezier(0.22,1,0.36,1)]";
 
   if (nodes.length === 0) {
     return <div className="flex items-center justify-center h-screen font-serif italic text-slate-500 dark:text-stone-400">No lineage data found.</div>;
   }
 
   return (
+    <div
+      ref={containerRef}
+      role="application"
+      aria-label="Philosopher lineage canvas"
+      className="parchment-bg fixed inset-y-0 right-0 left-0 md:left-20 overflow-hidden select-none touch-none cursor-grab data-dragging:cursor-grabbing"
+      onPointerDown={handlePointerDown}
+      onPointerMove={handlePointerMove}
+      onPointerUp={handlePointerUp}
+      onPointerCancel={handlePointerUp}
+      onPointerLeave={handlePointerLeave}
+      onClick={(e) => {
+        // A click on the map itself closes the panel (and clears "Start here"), as in the mockup.
+        if (didDragRef.current) return;
+        if ((e.target as HTMLElement).closest("a, button, input, [data-search], [data-bar], [data-panel]")) return;
+        select(null);
+      }}
+    >
+      {/* Title */}
       <div
-        ref={containerRef}
-        role="application"
-        aria-label="Philosopher lineage canvas"
-        className={`parchment-bg fixed inset-0 overflow-hidden select-none touch-none ${draggingNodeId || isDragging ? "cursor-grabbing" : "cursor-grab"}`}
-        onPointerDown={handlePointerDown}
-        onPointerMove={handlePointerMove}
-        onPointerUp={handlePointerUp}
-        onPointerCancel={handlePointerUp}
-        onPointerLeave={handlePointerLeave}
-        onClick={() => { if (handledByPointerRef.current) { handledByPointerRef.current = false; return; } if (!didDragRef.current) selectNode(null); }}
+        className={`hidden md:block absolute top-[22px] right-9 text-right pointer-events-none z-5 ${chromeFade}`}
+        style={{ opacity: entered ? 1 : 0 }}
       >
-
-        {/* Sacred geometry rings */}
-        <div className="absolute inset-0 pointer-events-none z-0" aria-hidden="true">
-          <svg width="100%" height="100%" className="absolute inset-0">
-            <circle cx="72%" cy="22%" r="180" className="stroke-zinc-600/4 fill-none" strokeWidth="1" />
-            <circle cx="72%" cy="22%" r="110" className="stroke-zinc-600/4 fill-none" strokeWidth="0.75" />
-            <circle cx="72%" cy="22%" r="50"  className="stroke-zinc-600/5 fill-none" strokeWidth="0.5" />
-            <circle cx="24%" cy="72%" r="150" className="stroke-zinc-600/4 fill-none" strokeWidth="0.75" />
-            <circle cx="24%" cy="72%" r="80"  className="stroke-zinc-600/4 fill-none" strokeWidth="0.5" />
-            <line x1="72%" y1="0" x2="72%" y2="100%" className="stroke-zinc-600/2" strokeWidth="0.5" />
-            <line x1="0" y1="22%" x2="100%" y2="22%" className="stroke-zinc-600/2" strokeWidth="0.5" />
-          </svg>
+        <div className="font-serif italic text-[26px] font-medium leading-[normal] tracking-[-0.015em] text-zinc-900 dark:text-stone-100">
+          The Living Manuscript
         </div>
-
-        {/* Title */}
-        <div className="hidden md:block absolute top-6 right-9 pointer-events-none z-5">
-          <div className="font-serif italic text-2xl font-medium text-zinc-950/25 dark:text-stone-100/25 tracking-[-0.015em] leading-none">
-            The Living Manuscript
-          </div>
+        <div className="mt-1 font-sans text-xs leading-[normal] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
+          {nodes.length} {nodes.length === 1 ? "thinker" : "thinkers"}, oldest on the left
         </div>
+      </div>
 
-        {/* Search */}
-          {searchOpen && (
-            <div className="absolute top-[60px] md:top-6 left-4 md:left-[100px] z-200 animate-fade-down">
-              <div className="flex items-center gap-2 bg-stone-50/98 dark:bg-stone-900/98 backdrop-blur-xl border border-zinc-700/20 dark:border-zinc-500/20 rounded-md px-3.5 py-2 w-70 shadow-[0_8px_32px_rgba(26,28,25,0.18)]">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="shrink-0 text-zinc-700 dark:text-zinc-500" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
-                </svg>
-                <input
-                  ref={searchRef}
-                  type="text"
-                  autoComplete="off"
-                  value={searchQuery}
-                  onChange={e => setSearchQuery(e.target.value)}
-                  onKeyDown={e => { if (e.key === "Escape") { e.preventDefault(); setSearchOpen(false); setSearchQuery(""); setPulsingId(null); } }}
-                  placeholder="Search philosophers…"
-                  aria-label="Search philosophers"
-                  className="flex-1 border-none bg-transparent outline-none font-serif italic text-base text-zinc-950 dark:text-stone-100"
-                />
-                <span className="hidden md:inline font-sans text-xs text-slate-500 dark:text-stone-400 tracking-widest shrink-0" aria-hidden="true">ESC</span>
-              </div>
-            </div>
-          )}
-
-        {/* Canvas layer — initial CSS vars set via inline style to prevent FOUC on first paint */}
+      {/* Search */}
+      {searchOpen && (
         <div
-          ref={canvasLayerRef}
-          style={{ "--tx": `${initialViewport.panX}px`, "--ty": `${initialViewport.panY}px`, "--s": String(initialViewport.zoom) } as React.CSSProperties}
-          className="absolute inset-0 origin-top-left transform-[translate(var(--tx),var(--ty))_scale(var(--s))]"
+          data-search
+          className="absolute top-[22px] left-6 z-80 flex items-center gap-2.5 w-[300px] max-w-[calc(100%-3rem)] px-3.5 py-[9px] rounded-md bg-stone-50/98 dark:bg-stone-900/98 border border-zinc-700/20 dark:border-zinc-500/20 shadow-[0_8px_32px_rgba(26,28,25,0.18)] text-zinc-700 dark:text-zinc-400 animate-[rise_0.2s_cubic-bezier(0.22,1,0.36,1)]"
         >
-          {/* SVG edges — base opacity set via React; hover opacity overridden imperatively by applyHover */}
-          <svg className="absolute inset-0 w-full h-full pointer-events-none z-1 overflow-visible" viewBox={`0 0 ${dims.w} ${dims.h}`} aria-hidden="true">
-            {edges.map((edge) => {
-              const p1 = nodePos[edge.from._id]; const p2 = nodePos[edge.to._id];
-              const x1 = (p1.x / 100) * dims.w; const y1 = (p1.y / 100) * dims.h;
-              const x2 = (p2.x / 100) * dims.w; const y2 = (p2.y / 100) * dims.h;
-              const { strength, kind } = edge;
-              const edgeKey = `${edge.from._id}-${edge.to._id}-${kind}`;
-              return kind === "influence" ? (
-                <path key={edgeKey} ref={(el) => { if (el) pathElsRef.current.set(edgeKey, el); }}
-                  d={influencePath(x1, y1, x2, y2)} fill="none"
-                  strokeWidth={0.3 + strength * 0.4} opacity={strength * 0.2}
-                  className="stroke-zinc-950 dark:stroke-zinc-100 [transition:opacity_0.25s,stroke-width_0.25s]" />
-              ) : (
-                <path key={edgeKey} ref={(el) => { if (el) pathElsRef.current.set(edgeKey, el); }}
-                  d={curvePath(x1, y1, x2, y2)} fill="none"
-                  strokeWidth={0.9} opacity={strength * 0.38}
-                  className="stroke-zinc-950 dark:stroke-zinc-100 [transition:opacity_0.25s,stroke-width_0.25s]" />
-              );
-            })}
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="shrink-0" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
           </svg>
-
-          {/* Portrait nodes — hover/connected/selected visuals driven by CSS data-* attrs, no React re-render */}
-          {nodes.map((n) => {
-            const isSelected     = selectedId === n._id;
-            const isBeingDragged = draggingNodeId === n._id;
-            const size           = circleSize(n);
-
-            return (
-              <div
-                key={n._id}
-                ref={(el) => { if (el) nodeElsRef.current.set(n._id, el); else nodeElsRef.current.delete(n._id); }}
-                role="button"
-                tabIndex={0}
-                aria-label={n.name}
-                aria-pressed={isSelected}
-                className={`absolute left-(--nx) top-(--ny) focus-visible:outline-none ${
-                  isBeingDragged ? "z-40 cursor-grabbing" :
-                  isSelected     ? "z-30 cursor-grab"     : "z-10 cursor-grab"
-                }`}
-                data-nodeid={n._id}
-                {...(viewedSet.has(n._id) ? { "data-viewed": "" } : undefined)}
-                onPointerEnter={isTouch ? undefined : () => { if (!draggingNodeId) applyHover(n._id); }}
-                onPointerLeave={isTouch ? undefined : () => applyHover(null)}
-                onClick={(e) => { e.stopPropagation(); if (handledByPointerRef.current) { handledByPointerRef.current = false; return; } if (!didDragRef.current) selectNode(selectedId === n._id ? null : n._id); }}
-                onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
-              >
-                {/* Search highlight ring */}
-                {pulsingId === n._id && (
-                  <div
-                    className={`absolute rounded-full border-[1.5px] border-zinc-600/55 shadow-[0_0_12px_rgba(82,82,82,0.2)] pointer-events-none animate-[pulse-ring_2.5s_ease-in-out_infinite] ${RING_CLS[size]}`}
-                  />
-                )}
-
-                {/* Portrait — hover/select states driven by NetworkCanvas.css data-attr selectors */}
-                <div
-                  data-portrait
-                  className={`absolute rounded-full overflow-hidden bg-stone-950 focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-500 focus-visible:ring-offset-1 ${PORTRAIT_CLS[size]} border border-zinc-950/14 dark:border-stone-100/14 shadow-[0_1px_8px_rgba(26,28,25,0.07)]`}
-                  style={pulsingId === n._id ? { transition: "none" } : undefined}
-                >
-                  {n.avatarUrl && !imgErrors.has(n._id) ? (
-                    <Image
-                      src={n.avatarUrl} alt={n.name} fill sizes={`${size}px`}
-                      draggable={false}
-                      onError={() => setImgErrors((prev) => new Set(prev).add(n._id))}
-                      className="object-cover filter-[grayscale(0.8)_brightness(0.82)_contrast(1.12)] [transition:filter_0.4s_ease]"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center bg-zinc-900">
-                      <span className={`font-serif italic text-zinc-300/75 leading-none select-none ${INITIALS_CLS[size]}`}>
-                        {n.name[0]}
-                      </span>
-                    </div>
-                  )}
-                </div>
-
-                {/* Labels — hover/dim states driven by NetworkCanvas.css data-attr selectors */}
-                <div
-                  data-label
-                  className={`absolute left-0 -translate-x-1/2 text-center whitespace-nowrap pointer-events-none ${LABEL_TOP_CLS[size]}`}
-                >
-                  <div
-                    data-label-name
-                    className="font-serif italic leading-snug text-xs font-normal text-zinc-950 dark:text-stone-100 canvas-label-shadow"
-                  >
-                    {n.name}
-                  </div>
-                  <div
-                    data-label-branch
-                    className="hidden md:block font-serif italic text-xs text-slate-500 dark:text-stone-400 tracking-[0.03em] max-w-[160px] whitespace-normal leading-[1.3] mt-[3px] canvas-label-shadow-sm"
-                  >
-                    {n.coreBranch}
-                  </div>
-                  <div
-                    data-label-years
-                    className="hidden md:block font-sans text-xs text-slate-500 dark:text-stone-400 tracking-wider mt-0.5 canvas-label-shadow-sm"
-                  >
-                    {n.birthYear < 0 ? `${Math.abs(n.birthYear)} BC` : n.birthYear}{" – "}{n.deathYear < 0 ? `${Math.abs(n.deathYear)} BC` : n.deathYear}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* Hover card */}
-          {hoveredNode && (
-            <div
-              key={hoveredNode._id}
-              className="animate-fade-up-sm absolute bottom-[120px] md:bottom-[88px] left-4 right-4 md:left-auto md:right-4 md:w-[290px] bg-stone-50/98 dark:bg-stone-900/98 backdrop-blur-[28px] rounded-md px-5 pt-4 pb-4 shadow-[0_4px_6px_rgba(26,28,25,0.05),0_16px_48px_rgba(26,28,25,0.16)] border border-zinc-700/18 dark:border-zinc-500/18 pointer-events-none z-50"
-            >
-              <div className="inline-block font-sans text-xs md:text-[10px] font-medium tracking-widest text-zinc-700 dark:text-zinc-400 bg-zinc-700/8 dark:bg-zinc-400/8 border border-zinc-700/18 dark:border-zinc-400/18 px-1.5 py-0.5 rounded-xs mb-2">
-                {hoveredNode.coreBranch}
-              </div>
-              <div className="font-serif text-base font-medium text-zinc-950 dark:text-stone-100 leading-tight mb-1.5">{hoveredNode.name}</div>
-              <div className="flex items-center gap-1.5 mb-2">
-                <div className="flex-1 h-px bg-linear-to-r from-zinc-600/25 to-transparent" />
-                <svg width="8" height="8" viewBox="0 0 10 10" aria-hidden="true">
-                  <circle cx="5" cy="5" r="1.5" className="fill-zinc-600/50" />
-                  <circle cx="5" cy="5" r="4" className="stroke-zinc-600/20 fill-none" strokeWidth="0.75" />
-                </svg>
-                <div className="flex-1 h-px bg-linear-to-l from-zinc-600/25 to-transparent" />
-              </div>
-              <p className="font-serif italic text-xs leading-snug text-zinc-950 dark:text-stone-100 mb-2">&ldquo;{hoveredNode.hookQuote}&rdquo;</p>
-              <p className="font-sans text-xs leading-relaxed text-slate-500 dark:text-stone-400 mb-2 line-clamp-3">{hoveredNode.shortSummary}</p>
-              <div className="font-sans text-xs md:text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 opacity-60">
-                {hoveredNode.birthYear < 0 ? `${Math.abs(hoveredNode.birthYear)} BC` : hoveredNode.birthYear}{" – "}{hoveredNode.deathYear < 0 ? `${Math.abs(hoveredNode.deathYear)} BC` : hoveredNode.deathYear}
-              </div>
-            </div>
-          )}
-
-        {/* Mobile: compact floating controls — replaces the heavy instruction bar */}
-        {isTouch ? (
-          <div className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-4 z-20 flex items-center gap-2">
+          <input
+            ref={searchRef}
+            type="text"
+            autoComplete="off"
+            value={searchQuery}
+            onChange={onSearchChange}
+            onKeyDown={onSearchKey}
+            placeholder="Search philosophers…"
+            aria-label="Search philosophers"
+            className="flex-1 min-w-0 px-0.5 py-px border-0 outline-none bg-transparent font-serif italic text-[17px] leading-[normal] text-zinc-950 dark:text-stone-100"
+          />
+          {isTouch ? (
             <button
-              onClick={() => setSearchOpen(true)}
-              aria-label="Search philosophers"
-              className="touch-target flex items-center gap-1.5 h-8 px-3.5 rounded-full bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] border border-zinc-200 dark:border-zinc-700 shadow-[0_2px_12px_rgba(17,21,26,0.10)] font-sans text-[10px] font-medium tracking-widest text-zinc-700 dark:text-zinc-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 dark:hover:text-stone-100"
+              type="button"
+              onClick={closeSearch}
+              aria-label="Close search"
+              className="touch-target shrink-0 -mr-1.5 flex items-center justify-center bg-transparent border-none cursor-pointer text-zinc-600 dark:text-stone-400"
             >
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
-                <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12" />
               </svg>
-              Search
             </button>
-            <span
-              ref={zoomDisplayRef}
-              className="h-8 flex items-center px-3.5 rounded-full bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] border border-zinc-200 dark:border-zinc-700 shadow-[0_2px_12px_rgba(17,21,26,0.10)] font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400"
-            >
-              100%
-            </span>
-          </div>
-        ) : (
-          /* Desktop instruction bar */
-          <div className="fixed bottom-0 left-20 right-0 px-12 py-3 flex gap-13 items-center border-t border-zinc-100 dark:border-zinc-800 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] z-20">
-            {[
-              { action: "DRAG NODE",      label: "To reposition thinkers" },
-              { action: "HOVER PORTRAIT", label: "To surface ideas"        },
-              { action: "CLICK NODE",     label: "To read the full entry"  },
-            ].map(({ action, label }, i) => (
-              <div key={action} className={`pointer-events-none${i >= 2 ? " hidden md:block" : ""}`}>
-                <div className="font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 mb-1">{action}</div>
-                <div className="font-serif italic text-base text-zinc-950 dark:text-stone-100">{label}</div>
-              </div>
-            ))}
-            <div className="pointer-events-none">
-              <div className="font-sans text-[10px] font-medium tracking-widest text-zinc-700 dark:text-zinc-400 mb-1">/ to search</div>
-              <div className="font-serif italic text-base text-zinc-950 dark:text-stone-100">Focus the search bar</div>
-            </div>
-            <span
-              ref={zoomDisplayRef}
-              className="ml-auto font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 opacity-40"
-            >
-              100%
-            </span>
+          ) : (
+            <span className="shrink-0 font-sans text-[11px] tracking-[0.12em] text-zinc-600 dark:text-stone-400" aria-hidden="true">ESC</span>
+          )}
+        </div>
+      )}
+
+      {/* Canvas layer: the transform is written directly (commitViewport) */}
+      <div ref={canvasLayerRef} style={{ transform: viewportTransform(initialViewport) }} className="absolute inset-0 origin-top-left">
+        <svg data-edges className="absolute inset-0 w-full h-full pointer-events-none z-1 overflow-visible" viewBox={`0 0 ${dims.w} ${dims.h}`} aria-hidden="true">
+          {edgeEls}
+        </svg>
+
+        {/* "Start here": beside the node but outside it, so other hovers don't fade it */}
+        {startNode && startPos && (
+          <div className="absolute z-50 pointer-events-none" style={{ left: `${startPos.x}%`, top: `${startPos.y}%` }}>
+            <StartHere node={startNode} nodeMap={nodeMap} />
           </div>
         )}
 
-        {/* Philosopher side panel */}
-          {selectedNode && (
-            <PhilosopherPanel key={`panel-${selectedNode._id}`} node={selectedNode} allNodes={nodes} schools={schools} onClose={() => selectNode(null)} onNavigate={navigateToNode} />
-          )}
+        {nodeEls}
       </div>
+
+      {/* Hover card: subscribes to the hover store, so hovering never re-renders the map */}
+      <HoverCard store={hoverStore} selectedId={selectedId} bottom={isTouch ? 120 : barH + 20} />
+
+      {isTouch ? (
+        /* Touch: compact floating controls */
+        <div
+          className={`fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-4 z-20 flex items-center gap-2 ${chromeFade}`}
+          style={{ opacity: entered ? 1 : 0 }}
+        >
+          <button
+            onClick={() => setSearchOpen(true)}
+            aria-label="Search philosophers"
+            className="touch-target flex items-center gap-1.5 h-8 px-3.5 rounded-full bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] border border-zinc-200 dark:border-zinc-700 shadow-[0_2px_12px_rgba(17,21,26,0.10)] font-sans text-[10px] font-medium tracking-widest text-zinc-700 dark:text-zinc-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 dark:hover:text-stone-100"
+          >
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
+            </svg>
+            Search
+          </button>
+          <span
+            ref={zoomDisplayRef}
+            className="h-8 flex items-center px-3.5 rounded-full bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] border border-zinc-200 dark:border-zinc-700 shadow-[0_2px_12px_rgba(17,21,26,0.10)] font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400"
+          >
+            100%
+          </span>
+        </div>
+      ) : (
+        /* Desktop tips bar */
+        <div
+          data-bar
+          ref={barRef}
+          className={`fixed bottom-0 left-20 right-0 px-12 py-3 flex gap-13 items-center border-t border-zinc-100 dark:border-zinc-800 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] z-20 ${chromeFade}`}
+          style={{ opacity: entered ? 1 : 0 }}
+        >
+          {[
+            { action: "DRAG NODE",      label: "To reposition thinkers" },
+            { action: "HOVER PORTRAIT", label: "To surface ideas"        },
+            { action: "CLICK NODE",     label: "To read the full entry"  },
+          ].map(({ action, label }, i) => (
+            <div key={action} className={`pointer-events-none${i >= 2 ? " hidden md:block" : ""}`}>
+              <div className="font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 mb-1">{action}</div>
+              <div className="font-serif italic text-base text-zinc-950 dark:text-stone-100">{label}</div>
+            </div>
+          ))}
+          <div className="pointer-events-none">
+            <div className="font-sans text-[10px] font-medium tracking-widest text-zinc-700 dark:text-zinc-400 mb-1">/ to search</div>
+            <div className="font-serif italic text-base text-zinc-950 dark:text-stone-100">Focus the search bar</div>
+          </div>
+          <span
+            ref={zoomDisplayRef}
+            className="ml-auto font-sans text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 opacity-40"
+          >
+            100%
+          </span>
+        </div>
+      )}
+
+      {/* Thinker panel: stays mounted while moving between thinkers (it slides in once, as in the mockup) */}
+      {selectedNode && (
+        <PhilosopherPanel
+          node={selectedNode}
+          allNodes={nodes}
+          schools={schools}
+          visited={trail}
+          onClose={closePanel}
+          onNavigate={select}
+          bottomInset={isTouch ? 0 : barH}
+        />
+      )}
+    </div>
   );
 }

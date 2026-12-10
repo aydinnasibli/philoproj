@@ -80,7 +80,7 @@ export function TagManagerModal({ prefs, onSave, onClose }: {
               onChange={e => { setName(e.target.value); setErr(""); }}
               placeholder="Theme name…"
               onKeyDown={e => e.key === "Enter" && add()}
-              className={`flex-1 bg-stone-200 dark:bg-stone-800 border rounded-sm px-2.5 py-1.5 text-sm text-stone-900 dark:text-stone-100 outline-none font-serif focus:border-zinc-700 dark:focus:border-zinc-400 ${err ? "border-zinc-700 dark:border-zinc-500" : "border-stone-300 dark:border-stone-700"}`}
+              className={`flex-1 bg-stone-200 dark:bg-stone-800 border rounded-sm px-2.5 py-1.5 text-base md:text-sm text-stone-900 dark:text-stone-100 outline-none font-serif focus:border-zinc-700 dark:focus:border-zinc-400 ${err ? "border-zinc-700 dark:border-zinc-500" : "border-stone-300 dark:border-stone-700"}`}
             />
             <button onClick={add} className="px-4 py-1.5 bg-stone-950 dark:bg-stone-100 text-stone-50 dark:text-stone-900 border-none rounded-sm font-cinzel text-xs tracking-wider cursor-pointer">Add</button>
           </div>

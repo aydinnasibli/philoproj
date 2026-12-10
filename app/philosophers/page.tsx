@@ -1,12 +1,25 @@
 import type { Metadata } from "next";
-import { getPhilosophersAlpha } from "@/sanity/queries";
-import DirectoryList from "@/components/archive/DirectoryList";
+import { getEras, getThinkerIndex } from "@/lib/content";
+import ThinkerGallery, { type GalleryEra } from "@/components/archive/ThinkerGallery";
 import { safeJsonLd } from "@/lib/json-ld";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Philosophers";
 const DESCRIPTION =
-  "A complete alphabetical directory of Western philosophical thinkers — from Thales to Wittgenstein.";
+  "Every thinker in the Western philosophical tradition, era by era — from Thales to Wittgenstein.";
+
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+
+/** Short chip label from an era title: "The Middle Ages" → "Middle Ages", "Hellenistic & Roman" → "Hellenistic". */
+const shortEra = (title: string) => title.replace(/^The\s+/, "").replace(/\s+Philosophy$/, "").split(" & ")[0];
+
+/** Era span the way the index prints it: "624 – 400 BC", "323 BC – AD 200", "1450 – 1780". */
+function eraYears(start?: number, end?: number) {
+  if (start == null || end == null) return "";
+  if (start < 0 && end < 0) return `${-start} – ${-end} BC`;
+  if (start < 0) return `${-start} BC – AD ${end}`;
+  return `${start} – ${end}`;
+}
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -26,7 +39,15 @@ export const metadata: Metadata = {
 };
 
 export default async function PhilosophersPage() {
-  const philosophers = await getPhilosophersAlpha();
+  const [thinkers, allEras] = await Promise.all([getThinkerIndex(), getEras()]);
+  const eras: GalleryEra[] = allEras.map((e, i) => ({
+    slug: e.slug,
+    title: e.title,
+    short: shortEra(e.title),
+    numeral: ROMAN[i] ?? String(i + 1),
+    years: eraYears(e.startYear, e.endYear),
+  }));
+  const philosophers = [...thinkers].sort((a, b) => a.name.localeCompare(b.name));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -48,7 +69,7 @@ export default async function PhilosophersPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
-      <DirectoryList philosophers={philosophers} />
+      <ThinkerGallery thinkers={thinkers} eras={eras} />
     </>
   );
 }

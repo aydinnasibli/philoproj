@@ -1,0 +1,622 @@
+import "server-only";
+import { cacheLife, cacheTag } from "next/cache";
+import { and, asc, desc, eq, inArray, or, sql, type SQL } from "drizzle-orm";
+import { alias, type AnyPgColumn } from "drizzle-orm/pg-core";
+import { db, t } from "@/db";
+import { CONTENT_TAGS, PLACEHOLDER_SLUG } from "@/lib/content-tags";
+import type {
+  EraBand,
+  FullPhilosopher,
+  InfluenceLink,
+  LearningPathFull,
+  LearningPathListItem,
+  LearningPathStep,
+  LineageNode,
+  PhilosopherListItem,
+  SchoolListItem,
+  SchoolWithPhilosophers,
+  ThinkerIndexItem,
+} from "@/lib/types";
+
+/*
+ * Public, read-only content queries. Everything here:
+ *  - only returns PUBLISHED rows (drafts live in /admin only),
+ *  - is cached with `use cache` and tagged, so /admin edits invalidate it,
+ *  - returns the shapes the UI expects (see lib/types.ts).
+ */
+
+const published = (status: AnyPgColumn) => eq(status, "published");
+
+function pushTo<V>(map: Map<string, V[]>, key: string, value: V) {
+  const list = map.get(key);
+  if (list) list.push(value);
+  else map.set(key, [value]);
+}
+
+const birthOrder = sql`${t.philosophers.birthYear} asc nulls last`;
+const schoolOrder = sql`${t.schools.startYear} asc nulls last`;
+
+/** Ensures generateStaticParams never returns an empty list (Cache Components rule). */
+function withPlaceholder(rows: { slug: string }[]): { slug: string }[] {
+  return rows.length > 0 ? rows : [{ slug: PLACEHOLDER_SLUG }];
+}
+
+/* ── Static params ─────────────────────────────────────────────────────── */
+
+export async function getPhilosopherSlugs(): Promise<{ slug: string }[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  const rows = await db
+    .select({ slug: t.philosophers.slug })
+    .from(t.philosophers)
+    .where(published(t.philosophers.status));
+  return withPlaceholder(rows);
+}
+
+export async function getSchoolSlugs(): Promise<{ slug: string }[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.schools);
+  const rows = await db.select({ slug: t.schools.slug }).from(t.schools).where(published(t.schools.status));
+  return withPlaceholder(rows);
+}
+
+export async function getLearningPathSlugs(): Promise<{ slug: string }[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.paths);
+  const rows = await db
+    .select({ slug: t.learningPaths.slug })
+    .from(t.learningPaths)
+    .where(published(t.learningPaths.status));
+  return withPlaceholder(rows);
+}
+
+/* ── Philosopher links (both ends must be published) ───────────────────── */
+
+const linkSource = alias(t.philosophers, "link_source");
+const linkTarget = alias(t.philosophers, "link_target");
+
+async function getPublishedLinks(where?: SQL) {
+  return db
+    .select({
+      sourceId: t.philosopherLinks.sourceId,
+      targetId: t.philosopherLinks.targetId,
+      type: t.philosopherLinks.type,
+      strength: t.philosopherLinks.strength,
+    })
+    .from(t.philosopherLinks)
+    .innerJoin(linkSource, and(eq(linkSource.id, t.philosopherLinks.sourceId), eq(linkSource.status, "published")))
+    .innerJoin(linkTarget, and(eq(linkTarget.id, t.philosopherLinks.targetId), eq(linkTarget.status, "published")))
+    .where(where);
+}
+
+/* ── Network / Home ────────────────────────────────────────────────────── */
+
+export async function getLineageNodes(): Promise<LineageNode[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.eras);
+
+  const [rows, links] = await Promise.all([
+    db
+      .select({
+        id: t.philosophers.id,
+        name: t.philosophers.name,
+        slug: t.philosophers.slug,
+        coreBranch: t.philosophers.coreBranch,
+        hookQuote: t.philosophers.hookQuote,
+        shortSummary: t.philosophers.shortSummary,
+        avatarUrl: t.philosophers.avatarUrl,
+        networkX: t.philosophers.networkX,
+        networkY: t.philosophers.networkY,
+        birthYear: t.philosophers.birthYear,
+        deathYear: t.philosophers.deathYear,
+        eraId: t.eras.id,
+        eraTitle: t.eras.title,
+        eraSlug: t.eras.slug,
+        eraDescription: t.eras.description,
+      })
+      .from(t.philosophers)
+      .leftJoin(t.eras, eq(t.philosophers.eraId, t.eras.id))
+      .where(published(t.philosophers.status))
+      .orderBy(birthOrder, asc(t.philosophers.name)),
+    getPublishedLinks(),
+  ]);
+
+  const mentors = new Map<string, InfluenceLink[]>();
+  const students = new Map<string, InfluenceLink[]>();
+  const influences = new Map<string, InfluenceLink[]>();
+  for (const l of links) {
+    if (l.type === "mentorship") {
+      pushTo(mentors, l.targetId, { id: l.sourceId, strength: l.strength });
+      pushTo(students, l.sourceId, { id: l.targetId, strength: l.strength });
+    } else {
+      pushTo(influences, l.targetId, { id: l.sourceId, strength: l.strength });
+    }
+  }
+
+  return rows.map((p) => ({
+    _id: p.id,
+    name: p.name,
+    slug: p.slug,
+    coreBranch: p.coreBranch,
+    hookQuote: p.hookQuote,
+    shortSummary: p.shortSummary,
+    avatarUrl: p.avatarUrl,
+    networkX: p.networkX,
+    networkY: p.networkY,
+    mentors: mentors.get(p.id) ?? [],
+    students: students.get(p.id) ?? [],
+    influences: influences.get(p.id) ?? [],
+    eraId: p.eraId ?? "",
+    eraTitle: p.eraTitle ?? "",
+    eraSlug: p.eraSlug ?? "",
+    eraDescription: p.eraDescription ?? "",
+    birthYear: p.birthYear ?? 0,
+    deathYear: p.deathYear ?? 0,
+  }));
+}
+
+/* ── Thinkers directory ────────────────────────────────────────────────── */
+
+export async function getPhilosophersAlpha(): Promise<PhilosopherListItem[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.eras);
+
+  const rows = await db
+    .select({
+      id: t.philosophers.id,
+      name: t.philosophers.name,
+      slug: t.philosophers.slug,
+      coreBranch: t.philosophers.coreBranch,
+      birthYear: t.philosophers.birthYear,
+      deathYear: t.philosophers.deathYear,
+      avatarUrl: t.philosophers.avatarUrl,
+      hookQuote: t.philosophers.hookQuote,
+      shortSummary: t.philosophers.shortSummary,
+      eraId: t.eras.id,
+      eraTitle: t.eras.title,
+    })
+    .from(t.philosophers)
+    .leftJoin(t.eras, eq(t.philosophers.eraId, t.eras.id))
+    .where(published(t.philosophers.status))
+    .orderBy(asc(t.philosophers.name));
+
+  return rows.map((p) => ({
+    _id: p.id,
+    name: p.name,
+    slug: p.slug,
+    coreBranch: p.coreBranch,
+    birthYear: p.birthYear ?? 0,
+    deathYear: p.deathYear ?? 0,
+    avatarUrl: p.avatarUrl,
+    hookQuote: p.hookQuote,
+    shortSummary: p.shortSummary,
+    eraTitle: p.eraTitle ?? "",
+    eraId: p.eraId ?? "",
+  }));
+}
+
+/** The Thinkers index: every published thinker with their era slug and how many connections they have on the map. */
+export async function getThinkerIndex(): Promise<ThinkerIndexItem[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.eras);
+
+  const [rows, links] = await Promise.all([
+    db
+      .select({
+        id: t.philosophers.id,
+        name: t.philosophers.name,
+        slug: t.philosophers.slug,
+        coreBranch: t.philosophers.coreBranch,
+        birthYear: t.philosophers.birthYear,
+        deathYear: t.philosophers.deathYear,
+        avatarUrl: t.philosophers.avatarUrl,
+        hookQuote: t.philosophers.hookQuote,
+        shortSummary: t.philosophers.shortSummary,
+        eraId: t.eras.id,
+        eraTitle: t.eras.title,
+        eraSlug: t.eras.slug,
+      })
+      .from(t.philosophers)
+      .leftJoin(t.eras, eq(t.philosophers.eraId, t.eras.id))
+      .where(published(t.philosophers.status))
+      .orderBy(birthOrder, asc(t.philosophers.name)),
+    getPublishedLinks(),
+  ]);
+
+  const degree = new Map<string, number>();
+  for (const l of links) {
+    degree.set(l.sourceId, (degree.get(l.sourceId) ?? 0) + 1);
+    degree.set(l.targetId, (degree.get(l.targetId) ?? 0) + 1);
+  }
+
+  return rows.map((p) => ({
+    _id: p.id,
+    name: p.name,
+    slug: p.slug,
+    coreBranch: p.coreBranch,
+    birthYear: p.birthYear ?? 0,
+    deathYear: p.deathYear ?? 0,
+    avatarUrl: p.avatarUrl,
+    hookQuote: p.hookQuote,
+    shortSummary: p.shortSummary,
+    eraTitle: p.eraTitle ?? "",
+    eraId: p.eraId ?? "",
+    eraSlug: p.eraSlug ?? "",
+    connections: degree.get(p.id) ?? 0,
+  }));
+}
+
+/* ── Philosopher profile ───────────────────────────────────────────────── */
+
+export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosopher | null> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.eras, CONTENT_TAGS.schools);
+
+  if (slug === PLACEHOLDER_SLUG) return null;
+
+  const [p] = await db
+    .select({
+      philosopher: t.philosophers,
+      eraId: t.eras.id,
+      eraTitle: t.eras.title,
+      eraSlug: t.eras.slug,
+    })
+    .from(t.philosophers)
+    .leftJoin(t.eras, eq(t.philosophers.eraId, t.eras.id))
+    .where(and(eq(t.philosophers.slug, slug), published(t.philosophers.status)))
+    .limit(1);
+
+  if (!p) return null;
+  const { philosopher } = p;
+
+  const ref = {
+    id: linkSource.id,
+    name: linkSource.name,
+    slug: linkSource.slug,
+    avatarUrl: linkSource.avatarUrl,
+    coreBranch: linkSource.coreBranch,
+    birthYear: linkSource.birthYear,
+    deathYear: linkSource.deathYear,
+  };
+  /** Published thinkers linked to this one: `incoming` = they → this one, `outgoing` = this one → them. */
+  const linked = (type: "mentorship" | "influence", direction: "incoming" | "outgoing") =>
+    db
+      .select(ref)
+      .from(t.philosopherLinks)
+      .innerJoin(
+        linkSource,
+        and(
+          eq(linkSource.id, direction === "incoming" ? t.philosopherLinks.sourceId : t.philosopherLinks.targetId),
+          eq(linkSource.status, "published"),
+        ),
+      )
+      .where(
+        and(
+          eq(direction === "incoming" ? t.philosopherLinks.targetId : t.philosopherLinks.sourceId, philosopher.id),
+          eq(t.philosopherLinks.type, type),
+        ),
+      )
+      .orderBy(birthOrderOf(linkSource));
+
+  const [mentorRows, studentRows, influencedByRows, influencedRows, schoolRows] = await Promise.all([
+    linked("mentorship", "incoming"), // teachers
+    linked("mentorship", "outgoing"), // students
+    linked("influence", "incoming"),
+    linked("influence", "outgoing"),
+    db
+      .select({ id: t.schools.id, title: t.schools.title, slug: t.schools.slug, eraRange: t.schools.eraRange, tagline: t.schools.tagline })
+      .from(t.schoolMembers)
+      .innerJoin(t.schools, and(eq(t.schools.id, t.schoolMembers.schoolId), published(t.schools.status)))
+      .where(eq(t.schoolMembers.philosopherId, philosopher.id))
+      .orderBy(schoolOrder),
+  ]);
+
+  const toRef = (r: (typeof mentorRows)[number]) => ({
+    _id: r.id,
+    name: r.name,
+    slug: r.slug,
+    avatarUrl: r.avatarUrl,
+    coreBranch: r.coreBranch,
+    birthYear: r.birthYear ?? undefined,
+    deathYear: r.deathYear ?? undefined,
+  });
+
+  return {
+    _id: philosopher.id,
+    name: philosopher.name,
+    slug: philosopher.slug,
+    coreBranch: philosopher.coreBranch,
+    birthYear: philosopher.birthYear ?? 0,
+    deathYear: philosopher.deathYear ?? 0,
+    hookQuote: philosopher.hookQuote,
+    shortSummary: philosopher.shortSummary,
+    fullBiography: philosopher.fullBiography,
+    avatarUrl: philosopher.avatarUrl,
+    importantWorks: philosopher.importantWorks,
+    keyTakeaways: philosopher.keyTakeaways,
+    primarySources: philosopher.primarySources,
+    eraTitle: p.eraTitle ?? "",
+    eraSlug: p.eraSlug ?? "",
+    eraId: p.eraId ?? "",
+    mentors: mentorRows.map(toRef),
+    students: studentRows.map(toRef),
+    influencedBy: influencedByRows.map(toRef),
+    influenced: influencedRows.map(toRef),
+    schools: schoolRows.map((r) => ({ _id: r.id, title: r.title, slug: r.slug, eraRange: r.eraRange, tagline: r.tagline || undefined })),
+  };
+}
+
+function birthOrderOf(table: typeof linkSource) {
+  return sql`${table.birthYear} asc nulls last`;
+}
+
+/* ── Schools ───────────────────────────────────────────────────────────── */
+
+type PhilosopherRef = SchoolWithPhilosophers["philosophers"][number];
+type SchoolRef = SchoolWithPhilosophers["influencedBy"][number];
+
+/** Loads published schools matching `where`, with members and school links resolved. */
+async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
+  const schoolRows = await db
+    .select()
+    .from(t.schools)
+    .where(where ? and(published(t.schools.status), where) : published(t.schools.status))
+    .orderBy(schoolOrder, asc(t.schools.title));
+
+  if (schoolRows.length === 0) return [];
+  const ids = schoolRows.map((s) => s.id);
+
+  const linkFrom = alias(t.schools, "school_link_from");
+  const linkTo = alias(t.schools, "school_link_to");
+
+  const [memberRows, linkRows] = await Promise.all([
+    db
+      .select({
+        schoolId: t.schoolMembers.schoolId,
+        isKeyThinker: t.schoolMembers.isKeyThinker,
+        id: t.philosophers.id,
+        name: t.philosophers.name,
+        slug: t.philosophers.slug,
+        avatarUrl: t.philosophers.avatarUrl,
+        coreBranch: t.philosophers.coreBranch,
+        birthYear: t.philosophers.birthYear,
+        deathYear: t.philosophers.deathYear,
+      })
+      .from(t.schoolMembers)
+      .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.schoolMembers.philosopherId), published(t.philosophers.status)))
+      .where(inArray(t.schoolMembers.schoolId, ids))
+      .orderBy(asc(t.schoolMembers.position)),
+    db
+      .select({
+        fromId: linkFrom.id,
+        fromTitle: linkFrom.title,
+        fromSlug: linkFrom.slug,
+        toId: linkTo.id,
+        toTitle: linkTo.title,
+        toSlug: linkTo.slug,
+      })
+      .from(t.schoolLinks)
+      .innerJoin(linkFrom, and(eq(linkFrom.id, t.schoolLinks.sourceId), eq(linkFrom.status, "published")))
+      .innerJoin(linkTo, and(eq(linkTo.id, t.schoolLinks.targetId), eq(linkTo.status, "published")))
+      .where(or(inArray(t.schoolLinks.sourceId, ids), inArray(t.schoolLinks.targetId, ids))),
+  ]);
+
+  const members = new Map<string, PhilosopherRef[]>();
+  const keyThinkers = new Map<string, PhilosopherRef[]>();
+  for (const m of memberRows) {
+    const ref = {
+      _id: m.id,
+      name: m.name,
+      slug: m.slug,
+      avatarUrl: m.avatarUrl,
+      coreBranch: m.coreBranch,
+      birthYear: m.birthYear ?? undefined,
+      deathYear: m.deathYear ?? undefined,
+    };
+    pushTo(members, m.schoolId, ref);
+    if (m.isKeyThinker) pushTo(keyThinkers, m.schoolId, ref);
+  }
+
+  const influencedBy = new Map<string, SchoolRef[]>();
+  const influencedTo = new Map<string, SchoolRef[]>();
+  for (const l of linkRows) {
+    pushTo(influencedTo, l.fromId, { _id: l.toId, title: l.toTitle, slug: l.toSlug });
+    pushTo(influencedBy, l.toId, { _id: l.fromId, title: l.fromTitle, slug: l.fromSlug });
+  }
+
+  return schoolRows.map((s) => ({
+    _id: s.id,
+    title: s.title,
+    slug: s.slug,
+    eraRange: s.eraRange,
+    startYear: s.startYear ?? undefined,
+    tagline: s.tagline || undefined,
+    networkX: s.networkX ?? undefined,
+    networkY: s.networkY ?? undefined,
+    description: s.description,
+    coreIdeas: s.coreIdeas,
+    philosophers: members.get(s.id) ?? [],
+    keyThinkers: keyThinkers.get(s.id) ?? [],
+    influencedBy: influencedBy.get(s.id) ?? [],
+    influencedTo: influencedTo.get(s.id) ?? [],
+  }));
+}
+
+export async function getSchoolsWithPhilosophers(): Promise<SchoolWithPhilosophers[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.schools, CONTENT_TAGS.philosophers);
+  return loadSchools();
+}
+
+/** All eras in time order — the bands and labels on the Lineage time ruler. */
+export async function getEras(): Promise<EraBand[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.eras);
+  const rows = await db
+    .select({ id: t.eras.id, title: t.eras.title, slug: t.eras.slug, startYear: t.eras.startYear, endYear: t.eras.endYear })
+    .from(t.eras)
+    .orderBy(asc(t.eras.startYear), asc(t.eras.title));
+  return rows.map((e) => ({
+    _id: e.id,
+    title: e.title,
+    slug: e.slug,
+    startYear: e.startYear ?? undefined,
+    endYear: e.endYear ?? undefined,
+  }));
+}
+
+export async function getSchoolBySlug(slug: string): Promise<SchoolWithPhilosophers | null> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.schools, CONTENT_TAGS.philosophers);
+  if (slug === PLACEHOLDER_SLUG) return null;
+  const [school] = await loadSchools(eq(t.schools.slug, slug));
+  return school ?? null;
+}
+
+export async function getSchoolsList(): Promise<SchoolListItem[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.schools, CONTENT_TAGS.philosophers);
+  const schools = await loadSchools();
+  return schools.map((s) => ({
+    _id: s._id,
+    title: s.title,
+    slug: s.slug,
+    eraRange: s.eraRange,
+    description: s.description,
+    philosopherPreview: s.philosophers.slice(0, 3).map((p) => ({ _id: p._id, name: p.name })),
+    philosopherCount: s.philosophers.length,
+  }));
+}
+
+/* ── Learning paths ────────────────────────────────────────────────────── */
+
+export async function getLearningPaths(): Promise<LearningPathListItem[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.paths);
+
+  const rows = await db
+    .select({
+      id: t.learningPaths.id,
+      title: t.learningPaths.title,
+      slug: t.learningPaths.slug,
+      description: t.learningPaths.description,
+      difficulty: t.learningPaths.difficulty,
+      estimatedMinutes: t.learningPaths.estimatedMinutes,
+      tags: t.learningPaths.tags,
+      stepCount: sql<number>`(select count(*)::int from ${t.learningPathSteps} where ${t.learningPathSteps}.path_id = ${t.learningPaths}.id)`,
+    })
+    .from(t.learningPaths)
+    .where(published(t.learningPaths.status))
+    .orderBy(desc(t.learningPaths.createdAt));
+
+  return rows.map((p) => ({
+    _id: p.id,
+    title: p.title,
+    slug: p.slug,
+    description: p.description,
+    difficulty: p.difficulty,
+    estimatedMinutes: p.estimatedMinutes,
+    tags: p.tags,
+    stepCount: p.stepCount,
+  }));
+}
+
+export async function getLearningPathBySlug(slug: string): Promise<LearningPathFull | null> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.paths, CONTENT_TAGS.philosophers, CONTENT_TAGS.schools);
+
+  if (slug === PLACEHOLDER_SLUG) return null;
+
+  const [path] = await db
+    .select()
+    .from(t.learningPaths)
+    .where(and(eq(t.learningPaths.slug, slug), published(t.learningPaths.status)))
+    .limit(1);
+  if (!path) return null;
+
+  const steps = await db
+    .select({
+      title: t.learningPathSteps.title,
+      description: t.learningPathSteps.description,
+      type: t.learningPathSteps.type,
+      readingContent: t.learningPathSteps.readingContent,
+      philosopherId: t.philosophers.id,
+      philosopherName: t.philosophers.name,
+      philosopherSlug: t.philosophers.slug,
+      philosopherAvatar: t.philosophers.avatarUrl,
+      schoolId: t.schools.id,
+      schoolTitle: t.schools.title,
+      schoolSlug: t.schools.slug,
+    })
+    .from(t.learningPathSteps)
+    .leftJoin(
+      t.philosophers,
+      and(eq(t.philosophers.id, t.learningPathSteps.philosopherId), published(t.philosophers.status)),
+    )
+    .leftJoin(t.schools, and(eq(t.schools.id, t.learningPathSteps.schoolId), published(t.schools.status)))
+    .where(eq(t.learningPathSteps.pathId, path.id))
+    .orderBy(asc(t.learningPathSteps.position));
+
+  return {
+    _id: path.id,
+    title: path.title,
+    slug: path.slug,
+    description: path.description,
+    difficulty: path.difficulty,
+    estimatedMinutes: path.estimatedMinutes,
+    tags: path.tags,
+    stepCount: steps.length,
+    steps: steps.map(
+      (s): LearningPathStep => ({
+        title: s.title,
+        description: s.description,
+        type: s.type,
+        philosopher: s.philosopherId
+          ? { _id: s.philosopherId, name: s.philosopherName!, slug: s.philosopherSlug!, avatarUrl: s.philosopherAvatar ?? "" }
+          : undefined,
+        school: s.schoolId ? { _id: s.schoolId, title: s.schoolTitle!, slug: s.schoolSlug! } : undefined,
+        readingContent: s.readingContent || undefined,
+      }),
+    ),
+  };
+}
+
+/* ── Sitemap ───────────────────────────────────────────────────────────── */
+
+export type SitemapEntry = { slug: string; updatedAt: Date };
+
+export async function getSitemapEntries(): Promise<{
+  philosophers: SitemapEntry[];
+  schools: SitemapEntry[];
+  paths: SitemapEntry[];
+}> {
+  "use cache";
+  cacheLife("days");
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.schools, CONTENT_TAGS.paths);
+
+  const [philosophers, schools, paths] = await Promise.all([
+    db
+      .select({ slug: t.philosophers.slug, updatedAt: t.philosophers.updatedAt })
+      .from(t.philosophers)
+      .where(published(t.philosophers.status)),
+    db.select({ slug: t.schools.slug, updatedAt: t.schools.updatedAt }).from(t.schools).where(published(t.schools.status)),
+    db
+      .select({ slug: t.learningPaths.slug, updatedAt: t.learningPaths.updatedAt })
+      .from(t.learningPaths)
+      .where(published(t.learningPaths.status)),
+  ]);
+  return { philosophers, schools, paths };
+}

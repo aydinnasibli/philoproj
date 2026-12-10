@@ -2,237 +2,228 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
+import { MessageSquare, X } from "lucide-react";
 import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import { useIsMobile } from "@/lib/hooks/useIsMobile";
+import { shortName } from "@/lib/thinker-names";
 
-type Connection = { node: LineageNode; strength: number; kind: "lineage" | "influence" };
+/* The map's thinker panel, as in design-mockups/r4-3.html: portrait + era, name, years · branch, quote,
+ * summary, then Taught by / Drew on / Taught / Influenced, "Next from…" and the two actions. */
 
-const STRENGTH_NUM = { strong: 0.9, medium: 0.6, weak: 0.3 };
+type Rel = "teacher" | "influence" | "student" | "influenced";
+type Connection = { node: LineageNode; rel: Rel };
 
-function buildInfluencedBy(node: LineageNode, allNodes: LineageNode[]): Connection[] {
-  const seen = new Set<string>();
-  const out: Connection[] = [];
-  for (const mentor of (node.mentors ?? [])) {
-    const n = allNodes.find(x => x._id === mentor.id);
-    if (n && !seen.has(mentor.id)) { seen.add(mentor.id); out.push({ node: n, strength: STRENGTH_NUM[mentor.strength], kind: "lineage" }); }
-  }
-  for (const link of (node.influences ?? [])) {
-    const n = allNodes.find(x => x._id === link.id);
-    if (n && !seen.has(link.id)) { seen.add(link.id); out.push({ node: n, strength: STRENGTH_NUM[link.strength], kind: "influence" }); }
-  }
-  return out.sort((a, b) => b.strength - a.strength);
+const STRENGTH_ORDER = { strong: 0, medium: 1, weak: 2 } as const;
+
+/** The four groups the mockup lists, strongest link first inside each. */
+function buildGroups(node: LineageNode, allNodes: LineageNode[]) {
+  const byId = new Map(allNodes.map((n) => [n._id, n]));
+  const pick = (links: LineageNode["mentors"], rel: Rel): Connection[] =>
+    [...links]
+      .sort((a, b) => STRENGTH_ORDER[a.strength] - STRENGTH_ORDER[b.strength])
+      .flatMap((l) => {
+        const n = byId.get(l.id);
+        return n ? [{ node: n, rel }] : [];
+      });
+  const teachers = pick(node.mentors ?? [], "teacher");
+  const students = pick(node.students ?? [], "student");
+  const taken = new Set([...teachers, ...students].map((c) => c.node._id));
+  const shapedAll = allNodes
+    .flatMap((o) => {
+      const l = o._id !== node._id && !taken.has(o._id) ? (o.influences ?? []).find((x) => x.id === node._id) : undefined;
+      return l ? [{ node: o, rel: "influenced" as const, s: STRENGTH_ORDER[l.strength] }] : [];
+    })
+    .sort((a, b) => a.s - b.s)
+    .map(({ node: n, rel }) => ({ node: n, rel }));
+  // A mutual influence (Sartre ↔ de Beauvoir) is listed once, running from the older thinker to the younger.
+  const mutual = new Set(shapedAll.map((c) => c.node._id));
+  const drewOn = pick(node.influences ?? [], "influence").filter(
+    (c) => !taken.has(c.node._id) && !(mutual.has(c.node._id) && c.node.birthYear > node.birthYear),
+  );
+  const shaped = shapedAll.filter((c) => !drewOn.some((d) => d.node._id === c.node._id));
+  return { teachers, drewOn, students, shaped };
 }
 
-function buildInfluenced(node: LineageNode, allNodes: LineageNode[]): Connection[] {
-  const seen = new Set<string>();
-  const out: Connection[] = [];
-  for (const student of (node.students ?? [])) {
-    const n = allNodes.find(x => x._id === student.id);
-    if (n && !seen.has(student.id)) { seen.add(student.id); out.push({ node: n, strength: STRENGTH_NUM[student.strength], kind: "lineage" }); }
-  }
-  for (const other of allNodes) {
-    if (other._id === node._id || seen.has(other._id)) continue;
-    const link = (other.influences ?? []).find(l => l.id === node._id);
-    if (link) { seen.add(other._id); out.push({ node: other, strength: STRENGTH_NUM[link.strength], kind: "influence" }); }
-  }
-  return out.sort((a, b) => b.strength - a.strength);
-}
+const fullYear = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
 
-function StrengthBar({ strength }: { strength: number }) {
-  const filled = strength >= 0.85 ? 3 : strength >= 0.5 ? 2 : 1;
+function Face({ node, size, fontSize }: { node: LineageNode; size: number; fontSize?: number }) {
   return (
-    <div className="flex gap-[2.5px] shrink-0">
-      {[0, 1, 2].map(i => (
-        <div
-          key={i}
-          className={`w-[5px] h-[5px] rounded-full transition-[background] duration-200 ${i < filled ? "bg-zinc-950/75 dark:bg-stone-100/75" : "bg-zinc-950/12 dark:bg-stone-100/12"}`}
-        />
-      ))}
-    </div>
+    <span
+      style={{ width: size, height: size, fontSize: fontSize ?? Math.round(size * 0.42) }}
+      className="relative shrink-0 rounded-full overflow-hidden grid place-items-center bg-zinc-900 text-stone-50 font-serif italic shadow-[0_0_0_1px_rgba(9,9,11,0.1)]"
+    >
+      {node.avatarUrl
+        ? <Image src={node.avatarUrl} alt="" fill sizes={`${size}px`} className="object-cover saturate-[.55] contrast-[1.02]" />
+        : node.name.charAt(0)}
+    </span>
   );
 }
-
-const ERA_LABELS: Record<string, string> = {
-  "era-1": "Ancient Greece",
-  "era-2": "Hellenistic",
-  "era-3": "Early Modern",
-  "era-4": "Critical Era",
-};
-
 
 interface Props {
   node: LineageNode;
   allNodes: LineageNode[];
   schools: SchoolWithPhilosophers[];
+  /** Thinkers already opened this visit (oldest first). */
+  visited?: string[];
   onClose: () => void;
   onNavigate: (id: string) => void;
+  /** Desktop: room left at the bottom for the map's tips bar (the panel stops above it). */
+  bottomInset?: number;
 }
 
-export default function PhilosopherPanel({ node, allNodes, schools, onClose, onNavigate }: Props) {
-  const [isMobile] = useState(() => typeof window !== "undefined" && window.innerWidth < 768);
-  const closeBtnRef = useRef<HTMLButtonElement>(null);
+const groupTitle = "mt-[26px] mb-2 font-cinzel font-normal text-[10.5px] leading-[1.1] tracking-[0.22em] uppercase text-zinc-600 dark:text-stone-400";
 
+export default function PhilosopherPanel({ node, allNodes, visited = [], onClose, onNavigate, bottomInset = 0 }: Props) {
+  // Follows the window: the panel switches between bottom sheet and side panel on resize / rotation.
+  const isMobile = useIsMobile() ?? false;
+  const panelRef = useRef<HTMLElement>(null);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+  const onCloseRef = useRef(onClose);
+  useEffect(() => { onCloseRef.current = onClose; }, [onClose]);
+
+  // Focus moves in once, when the panel opens (not on every change of thinker).
   useEffect(() => {
-    closeBtnRef.current?.focus();
+    closeBtnRef.current?.focus({ preventScroll: true });
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") { e.preventDefault(); onClose(); }
+      if (e.key === "Escape") { e.preventDefault(); onCloseRef.current(); }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  }, []);
 
-  const influencedBy = useMemo(() => buildInfluencedBy(node, allNodes), [node, allNodes]);
-  const influenced   = useMemo(() => buildInfluenced(node, allNodes), [node, allNodes]);
-  const memberSchools = schools.filter(s => s.philosophers.some(p => p._id === node._id));
-  const eraLabel = ERA_LABELS[node.eraId] ?? "";
-  const birthStr = node.birthYear < 0 ? `${Math.abs(node.birthYear)} BC` : `AD ${node.birthYear}`;
-  const deathStr = node.deathYear < 0 ? `${Math.abs(node.deathYear)} BC` : `AD ${node.deathYear}`;
+  // Moving to another thinker keeps the panel in place and starts it from the top, as in the mockup.
+  useLayoutEffect(() => {
+    if (panelRef.current) panelRef.current.scrollTop = 0;
+  }, [node._id]);
+
+  const groups = useMemo(() => buildGroups(node, allNodes), [node, allNodes]);
+  const total = groups.teachers.length + groups.drewOn.length + groups.students.length + groups.shaped.length;
+
+  // "Next from": students, then those they shaped, then teachers and influences, skipping anyone opened
+  // this visit. With three or fewer connections the lists already say it all, so it would only repeat them.
+  const next = useMemo(() => {
+    if (total <= 3) return [];
+    const seen = new Set([node._id, ...visited]);
+    return [...groups.students, ...groups.shaped, ...groups.teachers, ...groups.drewOn].filter((c) => !seen.has(c.node._id)).slice(0, 3);
+  }, [groups, total, node._id, visited]);
+
+  const call = shortName(node);
+  const group = (title: string, list: Connection[], rel: string) =>
+    list.length > 0 && (
+      <>
+        <h3 className={groupTitle}>{title}</h3>
+        <ul className="list-none m-0 p-0 border-t border-zinc-950/8 dark:border-stone-100/10">
+          {list.map(({ node: n }) => (
+            <li key={n._id} className="border-b border-zinc-950/8 dark:border-stone-100/10">
+              <button
+                type="button"
+                onClick={() => onNavigate(n._id)}
+                className="w-full flex items-center gap-3 min-h-12 py-1.5 border-0 bg-transparent cursor-pointer text-left font-serif text-lg text-zinc-900 dark:text-stone-100 transition-[background] duration-200 hover:bg-linear-to-r hover:from-zinc-900/4 hover:to-transparent dark:hover:from-stone-100/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+              >
+                <Face node={n} size={30} />
+                {shortName(n)}
+                <small className="ml-auto font-sans text-[11px] tracking-[0.1em] uppercase text-zinc-600 dark:text-stone-400">{rel}</small>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </>
+    );
 
   return (
     <aside
+      ref={panelRef}
       data-panel="true"
       role="dialog"
       aria-modal="false"
       aria-label={`${node.name} — details`}
       onClick={(e) => e.stopPropagation()}
-      className={`animate-fade-in fixed z-60 overflow-y-auto overflow-x-hidden flex flex-col bg-stone-50/98 dark:bg-stone-900/98 backdrop-blur-[28px] ${
+      className={`fixed z-60 overflow-y-auto overflow-x-hidden bg-stone-50 dark:bg-stone-900 ${
         isMobile
-          ? "inset-x-0 bottom-0 max-h-[88vh] rounded-t-2xl border-t border-zinc-200 dark:border-zinc-700/60 shadow-[0_-12px_60px_rgba(17,21,26,0.20)]"
-          : "right-0 top-0 bottom-0 w-[400px] border-l border-zinc-200 dark:border-zinc-700/60 shadow-[-24px_0_72px_rgba(17,21,26,0.18),-4px_0_20px_rgba(17,21,26,0.08)]"
+          ? "animate-fade-in inset-x-0 bottom-0 max-h-[88vh] rounded-t-2xl border-t border-zinc-950/10 dark:border-stone-100/10 shadow-[0_-12px_60px_rgba(17,21,26,0.18)]"
+          : "animate-[panel-slide-in_0.4s_cubic-bezier(0.22,1,0.36,1)] right-0 top-0 w-[min(400px,40vw)] border-l border-zinc-950/8 dark:border-stone-100/10 shadow-[-12px_0_40px_rgba(17,21,26,0.06)]"
       }`}
+      style={isMobile ? undefined : { bottom: bottomInset }}
     >
-      {/* Header */}
-      <div className="sticky top-0 z-10 flex items-start justify-between bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[20px] border-b border-zinc-200 dark:border-zinc-700 px-6 pt-4.5 pb-[14px]">
-        <div>
-          <div className="inline-block font-cinzel text-[0.6rem] tracking-widest uppercase text-slate-500 dark:text-stone-400 bg-zinc-950/[0.05] dark:bg-stone-100/[0.05] border border-zinc-200 dark:border-zinc-700 px-2 py-0.5 rounded-xs mb-[9px]">
-            {eraLabel}
-          </div>
-          <div className="font-serif text-2xl font-medium text-zinc-950 dark:text-stone-100 leading-snug tracking-[-0.01em]">
-            {node.name}
-          </div>
-          <div className="font-sans text-xs text-slate-500 dark:text-stone-400 mt-1">
-            {birthStr} — {deathStr}
-          </div>
-        </div>
+      <div className="relative px-6 md:px-[30px] pt-7 pb-[120px]">
         <button
           ref={closeBtnRef}
+          type="button"
           onClick={onClose}
           aria-label="Close panel"
-          className="touch-target cursor-pointer bg-transparent border-none text-zinc-950/35 dark:text-stone-100/35 p-3 md:px-1.5 md:py-1 mt-1 leading-none transition-colors duration-200 hover:text-zinc-950 dark:hover:text-stone-100 -mr-1.5 md:mr-0 flex items-center justify-center rounded-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+          className="absolute right-3 top-3 w-11 h-11 grid place-items-center border-0 bg-transparent rounded-full text-zinc-600 dark:text-stone-400 cursor-pointer transition-colors duration-200 hover:bg-zinc-900/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
         >
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <X size={18} strokeWidth={1.6} aria-hidden="true" />
         </button>
-      </div>
 
-      {/* Body */}
-      <div className="p-6 pb-10 flex-1">
-
-        {/* Avatar + branch */}
-        <div className="animate-fade-up-sm flex items-center gap-3.5 mb-5" style={{ animationDelay: "0.18s" }}>
-          {node.avatarUrl && (
-            <div className="relative w-14 h-14 rounded-full shrink-0 overflow-hidden border-[1.5px] border-zinc-200 dark:border-zinc-700 filter-[grayscale(0.55)_brightness(0.90)_contrast(1.08)]">
-              <Image src={node.avatarUrl} alt={node.name} fill sizes="56px" className="object-cover" />
+        <div className="flex gap-4 items-center">
+          <Face node={node} size={76} fontSize={30} />
+          {node.eraTitle && (
+            <div className="leading-[normal]">
+              <span className="inline-flex items-center font-cinzel text-[10px] leading-[normal] tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400 bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 rounded-full px-[11px] py-[3px] whitespace-nowrap">
+                {node.eraTitle}
+              </span>
             </div>
           )}
-          <div className="font-sans text-xs md:text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400">
-            {node.coreBranch}
-          </div>
         </div>
 
-        {/* Schools */}
-        {memberSchools.length > 0 && (
-          <div className="animate-fade-up-sm mb-5" style={{ animationDelay: "0.235s" }}>
-            <div className="font-sans text-xs md:text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 mb-2.5">
-              Schools of Thought
-            </div>
-            <div className="flex flex-col gap-1.5">
-              {memberSchools.map(s => (
-                <Link
-                  key={s._id}
-                  href={`/schools/${s.slug}`}
-                  className="flex items-center justify-between gap-2 px-3 py-2 rounded-sm no-underline border border-zinc-950/8 dark:border-stone-100/8 bg-zinc-950/2 dark:bg-stone-100/2 transition-[background,border-color] duration-200 hover:bg-zinc-950/8 dark:hover:bg-stone-100/8 hover:border-zinc-200 dark:hover:border-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+        <h2 className="mt-3 mb-1 font-serif italic font-medium text-[38px] leading-none tracking-[-0.02em] text-zinc-950 dark:text-stone-100">
+          {shortName(node)}
+        </h2>
+        <div className="font-sans text-[12.5px] leading-[normal] tracking-[0.06em] text-zinc-600 dark:text-stone-400">
+          {fullYear(node.birthYear)} — {fullYear(node.deathYear)}{node.coreBranch ? ` · ${node.coreBranch}` : ""}
+        </div>
+
+        {node.hookQuote && (
+          <blockquote className="mt-[22px] mx-0 mb-0 font-serif italic text-[21px] leading-[1.38] text-zinc-900 dark:text-stone-100">
+            &ldquo;{node.hookQuote}&rdquo;
+          </blockquote>
+        )}
+        {node.shortSummary && (
+          <p className="mt-3.5 mb-0 font-serif text-[17.5px] leading-[1.6] text-zinc-700 dark:text-stone-300">{node.shortSummary}</p>
+        )}
+
+        {group("Taught by", groups.teachers, "teacher")}
+        {group("Drew on", groups.drewOn, "influence")}
+        {group("Taught", groups.students, "student")}
+        {group("Influenced", groups.shaped, "influenced")}
+        {total === 0 && (
+          <p className="mt-3.5 mb-0 font-serif text-[17.5px] leading-[1.6] text-zinc-700 dark:text-stone-300">No connections on the map yet.</p>
+        )}
+
+        {next.length > 0 && (
+          <>
+            <h3 className={groupTitle}>Next from {call}</h3>
+            <div className="flex flex-wrap gap-2">
+              {next.map(({ node: n, rel }) => (
+                <button
+                  key={n._id}
+                  type="button"
+                  onClick={() => onNavigate(n._id)}
+                  className="inline-flex items-baseline gap-[7px] min-h-11 px-3.5 py-2.5 rounded-full border border-dashed border-zinc-950/28 dark:border-stone-100/28 bg-transparent font-serif italic text-base leading-none text-zinc-900 dark:text-stone-100 cursor-pointer transition-[background-color,border-color] duration-200 hover:border-solid hover:bg-white dark:hover:bg-stone-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
                 >
-                  <div>
-                    <div className="font-serif text-sm text-zinc-950 dark:text-stone-100">{s.title}</div>
-                    {s.eraRange && (
-                      <div className="font-sans text-[10px] text-slate-500 dark:text-stone-400 mt-0.5">{s.eraRange}</div>
-                    )}
-                  </div>
-                  <span className="text-xs shrink-0 text-zinc-950/25 dark:text-stone-100/25">→</span>
-                </Link>
+                  {shortName(n)}
+                  <small className="font-sans not-italic text-[10px] font-medium tracking-[0.1em] uppercase text-zinc-600 dark:text-stone-400">{rel}</small>
+                </button>
               ))}
             </div>
-          </div>
+          </>
         )}
 
-        {/* Divider */}
-        <div className="animate-fade-up-sm h-px mb-4.5 bg-linear-to-r from-zinc-200 dark:from-zinc-700 to-transparent" style={{ animationDelay: "0.29s" }} />
-
-        {/* Connections */}
-        {(influencedBy.length > 0 || influenced.length > 0) && (
-          <div className="animate-fade-up-sm mb-7" style={{ animationDelay: "0.345s" }}>
-            {[
-              { label: "Influenced by", list: influencedBy, arrow: "←" },
-              { label: "Influenced",    list: influenced,   arrow: "→" },
-            ].map(({ label, list, arrow }) => list.length > 0 && (
-              <div key={label} className="mb-4.5">
-                <div className="font-sans text-xs md:text-[10px] font-medium tracking-widest text-slate-500 dark:text-stone-400 mb-2.5">
-                  {label}
-                </div>
-                <div className="flex flex-col gap-1">
-                  {list.map(({ node: n, strength, kind }) => (
-                    <button
-                      key={n._id}
-                      onClick={() => onNavigate(n._id)}
-                      className="flex items-center gap-2.5 px-3 py-1.5 rounded-sm cursor-pointer text-left w-full bg-zinc-950/2 dark:bg-stone-100/2 border border-zinc-950/8 dark:border-stone-100/8 transition-[background,border-color] duration-200 hover:bg-zinc-950/8 dark:hover:bg-stone-100/8 hover:border-zinc-200 dark:hover:border-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
-                    >
-                      <StrengthBar strength={strength} />
-                      <span
-                        className={`font-serif italic text-sm text-zinc-950 dark:text-stone-100 flex-1 ${strength >= 0.85 ? "font-medium" : "font-normal"} ${strength >= 0.85 ? "opacity-100" : strength >= 0.5 ? "opacity-80" : "opacity-[0.65]"}`}
-                      >
-                        {n.name}
-                      </span>
-                      {kind === "lineage" && (
-                        <span className="font-sans text-[10px] font-medium tracking-widest uppercase text-slate-500 dark:text-stone-400 opacity-60 shrink-0">
-                          direct
-                        </span>
-                      )}
-                      <span className="text-xs shrink-0 text-zinc-950/25 dark:text-stone-100/25">
-                        {arrow}
-                      </span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {/* Divider */}
-        <div className="animate-fade-up-sm h-px mb-4.5 bg-linear-to-r from-zinc-200 dark:from-zinc-700 to-transparent" style={{ animationDelay: "0.4s" }} />
-
-        {/* Hook quote */}
-        <div className="animate-fade-up-sm mb-4 px-4 py-3 rounded-sm bg-zinc-950/4 dark:bg-stone-100/4 border border-zinc-950/8 dark:border-stone-100/8 font-serif italic text-sm text-slate-500 dark:text-stone-400 leading-relaxed" style={{ animationDelay: "0.455s" }}>
-          &ldquo;{node.hookQuote}&rdquo;
-        </div>
-
-        {/* Short summary */}
-        <p className="animate-fade-up-sm font-serif text-[0.9375rem] leading-[1.7] text-slate-500 dark:text-stone-400 mb-6" style={{ animationDelay: "0.51s" }}>
-          {node.shortSummary}
-        </p>
-
-        {/* Read more */}
-        <div className="animate-fade-up-sm" style={{ animationDelay: "0.565s" }}>
+        <div className="flex flex-wrap gap-2.5 mt-7">
           <Link
             href={`/philosophers/${node.slug}`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xs font-sans text-xs md:text-[10px] font-medium tracking-widest text-zinc-950 dark:text-stone-100 no-underline border border-zinc-200 dark:border-zinc-700 transition-[background,opacity] duration-200 hover:bg-zinc-950/5 dark:hover:bg-stone-100/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+            className="inline-flex items-center justify-center h-[46px] px-[26px] rounded-xs bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-cinzel text-[11.5px] tracking-[0.22em] uppercase no-underline whitespace-nowrap shadow-[0_8px_32px_rgba(9,9,11,0.2),0_2px_8px_rgba(9,9,11,0.1)] transition-colors duration-200 hover:bg-zinc-800 dark:hover:bg-stone-200"
           >
-            Read full entry
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
+            Read the full entry
+          </Link>
+          <Link
+            href={`/dialogue?with=${encodeURIComponent(node.slug)}`}
+            className="inline-flex items-center justify-center gap-3 h-[46px] px-[18px] rounded-xs border border-zinc-950/15 dark:border-stone-100/15 bg-transparent font-sans text-sm text-zinc-900 dark:text-stone-100 no-underline whitespace-nowrap transition-colors duration-200 hover:bg-stone-50 hover:border-zinc-950/28 dark:hover:bg-stone-800 dark:hover:border-stone-100/30"
+          >
+            <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
+            Ask a question
           </Link>
         </div>
       </div>

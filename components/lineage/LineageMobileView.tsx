@@ -26,7 +26,8 @@ export default function LineageMobileView({ schools }: Props) {
   );
 
   return (
-    <div className="min-h-screen parchment-bg pt-14 pb-24">
+    // <main> already starts below the fixed top bar, so no extra top padding here.
+    <div className="min-h-page parchment-bg pb-24">
       {/* Page header */}
       <div className="pt-7 pb-6 text-center px-6">
         <div className="font-cinzel text-[0.6rem] tracking-widest uppercase text-slate-500 dark:text-stone-400 mb-2">

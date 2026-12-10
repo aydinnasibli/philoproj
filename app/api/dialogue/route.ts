@@ -1,11 +1,11 @@
 import { auth } from "@clerk/nextjs/server";
+import { and, desc, eq } from "drizzle-orm";
 import { NextRequest } from "next/server";
-import mongoose from "mongoose";
-import { connectToDatabase } from "@/db/mongoose";
+import { db, t } from "@/db";
 import { checkRateLimit } from "@/lib/rateLimit";
-import { getPhilosopherBySlug } from "@/sanity/queries";
-import ConversationModel from "@/db/models/Conversation";
-import * as Sentry from "@sentry/nextjs";
+import { getPhilosopherBySlug } from "@/lib/content";
+import { captureServerError } from "@/lib/posthog-server";
+import { isUuid } from "@/lib/server-utils";
 
 type ChatMessage = { role: "user" | "assistant" | "system"; content: string };
 
@@ -31,6 +31,18 @@ function buildSystemPrompt(p: {
   const ideas = p.keyTakeaways.join("; ");
 
   return `You are ${p.name}, the ${p.coreBranch} philosopher (${p.birthYear}-${p.deathYear}). ${p.fullBiography}. Your key ideas: ${ideas}. Your works: ${works}. Your signature: '${p.hookQuote}'. Respond fully in character as this philosopher would. Engage thoughtfully with the user's questions. Reference your actual works and ideas when relevant. Stay historically accurate. Keep responses concise (2-3 paragraphs max).`;
+}
+
+/**
+ * Reasoning models (gpt-5*, o-series) only accept the default temperature, and their
+ * hidden reasoning tokens count toward the output limit — so they get a low reasoning
+ * effort and a larger budget. Classic chat models keep a warmer temperature.
+ */
+function modelParams(model: string): Record<string, unknown> {
+  const isReasoning = /^(gpt-5|o\d)/i.test(model);
+  return isReasoning
+    ? { reasoning_effort: "low", max_completion_tokens: 4000 }
+    : { temperature: 0.8, max_completion_tokens: 1024 };
 }
 
 export async function POST(req: NextRequest) {
@@ -84,15 +96,18 @@ export async function POST(req: NextRequest) {
     });
   }
 
-  if (!conversationId || !mongoose.isValidObjectId(conversationId)) {
+  if (!isUuid(conversationId)) {
     return new Response(JSON.stringify({ error: "Invalid conversationId" }), {
       status: 400,
       headers: { "Content-Type": "application/json" },
     });
   }
 
-  await connectToDatabase();
-  const conversation = await ConversationModel.findOne({ _id: conversationId, userId }).lean();
+  const [conversation] = await db
+    .select({ id: t.conversations.id })
+    .from(t.conversations)
+    .where(and(eq(t.conversations.id, conversationId), eq(t.conversations.userId, userId)))
+    .limit(1);
   if (!conversation) {
     return new Response(JSON.stringify({ error: "Conversation not found" }), {
       status: 404,
@@ -100,9 +115,13 @@ export async function POST(req: NextRequest) {
     });
   }
 
-  const history: ChatMessage[] = (conversation.messages ?? [])
-    .slice(-MAX_MESSAGES)
-    .map((m) => ({ role: m.role, content: m.content }));
+  const recent = await db
+    .select({ role: t.conversationMessages.role, content: t.conversationMessages.content })
+    .from(t.conversationMessages)
+    .where(eq(t.conversationMessages.conversationId, conversationId))
+    .orderBy(desc(t.conversationMessages.id))
+    .limit(MAX_MESSAGES);
+  const history: ChatMessage[] = recent.reverse();
 
   const messages: ChatMessage[] = [...history, { role: "user", content }];
 
@@ -125,6 +144,12 @@ export async function POST(req: NextRequest) {
 
   const model = process.env.OPENAI_MODEL || "gpt-4o-mini";
 
+  // Save the user's message first so it survives a failed or interrupted reply.
+  await db.batch([
+    db.insert(t.conversationMessages).values({ conversationId, role: "user", content }),
+    db.update(t.conversations).set({ updatedAt: new Date() }).where(eq(t.conversations.id, conversationId)),
+  ]);
+
   const openaiMessages = [
     { role: "system" as const, content: systemPrompt },
     ...messages.map((m) => ({ role: m.role, content: m.content })),
@@ -142,13 +167,12 @@ export async function POST(req: NextRequest) {
         model,
         messages: openaiMessages,
         stream: true,
-        // GPT-5 family models reject `max_tokens`; they require `max_completion_tokens`.
-        max_completion_tokens: 1024,
-        temperature: 0.8,
+        ...modelParams(model),
       }),
       // Bound the request so a hung upstream doesn't hold the function open for
       // the full maxDuration. Responses are short, so 45s is generous headroom.
-      signal: AbortSignal.timeout(45_000),
+      // Also stop when the visitor leaves (closes the tab / navigates away).
+      signal: AbortSignal.any([req.signal, AbortSignal.timeout(45_000)]),
     });
   } catch {
     return new Response(JSON.stringify({ error: "Failed to connect to OpenAI" }), {
@@ -159,7 +183,7 @@ export async function POST(req: NextRequest) {
 
   if (!openaiRes.ok) {
     const errorText = await openaiRes.text().catch(() => "Unknown error");
-    Sentry.captureException(new Error(`OpenAI ${openaiRes.status}: ${errorText}`));
+    await captureServerError(new Error(`OpenAI ${openaiRes.status}: ${errorText}`), { route: "dialogue", model }, userId);
     return new Response(
       JSON.stringify({ error: "The philosopher is momentarily unavailable. Please try again." }),
       { status: 502, headers: { "Content-Type": "application/json" } }
@@ -241,25 +265,17 @@ export async function POST(req: NextRequest) {
         reader.releaseLock();
       }
 
-      // Save to DB after stream completes
-      try {
-        const now = Date.now();
-        const toPush: { role: "user" | "assistant"; content: string; createdAt: number }[] = [
-          { role: "user", content, createdAt: now - 1 },
-        ];
-        if (fullContent) {
-          toPush.push({ role: "assistant", content: fullContent, createdAt: now });
+      // Save the reply after the stream completes.
+      if (fullContent) {
+        try {
+          await db.batch([
+            db.insert(t.conversationMessages).values({ conversationId, role: "assistant", content: fullContent }),
+            db.update(t.conversations).set({ updatedAt: new Date() }).where(eq(t.conversations.id, conversationId)),
+          ]);
+        } catch (err) {
+          // DB save failure should not break the stream, but record it
+          await captureServerError(err, { route: "dialogue", step: "save reply" }, userId);
         }
-        await ConversationModel.updateOne(
-          { _id: conversationId, userId },
-          {
-            $push: { messages: { $each: toPush } },
-            $set: { updatedAt: now },
-          }
-        );
-      } catch (err) {
-        // DB save failure should not break the stream, but record it
-        Sentry.captureException(err);
       }
 
       controller.close();

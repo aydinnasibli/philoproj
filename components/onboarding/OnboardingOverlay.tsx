@@ -1,8 +1,25 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect, useSyncExternalStore } from "react";
+import { HERO_CHANGE_EVENT } from "@/lib/hero-events";
 
 const STORAGE_KEY = "tlm-onboarding-seen";
+
+// Storage can be blocked (privacy settings); treat that as "seen" instead of crashing the page.
+function readSeen() {
+  try { return localStorage.getItem(STORAGE_KEY) !== null; } catch { return true; }
+}
+function writeSeen() {
+  try { localStorage.setItem(STORAGE_KEY, "1"); } catch { /* storage blocked */ }
+}
+
+// The popup waits while the first-visit hero is on screen, so the two intros never stack.
+function subscribeHero(onChange: () => void) {
+  window.addEventListener(HERO_CHANGE_EVENT, onChange);
+  return () => window.removeEventListener(HERO_CHANGE_EVENT, onChange);
+}
+const heroIsOpen = () => document.querySelector("[data-hero-overlay]") !== null;
+const heroIsOpenOnServer = () => true;
 
 const STEPS = [
   {
@@ -49,25 +66,35 @@ const STEPS = [
 ] as const;
 
 export default function OnboardingOverlay() {
-  const [visible, setVisible] = useState(() => !localStorage.getItem(STORAGE_KEY));
+  // Not on arrival from a thinker page (/?focus=<slug>): the reader came to see that thinker. It shows next visit.
+  const [visible, setVisible] = useState(() => !readSeen() && !new URLSearchParams(window.location.search).has("focus"));
   const [step, setStep] = useState(0);
+  const heroOpen = useSyncExternalStore(subscribeHero, heroIsOpen, heroIsOpenOnServer);
 
   const dismiss = useCallback(() => {
     setVisible(false);
-    localStorage.setItem(STORAGE_KEY, "1");
+    writeSeen();
   }, []);
+
+  // ESC skips the tour.
+  useEffect(() => {
+    if (!visible || heroOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") dismiss(); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [visible, heroOpen, dismiss]);
 
   const next = useCallback(() => {
     if (step < STEPS.length - 1) setStep((s) => s + 1);
     else dismiss();
   }, [step, dismiss]);
 
-  if (!visible) return null;
+  if (!visible || heroOpen) return null;
 
   const s = STEPS[step];
 
   return (
-    <div className="fixed inset-0 z-[999] flex items-center justify-center">
+    <div role="dialog" aria-modal="true" aria-labelledby="onboarding-title" className="fixed inset-0 z-[999] flex items-center justify-center">
       {/* Backdrop */}
       <div
         className="animate-fade-in absolute inset-0 bg-zinc-950/60 backdrop-blur-sm"
@@ -89,7 +116,7 @@ export default function OnboardingOverlay() {
             </div>
 
             {/* Title */}
-            <h2 className="font-serif italic text-xl font-medium text-zinc-950 dark:text-stone-100 mb-2.5">
+            <h2 id="onboarding-title" className="font-serif italic text-xl font-medium text-zinc-950 dark:text-stone-100 mb-2.5">
               {s.title}
             </h2>
 

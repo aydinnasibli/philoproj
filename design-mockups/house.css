@@ -1,0 +1,48 @@
+/* Shared "house style" for round-2 mockups: today's look (paper grid, ink, EB Garamond, Cinzel, system sans). */
+:root{
+  --vellum:#fafaf9; --canvas:#f5f5f4; --stone-200:#e7e5e4; --stone-300:#d6d3d1; --ink:#09090b; --ink-2:#18181b; --ink-soft:#3f3f46;
+  --annotation:#64748b; --muted:#78716c; --divider:#e7e5e4; --hair:rgba(9,9,11,.08);
+  --serif:"EB Garamond",Georgia,serif; --cinzel:"Cinzel",serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --gutter:clamp(24px,4vw,64px);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100dvh;
+  background-color:var(--canvas);
+  background-image:linear-gradient(rgba(24,24,27,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(24,24,27,.03) 1px,transparent 1px),radial-gradient(ellipse at 35% 55%,var(--vellum) 0%,var(--canvas) 50%,var(--stone-200) 100%);
+  background-size:80px 80px,80px 80px,100% 100%;background-attachment:fixed}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.01em}
+
+/* Sidebar (as today) */
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:80px;background:var(--vellum);border-right:1px solid #f4f4f5;display:flex;flex-direction:column;align-items:center;padding:28px 0 20px;gap:6px;z-index:50}
+.sidebar .brand{font-family:var(--serif);font-style:italic;font-size:12px;letter-spacing:.1em;color:rgba(9,9,11,.45);writing-mode:vertical-lr;transform:rotate(180deg);white-space:nowrap;margin-bottom:28px}
+.sidebar nav{display:flex;flex-direction:column;gap:6px;flex:1}
+.sidebar nav a{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;width:72px;padding:6px 0;color:var(--annotation);opacity:.6;font-size:10.5px;letter-spacing:.08em;transition:opacity .3s}
+.sidebar nav a .ic{width:40px;height:40px;border-radius:8px;display:grid;place-items:center}
+.sidebar nav a:hover{opacity:1}
+.sidebar nav a[aria-current]{opacity:1;color:var(--ink-2)}
+.sidebar nav a[aria-current] .ic{background:rgba(24,24,27,.09)}
+.sidebar nav a[aria-current]::before{content:"";position:absolute;left:-4px;top:24px;width:2px;height:20px;background:var(--ink-2);border-radius:0 2px 2px 0}
+.sidebar .round{width:36px;height:36px;border-radius:999px;border:1px solid var(--divider);background:transparent;display:grid;place-items:center;color:var(--annotation)}
+.with-sidebar{margin-left:80px}
+
+/* Atoms */
+.eyebrow{font-family:var(--cinzel);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#52525b}
+.label{font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--annotation)}
+.chip{display:inline-flex;align-items:center;font-family:var(--cinzel);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--annotation);background:var(--canvas);border:1px solid var(--divider);border-radius:999px;padding:3px 11px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:46px;padding:0 26px;border-radius:2px;cursor:pointer;transition:background .18s var(--ease),border-color .18s,color .18s;white-space:nowrap}
+.btn.primary{background:var(--ink);color:#fafaf9;border:0;font-family:var(--cinzel);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;box-shadow:0 8px 32px rgba(9,9,11,.2),0 2px 8px rgba(9,9,11,.1)}
+.btn.primary:hover{background:#27272a}
+.btn.ghost{background:transparent;border:1px solid rgba(9,9,11,.15);font-size:14px;padding:0 18px}
+.btn.ghost:hover{background:var(--vellum);border-color:rgba(9,9,11,.28)}
+.face{border-radius:999px;overflow:hidden;background:#18181b;color:#fafaf9;display:grid;place-items:center;font-family:var(--serif);font-style:italic;flex:none;box-shadow:0 0 0 1px rgba(9,9,11,.1)}
+.face img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) contrast(1.02)}
+.orn{display:flex;align-items:center;gap:12px}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(82,82,91,.35))}
+.orn i:last-child{background:linear-gradient(270deg,transparent,rgba(82,82,91,.35))}
+.orn b{width:6px;height:6px;border-radius:9px;background:#71717a;opacity:.8}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid #52525b;outline-offset:2px;border-radius:2px}

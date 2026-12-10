@@ -17,11 +17,20 @@ export default function ChatThread({
 }) {
   const bottomRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  // True while the reader is at (or near) the bottom of the thread.
+  const stickRef = useRef(true);
 
-  // Auto-scroll to bottom on new messages or streaming content
+  // Follow new messages and streamed text — but only while the reader is at the bottom, so scrolling up to
+  // re-read isn't yanked back down. Streaming jumps instead of restarting a smooth scroll for every word.
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages]);
+    const el = containerRef.current;
+    if (!el) return;
+    const last = messages[messages.length - 1];
+    const justSent = last?.role === "user" || (last?.role === "assistant" && last.content === "");
+    if (!stickRef.current && !justSent) return;
+    stickRef.current = true;
+    el.scrollTo({ top: el.scrollHeight, behavior: isStreaming ? "auto" : "smooth" });
+  }, [messages, isStreaming]);
 
   const visibleMessages = messages.filter((m) => m.role !== "system");
 
@@ -41,7 +50,17 @@ export default function ChatThread({
   }
 
   return (
-    <div ref={containerRef} className="flex-1 overflow-y-auto px-4 md:px-6 py-4 space-y-4">
+    <div
+      ref={containerRef}
+      role="log"
+      aria-live="polite"
+      aria-label={`Dialogue with ${philosopherName}`}
+      onScroll={(e) => {
+        const el = e.currentTarget;
+        stickRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
+      }}
+      className="flex-1 overflow-y-auto px-4 md:px-6 py-4 space-y-4"
+    >
       {visibleMessages.map((msg, i) => {
         const isUser = msg.role === "user";
         const isLastAssistant =

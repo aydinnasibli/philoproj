@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getPhilosophersAlpha } from "@/sanity/queries";
+import { getPhilosophersAlpha } from "@/lib/content";
 import DirectoryList from "@/components/archive/DirectoryList";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";

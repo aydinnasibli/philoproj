@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home 5 · Ink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
+<script src="data.js"></script>
+<style>
+  :root{--ink-bg:#0c0a09;--paper:#f5f5f4;--soft:#d6d3d1;--dim:#a8a29e;--rule:rgba(245,245,244,.14)}
+  body{background:var(--ink-bg);color:var(--paper)}
+  :focus-visible{outline-color:var(--paper)}
+  ::selection{background:var(--paper);color:var(--ink-bg)}
+  .poster{min-height:100dvh;display:flex;flex-direction:column;overflow-x:clip}
+  .wrap{width:100%;max-width:2160px;margin:0 auto;padding:0 var(--gutter)}
+
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:clamp(64px,9vh,84px)}
+  .bar .eyebrow{color:var(--dim)}
+  .bar .r{display:flex;align-items:center;gap:10px}
+  .ib{width:44px;height:44px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--soft);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,color .2s}
+  .ib:hover{border-color:rgba(245,245,244,.4);color:var(--paper)}
+  .menu{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px 0 14px;border:1px solid rgba(245,245,244,.22);border-radius:2px;background:transparent;color:var(--paper);font-size:14px;cursor:pointer;transition:background .2s,border-color .2s}
+  .menu:hover{background:rgba(245,245,244,.06);border-color:rgba(245,245,244,.4)}
+
+  .hero{padding-top:clamp(4px,2.4vh,36px)}
+  .hero h1{font-style:italic;font-weight:400;font-size:clamp(64px,10.9vw,172px);line-height:.9;letter-spacing:-.035em;margin:0 0 0 -.04em;color:var(--paper)}
+  .sub{display:flex;align-items:center;gap:clamp(24px,3vw,56px);flex-wrap:wrap;margin-top:clamp(30px,2.6vw,48px)}
+  .sub p{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.45vw,25px);line-height:1.4;color:var(--soft);margin:0;max-width:44ch}
+  .ctas{display:flex;gap:12px}
+  .btn.primary{background:var(--paper);color:var(--ink-bg);box-shadow:none}
+  .btn.primary:hover{background:#fff;box-shadow:0 10px 36px rgba(245,245,244,.14)}
+  .btn.ghost{border-color:rgba(245,245,244,.24);color:var(--paper)}
+  .btn.ghost:hover{background:rgba(245,245,244,.06);border-color:rgba(245,245,244,.42)}
+
+  /* Chart of lives */
+  .lives{flex:1;display:flex;flex-direction:column;padding-top:clamp(24px,4.6vh,72px);padding-bottom:clamp(14px,2.4vh,28px)}
+  .lives-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+  .lives-head .eyebrow{color:var(--soft);margin:0 0 8px}
+  .lives-head p{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.45;color:var(--dim);max-width:58ch}
+  .legend{display:inline-flex;gap:14px;align-items:center;margin-left:10px;font-family:var(--sans);font-size:12px;color:var(--dim);vertical-align:1px}
+  .legend span{display:inline-flex;gap:6px;align-items:center}
+  .readout{min-height:58px;text-align:right;max-width:min(48%,640px);display:flex;flex-direction:column;justify-content:flex-end}
+  .readout b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;line-height:1.15;color:var(--paper)}
+  .readout b small{font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.06em;color:var(--dim);margin-left:12px}
+  .readout span{font-size:13px;line-height:1.5;color:var(--dim);margin-top:4px}
+  .readout span em{font-family:var(--serif);font-size:15px;color:var(--soft)}
+  .readout .hint{font-family:var(--serif);font-style:italic;font-size:16.5px}
+
+  .chart{position:relative;flex:1;min-height:300px;margin-top:8px}
+  .chart svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+  .fold{fill:url(#hatch)}
+  .arc{fill:none;stroke:var(--paper);stroke-width:1;opacity:.13;transition:opacity .35s var(--ease),stroke-width .35s}
+  .arc.influence{stroke-dasharray:3 4}
+  .chart.focus .arc{opacity:0}
+  .chart.focus .arc.on{opacity:.85;stroke-width:1.2}
+  .axis line{stroke:rgba(245,245,244,.3)}
+  .axis .tick{stroke:rgba(245,245,244,.3)}
+  .axis .yr{fill:var(--dim);font:11px var(--sans);letter-spacing:.04em}
+  .axis .brk{stroke:var(--dim);stroke-width:1.2}
+  .axis .gap{fill:var(--dim);font:italic 12px var(--serif)}
+  .axis .era{fill:var(--soft);font:10px var(--cinzel);letter-spacing:.2em;text-transform:uppercase}
+  .axis .bracket{stroke:rgba(245,245,244,.28);fill:none}
+  .axis .now{fill:var(--paper);font:italic 13px var(--serif)}
+
+  .life{position:absolute;padding:0;border:0;background:none;cursor:pointer;color:inherit;border-radius:2px;transition:opacity .35s var(--ease)}
+  .life .ln{position:absolute;top:50%;height:2px;margin-top:-1px;background:rgba(245,245,244,.8);border-radius:2px;transition:background .3s,height .3s,margin .3s}
+  .life .ln::before{content:"";position:absolute;left:0;top:-3px;width:1.5px;height:8px;background:inherit;border-radius:1px}
+  .life .nm{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-family:var(--serif);font-style:italic;font-size:var(--nm,15px);line-height:1;color:var(--soft);white-space:nowrap;transition:color .3s}
+  .chart.focus .life{opacity:.16}
+  .chart.focus .life.on{opacity:1}
+  .chart.focus .life.me .ln{height:3px;margin-top:-1.5px;background:#fff}
+  .chart.focus .life.me .nm{color:#fff}
+  .life:focus-visible{outline-offset:3px}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-mock="home-5" data-switcher="top">
+<div class="poster">
+  <header class="wrap bar">
+    <span class="eyebrow">A Living Map of Thought</span>
+    <div class="r">
+      <button class="ib" aria-label="Switch to light theme" id="theme"></button>
+      <button class="menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg>Menu</button>
+    </div>
+  </header>
+
+  <main class="poster-main" style="display:contents">
+    <section class="wrap hero" aria-labelledby="t">
+      <h1 id="t">The Living Manuscript</h1>
+      <div class="sub">
+        <p id="lede"></p>
+        <div class="ctas">
+          <a class="btn primary" href="home-1.html">Enter the Network <span id="arr"></span></a>
+          <a class="btn ghost" href="phil-1.html">Browse all thinkers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap lives" aria-labelledby="cl">
+      <div class="lives-head">
+        <div>
+          <h2 class="eyebrow" id="cl">A chart of lives</h2>
+          <p id="cap"></p>
+        </div>
+        <div class="readout" id="readout" aria-live="polite"></div>
+      </div>
+      <div class="chart" id="chart">
+        <svg id="under" aria-hidden="true"></svg>
+        <div id="bars"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+const { ERAS, thinkers, bySlug, links, lastName, fmtLifeApp, connections, icon } = LM;
+const $ = (s) => document.querySelector(s);
+$("#theme").innerHTML = icon("sun", 16);
+$("#arr").outerHTML = icon("arrow", 14, 2);
+const first = [...thinkers].sort((a, b) => a.birth - b.birth)[0];
+const last = [...thinkers].sort((a, b) => b.death - a.death)[0];
+$("#lede").textContent = `${thinkers.length} thinkers, from ${lastName(first)} to ${last.name} — and every thread between them.`;
+const legendSvg = (dash) => `<svg width="22" height="6" aria-hidden="true"><line x1="0" y1="3" x2="22" y2="3" stroke="#d6d3d1" stroke-width="1.2"${dash ? ' stroke-dasharray="3 4"' : ""}/></svg>`;
+$("#cap").innerHTML = `Every line is one lifetime, from 650 BC to today. Empty centuries are folded so the crowded ones have room. <span class="legend"><span>${legendSvg(0)}taught</span><span>${legendSvg(1)}influenced</span></span>`;
+const HINT = `<span class="hint">Hover a life to see who it touched — ${thinkers.length} lives, ${links.length} connections.</span>`;
+$("#readout").innerHTML = HINT;
+
+/* Piecewise-linear time scale: busy stretches get room, empty ones are folded. */
+const BR = [-650, -250, 0, 450, 1000, 1300, 1580, 2026];
+const WT = [30, 4, 13, 3, 9, 3, 38];
+const FOLD = WT.map((w, i) => i % 2 === 1);
+const yr = (y) => (y < 0 ? `${-y} BC` : y === 0 ? "AD 1" : `${y}`);
+let ctx;
+let FS = 15; // name size grows a little on very large screens
+const measure = (s) => { ctx = ctx || document.createElement("canvas").getContext("2d"); ctx.font = `italic ${FS}px "EB Garamond"`; return ctx.measureText(s).width; };
+
+function scale(width) {
+  const tot = WT.reduce((a, b) => a + b, 0), xs = [0];
+  WT.forEach((w) => xs.push(xs[xs.length - 1] + (w / tot) * width));
+  const X = (y) => {
+    y = Math.max(BR[0], Math.min(BR[BR.length - 1], y));
+    let i = 0; while (i < BR.length - 2 && y > BR[i + 1]) i++;
+    return xs[i] + ((y - BR[i]) / (BR[i + 1] - BR[i])) * (xs[i + 1] - xs[i]);
+  };
+  X.xs = xs; return X;
+}
+
+let items = {}, sel = null;
+function layout() {
+  const chart = $("#chart"), W = chart.clientWidth;
+  FS = Math.round(Math.min(19, Math.max(15, innerWidth * 0.0075)));
+  chart.style.setProperty("--nm", `${FS}px`);
+  const X = scale(W);
+  // Pack lives into lanes: each life reserves its line plus its name label.
+  const list = thinkers.map((t) => {
+    const x0 = X(t.birth), x1 = X(t.death), lw = measure(lastName(t));
+    const right = x1 + 9 + lw <= W;
+    return { t, x0, x1, lw, right, lo: right ? x0 : x0 - 9 - lw, hi: right ? x1 + 9 + lw : x1 };
+  }).sort((a, b) => a.lo - b.lo);
+  const ends = [];
+  list.forEach((it) => { let l = ends.findIndex((e) => e + 16 <= it.lo); if (l < 0) { l = ends.length; ends.push(0); } ends[l] = it.hi; it.lane = l; });
+  const L = ends.length, AX = 92;
+  const room = chart.clientHeight - AX, headroom = Math.min(160, Math.max(28, room * 0.18));
+  const lh = Math.max(24, Math.min(72, (room - headroom) / L));
+  chart.style.minHeight = `${Math.ceil(AX + lh * L + 22)}px`;
+  const H = chart.clientHeight, top = H - AX - lh * L;
+  const yOf = (lane) => top + lh * lane + lh / 2;
+  items = {};
+  list.forEach((it) => (items[it.t.slug] = it));
+
+  $("#bars").innerHTML = list.map((it) => {
+    const t = it.t, y = yOf(it.lane);
+    return `<button class="life" data-slug="${t.slug}" aria-label="${t.name}, ${fmtLifeApp(t)}" style="left:${it.lo}px;top:${y - lh / 2}px;width:${it.hi - it.lo}px;height:${lh}px">
+      <span class="ln" style="left:${it.x0 - it.lo}px;width:${Math.max(3, it.x1 - it.x0)}px"></span>
+      <span class="nm" style="left:${it.right ? it.x1 - it.lo + 9 : 0}px">${lastName(t)}</span></button>`;
+  }).join("");
+
+  // Under-layer: folded stretches, connection arcs and the axis.
+  const xs = X.xs, base = H - AX;
+  let svg = `<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(245,245,244,.07)" stroke-width="1"/></pattern></defs>`;
+  WT.forEach((w, i) => { if (FOLD[i]) svg += `<rect class="fold" x="${xs[i]}" y="${top - 8}" width="${xs[i + 1] - xs[i]}" height="${base - top + 8}"/>`; });
+  svg += links.map((l) => {
+    const a = items[l.from], b = items[l.to];
+    const ax = (a.x0 + a.x1) / 2, ay = yOf(a.lane), bx = (b.x0 + b.x1) / 2, by = yOf(b.lane);
+    // Longer threads arch higher; the longest reaches the top of the chart.
+    let cy = Math.min(ay, by) - (24 + (Math.abs(bx - ax) / W) * 2 * (Math.min(ay, by) - 14));
+    cy = Math.max(cy, 2 * 14 - (ay + by) / 2); // the arc's peak may rise into the headroom, never past the chart's top
+    return `<path class="arc ${l.kind}" data-a="${l.from}" data-b="${l.to}" d="M${ax} ${ay} Q${(ax + bx) / 2} ${cy} ${bx} ${by}"/>`;
+  }).join("");
+  svg += `<g class="axis"><line x1="0" x2="${W}" y1="${base}" y2="${base}"/>`;
+  // Year ticks (only where they don't collide).
+  const TICKS = [-600, -500, -400, -300, 100, 200, 300, 400, 1100, 1200, 1600, 1700, 1800, 1900, 2000];
+  let lastX = -99;
+  TICKS.forEach((y) => { const x = X(y); if (x - lastX < 46 || W - x < 54) return; lastX = x;
+    svg += `<line class="tick" x1="${x}" x2="${x}" y1="${base}" y2="${base + 6}"/><text class="yr" x="${x}" y="${base + 21}" text-anchor="middle">${yr(y)}</text>`; });
+  // Folds: a break mark on the axis and how many years were folded away.
+  WT.forEach((w, i) => { if (!FOLD[i]) return; const m = (xs[i] + xs[i + 1]) / 2;
+    svg += `<rect x="${m - 7}" y="${base - 6}" width="14" height="12" fill="#0c0a09"/><path class="brk" d="M${m - 6} ${base + 5} l4 -10 M${m + 2} ${base + 5} l4 -10"/>`;
+    svg += `<text class="gap" x="${m}" y="${base + 21}" text-anchor="middle">${BR[i + 1] - BR[i]} yrs</text>`; });
+  svg += `<line class="tick" x1="${W}" x2="${W}" y1="${base - 4}" y2="${base + 6}"/><text class="now" x="${W}" y="${base + 22}" text-anchor="end">today</text>`;
+  // Eras along the axis: brackets in two staggered rows so overlapping eras stay legible.
+  ERAS.forEach((e, i) => { const x0 = X(e.start), x1 = X(e.end), y = base + 44 + (i % 2) * 24;
+    svg += `<path class="bracket" d="M${x0 + 1} ${y - 14} v5 H${x1 - 1} v-5"/><text class="era" x="${x0 + 1}" y="${y + 6}">${e.short}</text>`; });
+  svg += `</g>`;
+  const u = $("#under"); u.setAttribute("width", W); u.setAttribute("height", H); u.innerHTML = svg;
+
+  document.querySelectorAll(".life").forEach((b) => {
+    b.onmouseenter = () => focus(b.dataset.slug); b.onfocus = () => focus(b.dataset.slug);
+    b.onmouseleave = () => focus(sel); b.onblur = () => focus(sel);
+    b.onclick = () => { sel = sel === b.dataset.slug ? null : b.dataset.slug; focus(sel); };
+  });
+  focus(sel);
+}
+
+function focus(slug) {
+  const chart = $("#chart");
+  chart.classList.toggle("focus", !!slug);
+  const near = new Set(slug ? [slug] : []);
+  document.querySelectorAll(".arc").forEach((p) => { const on = !!slug && (p.dataset.a === slug || p.dataset.b === slug); p.classList.toggle("on", on); if (on) { near.add(p.dataset.a); near.add(p.dataset.b); } });
+  document.querySelectorAll(".life").forEach((b) => { b.classList.toggle("on", near.has(b.dataset.slug)); b.classList.toggle("me", b.dataset.slug === slug); });
+  if (!slug) { $("#readout").innerHTML = HINT; return; }
+  const t = bySlug[slug], c = connections(slug);
+  const part = (label, arr) => (arr.length ? `${label} <em>${arr.map(lastName).join(", ")}</em>` : "");
+  const rel = [part("Learned from", c.teachers), part("Drew on", c.drewOn), part("Taught", c.students), part("Shaped", c.shaped)].filter(Boolean).join(" &nbsp;·&nbsp; ");
+  $("#readout").innerHTML = `<b>${t.name}<small>${fmtLifeApp(t)}</small></b><span>${rel || "No recorded connections yet"}</span>`;
+}
+
+addEventListener("resize", layout);
+document.fonts.ready.then(() => { layout(); if (location.hash) { sel = location.hash.slice(1); focus(sel); } });
+</script>
+</body>
+</html>

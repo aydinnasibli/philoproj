@@ -6,11 +6,12 @@ import {
   getNotes as getNotesAction,
   createNote as createNoteAction,
   deleteNote as deleteNoteAction,
+  updateNote as updateNoteAction,
   updatePrefs as updatePrefsAction,
   searchNotes,
 } from "@/app/my-notes/actions";
 import type { Note, Prefs, Tag } from "./types";
-import { DEFAULT_PREFS, getPrompt, wc, allTags, genId, timeAgo } from "./utils";
+import { DEFAULT_PREFS, getPrompt, wc, allTags, genId, timeAgo, notePayload } from "./utils";
 import { NavRail } from "./NavRail";
 import { FilterPanel } from "./FilterPanel";
 import { NoteCard } from "./NoteCard";
@@ -21,9 +22,11 @@ import { TagManagerModal } from "./TagManagerModal";
 import { EditorPage } from "./EditorPage";
 
 export default function MyNotesClient({
-  isAuthenticated, initialNotes, initialCursor, initialPrefs,
+  isAuthenticated, initialNotes, initialCursor, initialPrefs, newNoteTitle,
 }: {
   isAuthenticated: boolean; initialNotes: Note[]; initialCursor: string | null; initialPrefs: Prefs | null;
+  /** Opens a new note with this title on arrival (from /my-notes?new=<title>). */
+  newNoteTitle?: string;
 }) {
   const [notes, setNotes]           = useState<Note[]>(initialNotes);
   const [prefs, setPrefs]           = useState<Prefs>(initialPrefs ?? DEFAULT_PREFS);
@@ -35,8 +38,10 @@ export default function MyNotesClient({
   const [search, setSearch]         = useState("");
   const [activeTags, setActiveTags] = useState<string[]>([]);
   const [sort, setSort]             = useState(initialPrefs?.sort ?? "newest");
-  const [capturing, setCapturing]   = useState(false);
-  const [captureDraft, setCaptureDraft] = useState<{ title: string; body: string } | null>(null);
+  const [capturing, setCapturing]   = useState(!!newNoteTitle);
+  const [captureDraft, setCaptureDraft] = useState<{ title: string; body: string } | null>(
+    newNoteTitle ? { title: newNoteTitle, body: "" } : null,
+  );
   const [resurface, setResurface]   = useState<Note | null>(null);
   const [resurfaceMsg, setResurfaceMsg] = useState("");
   const [createError, setCreateError] = useState(false);
@@ -49,6 +54,11 @@ export default function MyNotesClient({
   const [, startTransition] = useTransition();
   const sortRef = useRef(sort);
   const searchTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Only the latest search may show its results (an older, slower request could overwrite them).
+  const searchSeqRef = useRef(0);
+  // Latest notes, readable from async code (e.g. after a note is created on the server).
+  const notesRef = useRef(notes);
+  useEffect(() => { notesRef.current = notes; }, [notes]);
 
   // When the server sends a fresh notes list, drop any in-progress edit target.
   // Done during render (React's "adjust state on a prop change" pattern) rather
@@ -74,12 +84,13 @@ export default function MyNotesClient({
     if (searchTimerRef.current) clearTimeout(searchTimerRef.current);
     setSearchPending(true);
     setSearchError(false);
+    const seq = ++searchSeqRef.current;
     searchTimerRef.current = setTimeout(async () => {
       try {
         const results = await searchNotes(search);
-        setSearchResults(results);
-      } catch { setSearchResults(null); setSearchError(true); }
-      finally { setSearchPending(false); }
+        if (seq === searchSeqRef.current) setSearchResults(results);
+      } catch { if (seq === searchSeqRef.current) { setSearchResults(null); setSearchError(true); } }
+      finally { if (seq === searchSeqRef.current) setSearchPending(false); }
     }, 400);
     return () => { if (searchTimerRef.current) clearTimeout(searchTimerRef.current); };
   }, [search]);
@@ -109,7 +120,7 @@ export default function MyNotesClient({
 
   if (!isAuthenticated) return (
     <>
-      <div className="flex h-screen overflow-hidden bg-stone-100 dark:bg-stone-900 items-center justify-center flex-col gap-5 text-center p-10">
+      <div className="flex h-page overflow-hidden bg-stone-100 dark:bg-stone-900 items-center justify-center flex-col gap-5 text-center p-10">
         <div className="font-cinzel text-3xl text-stone-300 dark:text-stone-700 tracking-[.3em]">✦</div>
         <div className="font-serif text-xl italic text-stone-400 dark:text-stone-500 max-w-90 leading-relaxed">Sign in to access your personal manuscript.</div>
         <SignInButton mode="modal">
@@ -127,6 +138,11 @@ export default function MyNotesClient({
     });
   }
 
+  // Drop ?new= once the note is saved or dismissed, so a reload doesn't open it again.
+  function clearNewParam() {
+    if (new URLSearchParams(window.location.search).has("new")) window.history.replaceState(null, "", window.location.pathname);
+  }
+
   async function handleCreate({ title, body }: { title: string; body: string }) {
     setCapturing(false);
     const tempId = "tmp_" + genId(), now = Date.now();
@@ -134,7 +150,15 @@ export default function MyNotesClient({
     setNotes(p => [tempNote, ...p]); setEditId(tempId);
     try {
       const saved = await createNoteAction({ title, body });
-      setNotes(p => p.map(n => n.id === tempId ? saved : n)); setEditId(saved.id);
+      // Keep whatever was typed while the note was being created (the editor can't save under the tmp id),
+      // then save those edits once under the real id.
+      const local = notesRef.current.find(n => n.id === tempId);
+      const merged: Note = local ? { ...local, id: saved.id, createdAt: saved.createdAt } : saved;
+      setNotes(p => p.map(n => n.id === tempId ? merged : n));
+      setEditId(curr => curr === tempId ? saved.id : curr);
+      if (local && (local.title !== title || local.body !== body || local.tags.length || local.links.length || local.marginalia.length || local.pinned)) {
+        updateNoteAction(saved.id, notePayload(merged)).catch(() => {});
+      }
     } catch {
       setNotes(p => p.filter(n => n.id !== tempId)); setEditId(null);
       setCaptureDraft({ title, body }); setCapturing(true);
@@ -199,7 +223,7 @@ export default function MyNotesClient({
 
   return (
     <>
-      <div className="fixed left-0 md:left-20 right-0 top-[max(52px,calc(52px+env(safe-area-inset-top)))] md:top-0 bottom-[calc(64px+env(safe-area-inset-bottom))] md:bottom-0 flex overflow-hidden bg-stone-100 dark:bg-stone-900 font-serif [-webkit-font-smoothing:antialiased]">
+      <div className="fixed left-0 md:left-20 right-0 top-(--mobile-header-h) md:top-0 bottom-(--mobile-nav-h) md:bottom-0 flex overflow-hidden bg-stone-100 dark:bg-stone-900 font-serif [-webkit-font-smoothing:antialiased]">
         <div className="flex-1 flex overflow-hidden">
           {editNote && (
             <EditorPage note={editNote} onChange={handleChange} onClose={() => setEditId(null)}
@@ -304,7 +328,7 @@ export default function MyNotesClient({
           </svg>
         </button>}
 
-        {capturing && <QuickCapture onSave={handleCreate} onClose={() => { setCapturing(false); setCaptureDraft(null); }} placeholder={`"${prompt}"`} initialTitle={captureDraft?.title} initialBody={captureDraft?.body} />}
+        {capturing && <QuickCapture onSave={(draft) => { clearNewParam(); return handleCreate(draft); }} onClose={() => { clearNewParam(); setCapturing(false); setCaptureDraft(null); }} placeholder={`"${prompt}"`} initialTitle={captureDraft?.title} initialBody={captureDraft?.body} />}
         {tagModal && <TagManagerModal prefs={prefs} onSave={handleSaveCustomTags} onClose={() => setTagModal(false)} />}
       </div>
     </>

@@ -1,6 +1,6 @@
 "use client";
 
-import * as Sentry from "@sentry/nextjs";
+import posthog from "posthog-js";
 import { useEffect } from "react";
 
 export default function DialogueError({
@@ -11,11 +11,11 @@ export default function DialogueError({
   reset: () => void;
 }) {
   useEffect(() => {
-    Sentry.captureException(error);
+    posthog.captureException(error);
   }, [error]);
 
   return (
-    <div className="flex h-screen items-center justify-center flex-col gap-4 text-center p-10 bg-stone-100 dark:bg-stone-900">
+    <div className="flex h-page items-center justify-center flex-col gap-4 text-center p-10 bg-stone-100 dark:bg-stone-900">
       <div className="font-cinzel text-3xl tracking-[.3em] text-stone-300 dark:text-stone-700">
         ✦
       </div>

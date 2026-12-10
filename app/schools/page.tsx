@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getSchoolsList } from "@/sanity/queries";
+import { getSchoolsList } from "@/lib/content";
 import SchoolCard from "@/components/schools/SchoolCard";
 import { safeJsonLd } from "@/lib/json-ld";
 
@@ -43,7 +43,7 @@ export default async function SchoolsPage() {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-page">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}

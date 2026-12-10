@@ -6,9 +6,7 @@
 
 // App is non-functional without these — throw if missing.
 const REQUIRED = [
-  "MONGODB_URI",
-  "NEXT_PUBLIC_SANITY_PROJECT_ID",
-  "NEXT_PUBLIC_SANITY_DATASET",
+  "DATABASE_URL",
   "UPSTASH_REDIS_REST_URL",
   "UPSTASH_REDIS_REST_TOKEN",
   "CLERK_SECRET_KEY",
@@ -18,9 +16,10 @@ const REQUIRED = [
 // Feature-specific — warn if missing (that feature degrades) but don't crash.
 const RECOMMENDED = [
   "OPENAI_API_KEY",               // Dialogue feature
-  "SANITY_WEBHOOK_SECRET",        // Sanity on-demand revalidation webhook
+  "BLOB_READ_WRITE_TOKEN",        // Admin image uploads (Vercel Blob)
+  "NEXT_PUBLIC_POSTHOG_KEY",      // Analytics + error tracking
+  "NEXT_PUBLIC_POSTHOG_HOST",     // PostHog region (us / eu)
   "CLERK_WEBHOOK_SIGNING_SECRET", // Clerk user-sync webhook
-  "STUDIO_ADMIN_EMAILS",          // Studio admin access
   "NEXT_PUBLIC_SITE_URL",         // Canonical URLs (falls back to prod domain)
 ] as const;
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getLearningPaths } from "@/sanity/queries";
+import { getLearningPaths } from "@/lib/content";
 import PathCard from "@/components/paths/PathCard";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";

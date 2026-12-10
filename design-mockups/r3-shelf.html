@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round 3 · 3 · Bookshelf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="data.js"></script>
+<style>
+  :root{
+    --display:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;
+    --text:"Libre Caslon Text",Georgia,serif;
+    --ui:"Archivo",system-ui,sans-serif;
+    --ease:cubic-bezier(.22,1,.36,1);
+    --gx:clamp(16px,3.6vw,72px);
+    --c:#2547a8; --deep:#162f78; --ink:#f5f2ea; --soft:rgba(245,242,234,.78); --line:rgba(245,242,234,.22);
+    --paper:#f3f1eb; --type:#16130f;
+    --lower:#ecebe7;
+    --sh:clamp(150px,24vh,262px); --shelf-h:calc(var(--sh) + 92px);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:var(--ui);color:var(--type);background:var(--lower);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+  ::selection{background:var(--type);color:var(--paper)}
+  :focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+  .wrap{max-width:1640px;margin:0 auto;padding:0 var(--gx)}
+
+  /* ---------- Hero: the page takes the colour of the book in your hand ---------- */
+  .first{min-height:100dvh;display:flex;flex-direction:column}
+  .hero{flex:1 1 auto;background:var(--c);color:var(--ink);transition:background-color .7s var(--ease),color .5s var(--ease);display:flex;flex-direction:column}
+  .pm{background:var(--c);color:var(--ink);transition:background-color .7s var(--ease),color .5s var(--ease)}
+  .pm:empty{display:none}
+  .top{display:flex;align-items:center;gap:clamp(16px,2.4vw,40px);height:72px}
+  .mark{font-family:var(--text);font-style:italic;font-size:22px;letter-spacing:-.005em;white-space:nowrap}
+  .nav{display:flex;gap:clamp(14px,1.6vw,28px);margin-left:auto;font-size:14.5px;font-weight:500;font-variation-settings:"wdth" 92}
+  .nav a{min-height:44px;display:inline-flex;align-items:center;color:var(--soft);transition:color .2s}
+  .nav a:hover{color:var(--ink)}
+  .nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+  .tools{display:flex;align-items:center;gap:8px}
+  .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:var(--ink);transition:background .2s}
+  .icon:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}
+  .signin{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);display:inline-flex;align-items:center;font-size:14px;font-weight:500}
+  .signin:hover{border-color:var(--ink)}
+  .menu{display:none}
+
+  .lead{flex:1;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(28px,4vw,80px);align-items:center;padding:clamp(20px,4vh,56px) 0 clamp(28px,5vh,64px)}
+  .lead h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,4.8vw,100px);line-height:.98;letter-spacing:-.018em;margin:0;text-wrap:balance}
+  .lead h1 em{font-family:var(--text);font-style:italic;font-size:.9em;letter-spacing:-.03em}
+  .lead p{margin:clamp(18px,2.6vh,30px) 0 0;max-width:30em;font-size:clamp(16.5px,1.2vw,19.5px);line-height:1.55;color:var(--soft)}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,3.4vh,40px)}
+  .b{height:50px;padding:0 24px;display:inline-flex;align-items:center;gap:10px;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.01em;transition:background .25s,color .25s,border-color .25s,transform .2s var(--ease)}
+  .b.solid{background:var(--ink);color:var(--c)}
+  .b.solid:hover{transform:translateY(-2px)}
+  .b.line{border:1px solid var(--line);color:var(--ink)}
+  .b.line:hover{border-color:var(--ink)}
+
+  /* The book you pulled */
+  .pulled{display:grid;grid-template-columns:auto minmax(0,380px);justify-content:end;gap:clamp(20px,2.6vw,44px);align-items:center}
+  .cover{--ch:clamp(280px,calc(100dvh - var(--shelf-h) - 170px),640px);position:relative;height:var(--ch);width:calc(var(--ch) * 2 / 3);background:var(--deep);border-radius:2px 5px 5px 2px;overflow:hidden;
+    box-shadow:0 30px 60px -18px rgba(0,0,0,.45),0 6px 14px rgba(0,0,0,.18),inset 6px 0 0 rgba(0,0,0,.18),inset 8px 0 0 rgba(255,255,255,.06);display:flex;flex-direction:column;transition:background .7s var(--ease)}
+  .cover .series{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 12px 22px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+  .cover .pic{position:relative;flex:1;min-height:0;margin:0 0 0 8px;background:color-mix(in srgb,var(--c) 42%,#fff);overflow:hidden}
+  .cover .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.15) brightness(1.04);mix-blend-mode:multiply;display:block}
+  .cover .pic.ini{display:grid;place-items:center;background:var(--deep)}
+  .cover .pic.ini span{font-family:var(--display);font-size:clamp(90px,9vw,150px);color:color-mix(in srgb,var(--c) 55%,#fff);line-height:1}
+  .cover .label{background:var(--paper);color:var(--type);margin-left:8px;padding:16px 18px 18px}
+  .cover .label h2{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(30px,2.6vw,46px);line-height:.95;letter-spacing:-.015em}
+  .cover .label .yrs{display:block;margin-top:6px;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#57534e}
+  .cover .label q{display:block;margin-top:10px;font-family:var(--text);font-style:italic;font-size:clamp(13px,.95vw,15px);line-height:1.4;color:#292524;quotes:"“" "”"}
+  .cover.swap{animation:swap .55s var(--ease)}
+
+  .slip{align-self:center;max-width:380px}
+  .slip h3{margin:0;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+  .slip h3 b{font-weight:600;color:var(--ink)}
+  .slip ul{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--line)}
+  .slip li{border-bottom:1px solid var(--line)}
+  .slip button{width:100%;display:grid;grid-template-columns:10px minmax(0,1fr) auto;align-items:center;gap:12px;min-height:46px;padding:8px 2px;text-align:left;transition:padding .25s var(--ease)}
+  .slip button:hover{padding-left:8px}
+  .slip .chip{width:10px;height:24px;border-radius:1px;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 30%,transparent)}
+  .slip .nm{font-family:var(--text);font-size:clamp(17px,1.25vw,20px);line-height:1.15}
+  .slip .rel{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
+  .slip .after{margin-top:26px}
+  .slip .none{margin:10px 0 0;font-family:var(--text);font-style:italic;font-size:17px;color:var(--soft)}
+
+  /* ---------- The shelf ---------- */
+  .shelf{position:relative;background:#16120e;color:#f3f1eb;padding:28px 0 0;
+    box-shadow:inset 0 22px 30px -18px rgba(0,0,0,.9)}
+  .shelf::after{content:"";position:absolute;left:0;right:0;bottom:46px;height:18px;background:linear-gradient(180deg,#5a4532 0,#3e2f22 35%,#2a2018 100%);box-shadow:0 -1px 0 rgba(255,255,255,.08),0 8px 16px rgba(0,0,0,.5)}
+  .shelf-in{max-width:1880px;margin:0 auto;padding:0 var(--gx);overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#5a4532 transparent}
+  .row{display:flex;align-items:flex-end;gap:clamp(8px,1vw,18px);min-width:1040px;height:calc(var(--sh) + 64px);padding-top:30px}
+  .series{display:flex;flex-direction:column;flex:var(--grow) 1 0;min-width:0}
+  .books{display:flex;align-items:flex-end;gap:2px;height:var(--sh);position:relative;z-index:1}
+  .slabel{height:46px;display:flex;flex-direction:column;justify-content:center;gap:3px;margin-top:18px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(243,241,235,.62);white-space:nowrap}
+  .slabel b{display:flex;align-items:center;gap:7px;font-family:var(--display);font-weight:400;font-size:15px;letter-spacing:.02em;color:rgba(243,241,235,.9)}
+  .slabel i{flex:none;width:8px;height:8px;border-radius:1px;background:var(--sc)}
+  .spine{--h:90%;position:relative;flex:var(--w) 1 0;min-width:22px;height:var(--h);background:var(--sc);color:var(--si);border-radius:2px 2px 0 0;
+    background-image:linear-gradient(90deg,rgba(0,0,0,.24) 0,rgba(255,255,255,.1) 14%,rgba(255,255,255,0) 34%,rgba(0,0,0,0) 70%,rgba(0,0,0,.22) 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18);transition:transform .35s var(--ease),filter .3s,box-shadow .3s;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12px 0 10px}
+  .spine::before,.spine::after{content:"";position:absolute;left:3px;right:3px;height:2px;background:currentColor;opacity:.35}
+  .spine::before{top:7px}
+  .spine::after{bottom:28px}
+  .spine .t{writing-mode:vertical-rl;font-size:clamp(11.5px,.82vw,14px);font-weight:700;font-variation-settings:"wdth" 72;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;line-height:1;margin-top:8px;overflow:hidden;max-height:calc(100% - 50px)}
+  .spine .n{font-family:var(--display);font-size:12px;line-height:1;opacity:.85}
+  .spine:hover,.spine:focus-visible{transform:translateY(-12px)}
+  .row.peek .spine{filter:brightness(.55) saturate(.8)}
+  .row.peek .spine.near,.row.peek .spine.cur{filter:none}
+  .row.peek .spine.near{transform:translateY(-10px)}
+  .spine[aria-pressed="true"]{transform:translateY(-30px);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 16px 22px rgba(0,0,0,.55)}
+  .spine:focus-visible{outline:2px solid #f3f1eb;outline-offset:2px}
+  .shelf-note{position:absolute;right:var(--gx);top:10px;font-size:12px;color:rgba(243,241,235,.6);font-style:normal}
+  .shelf-note b{font-weight:600;color:rgba(243,241,235,.85)}
+
+  /* ---------- Lower pages ---------- */
+  .sec{padding:clamp(64px,10vh,120px) 0 0}
+  .sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 40px;margin-bottom:clamp(28px,3vw,44px)}
+  .sec-h h2{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(38px,3.6vw,64px);letter-spacing:-.015em;line-height:1}
+  .sec-h p{margin:0;max-width:34em;font-size:17px;line-height:1.5;color:#57534e}
+  .sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+  .set{display:block}
+  .box{position:relative;height:clamp(190px,17vw,250px);background:#1f1a15;border-radius:3px;padding:22px 26px 0;display:flex;align-items:flex-end;gap:3px;overflow:hidden;box-shadow:inset 0 14px 24px -12px rgba(0,0,0,.8)}
+  .box .spine{flex:1 1 0;max-width:58px;cursor:inherit}
+  .box .spine:hover{transform:none}
+  .set:hover .box .spine{transform:translateY(-8px)}
+  .set:hover .box .spine:nth-child(2){transition-delay:.04s}
+  .set:hover .box .spine:nth-child(3){transition-delay:.08s}
+  .set:hover .box .spine:nth-child(4){transition-delay:.12s}
+  .box .lid{position:absolute;right:18px;top:16px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,241,235,.65)}
+  .set h3{margin:18px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(25px,1.9vw,32px);line-height:1.1}
+  .set p{margin:8px 0 0;font-family:var(--text);font-size:16px;line-height:1.55;color:#44403c;max-width:34em}
+  .set .meta{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#57534e}
+
+  .more{list-style:none;margin:0;padding:0;border-top:1px solid rgba(22,19,15,.14)}
+  .more li{border-bottom:1px solid rgba(22,19,15,.14)}
+  .more a{display:grid;grid-template-columns:minmax(180px,.5fr) minmax(0,1fr) auto;align-items:baseline;gap:6px 32px;padding:22px 0;transition:padding .3s var(--ease)}
+  .more a:hover{padding-left:10px}
+  .more b{font-family:var(--display);font-weight:400;font-size:clamp(26px,2vw,34px);line-height:1.1}
+  .more span{font-family:var(--text);font-size:17px;line-height:1.5;color:#44403c}
+  .more small{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#57534e;white-space:nowrap}
+  .colophon{margin-top:clamp(72px,10vh,120px);padding:28px 0 96px;border-top:1px solid rgba(22,19,15,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;font-size:13px;color:#57534e}
+  .colophon em{font-family:var(--text);font-size:15px}
+
+  @keyframes swap{from{opacity:0;transform:translateY(24px) rotate(-1deg)}to{opacity:1;transform:none}}
+
+  @media (max-width:1180px){
+    .nav{display:none}
+    .menu{display:grid}
+    .signin{display:none}
+    .first{min-height:0}
+    .lead{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:clamp(36px,6vw,56px)}
+    .pm{padding:clamp(32px,6vw,56px) var(--gx) clamp(40px,7vw,64px)}
+    .pulled{grid-template-columns:auto minmax(0,1fr);justify-content:start;max-width:860px}
+    .cover{--ch:clamp(300px,50vw,440px)}
+    .sets{grid-template-columns:minmax(0,1fr)}
+    .more a{grid-template-columns:minmax(0,1fr) auto}
+    .more a span{grid-column:1 / -1;grid-row:2}
+  }
+  @media (max-width:600px){
+    .lead h1{font-size:44px}
+    .pulled{grid-template-columns:minmax(0,1fr)}
+    .cover{height:auto;width:min(250px,70%);aspect-ratio:2/3}
+    .slip{max-width:none}
+    .ctas .b{flex:1 1 100%;justify-content:center}
+    .shelf-note{position:static;display:block;padding:0 var(--gx) 6px}
+    .shelf{padding-top:14px}
+  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-mock="r3-3">
+
+<div class="first">
+<section class="hero" id="hero">
+  <div class="wrap" style="width:100%">
+    <header class="top">
+      <a class="mark" href="r3-shelf.html">The Living Manuscript</a>
+      <nav class="nav" aria-label="Main"><a href="#">Network</a><a href="#">Lineage</a><a href="#">Schools</a><a href="#">Thinkers</a><a href="#">Paths</a><a href="#">Dialogue</a><a href="#">My Notes</a></nav>
+      <div class="tools">
+        <button class="icon" aria-label="Search" id="srch"></button>
+        <a class="signin" href="#">Sign in</a>
+        <button class="icon menu" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+  </div>
+  <div class="wrap" style="width:100%;flex:1;display:flex">
+    <div class="lead" style="width:100%">
+      <div>
+        <h1>Every thinker here was <em>answering</em> someone else.</h1>
+        <p>Thirty-six philosophers on one shelf, oldest on the left. Pull out any book to see who it answers, and who answered it.</p>
+        <div class="ctas">
+          <a class="b solid" href="#">Enter the network <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a class="b line" href="#">Browse all 36</a>
+        </div>
+      </div>
+      <div class="pulled" aria-live="polite">
+        <article class="cover" id="cover"></article>
+        <div class="slip" id="slip"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shelf" aria-label="The shelf: all 36 thinkers in order of birth">
+  <p class="shelf-note"><b>Thicker books</b> have more connections.</p>
+  <div class="shelf-in"><div class="row" id="row"></div></div>
+</section>
+</div>
+<section class="pm" id="pm" aria-label="The book you pulled"></section>
+
+<main class="wrap">
+  <section class="sec" aria-labelledby="sets">
+    <div class="sec-h">
+      <h2 id="sets">Box sets</h2>
+      <p>Guided paths: a few books, read in the right order, with a short note between each.</p>
+    </div>
+    <div class="sets" id="setlist"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="more">
+    <div class="sec-h"><h2 id="more">Elsewhere in the library</h2></div>
+    <ul class="more">
+      <li><a href="#"><b>Lineage</b><span>The family tree of the twelve schools, on one timeline. Find the one you’d have joined.</span><small>12 schools</small></a></li>
+      <li><a href="#"><b>Network</b><span>Every book off the shelf at once: all 36 thinkers and every line between them.</span><small>46 links</small></a></li>
+      <li><a href="#"><b>Ask the author</b><span>Put a question to any of them and get an answer in their own terms.</span><small>Dialogue</small></a></li>
+      <li><a href="#"><b>Marginalia</b><span>Your own notes, kept beside the thinkers they’re about.</span><small>My Notes</small></a></li>
+    </ul>
+  </section>
+
+  <footer class="colophon">
+    <em>The Living Manuscript</em>
+    <span>36 thinkers in 7 series · set in Libre Caslon and Archivo</span>
+  </footer>
+</main>
+
+<script>
+const { ERAS, thinkers, bySlug, PATHS, connections, fmtLife, shortName, lastName, icon } = LM;
+document.getElementById("srch").innerHTML = icon("search", 19, 1.6);
+
+// One cloth colour per era, like a publisher's series.
+const SERIES = {
+  "pre-socratic":      { c: "#d9a227", deep: "#a57610", ink: "#1b160f", soft: "rgba(27,22,15,.74)", line: "rgba(27,22,15,.22)" },
+  "classical-greece":  { c: "#2547a8", deep: "#162f78", ink: "#f5f2ea", soft: "rgba(245,242,234,.78)", line: "rgba(245,242,234,.24)" },
+  "hellenistic-roman": { c: "#b0372d", deep: "#7c241d", ink: "#f8f0e9", soft: "rgba(248,240,233,.8)", line: "rgba(248,240,233,.26)" },
+  "late-antiquity":    { c: "#5d2f74", deep: "#3d1d4f", ink: "#f5eff7", soft: "rgba(245,239,247,.78)", line: "rgba(245,239,247,.24)" },
+  "medieval":          { c: "#245a3f", deep: "#153a28", ink: "#eef3ec", soft: "rgba(238,243,236,.78)", line: "rgba(238,243,236,.24)" },
+  "early-modern":      { c: "#11707a", deep: "#0a4b52", ink: "#ecf6f6", soft: "rgba(236,246,246,.8)", line: "rgba(236,246,246,.26)" },
+  "modern":            { c: "#94c0e3", deep: "#5e8db5", ink: "#111b25", soft: "rgba(17,27,37,.74)", line: "rgba(17,27,37,.2)" },
+};
+const eraOf = Object.fromEntries(ERAS.map((e) => [e.slug, e]));
+const hash = (s) => Math.abs([...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7));
+const spineName = (t) => ({ "zeno-of-citium": "Zeno", "marcus-aurelius": "Marcus Aurelius", "de-beauvoir": "de Beauvoir", averroes: "Averroes", hypatia: "Hypatia" }[t.slug] || lastName(t));
+
+let cur = "plato";
+
+// ---- Shelf ----
+const row = document.getElementById("row");
+const byEra = ERAS.map((e) => ({ e, ts: thinkers.filter((t) => t.era === e.slug).sort((a, b) => a.birth - b.birth) }));
+let num = 0;
+row.innerHTML = byEra.map(({ e, ts }) => {
+  const S = SERIES[e.slug];
+  const grow = ts.reduce((s, t) => s + 26 + t.degree * 4, 0);
+  return `<div class="series" style="--grow:${grow};--sc:${S.c};--si:${S.ink}"><div class="books">${ts.map((t) => {
+    num++;
+    const h = 80 + (hash(t.slug) % 19);
+    return `<button class="spine" type="button" data-s="${t.slug}" style="--w:${26 + t.degree * 4};--h:${h}%" aria-pressed="false" aria-label="${t.name}, ${fmtLife(t)}, ${t.degree} connections"><span class="t">${spineName(t)}</span><span class="n">${e.numeral}</span></button>`;
+  }).join("")}</div><span class="slabel"><b><i></i>${e.numeral}</b>${e.short}</span></div>`;
+}).join("");
+const spines = [...row.querySelectorAll(".spine")];
+
+// Hover: the books it's connected to lean out
+const near = (slug) => { const c = connections(slug); return new Set([...c.teachers, ...c.students, ...c.drewOn, ...c.shaped].map((t) => t.slug)); };
+spines.forEach((sp, k) => {
+  sp.addEventListener("mouseenter", () => peek(sp.dataset.s));
+  sp.addEventListener("focus", () => peek(sp.dataset.s));
+  sp.addEventListener("mouseleave", () => peek(null));
+  sp.addEventListener("blur", () => peek(null));
+  sp.addEventListener("click", () => pull(sp.dataset.s));
+  sp.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); spines[(k + (e.key === "ArrowRight" ? 1 : spines.length - 1)) % spines.length].focus(); }
+  });
+});
+function peek(slug) {
+  if (!slug) { row.classList.remove("peek"); spines.forEach((s) => s.classList.remove("near", "cur")); return; }
+  const n = near(slug);
+  row.classList.add("peek");
+  spines.forEach((s) => { s.classList.toggle("near", n.has(s.dataset.s)); s.classList.toggle("cur", s.dataset.s === slug || s.getAttribute("aria-pressed") === "true"); });
+}
+
+// ---- The pulled book ----
+function pull(slug, first) {
+  cur = slug;
+  const t = bySlug[slug], e = eraOf[t.era], S = SERIES[t.era];
+  const hero = document.getElementById("hero");
+  for (const [k, v] of Object.entries({ c: S.c, deep: S.deep, ink: S.ink, soft: S.soft, line: S.line })) document.documentElement.style.setProperty(`--${k}`, v);
+  spines.forEach((s) => s.setAttribute("aria-pressed", String(s.dataset.s === slug)));
+  const idx = thinkers.filter((x) => x.era === t.era).sort((a, b) => a.birth - b.birth).findIndex((x) => x.slug === slug) + 1;
+  const cover = document.getElementById("cover");
+  cover.innerHTML = `<div class="series"><span>${e.title}</span><span>${e.numeral}·${String(idx).padStart(2, "0")}</span></div>
+    ${t.portrait ? `<div class="pic"><img src="${t.portrait}" alt="Portrait of ${t.name}"></div>` : `<div class="pic ini" aria-hidden="true"><span>${t.name[0]}</span></div>`}
+    <div class="label"><h2>${shortName(t).replace(" (Ibn Rushd)", "")}</h2><span class="yrs">${fmtLife(t)} · ${t.branch}</span>${t.quote ? `<q>${t.quote}</q>` : ""}</div>`;
+  if (!first) { cover.classList.remove("swap"); void cover.offsetWidth; cover.classList.add("swap"); }
+
+  const c = connections(slug), nm = spineName(t);
+  const item = (x, rel) => `<li><button type="button" data-s="${x.slug}"><span class="chip" style="background:${SERIES[x.era].c}"></span><span class="nm">${shortName(x).replace(" (Ibn Rushd)", "")}</span><span class="rel">${rel}</span></button></li>`;
+  const before = [...c.teachers.map((x) => item(x, "teacher")), ...c.drewOn.map((x) => item(x, "influence"))];
+  const after = [...c.students.map((x) => item(x, "student")), ...c.shaped.map((x) => item(x, "influenced"))];
+  document.getElementById("slip").innerHTML =
+    `<h3>Read before <b>${nm}</b></h3>${before.length ? `<ul>${before.join("")}</ul>` : `<p class="none">Nobody on this shelf yet.</p>`}` +
+    `<div class="after"><h3>Read after <b>${nm}</b></h3>${after.length ? `<ul>${after.join("")}</ul>` : `<p class="none">Nobody on this shelf yet.</p>`}</div>`;
+  document.querySelectorAll("#slip button").forEach((b) => b.addEventListener("click", () => {
+    pull(b.dataset.s);
+    const sp = spines.find((s) => s.dataset.s === b.dataset.s);
+    sp.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest", inline: "center" });
+  }));
+}
+
+// ---- Box sets (guided paths) ----
+document.getElementById("setlist").innerHTML = PATHS.map((p) => `<a class="set" href="#"><div class="box"><span class="lid">${p.level}</span>${p.people.map((s) => {
+  const t = bySlug[s], S = SERIES[t.era];
+  return `<span class="spine" style="--sc:${S.c};--si:${S.ink};--h:${82 + (hash(s) % 16)}%;background-color:${S.c};color:${S.ink}"><span class="t">${spineName(t)}</span><span class="n">${eraOf[t.era].numeral}</span></span>`;
+}).join("")}</div><h3>${p.title}</h3><p>${p.description}</p><span class="meta">${p.people.length} books · about ${p.minutes} min</span></a>`).join("");
+
+const small = matchMedia("(max-width: 1180px)");
+const pulledEl = document.querySelector(".pulled"), leadEl = document.querySelector(".lead");
+const place = () => (small.matches ? document.getElementById("pm").appendChild(pulledEl) : leadEl.appendChild(pulledEl));
+small.addEventListener("change", place);
+place();
+spines.forEach((sp) => sp.addEventListener("click", () => {
+  if (small.matches) document.getElementById("pm").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}));
+pull(cur, true);
+</script>
+</body>
+</html>

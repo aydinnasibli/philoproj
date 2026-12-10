@@ -3,7 +3,7 @@ const DELAYS = ["","[animation-delay:0.06s]","[animation-delay:0.12s]","[animati
 
 export default function MyNotesLoading() {
   return (
-    <div className="h-screen flex overflow-hidden animate-pulse bg-stone-100 dark:bg-stone-900">
+    <div className="h-page flex overflow-hidden animate-pulse bg-stone-100 dark:bg-stone-900">
       <div className="flex-1 flex flex-col overflow-hidden min-w-0">
         <div className="px-6 py-3 border-b border-stone-300 dark:border-stone-700 flex items-center gap-3.5 shrink-0 bg-stone-50 dark:bg-stone-900">
           <div className="shrink-0 flex flex-col gap-1.5">

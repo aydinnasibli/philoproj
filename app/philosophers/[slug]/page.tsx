@@ -1,12 +1,24 @@
-import { getPhilosopherBySlug, getPhilosopherSlugs } from "@/sanity/queries";
+import { getPhilosopherBySlug, getPhilosopherSlugs, getPhilosophersAlpha } from "@/lib/content";
 import { safeJsonLd } from "@/lib/json-ld";
 import { notFound } from "next/navigation";
+import Image from "next/image";
+import Link from "next/link";
 import type { Metadata } from "next";
-import ProfileHero from "@/components/profile/ProfileHero";
-import LearningHighlight from "@/components/profile/LearningHighlight";
-import PrimarySources from "@/components/profile/PrimarySources";
-import ContextSidebar from "@/components/profile/ContextSidebar";
+import { ArrowRight, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
+import type { FullPhilosopher, PersonRef } from "@/lib/types";
+import { lastName, shortName } from "@/lib/thinker-names";
 import ViewTracker from "@/components/profile/ViewTracker";
+import ShareButton from "@/components/profile/ShareButton";
+import SourceExcerpt from "@/components/profile/SourceExcerpt";
+import LineageTree from "@/components/profile/LineageTree";
+import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
+import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
+import AskCard, { AskJump } from "@/components/profile/AskCard";
+import "@/components/profile/thinker-page.css";
+
+/* The thinker page, built to design-mockups/r6-hero-1.html ("Polished tree"): the thinker in the middle of a
+ * family tree (who came before, who came after), then who was alive at the same time, then the entry in tabs
+ * beside a rail with the dialogue box and schools. */
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 
@@ -28,43 +40,238 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: p.name,
     description,
     alternates: { canonical: `/philosophers/${p.slug}` },
-    openGraph: {
-      title: p.name,
-      description,
-      type: "profile",
-      url,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: p.name,
-      description,
-    },
+    openGraph: { title: p.name, description, type: "profile", url },
+    twitter: { card: "summary_large_image", title: p.name, description },
   };
+}
+
+/* ── Formatting ── */
+
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+
+/** "428 BC", "1033 AD": the year format used across the app. */
+const year = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
+const lifespan = (b?: number, d?: number) => (b && d ? `${year(b)} — ${year(d)}` : b ? `Born ${year(b)}` : "");
+/** "570–399 BC", "384 BC – 430 AD", "1596–1804": the span a row of thinkers covers. */
+function fmtSpan(a: number, b: number): string {
+  if (a < 0 && b < 0) return `${-a}–${-b} BC`;
+  if (a < 0) return `${-a} BC – ${b} AD`;
+  return b < 1000 ? `${a}–${b} AD` : `${a}–${b}`;
+}
+
+/** Where a primary source can be read, from its link ("Project Gutenberg", or the site's name). */
+function sourceHost(url: string): string {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    return host.endsWith("gutenberg.org") ? "Project Gutenberg" : host;
+  } catch {
+    return "";
+  }
+}
+
+/* ── The family tree ── */
+
+type Kind = "m-in" | "in" | "m-out" | "out";
+type Branch = { person: PersonRef; kind: Kind };
+const REL: Record<Kind, string> = { "m-in": "Teacher", in: "Drew on", "m-out": "Student", out: "Shaped" };
+const born = (x: PersonRef) => x.birthYear ?? 0;
+
+/** Everyone before the thinker (teachers, influences) and after (students, those they shaped), oldest first.
+ *  Each person appears once; a mutual influence runs from the older thinker to the younger. */
+function tree(p: FullPhilosopher): { before: Branch[]; after: Branch[] } {
+  const seen = new Set<string>([p._id]);
+  const take = (list: PersonRef[], kind: Kind, keep: (x: PersonRef) => boolean = () => true) =>
+    list.filter((x) => !seen.has(x._id) && keep(x)).map((x) => { seen.add(x._id); return { person: x, kind }; });
+  const teachers = take(p.mentors, "m-in");
+  const students = take(p.students, "m-out");
+  const drewOn = take(p.influencedBy, "in", (x) => born(x) <= p.birthYear || !p.influenced.some((y) => y._id === x._id));
+  const shaped = take(p.influenced, "out");
+  const byBirth = (a: Branch, b: Branch) => born(a.person) - born(b.person);
+  return { before: [...drewOn, ...teachers].sort(byBirth), after: [...students, ...shaped].sort(byBirth) };
+}
+
+/** A line sample: solid for teaching, dashed for influence (as on the map). */
+function Glyph({ dashed }: { dashed: boolean }) {
+  return (
+    <svg width="20" height="6" aria-hidden="true">
+      <line x1="0" y1="3" x2="20" y2="3" strokeWidth="1.6" strokeDasharray={dashed ? "3 3" : undefined} />
+    </svg>
+  );
+}
+
+function Face({ person, size, medal = false }: { person: Pick<PersonRef, "name" | "avatarUrl">; size: number; medal?: boolean }) {
+  return (
+    <span className={`face${medal && !person.avatarUrl ? " ini" : ""}`} style={{ width: size, height: size, fontSize: Math.round(size * 0.42) }}>
+      {person.avatarUrl ? <Image src={person.avatarUrl} alt="" fill sizes={`${size}px`} /> : person.name.charAt(0)}
+    </span>
+  );
+}
+
+function Tile({ person, kind }: Branch) {
+  const taught = kind.startsWith("m");
+  return (
+    <Link className={`r6-tile${taught ? " m" : ""}`} href={`/philosophers/${person.slug}`} data-go={person.slug} data-kind={kind}>
+      <Face person={person} size={taught ? 68 : 52} medal />
+      <span className="tx">
+        <b>{shortName(person)}</b>
+        <small>{lifespan(person.birthYear, person.deathYear)}</small>
+        <span className="rel"><Glyph dashed={!taught} />{REL[kind]}</span>
+      </span>
+    </Link>
+  );
+}
+
+function Row({ list }: { list: Branch[] }) {
+  return (
+    <ul className={`tp-row${list.length > 4 ? " many" : ""}`}>
+      {list.map((b) => <li key={b.person._id}><Tile {...b} /></li>)}
+    </ul>
+  );
+}
+
+function RowLabel({ word, call, list }: { word: string; call: string; list: Branch[] }) {
+  const births = list.map((b) => born(b.person));
+  const deaths = list.map((b) => b.person.deathYear ?? born(b.person));
+  return (
+    <p className="row-l">
+      <span>{word} {call}</span>
+      {list.length > 0 && <em>in order of birth · {fmtSpan(Math.min(...births), Math.max(...deaths))}</em>}
+    </p>
+  );
 }
 
 export default async function PhilosopherPage({ params }: Props) {
   const { slug } = await params;
-  const philosopher = await getPhilosopherBySlug(slug);
+  const [philosopher, everyone] = await Promise.all([getPhilosopherBySlug(slug), getPhilosophersAlpha()]);
   if (!philosopher) notFound();
+  const p = philosopher;
+
+  const call = lastName(p);
+  const { before, after } = tree(p);
+
+  // Life and times: everyone alive at the same time, oldest first, and the events of this life.
+  const known = p.birthYear !== 0 && p.deathYear !== 0;
+  const span = (x: { slug: string; name: string; avatarUrl: string; birthYear: number; deathYear: number }): LifeSpan =>
+    ({ slug: x.slug, name: x.name, label: shortName(x), avatarUrl: x.avatarUrl, birth: x.birthYear, death: x.deathYear });
+  const peers = known
+    ? everyone
+        .filter((o) => o.slug !== p.slug && o.birthYear && o.deathYear && o.birthYear <= p.deathYear && o.deathYear >= p.birthYear)
+        .sort((a, b) => a.birthYear - b.birthYear)
+        .map(span)
+    : [];
+  const works = [...p.importantWorks].sort((a, b) => (a.year || 0) - (b.year || 0));
+  const events = known
+    ? [
+        { year: p.birthYear, label: "Born" },
+        ...works.filter((w) => w.year && w.year > p.birthYear && w.year <= p.deathYear).map((w) => ({ year: w.year, label: w.title })),
+        { year: p.deathYear, label: "Dies" },
+      ].sort((a, b) => a.year - b.year)
+    : [];
+  const allBC = known && Math.ceil((p.deathYear + 25) / 10) * 10 <= 0;
+
+  // The entry, in tabs.
+  const paragraphs = p.fullBiography ? p.fullBiography.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean) : [];
+  const tabs: ThinkerTab[] = [];
+  if (p.shortSummary || paragraphs.length) {
+    tabs.push({
+      id: "life",
+      label: "Life",
+      content: (
+        <>
+          {p.shortSummary && <p className="lead">{p.shortSummary}</p>}
+          {paragraphs.length > 0 && (
+            <div className="prose">
+              {paragraphs.map((para, i) => <p key={i} className={i === 0 ? "dropcap" : undefined}>{para}</p>)}
+            </div>
+          )}
+        </>
+      ),
+    });
+  }
+  if (p.keyTakeaways.length) {
+    tabs.push({
+      id: "ideas",
+      label: "Ideas",
+      count: p.keyTakeaways.length,
+      content: (
+        <ol className="ideas">
+          {p.keyTakeaways.map((idea, i) => (
+            <li key={i}><span className="num" aria-hidden="true">{ROMAN[i] ?? i + 1}</span><p>{idea}</p></li>
+          ))}
+        </ol>
+      ),
+    });
+  }
+  if (works.length) {
+    tabs.push({
+      id: "works",
+      label: "Works",
+      count: works.length,
+      content: (
+        <ol className="works">
+          {works.map((w) => (
+            <li key={w.title}>
+              <span className="yr">{w.year ? (w.year < 0 ? `${-w.year} BC` : `${w.year}`) : ""}</span>
+              <div><h3>{w.title}</h3>{w.synopsis && <p>{w.synopsis}</p>}</div>
+            </li>
+          ))}
+        </ol>
+      ),
+    });
+  }
+  if (p.primarySources.length) {
+    tabs.push({
+      id: "read",
+      label: "Read the original",
+      content: (
+        <>
+          {p.primarySources.map((s, i) => (
+            <div key={s.title + i} className="source">
+              <div>
+                <h3>{s.title}</h3>
+                {s.url && sourceHost(s.url) && <p className="via">Free to read via {sourceHost(s.url)}</p>}
+                {s.description && <p>{s.description}</p>}
+                {s.excerpt && <div className="mt-4"><SourceExcerpt excerpt={s.excerpt} author={p.name} /></div>}
+              </div>
+              {s.url && (
+                <a className="btn ghost" href={s.url} target="_blank" rel="noopener noreferrer">
+                  Open the text
+                  <ExternalLink size={15} strokeWidth={1.6} aria-hidden="true" />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              )}
+            </div>
+          ))}
+          <p className="panel-note">Public-domain translations open on the source’s own site.</p>
+        </>
+      ),
+    });
+  }
+
+  // "Try asking": a question about where their thought came from, then two general ones.
+  const firstTeacher = before.find((b) => b.kind === "m-in")?.person;
+  const firstInfluence = before.find((b) => b.kind === "in")?.person;
+  const suggestions = [
+    firstTeacher ? `What did you learn from ${lastName(firstTeacher)}?` : firstInfluence ? `What did you take from ${lastName(firstInfluence)}?` : "Who were you answering?",
+    "What is your most important idea?",
+    "Where should a beginner start with you?",
+  ];
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Person",
-        name: philosopher.name,
-        description: philosopher.shortSummary || undefined,
-        url: `${BASE}/philosophers/${philosopher.slug}`,
-        ...(philosopher.avatarUrl && { image: philosopher.avatarUrl }),
-        ...(philosopher.birthYear && { birthDate: String(philosopher.birthYear) }),
-        ...(philosopher.deathYear && { deathDate: String(philosopher.deathYear) }),
-        ...(philosopher.coreBranch && { knowsAbout: philosopher.coreBranch }),
-        ...(philosopher.mentors.length > 0 && {
-          mentor: philosopher.mentors.map((m) => ({
-            "@type": "Person",
-            name: m.name,
-            url: `${BASE}/philosophers/${m.slug}`,
-          })),
+        name: p.name,
+        description: p.shortSummary || undefined,
+        url: `${BASE}/philosophers/${p.slug}`,
+        ...(p.avatarUrl && { image: p.avatarUrl }),
+        // schema.org dates are ISO 8601 years ("0204"); BC years have no valid form there, so they're left out.
+        ...(p.birthYear > 0 && { birthDate: String(p.birthYear).padStart(4, "0") }),
+        ...(p.deathYear > 0 && { deathDate: String(p.deathYear).padStart(4, "0") }),
+        ...(p.coreBranch && { knowsAbout: p.coreBranch }),
+        ...(p.mentors.length > 0 && {
+          mentor: p.mentors.map((m) => ({ "@type": "Person", name: m.name, url: `${BASE}/philosophers/${m.slug}` })),
         }),
       },
       {
@@ -72,7 +279,7 @@ export default async function PhilosopherPage({ params }: Props) {
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home",         item: BASE },
           { "@type": "ListItem", position: 2, name: "Philosophers", item: `${BASE}/philosophers` },
-          { "@type": "ListItem", position: 3, name: philosopher.name, item: `${BASE}/philosophers/${philosopher.slug}` },
+          { "@type": "ListItem", position: 3, name: p.name,         item: `${BASE}/philosophers/${p.slug}` },
         ],
       },
     ],
@@ -80,37 +287,105 @@ export default async function PhilosopherPage({ params }: Props) {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
-      />
-      <ViewTracker philosopherId={philosopher._id} slug={philosopher.slug} />
-      <div className="max-w-[1400px] mx-auto px-4 md:px-10 pt-6 md:pt-24 pb-12">
-        <div className="grid grid-cols-1 md:grid-cols-[1fr_320px] gap-8 md:gap-16 items-start">
-          <article>
-            <ProfileHero philosopher={philosopher} />
-            {philosopher.fullBiography && (
-              <section className="mt-14">
-                <h2 className="font-cinzel text-[0.65rem] tracking-widest uppercase text-slate-500 dark:text-stone-400 mb-7 pb-3 border-b border-zinc-950/[0.07] dark:border-stone-100/[0.07]">
-                  Biography
-                </h2>
-                <div className="font-serif text-lg leading-[1.8] text-slate-500 dark:text-stone-400">
-                  {philosopher.fullBiography.split("\n\n").map((para, i) => (
-                    <p key={i} className={`mb-6 text-justify hyphens-auto${i === 0 ? " drop-cap" : ""}`}>{para}</p>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
+      <ViewTracker philosopherId={p._id} slug={p.slug} />
+
+      <div className="tp page-container">
+        <div className="tp-top">
+          <nav className="tp-crumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><Link href="/philosophers">Thinkers</Link></li>
+              {p.eraTitle && <li><Link href={`/philosophers#era-${p.eraSlug}`}>{p.eraTitle}</Link></li>}
+              <li aria-current="page">{p.name}</li>
+            </ol>
+          </nav>
+        </div>
+
+        <LineageTree labelledBy="pname">
+          <div className="tp-before">
+            <RowLabel word="Before" call={call} list={before} />
+            {before.length ? <Row list={before} /> : <p className="r6-none">No earlier thinker in the archive.</p>}
+          </div>
+
+          <header className="tp-mid">
+            <figure className="tp-portrait">
+              {p.avatarUrl ? (
+                <Image src={p.avatarUrl} alt={`Portrait of ${p.name}`} fill preload sizes="(min-width: 1101px) 230px, 140px" />
+              ) : (
+                <span className="ini-big" aria-hidden="true">{p.name.charAt(0)}</span>
+              )}
+            </figure>
+            <h1 id="pname" className={p.name.length > 14 ? "long" : undefined}>{p.name}</h1>
+            <p className="tp-quiet">
+              {lifespan(p.birthYear, p.deathYear) && <span>{lifespan(p.birthYear, p.deathYear)}</span>}
+              {lifespan(p.birthYear, p.deathYear) && p.coreBranch && <i className="sep" aria-hidden="true" />}
+              {p.coreBranch && <Link href={`/philosophers?branch=${encodeURIComponent(p.coreBranch)}`}>{p.coreBranch}</Link>}
+            </p>
+            {p.hookQuote && <blockquote className="tp-q"><p>&ldquo;{p.hookQuote}&rdquo;</p></blockquote>}
+            <div className="tp-acts">
+              <AskJump className="btn primary">
+                <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
+                Ask {call} a question
+              </AskJump>
+              <Link className="btn ghost" href={`/my-notes?new=${encodeURIComponent(p.name)}`}>
+                <PenLine size={16} strokeWidth={1.6} aria-hidden="true" />
+                Add a note
+              </Link>
+              <ShareButton slug={p.slug} name={p.name} className="btn ghost" />
+              <Link className="btn ghost" href={`/?focus=${encodeURIComponent(p.slug)}`}>
+                <Globe size={16} strokeWidth={1.6} aria-hidden="true" />
+                See on the map
+              </Link>
+            </div>
+          </header>
+
+          <div className="tp-after">
+            {after.length ? <Row list={after} /> : <p className="r6-none">No later thinker in the archive yet.</p>}
+            <RowLabel word="After" call={call} list={after} />
+          </div>
+        </LineageTree>
+
+        {known && (
+          <section className="panel life" aria-labelledby="h-life">
+            <div className="sec-head">
+              <div>
+                <span className="eyebrow">Life and times</span>
+                <h2 id="h-life">Who was alive alongside {call}</h2>
+              </div>
+              <p>
+                Darker parts of each bar are the years shared with {call}. Point at an event to line it up across every life.
+                {allBC ? " All dates BC." : ""}
+              </p>
+            </div>
+            <LifeTimeline self={span(p)} call={call} peers={peers} events={events} />
+          </section>
+        )}
+
+        <div className="lower">
+          <div>{tabs.length > 0 && <ThinkerTabs tabs={tabs} label={`About ${call}`} />}</div>
+          <aside className="rail" aria-label="Ask and explore">
+            <AskCard
+              slug={p.slug}
+              call={call}
+              placeholder={p.coreBranch ? `Ask about ${p.coreBranch.toLowerCase()}…` : `Ask ${call} anything…`}
+              suggestions={suggestions}
+            />
+            {p.schools.length > 0 && (
+              <section className="card" aria-labelledby="h-sch">
+                <h2 className="card-h" id="h-sch" style={{ margin: 0 }}>Schools</h2>
+                <div className="schools">
+                  {p.schools.map((s) => (
+                    <Link key={s._id} href={`/schools/${s.slug}`}>
+                      <span>
+                        <b>{s.title}</b>
+                        <small>{[s.eraRange, s.tagline].filter(Boolean).join(" · ")}</small>
+                      </span>
+                      <ArrowRight size={15} strokeWidth={1.6} aria-hidden="true" />
+                    </Link>
                   ))}
                 </div>
               </section>
             )}
-            {philosopher.importantWorks.length > 0 && (
-              <LearningHighlight type="works" works={philosopher.importantWorks} />
-            )}
-            {philosopher.keyTakeaways.length > 0 && (
-              <LearningHighlight type="takeaways" takeaways={philosopher.keyTakeaways} />
-            )}
-            <PrimarySources sources={philosopher.primarySources} philosopherName={philosopher.name} />
-          </article>
-          <aside className="md:sticky md:top-[88px]">
-            <ContextSidebar philosopher={philosopher} />
           </aside>
         </div>
       </div>

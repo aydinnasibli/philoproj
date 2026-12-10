@@ -6,12 +6,15 @@ export default function ChatInput({
   onSend,
   disabled,
   philosopherName,
+  initialValue = "",
 }: {
   onSend: (content: string) => void;
   disabled: boolean;
   philosopherName: string;
+  /** A question carried over from a thinker page (/dialogue?with=…&q=…), ready to send. */
+  initialValue?: string;
 }) {
-  const [value, setValue] = useState("");
+  const [value, setValue] = useState(initialValue);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   // Auto-resize textarea
@@ -53,7 +56,7 @@ export default function ChatInput({
           placeholder={`Ask ${philosopherName} a question...`}
           disabled={disabled}
           rows={1}
-          className="flex-1 resize-none px-4 py-2.5 rounded-sm font-sans text-sm bg-stone-100 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-zinc-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 outline-none focus-visible:border-zinc-500 dark:focus-visible:border-zinc-500 transition-[border-color] duration-150 disabled:opacity-50"
+          className="flex-1 resize-none px-4 py-2.5 rounded-sm font-sans text-base md:text-sm bg-stone-100 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-zinc-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 outline-none focus-visible:border-zinc-500 dark:focus-visible:border-zinc-500 transition-[border-color] duration-150 disabled:opacity-50"
         />
         <button
           onClick={handleSubmit}

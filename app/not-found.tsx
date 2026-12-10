@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Not Found" };
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center font-serif gap-6 text-center p-8">
+    <div className="min-h-page flex flex-col items-center justify-center font-serif gap-6 text-center p-8">
       <div className="font-sans text-xs font-bold tracking-[0.28em] uppercase text-zinc-700 dark:text-zinc-400">
         404
       </div>

@@ -1,6 +1,6 @@
 export default function DialogueLoading() {
   return (
-    <div className="h-screen flex animate-pulse bg-stone-100 dark:bg-stone-900">
+    <div className="h-page flex animate-pulse bg-stone-100 dark:bg-stone-900">
       {/* Sidebar skeleton */}
       <div className="hidden md:flex w-72 border-r border-stone-300 dark:border-stone-700 flex-col bg-stone-50 dark:bg-stone-900">
         <div className="px-4 py-4 border-b border-stone-300 dark:border-stone-700">

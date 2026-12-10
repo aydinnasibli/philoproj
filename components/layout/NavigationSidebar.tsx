@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSelectedLayoutSegment } from "next/navigation";
 import { useState, useCallback, useRef, useEffect, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 import { SignInButton, UserButton, useAuth } from "@clerk/nextjs";
 import { useTheme } from "next-themes";
 
@@ -143,38 +144,46 @@ function AuthButton({ isSignedIn, cls = "size-10 rounded-lg", clerkSize = 40, cl
   );
 }
 
-function getActiveIndex(pathname: string) {
-  for (let i = NAV_ITEMS.length - 1; i >= 0; i--) {
-    const href = NAV_ITEMS[i].href;
-    if (href === "/" ? pathname === "/" : pathname.startsWith(href)) return i;
-  }
-  return -1;
+// Active item comes from the top-level route segment (null on the home page). Unlike usePathname,
+// this resolves on the server too, so the home page renders with "Network" highlighted.
+function isActiveHref(href: string, segment: string | null) {
+  return href === "/" ? segment === null : segment === href.slice(1);
+}
+
+function getActiveIndex(segment: string | null) {
+  return NAV_ITEMS.findIndex(({ href }) => isActiveHref(href, segment));
 }
 
 export default function NavigationSidebar() {
-  const pathname = usePathname();
+  const segment = useSelectedLayoutSegment();
   const { isSignedIn } = useAuth();
   const { resolvedTheme, setTheme } = useTheme();
   const mounted = useSyncExternalStore(noop, yes, no);
   const isDark = mounted && resolvedTheme === "dark";
   const toggleTheme = useCallback(() => setTheme(isDark ? "light" : "dark"), [isDark, setTheme]);
 
-  const activeIndex = getActiveIndex(pathname);
+  const activeIndex = getActiveIndex(segment);
   const containerRef = useRef<HTMLDivElement>(null);
   const iconRefs = useRef<(HTMLDivElement | null)[]>([]);
   const [indicatorTop, setIndicatorTop] = useState<number | null>(null);
   const [animate, setAnimate] = useState(false);
 
   useEffect(() => {
-    if (activeIndex < 0 || !containerRef.current) {
+    const container = containerRef.current;
+    if (activeIndex < 0 || !container) {
       setIndicatorTop(null);
       return;
     }
-    const icon = iconRefs.current[activeIndex];
-    if (!icon || !containerRef.current) return;
-    const containerRect = containerRef.current.getBoundingClientRect();
-    const iconRect = icon.getBoundingClientRect();
-    setIndicatorTop(iconRect.top - containerRect.top);
+    const measure = () => {
+      const icon = iconRefs.current[activeIndex];
+      if (!icon) return;
+      setIndicatorTop(icon.getBoundingClientRect().top - container.getBoundingClientRect().top);
+    };
+    measure();
+    // Items are spread over the window height, so re-measure when the window is resized.
+    const ro = new ResizeObserver(measure);
+    ro.observe(container);
+    return () => ro.disconnect();
   }, [activeIndex]);
 
   // Enable the slide transition only after the indicator has been positioned
@@ -190,7 +199,7 @@ export default function NavigationSidebar() {
       {/* ── Desktop sidebar ─────────────────────────────────── */}
       <nav
         style={{ viewTransitionName: "site-sidebar" }}
-        className="animate-fade-in hidden md:flex fixed left-0 top-0 bottom-0 w-20 bg-stone-50 dark:bg-stone-900 border-r border-zinc-100 dark:border-zinc-800 flex-col items-center pt-10 pb-8 z-40"
+        className="animate-fade-in hidden md:flex fixed left-0 top-0 bottom-0 w-20 overflow-y-auto overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden bg-stone-50 dark:bg-stone-900 border-r border-zinc-100 dark:border-zinc-800 flex-col items-center pt-10 pb-8 z-40"
       >
         <Link href="/" className="no-underline mb-9">
           <div className="font-serif italic text-xs text-zinc-950/45 dark:text-stone-100/45 [writing-mode:vertical-lr] rotate-180 tracking-widest whitespace-nowrap">
@@ -227,6 +236,7 @@ export default function NavigationSidebar() {
                 <Link
                   key={href}
                   href={href}
+                  aria-current={isActive ? "page" : undefined}
                   className="no-underline"
                 >
                   <div
@@ -268,7 +278,7 @@ export default function NavigationSidebar() {
       </header>
 
       {/* ── Mobile bottom nav ───────────────────────────────── */}
-      <MobileBottomNav pathname={pathname} />
+      <MobileBottomNav segment={segment} />
     </>
   );
 }
@@ -276,31 +286,52 @@ export default function NavigationSidebar() {
 const MOBILE_PRIMARY = NAV_ITEMS.slice(0, 4);
 const MOBILE_OVERFLOW = NAV_ITEMS.slice(4);
 
-function MobileBottomNav({ pathname }: { pathname: string }) {
+function MobileBottomNav({ segment }: { segment: string | null }) {
+  const pathname = usePathname();
   const [moreOpen, setMoreOpen] = useState(false);
-  const overflowActive = MOBILE_OVERFLOW.some(({ href }) => href === "/" ? pathname === "/" : pathname.startsWith(href));
+  // Close the More menu whenever the route changes (back button, links inside the page, …).
+  const [openedOn, setOpenedOn] = useState(pathname);
+  if (openedOn !== pathname) {
+    setOpenedOn(pathname);
+    if (moreOpen) setMoreOpen(false);
+  }
+  const overflowActive = MOBILE_OVERFLOW.some(({ href }) => isActiveHref(href, segment));
 
   const containerRef = useRef<HTMLElement>(null);
   const itemRefs = useRef<(HTMLAnchorElement | null)[]>([]);
   const [barLeft, setBarLeft] = useState<number | null>(null);
   const [animate, setAnimate] = useState(false);
 
-  const mobileActiveIndex = MOBILE_PRIMARY.findIndex(({ href }) =>
-    href === "/" ? pathname === "/" : pathname.startsWith(href)
-  );
+  const mobileActiveIndex = MOBILE_PRIMARY.findIndex(({ href }) => isActiveHref(href, segment));
   const showOverflowBar = overflowActive && mobileActiveIndex < 0;
 
   useEffect(() => {
-    if (mobileActiveIndex < 0 || !containerRef.current) {
+    const container = containerRef.current;
+    if (mobileActiveIndex < 0 || !container) {
       setBarLeft(null);
       return;
     }
-    const item = itemRefs.current[mobileActiveIndex];
-    if (!item || !containerRef.current) return;
-    const containerRect = containerRef.current.getBoundingClientRect();
-    const itemRect = item.getBoundingClientRect();
-    setBarLeft(itemRect.left - containerRect.left + itemRect.width / 2 - 8);
+    const measure = () => {
+      const item = itemRefs.current[mobileActiveIndex];
+      if (!item) return;
+      const containerRect = container.getBoundingClientRect();
+      const itemRect = item.getBoundingClientRect();
+      setBarLeft(itemRect.left - containerRect.left + itemRect.width / 2 - 8);
+    };
+    measure();
+    // Items are spread across the width, so re-measure on resize / rotation.
+    const ro = new ResizeObserver(measure);
+    ro.observe(container);
+    return () => ro.disconnect();
   }, [mobileActiveIndex]);
+
+  // ESC closes the More menu.
+  useEffect(() => {
+    if (!moreOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setMoreOpen(false); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [moreOpen]);
 
   // Enable the slide transition only after the bar has been positioned once.
   useEffect(() => {
@@ -330,11 +361,12 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
         )}
 
         {MOBILE_PRIMARY.map(({ href, label, Icon }, i) => {
-          const isActive = href === "/" ? pathname === "/" : pathname.startsWith(href);
+          const isActive = isActiveHref(href, segment);
           return (
             <Link
               key={href}
               href={href}
+              aria-current={isActive ? "page" : undefined}
               className="no-underline flex flex-col items-center gap-1 relative px-2"
               ref={(el) => { itemRefs.current[i] = el; }}
             >
@@ -354,6 +386,8 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
         <div className="relative">
           <button
             onClick={() => setMoreOpen((v) => !v)}
+            aria-expanded={moreOpen}
+            aria-controls="mobile-more-menu"
             className="flex flex-col items-center gap-1 relative px-2 cursor-pointer bg-transparent border-none"
           >
             <div
@@ -369,19 +403,27 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
           {/* Overflow popover */}
           {moreOpen && (
               <>
+                {/* Tap-outside catcher. Portalled to <body>: inside the nav, backdrop-blur makes the nav the
+                    containing block for fixed children, so it only covered the nav bar and taps fell through. */}
+                {createPortal(
+                  <div
+                    aria-hidden="true"
+                    className="animate-fade-in fixed inset-0 z-40"
+                    onClick={() => setMoreOpen(false)}
+                  />,
+                  document.body,
+                )}
                 <div
-                  className="animate-fade-in fixed inset-0 z-40"
-                  onClick={() => setMoreOpen(false)}
-                />
-                <div
+                  id="mobile-more-menu"
                   className="animate-fade-in-scale absolute bottom-full right-0 mb-3 w-44 bg-stone-50 dark:bg-stone-900 border border-zinc-200 dark:border-zinc-700 rounded-lg shadow-[0_8px_32px_rgba(0,0,0,0.18)] z-50 overflow-hidden"
                 >
                   {MOBILE_OVERFLOW.map(({ href, label, Icon }) => {
-                    const isActive = href === "/" ? pathname === "/" : pathname.startsWith(href);
+                    const isActive = isActiveHref(href, segment);
                     return (
                       <Link
                         key={href}
                         href={href}
+                        aria-current={isActive ? "page" : undefined}
                         onClick={() => setMoreOpen(false)}
                         className={`no-underline flex items-center gap-3 px-4 py-3 transition-colors ${isActive ? "bg-zinc-900/6 dark:bg-zinc-300/6 text-zinc-900 dark:text-zinc-300" : "text-slate-500 dark:text-stone-400 hover:bg-zinc-100 dark:hover:bg-zinc-800"}`}
                       >

@@ -1,6 +1,6 @@
 "use client";
 
-import * as Sentry from "@sentry/nextjs";
+import posthog from "posthog-js";
 import { useEffect } from "react";
 import Link from "next/link";
 
@@ -12,11 +12,11 @@ export default function Error({
   reset: () => void;
 }) {
   useEffect(() => {
-    Sentry.captureException(error);
+    posthog.captureException(error);
   }, [error]);
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center font-serif bg-stone-50 dark:bg-stone-900 gap-6 text-center p-8">
+    <div className="min-h-page flex flex-col items-center justify-center font-serif bg-stone-50 dark:bg-stone-900 gap-6 text-center p-8">
       <div className="font-sans text-xs font-bold tracking-[0.28em] uppercase text-zinc-700 dark:text-zinc-400">
         Something went wrong
       </div>

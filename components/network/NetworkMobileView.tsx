@@ -65,10 +65,11 @@ export default function NetworkMobileView({ nodes, schools }: Props) {
 
   return (
     <>
-      <div className="min-h-screen parchment-bg pt-14 pb-24">
+      {/* <main> already starts below the fixed top bar, so no extra top padding here. */}
+      <div className="min-h-page parchment-bg pb-24">
 
-        {/* Sticky search bar — sits just below the fixed top header (h-14) */}
-        <div className="sticky top-14 z-30 px-4 py-2.5 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-sm border-b border-zinc-100 dark:border-zinc-800">
+        {/* Sticky search bar — sticks just below the fixed top bar */}
+        <div className="sticky top-(--mobile-header-h) z-30 px-4 py-2.5 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-sm border-b border-zinc-100 dark:border-zinc-800">
           <div className="relative max-w-sm mx-auto">
             <svg
               className="absolute left-3 top-1/2 -translate-y-1/2 text-zinc-950/30 dark:text-stone-100/30 pointer-events-none"
@@ -84,7 +85,7 @@ export default function NetworkMobileView({ nodes, schools }: Props) {
               placeholder="Search philosophers…"
               value={searchQuery}
               onChange={e => setSearchQuery(e.target.value)}
-              className="w-full pl-9 pr-4 py-2 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-transparent font-sans text-sm text-zinc-950 dark:text-stone-100 placeholder:text-zinc-950/28 dark:placeholder:text-stone-100/28 focus:outline-none focus:border-zinc-400 dark:focus:border-zinc-500 transition-colors duration-200"
+              className="w-full pl-9 pr-4 py-2 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-transparent font-sans text-base text-zinc-950 dark:text-stone-100 placeholder:text-zinc-950/28 dark:placeholder:text-stone-100/28 focus:outline-none focus:border-zinc-400 dark:focus:border-zinc-500 transition-colors duration-200"
             />
             {searchQuery && (
               <button
@@ -149,17 +150,17 @@ export default function NetworkMobileView({ nodes, schools }: Props) {
                         style={{ animationDelay: `${0.05 + i * 0.04}s` }}
                       >
                         {/* Avatar */}
-                        <div className="relative w-10 h-10 rounded-full shrink-0 overflow-hidden border border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800">
+                        <div className={`relative w-10 h-10 rounded-full shrink-0 overflow-hidden border ${node.avatarUrl ? "border-zinc-200 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-800" : "border-zinc-950/25 dark:border-stone-100/25 bg-[#f1efea] dark:bg-stone-800 shadow-[inset_0_0_0_3px_#f1efea,inset_0_0_0_4px_rgba(9,9,11,0.14)] dark:shadow-[inset_0_0_0_3px_var(--color-stone-800),inset_0_0_0_4px_rgba(250,250,249,0.14)]"}`}>
                           {node.avatarUrl ? (
                             <Image
                               src={node.avatarUrl}
-                              alt={node.name}
+                              alt=""
                               fill
                               sizes="40px"
                               className="object-cover filter-[grayscale(0.5)_brightness(0.9)]"
                             />
                           ) : (
-                            <span className="absolute inset-0 flex items-center justify-center font-serif italic text-base text-slate-500 dark:text-stone-400">
+                            <span className="absolute inset-0 flex items-center justify-center font-serif italic text-lg text-zinc-800 dark:text-stone-200">
                               {node.name[0]}
                             </span>
                           )}

@@ -1,11 +1,10 @@
 "use server";
 
-import { auth } from "@clerk/nextjs/server";
-import mongoose from "mongoose";
-import { connectToDatabase } from "@/db/mongoose";
-import NoteModel from "@/db/models/Note";
-import UserPrefsModel from "@/db/models/UserPrefs";
+import { and, asc, desc, eq, ilike, or, sql } from "drizzle-orm";
+import { z } from "zod";
+import { db, t } from "@/db";
 import { checkRateLimit } from "@/lib/rateLimit";
+import { decodeCursor, encodeCursor, isUuid, likeContains, requireUser } from "@/lib/server-utils";
 import { wc } from "@/lib/utils";
 
 /* ── Serialisable types shared with client ── */
@@ -31,289 +30,228 @@ export type PrefsData = {
   customTags: TagData[];
 };
 
-const TITLE_MAX = 500;
-const BODY_MAX = 200_000;
-const TAG_MAX = 50;
-const TAGS_MAX = 20;
-const LINKS_MAX = 100;
-const MARG_MAX = 200;
+/* ── Validation ── */
 
-const VALID_SORTS = new Set(["newest", "oldest", "alpha", "wc"]);
-const VALID_COLORS = new Set([
+const VALID_COLORS = [
   "green-700", "blue-600", "amber-600", "purple-600",
   "teal-600", "rose-600", "yellow-800", "cyan-700",
   "orange-700", "emerald-700", "indigo-600", "stone-500",
-]);
+] as const;
 
-const VALID_THEMES = new Set(["light", "dark", "system"]);
+const SORTS = ["newest", "oldest", "alpha", "wc"] as const;
+type Sort = (typeof SORTS)[number];
 
-function validatePrefs(prefs: PrefsData) {
-  if (!VALID_THEMES.has(prefs.theme)) throw new Error("Invalid theme");
-  if (!VALID_SORTS.has(prefs.sort)) throw new Error("Invalid sort");
-  if (typeof prefs.flatCards !== "boolean") throw new Error("Invalid flatCards");
-  if (typeof prefs.wcGoal !== "number" || !isFinite(prefs.wcGoal) || prefs.wcGoal < 1 || prefs.wcGoal > 50000) throw new Error("Invalid word count goal");
-  if (!Array.isArray(prefs.customTags) || prefs.customTags.length > 20) throw new Error("Too many custom tags");
-  for (const t of prefs.customTags) {
-    if (typeof t.name !== "string" || t.name.length === 0 || t.name.length > 50) throw new Error("Invalid tag name");
-    if (!VALID_COLORS.has(t.color)) throw new Error("Invalid tag color");
-  }
+const prefsSchema = z.object({
+  theme: z.enum(["light", "dark", "system"]),
+  sort: z.enum(SORTS),
+  flatCards: z.boolean(),
+  wcGoal: z.number().int().min(1).max(50_000),
+  customTags: z
+    .array(z.object({ name: z.string().min(1).max(50), color: z.enum(VALID_COLORS) }))
+    .max(20),
+});
+
+const marginaliumSchema = z.object({
+  id: z.string().regex(/^[a-z0-9_-]{1,50}$/i, "Invalid marginalia ID"),
+  text: z.string().max(2000, "Marginalia text too long (max 2000 characters)"),
+  createdAt: z.number().finite(),
+});
+
+const noteCreateSchema = z.object({
+  title: z.string().max(500).default(""),
+  body: z.string().max(200_000).default(""),
+});
+
+const noteUpdateSchema = z.object({
+  title: z.string().max(500),
+  body: z.string().max(200_000),
+  tags: z.array(z.string().max(50)).max(20),
+  links: z.array(z.string().max(500)).max(100),
+  marginalia: z
+    .array(marginaliumSchema)
+    .max(200)
+    .refine((list) => new Set(list.map((m) => m.id)).size === list.length, "Duplicate marginalia ID"),
+  pinned: z.boolean().default(false),
+  wordCount: z.number().optional(),
+});
+
+function parse<T>(schema: z.ZodType<T>, data: unknown): T {
+  const result = schema.safeParse(data);
+  if (!result.success) throw new Error(result.error.issues[0]?.message ?? "Invalid input");
+  return result.data;
 }
 
-function validateNote(data: { title?: string; body?: string; tags?: string[]; links?: string[]; marginalia?: MarginaliaData[] }) {
-  if ((data.title ?? "").length > TITLE_MAX) throw new Error(`Title exceeds ${TITLE_MAX} characters`);
-  if ((data.body ?? "").length > BODY_MAX) throw new Error(`Note body exceeds ${BODY_MAX} characters`);
-  if ((data.tags ?? []).length > TAGS_MAX) throw new Error(`Too many tags (max ${TAGS_MAX})`);
-  if ((data.tags ?? []).some(t => t.length > TAG_MAX)) throw new Error(`Tag name too long`);
-  if ((data.links ?? []).length > LINKS_MAX) throw new Error(`Too many links`);
-  if ((data.marginalia ?? []).length > MARG_MAX) throw new Error(`Too many marginalia`);
-  const margIds = new Set<string>();
-  for (const m of (data.marginalia ?? [])) {
-    if (!m.id || typeof m.id !== "string" || !/^[a-z0-9_-]{1,50}$/i.test(m.id)) {
-      throw new Error("Invalid marginalia ID");
-    }
-    if (margIds.has(m.id)) throw new Error("Duplicate marginalia ID");
-    margIds.add(m.id);
-    if (typeof m.text !== "string") throw new Error("Invalid marginalia text");
-    if (m.text.length > 2000) {
-      throw new Error("Marginalia text too long (max 2000 characters)");
-    }
-  }
-}
+/* ── Mapping ── */
 
-type RawNote = {
-  _id: { toString(): string } | string;
-  title?: string;
-  body?: string;
-  tags?: string[];
-  links?: string[];
-  marginalia?: Array<{ _id: string; text: string; createdAt: number }>;
-  pinned?: boolean;
-  wordCount?: number;
-  createdAt: number;
-  updatedAt: number;
-};
+type NoteRow = typeof t.notes.$inferSelect;
 
-
-type WcCursor    = { wc: number; id: string };
-type AlphaCursor = { title: string; id: string };
-
-function encodeWcCursor(wc: number, id: string): string {
-  return Buffer.from(JSON.stringify({ wc, id })).toString("base64url");
-}
-function encodeAlphaCursor(title: string, id: string): string {
-  return Buffer.from(JSON.stringify({ title, id })).toString("base64url");
-}
-function decodeWcCursor(cursor: string): WcCursor | null {
-  try {
-    const d = JSON.parse(Buffer.from(cursor, "base64url").toString());
-    if (typeof d.wc === "number" && typeof d.id === "string" && mongoose.isValidObjectId(d.id)) return d;
-    return null;
-  } catch { return null; }
-}
-function decodeAlphaCursor(cursor: string): AlphaCursor | null {
-  try {
-    const d = JSON.parse(Buffer.from(cursor, "base64url").toString());
-    if (typeof d.title === "string" && typeof d.id === "string" && mongoose.isValidObjectId(d.id)) return d;
-    return null;
-  } catch { return null; }
-}
-
-function toNote(doc: RawNote): NoteData {
+function toNote(row: NoteRow): NoteData {
   return {
-    id: (doc._id as { toString(): string }).toString(),
-    title: doc.title ?? "",
-    body: doc.body ?? "",
-    tags: doc.tags ?? [],
-    links: doc.links ?? [],
-    marginalia: (doc.marginalia ?? []).map(m => ({
-      id: m._id as string,
-      text: m.text,
-      createdAt: m.createdAt,
-    })),
-    pinned: doc.pinned ?? false,
-    wordCount: doc.wordCount ?? 0,
-    createdAt: doc.createdAt,
-    updatedAt: doc.updatedAt,
+    id: row.id,
+    title: row.title,
+    body: row.body,
+    tags: row.tags,
+    links: row.links,
+    marginalia: row.marginalia,
+    pinned: row.pinned,
+    wordCount: row.wordCount,
+    createdAt: row.createdAt.getTime(),
+    updatedAt: row.updatedAt.getTime(),
   };
 }
 
-async function requireUser() {
-  const { userId } = await auth();
-  if (!userId) throw new Error("Unauthorized");
-  return userId;
-}
+/* ── Notes ── */
 
 const PAGE_SIZE = 20;
 
 export type NotesPage = { notes: NoteData[]; nextCursor: string | null };
 
-/* ── Notes ── */
+const cursorSchema = z.object({ k: z.union([z.number(), z.string()]), id: z.string() });
 
-export async function getNotes(cursor?: string, sort: string = "newest"): Promise<NotesPage> {
+export async function getNotes(cursor?: string, sortInput: string = "newest"): Promise<NotesPage> {
   const userId = await requireUser();
-  if (!VALID_SORTS.has(sort)) sort = "newest";
-  await connectToDatabase();
+  const sort: Sort = (SORTS as readonly string[]).includes(sortInput) ? (sortInput as Sort) : "newest";
 
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  let rawPage: any[];
-  let nextCursor: string | null = null;
-
-  if (sort === "wc") {
-    const parsed = cursor ? decodeWcCursor(cursor) : null;
-    if (cursor && !parsed) throw new Error("Invalid cursor");
-    const query: Record<string, unknown> = { userId };
-    if (parsed) {
-      query.$or = [
-        { wordCount: { $lt: parsed.wc } },
-        { wordCount: parsed.wc, _id: { $lt: new mongoose.Types.ObjectId(parsed.id) } },
-      ];
-    }
-    const docs = await NoteModel.find(query).sort({ wordCount: -1, _id: -1 }).limit(PAGE_SIZE + 1).lean();
-    const hasMore = docs.length > PAGE_SIZE;
-    rawPage = hasMore ? docs.slice(0, PAGE_SIZE) : docs;
-    if (hasMore) {
-      const last = rawPage[rawPage.length - 1];
-      nextCursor = encodeWcCursor(last.wordCount ?? 0, last._id.toString());
-    }
-
-  } else if (sort === "alpha") {
-    const parsed = cursor ? decodeAlphaCursor(cursor) : null;
-    if (cursor && !parsed) throw new Error("Invalid cursor");
-    const query: Record<string, unknown> = { userId };
-    if (parsed) {
-      query.$or = [
-        { title: { $gt: parsed.title } },
-        { title: parsed.title, _id: { $gt: new mongoose.Types.ObjectId(parsed.id) } },
-      ];
-    }
-    const docs = await NoteModel.find(query).sort({ title: 1, _id: 1 }).limit(PAGE_SIZE + 1).lean();
-    const hasMore = docs.length > PAGE_SIZE;
-    rawPage = hasMore ? docs.slice(0, PAGE_SIZE) : docs;
-    if (hasMore) {
-      const last = rawPage[rawPage.length - 1];
-      nextCursor = encodeAlphaCursor(last.title ?? "", last._id.toString());
-    }
-
-  } else {
-    if (cursor && !mongoose.isValidObjectId(cursor)) throw new Error("Invalid cursor");
-    const ascending = sort === "oldest";
-    const query: Record<string, unknown> = { userId };
-    if (cursor) {
-      query._id = ascending
-        ? { $gt: new mongoose.Types.ObjectId(cursor) }
-        : { $lt: new mongoose.Types.ObjectId(cursor) };
-    }
-    const docs = await NoteModel.find(query).sort({ _id: ascending ? 1 : -1 }).limit(PAGE_SIZE + 1).lean();
-    const hasMore = docs.length > PAGE_SIZE;
-    rawPage = hasMore ? docs.slice(0, PAGE_SIZE) : docs;
-    if (hasMore) nextCursor = rawPage[rawPage.length - 1]._id.toString();
+  let after: { k: number | string; id: string } | null = null;
+  if (cursor) {
+    const parsed = cursorSchema.safeParse(decodeCursor(cursor));
+    if (!parsed.success || !isUuid(parsed.data.id)) throw new Error("Invalid cursor");
+    after = parsed.data;
   }
 
-  return { notes: rawPage.map(toNote), nextCursor };
+  const n = t.notes;
+  // Keyset pagination on (sort key, id) so pages stay stable while notes change.
+  const plan = {
+    newest: {
+      order: [desc(n.createdAt), desc(n.id)],
+      after: (k: number | string, id: string) =>
+        sql`(${n.createdAt}, ${n.id}) < (${new Date(Number(k)).toISOString()}::timestamptz, ${id}::uuid)`,
+      key: (r: NoteRow) => r.createdAt.getTime(),
+    },
+    oldest: {
+      order: [asc(n.createdAt), asc(n.id)],
+      after: (k: number | string, id: string) =>
+        sql`(${n.createdAt}, ${n.id}) > (${new Date(Number(k)).toISOString()}::timestamptz, ${id}::uuid)`,
+      key: (r: NoteRow) => r.createdAt.getTime(),
+    },
+    wc: {
+      order: [desc(n.wordCount), desc(n.id)],
+      after: (k: number | string, id: string) => sql`(${n.wordCount}, ${n.id}) < (${Number(k)}, ${id}::uuid)`,
+      key: (r: NoteRow) => r.wordCount,
+    },
+    alpha: {
+      order: [asc(n.title), asc(n.id)],
+      after: (k: number | string, id: string) => sql`(${n.title}, ${n.id}) > (${String(k)}, ${id}::uuid)`,
+      key: (r: NoteRow) => r.title,
+    },
+  }[sort];
+
+  const rows = await db
+    .select()
+    .from(n)
+    .where(after ? and(eq(n.userId, userId), plan.after(after.k, after.id)) : eq(n.userId, userId))
+    .orderBy(...plan.order)
+    .limit(PAGE_SIZE + 1);
+
+  const page = rows.slice(0, PAGE_SIZE);
+  const last = page[page.length - 1];
+  const nextCursor = rows.length > PAGE_SIZE && last ? encodeCursor({ k: plan.key(last), id: last.id }) : null;
+
+  return { notes: page.map(toNote), nextCursor };
 }
 
-export async function createNote(
-  data: Pick<NoteData, "title" | "body">
-): Promise<NoteData> {
+export async function createNote(data: Pick<NoteData, "title" | "body">): Promise<NoteData> {
   const userId = await requireUser();
   await checkRateLimit(`${userId}:createNote`, 20, 60, { failOpen: true });
-  validateNote(data);
-  await connectToDatabase();
-  const now = Date.now();
-  const doc = await NoteModel.create({
-    userId,
-    title: data.title ?? "",
-    body: data.body ?? "",
-    tags: [],
-    links: [],
-    marginalia: [],
-    pinned: false,
-    wordCount: wc(data.body ?? ""),
-    createdAt: now,
-    updatedAt: now,
-  });
-  return toNote(doc.toObject());
+  const input = parse(noteCreateSchema, data);
+  // Millisecond-precision timestamps keep the keyset cursors exact.
+  const now = new Date();
+  const [row] = await db
+    .insert(t.notes)
+    .values({
+      userId,
+      title: input.title,
+      body: input.body,
+      wordCount: wc(input.body),
+      createdAt: now,
+      updatedAt: now,
+    })
+    .returning();
+  return toNote(row);
 }
 
-export async function updateNote(
-  id: string,
-  data: Omit<NoteData, "id" | "createdAt" | "updatedAt">
-): Promise<void> {
-  if (!mongoose.isValidObjectId(id)) throw new Error("Invalid note ID");
+export async function updateNote(id: string, data: Omit<NoteData, "id" | "createdAt" | "updatedAt">): Promise<void> {
+  if (!isUuid(id)) throw new Error("Invalid note ID");
   const userId = await requireUser();
   await checkRateLimit(`${userId}:updateNote`, 120, 60, { failOpen: true });
-  validateNote(data);
-  await connectToDatabase();
-  const updateResult = await NoteModel.updateOne(
-    { _id: id, userId },
-    {
-      $set: {
-        title: data.title,
-        body: data.body,
-        tags: data.tags,
-        links: data.links,
-        marginalia: data.marginalia.map(m => ({ _id: m.id, text: m.text, createdAt: m.createdAt })),
-        pinned: data.pinned ?? false,
-        wordCount: wc(data.body ?? ""),
-        updatedAt: Date.now(),
-      },
-    }
-  );
-  if (updateResult.matchedCount === 0) throw new Error("Note not found");
+  const input = parse(noteUpdateSchema, data);
+
+  const updated = await db
+    .update(t.notes)
+    .set({
+      title: input.title,
+      body: input.body,
+      tags: input.tags,
+      links: input.links,
+      marginalia: input.marginalia,
+      pinned: input.pinned,
+      wordCount: wc(input.body),
+      updatedAt: new Date(),
+    })
+    .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
+    .returning({ id: t.notes.id });
+  if (updated.length === 0) throw new Error("Note not found");
 }
 
 export async function deleteNote(id: string): Promise<void> {
-  if (!mongoose.isValidObjectId(id)) throw new Error("Invalid note ID");
+  if (!isUuid(id)) throw new Error("Invalid note ID");
   const userId = await requireUser();
   await checkRateLimit(`${userId}:deleteNote`, 20, 60, { failOpen: true });
-  await connectToDatabase();
-  const deleteResult = await NoteModel.deleteOne({ _id: id, userId });
-  if (deleteResult.deletedCount === 0) throw new Error("Note not found");
+  const deleted = await db
+    .delete(t.notes)
+    .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
+    .returning({ id: t.notes.id });
+  if (deleted.length === 0) throw new Error("Note not found");
 }
 
 export async function searchNotes(query: string): Promise<NoteData[]> {
   const userId = await requireUser();
-  const q = query.trim();
+  const q = typeof query === "string" ? query.trim() : "";
   if (!q || q.length > 500) throw new Error("Invalid search query");
   await checkRateLimit(`${userId}:searchNotes`, 30, 60, { failOpen: true });
-  await connectToDatabase();
-  const escaped = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const regex = new RegExp(escaped, "i");
-  const docs = await NoteModel.find({
-    userId,
-    $or: [{ title: regex }, { body: regex }],
-  })
-    .sort({ _id: -1 })
-    .limit(50)
-    .lean();
-  return (docs as unknown as RawNote[]).map(toNote);
+  const pattern = likeContains(q);
+  const rows = await db
+    .select()
+    .from(t.notes)
+    .where(and(eq(t.notes.userId, userId), or(ilike(t.notes.title, pattern), ilike(t.notes.body, pattern))))
+    .orderBy(desc(t.notes.createdAt))
+    .limit(50);
+  return rows.map(toNote);
 }
 
 /* ── User prefs ── */
 
+const DEFAULT_PREFS: PrefsData = { theme: "system", sort: "newest", flatCards: false, wcGoal: 200, customTags: [] };
+
 export async function getPrefs(): Promise<PrefsData> {
   const userId = await requireUser();
-  await connectToDatabase();
-  const doc = await UserPrefsModel.findOne({ userId }).lean();
-  if (!doc) return { theme: "system", sort: "newest", flatCards: false, wcGoal: 200, customTags: [] };
+  const [row] = await db.select().from(t.userPrefs).where(eq(t.userPrefs.userId, userId)).limit(1);
+  if (!row) return DEFAULT_PREFS;
   return {
-    theme: doc.theme ?? "system",
-    sort: doc.sort ?? "newest",
-    flatCards: doc.flatCards ?? false,
-    wcGoal: doc.wcGoal ?? 200,
-    customTags: (doc.customTags ?? []).map(t => ({ name: t.name, color: t.color })),
+    theme: row.theme,
+    sort: row.sort,
+    flatCards: row.flatCards,
+    wcGoal: row.wcGoal,
+    customTags: row.customTags,
   };
 }
 
 export async function updatePrefs(prefs: PrefsData): Promise<void> {
-  validatePrefs(prefs);
+  const input = parse(prefsSchema, prefs);
   const userId = await requireUser();
   await checkRateLimit(`${userId}:updatePrefs`, 10, 60, { failOpen: true });
-  await connectToDatabase();
-  await UserPrefsModel.updateOne(
-    { userId },
-    { $set: { theme: prefs.theme, sort: prefs.sort, flatCards: prefs.flatCards, wcGoal: prefs.wcGoal, customTags: prefs.customTags } },
-    { upsert: true }
-  );
+  await db
+    .insert(t.userPrefs)
+    .values({ userId, ...input })
+    .onConflictDoUpdate({ target: t.userPrefs.userId, set: input });
 }
-

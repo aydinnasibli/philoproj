@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
-import { getPhilosopherBySlug } from "@/sanity/queries";
+import { getPhilosopherBySlug } from "@/lib/content";
+import { inlineMediaUrl } from "@/lib/media-server";
 
 export const alt = "Philosopher card";
 export const size = { width: 1200, height: 630 };
@@ -11,7 +12,8 @@ function formatYear(y: number): string {
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const p = await getPhilosopherBySlug(slug);
+  const found = await getPhilosopherBySlug(slug);
+  const p = found && { ...found, avatarUrl: found.avatarUrl ? await inlineMediaUrl(found.avatarUrl) : "" };
 
   if (!p) {
     return new ImageResponse(

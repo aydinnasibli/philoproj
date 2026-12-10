@@ -2,73 +2,105 @@ import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 
 const isProtectedRoute = createRouteMatcher(["/my-notes(.*)"]);
+const isAdminPage = createRouteMatcher(["/admin(.*)"]);
+const isAdminApi = createRouteMatcher(["/api/admin(.*)"]);
 
-const clerkFapi =
-  process.env.NEXT_PUBLIC_CLERK_FAPI_URL ?? "https://*.clerk.accounts.dev";
+/**
+ * Clerk's Frontend API domain, read from the publishable key itself
+ * (pk_test_/pk_live_ + base64("<domain>$")), so no extra env var is needed:
+ * test keys → xxx.clerk.accounts.dev, production keys → clerk.yourdomain.com.
+ */
+function clerkFrontendApi(): string {
+  const encoded = (process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ?? "").split("_")[2];
+  if (encoded) {
+    try {
+      const host = atob(encoded).replace(/\$$/, "");
+      if (/^[a-z0-9.-]+$/i.test(host)) return `https://${host}`;
+    } catch {
+      // Malformed key — fall back below.
+    }
+  }
+  return "https://*.clerk.accounts.dev";
+}
+
+const clerkFapi = clerkFrontendApi();
+// Cloudflare's bot check + Clerk's fraud protection, required by Clerk's CSP guide
+// (clerk.com/docs/security/clerk-csp) — same as the xdigitale project.
+const clerkProtect = "https://challenges.cloudflare.com https://*.protect.clerk.com";
 const isDev = process.env.NODE_ENV === "development";
 
 // CSP note: `script-src` keeps `'unsafe-inline'` deliberately. Dropping it
 // requires either per-request nonces — which force every page to render
 // dynamically and break static generation / PPR (`cacheComponents`) — or
 // hash-based CSP via Next's experimental `sri`, which doesn't cover the inline
-// scripts injected by Clerk, Vercel Analytics, and Sanity Studio and would block
-// them. For a statically-rendered app this is the documented, accepted approach;
-// XSS risk is mitigated by the tight origin allowlist below, the non-script
-// directives (object-src/base-uri/frame-ancestors/form-action), and React's
-// auto-escaping (no dangerouslySetInnerHTML on user-controlled data).
-function buildCsp(isStudio: boolean): string {
-  return [
-    "default-src 'self'",
-    [
-      `script-src 'self' 'unsafe-inline'`,
-      // Sanity Studio requires eval at runtime; the rest of the app only in dev.
-      isDev || isStudio ? "'unsafe-eval'" : "",
-      isDev ? "http://localhost:8400" : "",
-      clerkFapi,
-      "https://challenges.cloudflare.com",
-      "https://va.vercel-scripts.com",
-    ]
-      .filter(Boolean)
-      .join(" "),
-    "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' blob: data: https://cdn.sanity.io https://img.clerk.com https://*.wikimedia.org",
-    "font-src 'self' data:",
-    [
-      "connect-src 'self'",
-      clerkFapi,
-      "https://*.sanity.io wss://*.sanity.io",
-      "https://*.sentry.io https://*.ingest.de.sentry.io",
-      "https://va.vercel-scripts.com",
-      isDev ? "http://localhost:8400" : "",
-    ].filter(Boolean).join(" "),
-    "worker-src 'self' blob:",
-    "frame-src 'self' https://challenges.cloudflare.com",
-    // Studio embeds itself (presentation/preview); the public app is never framed.
-    isStudio ? "frame-ancestors 'self'" : "frame-ancestors 'none'",
-    "object-src 'none'",
-    "base-uri 'self'",
-    "form-action 'self'",
-    ...(!isDev ? ["upgrade-insecure-requests"] : []),
-  ].join("; ");
-}
-
-const appCsp = buildCsp(false);
-const studioCsp = buildCsp(true);
+// scripts injected by Clerk and would block them. For a statically-rendered app
+// this is the documented, accepted approach; XSS risk is mitigated by the tight
+// origin allowlist below, the non-script directives (object-src/base-uri/
+// frame-ancestors/form-action), and React's auto-escaping.
+//
+// PostHog is served from our own origin via the /ingest rewrite, so it is
+// covered by 'self'.
+const csp = [
+  "default-src 'self'",
+  [
+    `script-src 'self' 'unsafe-inline'`,
+    isDev ? "'unsafe-eval'" : "",
+    clerkFapi,
+    clerkProtect,
+  ]
+    .filter(Boolean)
+    .join(" "),
+  "style-src 'self' 'unsafe-inline'",
+  // Portraits are served from our own origin (/media), so no Blob host is listed.
+  "img-src 'self' blob: data: https://img.clerk.com",
+  "font-src 'self' data:",
+  [
+    "connect-src 'self'",
+    clerkFapi,
+    "https://*.protect.clerk.com:*",
+    // Vercel Blob client uploads (admin portrait upload).
+    "https://vercel.com",
+  ].join(" "),
+  "worker-src 'self' blob:",
+  `frame-src 'self' ${clerkProtect}`,
+  "frame-ancestors 'none'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  ...(!isDev ? ["upgrade-insecure-requests"] : []),
+].join("; ");
 
 export default clerkMiddleware(async (auth, req) => {
   if (isProtectedRoute(req)) {
     await auth.protect();
   }
 
+  // Admin area: Clerk session must carry publicMetadata.role === "admin"
+  // (exposed via the custom session token claim `metadata`).
+  // Every admin page, server action and API route re-checks this on the server.
+  if (isAdminPage(req) || isAdminApi(req)) {
+    const { userId, sessionClaims } = await auth();
+    const isAdmin = sessionClaims?.metadata?.role === "admin";
+    if (!isAdmin) {
+      if (isAdminApi(req)) {
+        return NextResponse.json({ error: "Forbidden" }, { status: userId ? 403 : 401 });
+      }
+      if (!userId) {
+        await auth.protect();
+      }
+      return NextResponse.redirect(new URL("/", req.url));
+    }
+  }
+
   const response = NextResponse.next();
-  const isStudio = req.nextUrl.pathname.startsWith("/studio");
-  response.headers.set("Content-Security-Policy", isStudio ? studioCsp : appCsp);
+  response.headers.set("Content-Security-Policy", csp);
   return response;
 });
 
 export const config = {
   matcher: [
-    "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
+    // Skip Next internals, the PostHog proxy and static files.
+    "/((?!_next|ingest|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
     "/(api|trpc)(.*)",
     "/__clerk/(.*)",
   ],

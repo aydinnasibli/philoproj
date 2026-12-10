@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getSchoolsWithPhilosophers } from "@/sanity/queries";
+import { getEras, getSchoolsWithPhilosophers } from "@/lib/content";
 import LineageCanvasErrorBoundary from "@/components/lineage/LineageCanvasErrorBoundary";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
@@ -25,6 +25,6 @@ export const metadata: Metadata = {
 };
 
 export default async function LineagePage() {
-  const schools = await getSchoolsWithPhilosophers();
-  return <LineageCanvasErrorBoundary schools={schools} />;
+  const [schools, eras] = await Promise.all([getSchoolsWithPhilosophers(), getEras()]);
+  return <LineageCanvasErrorBoundary schools={schools} eras={eras} />;
 }

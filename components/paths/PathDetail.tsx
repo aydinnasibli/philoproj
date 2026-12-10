@@ -156,7 +156,7 @@ export default function PathDetail({
                 >
                   {step.philosopher.avatarUrl && (
                     <div className="relative w-7 h-7 rounded-full overflow-hidden shrink-0">
-                      <Image src={step.philosopher.avatarUrl} alt={step.philosopher.name} fill sizes="28px" className="object-cover" />
+                      <Image src={step.philosopher.avatarUrl} alt="" fill sizes="28px" className="object-cover" />
                     </div>
                   )}
                   <span className="font-serif italic text-sm text-zinc-950 dark:text-stone-100 group-hover:text-[#c47029] transition-colors">

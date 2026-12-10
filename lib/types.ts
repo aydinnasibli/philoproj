@@ -29,6 +29,8 @@ export type PhilosopherListItem = {
   shortSummary: string;
 };
 
+export type ThinkerIndexItem = PhilosopherListItem & { eraSlug: string; connections: number };
+
 export type EraWithPhilosophers = {
   _id: string;
   title: string;
@@ -62,8 +64,23 @@ export type FullPhilosopher = {
   eraTitle: string;
   eraSlug: string;
   eraId: string;
-  mentors: { _id: string; name: string; slug: string; avatarUrl: string; coreBranch: string }[];
-  students: { _id: string; name: string; slug: string; avatarUrl: string; coreBranch: string }[];
+  mentors: PersonRef[];
+  students: PersonRef[];
+  /** Indirect influences on this thinker (not teachers). */
+  influencedBy: PersonRef[];
+  /** Thinkers this one influenced (not students). */
+  influenced: PersonRef[];
+  schools: { _id: string; title: string; slug: string; eraRange: string; tagline?: string }[];
+};
+
+export type PersonRef = {
+  _id: string;
+  name: string;
+  slug: string;
+  avatarUrl: string;
+  coreBranch: string;
+  birthYear?: number;
+  deathYear?: number;
 };
 
 export type LineageNode = PhilosopherNode & {
@@ -96,11 +113,24 @@ export type SchoolWithPhilosophers = {
   networkY?: number;
   description: string;
   coreIdeas: string[];
-  philosophers: { _id: string; name: string; slug: string; avatarUrl: string; coreBranch: string }[];
-  keyThinkers: { _id: string; name: string; slug: string; avatarUrl: string; coreBranch: string }[];
+  philosophers: SchoolMember[];
+  keyThinkers: SchoolMember[];
   influencedBy: { _id: string; title: string; slug: string }[];
   influencedTo: { _id: string; title: string; slug: string }[];
 };
+
+export type SchoolMember = {
+  _id: string;
+  name: string;
+  slug: string;
+  avatarUrl: string;
+  coreBranch: string;
+  birthYear?: number;
+  deathYear?: number;
+};
+
+/** An era as a span of time (used for the bands and labels on the Lineage time ruler). */
+export type EraBand = { _id: string; title: string; slug: string; startYear?: number; endYear?: number };
 
 // ── Learning Paths ──────────────────────────────────────────────────────────
 

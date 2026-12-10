@@ -18,10 +18,16 @@ export default function DialogueClient({
   isAuthenticated,
   initialConversations,
   philosophers,
+  startWith,
+  startQuestion,
 }: {
   isAuthenticated: boolean;
   initialConversations: ConversationListItem[];
   philosophers: PhilosopherListItem[];
+  /** Slug of a thinker to start a new dialogue with (from /dialogue?with=<slug>). */
+  startWith?: string;
+  /** A question typed on the thinker page; it waits in the input until the reader sends it. */
+  startQuestion?: string;
 }) {
   const [conversations, setConversations] = useState(initialConversations);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -31,7 +37,10 @@ export default function DialogueClient({
     slug: string;
     name: string;
     avatarUrl: string;
-  } | null>(null);
+  } | null>(() => {
+    const p = startWith ? philosophers.find((x) => x.slug === startWith) : undefined;
+    return p ? { slug: p.slug, name: p.name, avatarUrl: p.avatarUrl } : null;
+  });
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [loadingConversation, setLoadingConversation] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -40,14 +49,18 @@ export default function DialogueClient({
   // switches/clears the conversation or the component unmounts.
   const abortRef = useRef<AbortController | null>(null);
   useEffect(() => () => abortRef.current?.abort(), []);
+  // Only the latest conversation request may update the screen (switching fast could show the wrong chat).
+  const loadSeqRef = useRef(0);
 
   const selectConversation = useCallback(async (id: string) => {
     abortRef.current?.abort();
+    const seq = ++loadSeqRef.current;
     setIsStreaming(false);
     setLoadingConversation(true);
     setError(null);
     try {
       const conv = await getConversation(id);
+      if (seq !== loadSeqRef.current) return;
       if (conv) {
         setSelectedId(conv.id);
         setMessages(conv.messages);
@@ -60,15 +73,17 @@ export default function DialogueClient({
         setSidebarOpen(false);
       }
     } catch {
-      setError("Failed to load conversation");
+      if (seq === loadSeqRef.current) setError("Failed to load conversation");
     } finally {
-      setLoadingConversation(false);
+      if (seq === loadSeqRef.current) setLoadingConversation(false);
     }
   }, [philosophers]);
 
   const startNewDialogue = useCallback(
     (philosopher: PhilosopherListItem) => {
       abortRef.current?.abort();
+      loadSeqRef.current++; // drop any conversation still loading
+      setLoadingConversation(false);
       setIsStreaming(false);
       setError(null);
       // Defer DB creation until the first message is actually sent, so picking a
@@ -87,6 +102,8 @@ export default function DialogueClient({
 
   const handleNewDialogue = useCallback(() => {
     abortRef.current?.abort();
+    loadSeqRef.current++; // drop any conversation still loading
+    setLoadingConversation(false);
     setIsStreaming(false);
     setSelectedId(null);
     setMessages([]);
@@ -252,7 +269,7 @@ export default function DialogueClient({
 
   if (!isAuthenticated) {
     return (
-      <div className="relative flex h-screen items-center justify-center flex-col gap-5 text-center p-10 bg-stone-100 dark:bg-stone-900 overflow-hidden">
+      <div className="relative flex h-page items-center justify-center flex-col gap-5 text-center p-10 bg-stone-100 dark:bg-stone-900 overflow-hidden">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 flex flex-col justify-center gap-5 px-6 md:px-24 opacity-[0.07] blur-[2px] select-none"
@@ -295,7 +312,8 @@ export default function DialogueClient({
   }
 
   return (
-    <div className="flex h-screen bg-stone-100 dark:bg-stone-900 overflow-hidden">
+    // Phones: fixed between the top bar and bottom menu (inside <main>'s padding the input ended up under the menu).
+    <div className="flex max-md:fixed max-md:inset-x-0 max-md:top-(--mobile-header-h) max-md:bottom-(--mobile-nav-h) md:h-screen bg-stone-100 dark:bg-stone-900 overflow-hidden">
       {/* Mobile sidebar toggle */}
       <button
         onClick={() => setSidebarOpen(!sidebarOpen)}
@@ -332,7 +350,7 @@ export default function DialogueClient({
       {/* Sidebar */}
       <aside
         className={`
-          fixed md:static inset-y-0 left-0 z-40
+          fixed md:static top-(--mobile-header-h) bottom-(--mobile-nav-h) left-0 z-40
           w-72 bg-stone-50 dark:bg-stone-900
           border-r border-stone-300 dark:border-stone-700
           flex flex-col
@@ -421,7 +439,7 @@ export default function DialogueClient({
           <>
             {/* Chat header */}
             <div
-              className="animate-fade-down px-6 py-3 border-b border-stone-300 dark:border-stone-700 flex items-center gap-3 shrink-0 bg-stone-50 dark:bg-stone-900"
+              className="animate-fade-down pl-16 pr-6 md:px-6 py-3 border-b border-stone-300 dark:border-stone-700 flex items-center gap-3 shrink-0 bg-stone-50 dark:bg-stone-900"
             >
               {selectedPhilosopher.avatarUrl && (
                 <Image
@@ -464,6 +482,7 @@ export default function DialogueClient({
               onSend={handleSend}
               disabled={isStreaming}
               philosopherName={selectedPhilosopher.name}
+              initialValue={selectedPhilosopher.slug === startWith ? startQuestion : undefined}
             />
           </>
         ) : (

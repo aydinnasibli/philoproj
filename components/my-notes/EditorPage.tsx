@@ -4,13 +4,11 @@ import { useState, useEffect, useRef, useMemo, useTransition, useCallback } from
 import { updateNote as updateNoteAction } from "@/app/my-notes/actions";
 import type { Note, Prefs } from "./types";
 import { TAG_STYLES, FALLBACK_STYLE } from "./tag-styles";
-import { allTags, tagStyle, timeAgo, wc, readTime, genId } from "./utils";
+import { allTags, tagStyle, timeAgo, wc, readTime, genId, isTempNoteId, notePayload } from "./utils";
 import { MarkdownView } from "./MarkdownView";
 import { ExportMenu } from "./ExportMenu";
 
-function buildPayload(n: Note) {
-  return { title: n.title, body: n.body, tags: n.tags, links: n.links, marginalia: n.marginalia, pinned: n.pinned ?? false, wordCount: wc(n.body ?? "") };
-}
+const buildPayload = notePayload;
 
 export function EditorPage({ note, onChange, onClose, onDelete, allNotes, onOpen, prefs }: {
   note: Note; onChange: (n: Note) => void; onClose: () => void; onDelete: () => void;
@@ -50,15 +48,17 @@ export function EditorPage({ note, onChange, onClose, onDelete, allNotes, onOpen
     onChange(updated);
     pendingRef.current = updated;
     if (saveTimer.current) clearTimeout(saveTimer.current);
+    // A brand-new note has a "tmp_" id until the server creates it; MyNotesClient saves those edits afterwards.
+    if (isTempNoteId(updated.id)) return;
     saveTimer.current = setTimeout(() => doSave(updated), 600);
   }, [note, onChange, doSave]);
 
   const handleClose = useCallback(() => {
     if (saveTimer.current) { clearTimeout(saveTimer.current); saveTimer.current = null; }
-    if (pendingRef.current) {
+    if (pendingRef.current && !isTempNoteId(pendingRef.current.id)) {
       updateNoteAction(pendingRef.current.id, buildPayload(pendingRef.current)).catch(() => {});
-      pendingRef.current = null;
     }
+    pendingRef.current = null;
     onClose();
   }, [onClose]);
 
@@ -67,6 +67,7 @@ export function EditorPage({ note, onChange, onClose, onDelete, allNotes, onOpen
     const previous = note;
     const updated = { ...note, pinned: !note.pinned, updatedAt: Date.now() };
     onChange(updated);
+    if (isTempNoteId(updated.id)) return; // saved by MyNotesClient once the note exists on the server
     startTransition(async () => {
       try { await updateNoteAction(updated.id, buildPayload(updated)); }
       catch { onChange(previous); setSaveStatus("error"); setTimeout(() => setSaveStatus(s => s === "error" ? "idle" : s), 3000); }
@@ -84,10 +85,10 @@ export function EditorPage({ note, onChange, onClose, onDelete, allNotes, onOpen
     setSaveStatus("idle"); // eslint-disable-line react-hooks/set-state-in-effect -- reset on note switch
     return () => {
       if (saveTimer.current) { clearTimeout(saveTimer.current); saveTimer.current = null; }
-      if (pendingRef.current) {
+      if (pendingRef.current && !isTempNoteId(pendingRef.current.id)) {
         updateNoteAction(pendingRef.current.id, buildPayload(pendingRef.current)).catch(() => {});
-        pendingRef.current = null;
       }
+      pendingRef.current = null;
     };
   }, [note.id]);
 

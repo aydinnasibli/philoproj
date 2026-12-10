@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero 1 · Cleaned-up diagram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
+<link rel="stylesheet" href="t2-shared.css">
+<script src="data.js"></script>
+<script src="t2-shared.js"></script>
+<style>
+  /* Hero 1: same diagram, cleaned up. No box, one centre, everything wired to the portrait. */
+  .lin{padding:clamp(18px,2vw,32px) 0 clamp(48px,4.4vw,72px)}
+  .lg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:clamp(88px,11vw,260px);align-items:center}
+  .wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+  .wire{fill:none;stroke:#52525b;stroke-width:1.5;stroke-dasharray:5 5;transition:opacity .25s,stroke .25s}
+  .wire.m{stroke:#18181b;stroke-width:1.9;stroke-dasharray:none}
+  .lg.focus .wire{opacity:.16}
+  .lg.focus .wire.on{opacity:1;stroke:var(--ink)}
+
+  .side{position:relative;z-index:1;display:flex;flex-direction:column;gap:22px;min-width:0;align-self:start}
+  .before{align-items:flex-end;text-align:right}
+  .side-h{margin:0 0 -6px;font-family:var(--cinzel);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#52525b}
+  .grp-l{display:flex;align-items:center;gap:9px;margin:0 0 4px;font-size:10.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--meta);white-space:nowrap}
+  .before .grp-l{flex-direction:row-reverse}
+  .grp ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+  .before .grp ul{align-items:flex-end}
+  .node{display:flex;align-items:center;gap:14px;min-height:56px;padding:4px 8px;margin:0 -8px;border-radius:6px;transition:background .2s}
+  .before .node{flex-direction:row-reverse}
+  .node:hover,.node:focus-visible{background:rgba(250,250,249,.95)}
+  .node .face{transition:box-shadow .25s}
+  .node:hover .face,.node:focus-visible .face{box-shadow:0 0 0 2px var(--canvas),0 0 0 3px var(--ink)}
+  .node b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(19px,1.2vw,22px);line-height:1.15;color:var(--ink)}
+  .node small{display:block;font-size:11.5px;letter-spacing:.04em;color:var(--meta);margin-top:3px;white-space:nowrap}
+  .node.big b{font-size:clamp(24px,1.7vw,30px)}
+  .node.big small{font-size:12px}
+  .none{margin:0;font-family:var(--serif);font-style:italic;font-size:17px;color:#71717a;max-width:16em}
+
+  .center{position:relative;z-index:1}
+  .center .portrait{width:clamp(168px,13vw,290px)}
+  .title{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:clamp(22px,2vw,30px)}
+  .title h1{font-style:italic;font-size:clamp(64px,6vw,108px);line-height:.92;letter-spacing:-.03em;margin:16px 0 12px;text-wrap:balance;max-width:12em}
+  .title h1.long{font-size:clamp(48px,4.4vw,80px)}
+  .title .q{margin:clamp(18px,1.8vw,26px) 0 clamp(22px,2vw,30px);max-width:30em;font-family:var(--serif);font-style:italic;font-size:clamp(22px,1.75vw,30px);line-height:1.3;color:var(--ink-2);text-wrap:balance}
+  .title .q p{margin:0}
+  .title .acts{justify-content:center}
+
+  /* Tablet and phone: no wires; centre first, then before / after as two lists */
+  @media (max-width:1100px){
+    .lg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,5vw,48px);row-gap:36px;align-items:start}
+    .wires{display:none}
+    .center{grid-column:1/-1;grid-row:1;justify-self:center}
+    .center .portrait{width:150px}
+    .title{grid-row:2;margin-top:0}
+    .before{grid-row:3;align-items:stretch;text-align:left}
+    .after{grid-row:3}
+    .before .grp-l{flex-direction:row}
+    .before .grp ul{align-items:stretch}
+    .before .node{flex-direction:row}
+    .side{padding-top:18px;border-top:1px solid rgba(9,9,11,.12)}
+    .side-h{margin:0}
+  }
+  @media (max-width:767px){
+    .lg{grid-template-columns:minmax(0,1fr);row-gap:28px}
+    .after{grid-row:4}
+    .center .portrait{width:128px}
+    .title h1{font-size:clamp(48px,14vw,64px)}
+    .title h1.long{font-size:clamp(38px,10vw,48px)}
+    .title .q{font-size:21px}
+    .node.big b{font-size:22px}
+  }
+</style>
+</head>
+<body data-hero="1">
+<div id="side"></div>
+<div class="with-sidebar">
+  <div class="wrap">
+    <div class="top"><nav class="crumbs" aria-label="Breadcrumb"><ol id="crumbs"></ol></nav></div>
+    <section class="lin" id="hero" aria-labelledby="pname">
+      <div class="lg" id="lg"></div>
+    </section>
+    <div id="below"></div>
+  </div>
+</div>
+<script>
+const { $, $$, call, medal, glyph, go, portrait, eraChip, metaLine, actions, quote, LM } = T2;
+const { fmtLifeApp, shortName } = LM;
+
+const node = (p, big, kind) =>
+  `<li><a class="node${big ? " big" : ""}" ${go(p)} data-kind="${kind}">${medal(p, big ? 64 : 46)}<span><b>${shortName(p)}</b><small>${fmtLifeApp(p)}</small></span></a></li>`;
+const group = (label, list, big, kind, dashed) => list.length
+  ? `<div class="grp"><p class="grp-l">${glyph(dashed)}${label}</p><ul>${list.map((p) => node(p, big, kind)).join("")}</ul></div>` : "";
+
+T2.start({
+  render(t, c) {
+    const first = call(t);
+    const before = group("Learned from", c.teachers, true, "m-in", false) + group("Drew on", c.drewOn, false, "in", true);
+    const after = group("Taught", c.students, true, "m-out", false) + group("Went on to shape", c.shaped, false, "out", true);
+    $("#lg").innerHTML = `<svg class="wires" id="wires" aria-hidden="true"></svg>
+      <div class="side before"><p class="side-h">Before ${first}</p>${before || `<p class="none">No earlier thinker in the archive.</p>`}</div>
+      <div class="center" id="center">${portrait(t)}</div>
+      <div class="side after"><p class="side-h">After ${first}</p>${after || `<p class="none">No later thinker in the archive yet.</p>`}</div>
+      <header class="title swap">${eraChip(t)}<h1 id="pname"${t.name.length > 14 ? ' class="long"' : ""}>${t.name}</h1>
+        <p class="meta-line">${metaLine(t)}</p>
+        ${t.quote ? `<blockquote class="q">${quote(t)}</blockquote>` : `<div style="height:28px"></div>`}
+        <div class="acts">${actions(t)}</div></header>`;
+    const lg = $("#lg");
+    $$(".node", lg).forEach((n) => {
+      const on = () => { lg.classList.add("focus"); $$(".wire").forEach((w) => w.classList.toggle("on", w.dataset.slug === n.dataset.go)); };
+      const off = () => lg.classList.remove("focus");
+      n.addEventListener("mouseenter", on); n.addEventListener("focus", on);
+      n.addEventListener("mouseleave", off); n.addEventListener("blur", off);
+    });
+  },
+  layout() {
+    const lg = $("#lg"), svg = $("#wires");
+    if (!svg || getComputedStyle(svg).display === "none") return;
+    const S = lg.getBoundingClientRect(), P = $("#center .portrait").getBoundingClientRect();
+    const pl = P.left - S.left, pr = P.right - S.left, pt = P.top - S.top, ph = P.height;
+    const curve = (x1, y1, x2, y2) => { const k = (x2 - x1) * 0.55; return `M${x1} ${y1}C${x1 + k} ${y1} ${x2 - k} ${y2} ${x2} ${y2}`; };
+    let out = `<defs><marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 2L10 6L2 10" fill="none" stroke="#18181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>`;
+    for (const side of ["before", "after"]) {
+      const nodes = $$(`.${side} .node`, lg);
+      nodes.forEach((n, i) => {
+        const f = n.querySelector(".face").getBoundingClientRect(), cy = (f.top + f.bottom) / 2 - S.top;
+        const k = n.dataset.kind, m = k.startsWith("m");
+        // targets spread down the portrait's edge in the same order as the names, so lines never cross
+        const ty = nodes.length === 1 ? pt + ph * 0.5 : pt + ph * (0.3 + (0.42 * i) / (nodes.length - 1));
+        const d = side === "before" ? curve(f.right - S.left + 10, cy, pl - 4, ty) : curve(pr + 4, ty, f.left - S.left - 10, cy);
+        out += `<path class="wire${m ? " m" : ""}" data-slug="${n.dataset.go}" d="${d}" marker-end="url(#ah)"/>`;
+      });
+    }
+    svg.innerHTML = out;
+  },
+});
+</script>
+</body>
+</html>

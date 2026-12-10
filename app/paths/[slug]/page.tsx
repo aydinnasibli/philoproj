@@ -1,4 +1,4 @@
-import { getLearningPathBySlug, getLearningPathSlugs } from "@/sanity/queries";
+import { getLearningPathBySlug, getLearningPathSlugs } from "@/lib/content";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";

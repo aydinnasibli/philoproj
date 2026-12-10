@@ -28,7 +28,7 @@ function SkRow({ i }: { i: number }) {
 
 export default function Loading() {
   return (
-    <div className="min-h-screen animate-pulse">
+    <div className="min-h-page animate-pulse">
       <div className="max-w-[1100px] mx-auto px-4 md:px-12 pt-16 md:pt-16 pb-24 md:pb-24">
         <div className="mb-10 md:mb-14">
           <div className="w-48 h-[clamp(2.2rem,4vw,3.2rem)] rounded-sm bg-zinc-950/8 dark:bg-stone-100/8 animate-pulse" />

@@ -1,10 +1,9 @@
 "use server";
 
-import { auth } from "@clerk/nextjs/server";
-import mongoose from "mongoose";
-import { connectToDatabase } from "@/db/mongoose";
-import ConversationModel from "@/db/models/Conversation";
+import { and, asc, desc, eq, sql } from "drizzle-orm";
+import { db, t } from "@/db";
 import { checkRateLimit } from "@/lib/rateLimit";
+import { isUuid, requireUser } from "@/lib/server-utils";
 
 /* ── Serialisable types shared with client ── */
 export type MessageData = {
@@ -30,86 +29,86 @@ export type ConversationListItem = {
   updatedAt: number;
 };
 
-async function requireUser() {
-  const { userId } = await auth();
-  if (!userId) throw new Error("Unauthorized");
-  return userId;
-}
-
 export async function getConversations(): Promise<ConversationListItem[]> {
   const userId = await requireUser();
-  await connectToDatabase();
-  const docs = await ConversationModel.find({ userId })
-    .sort({ updatedAt: -1 })
-    .limit(50)
-    .select("philosopherSlug philosopherName messages updatedAt")
-    .lean();
+  const c = t.conversations;
+  const rows = await db
+    .select({
+      id: c.id,
+      philosopherSlug: c.philosopherSlug,
+      philosopherName: c.philosopherName,
+      updatedAt: c.updatedAt,
+      messageCount: sql<number>`(select count(*)::int from ${t.conversationMessages} where ${t.conversationMessages}.conversation_id = ${t.conversations}.id)`,
+    })
+    .from(c)
+    .where(eq(c.userId, userId))
+    .orderBy(desc(c.updatedAt))
+    .limit(50);
 
-  return docs.map((d) => ({
-    id: (d._id as mongoose.Types.ObjectId).toString(),
-    philosopherSlug: d.philosopherSlug,
-    philosopherName: d.philosopherName,
-    messageCount: d.messages?.length ?? 0,
-    updatedAt: d.updatedAt,
-  }));
+  return rows.map((r) => ({ ...r, updatedAt: r.updatedAt.getTime() }));
 }
 
 export async function getConversation(id: string): Promise<ConversationData | null> {
-  if (!mongoose.isValidObjectId(id)) throw new Error("Invalid conversation ID");
+  if (!isUuid(id)) throw new Error("Invalid conversation ID");
   const userId = await requireUser();
-  await connectToDatabase();
-  const doc = await ConversationModel.findOne({ _id: id, userId }).lean();
-  if (!doc) return null;
+
+  const [conversation] = await db
+    .select()
+    .from(t.conversations)
+    .where(and(eq(t.conversations.id, id), eq(t.conversations.userId, userId)))
+    .limit(1);
+  if (!conversation) return null;
+
+  const messages = await db
+    .select({
+      role: t.conversationMessages.role,
+      content: t.conversationMessages.content,
+      createdAt: t.conversationMessages.createdAt,
+    })
+    .from(t.conversationMessages)
+    .where(eq(t.conversationMessages.conversationId, id))
+    .orderBy(asc(t.conversationMessages.id));
 
   return {
-    id: (doc._id as mongoose.Types.ObjectId).toString(),
-    philosopherSlug: doc.philosopherSlug,
-    philosopherName: doc.philosopherName,
-    messages: (doc.messages ?? []).map((m) => ({
-      role: m.role,
-      content: m.content,
-      createdAt: m.createdAt,
-    })),
-    createdAt: doc.createdAt,
-    updatedAt: doc.updatedAt,
+    id: conversation.id,
+    philosopherSlug: conversation.philosopherSlug,
+    philosopherName: conversation.philosopherName,
+    messages: messages.map((m) => ({ ...m, createdAt: m.createdAt.getTime() })),
+    createdAt: conversation.createdAt.getTime(),
+    updatedAt: conversation.updatedAt.getTime(),
   };
 }
 
-export async function createConversation(
-  philosopherSlug: string,
-  philosopherName: string
-): Promise<ConversationData> {
+export async function createConversation(philosopherSlug: string, philosopherName: string): Promise<ConversationData> {
   const userId = await requireUser();
   await checkRateLimit(`${userId}:createConversation`, 20, 3600, { failOpen: true });
-  if (!philosopherSlug || !philosopherName) throw new Error("Missing philosopher data");
-  if (philosopherSlug.length > 200 || philosopherName.length > 200)
-    throw new Error("Invalid philosopher data");
+  if (typeof philosopherSlug !== "string" || typeof philosopherName !== "string" || !philosopherSlug || !philosopherName) {
+    throw new Error("Missing philosopher data");
+  }
+  if (philosopherSlug.length > 200 || philosopherName.length > 200) throw new Error("Invalid philosopher data");
 
-  await connectToDatabase();
-  const now = Date.now();
-  const doc = await ConversationModel.create({
-    userId,
-    philosopherSlug,
-    philosopherName,
-    messages: [],
-    createdAt: now,
-    updatedAt: now,
-  });
+  const [row] = await db
+    .insert(t.conversations)
+    .values({ userId, philosopherSlug, philosopherName })
+    .returning();
 
   return {
-    id: (doc._id as mongoose.Types.ObjectId).toString(),
-    philosopherSlug: doc.philosopherSlug,
-    philosopherName: doc.philosopherName,
+    id: row.id,
+    philosopherSlug: row.philosopherSlug,
+    philosopherName: row.philosopherName,
     messages: [],
-    createdAt: doc.createdAt,
-    updatedAt: doc.updatedAt,
+    createdAt: row.createdAt.getTime(),
+    updatedAt: row.updatedAt.getTime(),
   };
 }
 
 export async function deleteConversation(id: string): Promise<void> {
-  if (!mongoose.isValidObjectId(id)) throw new Error("Invalid conversation ID");
+  if (!isUuid(id)) throw new Error("Invalid conversation ID");
   const userId = await requireUser();
-  await connectToDatabase();
-  const result = await ConversationModel.deleteOne({ _id: id, userId });
-  if (result.deletedCount === 0) throw new Error("Conversation not found");
+  // Messages are removed by ON DELETE CASCADE.
+  const deleted = await db
+    .delete(t.conversations)
+    .where(and(eq(t.conversations.id, id), eq(t.conversations.userId, userId)))
+    .returning({ id: t.conversations.id });
+  if (deleted.length === 0) throw new Error("Conversation not found");
 }

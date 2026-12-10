@@ -25,7 +25,7 @@ export default function DirectoryList({ philosophers }: Props) {
 
   if (philosophers.length === 0) {
     return (
-      <div className="min-h-screen">
+      <div className="min-h-page">
         <div className="max-w-[1100px] mx-auto px-4 md:px-12 pt-6 md:pt-16 pb-16 md:pb-24 text-slate-500 dark:text-stone-400 font-serif italic">
           No philosophers found. Run <code>npm run seed</code>.
         </div>
@@ -34,7 +34,7 @@ export default function DirectoryList({ philosophers }: Props) {
   }
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-page">
       <div className="max-w-[1100px] mx-auto px-4 md:px-12 pt-6 md:pt-16 pb-16 md:pb-24">
         <DirectoryListHeader count={philosophers.length} />
 

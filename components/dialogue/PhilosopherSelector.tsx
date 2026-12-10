@@ -47,7 +47,7 @@ export default function PhilosopherSelector({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search philosophers..."
-            className="w-full px-4 py-2.5 rounded-sm font-sans text-sm bg-stone-50 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-zinc-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 outline-none focus-visible:border-zinc-500 dark:focus-visible:border-zinc-500 transition-[border-color] duration-150"
+            className="w-full px-4 py-2.5 rounded-sm font-sans text-base md:text-sm bg-stone-50 dark:bg-stone-800 border border-stone-300 dark:border-stone-700 text-zinc-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 outline-none focus-visible:border-zinc-500 dark:focus-visible:border-zinc-500 transition-[border-color] duration-150"
           />
         </div>
 
@@ -63,7 +63,7 @@ export default function PhilosopherSelector({
               {philosopher.avatarUrl ? (
                 <Image
                   src={philosopher.avatarUrl}
-                  alt={philosopher.name}
+                  alt=""
                   width={48}
                   height={48}
                   className="size-12 rounded-full object-cover border border-stone-300 dark:border-stone-700 group-hover:border-zinc-500 dark:group-hover:border-zinc-500 transition-[border-color] duration-150"

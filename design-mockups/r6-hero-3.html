@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round 6 · Hero 3 · Measured in years</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
+<link rel="stylesheet" href="t2-shared.css">
+<link rel="stylesheet" href="r6-shared.css">
+<script src="data.js"></script>
+<script src="t2-shared.js"></script>
+<script src="r6-shared.js"></script>
+<style>
+  /* Option 3: the rows are rulers. Distance from the thinker = years between births.
+     Earlier thinkers sit up and to the left, later ones down and to the right, so the eye runs diagonally through the thinker. */
+  .r3{position:relative;padding:clamp(14px,1.4vw,24px) 0 clamp(36px,3.4vw,56px)}
+  .r3-top,.r3-bot{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:0}
+  .strip{position:relative}
+  .lanes{position:relative}
+  .lanes li{position:absolute;top:0;left:0}
+  .lanes ul{list-style:none;margin:0;padding:0}
+  /* upright tiles: face on top, so each one sits right over its year on the ruler */
+  .strip .r6-tile{flex-direction:column;align-items:center;text-align:center;gap:6px;width:clamp(124px,9vw,176px);padding:8px 4px 10px}
+  .strip .r6-tile .rel{justify-content:center;margin-top:4px}
+  .strip .r6-tile small{white-space:normal}
+  .strip .r6-tile .gap{margin-top:3px}
+  .ruler{position:relative;height:34px}
+  .ruler::before{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(9,9,11,.32)}
+  .before .ruler::before{bottom:20px}
+  .after .ruler::before{top:14px}
+  .tk{position:absolute;width:1px;height:7px;background:rgba(9,9,11,.4)}
+  .before .tk{bottom:20px}
+  .after .tk{top:8px}
+  .tk span{position:absolute;left:0;transform:translateX(-50%);font-size:11px;letter-spacing:.05em;color:var(--meta);white-space:nowrap}
+  .before .tk span{top:10px}
+  .after .tk span{top:12px}
+  .tk.zero{width:2px;height:13px;background:#18181b}
+  .ruler-cap{margin:0;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#3f3f46}
+  .before .ruler-cap{text-align:left;margin-bottom:8px}
+  .after .ruler-cap{text-align:right;margin-top:10px}
+  .tk.hush span{visibility:hidden}
+  .side-note{align-self:end;justify-self:start;max-width:30em;padding:0 0 40px clamp(48px,5vw,110px)}
+  .side-note .eyebrow{display:block;margin-bottom:10px;font-size:10.5px;color:#71717a}
+  .side-note p{margin:0;font-family:var(--serif);font-size:clamp(18px,1.2vw,22px);line-height:1.5;color:var(--ink);text-wrap:pretty}
+  .r3-bot .side-note{align-self:start;justify-self:end;text-align:right;padding:40px clamp(48px,5vw,110px) 0 0}
+  .side-note .q{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(22px,1.6vw,30px);line-height:1.3;color:var(--ink-2);text-wrap:pretty}
+  .side-note .q p{margin:0}
+  .r3-mid{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;margin:clamp(30px,2.6vw,50px) auto}
+  .r3-mid .portrait{width:clamp(112px,8vw,210px)}
+  .r3-mid h1{font-style:italic;font-size:clamp(60px,5.6vw,128px);line-height:.92;letter-spacing:-.03em;margin:16px 0 10px;text-wrap:balance;max-width:11em}
+  .r3-mid h1.long{font-size:clamp(46px,4vw,84px)}
+  .r3-mid .acts{margin-top:clamp(16px,1.4vw,24px)}
+  .empty-strip{padding:20px 0}
+
+  @media (max-width:1100px){
+    .r6-wires{display:none}
+    .r3-top,.r3-bot{grid-template-columns:minmax(0,1fr)}
+    .side-note,.r3-bot .side-note{justify-self:stretch;text-align:left;max-width:none;padding:24px 0 0}
+    .r3-top .side-note{order:3}
+    .r3-bot .side-note{order:3}
+    .r3-mid{margin:28px auto}
+  }
+  @media (max-width:767px){
+    .lanes{height:auto!important}
+    .lanes li{position:static;transform:none!important}
+    .lanes ul{display:flex;flex-direction:column;gap:4px}
+    .strip .r6-tile{flex-direction:row;align-items:center;text-align:left;width:auto;padding:6px 12px 6px 6px}
+    .strip .r6-tile .rel{justify-content:flex-start}
+    .ruler{display:none}
+    .ruler-cap{text-align:left!important}
+    .strip.after{display:flex;flex-direction:column}
+    .after .ruler-cap{order:-1;margin:0 0 8px}
+    .r3-mid h1{font-size:clamp(50px,14vw,64px)}
+    .r3-mid h1.long{font-size:clamp(38px,10vw,48px)}
+  }
+</style>
+</head>
+<body data-hero="3" data-round="6" data-prefix="r6-hero-" data-before="t2-hero-3.html">
+<div id="side"></div>
+<div class="with-sidebar">
+  <div class="wrap">
+    <div class="top"><nav class="crumbs" aria-label="Breadcrumb"><ol id="crumbs"></ol></nav></div>
+    <section class="r3" id="hero" aria-labelledby="pname"></section>
+    <div id="below"></div>
+  </div>
+</div>
+<script>
+const { $, $$, portrait, actions, quote, call, LM } = T2;
+const { fmtYear } = LM;
+const { tile, before, after, quiet, defs, wire, vcurve, boxer, spread, hover, lineageSentence } = R6;
+
+let cur = null;
+const STEPS = [10, 20, 25, 50, 100, 200, 250, 500, 1000];
+const scale = (max) => { const step = STEPS.find((s) => max / s <= 5) || 1000; return { step, max: Math.max(step, Math.ceil(max / step) * step) }; };
+
+T2.start({
+  render(t, c) {
+    const B = before(c).map(([p, k]) => [p, k, Math.max(0, t.birth - p.birth)]);
+    const A = after(c).map(([p, k]) => [p, k, Math.max(0, p.birth - t.birth)]);
+    cur = { t, B, A };
+    const first = call(t);
+    const gap = (n, word) => `<span class="gap">${n <= 0 ? "born in the same generation" : `born ${n} years ${word}`}</span>`;
+    const strip = (cls, list, word, cap) => list.length
+      ? `<div class="strip ${cls}" id="s-${cls}">${cls === "before" ? `<p class="ruler-cap">${cap}</p>` : ""}${cls === "after" ? `<div class="ruler" id="r-${cls}"></div>` : ""}
+          <div class="lanes" id="l-${cls}"><ul>${list.map(([p, k, n]) => `<li data-n="${n}">${tile(p, k, gap(n, word))}</li>`).join("")}</ul></div>
+          ${cls === "before" ? `<div class="ruler" id="r-${cls}"></div>` : `<p class="ruler-cap">${cap}</p>`}</div>`
+      : `<div class="strip ${cls} empty-strip"><p class="r6-none">${cls === "before" ? "No earlier thinker in the archive." : "No later thinker in the archive yet."}</p></div>`;
+    const brief = t.summary || lineageSentence(t, c);
+    $("#hero").innerHTML = `<svg class="r6-wires" id="w" aria-hidden="true"></svg>
+      <div class="r3-top">${strip("before", B, "earlier", `Before ${first} · years between births`)}
+        <div class="side-note swap"><span class="eyebrow">In brief</span><p>${brief}</p></div></div>
+      <header class="r3-mid" id="mid">${portrait(t)}<h1 id="pname"${t.name.length > 14 ? ' class="long"' : ""}>${t.name}</h1>${quiet(t)}<div class="acts c">${actions(t)}</div></header>
+      <div class="r3-bot"><div class="side-note swap">${t.quote ? `<span class="eyebrow">In ${first}’s words</span><blockquote class="q">${quote(t)}</blockquote>` : ""}</div>
+        ${strip("after", A, "later", `After ${first} · years between births`)}</div>`;
+    hover($("#hero"));
+  },
+  layout() {
+    if (!cur) return;
+    const phone = matchMedia("(max-width:767px)").matches;
+    const LANE = 84, FACE = (li) => li.querySelector(".face").offsetWidth / 2 + 6;
+    for (const side of ["before", "after"]) {
+      const lanes = $(`#l-${side}`); if (!lanes) continue;
+      const ruler = $(`#r-${side}`), W = lanes.clientWidth, list = side === "before" ? cur.B : cur.A;
+      if (phone) { lanes.style.height = ""; continue; }
+      const { step, max } = scale(Math.max(...list.map((x) => x[2]), 1));
+      const items = $$("li", lanes).map((li) => ({ li, n: +li.dataset.n, w: li.firstElementChild.offsetWidth, r: FACE(li) }));
+      const tw = items[0] ? items[0].w : 150, d = tw + 10, half = tw / 2;
+      const near = half + 30, farEdge = half + 4;
+      const X = (n) => (side === "before" ? W - near - ((W - near - farEdge) * n) / max : near + ((W - near - farEdge) * n) / max);
+      // ticks
+      let tk = `<i class="tk zero" style="left:${side === "before" ? W - 1 : 0}px"><span>${fmtYear(cur.t.birth)}</span></i>`;
+      // a tick label right under a pin would be crossed by its line, so it is left out (the mark stays)
+      for (let v = step; v <= max; v += step) tk += `<i class="tk${list.some((x) => Math.abs(X(x[2]) - X(v)) < String(v).length * 3.4 + (v === max ? 21 : 0) + 11) ? " hush" : ""}" style="left:${X(v)}px"><span>${v}${v === max ? " years" : ""}</span></i>`;
+      ruler.innerHTML = tk;
+      // each tile wants to sit over its own year; neighbours are pushed apart just enough not to overlap
+      items.forEach((it) => (it.x = X(it.n)));
+      items.sort((a, b) => a.x - b.x);
+      const rows = items.length * d > W ? 2 : 1;
+      // tiles that would overlap are grouped and the group is centred on their real years (least total shift)
+      for (let r = 0; r < rows; r++) {
+        const row = items.filter((_, k) => k % rows === r);
+        let cl = row.map((it) => ({ its: [it], c: it.x }));
+        const fix = (g) => { const n = g.its.length, mean = g.its.reduce((a, it) => a + it.x, 0) / n, w = (n - 1) * d; g.c = Math.min(Math.max(mean, half + w / 2), W - half - w / 2); };
+        let merged = true;
+        while (merged) {
+          merged = false;
+          for (let k = 0; k < cl.length - 1; k++) {
+            const a = cl[k], b = cl[k + 1];
+            if (a.c + ((a.its.length - 1) * d) / 2 + d > b.c - ((b.its.length - 1) * d) / 2) { a.its.push(...b.its); fix(a); cl.splice(k + 1, 1); merged = true; break; }
+          }
+          cl.forEach(fix);
+        }
+        cl.forEach((g) => g.its.forEach((it, k) => { it.row = r; it.c = g.c - ((g.its.length - 1) * d) / 2 + k * d; }));
+      }
+      const H = Math.max(...items.map((it) => it.li.firstElementChild.offsetHeight)) + 14;
+      lanes.style.height = rows * H + 26 + "px";
+      items.forEach((it) => {
+        const y = side === "before" ? (rows - 1 - it.row) * H : 26 + it.row * H;
+        it.li.style.transform = `translate(${it.c - half}px,${y}px)`;
+        it.li.dataset.x = it.x;
+      });
+    }
+    // lines
+    const svg = $("#w"); if (getComputedStyle(svg).display === "none") return;
+    const box = boxer($("#hero")), P = box($("#mid .portrait")), acts = box($("#mid .acts"));
+    let out = defs();
+    const top = $$("#l-before .r6-tile");
+    if (top.length) {
+      const R = box($("#r-before")), ry = R.b - 20, x0 = R.l;
+      const sorted = top.map((a) => ({ a, t: box(a), x: x0 + +a.parentElement.dataset.x })).sort((m, n) => m.x - n.x);
+      sorted.forEach(({ a, t, x }, i) => {
+        // everything earlier comes in from the left, so the lines enter the portrait's left side, oldest lowest
+        const ey = P.t + P.h * 0.16 + (sorted.length - 1 - i) * Math.min(22, (P.h * 0.5) / Math.max(1, sorted.length - 1)), ex = P.l - 6;
+        out += wire(`M${t.cx} ${t.b + 2}L${x} ${ry}C${x} ${ey} ${x + (ex - x) * 0.5} ${ey} ${ex} ${ey}`, a.dataset.kind, a.dataset.go);
+        out += `<circle class="pin" cx="${x}" cy="${ry}" r="3.5"/>`;
+      });
+    }
+    const bot = $$("#l-after .r6-tile");
+    if (bot.length) {
+      const R = box($("#r-after")), ry = R.t + 14, x0 = R.l, ty = acts.b + 22;
+      out += `<path class="r6w" d="M${acts.cx} ${acts.b + 8}V${ty}"/>`;
+      bot.forEach((a) => {
+        const t = box(a), x = x0 + +a.parentElement.dataset.x;
+        out += wire(vcurve(acts.cx, ty, x, ry) + `L${t.cx} ${t.t - 6}`, a.dataset.kind, a.dataset.go);
+        out += `<circle class="pin" cx="${x}" cy="${ry}" r="3.5"/>`;
+      });
+      out += `<circle class="pin" cx="${acts.cx}" cy="${ty}" r="4"/>`;
+    }
+    svg.innerHTML = out;
+  },
+});
+</script>
+</body>
+</html>

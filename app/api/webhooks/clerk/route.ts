@@ -1,13 +1,9 @@
 import { verifyWebhook } from "@clerk/nextjs/webhooks";
+import { eq } from "drizzle-orm";
 import { NextRequest } from "next/server";
-import mongoose from "mongoose";
-import * as Sentry from "@sentry/nextjs";
-import { connectToDatabase } from "@/db/mongoose";
-import NoteModel from "@/db/models/Note";
-import UserPrefsModel from "@/db/models/UserPrefs";
-import UserProgressModel from "@/db/models/UserProgress";
-import UserModel from "@/db/models/User";
-import ConversationModel from "@/db/models/Conversation";
+import { db, t } from "@/db";
+import { deleteUserData } from "@/lib/user-data";
+import { captureServerError } from "@/lib/posthog-server";
 
 const MAX_WEBHOOK_BYTES = 65_536;
 
@@ -21,55 +17,39 @@ export async function POST(req: NextRequest) {
   try {
     evt = await verifyWebhook(req);
   } catch (err) {
-    Sentry.captureException(err, { extra: { context: "Webhook verification failed" } });
+    await captureServerError(err, { context: "Clerk webhook verification failed" });
     return new Response("Invalid webhook", { status: 400 });
   }
 
   try {
-    await connectToDatabase();
-
     if (evt.type === "user.created" || evt.type === "user.updated") {
       const { id, email_addresses, primary_email_address_id, first_name, last_name, image_url, username } = evt.data;
-      const primaryEmail =
+      const email =
         email_addresses?.find((e) => e.id === primary_email_address_id)?.email_address ??
         email_addresses?.[0]?.email_address ??
         "";
-
-      await UserModel.updateOne(
-        { clerkId: id },
-        {
-          $setOnInsert: { clerkId: id, createdAt: Date.now() },
-          $set: {
-            email: primaryEmail,
-            username: username ?? "",
-            firstName: first_name ?? "",
-            lastName: last_name ?? "",
-            imageUrl: image_url ?? "",
-          },
-        },
-        { upsert: true }
-      );
+      const values = {
+        email,
+        username: username ?? "",
+        firstName: first_name ?? "",
+        lastName: last_name ?? "",
+        imageUrl: image_url ?? "",
+      };
+      await db
+        .insert(t.users)
+        .values({ id, ...values })
+        .onConflictDoUpdate({ target: t.users.id, set: values });
     }
 
     if (evt.type === "user.deleted") {
       const { id } = evt.data;
-      if (!id) return new Response(null, { status: 200 });
-
-      const session = await mongoose.startSession();
-      try {
-        await session.withTransaction(async () => {
-          await UserModel.deleteOne({ clerkId: id }, { session });
-          await NoteModel.deleteMany({ userId: id }, { session });
-          await UserPrefsModel.deleteOne({ userId: id }, { session });
-          await UserProgressModel.deleteOne({ userId: id }, { session });
-          await ConversationModel.deleteMany({ userId: id }, { session });
-        });
-      } finally {
-        await session.endSession();
+      if (id) {
+        await deleteUserData(id);
+        await db.delete(t.users).where(eq(t.users.id, id));
       }
     }
   } catch (err) {
-    Sentry.captureException(err, { extra: { context: "Webhook DB operation failed" } });
+    await captureServerError(err, { context: "Clerk webhook DB operation failed", type: evt.type });
     return new Response("Internal server error", { status: 500 });
   }
 

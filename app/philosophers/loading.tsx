@@ -1,57 +1,42 @@
-const NAME_W  = ["w-20","w-[104px]","w-32","w-[152px]","w-44","w-24","w-[112px]","w-[136px]","w-20","w-[160px]","w-28","w-[144px]","w-[120px]","w-20"] as const;
-const ERA_W   = ["w-[50px]","w-[68px]","w-[86px]"] as const;
-const BRNCH_W = ["w-[38px]","w-[52px]","w-[66px]","w-[80px]"] as const;
-const DELAYS  = ["","[animation-delay:0.04s]","[animation-delay:0.08s]","[animation-delay:0.12s]","[animation-delay:0.16s]","[animation-delay:0.20s]","[animation-delay:0.24s]","[animation-delay:0.28s]","[animation-delay:0.32s]","[animation-delay:0.36s]","[animation-delay:0.40s]","[animation-delay:0.44s]","[animation-delay:0.48s]","[animation-delay:0.52s]"] as const;
-
-const ROW_GROUPS = [
-  { size: 5, start: 0 },
-  { size: 3, start: 5 },
-  { size: 4, start: 8 },
-  { size: 2, start: 12 },
-] as const;
-
-function SkRow({ i }: { i: number }) {
-  return (
-    <div className="grid grid-cols-[1fr] md:grid-cols-[1fr_200px_200px] items-center py-3.5 border-b border-zinc-100 dark:border-zinc-800">
-      <div className="flex items-center gap-3 pl-2">
-        <div className={`w-11 h-11 rounded-full shrink-0 bg-zinc-950/8 dark:bg-stone-100/8 animate-pulse ${DELAYS[i]}`} />
-        <div className="flex flex-col gap-1.5">
-          <div className={`${NAME_W[i]} h-[14px] rounded-sm bg-zinc-950/8 dark:bg-stone-100/8 animate-pulse ${DELAYS[i]}`} />
-          <div className={`w-16 h-[10px] rounded-sm bg-zinc-950/6 dark:bg-stone-100/6 animate-pulse ${DELAYS[i]}`} />
-        </div>
-      </div>
-      <div className={`hidden md:block ${ERA_W[i % 3]} h-3 rounded-sm bg-zinc-950/7 dark:bg-stone-100/7 animate-pulse ${DELAYS[i]}`} />
-      <div className={`hidden md:block ${BRNCH_W[i % 4]} h-[11px] rounded-sm bg-zinc-950/7 dark:bg-stone-100/7 animate-pulse ${DELAYS[i]}`} />
-    </div>
-  );
-}
+const pulse = "bg-zinc-950/8 dark:bg-stone-100/8 rounded-sm animate-pulse";
 
 export default function Loading() {
   return (
-    <div className="min-h-screen animate-pulse">
-      <div className="max-w-[1100px] mx-auto px-4 md:px-12 pt-10 md:pt-16 pb-16 md:pb-24">
-        <div className="pt-3 pb-4 border-b-2 border-zinc-950 dark:border-stone-100 flex items-baseline gap-4">
-          <div className="w-8 h-[28px] rounded-sm bg-zinc-950/9 dark:bg-stone-100/9 animate-pulse" />
-          <div className="w-16 h-[10px] rounded-sm bg-zinc-950/6 dark:bg-stone-100/6 animate-pulse [animation-delay:0.05s]" />
+    <div className="min-h-page pb-[120px]" aria-busy="true" aria-label="Loading thinkers">
+      <div className="page-container grid lg:grid-cols-[minmax(0,1fr)_auto] items-end gap-x-16 gap-y-7 pt-[clamp(32px,6vh,72px)] pb-[clamp(24px,4vh,44px)]">
+        <div>
+          <div className={`${pulse} w-56 h-3`} />
+          <div className={`${pulse} w-[clamp(200px,24vw,380px)] h-[clamp(48px,5.5vw,96px)] mt-[18px] mb-5`} />
+          <div className={`${pulse} w-full max-w-[52ch] h-4 mb-2.5`} />
+          <div className={`${pulse} w-4/5 max-w-[44ch] h-4`} />
         </div>
-
-        <div className="grid grid-cols-[1fr] md:grid-cols-[1fr_200px_200px] py-2 border-b border-zinc-200 dark:border-zinc-700 bg-stone-100 dark:bg-stone-950">
-          {(["w-10","w-7","w-11"] as const).map((w, i) => (
-            <div key={i} className={`${w} h-[10px] rounded-sm bg-zinc-950/7 dark:bg-stone-100/7 animate-pulse ${DELAYS[i]}`} />
+        <div className="flex gap-[clamp(28px,3vw,48px)]">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className={`${pulse} w-16 h-12`} />
           ))}
         </div>
-
-        {ROW_GROUPS.map(({ size, start }) => (
-          <div key={start}>
-            <div className="border-b border-t border-zinc-200 dark:border-zinc-700 flex items-center gap-4 h-14">
-              <div className="w-8 h-[9px] rounded-sm bg-zinc-700/10 dark:bg-zinc-500/10 animate-pulse [animation-delay:0.06s]" />
-              <div className="w-20 h-[9px] rounded-sm bg-zinc-950/5 dark:bg-stone-100/5 animate-pulse [animation-delay:0.08s]" />
-            </div>
-            {Array.from({ length: size }).map((_, ri) => (
-              <SkRow key={ri} i={start + ri} />
+      </div>
+      <div className="border-y border-zinc-950/10 dark:border-stone-100/10 bg-stone-100/90 dark:bg-stone-950/90">
+        <div className="page-container flex flex-col gap-3 py-3.5">
+          <div className={`${pulse} h-11 w-full max-w-[500px]`} />
+          <div className="flex gap-2 overflow-hidden">
+            {[90, 120, 100, 110, 120, 100, 110, 90].map((w, i) => (
+              <div key={i} style={{ width: w }} className={`${pulse} shrink-0 h-9 rounded-full`} />
             ))}
           </div>
-        ))}
+        </div>
+      </div>
+      <div className="page-container pt-[clamp(32px,5vh,56px)]">
+        <div className={`${pulse} w-72 h-9 mb-6`} />
+        <div className="grid gap-x-3 gap-y-5 sm:gap-x-5 sm:gap-y-[26px] grid-cols-2 sm:grid-cols-[repeat(auto-fill,minmax(clamp(172px,11vw,260px),1fr))]">
+          {Array.from({ length: 8 }).map((_, i) => (
+            <div key={i} className="p-2 sm:p-2.5 rounded-[3px] border border-zinc-950/7 dark:border-stone-100/8">
+              <div className={`${pulse} aspect-[4/5]`} />
+              <div className={`${pulse} w-3/4 h-5 mt-3.5`} />
+              <div className={`${pulse} w-1/2 h-3 mt-2`} />
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

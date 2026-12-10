@@ -1,19 +1,68 @@
 "use client";
 
-import { useState, useTransition } from "react";
-import HeroOverlay from "./HeroOverlay";
+import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useRouter } from "next/navigation";
+import HeroOverlay, { type HeroStarter } from "./HeroOverlay";
 import { markHeroSeen } from "@/app/actions/hero";
+import { HERO_CHANGE_EVENT, requestStart } from "@/lib/hero-events";
 
-export default function HeroOverlayClient() {
-  const [visible, setVisible] = useState(true);
+/** How long the title screen takes to fade away over the map (the mockup's .hero transition). */
+const LEAVE_MS = 800;
+
+export default function HeroOverlayClient({ thinkerCount, eraCount, starters }: { thinkerCount: number; eraCount: number; starters: HeroStarter[] }) {
+  // open → leaving (fading out over the map) → gone
+  const [phase, setPhase] = useState<"open" | "leaving" | "gone">("open");
   const [, startTransition] = useTransition();
+  const router = useRouter();
+  const rememberedRef = useRef(false);
 
-  function handleEnter() {
+  // The cookie is written once the screen has faded: setting it re-renders the page on the server,
+  // which would remove the title screen mid-fade.
+  const remember = useCallback(() => {
+    if (rememberedRef.current) return;
+    rememberedRef.current = true;
     startTransition(async () => {
       await markHeroSeen();
     });
-    setVisible(false);
+  }, []);
+
+  // The map's chrome and the onboarding popup follow the title screen through this event
+  // (the popup waits until it is gone).
+  useEffect(() => {
+    window.dispatchEvent(new Event(HERO_CHANGE_EVENT));
+  }, [phase]);
+
+  useEffect(() => {
+    if (phase !== "leaving") return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const t = setTimeout(() => {
+      setPhase("gone");
+      remember();
+    }, reduce ? 0 : LEAVE_MS);
+    return () => clearTimeout(t);
+  }, [phase, remember]);
+
+  // slug: a thinker picked under "or start with"; null: the plain "Enter the Network" button.
+  function handleEnter(slug: string | null) {
+    if (phase !== "open") return;
+    setPhase("leaving");
+    // Phones show a list instead of the map, so a picked thinker opens their page there.
+    if (slug && window.matchMedia("(max-width: 767px)").matches) {
+      remember();
+      router.push(`/philosophers/${slug}`);
+    } else {
+      requestStart(slug);
+    }
   }
 
-  return visible ? <HeroOverlay onEnter={handleEnter} /> : null;
+  if (phase === "gone") return null;
+  return (
+    <HeroOverlay
+      leaving={phase === "leaving"}
+      onEnter={handleEnter}
+      thinkerCount={thinkerCount}
+      eraCount={eraCount}
+      starters={starters}
+    />
+  );
 }

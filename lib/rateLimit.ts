@@ -1,6 +1,6 @@
 import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
-import * as Sentry from "@sentry/nextjs";
+import { captureServerError } from "@/lib/posthog-server";
 
 const redis = Redis.fromEnv();
 const cache = new Map();
@@ -50,9 +50,7 @@ export async function checkRateLimit(
     // The limiter is unreachable (the built-in `timeout` only fails open on slow
     // responses, not connection/auth errors). Report it, then either allow or
     // block depending on how critical enforcement is for this path.
-    Sentry.captureException(err, {
-      extra: { context: "rateLimit unavailable", identifier },
-    });
+    await captureServerError(err, { context: "rateLimit unavailable", identifier });
     if (opts.failOpen) {
       return { remaining: maxRequests, reset: Date.now() + windowSeconds * 1000 };
     }

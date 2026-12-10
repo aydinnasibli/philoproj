@@ -45,7 +45,7 @@ export default function DirectoryRow({ philosopher, priority = false }: Props) {
             <div className="w-11 h-11 rounded-full overflow-hidden shrink-0 border border-zinc-200 dark:border-zinc-700">
               <Image
                 src={philosopher.avatarUrl}
-                alt={philosopher.name}
+                alt=""
                 width={44}
                 height={44}
                 priority={priority}

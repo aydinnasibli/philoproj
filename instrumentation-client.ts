@@ -1,21 +1,18 @@
-// This file configures the initialization of Sentry on the client.
-// The added config here will be used whenever a users loads a page in their browser.
-// https://docs.sentry.io/platforms/javascript/guides/nextjs/
+// Runs in the browser before the app hydrates (Next.js ≥ 15.3).
+import posthog from "posthog-js";
 
-import * as Sentry from "@sentry/nextjs";
+const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+const host = (process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com").replace(/\/$/, "");
 
-Sentry.init({
-  dsn: process.env.NEXT_PUBLIC_SENTRY_DSN,
-
-  // Only propagate trace headers to our own origin — prevents CORS failures on third-party APIs (Clerk, Sanity, etc.)
-  tracePropagationTargets: [/^\//, /^https:\/\/thelivingmanuscript\.com/],
-
-  // Define how likely traces are sampled. Adjust this value in production, or use tracesSampler for greater control.
-  tracesSampleRate: process.env.NODE_ENV === "development" ? 1.0 : 0.1,
-  // Enable logs to be sent to Sentry
-  enableLogs: true,
-
-  sendDefaultPii: false,
-});
-
-export const onRouterTransitionStart = Sentry.captureRouterTransitionStart;
+if (key) {
+  posthog.init(key, {
+    // Same-origin proxy (see rewrites in next.config.ts) so ad blockers don't drop events.
+    api_host: "/ingest",
+    ui_host: host.replace(".i.posthog.com", ".posthog.com"),
+    defaults: "2026-08-30",
+    // No cookies or storage until the visitor accepts the cookie banner;
+    // if they decline, PostHog still counts them with a cookieless hash.
+    cookieless_mode: "on_reject",
+    capture_exceptions: true,
+  });
+}

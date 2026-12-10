@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { getLineageNodes, getSchoolsWithPhilosophers } from "@/sanity/queries";
+import { getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/content";
 import HomeClient from "./HomeClient";
 import HeroGate from "./HeroGate";
 import { safeJsonLd } from "@/lib/json-ld";
@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   },
 };
 
+/** "Or start with" on the title screen: five well-known ways in, oldest first. Missing slugs are skipped. */
+const STARTER_SLUGS = ["socrates", "plato", "descartes", "kant", "nietzsche"];
+
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -35,11 +38,16 @@ const websiteJsonLd = {
   description: DESCRIPTION,
 };
 
-export default async function HomePage() {
+export default async function HomePage({ searchParams }: { searchParams: Promise<{ focus?: string | string[] }> }) {
   const [nodes, schools] = await Promise.all([
     getLineageNodes(),
     getSchoolsWithPhilosophers(),
   ]);
+
+  const starters = STARTER_SLUGS.flatMap((slug) => {
+    const n = nodes.find((x) => x.slug === slug);
+    return n ? [{ slug: n.slug, label: n.name.split(" ").at(-1) ?? n.name, avatarUrl: n.avatarUrl }] : [];
+  });
 
   return (
     <>
@@ -47,9 +55,16 @@ export default async function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }}
       />
+      {/* Page heading for screen readers on desktop (the phone list has its own visible h1). */}
+      <h1 className="sr-only max-md:hidden">The Living Manuscript — a network of Western philosophers</h1>
       <HomeClient nodes={nodes} schools={schools} />
       <Suspense fallback={null}>
-        <HeroGate />
+        <HeroGate
+          searchParams={searchParams}
+          thinkerCount={nodes.length}
+          eraCount={new Set(nodes.map((n) => n.eraId).filter(Boolean)).size}
+          starters={starters}
+        />
       </Suspense>
     </>
   );

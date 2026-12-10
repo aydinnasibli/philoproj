@@ -7,8 +7,8 @@ import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Suspense, ViewTransition } from "react";
 import NavigationSidebar from "@/components/layout/NavigationSidebar";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import CookieConsent from "@/components/consent/CookieConsent";
+import NavReady from "@/components/layout/NavReady";
 import { Providers } from "./providers";
 
 const ebGaramond = EB_Garamond({
@@ -29,11 +29,11 @@ const cinzel = Cinzel({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FCFBF9" },
-    { media: "(prefers-color-scheme: dark)", color: "#1A1714" },
-  ],
-  colorScheme: "light dark",
+  // The site starts in light mode for everyone; the in-app toggle switches to dark.
+  // (Following the OS here made dark-OS users see a black flash and a dark browser bar
+  // over the light page.) providers.tsx keeps theme-color in sync with the toggle.
+  themeColor: "#FCFBF9",
+  colorScheme: "light",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -73,6 +73,8 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      // Lets Next turn smooth scrolling off during navigation (otherwise every page change visibly scrolls).
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${ebGaramond.variable} ${cinzel.variable}`}
     >
@@ -82,13 +84,13 @@ export default function RootLayout({
             <Suspense fallback={<div className="fixed inset-y-0 left-0 w-20" />}>
               <NavigationSidebar />
             </Suspense>
-            <main className="md:ml-20 pt-13 md:pt-0 pb-16 md:pb-0 min-h-screen">
+            <main className="md:ml-20 pt-(--mobile-header-h) md:pt-0 pb-(--mobile-nav-h) md:pb-0 min-h-screen">
               <ViewTransition name="page-content">
                 {children}
               </ViewTransition>
             </main>
-            <Analytics />
-            <SpeedInsights />
+            <CookieConsent />
+            <NavReady />
           </Providers>
         </ClerkProvider>
       </body>

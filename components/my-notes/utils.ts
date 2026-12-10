@@ -1,4 +1,4 @@
-import type { Tag, Prefs } from "./types";
+import type { Note, Tag, Prefs } from "./types";
 import { TAG_STYLES, FALLBACK_STYLE, DEFAULT_TAGS, CARD_ROTATIONS } from "./tag-styles";
 import { wc } from "@/lib/utils";
 
@@ -18,6 +18,13 @@ export const PROMPTS = [
 export const DEFAULT_PREFS: Prefs = { theme: "system", sort: "newest", flatCards: false, wcGoal: 200, customTags: [] };
 
 export const genId     = () => Date.now().toString(36) + Math.random().toString(36).slice(2);
+/** Notes get a "tmp_" id until the server has created them; they can't be saved under that id. */
+export const isTempNoteId = (id: string) => id.startsWith("tmp_");
+/** The fields sent to updateNote. */
+export const notePayload = (n: Note) => ({
+  title: n.title, body: n.body, tags: n.tags, links: n.links, marginalia: n.marginalia,
+  pinned: n.pinned ?? false, wordCount: wc(n.body ?? ""),
+});
 
 export const timeAgo   = (ts: number) => {
   const d = Math.floor((Date.now() - ts) / 86400000);

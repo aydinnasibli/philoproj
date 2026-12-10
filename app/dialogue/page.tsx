@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";
 import { getConversations } from "./actions";
-import { getPhilosophersAlpha } from "@/sanity/queries";
+import { getPhilosophersAlpha } from "@/lib/content";
 import DialogueClient from "@/components/dialogue/DialogueClient";
 
 export const metadata: Metadata = {
@@ -10,8 +10,12 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-export default async function DialoguePage() {
-  const { isAuthenticated } = await auth();
+export default async function DialoguePage({ searchParams }: { searchParams: Promise<{ with?: string | string[]; q?: string | string[] }> }) {
+  const [{ isAuthenticated }, query] = await Promise.all([auth(), searchParams]);
+  // /dialogue?with=<slug> (from a thinker page) opens a new dialogue with that thinker.
+  const startWith = typeof query.with === "string" ? query.with : undefined;
+  // …and &q=<question> (the thinker page's "Ask" box) puts that question in the input, unsent.
+  const startQuestion = typeof query.q === "string" ? query.q.slice(0, 500) : undefined;
 
   if (!isAuthenticated) {
     return (
@@ -33,6 +37,8 @@ export default async function DialoguePage() {
       isAuthenticated
       initialConversations={conversations}
       philosophers={philosophers}
+      startWith={startWith}
+      startQuestion={startQuestion}
     />
   );
 }

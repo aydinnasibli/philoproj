@@ -14,7 +14,7 @@ function HoverLink({ href, children, dir }: { href: string; children: React.Reac
 
 export default function SchoolDetail({ school }: { school: SchoolWithPhilosophers }) {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-page">
       <div className="max-w-[820px] mx-auto px-4 md:px-12 pt-16 pb-24">
         <div className="animate-fade-up">
           <Link href="/schools" className="flex items-center gap-1.5 w-fit font-sans text-xs font-medium tracking-widest uppercase text-slate-500 dark:text-stone-400 no-underline mb-11 opacity-60 transition-[color,opacity] duration-200 hover:text-zinc-700 dark:hover:text-zinc-500 hover:opacity-100">
@@ -96,7 +96,7 @@ export default function SchoolDetail({ school }: { school: SchoolWithPhilosopher
                 >
                   <div className="relative w-[42px] h-[42px] rounded-full shrink-0 overflow-hidden bg-zinc-700/10 dark:bg-zinc-500/10 border border-zinc-700/20 dark:border-zinc-500/20">
                     {p.avatarUrl ? (
-                      <Image src={p.avatarUrl} alt={p.name} fill sizes="42px" className="object-cover filter-[grayscale(0.6)]" priority={i < 3} />
+                      <Image src={p.avatarUrl} alt="" fill sizes="42px" className="object-cover filter-[grayscale(0.6)]" priority={i < 3} />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center font-serif italic text-lg text-zinc-700 dark:text-zinc-400">{p.name[0]}</div>
                     )}
