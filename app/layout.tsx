@@ -10,6 +10,7 @@ import NavigationSidebar from "@/components/layout/NavigationSidebar";
 import CookieConsent from "@/components/consent/CookieConsent";
 import NavReady from "@/components/layout/NavReady";
 import { Providers } from "./providers";
+import { HERO_SKIP_SCRIPT } from "@/lib/hero";
 
 const ebGaramond = EB_Garamond({
   subsets: ["latin"],
@@ -78,6 +79,10 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${ebGaramond.variable} ${cinzel.variable}`}
     >
+      <head>
+        {/* Runs before the first paint: hides the home page's first-visit title screen for those who have left it. */}
+        <script dangerouslySetInnerHTML={{ __html: HERO_SKIP_SCRIPT }} />
+      </head>
       <body>
         <ClerkProvider telemetry={{ disabled: true }}>
           <Providers initialTheme="light">

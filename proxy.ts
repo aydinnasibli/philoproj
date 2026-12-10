@@ -72,6 +72,16 @@ const csp = [
 
 export default clerkMiddleware(async (auth, req) => {
   if (isProtectedRoute(req)) {
+    // Signed out, a router fetch (link prefetch or client navigation) would be redirected by auth.protect()
+    // to Clerk's sign-in page on another origin, which a fetch can't follow (CSP connect-src, then CORS).
+    // An empty plain-text answer instead: not an RSC response, so the router treats it as a prefetch miss,
+    // and on a click falls back to a full page load of this URL, which auth.protect() sends to sign-in.
+    // Next strips its own `rsc` header before the proxy runs, so router fetches are told apart by the
+    // browser's Sec-Fetch-Dest ("empty"; page loads send "document"). Server actions (POST) and browsers
+    // without the header keep Clerk's default.
+    if (req.method === "GET" && req.headers.get("sec-fetch-dest") === "empty" && !(await auth()).userId) {
+      return new NextResponse("", { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
+    }
     await auth.protect();
   }
 

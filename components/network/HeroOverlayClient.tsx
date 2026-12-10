@@ -1,13 +1,19 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import HeroOverlay, { type HeroStarter } from "./HeroOverlay";
 import { markHeroSeen } from "@/app/actions/hero";
 import { HERO_CHANGE_EVENT, requestStart } from "@/lib/hero-events";
+import { heroSkipped } from "@/lib/hero";
 
 /** How long the title screen takes to fade away over the map (the mockup's .hero transition). */
 const LEAVE_MS = 800;
+
+// The page is prerendered with the title screen for everyone, so it renders open while hydrating (matching
+// the server HTML, which the pre-paint script has already hidden when needed) and is then removed in the browser.
+const noSubscribe = () => () => {};
+const openOnServer = () => false;
 
 export default function HeroOverlayClient({ thinkerCount, eraCount, starters }: { thinkerCount: number; eraCount: number; starters: HeroStarter[] }) {
   // open → leaving (fading out over the map) → gone
@@ -15,6 +21,13 @@ export default function HeroOverlayClient({ thinkerCount, eraCount, starters }: 
   const [, startTransition] = useTransition();
   const router = useRouter();
   const rememberedRef = useRef(false);
+  const skipped = useSyncExternalStore(noSubscribe, heroSkipped, openOnServer);
+
+  // <html data-hero-skip> is set once per page load. If this mount does open (say /?focus= was loaded,
+  // then the reader came back to / without it), clear the stale flag before paint so it isn't hidden.
+  useLayoutEffect(() => {
+    if (!heroSkipped()) document.documentElement.removeAttribute("data-hero-skip");
+  }, []);
 
   // The cookie is written once the screen has faded: setting it re-renders the page on the server,
   // which would remove the title screen mid-fade.
@@ -30,7 +43,7 @@ export default function HeroOverlayClient({ thinkerCount, eraCount, starters }: 
   // (the popup waits until it is gone).
   useEffect(() => {
     window.dispatchEvent(new Event(HERO_CHANGE_EVENT));
-  }, [phase]);
+  }, [phase, skipped]);
 
   useEffect(() => {
     if (phase !== "leaving") return;
@@ -55,7 +68,7 @@ export default function HeroOverlayClient({ thinkerCount, eraCount, starters }: 
     }
   }
 
-  if (phase === "gone") return null;
+  if (phase === "gone" || (phase === "open" && skipped)) return null;
   return (
     <HeroOverlay
       leaving={phase === "leaving"}
