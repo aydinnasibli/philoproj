@@ -40,23 +40,3 @@
 [data-edge][data-active]        { opacity: 1; stroke: var(--color-zinc-900); stroke-width: 1.8; }
 [data-edge][data-revival]       { stroke-dasharray: 2 5; stroke-linecap: round; }
 .dark [data-edge][data-active]  { stroke: var(--color-stone-100); }
-
-/* Roots & heirs: the tree's lines draw in time order, oldest generation first. */
-[data-edge][data-flow]:not([data-revival]) {
-  stroke-dasharray: 1;
-  animation: lc-flow 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-  animation-delay: calc(var(--flow-step, 0) * 0.28s);
-}
-[data-edge][data-flow][data-revival] {
-  animation: lc-fade 0.7s ease both;
-  animation-delay: calc(var(--flow-step, 0) * 0.28s);
-}
-@keyframes lc-fade { from { opacity: 0; } to { opacity: 1; } }
-@keyframes lc-flow {
-  from { stroke-dashoffset: 1; opacity: 0; }
-  10%  { opacity: 1; }
-  to   { stroke-dashoffset: 0; opacity: 1; }
-}
-@media (prefers-reduced-motion: reduce) {
-  [data-edge][data-flow]:not([data-revival]) { animation: none; }
-}

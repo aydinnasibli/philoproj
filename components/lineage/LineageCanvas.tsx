@@ -5,9 +5,11 @@ import "./LineageCanvas.css";
 import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
-import { BookOpen, Sparkle, Split, Sprout, X } from "lucide-react";
+import { BookOpen, Sparkle, Split } from "lucide-react";
 import type { EraBand, SchoolWithPhilosophers } from "@/lib/types";
 import SchoolChapterPanel from "./SchoolChapterPanel";
+import ReadingOrderPanel from "./ReadingOrderPanel";
+import { getViewedPhilosopherIds } from "@/app/progress/actions";
 
 // Loaded on demand (and prefetched when the browser is idle) instead of with the canvas.
 const QuizOverlay     = dynamic(() => import("./QuizOverlay"), { ssr: false });
@@ -15,7 +17,7 @@ const ComparisonPanel = dynamic(() => import("./ComparisonPanel"), { ssr: false 
 
 type Viewport = { zoom: number; panX: number; panY: number };
 type Pos      = { x: number; y: number };
-type Mode     = "explore" | "roots" | "compare";
+type Mode     = "explore" | "read" | "compare";
 type Edge     = { fromId: string; toId: string };
 type Layout   = { pos: Record<string, Pos>; labelLeft: Set<string>; contentBottom: number };
 type Bead     = { id: string; name: string; slug: string; avatarUrl: string; years: string; dx: number };
@@ -44,7 +46,7 @@ const BEAD_GAP      = 22;  // min distance between two thinker portraits on one 
 
 const MODES: { id: Mode; label: string }[] = [
   { id: "explore", label: "Explore" },
-  { id: "roots",   label: "Roots & heirs" },
+  { id: "read",    label: "What to read first" },
   { id: "compare", label: "Compare two" },
 ];
 const NUM_WORDS = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
@@ -215,61 +217,24 @@ function buildEdges(schools: SchoolWithPhilosophers[]): Edge[] {
   return edges;
 }
 
-type Lineage = {
-  root: string;
-  /** Every school in the tree, with its generation: negative = earlier roots, 0 = the chosen school, positive = heirs. */
-  gen: Map<string, number>;
-  /** Edges of the tree, each with its step in the drawing order (oldest generation first). */
-  flow: Map<string, number>;
-  /** Generations in time order, each a list of school ids sorted by start year. */
-  generations: { gen: number; ids: string[] }[];
-  roots: number;
-  heirs: number;
-};
-
-/** Everything a school grew out of (following influences back in time) and everything it went on to shape. */
-function buildLineage(root: string, edges: Edge[], schoolMap: Map<string, SchoolWithPhilosophers>): Lineage {
-  const parents = new Map<string, string[]>(), children = new Map<string, string[]>();
-  for (const { fromId, toId } of edges) {
-    (children.get(fromId) ?? children.set(fromId, []).get(fromId)!).push(toId);
-    (parents.get(toId) ?? parents.set(toId, []).get(toId)!).push(fromId);
+/** What to read before a school: everything it grew out of, up to three generations back, oldest first,
+ *  ending with the school itself. */
+const READ_DEPTH = 3;
+function readingOrder(target: string, edges: Edge[], schoolMap: Map<string, SchoolWithPhilosophers>): SchoolWithPhilosophers[] {
+  const parents = new Map<string, string[]>();
+  for (const { fromId, toId } of edges) (parents.get(toId) ?? parents.set(toId, []).get(toId)!).push(fromId);
+  const seen = new Set([target]);
+  let frontier = [target];
+  for (let d = 0; d < READ_DEPTH && frontier.length; d++) {
+    const next: string[] = [];
+    for (const id of frontier) for (const p of parents.get(id) ?? []) if (!seen.has(p)) { seen.add(p); next.push(p); }
+    frontier = next;
   }
-  const walk = (next: Map<string, string[]>, sign: 1 | -1, gen: Map<string, number>) => {
-    let frontier = [root], d = 0;
-    while (frontier.length) {
-      d++;
-      const nextFrontier: string[] = [];
-      for (const id of frontier) for (const n of next.get(id) ?? []) {
-        if (gen.has(n)) continue;
-        gen.set(n, sign * d);
-        nextFrontier.push(n);
-      }
-      frontier = nextFrontier;
-    }
-  };
-  const gen = new Map<string, number>([[root, 0]]);
-  walk(parents, -1, gen);
-  walk(children, 1, gen);
-
-  const minGen = Math.min(...gen.values());
-  const flow = new Map<string, number>();
-  for (const { fromId, toId } of edges) {
-    const gf = gen.get(fromId), gt = gen.get(toId);
-    if (gf == null || gt == null) continue;
-    // An edge belongs to the tree when it runs along an ancestry line (into an ancestor or the school)
-    // or along a line of descent (out of the school or an heir).
-    if ((gf < 0 && gt <= 0) || (gf >= 0 && gt > 0)) flow.set(`${fromId}--${toId}`, gf - minGen);
-  }
-
-  const byGen = new Map<number, string[]>();
-  for (const [id, g] of gen) (byGen.get(g) ?? byGen.set(g, []).get(g)!).push(id);
-  const year = (id: string) => schoolMap.get(id)?.startYear ?? 0;
-  const generations = [...byGen.entries()]
-    .sort((x, y) => x[0] - y[0])
-    .map(([g, ids]) => ({ gen: g, ids: ids.sort((x, y) => year(x) - year(y)) }));
-  let roots = 0, heirs = 0;
-  for (const g of gen.values()) { if (g < 0) roots++; else if (g > 0) heirs++; }
-  return { root, gen, flow, generations, roots, heirs };
+  seen.delete(target);
+  const year = (s: SchoolWithPhilosophers) => s.startYear ?? 0;
+  const before = [...seen].map((id) => schoolMap.get(id)).filter((s): s is SchoolWithPhilosophers => s != null).sort((a, b) => year(a) - year(b));
+  const self = schoolMap.get(target);
+  return self ? [...before, self] : before;
 }
 
 const toggleAttr = (el: Element, name: string, on: boolean) => {
@@ -284,7 +249,8 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const [selectedId,     setSelectedId]     = useState<string | null>(null);
   const [dims,           setDims]           = useState({ w: 1360, h: 900 });
   const [mode,           setMode]           = useState<Mode>("explore");
-  const [treeRoot,       setTreeRoot]       = useState<string | null>(null);
+  const [readFor,        setReadFor]        = useState<string | null>(null);
+  const [viewed,         setViewed]         = useState<Set<string> | null>(null);
   const [compareA,       setCompareA]       = useState<string | null>(null);
   const [compareB,       setCompareB]       = useState<string | null>(null);
   const [showQuiz,       setShowQuiz]       = useState(false);
@@ -309,7 +275,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const hoveredIdRef        = useRef<string | null>(null);
   const hoveredConnectedRef = useRef<Set<string>>(new Set());
   const hoverEdgeKeysRef    = useRef<Set<string>>(new Set());
-  const flowRef             = useRef<Map<string, number>>(new Map());
+  const focusKeysRef        = useRef<Set<string> | null>(null); // What to read first: the lines along the reading order
   const willChangeTimerRef  = useRef<ReturnType<typeof setTimeout> | null>(null);
   const schoolMapRef        = useRef<Map<string, SchoolWithPhilosophers>>(new Map());
   // Latest-ref pattern: stable [] deps on pointer handlers, always calls current callback
@@ -382,10 +348,19 @@ export default function LineageCanvas({ schools, eras }: Props) {
     edgeMapRef.current = map;
   }, [edges]);
 
-  const lineage = useMemo(
-    () => (mode === "roots" && treeRoot ? buildLineage(treeRoot, edges, schoolMap) : null),
-    [mode, treeRoot, edges, schoolMap],
+  const reading = useMemo(
+    () => (mode === "read" && readFor ? readingOrder(readFor, edges, schoolMap) : null),
+    [mode, readFor, edges, schoolMap],
   );
+  const stepOf = useMemo(() => new Map(reading?.map((s, i) => [s._id, i + 1]) ?? []), [reading]);
+
+  // Which thinkers the reader has already opened, to tick them off in the reading order (signed-in only).
+  useEffect(() => {
+    if (mode !== "read" || viewed) return;
+    let live = true;
+    getViewedPhilosopherIds().then((ids) => { if (live && ids) setViewed(new Set(ids)); }).catch(() => {});
+    return () => { live = false; };
+  }, [mode, viewed]);
 
   // Measured before paint, so nodes and edges aren't first drawn for the default size.
   useLayoutEffect(() => {
@@ -464,36 +439,33 @@ export default function LineageCanvas({ schools, eras }: Props) {
   }, []);
 
   useEffect(() => {
-    if (mode !== "roots") return;
+    if (mode !== "read" || readFor) return; // the reading panel handles Escape itself
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setTreeRoot(null);
+      if (e.key === "Escape") setMode("explore");
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
-  }, [mode]);
+  }, [mode, readFor]);
 
   /* ── Edge visuals: written straight to the DOM (no React render per hover) ── */
 
   const paintEdges = useCallback(() => {
-    const hover = hoverEdgeKeysRef.current, flow = flowRef.current;
+    const hover = hoverEdgeKeysRef.current, focus = focusKeysRef.current;
     for (const [key, el] of edgeElsRef.current) {
-      const step = flow.get(key);
-      const active = hover.has(key) || step != null;
-      toggleAttr(el, "data-active", active);
-      toggleAttr(el, "data-dimmed", flow.size > 0 && step == null);
-      toggleAttr(el, "data-flow", step != null);
-      if (step != null) el.style.setProperty("--flow-step", String(step));
+      const on = focus?.has(key) ?? false;
+      toggleAttr(el, "data-active", hover.has(key) || on);
+      toggleAttr(el, "data-dimmed", focus != null && !on);
     }
   }, []);
 
-  // A new tree redraws its lines from the oldest generation forward: restart the animation on every change.
+  // What to read first: only the lines between two schools on the reading list stay in ink.
   useLayoutEffect(() => {
-    for (const el of edgeElsRef.current.values()) el.removeAttribute("data-flow");
-    void transformRef.current?.offsetWidth; // flush styles so re-adding data-flow starts the animation again
-    flowRef.current = lineage?.flow ?? new Map();
+    if (!reading) { focusKeysRef.current = null; paintEdges(); return; }
+    const keys = new Set<string>();
+    for (const { fromId, toId } of edges) if (stepOf.has(fromId) && stepOf.has(toId)) keys.add(`${fromId}--${toId}`);
+    focusKeysRef.current = keys;
     paintEdges();
-  }, [lineage, paintEdges]);
-
+  }, [reading, stepOf, edges, paintEdges]);
 
   // After every render: re-apply the imperative state so it survives reconciliation.
   useLayoutEffect(() => { paintEdges(); });
@@ -617,17 +589,17 @@ export default function LineageCanvas({ schools, eras }: Props) {
   /* ── Modes ── */
 
   const switchMode = useCallback((m: Mode) => {
-    setTreeRoot(null);
+    setReadFor(null);
     setCompareA(null); setCompareB(null);
     setSelectedId(null);
     applyHoverRef.current(null);
     setMode(m);
   }, []);
 
-  // Opens a school's chapter (from the panel, the roots ribbon or the quiz). Every school is always on screen.
+  // Opens a school's chapter (from the panels or the quiz). Every school is always on screen.
   const centerOnNode = useCallback((schoolId: string) => {
     setMode("explore");
-    setTreeRoot(null);
+    setReadFor(null);
     setCompareA(null); setCompareB(null);
     setSelectedId(schoolId);
   }, []);
@@ -635,8 +607,8 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const processNodeClick = useCallback((schoolId: string) => {
     if (mode === "explore") {
       setSelectedId((prev) => (prev === schoolId ? null : schoolId));
-    } else if (mode === "roots") {
-      setTreeRoot((prev) => (prev === schoolId ? null : schoolId));
+    } else if (mode === "read") {
+      setReadFor((prev) => (prev === schoolId ? null : schoolId));
     } else if (mode === "compare") {
       if (!compareA || (compareA && compareB)) { setCompareA(schoolId); setCompareB(null); }
       else if (compareA === schoolId)          { setCompareA(null); }
@@ -656,9 +628,9 @@ export default function LineageCanvas({ schools, eras }: Props) {
     let isDimmed = false, isMarked = false;
     if (mode === "explore") {
       isMarked = selectedId === schoolId;
-    } else if (mode === "roots") {
-      isMarked = treeRoot === schoolId;
-      isDimmed = lineage !== null && !lineage.gen.has(schoolId);
+    } else if (mode === "read") {
+      isMarked = readFor === schoolId;
+      isDimmed = reading !== null && !stepOf.has(schoolId);
     } else {
       isMarked = compareA === schoolId || compareB === schoolId;
       isDimmed = (compareA !== null || compareB !== null) && !isMarked;
@@ -668,10 +640,10 @@ export default function LineageCanvas({ schools, eras }: Props) {
 
   // The camera follows the layout: everything fits, and an open chapter panel makes the map shrink beside it
   // (the ruler moves with it, so years stay under their schools). On narrow screens the panel overlays instead.
-  const panelOpen = mode === "explore" && selectedId !== null;
+  const panelOpen = (mode === "explore" && selectedId !== null) || reading !== null;
   const availW = panelOpen && dims.w - PANEL_W >= MIN_MAP_W ? dims.w - PANEL_W : dims.w;
   // A mode ribbon pushes the map down below it instead of covering the first row.
-  const showRibbon = mode === "roots" || (mode === "compare" && !compareA);
+  const showRibbon = (mode === "read" && !readFor) || (mode === "compare" && !compareA);
   const [ribbonBottom, setRibbonBottom] = useState(0);
   useLayoutEffect(() => {
     const el = ribbonRef.current;
@@ -742,7 +714,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
         if (handledByPointerRef.current) { handledByPointerRef.current = false; return; }
         if (didDragRef.current) return;
         if (mode === "explore") setSelectedId(null);
-        else if (mode === "roots") setTreeRoot(null);
+        else if (mode === "read") setReadFor(null);
       }}
     >
       {/* Era bands behind the canvas — they follow the camera horizontally */}
@@ -754,6 +726,25 @@ export default function LineageCanvas({ schools, eras }: Props) {
             style={{ left: atScreen(e.x), width: `calc(${e.w}px * var(--vz))` }}
           />
         ))}
+      </div>
+
+      {/* Page title, pressed into the paper: drawn before the map so its lines and schools pass over it */}
+      <div className="max-lg:sr-only letterpress absolute top-[22px] right-9 z-0 text-right pointer-events-none">
+        <h1 className="font-serif italic font-medium text-[26px] leading-[normal] tracking-[-0.015em] text-zinc-900/70 dark:text-stone-100/55">
+          The Lineage of Schools
+        </h1>
+        <p className="mt-1 font-sans text-xs leading-[normal] tracking-[0.04em] text-zinc-600 dark:text-stone-400">{subtitle}</p>
+        <ul aria-label="Legend" className={`mt-3 flex justify-end items-center gap-4 transition-opacity duration-200 ${showRibbon || panelOpen ? "opacity-0" : ""} font-sans text-[10.5px] tracking-[0.06em] text-slate-500 dark:text-stone-400`}>
+          <li className="inline-flex items-center gap-1.5">
+            <i aria-hidden="true" className="w-6 h-[3px] rounded-full bg-zinc-900/80 dark:bg-stone-200/80" />A school&rsquo;s lifetime
+          </li>
+          <li className="inline-flex items-center gap-1.5">
+            <svg aria-hidden="true" width="24" height="4"><line x1="0" y1="2" x2="24" y2="2" strokeWidth="1.2" strokeDasharray="2 4" className="stroke-zinc-500 dark:stroke-stone-400" /></svg>Taken up again after it ended
+          </li>
+          <li className="inline-flex items-center gap-1.5">
+            <i aria-hidden="true" className="w-3 h-3 rounded-full bg-zinc-700 dark:bg-stone-500 ring-2 ring-stone-100 dark:ring-stone-900" />A thinker at their peak
+          </li>
+        </ul>
       </div>
 
       {/* Canvas layer — schools and inheritance lines */}
@@ -798,15 +789,6 @@ export default function LineageCanvas({ schools, eras }: Props) {
           );
         })}
 
-        {/* The school whose roots and heirs are shown */}
-        {lineage && pos[lineage.root] && (
-          <div
-            key={`tree-root-${lineage.root}`}
-            style={{ left: pos[lineage.root].x, top: pos[lineage.root].y }}
-            className="absolute w-[40px] h-[40px] -ml-[20px] -mt-[20px] rounded-full border-2 border-zinc-950 dark:border-stone-100 pointer-events-none z-4 animate-[pulse-ring_2s_ease-in-out_infinite]"
-          />
-        )}
-
         {/* Schools — hover and selection states are data-* attributes written directly (see LineageCanvas.css) */}
         {schools.map((school) => {
           const p = pos[school._id];
@@ -818,6 +800,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
           const span = spans.get(school._id)!;
           const lineW = Math.max(0, span.x1 - span.x0);
           const nodeStyle = { "--nx": `${p.x}px`, "--ny": `${p.y}px` } as CSSProperties;
+          const step = stepOf.get(school._id);
 
           return (
             <div
@@ -859,6 +842,12 @@ export default function LineageCanvas({ schools, eras }: Props) {
                 style={{ width: r * 2, height: r * 2, left: -r, top: -r }}
                 className="absolute rounded-full bg-zinc-950 dark:bg-stone-200 group-focus-visible:outline-2 group-focus-visible:outline-offset-4 group-focus-visible:outline-zinc-600 dark:group-focus-visible:outline-zinc-400"
               />
+              {/* Its place in the reading order */}
+              {step != null && (
+                <span aria-hidden="true" className="animate-fade-in-scale absolute -left-[13px] -top-[13px] w-[26px] h-[26px] rounded-full grid place-items-center bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-cinzel text-[11px] ring-4 ring-stone-100 dark:ring-stone-900 pointer-events-none">
+                  {step}
+                </span>
+              )}
               {/* Title above the line, motto and dates below it */}
               <div
                 ref={(el) => { if (el) labelElsRef.current.set(school._id, el); else labelElsRef.current.delete(school._id); }}
@@ -868,7 +857,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
                 <div data-lc-title className="font-serif italic text-[22px] leading-[24px] tracking-[-0.01em] text-zinc-950/85 dark:text-stone-100/85">
                   {school.title}
                 </div>
-                <div className={`mt-[22px] flex items-baseline gap-2 ${left ? "justify-end" : ""}`}>
+                <div className={`mt-[22px] flex items-baseline gap-2 ${left ? "justify-end" : ""} `}>
                   {school.tagline && (
                     <span className="font-sans text-[10px] font-semibold tracking-[0.14em] uppercase text-slate-400 dark:text-stone-500">{school.tagline}</span>
                   )}
@@ -917,7 +906,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
                   : "text-zinc-600 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100"
               }`}
             >
-              {id === "roots" && <Sprout size={14} strokeWidth={1.6} aria-hidden="true" />}
+              {id === "read" && <BookOpen size={14} strokeWidth={1.6} aria-hidden="true" />}
               {id === "compare" && <Split size={14} strokeWidth={1.6} aria-hidden="true" />}
               {label}
             </button>
@@ -932,26 +921,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
         </button>
       </div>
 
-      {/* Page title */}
-      <div className="max-lg:sr-only absolute top-6 right-9 z-5 text-right pointer-events-none">
-        <h1 className="font-serif italic font-medium text-[40px] leading-none tracking-[-0.02em] text-zinc-950/85 dark:text-stone-100/85">
-          The Lineage of Schools
-        </h1>
-        <p className="font-serif italic text-[15px] text-slate-500 dark:text-stone-400 mt-2">{subtitle}</p>
-        <ul aria-label="Legend" className={`mt-3 flex justify-end items-center gap-4 transition-opacity duration-200 ${showRibbon || panelOpen ? "opacity-0" : ""} font-sans text-[10.5px] tracking-[0.06em] text-slate-500 dark:text-stone-400`}>
-          <li className="inline-flex items-center gap-1.5">
-            <i aria-hidden="true" className="w-6 h-[3px] rounded-full bg-zinc-900/80 dark:bg-stone-200/80" />A school&rsquo;s lifetime
-          </li>
-          <li className="inline-flex items-center gap-1.5">
-            <svg aria-hidden="true" width="24" height="4"><line x1="0" y1="2" x2="24" y2="2" strokeWidth="1.2" strokeDasharray="2 4" className="stroke-zinc-500 dark:stroke-stone-400" /></svg>Taken up again after it ended
-          </li>
-          <li className="inline-flex items-center gap-1.5">
-            <i aria-hidden="true" className="w-3 h-3 rounded-full bg-zinc-700 dark:bg-stone-500 ring-2 ring-stone-100 dark:ring-stone-900" />A thinker at their peak
-          </li>
-        </ul>
-      </div>
-
-      {/* Mode ribbon: the roots-and-heirs summary, or what to click next */}
+      {/* Mode ribbon: what to click next */}
       {showRibbon && (
         <div
           ref={ribbonRef}
@@ -964,15 +934,13 @@ export default function LineageCanvas({ schools, eras }: Props) {
               <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Compare two</span>
               <span className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">Click two schools to compare them.</span>
             </div>
-          ) : !lineage ? (
+          ) : (
             <div className="flex flex-wrap items-baseline gap-x-2">
-              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Roots &amp; heirs</span>
+              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">What to read first</span>
               <span className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">
-                Pick any school to see what it grew out of, and what it went on to shape.
+                Click the school you want to understand, and see what to read before it.
               </span>
             </div>
-          ) : (
-            <RootsSummary lineage={lineage} schoolMap={schoolMap} onPick={setTreeRoot} onRead={centerOnNode} onClear={() => setTreeRoot(null)} />
           )}
         </div>
       )}
@@ -1019,6 +987,17 @@ export default function LineageCanvas({ schools, eras }: Props) {
         />
       )}
 
+      {/* Reading order */}
+      {reading && readFor && schoolMap.get(readFor) && (
+        <ReadingOrderPanel
+          target={schoolMap.get(readFor)!}
+          steps={reading}
+          viewed={viewed}
+          onClose={() => setReadFor(null)}
+          onOpenChapter={centerOnNode}
+        />
+      )}
+
       {/* Comparison panel */}
       {mode === "compare" && (compareA || compareB) && (
         <ComparisonPanel
@@ -1038,81 +1017,6 @@ export default function LineageCanvas({ schools, eras }: Props) {
             if (school) centerOnNode(school._id);
           }}
         />
-      )}
-    </div>
-  );
-}
-
-/** The tree as a sentence of generations: roots → the school → heirs. Any name re-roots the tree on it. */
-function RootsSummary({ lineage, schoolMap, onPick, onRead, onClear }: {
-  lineage: Lineage;
-  schoolMap: Map<string, SchoolWithPhilosophers>;
-  onPick: (id: string) => void;
-  onRead: (id: string) => void;
-  onClear: () => void;
-}) {
-  const root = schoolMap.get(lineage.root);
-  const years = [...lineage.gen.keys()].map((id) => schoolMap.get(id)?.startYear).filter((y): y is number => y != null);
-  const span = years.length > 1 ? Math.max(...years) - Math.min(...years) : 0;
-  const facts = [
-    lineage.roots ? `${lineage.roots} ${lineage.roots === 1 ? "school" : "schools"} before it` : "nothing earlier on this map",
-    lineage.heirs ? `${lineage.heirs} after it` : "no heirs here yet",
-    span ? `${span.toLocaleString("en-US")} years` : null,
-  ].filter(Boolean).join(" · ");
-
-  return (
-    <div className="flex flex-col gap-2">
-      <div className="flex items-start gap-4">
-        <div className="min-w-0">
-          <div className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Roots &amp; heirs of</div>
-          <div className="flex flex-wrap items-baseline gap-x-2.5">
-            <span className="font-serif italic text-[22px] leading-tight text-zinc-950 dark:text-stone-100">{root?.title}</span>
-            <span className="font-serif italic text-[14px] text-slate-500 dark:text-stone-400">{facts}</span>
-          </div>
-        </div>
-        <div className="ml-auto flex items-center gap-1 shrink-0">
-          <button
-            onClick={() => onRead(lineage.root)}
-            className="touch-target h-8 px-3 rounded-full inline-flex items-center gap-1.5 border border-zinc-950/15 dark:border-stone-100/15 font-sans text-[12px] text-zinc-800 dark:text-stone-200 cursor-pointer transition-colors hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
-          >
-            <BookOpen size={13} strokeWidth={1.6} aria-hidden="true" />
-            Read chapter
-          </button>
-          <button
-            onClick={onClear}
-            aria-label="Clear"
-            className="touch-target w-8 h-8 rounded-full grid place-items-center text-zinc-500 dark:text-stone-400 cursor-pointer transition-colors hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
-          >
-            <X size={15} strokeWidth={1.6} aria-hidden="true" />
-          </button>
-        </div>
-      </div>
-      {lineage.generations.length > 1 && (
-        <ol aria-label="Generations, oldest first" className="flex flex-wrap items-center gap-x-1 gap-y-1 border-t border-zinc-950/8 dark:border-stone-100/8 pt-2">
-          {lineage.generations.map(({ gen, ids }, i) => (
-            <li key={gen} className="inline-flex items-center gap-1">
-              {i > 0 && <span aria-hidden="true" className="mx-1.5 w-4 h-px bg-zinc-950/30 dark:bg-stone-100/30" />}
-              {ids.map((id, j) => (
-                <span key={id} className="inline-flex items-center">
-                  {j > 0 && <span aria-hidden="true" className="px-0.5 text-zinc-400 dark:text-stone-500">&amp;</span>}
-                  {id === lineage.root ? (
-                    <span aria-current="true" className="font-serif italic text-[15px] px-1.5 py-0.5 rounded-xs bg-zinc-900 text-stone-50 dark:bg-stone-100 dark:text-zinc-950">
-                      {schoolMap.get(id)?.title}
-                    </span>
-                  ) : (
-                    <button
-                      onClick={() => onPick(id)}
-                      title={`Show the roots and heirs of ${schoolMap.get(id)?.title}`}
-                      className="font-serif italic text-[15px] px-1 rounded-xs text-zinc-800 dark:text-stone-200 cursor-pointer underline decoration-zinc-950/20 dark:decoration-stone-100/20 underline-offset-[3px] hover:decoration-zinc-950/60 hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
-                    >
-                      {schoolMap.get(id)?.title}
-                    </button>
-                  )}
-                </span>
-              ))}
-            </li>
-          ))}
-        </ol>
       )}
     </div>
   );

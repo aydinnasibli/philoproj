@@ -13,7 +13,7 @@ interface Props {
   leaving?: boolean;
 }
 
-/* The home title screen: each line rises in (0.9s, staggered),
+/* The home title screen: its words are pressed into the paper (letterpress); each line rises in (0.9s, staggered),
  * and the whole screen fades away over the map when you enter. */
 const RISE = "animate-[rise_0.9s_cubic-bezier(0.22,1,0.36,1)_both]";
 
@@ -30,14 +30,14 @@ export default function HeroOverlay({ onEnter, thinkerCount, eraCount, starters,
     >
       <div className="relative max-w-[680px] px-6">
         <div
-          className={`${RISE} mb-7 font-sans text-xs leading-[normal] font-semibold tracking-[0.3em] uppercase text-zinc-700 dark:text-zinc-300`}
+          className={`${RISE} letterpress mb-7 font-sans text-xs leading-[normal] font-semibold tracking-[0.3em] uppercase text-zinc-700 dark:text-zinc-300`}
           style={{ animationDelay: "0.2s" }}
         >
           A Living Map of Thought
         </div>
 
         <h1
-          className={`${RISE} m-0 mb-7 font-serif font-medium italic leading-none tracking-[-0.02em] text-[clamp(48px,7vw,92px)] text-zinc-950 dark:text-stone-100`}
+          className={`${RISE} letterpress m-0 mb-7 font-serif font-medium italic leading-none tracking-[-0.02em] text-[clamp(48px,7vw,92px)] text-zinc-950/70 dark:text-stone-100/55`}
           style={{ animationDelay: "0.4s" }}
         >
           The Living<br />Manuscript
@@ -54,7 +54,7 @@ export default function HeroOverlay({ onEnter, thinkerCount, eraCount, starters,
         </div>
 
         <p
-          className={`${RISE} mx-auto mt-0 mb-12 max-w-[30em] font-serif italic text-[19px] leading-[1.75] text-zinc-700 dark:text-stone-300`}
+          className={`${RISE} letterpress mx-auto mt-0 mb-12 max-w-[30em] font-serif italic text-[19px] leading-[1.75] text-zinc-700 dark:text-stone-300`}
           style={{ animationDelay: "0.8s" }}
         >
           Trace the lineage, ideas, and connections of history&rsquo;s greatest thinkers — from Socrates to Wittgenstein.
@@ -105,7 +105,7 @@ export default function HeroOverlay({ onEnter, thinkerCount, eraCount, starters,
       </div>
 
       <div
-        className={`${RISE} absolute inset-x-0 bottom-[max(1.5rem,calc(4.5rem+env(safe-area-inset-bottom)))] md:bottom-10 px-6 font-serif italic text-sm leading-[normal] tracking-[0.02em] text-stone-600 dark:text-stone-400 [@media(max-height:760px)]:hidden`}
+        className={`${RISE} letterpress absolute inset-x-0 bottom-[max(1.5rem,calc(4.5rem+env(safe-area-inset-bottom)))] md:bottom-10 px-6 font-serif italic text-sm leading-[normal] tracking-[0.02em] text-stone-600 dark:text-stone-400 [@media(max-height:760px)]:hidden`}
         style={{ animationDelay: "1.4s" }}
       >
         &ldquo;The unexamined life is not worth living.&rdquo; — Socrates

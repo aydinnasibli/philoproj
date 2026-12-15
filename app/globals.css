@@ -22,6 +22,17 @@
   padding-inline: var(--spacing-gutter);
 }
 
+/* Letterpress: titles pressed into the paper. The ink multiplies into the vellum (its grid shows through) and a
+   hairline of light under each letter makes it read as debossed rather than laid on top. */
+@utility letterpress {
+  mix-blend-mode: multiply;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.9), 0 -0.5px 0 rgb(9 9 11 / 0.08);
+  &:where(.dark, .dark *) {
+    mix-blend-mode: screen;
+    text-shadow: 0 -1px 0 rgb(0 0 0 / 0.7), 0 1px 0 rgb(255 255 255 / 0.05);
+  }
+}
+
 /* ── Keyframes ──────────────────────────────────────────────── */
 @keyframes fade-up      { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 @keyframes fade-up-sm   { from { opacity: 0; transform: translateY(8px); }  to { opacity: 1; transform: none; } }

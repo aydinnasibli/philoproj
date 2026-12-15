@@ -31,6 +31,17 @@ export async function trackPhilosopherView(philosopherId: string, slug: string):
   }
 }
 
+/** Ids of the thinkers whose pages the signed-in reader has opened; null for anonymous visitors. */
+export async function getViewedPhilosopherIds(): Promise<string[] | null> {
+  const { userId } = await auth();
+  if (!userId) return null;
+  const rows = await db
+    .select({ id: t.philosopherViews.philosopherId })
+    .from(t.philosopherViews)
+    .where(eq(t.philosopherViews.userId, userId));
+  return rows.map((r) => r.id).filter((id): id is string => id != null);
+}
+
 /** Ordered step ids of a published path, or null if the path doesn't exist. */
 async function getPathStepIds(pathSlug: string): Promise<{ pathId: string; stepIds: string[] } | null> {
   const [path] = await db
