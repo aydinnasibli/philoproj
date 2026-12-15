@@ -157,3 +157,25 @@ export type LearningPathListItem = {
 export type LearningPathFull = LearningPathListItem & {
   steps: LearningPathStep[];
 };
+
+/** A path as the home map draws it (/?path=<slug>): just what the map and its path panel need. */
+export type MapPathStep = {
+  title: string;
+  description: string;
+  type: LearningPathStep["type"];
+  /** The thinker or school the step is about, by id; neither for a reading. */
+  philosopherId?: string;
+  schoolId?: string;
+  /** "René Descartes", "Rationalism" or "A short reading". */
+  label: string;
+  /** Where the step's own page is: the thinker, the school, or the path page for a reading. */
+  href: string;
+};
+export type MapPath = {
+  slug: string;
+  title: string;
+  description: string;
+  difficulty: string;
+  estimatedMinutes: number;
+  steps: MapPathStep[];
+};

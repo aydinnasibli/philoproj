@@ -66,8 +66,11 @@ const STEPS = [
 ] as const;
 
 export default function OnboardingOverlay() {
-  // Not on arrival from a thinker page (/?focus=<slug>): the reader came to see that thinker. It shows next visit.
-  const [visible, setVisible] = useState(() => !readSeen() && !new URLSearchParams(window.location.search).has("focus"));
+  // Not on arrival from a thinker or path page (/?focus=, /?path=): the reader came to see that. It shows next visit.
+  const [visible, setVisible] = useState(() => {
+    const q = new URLSearchParams(window.location.search);
+    return !readSeen() && !q.has("focus") && !q.has("path");
+  });
   const [step, setStep] = useState(0);
   const heroOpen = useSyncExternalStore(subscribeHero, heroIsOpen, heroIsOpenOnServer);
 

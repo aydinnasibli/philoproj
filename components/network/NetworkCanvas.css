@@ -54,6 +54,11 @@
 [data-has-hover] [data-edges] path,
 [data-has-selection] [data-edges] path                     { opacity: 0.05; }
 
+/* A guided path (data-path-mode on the canvas layer, data-in-path on its thinkers): the rest of the map steps
+ * back. Kept to the lowest specificity (:where), so hovering or selecting any thinker still lights it up. */
+:where([data-path-mode]) [data-nodeid]:where(:not([data-in-path])) { opacity: 0.16; }
+:where([data-path-mode]) [data-edges] path                         { opacity: 0.06; }
+
 /* Thinkers are pointers; while anything is being dragged, everything shows the grabbing hand. */
 [data-dragging], [data-dragging] [data-nodeid]             { cursor: grabbing; }
 

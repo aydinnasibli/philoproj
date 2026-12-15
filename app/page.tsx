@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/content";
+import { getLearningPathBySlug, getLearningPaths, getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/content";
+import type { LearningPathFull, MapPath } from "@/lib/types";
 import HomeClient from "./HomeClient";
 import HeroOverlayClient from "@/components/network/HeroOverlayClient";
 import { safeJsonLd } from "@/lib/json-ld";
@@ -37,10 +38,43 @@ const websiteJsonLd = {
   description: DESCRIPTION,
 };
 
+/** A path as the map draws it (/?path=<slug>, from a path page's "View on the map"). */
+function toMapPath(p: LearningPathFull): MapPath {
+  return {
+    slug: p.slug,
+    title: p.title,
+    description: p.description,
+    difficulty: p.difficulty,
+    estimatedMinutes: p.estimatedMinutes,
+    steps: p.steps.map((s) => ({
+      title: s.title,
+      description: s.description,
+      type: s.type,
+      philosopherId: s.type === "philosopher" ? s.philosopher?._id : undefined,
+      schoolId: s.type === "school" ? s.school?._id : undefined,
+      label:
+        s.type === "philosopher" && s.philosopher ? s.philosopher.name
+        : s.type === "school" && s.school ? s.school.title
+        : "A short reading",
+      href:
+        s.type === "philosopher" && s.philosopher ? `/philosophers/${s.philosopher.slug}`
+        : s.type === "school" && s.school ? `/schools/${s.school.slug}`
+        : `/paths/${p.slug}`,
+    })),
+  };
+}
+
+async function getMapPaths(): Promise<MapPath[]> {
+  const list = await getLearningPaths();
+  const full = await Promise.all(list.map((p) => getLearningPathBySlug(p.slug)));
+  return full.flatMap((p) => (p ? [toMapPath(p)] : []));
+}
+
 export default async function HomePage() {
-  const [nodes, schools] = await Promise.all([
+  const [nodes, schools, paths] = await Promise.all([
     getLineageNodes(),
     getSchoolsWithPhilosophers(),
+    getMapPaths(),
   ]);
 
   const starters = STARTER_SLUGS.flatMap((slug) => {
@@ -65,7 +99,7 @@ export default async function HomePage() {
         eraCount={new Set(nodes.map((n) => n.eraId).filter(Boolean)).size}
         starters={starters}
       />
-      <HomeClient nodes={nodes} schools={schools} />
+      <HomeClient nodes={nodes} schools={schools} paths={paths} />
     </>
   );
 }

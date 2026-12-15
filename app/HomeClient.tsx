@@ -4,7 +4,7 @@ import { ErrorBoundary } from "react-error-boundary";
 import dynamic from "next/dynamic";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
 import NetworkMobileView from "@/components/network/NetworkMobileView";
-import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import type { LineageNode, MapPath, SchoolWithPhilosophers } from "@/lib/types";
 
 // The desktop canvas relies on browser APIs (ssr:false) and only downloads on desktop.
 const NetworkCanvas     = dynamic(() => import("@/components/network/NetworkCanvas"),     { ssr: false });
@@ -19,10 +19,13 @@ const errorFallback = (
 export default function HomeClient({
   nodes,
   schools,
+  paths = [],
   viewedIds = [],
 }: {
   nodes: LineageNode[];
   schools: SchoolWithPhilosophers[];
+  /** Guided paths the map can draw (/?path=<slug>). */
+  paths?: MapPath[];
   viewedIds?: string[];
 }) {
   // null until mounted (also during hydration), so the server and first browser render match.
@@ -34,7 +37,7 @@ export default function HomeClient({
       <div className="md:hidden">
         <NetworkMobileView nodes={nodes} schools={schools} />
       </div>
-      {isMobile === false && <NetworkCanvas nodes={nodes} schools={schools} viewedIds={viewedIds} />}
+      {isMobile === false && <NetworkCanvas nodes={nodes} schools={schools} paths={paths} viewedIds={viewedIds} />}
       <OnboardingOverlay />
     </ErrorBoundary>
   );

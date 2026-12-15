@@ -4,17 +4,23 @@ import "./NetworkCanvas.css";
 import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, useSyncExternalStore } from "react";
 
-import type { LineageNode, InfluenceLink, SchoolWithPhilosophers } from "@/lib/types";
+import type { LineageNode, InfluenceLink, MapPath, SchoolWithPhilosophers } from "@/lib/types";
 import PhilosopherPanel from "@/components/network/PhilosopherPanel";
+import PathPanel from "@/components/network/PathPanel";
+import TodayCard from "@/components/network/TodayCard";
+import { useThinkerOfDay } from "@/lib/thinker-of-day";
+import { getPathProgress } from "@/app/progress/actions";
 import { HERO_CHANGE_EVENT, HERO_START_EVENT, takeStart } from "@/lib/hero-events";
 import { shortName } from "@/lib/thinker-names";
 
 /* The home map: thinkers laid out
  * oldest to newest, the hover and selection focus, the thinker panel, and a camera that slides the chosen
  * thinker clear of the panel. Pan, zoom and node dragging come on top. Hover and selection are written
- * straight to data-* attributes (styled in NetworkCanvas.css), so they never re-render the map. */
+ * straight to data-* attributes (styled in NetworkCanvas.css), so they never re-render the map.
+ * Two extras sit on top: the thinker of the day (a card and a ring), and a guided path drawn across the map
+ * (/?path=<slug>, from a path page's "View on the map"). */
 
-type Props    = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[]; viewedIds?: string[] };
+type Props    = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[]; paths?: MapPath[]; viewedIds?: string[] };
 type Kind     = "lineage" | "influence";
 type Edge     = { key: string; from: LineageNode; to: LineageNode; strength: number; kind: Kind };
 type Pos      = { x: number; y: number };
@@ -86,6 +92,19 @@ const PORTRAIT_CLS: Record<Size, string> = {
   38: "w-[38px] h-[38px] -top-[19px] -left-[19px]",
 };
 const LABEL_TOP_CLS: Record<Size, string> = { 54: "top-[35px]", 46: "top-[31px]", 38: "top-[27px]" };
+/** Thinker of the day: a ring 7px outside the portrait, and its "Today" tag above it. */
+const TODAY_RING_CLS: Record<Size, string> = {
+  54: "w-[68px] h-[68px] -top-[34px] -left-[34px]",
+  46: "w-[60px] h-[60px] -top-[30px] -left-[30px]",
+  38: "w-[52px] h-[52px] -top-[26px] -left-[26px]",
+};
+const TODAY_TAG_CLS: Record<Size, string> = { 54: "-top-[62px]", 46: "-top-[58px]", 38: "-top-[54px]" };
+/** A guided path's step number, on the portrait's top right. */
+const STEP_BADGE_CLS: Record<Size, string> = {
+  54: "left-[17px] -top-[37px]",
+  46: "left-[13px] -top-[33px]",
+  38: "left-[9px] -top-[29px]",
+};
 const INITIAL_CLS: Record<Size, string> = { 54: "text-[22px]", 46: "text-[19px]", 38: "text-[16px]" };
 
 /** "428 – 348 BC", "354 BC – AD 430", "1724 – 1804": the map's year style. */
@@ -189,7 +208,7 @@ function StartHere({ node, nodeMap }: { node: LineageNode; nodeMap: Map<string, 
   );
 }
 
-export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props) {
+export default function NetworkCanvas({ nodes, schools, paths = [], viewedIds = [] }: Props) {
   const [hoverStore] = useState(createHoverStore);
   const [imgErrors, setImgErrors] = useState<Set<string>>(() => new Set());
   const [dims, setDims] = useState({ w: 1440, h: 900 });
@@ -208,6 +227,10 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
   const [startHereId, setStartHereId] = useState<string | null>(null);
   // Thinkers opened this visit, so the panel's "Next from…" suggests somewhere new.
   const [trail, setTrail]             = useState<string[]>([]);
+  // A guided path drawn on the map: /?path=<slug>. Read once on mount (this component is ssr:false).
+  const [pathSlug, setPathSlug] = useState<string | null>(() => new URLSearchParams(window.location.search).get("path"));
+  // Steps the signed-in reader has finished on that path (indexes).
+  const [doneSteps, setDoneSteps] = useState<Set<number>>(() => new Set());
   // The map's title, tips bar and notes fade in once the title screen starts to leave.
   const entered = !useSyncExternalStore(subscribeHero, heroIsUp, heroIsUpOnServer);
 
@@ -269,6 +292,34 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     for (const e of edges) for (const id of [e.from._id, e.to._id]) adj.set(id, [...(adj.get(id) ?? []), e]);
     return adj;
   }, [edges]);
+
+  // ---------- guided path and thinker of the day ----------
+  const activePath = useMemo(() => (pathSlug ? paths.find((p) => p.slug === pathSlug) ?? null : null), [paths, pathSlug]);
+  /** The map's thinkers for each step (a school step: its members on the map; a reading: none), the step
+   *  number shown on each thinker (their first step), and the thinkers the path line runs through. */
+  const pathInfo = useMemo(() => {
+    if (!activePath) return null;
+    const schoolMembers = new Map(schools.map((s) => [s._id, s.philosophers.map((m) => m._id)]));
+    const stepNodes = activePath.steps.map((step) => {
+      if (step.type === "philosopher") return step.philosopherId && nodeMap.has(step.philosopherId) ? [step.philosopherId] : [];
+      if (step.type === "school") return (step.schoolId ? schoolMembers.get(step.schoolId) ?? [] : []).filter((id) => nodeMap.has(id));
+      return [];
+    });
+    const stepOf = new Map<string, number>();
+    stepNodes.forEach((ids, i) => ids.forEach((id) => { if (!stepOf.has(id)) stepOf.set(id, i); }));
+    const line = activePath.steps
+      .flatMap((step, i) => (step.type === "philosopher" ? stepNodes[i] : []))
+      .filter((id, i, all) => i === 0 || all[i - 1] !== id);
+    return { stepNodes, stepOf, line, all: [...stepOf.keys()] };
+  }, [activePath, schools, nodeMap]);
+  const pathActiveRef = useRef(false);
+  useEffect(() => { pathActiveRef.current = !!activePath; }, [activePath]);
+  // The first step not yet done: its number is filled on the map, like finished ones.
+  const currentStep = activePath ? activePath.steps.findIndex((_, i) => !doneSteps.has(i)) : -1;
+
+  const today = useThinkerOfDay(nodes);
+  // Off while a path is drawn: the map is about the path then.
+  const todayId = today.node && !activePath ? today.node._id : null;
 
   useEffect(() => { nodePosRef.current = nodePos; }, [nodePos]);
   useEffect(() => { searchOpenRef.current = searchOpen; }, [searchOpen]);
@@ -401,7 +452,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     if (!pos) return;
     const v = viewportRef.current;
     const { w, h } = dimsRef.current;
-    const freeW = w - (selIdRef.current ? panelWidth(window.innerWidth) : 0);
+    const freeW = w - (selIdRef.current || pathActiveRef.current ? panelWidth(window.innerWidth) : 0);
     const freeH = freeHeight();
     const nx = (pos.x / 100) * w * v.zoom;
     const ny = (pos.y / 100) * h * v.zoom;
@@ -419,12 +470,68 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     const v = viewportRef.current;
     const { w, h } = dimsRef.current;
     const zoom = Math.max(v.zoom, SEARCH_ZOOM);
-    const freeW = w - (selIdRef.current ? panelWidth(window.innerWidth) : 0);
+    const freeW = w - (selIdRef.current || pathActiveRef.current ? panelWidth(window.innerWidth) : 0);
     const nx = (pos.x / 100) * w * zoom;
     const ny = (pos.y / 100) * h * zoom;
     shiftRef.current = 0;
     animateViewportTo({ zoom, panX: freeW / 2 - nx, panY: freeHeight() / 2 - ny });
   }, [animateViewportTo, freeHeight]);
+
+  // A guided path: fit these thinkers into the space left of the path panel (never closer than 100%).
+  // One thinker keeps the current zoom and is brought to the middle.
+  const fitNodes = useCallback((ids: string[], animate: boolean) => {
+    const pts = ids.flatMap((id) => (nodePosRef.current[id] ? [nodePosRef.current[id]] : []));
+    if (pts.length === 0) return;
+    const { w, h } = dimsRef.current;
+    const freeW = w - panelWidth(window.innerWidth);
+    const freeH = freeHeight();
+    const xs = pts.map((p) => (p.x / 100) * w);
+    const ys = pts.map((p) => (p.y / 100) * h);
+    const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+    // Room for names under the portraits and the path chip at the top.
+    const zoom = pts.length === 1
+      ? viewportRef.current.zoom
+      : clamp(Math.min(1, (freeW - 200) / Math.max(maxX - minX, 1), (freeH - 240) / Math.max(maxY - minY, 1)), MIN_ZOOM, MAX_ZOOM);
+    const target = { zoom, panX: freeW / 2 - ((minX + maxX) / 2) * zoom, panY: freeH / 2 + 20 - ((minY + maxY) / 2) * zoom };
+    shiftRef.current = 0;
+    if (animate) animateViewportTo(target);
+    else commitViewport(target);
+  }, [animateViewportTo, commitViewport, freeHeight]);
+
+  // Arriving on a path: the camera frames it, a frame after mount (the map has measured itself by then).
+  useEffect(() => {
+    if (!pathInfo) return;
+    const raf = requestAnimationFrame(() => fitNodes(pathInfo.all, false));
+    return () => cancelAnimationFrame(raf);
+    // Only on arrival: dragging a thinker on the path must not re-frame the map.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activePath]);
+
+  // Signed-in readers see which steps they've finished (anonymous visitors get an empty list).
+  useEffect(() => {
+    if (!activePath) return;
+    let live = true;
+    getPathProgress(activePath.slug)
+      .then((r) => { if (live) setDoneSteps(new Set(r.completedSteps)); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, [activePath]);
+
+  const showStep = useCallback((i: number) => {
+    const ids = pathInfo?.stepNodes[i] ?? [];
+    if (ids.length > 0) fitNodes(ids, true);
+  }, [pathInfo, fitNodes]);
+
+  // Leaving the path takes the camera back to the whole map and ?path= out of the address.
+  const exitPath = useCallback(() => {
+    setPathSlug(null);
+    shiftRef.current = 0;
+    animateViewportTo(initialViewport);
+    setDoneSteps(new Set());
+    const url = new URL(window.location.href);
+    url.searchParams.delete("path");
+    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+  }, [animateViewportTo, initialViewport]);
 
   // Wheel zoom (and trackpad pinch, which arrives as ctrl + wheel), eased toward its target a frame at a time.
   useEffect(() => {
@@ -827,18 +934,22 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     const photo = !!n.avatarUrl && !imgErrors.has(n._id);
     const years = mapYears(n.birthYear, n.deathYear);
     const h = nodeHandlers;
+    const isToday = todayId === n._id;
+    const step = pathInfo?.stepOf.get(n._id);
+    const label = [n.name, years, isToday && "thinker of the day", step !== undefined && `step ${step + 1} of the path`].filter(Boolean).join(", ");
     return (
       <div
         key={n._id}
         ref={(el) => { if (el) nodeElsRef.current.set(n._id, el); else nodeElsRef.current.delete(n._id); }}
         role="button"
         tabIndex={0}
-        aria-label={years ? `${n.name}, ${years}` : n.name}
+        aria-label={label}
         aria-pressed="false"
         className="absolute left-(--nx) top-(--ny) z-10 cursor-pointer focus-visible:outline-none"
         data-nodeid={n._id}
         {...(viewedSet.has(n._id) ? { "data-viewed": "" } : undefined)}
         {...(startHereId === n._id ? { "data-start-here": "" } : undefined)}
+        {...(step !== undefined ? { "data-in-path": "" } : undefined)}
         onPointerEnter={isTouch ? undefined : () => h.enter(n._id)}
         onPointerLeave={isTouch ? undefined : () => h.leave(n._id)}
         onClick={(e) => h.click(n._id, e)}
@@ -868,6 +979,28 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
           )}
         </div>
 
+        {isToday && (
+          <>
+            <span aria-hidden="true" className={`absolute rounded-full border-[1.5px] border-zinc-950 dark:border-stone-100 pointer-events-none ${TODAY_RING_CLS[size]}`} />
+            <span aria-hidden="true" className={`absolute left-0 -translate-x-1/2 h-[22px] px-2.5 inline-flex items-center rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-cinzel text-[10px] leading-none tracking-[0.14em] uppercase whitespace-nowrap pointer-events-none ${TODAY_TAG_CLS[size]}`}>
+              Today
+            </span>
+          </>
+        )}
+
+        {step !== undefined && (
+          <span
+            aria-hidden="true"
+            className={`absolute w-[22px] h-[22px] rounded-full grid place-items-center font-sans text-[11px] font-semibold leading-none shadow-[0_0_0_2px_#fafaf9] dark:shadow-[0_0_0_2px_var(--color-stone-900)] pointer-events-none ${STEP_BADGE_CLS[size]} ${
+              doneSteps.has(step) || step === currentStep
+                ? "bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950"
+                : "bg-stone-50 text-zinc-950 border-[1.5px] border-zinc-950 dark:bg-stone-900 dark:text-stone-100 dark:border-stone-100"
+            }`}
+          >
+            {step + 1}
+          </span>
+        )}
+
         <div data-label className={`absolute left-0 -translate-x-1/2 text-center whitespace-nowrap pointer-events-none ${LABEL_TOP_CLS[size]}`}>
           <div data-label-name className="font-serif italic text-[13.5px] leading-[1.25] text-zinc-900 dark:text-stone-100 canvas-label-shadow">
             {shortName(n)}
@@ -878,7 +1011,14 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
         </div>
       </div>
     );
-  }), [ordered, sizes, imgErrors, viewedSet, startHereId, isTouch, nodeHandlers]);
+  }), [ordered, sizes, imgErrors, viewedSet, startHereId, isTouch, nodeHandlers, todayId, pathInfo, doneSteps, currentStep]);
+
+  // The path's line: straight from one thinker step to the next, under the portraits.
+  const pathLine = useMemo(() => {
+    if (!pathInfo || pathInfo.line.length < 2) return null;
+    const pts = pathInfo.line.flatMap((id) => (nodePos[id] ? [nodePos[id]] : []));
+    return `M ${pts.map((p) => `${((p.x / 100) * dims.w).toFixed(1)} ${((p.y / 100) * dims.h).toFixed(1)}`).join(" L ")}`;
+  }, [pathInfo, nodePos, dims.w, dims.h]);
 
   const selectedNode = selectedId ? (nodeMap.get(selectedId) ?? null) : null;
   const startNode = startHereId && entered ? nodeMap.get(startHereId) : undefined;
@@ -909,10 +1049,10 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     >
       {/* Title */}
       <div
-        className={`hidden md:block absolute top-[22px] right-9 text-right pointer-events-none z-5 ${chromeFade}`}
+        className={`letterpress hidden md:block absolute top-[22px] right-9 text-right pointer-events-none z-0 ${chromeFade}`}
         style={{ opacity: entered ? 1 : 0 }}
       >
-        <div className="font-serif italic text-[26px] font-medium leading-[normal] tracking-[-0.015em] text-zinc-900 dark:text-stone-100">
+        <div className="font-serif italic text-[26px] font-medium leading-[normal] tracking-[-0.015em] text-zinc-900/70 dark:text-stone-100/55">
           The Living Manuscript
         </div>
         <div className="mt-1 font-sans text-xs leading-[normal] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
@@ -957,11 +1097,50 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
         </div>
       )}
 
+      {/* Top left: the path being walked, or today's thinker (the search box takes this spot while open) */}
+      {activePath && !searchOpen && (
+        <div data-panel="" className="absolute top-[22px] left-6 z-30 flex items-center gap-2.5 h-10 pl-4 pr-1 rounded-full bg-stone-50/96 dark:bg-stone-900/96 border border-zinc-950/14 dark:border-stone-100/15 shadow-[0_2px_12px_rgba(17,21,26,0.08)]">
+          <span className="font-cinzel text-[10.5px] leading-none tracking-[0.14em] uppercase text-zinc-600 dark:text-stone-400">Path</span>
+          <span className="font-serif italic text-[17px] leading-none text-zinc-950 dark:text-stone-100 whitespace-nowrap">{activePath.title}</span>
+          <button
+            type="button"
+            onClick={exitPath}
+            aria-label="Leave the path"
+            className="touch-target w-8 h-8 grid place-items-center rounded-full border-0 bg-zinc-950/6 dark:bg-stone-100/8 text-zinc-700 dark:text-stone-300 cursor-pointer transition-colors duration-200 hover:bg-zinc-950/12 dark:hover:bg-stone-100/15"
+          >
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      )}
+      {/* Hidden while a thinker is open: the camera may have slid the map under it. */}
+      {today.node && todayId && !today.closed && !searchOpen && !selectedNode && (
+        <TodayCard
+          node={today.node}
+          onShow={() => select(today.node!._id)}
+          onClose={today.close}
+          className={`absolute top-[22px] left-6 z-30 w-[min(600px,calc(100%-300px))] ${chromeFade}`}
+          style={{ opacity: entered ? 1 : 0 }}
+        />
+      )}
+
       {/* Canvas layer: the transform is written directly (commitViewport) */}
-      <div ref={canvasLayerRef} style={{ transform: viewportTransform(initialViewport) }} className="absolute inset-0 origin-top-left">
+      <div
+        ref={canvasLayerRef}
+        style={{ transform: viewportTransform(initialViewport) }}
+        className="absolute inset-0 origin-top-left"
+        {...(activePath ? { "data-path-mode": "" } : undefined)}
+      >
         <svg data-edges className="absolute inset-0 w-full h-full pointer-events-none z-1 overflow-visible" viewBox={`0 0 ${dims.w} ${dims.h}`} aria-hidden="true">
           {edgeEls}
         </svg>
+
+        {pathLine && (
+          <svg className="absolute inset-0 w-full h-full pointer-events-none z-2 overflow-visible" viewBox={`0 0 ${dims.w} ${dims.h}`} aria-hidden="true">
+            <path d={pathLine} fill="none" strokeWidth={2.4} strokeLinejoin="round" strokeLinecap="round" className="stroke-zinc-950 dark:stroke-stone-100" />
+          </svg>
+        )}
 
         {/* "Start here": beside the node but outside it, so other hovers don't fade it */}
         {startNode && startPos && (
@@ -1028,6 +1207,19 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
             100%
           </span>
         </div>
+      )}
+
+      {/* Path panel: the path's steps, while no thinker is open over it */}
+      {activePath && !selectedNode && (
+        <PathPanel
+          key={activePath.slug}
+          path={activePath}
+          done={doneSteps}
+          bottomInset={isTouch ? 0 : barH}
+          onShowStep={showStep}
+          onOpenThinker={select}
+          onClose={exitPath}
+        />
       )}
 
       {/* Thinker panel: stays mounted while moving between thinkers (it slides in once) */}

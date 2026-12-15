@@ -4,6 +4,8 @@ import Image from "next/image";
 import { useState, useCallback, useMemo, useEffect } from "react";
 import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import PhilosopherPanel from "./PhilosopherPanel";
+import TodayCard from "./TodayCard";
+import { useThinkerOfDay } from "@/lib/thinker-of-day";
 
 type Props = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[] };
 
@@ -38,6 +40,7 @@ function formatYear(y: number): string {
 export default function NetworkMobileView({ nodes, schools }: Props) {
   const [selected, setSelected]       = useState<LineageNode | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
+  const today = useThinkerOfDay(nodes);
 
   // Lock body scroll while panel is open
   useEffect(() => {
@@ -113,6 +116,13 @@ export default function NetworkMobileView({ nodes, schools }: Props) {
             <p className="font-serif italic text-sm text-slate-500 dark:text-stone-400 mt-2 max-w-[260px] mx-auto leading-relaxed">
               Tap a philosopher to explore their thought and connections.
             </p>
+          </div>
+        )}
+
+        {/* Thinker of the day: under the header, until closed for today */}
+        {!searchQuery && today.node && !today.closed && (
+          <div className="px-4 pb-4 max-w-sm mx-auto">
+            <TodayCard node={today.node} variant="list" onShow={() => setSelected(today.node)} onClose={today.close} />
           </div>
         )}
 
