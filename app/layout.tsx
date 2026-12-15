@@ -5,10 +5,9 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
-import { Suspense, ViewTransition } from "react";
+import { Suspense } from "react";
 import NavigationSidebar from "@/components/layout/NavigationSidebar";
 import CookieConsent from "@/components/consent/CookieConsent";
-import NavReady from "@/components/layout/NavReady";
 import { Providers } from "./providers";
 import { HERO_SKIP_SCRIPT } from "@/lib/hero";
 
@@ -90,12 +89,9 @@ export default function RootLayout({
               <NavigationSidebar />
             </Suspense>
             <main className="md:ml-20 pt-(--mobile-header-h) md:pt-0 pb-(--mobile-nav-h) md:pb-0 min-h-screen">
-              <ViewTransition name="page-content">
-                {children}
-              </ViewTransition>
+              {children}
             </main>
             <CookieConsent />
-            <NavReady />
           </Providers>
         </ClerkProvider>
       </body>

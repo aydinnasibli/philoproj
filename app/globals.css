@@ -102,10 +102,11 @@
 }
 
 /* ── View Transitions ───────────────────────────────────── */
-::view-transition-old(page-content) {
+/* Page fade on navigation only (app/template.tsx): the old page exits, the new one enters. */
+::view-transition-old(.page-out) {
   animation: vt-fade-out 0.15s ease-in both;
 }
-::view-transition-new(page-content) {
+::view-transition-new(.page-in) {
   animation: vt-fade-in 0.2s ease-out both;
 }
 ::view-transition-old(root),
@@ -128,12 +129,6 @@
 ::view-transition-new(site-bottom-nav) {
   animation: none;
 }
-/* First load: React reveals the server HTML through this transition, which delays the first paint.
-   Skip the fade until the app has hydrated (components/layout/NavReady.tsx sets data-nav-ready). */
-html:not([data-nav-ready])::view-transition-old(page-content),
-html:not([data-nav-ready])::view-transition-new(page-content) {
-  animation: none;
-}
 /* The home page's first-visit title screen is prerendered into every load; lib/hero.ts's pre-paint script
    sets data-hero-skip when it shouldn't open, so it never shows before HeroOverlayClient removes it. */
 html[data-hero-skip] [data-hero-overlay] { display: none; }
@@ -142,8 +137,8 @@ html[data-hero-skip] [data-hero-overlay] { display: none; }
 @keyframes vt-fade-in  { from { opacity: 0; } to { opacity: 1; } }
 
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(page-content),
-  ::view-transition-new(page-content) { animation: none !important; }
+  ::view-transition-old(.page-out),
+  ::view-transition-new(.page-in) { animation: none !important; }
 }
 
 /* ── Base ────────────────────────────────────────────────── */
