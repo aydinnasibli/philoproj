@@ -391,7 +391,10 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
 
       {/* Floating search capsule */}
       <div role="search" aria-label="Find thinkers" className="md:sticky md:top-4 z-20 page-container pointer-events-none">
-        <div className="pointer-events-auto flex items-center gap-3.5 max-w-[1000px] h-[60px] pl-[22px] pr-2.5 md:pr-2.5 rounded-full bg-stone-50/94 dark:bg-stone-900/92 backdrop-blur-md border border-zinc-950/8 dark:border-stone-100/10 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] transition-colors focus-within:border-zinc-950/20 dark:focus-within:border-stone-100/25">
+        <div
+          className={`pointer-events-auto flex items-center gap-3.5 w-full max-w-[1000px] md:transition-[margin-inline-start,border-color] md:duration-500 md:ease-[cubic-bezier(.22,1,.36,1)] motion-reduce:transition-none ${
+            stuck ? "md:ms-[max(0px,calc((100%-1000px)/2))]" : ""
+          } h-[60px] pl-[22px] pr-2.5 md:pr-2.5 rounded-full bg-stone-50/94 dark:bg-stone-900/92 backdrop-blur-md border border-zinc-950/8 dark:border-stone-100/10 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] transition-colors focus-within:border-zinc-950/20 dark:focus-within:border-stone-100/25`}>
           <label className="flex flex-1 min-w-0 items-center gap-3 text-stone-500 dark:text-stone-400">
             <Search size={18} aria-hidden="true" className="shrink-0" />
             <span className="sr-only">Search thinkers</span>
