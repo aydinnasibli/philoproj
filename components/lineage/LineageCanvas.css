@@ -1,11 +1,10 @@
-/* Hover / select / timeline states for LineageCanvas.
- * Driven via imperative data-* attribute writes (no React re-renders on hover or per animation frame). */
+/* Hover / select states for LineageCanvas.
+ * Driven via imperative data-* attribute writes (no React re-renders on hover). */
 
 /* ── Schools ── */
 [data-node]                                            { transition: opacity 0.3s; }
 [data-has-hover] [data-node]                           { opacity: 0.25; }
 [data-node][data-hovered], [data-node][data-connected] { opacity: 1; }
-[data-node][data-timeline-hidden]                      { opacity: 0.06; }
 
 [data-lc-dot] {
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-zinc-950) 6%, transparent);
@@ -27,7 +26,7 @@
 .dark [data-node][data-hovered] [data-lc-title],
 .dark [data-node][data-selected] [data-lc-title] { color: var(--color-stone-100); }
 
-/* ── Inheritance lines ── (marker-end is set as an attribute: arrowheads swap with state) */
+/* ── Inheritance lines ── solid when the parent school was still alive, dotted when it was taken up later */
 [data-edge] {
   fill: none;
   stroke: var(--color-zinc-500);
@@ -39,28 +38,25 @@
 [data-has-hover] [data-edge],
 [data-edge][data-dimmed]        { opacity: 0.08; }
 [data-edge][data-active]        { opacity: 1; stroke: var(--color-zinc-900); stroke-width: 1.8; }
+[data-edge][data-revival]       { stroke-dasharray: 2 5; stroke-linecap: round; }
 .dark [data-edge][data-active]  { stroke: var(--color-stone-100); }
 
-/* ── Ruler year handle (a range input; the track is the ruler's own axis line) ── */
-.lc-range { -webkit-appearance: none; appearance: none; background: transparent; margin: 0; cursor: pointer; }
-.lc-range:focus-visible { outline: none; }
-.lc-range::-webkit-slider-runnable-track { height: 28px; background: transparent; }
-.lc-range::-moz-range-track { height: 28px; background: transparent; }
-.lc-range::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  width: 28px; height: 28px; border: 0; border-radius: 9999px; cursor: grab;
-  background: var(--color-zinc-950);
-  box-shadow: 0 0 0 4px var(--color-stone-50), 0 4px 14px color-mix(in srgb, var(--color-zinc-950) 25%, transparent);
+/* Roots & heirs: the tree's lines draw in time order, oldest generation first. */
+[data-edge][data-flow]:not([data-revival]) {
+  stroke-dasharray: 1;
+  animation: lc-flow 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--flow-step, 0) * 0.28s);
 }
-.lc-range::-moz-range-thumb {
-  width: 28px; height: 28px; border: 0; border-radius: 9999px; cursor: grab;
-  background: var(--color-zinc-950);
-  box-shadow: 0 0 0 4px var(--color-stone-50), 0 4px 14px color-mix(in srgb, var(--color-zinc-950) 25%, transparent);
+[data-edge][data-flow][data-revival] {
+  animation: lc-fade 0.7s ease both;
+  animation-delay: calc(var(--flow-step, 0) * 0.28s);
 }
-.lc-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--color-stone-50), 0 0 0 6px var(--color-zinc-600); }
-.lc-range:focus-visible::-moz-range-thumb     { box-shadow: 0 0 0 4px var(--color-stone-50), 0 0 0 6px var(--color-zinc-600); }
-
-.dark .lc-range::-webkit-slider-thumb { background: var(--color-stone-100); box-shadow: 0 0 0 4px var(--color-stone-900), 0 4px 14px rgb(0 0 0 / 0.4); }
-.dark .lc-range::-moz-range-thumb     { background: var(--color-stone-100); box-shadow: 0 0 0 4px var(--color-stone-900), 0 4px 14px rgb(0 0 0 / 0.4); }
-.dark .lc-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--color-stone-900), 0 0 0 6px var(--color-zinc-400); }
-.dark .lc-range:focus-visible::-moz-range-thumb     { box-shadow: 0 0 0 4px var(--color-stone-900), 0 0 0 6px var(--color-zinc-400); }
+@keyframes lc-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lc-flow {
+  from { stroke-dashoffset: 1; opacity: 0; }
+  10%  { opacity: 1; }
+  to   { stroke-dashoffset: 0; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-edge][data-flow]:not([data-revival]) { animation: none; }
+}

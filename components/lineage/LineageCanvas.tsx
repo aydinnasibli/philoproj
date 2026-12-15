@@ -5,7 +5,7 @@ import "./LineageCanvas.css";
 import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
-import { Minus, Pause, Play, Plus, Route, Sparkle, Split } from "lucide-react";
+import { BookOpen, Sparkle, Split, Sprout, X } from "lucide-react";
 import type { EraBand, SchoolWithPhilosophers } from "@/lib/types";
 import SchoolChapterPanel from "./SchoolChapterPanel";
 
@@ -15,51 +15,84 @@ const ComparisonPanel = dynamic(() => import("./ComparisonPanel"), { ssr: false 
 
 type Viewport = { zoom: number; panX: number; panY: number };
 type Pos      = { x: number; y: number };
-type Mode     = "explore" | "path" | "compare";
+type Mode     = "explore" | "roots" | "compare";
 type Edge     = { fromId: string; toId: string };
 type Layout   = { pos: Record<string, Pos>; labelLeft: Set<string>; contentBottom: number };
+type Bead     = { id: string; name: string; slug: string; avatarUrl: string; years: string; dx: number };
 type Props    = { schools: SchoolWithPhilosophers[]; eras: EraBand[] };
 
 const viewportTransform = (v: Viewport) => `translate(${v.panX}px, ${v.panY}px) scale(${v.zoom})`;
 
 const MIN_ZOOM     = 0.25;
-const MAX_ZOOM     = 4;
 const CURRENT_YEAR = new Date().getFullYear();
 
 /* Layout, in canvas px at 100% zoom. The canvas is the area right of the sidebar. */
-const TOP           = 172; // first row sits below the toolbar and the path ribbon
-const RULER_H       = 136; // time ruler along the bottom
-const LABEL_BLOCK_H = 92;  // room under the lowest row for its label (title, tagline, faces)
+const TOP           = 172; // first row sits below the toolbar and the mode ribbon
+const RULER_H       = 76;  // time axis along the bottom: era names over years
+const PANEL_W       = 420; // the chapter panel on the right; the map shrinks beside it when there is room
+const MIN_MAP_W     = 700; // narrower than this beside the panel, the panel overlays the map instead
+const LABEL_BLOCK_H = 40;  // room under the lowest row: the tagline line and thinker portraits under the lifeline
 const PAD_L         = 64;
 const PAD_R         = 200;
-const ROW_MIN_GAP   = 88;  // a label block is ~75px tall, so rows never overlap vertically
-const ROW_MAX_GAP   = 150; // on tall screens the used rows spread out, but no further than this
+const ROW_MIN_GAP   = 84;  // title above the lifeline + tagline below it is ~70px, so rows never overlap
+const ROW_MAX_GAP   = 132; // on tall screens the used rows spread out, but no further than this
 const SAME_ROW_COST = 1.5; // a school avoids its parent's row (the line would run through the parent's label)
-const LABEL_GAP     = 14;  // dot → label
+const LABEL_GAP     = 10;  // dot → label
 const ROW_CLEARANCE = 28;  // space kept between two labels in the same row
-const MAX_FACES     = 5;
+const TITLE_ABOVE   = 36;  // the title sits this far above the lifeline; the tagline just below it
+const BEAD_GAP      = 22;  // min distance between two thinker portraits on one lifeline
 
 const MODES: { id: Mode; label: string }[] = [
   { id: "explore", label: "Explore" },
-  { id: "path",    label: "Trace a path" },
+  { id: "roots",   label: "Roots & heirs" },
   { id: "compare", label: "Compare two" },
 ];
 const NUM_WORDS = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
   "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"];
 const TICK_CANDIDATES = [-600, -500, -400, -300, -200, -100, 1, 250, 500, 750, 1000, 1250, 1500, 1600, 1650, 1700, 1750, 1800, 1850, 1900, 1950, 2000];
 
-function formatHistoryYear(y: number): string {
-  return y < 0 ? `${Math.abs(y)} BC` : `AD ${y}`;
+/** An era name is shown only if every word fits its band on at most two lines (no clipped or broken words). */
+const ERA_CHAR_W = 7;   // ~px per uppercase Cinzel letter at 9.5px with its tracking
+function eraLabelFits(label: string, bandW: number): boolean {
+  const room = bandW - 16; // px-2 on both sides
+  const words = label.split(/\s+/);
+  if (Math.max(...words.map((w) => w.length)) * ERA_CHAR_W > room) return false;
+  let lines = 1, line = 0;
+  for (const w of words) {
+    const add = (line ? 1 : 0) + w.length;
+    if ((line + add) * ERA_CHAR_W > room) { lines++; line = w.length; } else line += add;
+  }
+  return lines <= 2;
 }
 const tickLabel = (y: number) => (y < 0 ? `${-y} BC` : y === 1 ? "AD 1" : `${y}`);
 
-const dotRadius = (s: SchoolWithPhilosophers) => Math.min(20, 9 + s.philosophers.length * 2.5);
+const dotRadius = (s: SchoolWithPhilosophers) => Math.min(10, 6 + s.philosophers.length);
 
-/** Rough label width before the real one can be measured (title, tagline or faces, whichever is widest). */
+/** Rough label width before the real one can be measured (title, or tagline + dates, whichever is wider). */
 const estimateLabelWidth = (s: SchoolWithPhilosophers) =>
-  Math.max(s.title.length * 10.5, (s.tagline?.length ?? 0) * 8.4, Math.min(s.philosophers.length, MAX_FACES) * 16 + 6);
+  Math.max(s.title.length * 10, (s.tagline?.length ?? 0) * 8 + s.eraRange.length * 6.5 + 16);
 
-type TimeScale = { lo: number; hi: number; toFrac: (y: number) => number; fromFrac: (f: number) => number };
+/** The year a school ends, read from its date range ("c. 387 BC – AD 529", "c. 430 – 360 BC");
+ *  null when it is still alive ("onward", "present"). Falls back to its last thinker's death. */
+function schoolEndYear(s: SchoolWithPhilosophers): number | null {
+  if (/onward|present|today/i.test(s.eraRange)) return null;
+  const parts = s.eraRange.split(/\s*[–—-]\s*/);
+  const right = parts[parts.length - 1];
+  const n = Number(right.match(/\d+/)?.[0]);
+  if (parts.length > 1 && Number.isFinite(n)) return /BC/i.test(right) ? -n : n;
+  const deaths = s.philosophers.map((p) => p.deathYear).filter((y): y is number => y != null);
+  return deaths.length ? Math.max(...deaths) : (s.startYear ?? 0) + 100;
+}
+
+/** When a thinker did their work: about forty, or their life's midpoint if they died young. */
+function floruit(m: { birthYear?: number; deathYear?: number }): number | null {
+  if (m.birthYear != null) return m.deathYear != null ? Math.min(m.birthYear + 40, (m.birthYear + m.deathYear) / 2 + 10) : m.birthYear + 40;
+  return m.deathYear ?? null;
+}
+
+type Span = { x0: number; x1: number; end: number | null };
+
+type TimeScale = { lo: number; hi: number; toFrac: (y: number) => number };
 
 /** Time axis through every school's start year. Each gap gets √years + a constant, so quiet centuries shrink
  *  while crowded decades keep enough room to read. */
@@ -80,24 +113,19 @@ function buildTimeScale(schools: SchoolWithPhilosophers[], eras: EraBand[]): Tim
       let i = 1; while (anchors[i] < y) i++;
       return fr[i - 1] + ((y - anchors[i - 1]) / (anchors[i] - anchors[i - 1])) * (fr[i] - fr[i - 1]);
     },
-    fromFrac: (f) => {
-      if (f <= 0) return lo;
-      if (f >= 1) return hi;
-      let i = 1; while (fr[i] < f) i++;
-      return anchors[i - 1] + ((f - fr[i - 1]) / (fr[i] - fr[i - 1])) * (anchors[i] - anchors[i - 1]);
-    },
   };
 }
 
 /** Left→right by start year; each school takes the free row closest to its parents' rows, so labels never collide
  *  and inheritance lines stay short. Labels near the right edge flip to the left of their dot. When a crowded
- *  stretch needs more rows than fit, rows are added below and the view starts zoomed out (see fitViewport). */
+ *  stretch needs more rows than fit, rows are added below and the map is scaled down to fit (see fitViewport). */
 function computeLayout(
   schools: SchoolWithPhilosophers[],
   xOfYear: (y: number) => number,
   lo: number,
   dims: { w: number; h: number },
   labelW: Map<string, number>,
+  endXOf: (s: SchoolWithPhilosophers) => number,
 ): Layout {
   const top = TOP;
   const bottom = Math.max(top + ROW_MIN_GAP * 2, dims.h - RULER_H - LABEL_BLOCK_H);
@@ -113,8 +141,10 @@ function computeLayout(
   for (const s of order) {
     const x = xOf(s), r = dotRadius(s), w = labelW.get(s._id) ?? estimateLabelWidth(s);
     const toRight = x + r + LABEL_GAP + w <= dims.w - 16;
+    // A row is taken by the school's whole lifeline and its thinkers, not just its label.
+    const lineEnd = Math.max(endXOf(s), x + r + 16 + s.philosophers.length * BEAD_GAP);
     const from = toRight ? x - r : x - r - LABEL_GAP - w;
-    const to   = toRight ? x + r + LABEL_GAP + w : x + r;
+    const to   = Math.max(toRight ? x + r + LABEL_GAP + w : x + r, lineEnd);
     const parentRows = s.influencedBy.map((p) => rowOf.get(p._id)).filter((k): k is number => k != null);
     const pref = parentRows.length
       ? parentRows.reduce((a, b) => a + b, 0) / parentRows.length
@@ -143,31 +173,33 @@ function computeLayout(
   return { pos, labelLeft, contentBottom: start + height + LABEL_BLOCK_H };
 }
 
-/** The camera that shows every school: 100%, or zoomed out (centred) when the rows run below the ruler. */
-function fitViewport(layout: Layout, dims: { w: number; h: number }): Viewport {
-  const zoom = Math.max(MIN_ZOOM, Math.min(1, (dims.h - RULER_H) / layout.contentBottom));
-  return zoom >= 0.999 ? { zoom: 1, panX: 0, panY: 0 } : { zoom, panX: (dims.w * (1 - zoom)) / 2, panY: 0 };
+/** The only camera: every school on screen. 100%, or scaled down when the rows run below the ruler, or when
+ *  the map has to fit into `availW` (the width left beside an open chapter panel). Never panned by hand. */
+function fitViewport(layout: Layout, dims: { w: number; h: number }, availW = dims.w, clearTop = 0): Viewport {
+  // With a ribbon open, the schools (from just above the first row) must start below `clearTop`.
+  const top = clearTop ? TOP - TITLE_ABOVE - 12 : 0;
+  const zoomY = (dims.h - RULER_H - (clearTop || 0)) / (layout.contentBottom - top);
+  const zoomX = availW / dims.w;
+  const zoom = Math.max(MIN_ZOOM, Math.min(1, zoomX, zoomY));
+  const panX = zoom >= 0.999 ? 0 : Math.max(0, (availW - dims.w * zoom) / 2);
+  const panY = clearTop
+    ? Math.max(0, clearTop - top * zoom)
+    : zoom >= 0.999 ? 0 : Math.max(0, (dims.h - RULER_H - layout.contentBottom * zoom) / 2);
+  return { zoom: zoom >= 0.999 ? 1 : zoom, panX, panY };
 }
 
-/** Horizontal S-curve that stops just short of the target dot, leaving room for the arrowhead. */
-function edgePath(p: Pos, q: Pos, targetR: number): string {
-  const dir = q.x >= p.x ? 1 : -1;
-  const ex = q.x - dir * (targetR + 6);
-  const dx = ex - p.x;
-  return `M ${p.x} ${p.y} C ${p.x + dx * 0.5} ${p.y}, ${ex - dx * 0.5} ${q.y}, ${ex} ${q.y}`;
+/** A branch into a school's first dot. While the parent is still alive the branch leaves the parent's
+ *  lifeline just before the child begins; once the parent has ended, it leaves from the end of its line. */
+function branchPath(p: Pos, rp: number, parent: Span, alive: boolean, q: Pos, rq: number): string {
+  const ex = q.x - rq - 2;
+  let sx = alive ? Math.max(p.x + rp + 4, q.x - 64) : Math.min(parent.x1, ex - 12);
+  if (sx > ex - 12) sx = Math.max(p.x, ex - 12);
+  const dx = ex - sx;
+  return `M ${sx} ${p.y} C ${sx + dx * 0.6} ${p.y}, ${ex - dx * 0.6} ${q.y}, ${ex} ${q.y}`;
 }
 
-function computeTimelineDashoffset(year: number, fromYear: number | undefined, toYear: number | undefined): number {
-  if (fromYear != null && toYear != null) {
-    if (fromYear <= toYear) {
-      if (year < fromYear) return 1;
-      if (year < toYear) return 1 - (year - fromYear) / (toYear - fromYear);
-      return 0;
-    }
-    return year >= fromYear ? 0 : 1;
-  }
-  return ((fromYear ?? -Infinity) > year || (toYear ?? -Infinity) > year) ? 1 : 0;
-}
+/** Whether the parent school was still going when the child began (a living line, not a later revival). */
+const isAlive = (parent: Span, child: SchoolWithPhilosophers) => parent.end == null || child.startYear == null || parent.end >= child.startYear;
 
 function buildEdges(schools: SchoolWithPhilosophers[]): Edge[] {
   const seen = new Set<string>();
@@ -183,91 +215,109 @@ function buildEdges(schools: SchoolWithPhilosophers[]): Edge[] {
   return edges;
 }
 
-function bfsPath(from: string, to: string, adj: Map<string, string[]>): string[] | null {
-  if (from === to) return [from];
-  const parent = new Map<string, string>();
-  const visited = new Set([from]);
-  const queue = [from];
-  while (queue.length) {
-    const cur = queue.shift()!;
-    if (cur === to) {
-      const path: string[] = [];
-      let node: string | undefined = to;
-      while (node !== undefined) { path.unshift(node); node = parent.get(node); }
-      return path;
-    }
-    for (const nb of adj.get(cur) ?? []) {
-      if (!visited.has(nb)) { visited.add(nb); parent.set(nb, cur); queue.push(nb); }
-    }
+type Lineage = {
+  root: string;
+  /** Every school in the tree, with its generation: negative = earlier roots, 0 = the chosen school, positive = heirs. */
+  gen: Map<string, number>;
+  /** Edges of the tree, each with its step in the drawing order (oldest generation first). */
+  flow: Map<string, number>;
+  /** Generations in time order, each a list of school ids sorted by start year. */
+  generations: { gen: number; ids: string[] }[];
+  roots: number;
+  heirs: number;
+};
+
+/** Everything a school grew out of (following influences back in time) and everything it went on to shape. */
+function buildLineage(root: string, edges: Edge[], schoolMap: Map<string, SchoolWithPhilosophers>): Lineage {
+  const parents = new Map<string, string[]>(), children = new Map<string, string[]>();
+  for (const { fromId, toId } of edges) {
+    (children.get(fromId) ?? children.set(fromId, []).get(fromId)!).push(toId);
+    (parents.get(toId) ?? parents.set(toId, []).get(toId)!).push(fromId);
   }
-  return null;
+  const walk = (next: Map<string, string[]>, sign: 1 | -1, gen: Map<string, number>) => {
+    let frontier = [root], d = 0;
+    while (frontier.length) {
+      d++;
+      const nextFrontier: string[] = [];
+      for (const id of frontier) for (const n of next.get(id) ?? []) {
+        if (gen.has(n)) continue;
+        gen.set(n, sign * d);
+        nextFrontier.push(n);
+      }
+      frontier = nextFrontier;
+    }
+  };
+  const gen = new Map<string, number>([[root, 0]]);
+  walk(parents, -1, gen);
+  walk(children, 1, gen);
+
+  const minGen = Math.min(...gen.values());
+  const flow = new Map<string, number>();
+  for (const { fromId, toId } of edges) {
+    const gf = gen.get(fromId), gt = gen.get(toId);
+    if (gf == null || gt == null) continue;
+    // An edge belongs to the tree when it runs along an ancestry line (into an ancestor or the school)
+    // or along a line of descent (out of the school or an heir).
+    if ((gf < 0 && gt <= 0) || (gf >= 0 && gt > 0)) flow.set(`${fromId}--${toId}`, gf - minGen);
+  }
+
+  const byGen = new Map<number, string[]>();
+  for (const [id, g] of gen) (byGen.get(g) ?? byGen.set(g, []).get(g)!).push(id);
+  const year = (id: string) => schoolMap.get(id)?.startYear ?? 0;
+  const generations = [...byGen.entries()]
+    .sort((x, y) => x[0] - y[0])
+    .map(([g, ids]) => ({ gen: g, ids: ids.sort((x, y) => year(x) - year(y)) }));
+  let roots = 0, heirs = 0;
+  for (const g of gen.values()) { if (g < 0) roots++; else if (g > 0) heirs++; }
+  return { root, gen, flow, generations, roots, heirs };
 }
 
 const toggleAttr = (el: Element, name: string, on: boolean) => {
   if (on) el.setAttribute(name, "");
   else el.removeAttribute(name);
 };
-const zoomBucketOf = (z: number) => Math.max(0.25, Math.round(z * 4) / 4);
 
 export default function LineageCanvas({ schools, eras }: Props) {
   const [isTouch] = useState(() => typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches);
   const [initialViewport] = useState<Viewport>({ zoom: 1, panX: 0, panY: 0 });
 
   const [selectedId,     setSelectedId]     = useState<string | null>(null);
-  const [isDragging,     setIsDragging]     = useState(false);
   const [dims,           setDims]           = useState({ w: 1360, h: 900 });
   const [mode,           setMode]           = useState<Mode>("explore");
-  const [pathA,          setPathA]          = useState<string | null>(null);
-  const [pathB,          setPathB]          = useState<string | null>(null);
-  const [pathResult,     setPathResult]     = useState<string[] | null>(null);
-  const [pathNoRoute,    setPathNoRoute]    = useState(false);
+  const [treeRoot,       setTreeRoot]       = useState<string | null>(null);
   const [compareA,       setCompareA]       = useState<string | null>(null);
   const [compareB,       setCompareB]       = useState<string | null>(null);
   const [showQuiz,       setShowQuiz]       = useState(false);
-  const [scrubYear,      setScrubYear]      = useState(CURRENT_YEAR);
-  const [isPlaying,      setIsPlaying]      = useState(false);
   const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
-  const [zoomBucket,     setZoomBucket]     = useState(1);
   const [measureTick,    setMeasureTick]    = useState(0);
+  const [cameraZoom,     setCameraZoom]     = useState(1);
 
   const containerRef   = useRef<HTMLDivElement>(null);
   const transformRef   = useRef<HTMLDivElement>(null);
+  const ribbonRef      = useRef<HTMLDivElement>(null);
   const nodeElsRef     = useRef<Map<string, HTMLDivElement>>(new Map());
   const labelElsRef    = useRef<Map<string, HTMLDivElement>>(new Map());
   const edgeElsRef     = useRef<Map<string, SVGPathElement>>(new Map());
   const edgeAdjRef     = useRef<Map<string, string[]>>(new Map());
   const edgeMapRef     = useRef<Map<string, Edge>>(new Map());
-  const edgeYearsRef   = useRef(new Map<string, { fromYear?: number; toYear?: number }>());
   const viewportRef    = useRef<Viewport>(initialViewport);
-  const zoomBucketRef  = useRef(1);
   const cameraRafRef   = useRef<number | null>(null);
-  const userMovedRef   = useRef(false); // until the reader pans or zooms, the camera keeps fitting the layout
-  const isDraggingRef  = useRef(false);
+  const firstFitRef    = useRef(true);
   const didDragRef     = useRef(false);
   const handledByPointerRef = useRef(false);
-  const dragStart      = useRef({ x: 0, y: 0, panX: 0, panY: 0 });
   const nodeDragRef    = useRef<{ id: string; startMx: number; startMy: number; startY: number } | null>(null);
-  const activePointers = useRef(new Map<number, { x: number; y: number }>());
-  const pinchRef       = useRef<{ dist: number } | null>(null);
   const hoveredIdRef        = useRef<string | null>(null);
   const hoveredConnectedRef = useRef<Set<string>>(new Set());
   const hoverEdgeKeysRef    = useRef<Set<string>>(new Set());
-  const pathEdgeKeysRef     = useRef<Set<string>>(new Set());
-  const undrawnRef          = useRef<Set<string>>(new Set());
+  const flowRef             = useRef<Map<string, number>>(new Map());
   const willChangeTimerRef  = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const playRafRef          = useRef<number | null>(null);
-  const playLastTsRef       = useRef<number | null>(null);
-  const frameCountRef       = useRef(0);
-  const scrubYearRef        = useRef(scrubYear);
   const schoolMapRef        = useRef<Map<string, SchoolWithPhilosophers>>(new Map());
   // Latest-ref pattern: stable [] deps on pointer handlers, always calls current callback
   const applyHoverRef  = useRef<(id: string | null) => void>(() => {});
-  const commitViewportRef = useRef<(v: Viewport) => void>(() => {});
   const nodeClickRef   = useRef<(id: string) => void>(() => {});
 
   const schoolMap = useMemo(() => new Map(schools.map((s) => [s._id, s])), [schools]);
   useEffect(() => { schoolMapRef.current = schoolMap; }, [schoolMap]);
-  useEffect(() => { scrubYearRef.current = scrubYear; }, [scrubYear]);
 
   const scale = useMemo(() => buildTimeScale(schools, eras), [schools, eras]);
   const xOfYear = useCallback(
@@ -275,20 +325,54 @@ export default function LineageCanvas({ schools, eras }: Props) {
     [scale, dims.w],
   );
 
-  const [layout, setLayout] = useState<Layout>(() =>
-    computeLayout(schools, (y) => PAD_L + scale.toFrac(y) * (1360 - PAD_R - PAD_L), scale.lo, { w: 1360, h: 900 }, new Map()),
-  );
+  const [layout, setLayout] = useState<Layout>(() => {
+    const x0 = (y: number) => PAD_L + scale.toFrac(y) * (1360 - PAD_R - PAD_L);
+    return computeLayout(schools, x0, scale.lo, { w: 1360, h: 900 }, new Map(), (s) => x0(schoolEndYear(s) ?? scale.hi));
+  });
+
+  // Each school's lifeline, from its founding to its end (or to today, fading, when it is still alive).
+  const spans = useMemo(() => {
+    const m = new Map<string, Span>();
+    for (const s of schools) {
+      const end = schoolEndYear(s);
+      m.set(s._id, { x0: xOfYear(s.startYear ?? scale.lo), x1: xOfYear(Math.min(end ?? scale.hi, scale.hi)), end });
+    }
+    return m;
+  }, [schools, xOfYear, scale]);
+  const spansRef = useRef(spans);
+  useEffect(() => { spansRef.current = spans; }, [spans]);
+
+  // Thinkers sit on their school's lifeline at the height of their work, never closer than BEAD_GAP apart.
+  const beads = useMemo(() => {
+    const m = new Map<string, Bead[]>();
+    for (const s of schools) {
+      const span = spans.get(s._id)!;
+      const r = dotRadius(s);
+      const placed = s.philosophers
+        .map((ph) => {
+          const fl = floruit(ph);
+          const x = fl == null ? span.x0 : xOfYear(Math.max(s.startYear ?? fl, Math.min(fl, span.end ?? scale.hi)));
+          const years = ph.birthYear != null || ph.deathYear != null
+            ? `${ph.birthYear != null ? tickLabel(ph.birthYear) : "?"} – ${ph.deathYear != null ? tickLabel(ph.deathYear) : ""}`
+            : "";
+          return { id: ph._id, name: ph.name, slug: ph.slug, avatarUrl: ph.avatarUrl, years, dx: x - span.x0 };
+        })
+        .sort((a, b) => a.dx - b.dx);
+      let last = r + 14 - BEAD_GAP;
+      for (const b of placed) { b.dx = Math.max(b.dx, last + BEAD_GAP); last = b.dx; }
+      m.set(s._id, placed);
+    }
+    return m;
+  }, [schools, spans, xOfYear, scale.hi]);
   const posRef = useRef<Record<string, Pos>>(layout.pos);
 
   const edges = useMemo(() => buildEdges(schools), [schools]);
   useEffect(() => {
     const adj = new Map<string, string[]>();
     const map = new Map<string, Edge>();
-    const years = new Map<string, { fromYear?: number; toYear?: number }>();
     for (const edge of edges) {
       const key = `${edge.fromId}--${edge.toId}`;
       map.set(key, edge);
-      years.set(key, { fromYear: schoolMap.get(edge.fromId)?.startYear, toYear: schoolMap.get(edge.toId)?.startYear });
       for (const id of [edge.fromId, edge.toId]) {
         if (!adj.has(id)) adj.set(id, []);
         adj.get(id)!.push(key);
@@ -296,32 +380,12 @@ export default function LineageCanvas({ schools, eras }: Props) {
     }
     edgeAdjRef.current = adj;
     edgeMapRef.current = map;
-    edgeYearsRef.current = years;
-  }, [edges, schoolMap]);
+  }, [edges]);
 
-  const schoolAdj = useMemo(() => {
-    const adj = new Map<string, string[]>();
-    for (const s of schools) {
-      if (!adj.has(s._id)) adj.set(s._id, []);
-      for (const t of s.influencedTo) {
-        adj.get(s._id)!.push(t._id);
-        if (!adj.has(t._id)) adj.set(t._id, []);
-        adj.get(t._id)!.push(s._id);
-      }
-    }
-    return adj;
-  }, [schools]);
-
-  const pathIds = useMemo(() => (pathResult ? new Set(pathResult) : new Set<string>()), [pathResult]);
-  const pathEdgeKeys = useMemo(() => {
-    const set = new Set<string>();
-    if (!pathResult) return set;
-    for (let i = 0; i < pathResult.length - 1; i++) {
-      set.add(`${pathResult[i]}--${pathResult[i + 1]}`);
-      set.add(`${pathResult[i + 1]}--${pathResult[i]}`);
-    }
-    return set;
-  }, [pathResult]);
+  const lineage = useMemo(
+    () => (mode === "roots" && treeRoot ? buildLineage(treeRoot, edges, schoolMap) : null),
+    [mode, treeRoot, edges, schoolMap],
+  );
 
   // Measured before paint, so nodes and edges aren't first drawn for the default size.
   useLayoutEffect(() => {
@@ -350,27 +414,20 @@ export default function LineageCanvas({ schools, eras }: Props) {
   useLayoutEffect(() => {
     const widths = new Map<string, number>();
     for (const [id, el] of labelElsRef.current) widths.set(id, el.offsetWidth);
-    const next = computeLayout(schools, xOfYear, scale.lo, dims, widths);
+    const next = computeLayout(schools, xOfYear, scale.lo, dims, widths, (s) => spans.get(s._id)?.x1 ?? 0);
     posRef.current = next.pos;
     setLayout(next);
-  }, [schools, xOfYear, scale.lo, dims, measureTick]);
+  }, [schools, xOfYear, scale.lo, dims, measureTick, spans]);
 
-  // Keep everything in view until the reader takes over the camera.
-  useLayoutEffect(() => {
-    if (!userMovedRef.current) commitViewportRef.current(fitViewport(layout, dims));
-  }, [layout, dims]);
 
-  // Single write path for the camera: transform for the canvas, CSS vars for the ruler and era bands.
+  // Single write path for the camera: transform for the canvas, CSS vars for the ruler and era bands,
+  // so the time axis always sits exactly under the schools.
   const commitViewport = useCallback((v: Viewport) => {
     viewportRef.current = v;
     if (transformRef.current) transformRef.current.style.transform = viewportTransform(v);
     const c = containerRef.current;
     if (c) { c.style.setProperty("--vx", String(v.panX)); c.style.setProperty("--vz", String(v.zoom)); }
-    const bucket = zoomBucketOf(v.zoom);
-    if (bucket !== zoomBucketRef.current) { zoomBucketRef.current = bucket; setZoomBucket(bucket); }
   }, []);
-
-  useLayoutEffect(() => { commitViewportRef.current = commitViewport; }, [commitViewport]);
 
   const stopCameraAnimation = useCallback(() => {
     if (cameraRafRef.current !== null) { cancelAnimationFrame(cameraRafRef.current); cameraRafRef.current = null; }
@@ -407,87 +464,40 @@ export default function LineageCanvas({ schools, eras }: Props) {
   }, []);
 
   useEffect(() => {
-    if (mode !== "path") return;
+    if (mode !== "roots") return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") { setPathA(null); setPathB(null); setPathResult(null); setPathNoRoute(false); }
+      if (e.key === "Escape") setTreeRoot(null);
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [mode]);
 
-  /* ── Edge + timeline visuals: written straight to the DOM (no React render per hover or per frame) ── */
+  /* ── Edge visuals: written straight to the DOM (no React render per hover) ── */
 
   const paintEdges = useCallback(() => {
-    const hover = hoverEdgeKeysRef.current, path = pathEdgeKeysRef.current, undrawn = undrawnRef.current;
+    const hover = hoverEdgeKeysRef.current, flow = flowRef.current;
     for (const [key, el] of edgeElsRef.current) {
-      const active = hover.has(key) || path.has(key);
+      const step = flow.get(key);
+      const active = hover.has(key) || step != null;
       toggleAttr(el, "data-active", active);
-      toggleAttr(el, "data-dimmed", path.size > 0 && !path.has(key));
-      if (undrawn.has(key)) el.removeAttribute("marker-end");
-      else el.setAttribute("marker-end", active ? "url(#lc-arrow-active)" : "url(#lc-arrow)");
+      toggleAttr(el, "data-dimmed", flow.size > 0 && step == null);
+      toggleAttr(el, "data-flow", step != null);
+      if (step != null) el.style.setProperty("--flow-step", String(step));
     }
   }, []);
 
-  const applyTimelineToDOM = useCallback((year: number) => {
-    const on = year < CURRENT_YEAR - 0.5;
-    for (const [id, el] of nodeElsRef.current) {
-      const start = schoolMapRef.current.get(id)?.startYear;
-      toggleAttr(el, "data-timeline-hidden", on && start != null && start > year);
-    }
-    const undrawn = new Set<string>();
-    for (const [key, el] of edgeElsRef.current) {
-      const { fromYear, toYear } = edgeYearsRef.current.get(key) ?? {};
-      const offset = on ? computeTimelineDashoffset(year, fromYear, toYear) : 0;
-      el.setAttribute("stroke-dashoffset", String(offset));
-      if (offset > 0.001) undrawn.add(key);
-    }
-    undrawnRef.current = undrawn;
+  // A new tree redraws its lines from the oldest generation forward: restart the animation on every change.
+  useLayoutEffect(() => {
+    for (const el of edgeElsRef.current.values()) el.removeAttribute("data-flow");
+    void transformRef.current?.offsetWidth; // flush styles so re-adding data-flow starts the animation again
+    flowRef.current = lineage?.flow ?? new Map();
     paintEdges();
-  }, [paintEdges]);
+  }, [lineage, paintEdges]);
+
 
   // After every render: re-apply the imperative state so it survives reconciliation.
-  useLayoutEffect(() => { pathEdgeKeysRef.current = mode === "path" ? pathEdgeKeys : new Set(); });
-  useLayoutEffect(() => { applyTimelineToDOM(scrubYearRef.current); });
+  useLayoutEffect(() => { paintEdges(); });
 
-  // Playback moves at a steady speed along the ruler (not in years), so every era takes its on-screen share.
-  useEffect(() => {
-    if (!isPlaying) {
-      if (playRafRef.current !== null) { cancelAnimationFrame(playRafRef.current); playRafRef.current = null; }
-      playLastTsRef.current = null;
-      return;
-    }
-    frameCountRef.current = 0;
-    const FRACTION_PER_SECOND = 0.07; // whole ruler in ~14s
-    const tick = (timestamp: number) => {
-      if (playLastTsRef.current !== null) {
-        const delta = Math.min((timestamp - playLastTsRef.current) / 1000, 0.1);
-        const f = scale.toFrac(scrubYearRef.current) + FRACTION_PER_SECOND * delta;
-        const nextYear = f >= 1 ? CURRENT_YEAR : scale.fromFrac(f);
-        scrubYearRef.current = nextYear;
-        applyTimelineToDOM(nextYear);
-        frameCountRef.current = (frameCountRef.current + 1) % 4;
-        if (frameCountRef.current === 0 || nextYear >= CURRENT_YEAR) setScrubYear(nextYear);
-        if (nextYear >= CURRENT_YEAR) { setIsPlaying(false); return; }
-      }
-      playLastTsRef.current = timestamp;
-      playRafRef.current = requestAnimationFrame(tick);
-    };
-    playRafRef.current = requestAnimationFrame(tick);
-    return () => {
-      if (playRafRef.current !== null) { cancelAnimationFrame(playRafRef.current); playRafRef.current = null; }
-      playLastTsRef.current = null;
-    };
-  }, [isPlaying, scale, applyTimelineToDOM]);
-
-  const togglePlay = useCallback(() => {
-    if (isPlaying) { setIsPlaying(false); return; }
-    if (scrubYearRef.current >= CURRENT_YEAR - 0.5) {
-      scrubYearRef.current = scale.lo;
-      setScrubYear(scale.lo);
-      applyTimelineToDOM(scale.lo);
-    }
-    setIsPlaying(true);
-  }, [isPlaying, scale.lo, applyTimelineToDOM]);
 
   /* ── Hover (explore mode) ── */
 
@@ -523,7 +533,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
   }, [paintEdges]);
   useEffect(() => { applyHoverRef.current = applyHover; }, [applyHover]);
 
-  /* ── Pointer: pan, pinch-zoom, and dragging a school up or down ── */
+  /* ── Pointer: dragging a school up or down (the map itself does not pan or zoom) ── */
 
   const activateWillChange = useCallback(() => {
     const el = transformRef.current;
@@ -536,70 +546,22 @@ export default function LineageCanvas({ schools, eras }: Props) {
     }, 300);
   }, []);
 
-  useEffect(() => {
-    const el = containerRef.current;
-    if (!el) return;
-    const onWheel = (e: WheelEvent) => {
-      if ((e.target as HTMLElement).closest("[data-panel]")) return;
-      e.preventDefault();
-      userMovedRef.current = true;
-      activateWillChange();
-      stopCameraAnimation();
-      const rect = el.getBoundingClientRect();
-      const v = viewportRef.current;
-      const newZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, v.zoom * (1 - e.deltaY * 0.001)));
-      const ratio = newZoom / v.zoom;
-      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
-      commitViewport({ zoom: newZoom, panX: mx * (1 - ratio) + v.panX * ratio, panY: my * (1 - ratio) + v.panY * ratio });
-    };
-    el.addEventListener("wheel", onWheel, { passive: false });
-    return () => el.removeEventListener("wheel", onWheel);
-  }, [activateWillChange, commitViewport, stopCameraAnimation]);
 
   const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;
     if (target.closest("a, button, input, [data-panel], [data-ui]")) return;
-    stopCameraAnimation();
-    e.currentTarget.setPointerCapture(e.pointerId);
-    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (activePointers.current.size === 2) {
-      activateWillChange();
-      const pts = [...activePointers.current.values()];
-      pinchRef.current = { dist: Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) };
-      nodeDragRef.current = null; isDraggingRef.current = false; setIsDragging(false); setDraggingNodeId(null);
-      return;
-    }
     didDragRef.current = false;
+    const nodeEl = !isTouch ? (target.closest("[data-node]") as HTMLElement | null) : null;
+    if (!nodeEl) return;
+    e.currentTarget.setPointerCapture(e.pointerId);
     applyHoverRef.current(null);
     activateWillChange();
-    const nodeEl = !isTouch ? (target.closest("[data-node]") as HTMLElement | null) : null;
-    if (nodeEl) {
-      const id = nodeEl.dataset.node!;
-      nodeDragRef.current = { id, startMx: e.clientX, startMy: e.clientY, startY: posRef.current[id]?.y ?? 0 };
-      setDraggingNodeId(id);
-    } else {
-      isDraggingRef.current = true; setIsDragging(true);
-      const v = viewportRef.current;
-      dragStart.current = { x: e.clientX, y: e.clientY, panX: v.panX, panY: v.panY };
-    }
-  }, [activateWillChange, isTouch, stopCameraAnimation]);
+    const id = nodeEl.dataset.node!;
+    nodeDragRef.current = { id, startMx: e.clientX, startMy: e.clientY, startY: posRef.current[id]?.y ?? 0 };
+    setDraggingNodeId(id);
+  }, [activateWillChange, isTouch]);
 
   const handlePointerMove = useCallback((e: React.PointerEvent) => {
-    activePointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (activePointers.current.size === 2 && pinchRef.current) {
-      const pts = [...activePointers.current.values()];
-      const newDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
-      const rect = containerRef.current?.getBoundingClientRect();
-      if (!rect) return;
-      const mx = (pts[0].x + pts[1].x) / 2 - rect.left, my = (pts[0].y + pts[1].y) / 2 - rect.top;
-      const v = viewportRef.current;
-      userMovedRef.current = true;
-      const newZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, v.zoom * (newDist / pinchRef.current.dist)));
-      const ratio = newZoom / v.zoom;
-      commitViewport({ zoom: newZoom, panX: mx * (1 - ratio) + v.panX * ratio, panY: my * (1 - ratio) + v.panY * ratio });
-      pinchRef.current.dist = newDist;
-      return;
-    }
     if (nodeDragRef.current) {
       // Left→right is time, so a school can only be moved up or down.
       const { id, startMx, startMy, startY } = nodeDragRef.current;
@@ -614,24 +576,16 @@ export default function LineageCanvas({ schools, eras }: Props) {
       for (const key of edgeAdjRef.current.get(id) ?? []) {
         const meta = edgeMapRef.current.get(key);
         const fp = meta && posRef.current[meta.fromId], tp = meta && posRef.current[meta.toId];
-        const target = meta && schoolMapRef.current.get(meta.toId);
-        if (!fp || !tp || !target) continue;
-        edgeElsRef.current.get(key)?.setAttribute("d", edgePath(fp, tp, dotRadius(target)));
+        const parent = meta && schoolMapRef.current.get(meta.fromId), child = meta && schoolMapRef.current.get(meta.toId);
+        const pSpan = meta && spansRef.current.get(meta.fromId);
+        if (!fp || !tp || !parent || !child || !pSpan) continue;
+        edgeElsRef.current.get(key)?.setAttribute("d", branchPath(fp, dotRadius(parent), pSpan, isAlive(pSpan, child), tp, dotRadius(child)));
       }
-      return;
     }
-    if (isDraggingRef.current) {
-      const rawDx = e.clientX - dragStart.current.x;
-      const rawDy = e.clientY - dragStart.current.y;
-      if (Math.hypot(rawDx, rawDy) >= 8) { didDragRef.current = true; userMovedRef.current = true; }
-      commitViewport({ ...viewportRef.current, panX: dragStart.current.panX + rawDx, panY: dragStart.current.panY + rawDy });
-    }
-  }, [commitViewport]);
+  }, []);
 
-  const handlePointerUp = useCallback((e: React.PointerEvent) => {
-    activePointers.current.delete(e.pointerId);
-    if (activePointers.current.size < 2) pinchRef.current = null;
-    if (activePointers.current.size === 0) {
+  const handlePointerUp = useCallback(() => {
+    {
       const clickedNodeId = nodeDragRef.current?.id;
       if (nodeDragRef.current && didDragRef.current) {
         const pos = { ...posRef.current };
@@ -641,18 +595,16 @@ export default function LineageCanvas({ schools, eras }: Props) {
         nodeClickRef.current(clickedNodeId);
         handledByPointerRef.current = true;
       }
-      nodeDragRef.current = null; isDraggingRef.current = false; setIsDragging(false); setDraggingNodeId(null);
+      nodeDragRef.current = null; setDraggingNodeId(null);
       if (transformRef.current) transformRef.current.style.willChange = "auto";
     }
   }, []);
 
   const handlePointerLeave = useCallback(() => {
     // With pointer capture active, this only fires when no drag is in progress — safe to clean up
-    if (isDraggingRef.current || nodeDragRef.current) return;
+    if (nodeDragRef.current) return;
     applyHoverRef.current(null);
     if (transformRef.current) transformRef.current.style.willChange = "auto";
-    activePointers.current.clear();
-    pinchRef.current = null;
     didDragRef.current = false;
   }, []);
 
@@ -660,56 +612,37 @@ export default function LineageCanvas({ schools, eras }: Props) {
   useEffect(() => () => {
     if (willChangeTimerRef.current) clearTimeout(willChangeTimerRef.current);
     if (cameraRafRef.current !== null) cancelAnimationFrame(cameraRafRef.current);
-    if (playRafRef.current !== null) cancelAnimationFrame(playRafRef.current);
   }, []);
 
   /* ── Modes ── */
 
   const switchMode = useCallback((m: Mode) => {
-    setPathA(null); setPathB(null); setPathResult(null); setPathNoRoute(false);
+    setTreeRoot(null);
     setCompareA(null); setCompareB(null);
     setSelectedId(null);
     applyHoverRef.current(null);
     setMode(m);
   }, []);
 
-  // Selects a school (from the panel, the path ribbon or the quiz); the camera only moves if it's off screen.
+  // Opens a school's chapter (from the panel, the roots ribbon or the quiz). Every school is always on screen.
   const centerOnNode = useCallback((schoolId: string) => {
-    const p = posRef.current[schoolId];
-    if (p) {
-      const v = viewportRef.current;
-      const sx = v.panX + p.x * v.zoom, sy = v.panY + p.y * v.zoom;
-      const right = dims.w - 440; // the chapter panel covers the right edge
-      if (sx < 40 || sx > right || sy < TOP - 40 || sy > dims.h - RULER_H - 40) {
-        animateViewportTo({ zoom: v.zoom, panX: right / 2 - p.x * v.zoom, panY: (dims.h - RULER_H) / 2 - p.y * v.zoom });
-      }
-    }
     setMode("explore");
-    setPathA(null); setPathB(null); setPathResult(null); setPathNoRoute(false);
+    setTreeRoot(null);
     setCompareA(null); setCompareB(null);
     setSelectedId(schoolId);
-  }, [dims, animateViewportTo]);
+  }, []);
 
   const processNodeClick = useCallback((schoolId: string) => {
     if (mode === "explore") {
       setSelectedId((prev) => (prev === schoolId ? null : schoolId));
-    } else if (mode === "path") {
-      if (!pathA || pathB !== null) {
-        setPathA(schoolId); setPathB(null); setPathResult(null); setPathNoRoute(false);
-      } else if (pathA === schoolId) {
-        setPathA(null);
-      } else {
-        setPathB(schoolId);
-        const result = bfsPath(pathA, schoolId, schoolAdj);
-        if (result) { setPathResult(result); setPathNoRoute(false); }
-        else        { setPathResult(null);   setPathNoRoute(true);  }
-      }
+    } else if (mode === "roots") {
+      setTreeRoot((prev) => (prev === schoolId ? null : schoolId));
     } else if (mode === "compare") {
       if (!compareA || (compareA && compareB)) { setCompareA(schoolId); setCompareB(null); }
       else if (compareA === schoolId)          { setCompareA(null); }
       else                                     { setCompareB(schoolId); }
     }
-  }, [mode, pathA, pathB, compareA, compareB, schoolAdj]);
+  }, [mode, compareA, compareB]);
   useEffect(() => { nodeClickRef.current = processNodeClick; }, [processNodeClick]);
 
   const handleNodeClick = useCallback((schoolId: string, e: React.MouseEvent) => {
@@ -723,9 +656,9 @@ export default function LineageCanvas({ schools, eras }: Props) {
     let isDimmed = false, isMarked = false;
     if (mode === "explore") {
       isMarked = selectedId === schoolId;
-    } else if (mode === "path") {
-      if (pathResult) { isMarked = pathIds.has(schoolId); isDimmed = !isMarked; }
-      else            { isMarked = pathA === schoolId; isDimmed = pathA !== null && pathA !== schoolId; }
+    } else if (mode === "roots") {
+      isMarked = treeRoot === schoolId;
+      isDimmed = lineage !== null && !lineage.gen.has(schoolId);
     } else {
       isMarked = compareA === schoolId || compareB === schoolId;
       isDimmed = (compareA !== null || compareB !== null) && !isMarked;
@@ -733,14 +666,29 @@ export default function LineageCanvas({ schools, eras }: Props) {
     return { isDimmed, isMarked };
   };
 
-  const zoomBy = useCallback((factor: number) => {
-    userMovedRef.current = true;
-    const v = viewportRef.current;
-    const zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, v.zoom * factor));
-    const ratio = zoom / v.zoom;
-    const mx = dims.w / 2, my = (dims.h - RULER_H) / 2;
-    animateViewportTo({ zoom, panX: mx * (1 - ratio) + v.panX * ratio, panY: my * (1 - ratio) + v.panY * ratio });
-  }, [dims, animateViewportTo]);
+  // The camera follows the layout: everything fits, and an open chapter panel makes the map shrink beside it
+  // (the ruler moves with it, so years stay under their schools). On narrow screens the panel overlays instead.
+  const panelOpen = mode === "explore" && selectedId !== null;
+  const availW = panelOpen && dims.w - PANEL_W >= MIN_MAP_W ? dims.w - PANEL_W : dims.w;
+  // A mode ribbon pushes the map down below it instead of covering the first row.
+  const showRibbon = mode === "roots" || (mode === "compare" && !compareA);
+  const [ribbonBottom, setRibbonBottom] = useState(0);
+  useLayoutEffect(() => {
+    const el = ribbonRef.current;
+    if (!showRibbon || !el) { setRibbonBottom(0); return; }
+    const measure = () => setRibbonBottom(el.offsetTop + el.offsetHeight + 20);
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [showRibbon]);
+
+  useLayoutEffect(() => {
+    const target = fitViewport(layout, dims, availW, ribbonBottom);
+    setCameraZoom(target.zoom);
+    if (firstFitRef.current) { firstFitRef.current = false; commitViewport(target); }
+    else animateViewportTo(target);
+  }, [layout, dims, availW, ribbonBottom, commitViewport, animateViewportTo]);
 
   /* ── Ruler geometry (canvas px; screen position = panX + x × zoom, applied in CSS) ── */
 
@@ -758,19 +706,17 @@ export default function LineageCanvas({ schools, eras }: Props) {
     let last = -Infinity;
     for (const y of TICK_CANDIDATES) {
       if (y <= scale.lo || y >= scale.hi) continue;
-      const sx = xOfYear(y) * zoomBucket;
+      const sx = xOfYear(y) * cameraZoom;
       if (sx - last < 64) continue;
       out.push(y);
       last = sx;
     }
     return out;
-  }, [scale, xOfYear, zoomBucket]);
+  }, [scale, xOfYear, cameraZoom]);
 
   const axisX0 = xOfYear(scale.lo), axisX1 = xOfYear(scale.hi);
   const atScreen = (x: number, offset = 0) => `calc(var(--vx) * 1px + ${x}px * var(--vz)${offset ? ` + ${offset}px` : ""})`;
 
-  const showingAll = scrubYear >= CURRENT_YEAR - 0.5;
-  const shownCount = showingAll ? schools.length : schools.filter((s) => s.startYear == null || s.startYear <= scrubYear).length;
 
   const earliest = Math.min(...schools.map((s) => s.startYear ?? CURRENT_YEAR));
   const spanYears = Math.max(0, Math.floor((CURRENT_YEAR - earliest) / 100) * 100);
@@ -785,7 +731,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
       role="application"
       aria-label="Philosophy school lineage canvas"
       style={rootStyle}
-      className={`parchment-bg fixed inset-y-0 right-0 left-0 md:left-20 overflow-hidden select-none touch-none ${isDragging ? "cursor-grabbing" : "cursor-grab"}`}
+      className={`parchment-bg fixed inset-y-0 right-0 left-0 md:left-20 overflow-hidden select-none touch-none ${draggingNodeId ? "cursor-grabbing" : ""}`}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -794,11 +740,13 @@ export default function LineageCanvas({ schools, eras }: Props) {
       onClick={(e) => {
         if ((e.target as HTMLElement).closest("[data-panel], [data-ui]")) return;
         if (handledByPointerRef.current) { handledByPointerRef.current = false; return; }
-        if (!didDragRef.current && mode === "explore") setSelectedId(null);
+        if (didDragRef.current) return;
+        if (mode === "explore") setSelectedId(null);
+        else if (mode === "roots") setTreeRoot(null);
       }}
     >
       {/* Era bands behind the canvas — they follow the camera horizontally */}
-      <div className="absolute inset-x-0 top-0 bottom-[136px] pointer-events-none" aria-hidden="true">
+      <div className="absolute inset-x-0 top-0 bottom-[76px] pointer-events-none" aria-hidden="true">
         {eraSpans.map((e) => (
           <div
             key={e.id}
@@ -815,30 +763,25 @@ export default function LineageCanvas({ schools, eras }: Props) {
         className="absolute inset-0 origin-top-left"
       >
         <svg className="absolute top-0 left-0 pointer-events-none overflow-visible" width={dims.w} height={dims.h} aria-hidden="true">
-          <defs>
-            <marker id="lc-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
-              <path d="M0 1 9 5 0 9" fill="none" strokeWidth="1.4" className="stroke-zinc-500 dark:stroke-stone-400" />
-            </marker>
-            <marker id="lc-arrow-active" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
-              <path d="M0 1 9 5 0 9" fill="none" strokeWidth="1.6" className="stroke-zinc-900 dark:stroke-stone-100" />
-            </marker>
-          </defs>
           {edges.map((edge) => {
-            const fp = pos[edge.fromId], tp = pos[edge.toId], target = schoolMap.get(edge.toId);
-            if (!fp || !tp || !target) return null;
+            const fp = pos[edge.fromId], tp = pos[edge.toId];
+            const parent = schoolMap.get(edge.fromId), child = schoolMap.get(edge.toId), pSpan = spans.get(edge.fromId);
+            if (!fp || !tp || !parent || !child || !pSpan) return null;
             const key = `${edge.fromId}--${edge.toId}`;
+            const alive = isAlive(pSpan, child);
             return (
               <path
                 key={key}
                 data-edge={key}
-                d={edgePath(fp, tp, dotRadius(target))}
-                pathLength={1}
-                strokeDasharray={1}
+                data-revival={alive ? undefined : ""}
+                d={branchPath(fp, dotRadius(parent), pSpan, alive, tp, dotRadius(child))}
+                pathLength={alive ? 1 : undefined}
                 ref={(el) => { if (el) edgeElsRef.current.set(key, el); else edgeElsRef.current.delete(key); }}
               />
             );
           })}
         </svg>
+
 
         {/* Compare selection rings */}
         {mode === "compare" && [compareA, compareB].map((id, ci) => {
@@ -848,23 +791,23 @@ export default function LineageCanvas({ schools, eras }: Props) {
             <div
               key={`compare-ring-${id}-${ci}`}
               style={{ left: p.x, top: p.y }}
-              className={`animate-fade-in-scale absolute w-[70px] h-[70px] -ml-[35px] -mt-[35px] rounded-full pointer-events-none z-4 border-2 ${
+              className={`animate-fade-in-scale absolute w-[38px] h-[38px] -ml-[19px] -mt-[19px] rounded-full pointer-events-none z-4 border-2 ${
                 ci === 0 ? "border-zinc-950 dark:border-stone-100" : "border-zinc-950/50 dark:border-stone-100/50"
               }`}
             />
           );
         })}
 
-        {/* Path source pulse ring */}
-        {mode === "path" && pathA && pos[pathA] && !pathResult && (
+        {/* The school whose roots and heirs are shown */}
+        {lineage && pos[lineage.root] && (
           <div
-            key={`path-source-${pathA}`}
-            style={{ left: pos[pathA].x, top: pos[pathA].y }}
-            className="absolute w-[76px] h-[76px] -ml-[38px] -mt-[38px] rounded-full border-2 border-zinc-950 dark:border-stone-100 pointer-events-none z-4 animate-[pulse-ring_2s_ease-in-out_infinite]"
+            key={`tree-root-${lineage.root}`}
+            style={{ left: pos[lineage.root].x, top: pos[lineage.root].y }}
+            className="absolute w-[40px] h-[40px] -ml-[20px] -mt-[20px] rounded-full border-2 border-zinc-950 dark:border-stone-100 pointer-events-none z-4 animate-[pulse-ring_2s_ease-in-out_infinite]"
           />
         )}
 
-        {/* Schools — hover and timeline states are data-* attributes written directly (see LineageCanvas.css) */}
+        {/* Schools — hover and selection states are data-* attributes written directly (see LineageCanvas.css) */}
         {schools.map((school) => {
           const p = pos[school._id];
           if (!p) return null;
@@ -872,8 +815,8 @@ export default function LineageCanvas({ schools, eras }: Props) {
           const isBeingDragged = draggingNodeId === school._id;
           const left = layout.labelLeft.has(school._id);
           const r = dotRadius(school);
-          const faces = school.philosophers.slice(0, MAX_FACES);
-          const extra = school.philosophers.length - faces.length;
+          const span = spans.get(school._id)!;
+          const lineW = Math.max(0, span.x1 - span.x0);
           const nodeStyle = { "--nx": `${p.x}px`, "--ny": `${p.y}px` } as CSSProperties;
 
           return (
@@ -897,41 +840,64 @@ export default function LineageCanvas({ schools, eras }: Props) {
               onFocus={(e) => { if (mode === "explore" && e.currentTarget.matches(":focus-visible")) applyHover(school._id); }}
               onBlur={() => { if (hoveredIdRef.current === school._id) applyHover(null); }}
             >
+              {/* Lifeline: founding → end; a school still alive fades out toward today */}
+              <div
+                data-lc-line
+                aria-hidden="true"
+                style={{ width: lineW, top: -1.5 }}
+                className={`absolute left-0 h-[3px] rounded-full ${
+                  span.end == null
+                    ? "bg-linear-to-r from-zinc-900/80 from-40% to-transparent dark:from-stone-200/80"
+                    : "bg-zinc-900/80 dark:bg-stone-200/80"
+                }`}
+              />
+              {span.end != null && lineW > r + 4 && (
+                <i aria-hidden="true" style={{ left: lineW - 0.5 }} className="absolute -top-[5px] w-px h-[10px] bg-zinc-900/80 dark:bg-stone-200/80" />
+              )}
               <div
                 data-lc-dot
                 style={{ width: r * 2, height: r * 2, left: -r, top: -r }}
                 className="absolute rounded-full bg-zinc-950 dark:bg-stone-200 group-focus-visible:outline-2 group-focus-visible:outline-offset-4 group-focus-visible:outline-zinc-600 dark:group-focus-visible:outline-zinc-400"
               />
+              {/* Title above the line, motto and dates below it */}
               <div
                 ref={(el) => { if (el) labelElsRef.current.set(school._id, el); else labelElsRef.current.delete(school._id); }}
-                style={left ? { right: r + LABEL_GAP, top: -12 } : { left: r + LABEL_GAP, top: -12 }}
+                style={left ? { right: r + LABEL_GAP, top: -TITLE_ABOVE } : { left: r + LABEL_GAP, top: -TITLE_ABOVE }}
                 className={`absolute whitespace-nowrap pointer-events-none [text-shadow:0_0_6px_var(--color-stone-100),0_0_2px_var(--color-stone-100)] dark:[text-shadow:0_0_6px_var(--color-stone-900),0_0_2px_var(--color-stone-900)] ${left ? "text-right" : "text-left"}`}
               >
-                <div data-lc-title className="font-serif italic text-[23px] leading-none tracking-[-0.01em] text-zinc-950/85 dark:text-stone-100/85">
+                <div data-lc-title className="font-serif italic text-[22px] leading-[24px] tracking-[-0.01em] text-zinc-950/85 dark:text-stone-100/85">
                   {school.title}
                 </div>
-                {school.tagline && (
-                  <div className="font-sans text-[10.5px] font-semibold tracking-[0.14em] uppercase mt-1.5 text-slate-400 dark:text-stone-500">
-                    {school.tagline}
-                  </div>
-                )}
-                {faces.length > 0 && (
-                  <div className={`flex mt-2 ${left ? "justify-end" : ""}`}>
-                    {faces.map((f) => (
-                      <span key={f._id} title={f.name} className="relative w-[22px] h-[22px] -mr-1.5 rounded-full overflow-hidden grid place-items-center bg-zinc-800 dark:bg-stone-700 ring-2 ring-stone-100 dark:ring-stone-900 font-serif italic text-[11px] text-stone-50">
-                        {f.avatarUrl
-                          ? <Image src={f.avatarUrl} alt="" fill sizes="22px" className="object-cover grayscale" />
-                          : f.name.charAt(0)}
-                      </span>
-                    ))}
-                    {extra > 0 && (
-                      <span className="relative w-[22px] h-[22px] rounded-full grid place-items-center bg-stone-200 dark:bg-stone-800 ring-2 ring-stone-100 dark:ring-stone-900 font-sans text-[9px] font-semibold text-zinc-700 dark:text-stone-300">
-                        +{extra}
-                      </span>
-                    )}
-                  </div>
-                )}
+                <div className={`mt-[22px] flex items-baseline gap-2 ${left ? "justify-end" : ""}`}>
+                  {school.tagline && (
+                    <span className="font-sans text-[10px] font-semibold tracking-[0.14em] uppercase text-slate-400 dark:text-stone-500">{school.tagline}</span>
+                  )}
+                  <span className="font-serif italic text-[12.5px] text-slate-500 dark:text-stone-400">{school.eraRange}</span>
+                </div>
               </div>
+              {/* Thinkers, at the height of their work */}
+              {(beads.get(school._id) ?? []).map((b) => (
+                <a
+                  key={b.id}
+                  href={`/philosophers/${b.slug}`}
+                  onClick={(e) => e.stopPropagation()}
+                  aria-label={`${b.name}${b.years ? `, ${b.years}` : ""}`}
+                  style={{ left: b.dx - 11 }}
+                  className="group/bead absolute -top-[11px] w-[22px] h-[22px] rounded-full ring-2 ring-stone-100 dark:ring-stone-900 bg-zinc-800 dark:bg-stone-700 grid place-items-center font-serif italic text-[11px] text-stone-50 cursor-pointer transition-transform duration-200 hover:scale-[1.35] hover:z-40 focus-visible:scale-[1.35] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-600"
+                >
+                  <span className="absolute inset-0 rounded-full overflow-hidden grid place-items-center">
+                    {b.avatarUrl
+                      ? <Image src={b.avatarUrl} alt="" fill sizes="30px" className="object-cover grayscale" />
+                      : b.name.charAt(0)}
+                  </span>
+                  <span
+                    role="tooltip"
+                    className="pointer-events-none absolute left-1/2 bottom-full mb-2 -translate-x-1/2 scale-[0.74] origin-bottom whitespace-nowrap rounded-xs bg-zinc-900 dark:bg-stone-100 px-2 py-1 font-sans not-italic text-[11px] leading-tight text-stone-50 dark:text-zinc-900 opacity-0 transition-opacity duration-150 group-hover/bead:opacity-100 group-focus-visible/bead:opacity-100"
+                  >
+                    {b.name}{b.years && <span className="ml-1.5 opacity-70">{b.years}</span>}
+                  </span>
+                </a>
+              ))}
             </div>
           );
         })}
@@ -951,7 +917,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
                   : "text-zinc-600 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100"
               }`}
             >
-              {id === "path" && <Route size={14} strokeWidth={1.6} aria-hidden="true" />}
+              {id === "roots" && <Sprout size={14} strokeWidth={1.6} aria-hidden="true" />}
               {id === "compare" && <Split size={14} strokeWidth={1.6} aria-hidden="true" />}
               {label}
             </button>
@@ -972,130 +938,76 @@ export default function LineageCanvas({ schools, eras }: Props) {
           The Lineage of Schools
         </h1>
         <p className="font-serif italic text-[15px] text-slate-500 dark:text-stone-400 mt-2">{subtitle}</p>
+        <ul aria-label="Legend" className={`mt-3 flex justify-end items-center gap-4 transition-opacity duration-200 ${showRibbon || panelOpen ? "opacity-0" : ""} font-sans text-[10.5px] tracking-[0.06em] text-slate-500 dark:text-stone-400`}>
+          <li className="inline-flex items-center gap-1.5">
+            <i aria-hidden="true" className="w-6 h-[3px] rounded-full bg-zinc-900/80 dark:bg-stone-200/80" />A school&rsquo;s lifetime
+          </li>
+          <li className="inline-flex items-center gap-1.5">
+            <svg aria-hidden="true" width="24" height="4"><line x1="0" y1="2" x2="24" y2="2" strokeWidth="1.2" strokeDasharray="2 4" className="stroke-zinc-500 dark:stroke-stone-400" /></svg>Taken up again after it ended
+          </li>
+          <li className="inline-flex items-center gap-1.5">
+            <i aria-hidden="true" className="w-3 h-3 rounded-full bg-zinc-700 dark:bg-stone-500 ring-2 ring-stone-100 dark:ring-stone-900" />A thinker at their peak
+          </li>
+        </ul>
       </div>
 
-      {/* Mode ribbon: path steps, or what to click next */}
-      {(mode === "path" || (mode === "compare" && !compareA)) && (
+      {/* Mode ribbon: the roots-and-heirs summary, or what to click next */}
+      {showRibbon && (
         <div
+          ref={ribbonRef}
           data-ui
           aria-live="polite"
-          className="animate-fade-down absolute top-[100px] left-7 z-25 flex flex-wrap items-center gap-x-1.5 gap-y-1 max-w-[calc(100%-56px)] px-3.5 py-2.5 rounded-md border border-zinc-950/12 dark:border-stone-100/12 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] shadow-[0_8px_28px_rgba(17,21,26,0.08)]"
+          className="animate-fade-down absolute top-[92px] left-7 z-25 max-w-[min(calc(100%-56px),920px)] px-4 py-3 rounded-md border border-zinc-950/12 dark:border-stone-100/12 bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-[14px] shadow-[0_8px_28px_rgba(17,21,26,0.08)]"
         >
           {mode === "compare" ? (
-            <>
-              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400 mr-2">Compare two</span>
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Compare two</span>
               <span className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">Click two schools to compare them.</span>
-            </>
-          ) : pathNoRoute ? (
-            <span className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">No connection found between those two schools. Click another start.</span>
-          ) : pathResult ? (
-            <>
-              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400 mr-2">
-                Influence path · {pathResult.length - 1} {pathResult.length - 1 === 1 ? "step" : "steps"}
-                {(() => {
-                  const a = schoolMap.get(pathResult[0])?.startYear, b = schoolMap.get(pathResult[pathResult.length - 1])?.startYear;
-                  return a != null && b != null ? ` · ${Math.abs(b - a).toLocaleString("en-US")} years` : "";
-                })()}
-              </span>
-              {pathResult.map((id, i) => (
-                <span key={id} className="inline-flex items-center gap-1.5">
-                  {i > 0 && <span aria-hidden="true" className="text-zinc-400 dark:text-stone-500">→</span>}
-                  <button
-                    onClick={() => centerOnNode(id)}
-                    className="touch-target font-serif italic text-[15px] text-zinc-950 dark:text-stone-100 px-1 rounded-xs cursor-pointer hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
-                  >
-                    {schoolMap.get(id)?.title}
-                  </button>
-                </span>
-              ))}
-            </>
-          ) : (
-            <>
-              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400 mr-2">Trace a path</span>
+            </div>
+          ) : !lineage ? (
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <span className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Roots &amp; heirs</span>
               <span className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">
-                {pathA ? `From ${schoolMap.get(pathA)?.title} — now click where it should end.` : "Click the school where the path should start."}
+                Pick any school to see what it grew out of, and what it went on to shape.
               </span>
-            </>
+            </div>
+          ) : (
+            <RootsSummary lineage={lineage} schoolMap={schoolMap} onPick={setTreeRoot} onRead={centerOnNode} onClear={() => setTreeRoot(null)} />
           )}
         </div>
       )}
 
-      {/* Time ruler (replaces the hint bar and the Timeline button) */}
+      {/* Time axis: the era bands and years under the map, on the same camera as the schools */}
       <section
         data-ui
-        aria-label="Timeline"
-        className="absolute inset-x-0 bottom-0 h-[136px] z-20 overflow-hidden bg-stone-50/97 dark:bg-stone-900/97 border-t border-zinc-100 dark:border-zinc-800 cursor-default"
+        aria-label="Time axis"
+        className="absolute inset-x-0 bottom-0 h-[76px] z-20 overflow-hidden bg-stone-50 dark:bg-stone-900 border-t border-zinc-950/8 dark:border-stone-100/10 cursor-default"
       >
         {eraSpans.map((e) => (
           <div
             key={e.id}
             title={e.label}
             style={{ left: atScreen(e.x), width: `calc(${e.w}px * var(--vz))` }}
-            className="absolute top-0 h-10 pt-3.5 px-2.5 border-l border-stone-200 dark:border-stone-700 font-cinzel text-[10px] tracking-[0.12em] uppercase text-zinc-600 dark:text-stone-400 whitespace-nowrap overflow-hidden text-ellipsis"
+            className="absolute inset-y-0 border-l border-dashed border-zinc-950/10 dark:border-stone-100/10 even:bg-zinc-950/[0.025] dark:even:bg-stone-100/[0.035]"
           >
-            {e.label}
+            {eraLabelFits(e.label, e.w * cameraZoom) && (
+              <div className="h-[34px] flex items-center px-2 font-cinzel text-[9.5px] leading-[1.25] tracking-[0.1em] uppercase text-zinc-600 dark:text-stone-400">
+                <span className="line-clamp-2">{e.label}</span>
+              </div>
+            )}
           </div>
         ))}
         <div
           aria-hidden="true"
           style={{ left: atScreen(axisX0), width: `calc(${axisX1 - axisX0}px * var(--vz))` }}
-          className="absolute top-[50px] h-px bg-linear-to-r from-stone-300 from-90% to-transparent dark:from-stone-600"
+          className="absolute top-[38px] h-px bg-stone-300 dark:bg-stone-600"
         />
         {ticks.map((y) => (
-          <div key={y} aria-hidden="true" style={{ left: atScreen(xOfYear(y)) }} className="absolute top-11 -translate-x-1/2 flex flex-col items-center gap-2">
-            <i className="w-px h-3 bg-stone-400 dark:bg-stone-600" />
-            <span className="font-serif italic text-[12.5px] text-slate-500 dark:text-stone-400 whitespace-nowrap">{tickLabel(y)}</span>
+          <div key={y} style={{ left: atScreen(xOfYear(y)) }} className="absolute top-[38px] -translate-x-1/2 flex flex-col items-center gap-1">
+            <i aria-hidden="true" className="w-px h-1.5 bg-stone-400 dark:bg-stone-500" />
+            <span className="font-serif italic text-[12.5px] leading-none text-slate-500 dark:text-stone-400 whitespace-nowrap">{tickLabel(y)}</span>
           </div>
         ))}
-        <input
-          type="range"
-          min={0}
-          max={1000}
-          step={1}
-          value={Math.round(scale.toFrac(scrubYear) * 1000)}
-          aria-label="Show schools up to year"
-          aria-valuetext={showingAll ? "Today: every school" : formatHistoryYear(Math.round(scrubYear))}
-          onChange={(e) => {
-            const v = Number(e.target.value);
-            const year = v >= 1000 ? CURRENT_YEAR : scale.fromFrac(v / 1000);
-            setIsPlaying(false);
-            scrubYearRef.current = year;
-            applyTimelineToDOM(year);
-            setScrubYear(year);
-          }}
-          style={{ left: atScreen(axisX0, -14), width: `calc(${axisX1 - axisX0}px * var(--vz) + 28px)` }}
-          className="lc-range absolute top-9 h-7"
-        />
-
-        <div className="absolute left-5 bottom-3 flex items-center gap-3">
-          <button
-            onClick={togglePlay}
-            aria-label={isPlaying ? "Pause history" : "Play history"}
-            className="touch-target w-9 h-9 rounded-full grid place-items-center border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-stone-800 text-zinc-700 dark:text-stone-300 cursor-pointer transition-colors duration-150 hover:border-zinc-500 dark:hover:border-stone-500"
-          >
-            {isPlaying ? <Pause size={14} aria-hidden="true" /> : <Play size={14} aria-hidden="true" />}
-          </button>
-          <div>
-            <div className="font-sans text-[10.5px] tracking-[0.12em] uppercase text-slate-500 dark:text-stone-400">Play history</div>
-            <div className="font-serif italic text-[15px] text-zinc-950 dark:text-stone-100">
-              {showingAll
-                ? "Showing every school up to today"
-                : `${shownCount} of ${schools.length} schools by ${formatHistoryYear(Math.round(scrubYear))}`}
-            </div>
-          </div>
-        </div>
-
-        <div className="absolute right-5 bottom-3 flex items-center rounded-sm border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-800">
-          <button onClick={() => zoomBy(1 / 1.3)} aria-label="Zoom out" className="touch-target w-[34px] h-8 grid place-items-center text-zinc-600 dark:text-stone-300 cursor-pointer">
-            <Minus size={14} aria-hidden="true" />
-          </button>
-          <button onClick={() => { userMovedRef.current = false; animateViewportTo(fitViewport(layout, dims)); }} aria-label="Fit everything on screen" className="touch-target h-8 px-1.5 min-w-11 font-sans text-[11px] tracking-[0.1em] text-slate-500 dark:text-stone-400 cursor-pointer">
-            Fit
-          </button>
-          <button onClick={() => zoomBy(1.3)} aria-label="Zoom in" className="touch-target w-[34px] h-8 grid place-items-center text-zinc-600 dark:text-stone-300 cursor-pointer">
-            <Plus size={14} aria-hidden="true" />
-          </button>
-        </div>
       </section>
 
       {/* Chapter panel */}
@@ -1126,6 +1038,81 @@ export default function LineageCanvas({ schools, eras }: Props) {
             if (school) centerOnNode(school._id);
           }}
         />
+      )}
+    </div>
+  );
+}
+
+/** The tree as a sentence of generations: roots → the school → heirs. Any name re-roots the tree on it. */
+function RootsSummary({ lineage, schoolMap, onPick, onRead, onClear }: {
+  lineage: Lineage;
+  schoolMap: Map<string, SchoolWithPhilosophers>;
+  onPick: (id: string) => void;
+  onRead: (id: string) => void;
+  onClear: () => void;
+}) {
+  const root = schoolMap.get(lineage.root);
+  const years = [...lineage.gen.keys()].map((id) => schoolMap.get(id)?.startYear).filter((y): y is number => y != null);
+  const span = years.length > 1 ? Math.max(...years) - Math.min(...years) : 0;
+  const facts = [
+    lineage.roots ? `${lineage.roots} ${lineage.roots === 1 ? "school" : "schools"} before it` : "nothing earlier on this map",
+    lineage.heirs ? `${lineage.heirs} after it` : "no heirs here yet",
+    span ? `${span.toLocaleString("en-US")} years` : null,
+  ].filter(Boolean).join(" · ");
+
+  return (
+    <div className="flex flex-col gap-2">
+      <div className="flex items-start gap-4">
+        <div className="min-w-0">
+          <div className="font-sans text-[10.5px] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400">Roots &amp; heirs of</div>
+          <div className="flex flex-wrap items-baseline gap-x-2.5">
+            <span className="font-serif italic text-[22px] leading-tight text-zinc-950 dark:text-stone-100">{root?.title}</span>
+            <span className="font-serif italic text-[14px] text-slate-500 dark:text-stone-400">{facts}</span>
+          </div>
+        </div>
+        <div className="ml-auto flex items-center gap-1 shrink-0">
+          <button
+            onClick={() => onRead(lineage.root)}
+            className="touch-target h-8 px-3 rounded-full inline-flex items-center gap-1.5 border border-zinc-950/15 dark:border-stone-100/15 font-sans text-[12px] text-zinc-800 dark:text-stone-200 cursor-pointer transition-colors hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
+          >
+            <BookOpen size={13} strokeWidth={1.6} aria-hidden="true" />
+            Read chapter
+          </button>
+          <button
+            onClick={onClear}
+            aria-label="Clear"
+            className="touch-target w-8 h-8 rounded-full grid place-items-center text-zinc-500 dark:text-stone-400 cursor-pointer transition-colors hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
+          >
+            <X size={15} strokeWidth={1.6} aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+      {lineage.generations.length > 1 && (
+        <ol aria-label="Generations, oldest first" className="flex flex-wrap items-center gap-x-1 gap-y-1 border-t border-zinc-950/8 dark:border-stone-100/8 pt-2">
+          {lineage.generations.map(({ gen, ids }, i) => (
+            <li key={gen} className="inline-flex items-center gap-1">
+              {i > 0 && <span aria-hidden="true" className="mx-1.5 w-4 h-px bg-zinc-950/30 dark:bg-stone-100/30" />}
+              {ids.map((id, j) => (
+                <span key={id} className="inline-flex items-center">
+                  {j > 0 && <span aria-hidden="true" className="px-0.5 text-zinc-400 dark:text-stone-500">&amp;</span>}
+                  {id === lineage.root ? (
+                    <span aria-current="true" className="font-serif italic text-[15px] px-1.5 py-0.5 rounded-xs bg-zinc-900 text-stone-50 dark:bg-stone-100 dark:text-zinc-950">
+                      {schoolMap.get(id)?.title}
+                    </span>
+                  ) : (
+                    <button
+                      onClick={() => onPick(id)}
+                      title={`Show the roots and heirs of ${schoolMap.get(id)?.title}`}
+                      className="font-serif italic text-[15px] px-1 rounded-xs text-zinc-800 dark:text-stone-200 cursor-pointer underline decoration-zinc-950/20 dark:decoration-stone-100/20 underline-offset-[3px] hover:decoration-zinc-950/60 hover:bg-zinc-950/5 dark:hover:bg-stone-100/5"
+                    >
+                      {schoolMap.get(id)?.title}
+                    </button>
+                  )}
+                </span>
+              ))}
+            </li>
+          ))}
+        </ol>
       )}
     </div>
   );
