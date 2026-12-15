@@ -664,6 +664,24 @@ export default function NetworkCanvas({ nodes, schools, paths = [], viewedIds = 
 
   const closePanel = useCallback(() => select(null), [select]);
 
+  // Next keeps this page alive but hidden after you leave it, and re-runs effects when it's shown again,
+  // so the mount-time read of ?path= isn't enough: read it again here. Without this, "View on the map" on
+  // a path page does nothing if the map was opened earlier in the visit.
+  useEffect(() => {
+    const raf = requestAnimationFrame(() => {
+      const slug = new URLSearchParams(window.location.search).get("path");
+      if (slug) {
+        if (selIdRef.current) selectRef.current(null);
+        setPathSlug(slug);
+      } else if (pathActiveRef.current) {
+        exitPath();
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+    // Only when the page is shown: exitPath changes identity with the viewport, and re-running then would end the path.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const focusNode = useCallback((id: string) => { applyHover(id); revealNode(id); }, [applyHover, revealNode]);
   useEffect(() => { focusNodeRef.current = focusNode; }, [focusNode]);
 
