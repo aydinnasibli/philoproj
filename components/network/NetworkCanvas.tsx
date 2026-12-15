@@ -9,7 +9,7 @@ import PhilosopherPanel from "@/components/network/PhilosopherPanel";
 import { HERO_CHANGE_EVENT, HERO_START_EVENT, takeStart } from "@/lib/hero-events";
 import { shortName } from "@/lib/thinker-names";
 
-/* The home map, built to design-mockups/r4-3.html (engine r4-home.js, styles r4-home.css): thinkers laid out
+/* The home map: thinkers laid out
  * oldest to newest, the hover and selection focus, the thinker panel, and a camera that slides the chosen
  * thinker clear of the panel. Pan, zoom and node dragging come on top. Hover and selection are written
  * straight to data-* attributes (styled in NetworkCanvas.css), so they never re-render the map. */
@@ -21,10 +21,10 @@ type Pos      = { x: number; y: number };
 type Viewport = { zoom: number; panX: number; panY: number };
 type Size     = 38 | 46 | 54;
 
-/** Line weight per link strength, as in the mockup. */
+/** Line weight per link strength. */
 const STRENGTH: Record<InfluenceLink["strength"], number> = { strong: 1, medium: 0.66, weak: 0.4 };
 
-/** One line per pair of thinkers; teaching wins over influence (as in the mockup's data). */
+/** One line per pair of thinkers; teaching wins over influence. */
 function buildEdges(nodes: LineageNode[]): Edge[] {
   const byId = new Map(nodes.map((n) => [n._id, n]));
   const seen = new Set<string>();
@@ -38,13 +38,13 @@ function buildEdges(nodes: LineageNode[]): Edge[] {
   };
   for (const n of nodes) for (const s of n.students) add(n, byId.get(s.id), s.strength, "lineage");
   for (const n of nodes) for (const m of n.mentors) add(byId.get(m.id), n, m.strength, "lineage");
-  // Youngest first, so a mutual influence (Sartre ↔ de Beauvoir) is drawn from the older thinker, as in the mockup.
+  // Youngest first, so a mutual influence (Sartre ↔ de Beauvoir) is drawn from the older thinker.
   const youngestFirst = [...nodes].sort((a, b) => b.birthYear - a.birthYear);
   for (const n of youngestFirst) for (const l of n.influences) add(byId.get(l.id), n, l.strength, "influence");
   return edges;
 }
 
-/** Portrait size from teaching links on the map, as in the mockup: 54 with two or more, 46 with one, else 38. */
+/** Portrait size from teaching links on the map: 54 with two or more, 46 with one, else 38. */
 function buildSizes(edges: Edge[]): Map<string, Size> {
   const degree = new Map<string, number>();
   for (const e of edges) {
@@ -54,7 +54,7 @@ function buildSizes(edges: Edge[]): Map<string, Size> {
   return new Map([...degree].map(([id, d]) => [id, d >= 2 ? 54 : 46]));
 }
 
-/** Today's stagger (db/seed), with thinkers spread evenly by birth order: the mockup's layout, in % of the map. */
+/** Today's stagger (db/seed), with thinkers spread evenly by birth order: in % of the map. */
 const NET_Y = [30, 58, 78, 44, 66, 20, 52, 84, 36, 70];
 function layoutByBirth(ordered: LineageNode[]): Record<string, Pos> {
   const span = Math.max(ordered.length - 1, 1);
@@ -68,7 +68,7 @@ function edgePath(kind: Kind, a: Pos, b: Pos, w: number, h: number): string {
   return `M${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
 }
 
-/** Line style while a thinker is hovered or selected (the mockup's path.act). */
+/** Line style while a thinker is hovered or selected. */
 const ACTIVE_EDGE: Record<Kind, { opacity: string; width: string }> = {
   lineage:   { opacity: "0.9", width: "1.6" },
   influence: { opacity: "0.6", width: "1.3" },
@@ -113,7 +113,7 @@ const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v
 const viewportTransform = (v: Viewport) => `translate(${v.panX}px, ${v.panY}px) scale(${v.zoom})`;
 const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** The title screen is up and not on its way out: the map's own chrome waits for it, as in the mockup. */
+/** The title screen is up and not on its way out: the map's own chrome waits for it. */
 const heroIsUp = () => document.querySelector("[data-hero-overlay]:not([data-hero-leaving])") !== null;
 const heroIsUpOnServer = () => true;
 function subscribeHero(onChange: () => void) {
@@ -194,7 +194,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
   const [dims, setDims] = useState({ w: 1440, h: 900 });
   const dimsRef = useRef({ w: 1440, h: 900 });
 
-  // Oldest first: the order the mockup lays thinkers out, draws them (later ones on top) and tabs through them.
+  // Oldest first: the order thinkers are laid out, draws them (later ones on top) and tabs through them.
   const ordered = useMemo(() => [...nodes].sort((a, b) => a.birthYear - b.birthYear), [nodes]);
   const [nodePos, setNodePos] = useState<Record<string, Pos>>(() => layoutByBirth(ordered));
   // Read once on mount (this component is ssr:false).
@@ -330,7 +330,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     }, 300);
   }, []);
 
-  // The mockup's camera move: 1.1s on its ease. A new move picks up from wherever the last one is.
+  // The camera move: 1.1s on its ease. A new move picks up from wherever the last one is.
   const animateViewportTo = useCallback((target: Viewport) => {
     const el = canvasLayerRef.current;
     if (!el) return;
@@ -364,7 +364,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
   /** Height of the map left free above the tips bar. */
   const freeHeight = useCallback(() => dimsRef.current.h - (isTouch ? 0 : barHRef.current), [isTouch]);
 
-  // As in the mockup: a thinker who would sit under the panel slides to the middle of the space left of it;
+  // A thinker who would sit under the panel slides to the middle of the space left of it;
   // anyone else stays put (and a slide from the last choice is undone). Closing slides back. A thinker out of
   // sight after panning or zooming is brought to the middle of the free space.
   const moveCameraFor = useCallback((id: string | null) => {
@@ -452,7 +452,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
 
   // ---------- hover and selection ----------
   // Hovering lights the hovered thinker's lines and neighbours. While someone is selected, the selection's
-  // lines step back until the pointer leaves, and the selected thinker stays in full (as in the mockup).
+  // lines step back until the pointer leaves, and the selected thinker stays in full.
   const applyHover = useCallback((id: string | null) => {
     const layer = canvasLayerRef.current;
     if (!layer) return;
@@ -489,7 +489,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
   useEffect(() => { applyHoverRef.current = applyHover; }, [applyHover]);
 
   // After the panel closes under the pointer, that thinker keeps its hover look, without the fade, until
-  // the pointer leaves it (as in the mockup).
+  // the pointer leaves it.
   const softHover = useCallback((id: string) => {
     applyHover(null);
     const el = nodeElsRef.current.get(id);
@@ -527,7 +527,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     if (hoverActiveRef.current) for (const k of hoverEdgesRef.current) paintEdge(pathElsRef.current.get(k), edgeByKey.get(k)?.kind ?? null);
   }, [adjacency, edgeByKey]);
 
-  /** The mockup's select(): open (or close, with null) a thinker, light it, and move the camera if needed. */
+  /** select(): open (or close, with null) a thinker, light it, and move the camera if needed. */
   const select = useCallback((id: string | null) => {
     setSelectedId(id);
     setStartHereId(null);
@@ -737,7 +737,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     return () => cancelAnimationFrame(raf);
   }, [nodes]);
 
-  // Leaving the title screen, as in the mockup: 0.7s later a picked thinker opens, or "Start here" appears.
+  // Leaving the title screen: 0.7s later a picked thinker opens, or "Start here" appears.
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | undefined;
     const onStart = () => {
@@ -855,7 +855,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
       onPointerCancel={handlePointerUp}
       onPointerLeave={handlePointerLeave}
       onClick={(e) => {
-        // A click on the map itself closes the panel (and clears "Start here"), as in the mockup.
+        // A click on the map itself closes the panel (and clears "Start here").
         if (didDragRef.current) return;
         if ((e.target as HTMLElement).closest("a, button, input, [data-search], [data-bar], [data-panel]")) return;
         select(null);
@@ -984,7 +984,7 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
         </div>
       )}
 
-      {/* Thinker panel: stays mounted while moving between thinkers (it slides in once, as in the mockup) */}
+      {/* Thinker panel: stays mounted while moving between thinkers (it slides in once) */}
       {selectedNode && (
         <PhilosopherPanel
           node={selectedNode}

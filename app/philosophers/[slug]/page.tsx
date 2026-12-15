@@ -16,7 +16,7 @@ import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
 import "@/components/profile/thinker-page.css";
 
-/* The thinker page, built to design-mockups/r6-hero-1.html ("Polished tree"): the thinker in the middle of a
+/* The thinker page ("Polished tree"): the thinker in the middle of a
  * family tree (who came before, who came after), then who was alive at the same time, then the entry in tabs
  * beside a rail with the dialogue box and schools. */
 

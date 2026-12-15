@@ -2,7 +2,7 @@
 
 import { useCallback, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 
-/* The thinker page's hero (design-mockups/r6-hero-1.html): the Before and After rows are rendered on the server;
+/* The thinker page's hero: the Before and After rows are rendered on the server;
  * this draws the lines between them and the thinker, measured from the page, and lights one line while its
  * thinker is pointed at. The lines are hidden below 1101px, where the rows stack (CSS). */
 

@@ -7,7 +7,7 @@ import { markHeroSeen } from "@/app/actions/hero";
 import { HERO_CHANGE_EVENT, requestStart } from "@/lib/hero-events";
 import { heroSkipped } from "@/lib/hero";
 
-/** How long the title screen takes to fade away over the map (the mockup's .hero transition). */
+/** How long the title screen takes to fade away over the map. */
 const LEAVE_MS = 800;
 
 // The page is prerendered with the title screen for everyone, so it renders open while hydrating (matching

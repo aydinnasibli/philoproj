@@ -9,11 +9,11 @@ interface Props {
   thinkerCount: number;
   eraCount: number;
   starters: HeroStarter[];
-  /** Fading out over the map (the mockup's .hero.gone). */
+  /** Fading out over the map. */
   leaving?: boolean;
 }
 
-/* The title screen of design-mockups/r4-3.html: each line rises in on the mockup's .fade (0.9s, staggered),
+/* The home title screen: each line rises in (0.9s, staggered),
  * and the whole screen fades away over the map when you enter. */
 const RISE = "animate-[rise_0.9s_cubic-bezier(0.22,1,0.36,1)_both]";
 

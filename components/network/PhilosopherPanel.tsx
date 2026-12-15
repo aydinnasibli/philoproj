@@ -8,7 +8,7 @@ import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
 import { shortName } from "@/lib/thinker-names";
 
-/* The map's thinker panel, as in design-mockups/r4-3.html: portrait + era, name, years · branch, quote,
+/* The map's thinker panel: portrait + era, name, years · branch, quote,
  * summary, then Taught by / Drew on / Taught / Influenced, "Next from…" and the two actions. */
 
 type Rel = "teacher" | "influence" | "student" | "influenced";
@@ -16,7 +16,7 @@ type Connection = { node: LineageNode; rel: Rel };
 
 const STRENGTH_ORDER = { strong: 0, medium: 1, weak: 2 } as const;
 
-/** The four groups the mockup lists, strongest link first inside each. */
+/** The four groups, strongest link first inside each. */
 function buildGroups(node: LineageNode, allNodes: LineageNode[]) {
   const byId = new Map(allNodes.map((n) => [n._id, n]));
   const pick = (links: LineageNode["mentors"], rel: Rel): Connection[] =>
@@ -92,7 +92,7 @@ export default function PhilosopherPanel({ node, allNodes, visited = [], onClose
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  // Moving to another thinker keeps the panel in place and starts it from the top, as in the mockup.
+  // Moving to another thinker keeps the panel in place and starts it from the top.
   useLayoutEffect(() => {
     if (panelRef.current) panelRef.current.scrollTop = 0;
   }, [node._id]);

@@ -1,4 +1,4 @@
-/** The name the map and its panel show (design-mockups/r4-3.html): the familiar form of a few long names. */
+/** The name the map and its panel show: the familiar form of a few long names. */
 const SHORT_NAMES: Record<string, string> = {
   hegel: "G. W. F. Hegel",
   leibniz: "G. W. Leibniz",
@@ -24,7 +24,7 @@ const LAST_NAMES: Record<string, string> = {
   "de-beauvoir": "de Beauvoir",
 };
 
-/** The name used in running copy ("Ask Plato…", "Before Hegel"), as in the mockups. */
+/** The name used in running copy ("Ask Plato…", "Before Hegel"). */
 export function lastName(t: { slug: string; name: string }): string {
   return LAST_NAMES[t.slug] ?? t.name.replace(/\s*\([^)]*\)$/, "").split(" ").at(-1) ?? t.name;
 }

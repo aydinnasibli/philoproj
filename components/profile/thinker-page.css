@@ -1,5 +1,4 @@
-/* Thinker page, built to design-mockups/r6-hero-1.html ("Polished tree", Round 6 · 1): the hero (r6-hero-1 +
- * r6-shared.css) and everything below it (t2-shared.css, from thinker-2). Values are the mockup's, scoped
+/* Thinker page ("Polished tree"): the family-tree hero and everything below it, scoped
  * under .tp; colours go through variables so dark mode follows. */
 
 .tp {

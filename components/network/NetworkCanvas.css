@@ -1,11 +1,11 @@
-/* Hover / selection states for NetworkCanvas, in the order and cascade of design-mockups/r4-home.css.
+/* Hover / selection states for NetworkCanvas, in a fixed order: later rules win.
  * Written as data-* attributes by the canvas (no React render on hover):
- *   data-has-hover / data-has-selection  on the canvas layer   (the mockup's .has-focus)
+ *   data-has-hover / data-has-selection  on the canvas layer
  *   data-hovered                         on the hovered node   (.hov)
  *   data-selected                        on the selected node  (.sel)
  *   data-connected                       neighbours of the hovered node (.conn)
  *   data-sel-connected                   neighbours of the selected node; they count as .conn only while
- *                                        nothing is hovered, as in the mockup's mark().
+ *                                        nothing is hovered.
  * Unlayered, so these win over the Tailwind utilities on the same elements (as .node.hov .pt does over .pt). */
 
 [data-nodeid]                                              { transition: opacity 0.25s; }
@@ -20,7 +20,7 @@
 [data-nodeid][data-hovered] [data-label-years],
 [data-nodeid][data-selected] [data-label-years],
 [data-nodeid]:focus-visible [data-label-years]             { opacity: 1; }
-/* The mockup swaps the name size at once (no transition): animating font-size reflows the label every frame. */
+/* The name size swaps at once (no transition): animating font-size reflows the label every frame. */
 [data-nodeid][data-hovered] [data-label-name],
 [data-nodeid][data-selected] [data-label-name]             { font-size: 15px; font-weight: 500; }
 
@@ -33,7 +33,7 @@
 [data-nodeid][data-selected], [data-nodeid]:focus-visible  { opacity: 1; }
 [data-has-selection]:not([data-has-hover]) [data-nodeid][data-sel-connected] { opacity: 1; }
 
-/* Last, as in the mockup: a selected thinker who is also a neighbour of the hovered one takes this look. */
+/* Last: a selected thinker who is also a neighbour of the hovered one takes this look. */
 [data-nodeid][data-connected] [data-portrait],
 [data-has-selection]:not([data-has-hover]) [data-nodeid][data-sel-connected] [data-portrait] { transform: scale(1.05); border-color: rgba(9,9,11,0.35); }
 
@@ -71,5 +71,5 @@
   [data-nodeid], [data-portrait], [data-portrait] img, [data-label-years], [data-edges] path { transition: none; }
 }
 
-/* Thinker panel slides in from the right (as in the r4-3 mockup) */
+/* Thinker panel slides in from the right */
 @keyframes panel-slide-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }

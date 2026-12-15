@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
 
-/* "Life and times" on the thinker page (design-mockups/r6-hero-1.html, from thinker-2): everyone in the archive
+/* "Life and times" on the thinker page: everyone in the archive
  * who was alive at the same time, as bars on one scale of years, with the thinker's own life and events under
  * them. Events are set in up to three lanes so their labels never collide (wide screens); pointing at one
  * lines it up across every life. */
@@ -43,7 +43,7 @@ export default function LifeTimeline({ self, call, peers, events }: { self: Life
   const ticks: number[] = [];
   for (let y = Y0; y <= Y1; y += step) ticks.push(y);
 
-  // Mirrors the mockup's placeEvents(): notes beside the bars, and event labels in lanes.
+  // Notes beside the bars, and event labels in lanes.
   const place = useCallback(() => {
     const root = rootRef.current;
     if (!root) return;

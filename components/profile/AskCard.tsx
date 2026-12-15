@@ -4,7 +4,7 @@ import { useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, MessageSquare } from "lucide-react";
 
-/* The "Ask … a question" card in the thinker page's rail (design-mockups/r6-hero-1.html). Sending opens a
+/* The "Ask … a question" card in the thinker page's rail. Sending opens a
  * dialogue with the thinker, the question waiting in its input (/dialogue?with=<slug>&q=<question>). */
 
 const Sparkle = () => (
