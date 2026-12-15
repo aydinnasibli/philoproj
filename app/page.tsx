@@ -56,14 +56,16 @@ export default async function HomePage() {
       />
       {/* Page heading for screen readers on desktop (the phone list has its own visible h1). */}
       <h1 className="sr-only max-md:hidden">The Living Manuscript — a network of Western philosophers</h1>
-      <HomeClient nodes={nodes} schools={schools} />
-      {/* Prerendered with the page so it is in the first paint; returning visitors and /?focus= arrivals
+      {/* In the static shell, first in the page, so it is the first thing painted. The page has no Suspense
+          boundary (no app/loading.tsx): React holds back large finished boundaries and paints their fallback
+          first, which showed "Loading the network…" before this. Returning visitors and /?focus= arrivals
           have it hidden before paint by HERO_SKIP_SCRIPT (app/layout.tsx), then removed on hydration. */}
       <HeroOverlayClient
         thinkerCount={nodes.length}
         eraCount={new Set(nodes.map((n) => n.eraId).filter(Boolean)).size}
         starters={starters}
       />
+      <HomeClient nodes={nodes} schools={schools} />
     </>
   );
 }
