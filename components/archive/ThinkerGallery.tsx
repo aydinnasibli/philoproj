@@ -211,6 +211,8 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
   const [sort, setSort] = useState<Sort>("chrono");
   const [view, setView] = useState<View>("grid");
   const [stuck, setStuck] = useState(false);
+  // Tablets leave the search little room inside the capsule, so it gets a shorter placeholder.
+  const [tablet, setTablet] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
@@ -265,6 +267,14 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 48rem) and (max-width: 63.999rem)");
+    const sync = () => setTablet(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
   }, []);
 
   // Once the capsule floats, it gains an era picker (the era chips have scrolled away).
@@ -409,7 +419,7 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
                   setQ("");
                 }
               }}
-              placeholder="Search by name, branch or quote"
+              placeholder={tablet ? "Search thinkers" : "Search by name, branch or quote"}
               autoComplete="off"
               className="flex-1 min-w-0 h-11 border-0 outline-0 bg-transparent font-sans text-base text-zinc-950 dark:text-stone-100 placeholder:text-stone-500 [&::-webkit-search-cancel-button]:hidden"
             />
@@ -453,11 +463,11 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
           )}
 
           <div className="hidden md:contents">
-            <span aria-hidden="true" className={capsuleDivider} />
+            <span aria-hidden="true" className={`hidden lg:block ${capsuleDivider}`} />
             <BranchSelect value={branch} onChange={setBranch} branches={branches} />
-            <span aria-hidden="true" className={capsuleDivider} />
+            <span aria-hidden="true" className={`hidden lg:block ${capsuleDivider}`} />
             <SortToggle sort={sort} setSort={setSort} />
-            <span aria-hidden="true" className={capsuleDivider} />
+            <span aria-hidden="true" className={`hidden lg:block ${capsuleDivider}`} />
             <ViewToggle view={view} setView={setView} />
           </div>
         </div>
