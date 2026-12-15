@@ -494,10 +494,10 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
                 setEra(slug);
                 scrollToResults();
               }}
-              className="relative shrink-0 inline-flex items-baseline gap-2 h-11 md:h-9 px-3.5 pt-[13px] md:pt-[10px] rounded-full border border-transparent bg-transparent font-cinzel text-[10.5px] tracking-[0.14em] uppercase text-zinc-500 dark:text-stone-400 cursor-pointer whitespace-nowrap transition-colors duration-200 hover:text-zinc-950 hover:bg-zinc-950/4 dark:hover:text-stone-100 dark:hover:bg-stone-100/6 md:after:content-[''] md:after:absolute md:after:inset-x-0 md:after:-inset-y-1 aria-pressed:bg-stone-50 aria-pressed:border-zinc-950/18 aria-pressed:text-zinc-950 aria-pressed:shadow-[0_1px_2px_rgba(9,9,11,.06)] dark:aria-pressed:bg-stone-900 dark:aria-pressed:border-stone-100/20 dark:aria-pressed:text-stone-100 disabled:opacity-45 disabled:cursor-default disabled:hover:bg-transparent disabled:hover:text-zinc-500"
+              className="relative shrink-0 inline-flex items-center gap-2 h-11 md:h-9 px-3.5 rounded-full border border-transparent bg-transparent font-cinzel text-[10.5px] tracking-[0.14em] uppercase text-zinc-500 dark:text-stone-400 cursor-pointer whitespace-nowrap transition-colors duration-200 hover:text-zinc-950 hover:bg-zinc-950/4 dark:hover:text-stone-100 dark:hover:bg-stone-100/6 md:after:content-[''] md:after:absolute md:after:inset-x-0 md:after:-inset-y-1 aria-pressed:bg-stone-50 aria-pressed:border-zinc-950/18 aria-pressed:text-zinc-950 aria-pressed:shadow-[0_1px_2px_rgba(9,9,11,.06)] dark:aria-pressed:bg-stone-900 dark:aria-pressed:border-stone-100/20 dark:aria-pressed:text-stone-100 disabled:opacity-45 disabled:cursor-default disabled:hover:bg-transparent disabled:hover:text-zinc-500"
             >
-              {label}
-              <em className="font-serif italic text-sm tracking-normal normal-case text-stone-400 dark:text-stone-500">{n}</em>
+              <span className="leading-none -mr-[0.14em]">{label}</span>
+              <em className="font-serif italic text-sm leading-none tracking-normal normal-case text-stone-400 dark:text-stone-500">{n}</em>
             </button>
           ))}
         </div>
