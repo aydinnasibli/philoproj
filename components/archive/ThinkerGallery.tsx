@@ -36,9 +36,9 @@ function highlight(name: string, q: string): ReactNode {
 
 /* ── Shared styles ── */
 
-const control = "h-11 border border-stone-300 dark:border-stone-700 rounded-[3px] bg-white dark:bg-stone-900";
-const segBtn =
-  "h-9 min-w-9 px-3.5 rounded-[2px] font-sans text-[13.5px] grid place-items-center cursor-pointer transition-colors duration-200 text-zinc-700 dark:text-stone-300 hover:bg-zinc-950/5 dark:hover:bg-stone-100/8 aria-pressed:bg-zinc-950 aria-pressed:text-stone-50 dark:aria-pressed:bg-stone-100 dark:aria-pressed:text-zinc-950";
+const pillBtn =
+  "h-9 min-w-9 px-3.5 rounded-full font-sans text-[13.5px] grid place-items-center cursor-pointer transition-colors duration-200 text-zinc-500 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100 aria-pressed:bg-zinc-950/7 aria-pressed:text-zinc-950 dark:aria-pressed:bg-stone-100/10 dark:aria-pressed:text-stone-100";
+const capsuleDivider = "w-px h-6 shrink-0 bg-zinc-950/10 dark:bg-stone-100/12";
 const smallCaps = "font-sans text-[10.5px] font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400";
 
 /* ── Pieces ── */
@@ -149,6 +149,59 @@ function EraHeader({ id, numeral, title, years, count, wide }: { id: string; num
   );
 }
 
+/* ── Capsule controls ── */
+
+function BranchSelect({ value, onChange, branches }: { value: string; onChange: (b: string) => void; branches: [string, number][] }) {
+  return (
+    <label className="relative flex items-center min-w-0 text-zinc-700 dark:text-stone-300">
+      <span className="sr-only">Branch</span>
+      <select
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="appearance-none [field-sizing:content] border-0 outline-0 h-11 max-w-[200px] min-w-0 pl-2.5 pr-7 bg-transparent font-sans text-base md:text-sm cursor-pointer truncate rounded-full hover:text-zinc-950 dark:hover:text-stone-100"
+      >
+        <option value="">All branches</option>
+        {branches.map(([b, n]) => (
+          <option key={b} value={b}>
+            {b} ({n})
+          </option>
+        ))}
+      </select>
+      <ChevronDown size={12} strokeWidth={2} aria-hidden="true" className="pointer-events-none absolute right-2.5" />
+    </label>
+  );
+}
+
+function SortToggle({ sort, setSort }: { sort: Sort; setSort: (s: Sort) => void }) {
+  return (
+    <div role="group" aria-label="Sort order" className="flex gap-0.5">
+      {(
+        [
+          ["chrono", "Chronological"],
+          ["az", "A–Z"],
+        ] as const
+      ).map(([key, label]) => (
+        <button key={key} type="button" aria-pressed={sort === key} onClick={() => setSort(key)} className={`touch-target ${pillBtn}`}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function ViewToggle({ view, setView }: { view: View; setView: (v: View) => void }) {
+  return (
+    <div role="group" aria-label="Layout" className="flex gap-0.5">
+      <button type="button" aria-pressed={view === "grid"} aria-label="Portrait grid" onClick={() => setView("grid")} className={`touch-target ${pillBtn} w-10 h-10 px-0`}>
+        <LayoutGrid size={16} strokeWidth={1.7} aria-hidden="true" />
+      </button>
+      <button type="button" aria-pressed={view === "list"} aria-label="Compact list" onClick={() => setView("list")} className={`touch-target ${pillBtn} w-10 h-10 px-0`}>
+        <List size={16} strokeWidth={1.7} aria-hidden="true" />
+      </button>
+    </div>
+  );
+}
+
 /* ── Page ── */
 
 export default function ThinkerGallery({ thinkers, eras }: Props) {
@@ -214,11 +267,11 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  // Shadow under the control bar once it sticks.
+  // Once the capsule floats, it gains an era picker (the era chips have scrolled away).
   useEffect(() => {
     const el = sentinelRef.current;
     if (!el) return;
-    const io = new IntersectionObserver(([en]) => setStuck(!en.isIntersecting));
+    const io = new IntersectionObserver(([en]) => setStuck(!en.isIntersecting), { rootMargin: "-16px 0px 0px 0px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);
@@ -303,7 +356,7 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
       const first = index;
       index += list.length;
       return (
-        <section key={e.slug} id={`era-${e.slug}`} aria-labelledby={`era-h-${e.slug}`} className="pt-[clamp(32px,5vh,56px)] scroll-mt-[130px]">
+        <section key={e.slug} id={`era-${e.slug}`} aria-labelledby={`era-h-${e.slug}`} className="pt-[clamp(32px,5vh,56px)] scroll-mt-[100px]">
           <EraHeader id={`era-h-${e.slug}`} numeral={e.numeral} title={e.title} years={e.years} count={list.length} />
           {block(list, false, first)}
         </section>
@@ -336,123 +389,104 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
 
       <div ref={sentinelRef} aria-hidden="true" className="h-px -mb-px" />
 
-      {/* Sticky control bar */}
-      <div
-        role="search"
-        aria-label="Find thinkers"
-        className={`md:sticky md:top-0 z-20 bg-stone-100/90 dark:bg-stone-950/90 backdrop-blur-md border-t border-zinc-950/12 dark:border-stone-100/12 border-b border-b-zinc-950/7 dark:border-b-stone-100/8 transition-shadow duration-300 ${
-          stuck ? "md:shadow-[0_10px_30px_-18px_rgba(9,9,11,.28)]" : ""
-        }`}
-      >
-        <div className="page-container flex flex-col gap-3 py-3 md:py-3.5">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-            <label className={`${control} flex flex-[1_1_300px] max-w-[500px] min-w-0 sm:min-w-[260px] items-center gap-2.5 pl-3.5 pr-2 text-slate-500 dark:text-stone-400 transition-colors focus-within:border-zinc-500`}>
-              <Search size={17} aria-hidden="true" className="shrink-0" />
-              <span className="sr-only">Search thinkers</span>
-              <input
-                ref={inputRef}
-                type="search"
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                onKeyDown={(e) => {
-                  if (e.key === "Escape" && q) {
-                    e.preventDefault();
-                    setQ("");
-                  }
+      {/* Floating search capsule */}
+      <div role="search" aria-label="Find thinkers" className="md:sticky md:top-4 z-20 page-container pointer-events-none">
+        <div className="pointer-events-auto flex items-center gap-3.5 max-w-[1000px] h-[60px] pl-[22px] pr-2.5 md:pr-2.5 rounded-full bg-stone-50/94 dark:bg-stone-900/92 backdrop-blur-md border border-zinc-950/8 dark:border-stone-100/10 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] transition-colors focus-within:border-zinc-950/20 dark:focus-within:border-stone-100/25">
+          <label className="flex flex-1 min-w-0 items-center gap-3 text-stone-500 dark:text-stone-400">
+            <Search size={18} aria-hidden="true" className="shrink-0" />
+            <span className="sr-only">Search thinkers</span>
+            <input
+              ref={inputRef}
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Escape" && q) {
+                  e.preventDefault();
+                  setQ("");
+                }
+              }}
+              placeholder="Search by name, branch or quote"
+              autoComplete="off"
+              className="flex-1 min-w-0 h-11 border-0 outline-0 bg-transparent font-sans text-base text-zinc-950 dark:text-stone-100 placeholder:text-stone-500 [&::-webkit-search-cancel-button]:hidden"
+            />
+            {q && (
+              <button
+                type="button"
+                aria-label="Clear search"
+                onClick={() => {
+                  setQ("");
+                  inputRef.current?.focus();
                 }}
-                placeholder="Search by name, branch or quote"
-                autoComplete="off"
-                className="flex-1 min-w-0 border-0 outline-0 bg-transparent font-sans text-base md:text-[15px] text-zinc-950 dark:text-stone-100 placeholder:text-stone-500 [&::-webkit-search-cancel-button]:hidden"
-              />
-              {q ? (
-                <button
-                  type="button"
-                  aria-label="Clear search"
-                  onClick={() => {
-                    setQ("");
-                    inputRef.current?.focus();
-                  }}
-                  className="touch-target grid place-items-center w-8 h-8 rounded-[3px] cursor-pointer text-slate-500 hover:bg-zinc-950/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100"
-                >
-                  <X size={15} aria-hidden="true" />
-                </button>
-              ) : (
-                <kbd aria-hidden="true" className="hidden md:inline font-sans text-[11px] border border-stone-300 dark:border-stone-700 rounded-[3px] px-[7px] py-px text-stone-500">
-                  /
-                </kbd>
-              )}
-            </label>
+                className="touch-target grid place-items-center w-8 h-8 rounded-full cursor-pointer text-stone-500 hover:bg-zinc-950/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100"
+              >
+                <X size={15} aria-hidden="true" />
+              </button>
+            )}
+          </label>
 
-            <p aria-hidden="true" className="hidden md:block m-0 min-w-0 flex-[0_1_auto] font-serif italic text-[15.5px] text-slate-500 dark:text-stone-400 truncate">
-              {result}
-            </p>
-
-            <div className="flex flex-wrap items-center gap-3 md:ml-auto w-full md:w-auto">
-              <label className={`${control} flex items-center pl-3.5 text-slate-500 dark:text-stone-400 focus-within:border-zinc-500 basis-full sm:basis-auto sm:flex-1 md:flex-none min-w-0`}>
-                <span className="font-sans text-[10.5px] font-semibold tracking-[0.14em] uppercase whitespace-nowrap">Branch</span>
+          {stuck && (
+            <>
+              <span aria-hidden="true" className={`hidden lg:block ${capsuleDivider}`} />
+              <label className="hidden lg:flex relative items-center text-zinc-950 dark:text-stone-100">
+                <span className="sr-only">Era</span>
                 <select
-                  value={branch}
-                  onChange={(e) => setBranch(e.target.value)}
-                  className="appearance-none border-0 outline-0 h-[42px] w-full md:w-[200px] min-w-0 pl-2.5 pr-9 font-sans text-base md:text-sm text-zinc-950 dark:text-stone-100 cursor-pointer truncate bg-transparent"
+                  value={era}
+                  onChange={(e) => {
+                    setEra(e.target.value);
+                    scrollToResults();
+                  }}
+                  className="appearance-none [field-sizing:content] border-0 outline-0 h-11 max-w-[200px] pl-2.5 pr-7 bg-transparent font-cinzel text-[10.5px] tracking-[0.14em] uppercase cursor-pointer truncate"
                 >
-                  <option value="">All branches</option>
-                  {branches.map(([b, n]) => (
-                    <option key={b} value={b}>
-                      {b} ({n})
+                  {eraChips.map(({ slug, label, n }) => (
+                    <option key={slug || "all"} value={slug} disabled={n === 0 && era !== slug}>
+                      {label}
                     </option>
                   ))}
                 </select>
-                <ChevronDown size={12} strokeWidth={2} aria-hidden="true" className="pointer-events-none -ml-[24px] mr-3 shrink-0 text-slate-500" />
+                <ChevronDown size={12} strokeWidth={2} aria-hidden="true" className="pointer-events-none absolute right-2.5" />
               </label>
-              <div role="group" aria-label="Sort order" className={`flex gap-0.5 p-[3px] ${control} h-auto`}>
-                {(
-                  [
-                    ["chrono", "Chronological"],
-                    ["az", "A–Z"],
-                  ] as const
-                ).map(([key, label]) => (
-                  <button key={key} type="button" aria-pressed={sort === key} onClick={() => setSort(key)} className={segBtn}>
-                    {label}
-                  </button>
-                ))}
-              </div>
-              <div role="group" aria-label="Layout" className={`flex gap-0.5 p-[3px] ${control} h-auto`}>
-                <button type="button" aria-pressed={view === "grid"} aria-label="Portrait grid" onClick={() => setView("grid")} className={`${segBtn} w-[38px] px-0`}>
-                  <LayoutGrid size={16} strokeWidth={1.7} aria-hidden="true" />
-                </button>
-                <button type="button" aria-pressed={view === "list"} aria-label="Compact list" onClick={() => setView("list")} className={`${segBtn} w-[38px] px-0`}>
-                  <List size={16} strokeWidth={1.7} aria-hidden="true" />
-                </button>
-              </div>
-            </div>
-          </div>
+            </>
+          )}
 
-          <div role="group" aria-label="Filter by era" className="flex gap-2 overflow-x-auto md:flex-wrap md:overflow-visible -mx-(--spacing-gutter) px-(--spacing-gutter) md:mx-0 md:px-0 py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {eraChips.map(({ slug, label, n }) => {
-              const active = era === slug;
-              return (
-                <button
-                  key={slug || "all"}
-                  type="button"
-                  aria-pressed={active}
-                  disabled={n === 0 && !active}
-                  onClick={() => {
-                    setEra(slug);
-                    scrollToResults();
-                  }}
-                  className="relative shrink-0 inline-flex items-center gap-[9px] h-11 md:h-9 px-3.5 rounded-full border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-900 font-cinzel text-[10.5px] tracking-[0.14em] uppercase text-zinc-600 dark:text-stone-300 cursor-pointer whitespace-nowrap transition-colors duration-200 hover:border-zinc-950/28 md:after:content-[''] md:after:absolute md:after:inset-x-0 md:after:-inset-y-1 aria-pressed:bg-zinc-950 aria-pressed:border-zinc-950 aria-pressed:text-stone-50 dark:aria-pressed:bg-stone-100 dark:aria-pressed:border-stone-100 dark:aria-pressed:text-zinc-950 disabled:opacity-45 disabled:cursor-default disabled:hover:border-stone-200"
-                >
-                  {label}
-                  <em className={`font-serif italic text-sm tracking-normal normal-case ${active ? "text-stone-300 dark:text-zinc-600" : "text-slate-500 dark:text-stone-400"}`}>
-                    {n}
-                  </em>
-                </button>
-              );
-            })}
+          <div className="hidden md:contents">
+            <span aria-hidden="true" className={capsuleDivider} />
+            <BranchSelect value={branch} onChange={setBranch} branches={branches} />
+            <span aria-hidden="true" className={capsuleDivider} />
+            <SortToggle sort={sort} setSort={setSort} />
+            <span aria-hidden="true" className={capsuleDivider} />
+            <ViewToggle view={view} setView={setView} />
           </div>
-          <p aria-hidden="true" className="md:hidden m-0 -mt-1 font-serif italic text-[15px] text-slate-500 dark:text-stone-400 truncate">
-            {result}
-          </p>
+        </div>
+      </div>
+
+      {/* Phones: the rest of the controls under the capsule */}
+      <div className="md:hidden page-container flex flex-wrap items-center gap-x-3 gap-y-2 mt-3">
+        <BranchSelect value={branch} onChange={setBranch} branches={branches} />
+        <div className="flex items-center gap-2 ml-auto">
+          <SortToggle sort={sort} setSort={setSort} />
+          <ViewToggle view={view} setView={setView} />
+        </div>
+      </div>
+
+      <div className="page-container">
+        <div role="group" aria-label="Filter by era" className="flex gap-1 mt-3 md:mt-4 md:ml-2 overflow-x-auto md:flex-wrap md:overflow-visible -mx-(--spacing-gutter) px-(--spacing-gutter) md:mx-0 md:px-0 py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {eraChips.map(({ slug, label, n }) => (
+            <button
+              key={slug || "all"}
+              type="button"
+              aria-pressed={era === slug}
+              disabled={n === 0 && era !== slug}
+              onClick={() => {
+                setEra(slug);
+                scrollToResults();
+              }}
+              className="relative shrink-0 inline-flex items-baseline gap-2 h-11 md:h-9 px-3.5 pt-[13px] md:pt-[10px] rounded-full border border-transparent bg-transparent font-cinzel text-[10.5px] tracking-[0.14em] uppercase text-zinc-500 dark:text-stone-400 cursor-pointer whitespace-nowrap transition-colors duration-200 hover:text-zinc-950 hover:bg-zinc-950/4 dark:hover:text-stone-100 dark:hover:bg-stone-100/6 md:after:content-[''] md:after:absolute md:after:inset-x-0 md:after:-inset-y-1 aria-pressed:bg-stone-50 aria-pressed:border-zinc-950/18 aria-pressed:text-zinc-950 aria-pressed:shadow-[0_1px_2px_rgba(9,9,11,.06)] dark:aria-pressed:bg-stone-900 dark:aria-pressed:border-stone-100/20 dark:aria-pressed:text-stone-100 disabled:opacity-45 disabled:cursor-default disabled:hover:bg-transparent disabled:hover:text-zinc-500"
+            >
+              {label}
+              <em className="font-serif italic text-sm tracking-normal normal-case text-stone-400 dark:text-stone-500">{n}</em>
+            </button>
+          ))}
         </div>
       </div>
 
