@@ -107,6 +107,7 @@ const CAMERA_MS = 1100;
 const CAMERA_EASE = "cubic-bezier(0.22, 1, 0.36, 1)";
 const MIN_ZOOM = 0.2;
 const MAX_ZOOM = 4;
+const SEARCH_ZOOM = 1.3;
 const DRAG_PX = 5;
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
@@ -411,6 +412,20 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     animateViewportTo({ zoom: v.zoom, panX: freeW / 2 - nx, panY: freeH / 2 - ny });
   }, [animateViewportTo, freeHeight]);
 
+  // Search: zoom in to at least 1.3x and bring the match to the middle of the free space.
+  const centerOnNode = useCallback((id: string) => {
+    const pos = nodePosRef.current[id];
+    if (!pos) return;
+    const v = viewportRef.current;
+    const { w, h } = dimsRef.current;
+    const zoom = Math.max(v.zoom, SEARCH_ZOOM);
+    const freeW = w - (selIdRef.current ? panelWidth(window.innerWidth) : 0);
+    const nx = (pos.x / 100) * w * zoom;
+    const ny = (pos.y / 100) * h * zoom;
+    shiftRef.current = 0;
+    animateViewportTo({ zoom, panX: freeW / 2 - nx, panY: freeHeight() / 2 - ny });
+  }, [animateViewportTo, freeHeight]);
+
   // Wheel zoom (and trackpad pinch, which arrives as ctrl + wheel), eased toward its target a frame at a time.
   useEffect(() => {
     const el = containerRef.current;
@@ -546,7 +561,21 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
   useEffect(() => { focusNodeRef.current = focusNode; }, [focusNode]);
 
   // ---------- pointer: pan, pinch, node drag ----------
-  const closeSearch = useCallback(() => { setSearchOpen(false); setSearchQuery(""); }, []);
+  // Search waits for a pause in typing; searchOrigin is the view to go back to when the box is emptied.
+  const searchTimerRef  = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const searchOriginRef = useRef<Viewport | null>(null);
+  const prevSearchRef   = useRef("");
+  const closeSearch = useCallback(() => {
+    if (searchTimerRef.current) { clearTimeout(searchTimerRef.current); searchTimerRef.current = null; }
+    // Closing without opening a thinker (ESC, the close button, a tap outside) puts the camera back too.
+    const origin = searchOriginRef.current;
+    searchOriginRef.current = null;
+    if (origin) { applyHover(null); shiftRef.current = 0; animateViewportTo(origin); }
+    prevSearchRef.current = "";
+    setSearchOpen(false);
+    setSearchQuery("");
+  }, [applyHover, animateViewportTo]);
+  useEffect(() => () => { if (searchTimerRef.current) clearTimeout(searchTimerRef.current); }, []);
 
   const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;
@@ -712,20 +741,37 @@ export default function NetworkCanvas({ nodes, schools, viewedIds = [] }: Props)
     return f ? ordered.find((n) => n.name.toLowerCase().includes(f)) : undefined;
   }, [ordered]);
 
-  // Typing lights the first match, as hovering would; Enter opens it.
+  // A pause in typing (450ms) lights the first match, as hovering would, and centres the camera on it; Enter opens it.
+  // Backspacing doesn't hop through in-between matches, and emptying the box puts the camera back.
   const onSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setSearchQuery(e.target.value);
-    const hit = searchHit(e.target.value);
-    if (!hit) { applyHover(null); return; }
-    applyHover(hit._id);
-    revealNode(hit._id);
+    const q = e.target.value;
+    const prev = prevSearchRef.current;
+    prevSearchRef.current = q;
+    setSearchQuery(q);
+    if (searchTimerRef.current) { clearTimeout(searchTimerRef.current); searchTimerRef.current = null; }
+    if (!q.trim()) {
+      applyHover(null);
+      const origin = searchOriginRef.current;
+      searchOriginRef.current = null;
+      if (origin) { shiftRef.current = 0; animateViewportTo(origin); }
+      return;
+    }
+    if (q.length < prev.length) return;
+    searchTimerRef.current = setTimeout(() => {
+      searchTimerRef.current = null;
+      const hit = searchHit(q);
+      if (!hit) { applyHover(null); return; }
+      if (!searchOriginRef.current) searchOriginRef.current = { ...viewportRef.current };
+      applyHover(hit._id);
+      centerOnNode(hit._id);
+    }, 450);
   };
   const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key !== "Enter") return;
     // Without this the same key press would go on to "click" the panel's close button, which takes focus.
     e.preventDefault();
     const hit = searchHit(e.currentTarget.value);
-    if (hit) { closeSearch(); select(hit._id); }
+    if (hit) { searchOriginRef.current = null; closeSearch(); select(hit._id); }
   };
 
   // Deep link from a thinker page: /?focus=<slug> opens the map on that thinker, a frame after mount.
