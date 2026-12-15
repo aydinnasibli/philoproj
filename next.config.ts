@@ -7,10 +7,9 @@ const posthogAssetsHost = posthogHost.replace(".i.posthog.com", "-assets.i.posth
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
+  // Today's prefetch behaviour (Next 16.5 asks for an explicit value); `true` becomes the default in Next 17.
+  partialPrefetching: false,
   poweredByHeader: false,
-  experimental: {
-    viewTransition: true,
-  },
   // Required by the PostHog proxy: its API paths end with a slash.
   skipTrailingSlashRedirect: true,
   images: {

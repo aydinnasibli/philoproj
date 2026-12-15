@@ -29,7 +29,7 @@ export async function captureServerError(
 ): Promise<void> {
   console.error("[server error]", context, error);
   try {
-    await getPostHogServer()?.captureExceptionImmediate(error, distinctId, context);
+    await getPostHogServer()?.captureExceptionImmediate(error, { distinctId, properties: context });
   } catch {
     // Ignore reporting failures.
   }
