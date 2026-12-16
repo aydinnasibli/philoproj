@@ -7,47 +7,59 @@
   "deathYear": 1951,
   "coreBranch": "Philosophy of Language",
   "hookQuote": "The limits of my language mean the limits of my world.",
-  "shortSummary": "Wittgenstein made two philosophies: the Tractatus, which mapped the limits of language, and the Investigations, which rejected it and showed that meaning lies in use.",
+  "shortSummary": "An Austrian-born philosopher who worked mainly at Cambridge. His Tractatus mapped the limits of what language can say; his later Philosophical Investigations rejected much of it and argued that meaning lies in the use of words within human practices.",
   "avatarUrl": "/media/portraits/wittgenstein-hq2QIRwhYH7Jc8bHZ5XTXDZN1AEGtn.jpg",
   "networkX": 89.111115,
   "networkY": 66,
   "taught": [],
   "influenced": [],
   "keyTakeaways": [
-    "The limits of my language mean the limits of my world.",
-    "A meaningful sentence pictures a possible fact; what cannot be said can only be shown.",
-    "The meaning of a word is, in most cases, its use in the language.",
-    "Language is many ‘language-games’, woven into forms of life.",
-    "Philosophy is a therapy for confusions that arise when language goes on holiday."
+    "In most cases the meaning of a word is its use in the language. The later Wittgenstein gave up the idea that words get their meaning by standing for objects, and asked instead how they are actually employed.",
+    "Language is not one system but many ‘language-games’ — giving orders, describing, guessing, joking, praying — each bound up with a ‘form of life’. To understand a word is to master a practice, not to attach a label.",
+    "Philosophical problems arise when language is taken out of its ordinary work. The task of philosophy is not to build theories but to describe how words are used until the confusion dissolves, ‘to shew the fly the way out of the fly-bottle’.",
+    "According to the Tractatus, a meaningful proposition is a logical picture of a possible fact. It shares a form with the reality it depicts, and it is true or false depending on whether that fact obtains.",
+    "Some things cannot be said but only shown. Logical form, ethics, aesthetics and the sense of life lie outside what propositions can picture, which is why the Tractatus ends by telling the reader to keep silent about them.",
+    "Many concepts are held together by ‘family resemblances’ rather than a single shared feature. There is nothing common to all games, he argued, only a network of overlapping similarities, so the search for strict definitions is often misguided.",
+    "A wholly private language, whose words refer to sensations only the speaker can know, is not possible. Rules need a public practice in which following them correctly can be told apart from merely seeming to.",
+    "Doubt itself rests on certainties that are not known in the ordinary sense. In On Certainty he argued that some propositions, such as that the earth has existed for a long time, form the bedrock that makes questioning and testing possible."
   ],
   "biography": [
-    "Ludwig Josef Johann Wittgenstein was born in Vienna on 26 April 1889, the youngest of eight children of Karl Wittgenstein, a steel magnate and one of the richest men in Europe. The family home was a centre of Viennese culture, visited by Brahms and Mahler; three of Ludwig's four brothers took their own lives. He trained as an engineer in Berlin and Manchester, where work on propellers led him to mathematics, then to its foundations, and finally to Frege, who advised him to study with Russell.",
-    "He arrived at Cambridge in 1911 and quickly impressed Russell. When war broke out in 1914 he volunteered for the Austro-Hungarian army, serving on the Eastern and Italian fronts and winning decorations for bravery while filling notebooks with philosophy. He finished the Tractatus Logico-Philosophicus in 1918 and was taken prisoner in Italy days before the war ended; the book was published in 1921–22 with an introduction by Russell.",
-    "The Tractatus argues, in numbered propositions, that the world is the totality of facts, that meaningful sentences are logical pictures of possible facts, and that what cannot be pictured — ethics, aesthetics, the meaning of life — cannot be said, only shown. It ends: ‘Whereof one cannot speak, thereof one must be silent.’ Believing he had solved the problems of philosophy, Wittgenstein gave away his inheritance, became a primary-school teacher in rural Austria, worked as a monastery gardener, and designed a house in Vienna for his sister.",
-    "Doubts brought him back to Cambridge in 1929; he was awarded a doctorate for the Tractatus and became professor in 1939. His later thinking overturned the earlier. Language is not one system that pictures the world but a family of ‘language-games’ woven into ‘forms of life’, and the meaning of a word is, in most cases, its use. Philosophical problems arise ‘when language goes on holiday’, and the task of philosophy is ‘to shew the fly the way out of the fly-bottle’.",
-    "During the Second World War he worked as a porter at Guy's Hospital in London and as a laboratory assistant in Newcastle. He resigned his chair in 1947 and died of cancer in Cambridge on 29 April 1951, saying, ‘Tell them I've had a wonderful life.’ The Philosophical Investigations appeared two years later. Both his early and his late philosophy transformed analytic philosophy."
+    "Ludwig Josef Johann Wittgenstein was born in Vienna on 26 April 1889, the youngest of eight children of Karl Wittgenstein, who had become one of the leading industrialists of the Austro-Hungarian steel industry, and his wife Leopoldine, née Kalmus. The family’s Viennese palace was a centre of musical life, where Brahms and Mahler gave concerts. Three of his four brothers took their own lives. He was schooled at home and then, from 1903 to 1906, at the Realschule in Linz.",
+    "He studied mechanical engineering at the Technische Hochschule in Berlin-Charlottenburg and in 1908 went to Manchester to research aeronautics, experimenting with kites and designing a propeller. His interest moved from engineering to mathematics and then to its logical foundations. In the summer of 1911 he visited Gottlob Frege at Jena, who advised him to study with Bertrand Russell, and on 18 October 1911 he arrived at Russell’s rooms in Trinity College, Cambridge. He also worked with G. E. Moore, and from 1913 spent long periods alone in Skjolden, Norway, where he later built a small wooden house.",
+    "His father died in January 1913, leaving him a fortune, part of which he gave through the editor Ludwig von Ficker to Austrian writers and artists, among them Rilke and Georg Trakl. When war broke out in 1914 he volunteered for the Austro-Hungarian army. He served on the Russian front, often in exposed observation posts, was decorated for bravery, and in 1918 was sent as a lieutenant to the Italian front. He finished the Tractatus in August 1918, and on 3 November 1918 was taken prisoner by the Italians, spending nine months in captivity. The book appeared in German in 1921, in Wilhelm Ostwald’s Annalen der Naturphilosophie, and in 1922 in London with an English translation by C. K. Ogden and Frank Ramsey and an introduction by Russell. It was the only philosophical book he published.",
+    "Believing that he had solved the problems of philosophy, he gave his inheritance to his siblings in 1919, trained as a teacher, and from 1920 taught in primary schools in villages of Lower Austria — Trattenbach, Puchberg am Schneeberg and Otterthal. He resigned in April 1926 after striking a pupil, worked as an assistant gardener at a monastery near Vienna, and from 1926 to 1928 designed and built a severe modernist house in Vienna for his sister Margarete Stonborough, working with the architect Paul Engelmann. In these years he met Moritz Schlick and Friedrich Waismann of the Vienna Circle, whose logical positivism drew heavily on the Tractatus, though he never joined the group.",
+    "He returned to Cambridge in January 1929. The Tractatus was accepted as his doctoral thesis, examined by Russell and Moore, and in 1930 he became a fellow of Trinity College. In 1933–35 he dictated to his students the notes later published as the Blue and Brown Books. In 1939 he succeeded Moore as professor of philosophy and became a British subject. During the Second World War he worked as a porter at Guy’s Hospital in London and then as a laboratory assistant in Newcastle. He resigned his chair in 1947 and worked in Ireland, visited Norman Malcolm in Ithaca, New York, in 1949, and was then found to have prostate cancer. He died at the Cambridge home of his doctor, Edward Bevan, on 29 April 1951. His reported last words were ‘Tell them I’ve had a wonderful life.’ He was buried in the Ascension Parish Burial Ground, Cambridge.",
+    "The Tractatus sets out its argument in numbered remarks. The world is the totality of facts, not of things. A meaningful proposition is a logical picture of a possible state of affairs, sharing its form, and every meaningful proposition is built by truth-functions from elementary ones. Logic says nothing about the world; its truths are tautologies. What cannot be pictured — logical form itself, value, the meaning of life — cannot be said but shows itself. The book calls its own propositions a ladder to be thrown away once climbed, and ends: ‘Whereof one cannot speak, thereof one must be silent.’",
+    "From 1929 he came to reject much of this. In the Philosophical Investigations, published in 1953, language is a collection of ‘language-games’ embedded in human activities and ‘forms of life’, and for a large class of cases the meaning of a word is its use in the language. Concepts such as ‘game’ are held together by family resemblances, not a common essence. He examined what it is to follow a rule and argued against the possibility of a language only its speaker could understand. Philosophy, on this view, describes rather than explains: its problems arise ‘when language goes on holiday’, and its work is to dissolve them. His last notes, published as On Certainty (1969), examine the certainties on which all doubting rests.",
+    "Both phases shaped analytic philosophy. The Tractatus inspired the Vienna Circle and logical empiricism; the later work shaped philosophy at Oxford and Cambridge in the 1950s, including ordinary language philosophy. His literary executors, G. E. M. Anscombe, Rush Rhees and G. H. von Wright, edited his large unpublished manuscripts into many posthumous volumes, and Saul Kripke’s Wittgenstein on Rules and Private Language (1982) revived debate over rule-following. His work continues to be read in the philosophy of mind, of mathematics and of religion, and well beyond philosophy."
   ],
   "importantWorks": [
     {
       "title": "Tractatus Logico-Philosophicus",
       "year": 1921,
-      "synopsis": "Numbered propositions on logic, language and the world: sentences picture facts, and what cannot be said must be passed over in silence.",
+      "synopsis": "Numbered propositions on logic, language and the world: the world is the totality of facts, meaningful sentences are logical pictures of possible facts, and what cannot be said — including ethics and the sense of life — can only be shown. Published in German in 1921 and in English in 1922.",
+      "excerpt": "My propositions are elucidatory in this way: he who understands me finally recognizes them as senseless, when he has climbed out through them, on them, over them. (He must so to speak throw away the ladder, after he has climbed up on it.) He must surmount these propositions; then he sees the world rightly. Whereof one cannot speak, thereof one must be silent.",
       "url": "https://www.gutenberg.org/ebooks/5740"
     },
     {
       "title": "Philosophical Investigations",
       "year": 1953,
-      "synopsis": "Published after his death: meaning as use, language-games, following a rule, and the private-language argument."
+      "synopsis": "Published two years after his death and edited by G. E. M. Anscombe and Rush Rhees. It replaces the picture theory with meaning as use, introduces language-games and family resemblances, and examines rule-following and the idea of a private language."
+    },
+    {
+      "title": "Remarks on the Foundations of Mathematics",
+      "year": 1956,
+      "synopsis": "Notes from 1937–44 on proof, calculation and logical necessity. Wittgenstein treats mathematics as a family of rule-governed practices rather than a description of abstract objects, and questions the philosophical importance claimed for set theory and Gödel’s theorem."
     },
     {
       "title": "The Blue and Brown Books",
       "year": 1958,
-      "synopsis": "Notes dictated to his Cambridge students in 1933–35: the first sketches of his later philosophy."
+      "synopsis": "Notes dictated to his Cambridge students in 1933–35, published after his death. They are the first sustained statements of his later philosophy, introducing language-games and attacking the craving for generality."
     },
     {
       "title": "On Certainty",
       "year": 1969,
-      "synopsis": "Notes from his last eighteen months: some certainties are not known but form the bedrock on which all doubting rests."
+      "synopsis": "Notes from the last eighteen months of his life, prompted by G. E. Moore’s defence of common sense. Some propositions are not known by evidence but stand fast, forming the bedrock on which all knowing and doubting rest."
     }
   ]
 }
