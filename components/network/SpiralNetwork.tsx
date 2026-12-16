@@ -1,0 +1,716 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { InfluenceLink, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import PhilosopherPanel from "@/components/network/PhilosopherPanel";
+import { useIsMobile } from "@/lib/hooks/useIsMobile";
+import { lastName, shortName } from "@/lib/thinker-names";
+
+/* /network: every thinker on one spiral, the newest at the rim and Thales at its heart.
+ * Scrolling walks back in time. The spiral is a logarithmic one, so travelling along it is a
+ * zoom that never changes the shape on screen: the arm stays still while the thinkers slide
+ * along it, rising out of the centre, reaching the reading spot at full size, then passing by
+ * and fading, like walking down a tunnel. The thinker at the reading spot is "the front":
+ * the caption names them and their connections are drawn. Everything is painted on one
+ * canvas, so it stays fast with hundreds of thinkers. */
+
+type Props = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[] };
+type Strength = InfluenceLink["strength"];
+type Link = { to: number; strength: Strength };
+
+/** How much bigger the spiral gets with each turn. */
+const K = 2.4;
+const B = Math.log(K) / (2 * Math.PI);
+/** Smoothing of the travel, in ms (time to cover about two thirds of the way to the target). */
+const EASE_MS = 140;
+
+const LINK_ALPHA: Record<Strength, number> = { strong: 0.7, medium: 0.45, weak: 0.26 };
+const LINK_WIDTH: Record<Strength, number> = { strong: 1.3, medium: 1, weak: 0.8 };
+
+const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
+function lifeYears(b: number, d: number): string {
+  if (!b && !d) return "";
+  if (b < 0 && d < 0) return `${-b} – ${-d} BC`;
+  if (b < 0) return `${-b} BC – AD ${d}`;
+  return `${b} – ${d}`;
+}
+
+/** Every pair of connected thinkers once, in both directions, by index. */
+function buildLinks(nodes: LineageNode[]): Link[][] {
+  const index = new Map(nodes.map((n, i) => [n._id, i]));
+  const rank: Record<Strength, number> = { strong: 0, medium: 1, weak: 2 };
+  const best = new Map<string, Strength>();
+  const add = (a: string, b: string, s: Strength) => {
+    if (a === b || !index.has(a) || !index.has(b)) return;
+    const key = a < b ? `${a}|${b}` : `${b}|${a}`;
+    const was = best.get(key);
+    if (!was || rank[s] < rank[was]) best.set(key, s);
+  };
+  for (const n of nodes) {
+    for (const l of n.mentors) add(n._id, l.id, l.strength);
+    for (const l of n.students) add(n._id, l.id, l.strength);
+    for (const l of n.influences) add(n._id, l.id, l.strength);
+  }
+  const out: Link[][] = nodes.map(() => []);
+  for (const [key, strength] of best) {
+    const [a, b] = key.split("|").map((id) => index.get(id)!);
+    out[a].push({ to: b, strength });
+    out[b].push({ to: a, strength });
+  }
+  return out;
+}
+
+/**
+ * Where each thinker sits on the spiral (its angle, in radians from Thales) and how big it is
+ * (radius as a share of its distance from the centre). Neighbours are kept far enough apart for
+ * their portraits and names, and a long gap in time leaves a longer stretch of thread.
+ */
+function buildLayout(nodes: LineageNode[], links: Link[][], phi: number) {
+  const theta: number[] = [];
+  const mu: number[] = [];
+  let th = 0;
+  nodes.forEach((n, i) => {
+    mu[i] = Math.min(0.068, 0.024 + 0.0075 * Math.sqrt(links[i].length));
+    if (i > 0) {
+      const gap = n.birthYear - nodes[i - 1].birthYear;
+      th += Math.max((mu[i] + mu[i - 1]) * 1.12 + 0.01, 1.35 * phi) + Math.min(0.4, Math.max(0, gap - 20) * 0.0022);
+    }
+    theta[i] = th;
+  });
+  return { theta, mu };
+}
+
+/** The name on the spiral: the surname, unless two thinkers share it. */
+function spiralNames(nodes: LineageNode[]): string[] {
+  const count = new Map<string, number>();
+  for (const n of nodes) count.set(lastName(n), (count.get(lastName(n)) ?? 0) + 1);
+  return nodes.map((n) => ((count.get(lastName(n)) ?? 0) > 1 ? shortName(n) : lastName(n)));
+}
+
+const smooth = (t: number) => t * t * (3 - 2 * t);
+const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
+
+type Engine = {
+  travelTo: (i: number, instant?: boolean) => void;
+  travelBy: (d: number) => void;
+};
+
+export default function SpiralNetwork({ nodes, schools }: Props) {
+  const N = nodes.length;
+  const isMobile = useIsMobile() ?? false;
+  const links = useMemo(() => buildLinks(nodes), [nodes]);
+  const names = useMemo(() => spiralNames(nodes), [nodes]);
+
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const yearRef = useRef<HTMLSpanElement>(null);
+  const railThumbRef = useRef<HTMLDivElement>(null);
+  const railRef = useRef<HTMLDivElement>(null);
+  const engine = useRef<Engine | null>(null);
+  const panelOpenRef = useRef(false);
+
+  const [front, setFront] = useState(N - 1);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [moved, setMoved] = useState(false);
+  const [query, setQuery] = useState("");
+
+  const selectedNode = selected ? nodes.find((n) => n._id === selected) ?? null : null;
+  const frontNode = nodes[front];
+
+  useEffect(() => {
+    panelOpenRef.current = !!selected;
+  }, [selected]);
+
+  // ── The engine: camera, drawing and input, all outside React so nothing re-renders per frame. ──
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas || N === 0) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let W = 0, H = 0, dpr = 1, narrow = false;
+    let layout = buildLayout(nodes, links, 0.055);
+    let phi = 0.055;
+
+    // Travel state: c is the front's index, fractional between thinkers.
+    const startSlug = new URLSearchParams(window.location.search).get("thinker");
+    const startAt = startSlug ? nodes.findIndex((n) => n.slug === startSlug) : -1;
+    let c = startAt >= 0 ? startAt : N - 1;
+    let target = c;
+    let cx = 0, cxTarget = 0;
+    let hover = -1;
+    let shownFront = -1;
+    let dirty = true;
+    let raf = 0;
+    let last = performance.now();
+
+    // Portraits, made grey once when they arrive.
+    const faces: (HTMLCanvasElement | null)[] = nodes.map(() => null);
+    nodes.forEach((n, i) => {
+      if (!n.avatarUrl) return;
+      const img = new Image();
+      img.decoding = "async";
+      img.src = `/_next/image?url=${encodeURIComponent(n.avatarUrl)}&w=128&q=75`;
+      img.onload = () => {
+        const s = 128;
+        const off = document.createElement("canvas");
+        off.width = off.height = s;
+        const o = off.getContext("2d", { willReadFrequently: true });
+        if (!o) return;
+        const k = Math.max(s / img.naturalWidth, s / img.naturalHeight);
+        const w = img.naturalWidth * k, h = img.naturalHeight * k;
+        o.drawImage(img, (s - w) / 2, (s - h) * 0.3, w, h);
+        try {
+          const data = o.getImageData(0, 0, s, s);
+          const p = data.data;
+          for (let j = 0; j < p.length; j += 4) {
+            const g = 0.3 * p[j] + 0.59 * p[j + 1] + 0.11 * p[j + 2];
+            p[j] = p[j + 1] = p[j + 2] = g;
+          }
+          o.putImageData(data, 0, 0);
+        } catch {
+          // A portrait that can't be read stays in colour.
+        }
+        faces[i] = off;
+        dirty = true;
+      };
+    });
+
+    // Colours and type come from the page, so dark mode and the site's font apply.
+    let ink = "#18181b", muted = "#71717a", paper = "#fafaf9", sheet = "#f4f4f5";
+    let serif = "Georgia, serif";
+    const readTheme = () => {
+      const dark = document.documentElement.classList.contains("dark");
+      ink = dark ? "#f5f5f4" : "#18181b";
+      muted = dark ? "#a8a29e" : "#71717a";
+      paper = dark ? "#1c1917" : "#fafaf9";
+      sheet = dark ? "#292524" : "#ececea";
+      const fam = getComputedStyle(document.documentElement).getPropertyValue("--font-eb-garamond").trim();
+      serif = fam ? `${fam}, Georgia, serif` : "Georgia, serif";
+      dirty = true;
+    };
+    readTheme();
+    const themeWatch = new MutationObserver(readTheme);
+    themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    document.fonts?.ready.then(() => { dirty = true; });
+
+    // Screen geometry: where the spiral's centre sits and how far out the reading spot is.
+    let cy = 0, rhoStar = 1, alpha0 = 0;
+    const panelWidth = () => (panelOpenRef.current && !narrow ? Math.min(400, window.innerWidth * 0.4) : 0);
+    const frame = () => {
+      const pw = panelWidth();
+      const avail = W - pw;
+      if (narrow) {
+        cxTarget = W * 0.37;
+        cy = H * 0.43;
+        rhoStar = Math.min(W * 0.4, H * 0.24);
+        alpha0 = -0.5;
+        return;
+      } else {
+        cxTarget = pw ? avail * 0.42 : W * 0.5;
+        cy = H * 0.5;
+        rhoStar = Math.min(H * 0.4, avail * 0.3);
+      }
+      alpha0 = -0.18;
+    };
+
+    const resize = () => {
+      const r = canvas.getBoundingClientRect();
+      W = r.width;
+      H = r.height;
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      const wasNarrow = narrow;
+      narrow = W < 700;
+      const nextPhi = narrow ? 0.075 : 0.055;
+      if (nextPhi !== phi || wasNarrow !== narrow) {
+        phi = nextPhi;
+        layout = buildLayout(nodes, links, phi);
+      }
+      frame();
+      if (!cx) cx = cxTarget;
+      dirty = true;
+    };
+
+    const thetaAt = (k: number) => {
+      const i = clamp(Math.floor(k), 0, N - 1);
+      const j = Math.min(N - 1, i + 1);
+      return layout.theta[i] + (layout.theta[j] - layout.theta[i]) * (k - i);
+    };
+    const yearAt = (k: number) => {
+      const i = clamp(Math.floor(k), 0, N - 1);
+      const j = Math.min(N - 1, i + 1);
+      return Math.round(nodes[i].birthYear + (nodes[j].birthYear - nodes[i].birthYear) * (k - i));
+    };
+
+    // Positions of the last frame, for hit-testing.
+    const px = new Float32Array(N), py = new Float32Array(N), pm = new Float32Array(N), pa = new Float32Array(N);
+
+    const fadeOf = (rho: number) => {
+      const out0 = rhoStar * 1.12, out1 = rhoStar * 1.65;
+      const passing = rho <= out0 ? 1 : rho >= out1 ? 0 : 1 - smooth((rho - out0) / (out1 - out0));
+      const depth = 0.28 + 0.72 * Math.min(1, rho / (rhoStar * 0.85));
+      return passing * depth;
+    };
+
+    const draw = () => {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      const thc = thetaAt(c);
+      const toScreen = (u: number) => {
+        const rho = rhoStar * Math.exp(B * u);
+        const a = alpha0 + u;
+        return [cx + rho * Math.cos(a), cy + rho * Math.sin(a), rho] as const;
+      };
+
+      // The thread: from just inside Thales to just past the newest thinker.
+      const u0 = Math.max(layout.theta[0] - thc - 0.35, Math.log(0.6 / rhoStar) / B);
+      const u1 = Math.min(layout.theta[N - 1] - thc + 0.5, Math.log(1.7) / B);
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = muted;
+      for (let u = u0; u < u1; u += 0.25) {
+        const [, , rho] = toScreen(u);
+        ctx.globalAlpha = 0.55 * fadeOf(rho);
+        ctx.beginPath();
+        for (let v = u; v <= Math.min(u + 0.26, u1); v += 0.02) {
+          const [x, y] = toScreen(v);
+          if (v === u) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+
+      // Every thinker's place this frame.
+      for (let i = 0; i < N; i++) {
+        const [x, y, rho] = toScreen(layout.theta[i] - thc);
+        px[i] = x; py[i] = y; pm[i] = layout.mu[i] * rho; pa[i] = fadeOf(rho);
+      }
+
+      const f = clamp(Math.round(c), 0, N - 1);
+      const focus = hover >= 0 ? hover : f;
+      const related = new Set<number>([focus, ...links[focus].map((l) => l.to)]);
+      const dimOthers = hover >= 0;
+
+      // The focus's connections, bowing toward the centre of the spiral.
+      for (const l of links[focus]) {
+        const a = Math.min(pa[focus], pa[l.to]);
+        if (a < 0.03) continue;
+        const mx = (px[focus] + px[l.to]) / 2, my = (py[focus] + py[l.to]) / 2;
+        ctx.globalAlpha = LINK_ALPHA[l.strength] * a;
+        ctx.lineWidth = LINK_WIDTH[l.strength];
+        ctx.strokeStyle = ink;
+        ctx.beginPath();
+        ctx.moveTo(px[focus], py[focus]);
+        ctx.quadraticCurveTo(cx + (mx - cx) * 0.5, cy + (my - cy) * 0.5, px[l.to], py[l.to]);
+        ctx.stroke();
+      }
+
+      // Portraits, oldest (innermost) first so the nearer ones sit on top.
+      for (let i = 0; i < N; i++) {
+        let a = pa[i];
+        if (a < 0.02) continue;
+        const x = px[i], y = py[i], m = pm[i];
+        if (x < -80 || y < -80 || x > W + 80 || y > H + 80) continue;
+        const near = related.has(i);
+        if (dimOthers && !near) a *= 0.28;
+        ctx.globalAlpha = a;
+        if (m < 1.6) {
+          ctx.fillStyle = ink;
+          ctx.globalAlpha = a * 0.7;
+          ctx.beginPath();
+          ctx.arc(x, y, Math.max(0.7, m), 0, Math.PI * 2);
+          ctx.fill();
+          continue;
+        }
+        ctx.fillStyle = paper;
+        ctx.beginPath();
+        ctx.arc(x, y, m + 1.5, 0, Math.PI * 2);
+        ctx.fill();
+        const face = faces[i];
+        if (face) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(x, y, m, 0, Math.PI * 2);
+          ctx.clip();
+          ctx.drawImage(face, x - m, y - m, 2 * m, 2 * m);
+          ctx.restore();
+        } else {
+          ctx.fillStyle = sheet;
+          ctx.beginPath();
+          ctx.arc(x, y, m, 0, Math.PI * 2);
+          ctx.fill();
+          if (m > 6) {
+            ctx.fillStyle = ink;
+            ctx.font = `italic ${m * 1.05}px ${serif}`;
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(names[i].charAt(0), x, y + m * 0.05);
+          }
+        }
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = i === focus ? 1.6 : near && focus !== i ? 1.1 : 0.7;
+        ctx.beginPath();
+        ctx.arc(x, y, m, 0, Math.PI * 2);
+        ctx.stroke();
+        if (i === f) {
+          ctx.lineWidth = 1;
+          ctx.globalAlpha = a * 0.6;
+          ctx.beginPath();
+          ctx.arc(x, y, m + 5, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+
+      // Names, set along the radius and turned so they always read left to right.
+      ctx.textBaseline = "middle";
+      for (let i = 0; i < N; i++) {
+        let a = pa[i];
+        if (a < 0.05) continue;
+        const rho = Math.hypot(px[i] - cx, py[i] - cy);
+        const fs = phi * rho;
+        const near = related.has(i);
+        if (fs < (near ? 7.5 : 10.5)) continue;
+        if (dimOthers && !near) a *= 0.28;
+        const ang = Math.atan2(py[i] - cy, px[i] - cx);
+        const left = Math.cos(ang) < 0;
+        const d = pm[i] + fs * 0.45;
+        ctx.save();
+        ctx.translate(px[i] + Math.cos(ang) * d, py[i] + Math.sin(ang) * d);
+        ctx.rotate(left ? ang + Math.PI : ang);
+        ctx.globalAlpha = a;
+        ctx.fillStyle = ink;
+        ctx.font = `italic ${i === f || i === hover ? 500 : 400} ${fs}px ${serif}`;
+        const nameW = ctx.measureText(names[i]).width;
+        const yearText = yearLabel(nodes[i].birthYear);
+        ctx.font = `400 ${fs * 0.72}px ${serif}`;
+        const yearW = ctx.measureText(yearText).width;
+        const gap = fs * 0.35;
+        const total = nameW + gap + yearW;
+        const x0 = left ? -total : 0;
+        ctx.textAlign = "left";
+        ctx.font = `italic ${i === f || i === hover ? 500 : 400} ${fs}px ${serif}`;
+        ctx.fillText(names[i], x0, 0);
+        ctx.font = `400 ${fs * 0.72}px ${serif}`;
+        ctx.fillStyle = muted;
+        ctx.fillText(yearText, x0 + nameW + gap, fs * 0.06);
+        ctx.restore();
+      }
+      ctx.globalAlpha = 1;
+    };
+
+    const syncChrome = () => {
+      if (yearRef.current) yearRef.current.textContent = yearLabel(yearAt(c));
+      const t = N > 1 ? c / (N - 1) : 1;
+      if (railThumbRef.current) railThumbRef.current.style.top = `${(1 - t) * 100}%`;
+      if (railRef.current) {
+        railRef.current.setAttribute("aria-valuenow", String(Math.round(c)));
+        railRef.current.setAttribute("aria-valuetext", `${nodes[clamp(Math.round(c), 0, N - 1)].name}, born ${yearLabel(nodes[clamp(Math.round(c), 0, N - 1)].birthYear)}`);
+      }
+      const f = clamp(Math.round(c), 0, N - 1);
+      if (f !== shownFront) {
+        shownFront = f;
+        setFront(f);
+      }
+    };
+
+    const tick = (now: number) => {
+      raf = requestAnimationFrame(tick);
+      const dt = Math.min(64, now - last);
+      last = now;
+      frame();
+      const k = reduceMotion ? 1 : 1 - Math.exp(-dt / EASE_MS);
+      if (Math.abs(target - c) > 0.0005) { c += (target - c) * k; dirty = true; } else if (c !== target) { c = target; dirty = true; }
+      if (Math.abs(cxTarget - cx) > 0.3) { cx += (cxTarget - cx) * (reduceMotion ? 1 : 1 - Math.exp(-dt / 160)); dirty = true; } else if (cx !== cxTarget) { cx = cxTarget; dirty = true; }
+      if (!dirty) return;
+      dirty = false;
+      draw();
+      syncChrome();
+    };
+
+    const travelTo = (i: number, instant = false) => {
+      target = clamp(i, 0, N - 1);
+      if (instant) c = target;
+      dirty = true;
+    };
+    const travelBy = (d: number) => travelTo(target + d);
+    engine.current = { travelTo, travelBy };
+
+    // ── Input ──
+    const firstMove = () => setMoved(true);
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+      travelBy(-dy / 60);
+      firstMove();
+    };
+    const hitTest = (x: number, y: number) => {
+      let best = -1, bestD = Infinity;
+      for (let i = 0; i < N; i++) {
+        if (pa[i] < 0.08) continue;
+        const d = Math.hypot(x - px[i], y - py[i]);
+        const reach = Math.max(pm[i] + 4, 9);
+        if (d < reach && d - pm[i] < bestD) { best = i; bestD = d - pm[i]; }
+      }
+      return best;
+    };
+    let drag: { id: number; y: number; start: number; startY: number; moved: boolean } | null = null;
+    const onDown = (e: PointerEvent) => {
+      drag = { id: e.pointerId, y: e.clientY, start: target, startY: e.clientY, moved: false };
+      canvas.setPointerCapture(e.pointerId);
+    };
+    const onMove = (e: PointerEvent) => {
+      const r = canvas.getBoundingClientRect();
+      if (drag && drag.id === e.pointerId) {
+        if (Math.abs(e.clientY - drag.startY) > 6) drag.moved = true;
+        if (drag.moved) {
+          travelTo(drag.start + (e.clientY - drag.startY) / 26);
+          firstMove();
+        }
+        return;
+      }
+      if (e.pointerType !== "mouse") return;
+      const h = hitTest(e.clientX - r.left, e.clientY - r.top);
+      if (h !== hover) {
+        hover = h;
+        canvas.style.cursor = h >= 0 ? "pointer" : "ns-resize";
+        dirty = true;
+      }
+    };
+    const onUp = (e: PointerEvent) => {
+      if (!drag || drag.id !== e.pointerId) return;
+      const wasDrag = drag.moved;
+      drag = null;
+      if (wasDrag) return;
+      const r = canvas.getBoundingClientRect();
+      const h = hitTest(e.clientX - r.left, e.clientY - r.top);
+      if (h >= 0) {
+        travelTo(h);
+        setSelected(nodes[h]._id);
+        firstMove();
+      }
+    };
+    const onLeave = () => {
+      if (hover !== -1) { hover = -1; dirty = true; }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      const f = Math.round(target);
+      if (e.key === "ArrowDown" || e.key === "ArrowLeft" || e.key === "PageDown") travelTo(f - (e.key === "PageDown" ? 10 : 1));
+      else if (e.key === "ArrowUp" || e.key === "ArrowRight" || e.key === "PageUp") travelTo(f + (e.key === "PageUp" ? 10 : 1));
+      else if (e.key === "End") travelTo(0);
+      else if (e.key === "Home") travelTo(N - 1);
+      else if (e.key === "Enter" || e.key === " ") setSelected(nodes[clamp(f, 0, N - 1)]._id);
+      else return;
+      e.preventDefault();
+      firstMove();
+    };
+
+    const ro = new ResizeObserver(resize);
+    ro.observe(canvas);
+    resize();
+    canvas.addEventListener("wheel", onWheel, { passive: false });
+    canvas.addEventListener("pointerdown", onDown);
+    canvas.addEventListener("pointermove", onMove);
+    canvas.addEventListener("pointerup", onUp);
+    canvas.addEventListener("pointercancel", onUp);
+    canvas.addEventListener("pointerleave", onLeave);
+    canvas.addEventListener("keydown", onKey);
+    raf = requestAnimationFrame(tick);
+
+    return () => {
+      cancelAnimationFrame(raf);
+      ro.disconnect();
+      themeWatch.disconnect();
+      canvas.removeEventListener("wheel", onWheel);
+      canvas.removeEventListener("pointerdown", onDown);
+      canvas.removeEventListener("pointermove", onMove);
+      canvas.removeEventListener("pointerup", onUp);
+      canvas.removeEventListener("pointercancel", onUp);
+      canvas.removeEventListener("pointerleave", onLeave);
+      canvas.removeEventListener("keydown", onKey);
+      engine.current = null;
+    };
+  }, [nodes, links, names, N]);
+
+  // The rail: drag or click to jump through time.
+  const onRailPointer = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.type === "pointerdown") e.currentTarget.setPointerCapture(e.pointerId);
+    else if (!e.currentTarget.hasPointerCapture(e.pointerId)) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    const t = 1 - clamp((e.clientY - r.top) / r.height, 0, 1);
+    engine.current?.travelTo(t * (N - 1));
+    setMoved(true);
+  };
+  const onRailKey = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const step = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1, PageUp: 10, PageDown: -10 }[e.key];
+    if (step) engine.current?.travelTo(front + step);
+    else if (e.key === "Home") engine.current?.travelTo(N - 1);
+    else if (e.key === "End") engine.current?.travelTo(0);
+    else return;
+    e.preventDefault();
+    setMoved(true);
+  };
+
+  const find = (value: string) => {
+    setQuery(value);
+    const v = value.trim().toLowerCase();
+    if (!v) return;
+    const i = nodes.findIndex((n) => n.name.toLowerCase() === v || shortName(n).toLowerCase() === v);
+    if (i >= 0) {
+      engine.current?.travelTo(i);
+      setSelected(nodes[i]._id);
+      setQuery("");
+      setMoved(true);
+    }
+  };
+
+  const atToday = front === N - 1;
+  const oldest = nodes[0];
+  const newest = nodes[N - 1];
+  if (!frontNode) return null;
+
+  return (
+    <div className="relative h-page overflow-hidden select-none">
+      <canvas
+        ref={canvasRef}
+        tabIndex={0}
+        aria-label={`A spiral of ${N} thinkers in order of birth, from ${shortName(oldest)} at the centre to ${shortName(newest)} at the rim. Use the arrow keys to travel through time and Enter to read about the thinker in front.`}
+        className="absolute inset-0 size-full touch-none cursor-ns-resize focus-visible:outline-none"
+      />
+
+      {/* Title and how to travel */}
+      <div className="pointer-events-none absolute left-[clamp(1.25rem,3vw,2.75rem)] top-[clamp(1rem,3vh,2.5rem)] max-w-[22rem]">
+        <h1 className="m-0 font-serif font-medium text-[clamp(1.6rem,2.6vw,2.4rem)] leading-[1.05] tracking-[-0.015em] text-zinc-950 dark:text-stone-100">
+          Walk back to {shortName(oldest)}
+        </h1>
+        <div className="mt-2 grid items-start">
+        <p
+          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"}`}
+        >
+          <span className="touch:hidden">Scroll</span><span className="hidden touch:inline">Swipe</span> to travel back through all {N} thinkers, newest first. Choose anyone to read about them.
+        </p>
+        {!atToday && (
+          <button
+            type="button"
+            onClick={() => engine.current?.travelTo(N - 1)}
+            className="md:hidden [grid-area:1/1] justify-self-start pointer-events-auto h-11 px-4 rounded-full border border-zinc-950/12 dark:border-stone-100/14 bg-stone-50/85 dark:bg-stone-900/85 font-sans text-[13px] text-zinc-800 dark:text-stone-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+          >
+            Back to today
+          </button>
+        )}
+        </div>
+      </div>
+
+      {/* Find a thinker, and the way back to the present */}
+      <div className="absolute right-[clamp(1rem,2.5vw,2.25rem)] top-[clamp(1rem,3vh,2.25rem)] flex items-center gap-2 max-md:hidden">
+        {!atToday && (
+          <button
+            type="button"
+            onClick={() => engine.current?.travelTo(N - 1)}
+            className="h-11 px-4 rounded-full border border-zinc-950/12 dark:border-stone-100/14 bg-stone-50/85 dark:bg-stone-900/85 backdrop-blur-sm font-sans text-[13px] text-zinc-800 dark:text-stone-200 cursor-pointer transition-colors duration-200 hover:bg-white dark:hover:bg-stone-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400 animate-fade-in"
+          >
+            Back to today
+          </button>
+        )}
+        <label className="relative">
+          <span className="sr-only">Find a thinker</span>
+          <input
+            type="search"
+            list="spiral-thinkers"
+            value={query}
+            onChange={(e) => find(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key !== "Enter") return;
+              const v = query.trim().toLowerCase();
+              const i = nodes.findIndex((n) => n.name.toLowerCase().includes(v));
+              if (v && i >= 0) find(nodes[i].name);
+            }}
+            placeholder="Find a thinker"
+            className="h-11 w-[15rem] rounded-full border border-zinc-950/12 dark:border-stone-100/14 bg-stone-50/85 dark:bg-stone-900/85 backdrop-blur-sm px-4 font-serif italic text-[16px] text-zinc-900 dark:text-stone-100 placeholder:text-zinc-500 dark:placeholder:text-stone-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+          />
+          <datalist id="spiral-thinkers">
+            {nodes.map((n) => <option key={n._id} value={n.name} />)}
+          </datalist>
+        </label>
+      </div>
+
+      {/* The thinker in front */}
+      {!(isMobile && selectedNode) && (
+        <section
+          className="absolute isolate left-[clamp(1.25rem,3vw,2.75rem)] bottom-[clamp(1rem,4vh,2.75rem)] right-16 md:right-auto md:max-w-[25rem]"
+        >
+          {/* A wash of paper behind the caption, so passing thinkers never run through the text */}
+          <div aria-hidden="true" className="pointer-events-none absolute -inset-x-16 -inset-y-12 -z-10 bg-[radial-gradient(closest-side,var(--color-stone-50)_55%,transparent)] dark:bg-[radial-gradient(closest-side,var(--color-stone-950)_55%,transparent)] opacity-90" />
+          <div className="font-serif font-medium text-[clamp(3.25rem,7vw,6rem)] leading-[0.9] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 [font-variant-numeric:oldstyle-nums]" aria-hidden="true">
+            <span ref={yearRef}>{yearLabel(frontNode.birthYear)}</span>
+          </div>
+          <h2 aria-live="polite" className="mt-3 mb-0 font-serif italic font-medium text-[clamp(1.35rem,1.8vw,1.7rem)] leading-tight text-zinc-950 dark:text-stone-100">
+            {shortName(frontNode)}
+          </h2>
+          <p className="mt-1 mb-0 font-sans text-[12.5px] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
+            {lifeYears(frontNode.birthYear, frontNode.deathYear)}{frontNode.coreBranch ? `, ${frontNode.coreBranch}` : ""}
+          </p>
+          {frontNode.hookQuote && (
+            <blockquote className="mt-3 mb-0 mx-0 font-serif italic text-[clamp(1rem,1.15vw,1.15rem)] leading-[1.4] text-zinc-800 dark:text-stone-300 line-clamp-3 max-md:line-clamp-2 max-w-[34ch]">
+              &ldquo;{frontNode.hookQuote}&rdquo;
+            </blockquote>
+          )}
+          <button
+            type="button"
+            onClick={() => setSelected(frontNode._id)}
+            className="mt-4 inline-flex items-center h-11 px-5 rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-sans text-[13px] cursor-pointer transition-opacity duration-200 hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+          >
+            Read about {lastName(frontNode)}
+          </button>
+        </section>
+      )}
+
+      {/* The rail: today at the top, the oldest thinker at the bottom */}
+      {!(selectedNode && !isMobile) && (
+        <div className="absolute right-[clamp(0.5rem,2vw,2rem)] top-[58%] bottom-[4%] md:top-[18%] md:bottom-[14%] w-11 flex flex-col items-center">
+          <span className="font-sans text-[11px] text-zinc-600 dark:text-stone-400 mb-2 whitespace-nowrap">{yearLabel(newest.birthYear)}</span>
+          <div
+            ref={railRef}
+            role="slider"
+            tabIndex={0}
+            aria-label="Travel through time"
+            aria-orientation="vertical"
+            aria-valuemin={0}
+            aria-valuemax={N - 1}
+            aria-valuenow={front}
+            onPointerDown={onRailPointer}
+            onPointerMove={onRailPointer}
+            onKeyDown={onRailKey}
+            className="relative flex-1 w-11 cursor-pointer touch-none rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+          >
+            <div className="absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 bg-zinc-950/15 dark:bg-stone-100/15" />
+            <div ref={railThumbRef} className="absolute left-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-zinc-950 dark:bg-stone-100" style={{ top: "0%" }} />
+          </div>
+          <span className="font-sans text-[11px] text-zinc-600 dark:text-stone-400 mt-2 whitespace-nowrap">{yearLabel(oldest.birthYear)}</span>
+        </div>
+      )}
+
+      {/* The same thinkers as a plain list, for screen readers and search engines */}
+      <ol className="sr-only">
+        {nodes.map((n) => (
+          <li key={n._id}>
+            <a href={`/philosophers/${n.slug}`}>{n.name}, born {yearLabel(n.birthYear)}</a>
+          </li>
+        ))}
+      </ol>
+
+      {selectedNode && (
+        <PhilosopherPanel
+          node={selectedNode}
+          allNodes={nodes}
+          schools={schools}
+          onClose={() => setSelected(null)}
+          onNavigate={(id) => {
+            const i = nodes.findIndex((n) => n._id === id);
+            if (i >= 0) engine.current?.travelTo(i);
+            setSelected(id);
+          }}
+        />
+      )}
+    </div>
+  );
+}

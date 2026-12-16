@@ -22,9 +22,22 @@ const LAST_NAMES: Record<string, string> = {
   aquinas: "Aquinas",
   "marcus-aurelius": "Marcus Aurelius",
   "de-beauvoir": "de Beauvoir",
+  "du-bois": "Du Bois",
+  "du-chatelet": "du Châtelet",
+  "christine-de-pizan": "de Pizan",
+  "harriet-taylor-mill": "Taylor Mill",
+  "nicholas-of-cusa": "Cusa",
+  "william-of-ockham": "Ockham",
+  shaftesbury: "Shaftesbury",
+  "sextus-empiricus": "Sextus",
 };
 
 /** The name used in running copy ("Ask Plato…", "Before Hegel"). */
 export function lastName(t: { slug: string; name: string }): string {
-  return LAST_NAMES[t.slug] ?? t.name.replace(/\s*\([^)]*\)$/, "").split(" ").at(-1) ?? t.name;
+  if (LAST_NAMES[t.slug]) return LAST_NAMES[t.slug];
+  const name = t.name.replace(/\s*\([^)]*\)$/, "");
+  // "Diogenes of Sinope", "Zeno of Elea": the person is the first word, not the place.
+  const ofPlace = name.match(/^(\S+) of /);
+  if (ofPlace) return ofPlace[1];
+  return name.split(" ").at(-1) ?? t.name;
 }

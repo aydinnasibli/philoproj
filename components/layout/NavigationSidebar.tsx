@@ -96,7 +96,7 @@ function MoreIcon({ active }: { active: boolean }) {
 }
 
 const NAV_ITEMS = [
-  { href: "/", label: "Network", Icon: GlobeIcon },
+  { href: "/network", label: "Network", Icon: GlobeIcon },
   { href: "/lineage", label: "Lineage", Icon: TimelineIcon },
   { href: "/schools", label: "Schools", Icon: SchoolsIcon },
   { href: "/philosophers", label: "Thinkers", Icon: ArchiveIcon },
