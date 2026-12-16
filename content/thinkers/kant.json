@@ -6,8 +6,8 @@
   "birthYear": 1724,
   "deathYear": 1804,
   "coreBranch": "Epistemology",
-  "hookQuote": "Two things fill the mind with ever new and increasing admiration and awe: the starry heavens above me and the moral law within me.",
-  "shortSummary": "Kant asked what we can know, what we ought to do and what we may hope. His answers — that the mind shapes experience, and that morality comes from reason itself — transformed philosophy.",
+  "hookQuote": "Thoughts without content are void; intuitions without conceptions, blind.",
+  "shortSummary": "A Prussian philosopher who spent his life in Königsberg, Kant argued that the mind supplies the forms of space, time and causality to experience, and that morality rests on a law that reason gives itself. Almost all later philosophy responds to his three Critiques.",
   "avatarUrl": "/media/portraits/kant-pZTVp2iJ3A7zPvcTmigi1MIAXZbTAL.jpg",
   "networkX": 72,
   "networkY": 84,
@@ -20,57 +20,92 @@
     {
       "thinker": "hegel",
       "strength": "strong"
+    },
+    {
+      "thinker": "kierkegaard",
+      "strength": "weak"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "The mind does not copy reality; it shapes experience through space, time and concepts.",
-    "We can know things as they appear to us, but not as they are in themselves.",
-    "Act only on the rule you could will to become a universal law.",
-    "Treat humanity always as an end, never merely as a means.",
-    "Enlightenment is having the courage to use your own understanding."
+    "Objects as we experience them conform to the structure of our minds, not the other way round. This ‘Copernican’ reversal explains how we can know some things about the world a priori, before any particular experience.",
+    "Space and time are not things, nor properties of things in themselves, but the forms in which we perceive anything at all. That is why geometry holds necessarily for every object we can ever meet.",
+    "Knowledge needs both sensation and concepts: ‘thoughts without content are void; intuitions without conceptions, blind’. Categories such as substance and cause organise experience but give no knowledge beyond it.",
+    "We know things only as they appear to us, never as they are in themselves. When reason tries to prove God’s existence, the soul’s immortality or the world’s beginning in time, it falls into illusion and contradiction.",
+    "The categorical imperative: act only on a maxim that you could will to become a universal law. A moral command binds whatever we happen to want, and a maxim that could not be universalised, such as making false promises, is wrong.",
+    "Treat humanity, in your own person or in anyone else’s, always as an end and never merely as a means. Every rational being has dignity, a worth beyond any price, an idea later writers on human rights have drawn on.",
+    "Morality presupposes freedom: a will bound by reason’s own law is autonomous. Theory cannot prove freedom, God or immortality, but practical reason gives us grounds to believe in them.",
+    "Enlightenment is humanity’s release from self-incurred immaturity, the inability to use one’s own understanding without another’s guidance. Its motto is ‘dare to know’, and it needs freedom for the public use of reason."
   ],
   "biography": [
-    "Immanuel Kant was born on 22 April 1724 in Königsberg in East Prussia (now Kaliningrad, Russia), the fourth of nine children of a harness-maker. His parents were devout Pietists, and the Pietist school he attended left him with a lasting respect for moral seriousness, if not for its religious drill.",
-    "He studied at the University of Königsberg, worked for some years as a private tutor, and in 1755 began lecturing there as an unsalaried teacher on everything from logic and metaphysics to physical geography. His early writings were largely scientific: in the Universal Natural History (1755) he proposed that the solar system formed from a rotating cloud of matter. In 1770, at forty-six, he finally became professor of logic and metaphysics. He hardly ever left Königsberg, and his daily walk was said to be so regular that neighbours could set their clocks by it.",
-    "Reading Hume woke him, he said, from his ‘dogmatic slumber’. After a decade of near silence he published the Critique of Pure Reason (1781), proposing a ‘Copernican revolution’: instead of our knowledge conforming to objects, objects as we experience them conform to the structure of our minds. Space and time are forms of our intuition, and concepts such as cause and effect are rules by which the understanding orders experience. We can know things as they appear, not things as they are in themselves — and reason overreaches when it tries to prove God, the soul or freedom.",
-    "In the Groundwork (1785) and the Critique of Practical Reason (1788) he grounded morality in reason alone. The moral law is a categorical imperative: act only on a principle you could will to become a universal law, and treat humanity, in yourself and in others, always as an end and never merely as a means. Morality presupposes freedom, and gives us grounds to hope for God and immortality. The Critique of the Power of Judgement (1790) completed the system with an account of beauty and of purpose in nature.",
-    "In the essay What Is Enlightenment? (1784) he gave the age its motto — ‘Dare to know!’ — and in Toward Perpetual Peace (1795) he sketched a federation of free republics. He died in Königsberg on 12 February 1804; his last words are reported as ‘Es ist gut’, ‘It is good’. Nearly every later movement, from German idealism to analytic philosophy, begins as a response to him."
+    "Immanuel Kant was born on 22 April 1724 in Königsberg, the capital of East Prussia (now Kaliningrad, Russia), into a family of modest means; his father, Johann Georg Kant, was a harness maker. His parents were Pietists, and from the age of eight to fifteen he attended the Pietist Collegium Fridericianum, whose enforced soul-searching he later recalled with distaste, though he kept a deep respect for his parents, above all his mother, who died in 1737.",
+    "In 1740 he entered the University of Königsberg. His favourite teacher, Martin Knutzen, introduced him to Newton, and his first book, Thoughts on the True Estimation of Living Forces (1747), joined a dispute between Leibnizians and Newtonians. After his father’s death in 1746 he left to work for several years as a private tutor to families outside the city, returning in 1754. From 1755 he lectured as a Privatdozent, paid directly by his students, teaching some twenty hours a week on logic, metaphysics, ethics, mathematics, physics and physical geography. In the Universal Natural History and Theory of the Heavens (1755) he proposed that the solar system formed from a rotating cloud of matter, an early version of the nebular hypothesis.",
+    "Only in 1770, at forty-six, did he become professor of logic and metaphysics, having turned down chairs at Erlangen and Jena in the hope of one at home. He never married and never travelled far from Königsberg; stories of a clockwork routine have made him seem dour, but his friends knew him as a lively host and his students as a popular lecturer. After his Inaugural Dissertation of 1770 he published almost nothing for eleven years, the ‘silent decade’, while he worked on the Critique of Pure Reason. Reading Hume, he later wrote, had interrupted his ‘dogmatic slumber’.",
+    "The Critique (1781; much revised in 1787) asks how a priori knowledge, independent of experience yet about the world, is possible. Kant’s answer is a ‘Copernican’ reversal: instead of supposing that our knowledge must conform to objects, suppose that objects as we experience them must conform to our ways of knowing. Space and time are the forms of our sensibility, and concepts such as substance and cause are categories by which the understanding unifies experience. We therefore have real knowledge, including the truths of mathematics and the principle that every event has a cause, but only of things as they appear to us, not as they are in themselves. When reason tries to go beyond experience, to prove God’s existence or the soul’s immortality, it falls into illusion and contradiction.",
+    "In the Groundwork of the Metaphysics of Morals (1785) and the Critique of Practical Reason (1788) he grounded ethics in reason alone. The only thing good without qualification is a good will, which acts from duty. The supreme principle of morality is a categorical imperative, binding whatever we happen to want: act only on a maxim you could will as a universal law, and treat humanity, in yourself and others, always as an end and never merely as a means. Morality presupposes that we are free and give the moral law to ourselves, and it entitles us to hope for God and immortality, though theory cannot prove them. The Critique of the Power of Judgement (1790) completed the system with accounts of beauty, the sublime and purpose in nature.",
+    "He also wrote on history, politics and religion for a wider public. ‘An Answer to the Question: What Is Enlightenment?’ (1784) took as its motto Sapere aude, ‘dare to know’, and called for the free public use of reason. Religion within the Boundaries of Mere Reason (1793) read Christianity as an expression of moral faith; it drew a royal order, sent by the minister Wöllner in October 1794 on behalf of King Frederick William II, forbidding him to write further on religion. Kant promised to comply, and regarded himself as released when the king died in 1797. Toward Perpetual Peace (1795) argued that lasting peace requires republican constitutions and a federation of free states.",
+    "He retired from lecturing in 1796 and published the Metaphysics of Morals in 1797. In his last years he worked on an unfinished book linking his philosophy to physics, later published as the Opus Postumum, while his mind declined sharply from about 1800. He died in Königsberg on 12 February 1804, just short of his eightieth birthday; his last words are reported as ‘Es ist gut’ (‘It is good’). Thousands attended his funeral.",
+    "His successors Reinhold, Fichte, Schelling and Hegel built German idealism out of the problems he left, and from the 1860s the neo-Kantians called philosophy back to him. Frege defined his view of arithmetic against Kant’s, and Kantian ethics, with its stress on dignity and autonomy, remains one of the main approaches in moral philosophy."
   ],
   "importantWorks": [
     {
       "title": "Critique of Pure Reason",
       "year": 1781,
-      "synopsis": "What can reason know without experience? The mind's forms and categories make knowledge possible — and set limits it cannot cross.",
-      "excerpt": "Without the sensuous faculty no object would be given to us, and without the understanding no object would be thought. Thoughts without content are void; intuitions without conceptions, blind.",
+      "synopsis": "What can reason know independently of experience? Space, time and the categories are conditions of any experience, so they yield necessary knowledge of appearances, but claims about God, the soul and the world as a whole outrun all possible knowledge. A heavily revised second edition appeared in 1787.",
+      "excerpt": "It has hitherto been assumed that our cognition must conform to the objects; but all attempts to ascertain anything about these objects à priori, by means of conceptions, and thus to extend the range of our knowledge, have been rendered abortive by this assumption. Let us then make the experiment whether we may not be more successful in metaphysics, if we assume that the objects must conform to our cognition. This appears, at all events, to accord better with the possibility of our gaining the end we have in view, that is to say, of arriving at the cognition of objects à priori, of determining something with respect to these objects, before they are given to us.",
       "url": "https://www.gutenberg.org/ebooks/4280",
       "text": "critique-of-pure-reason"
     },
     {
-      "title": "What Is Enlightenment?",
+      "title": "Prolegomena to Any Future Metaphysics",
+      "year": 1783,
+      "synopsis": "A short restatement of the first Critique, written after early reviews misread it, and built around three questions: how pure mathematics, pure natural science and metaphysics are possible. Its preface contains his tribute to Hume.",
+      "excerpt": "I openly confess, the suggestion of David Hume was the very thing, which many years ago first interrupted my dogmatic slumber, and gave my investigations in the field of speculative philosophy quite a new direction. I was far from following him in the conclusions at which he arrived by regarding, not the whole of his problem, but a part, which by itself can give us no information. If we start from a well-founded, but undeveloped, thought, which another has bequeathed to us, we may well hope by continued reflection to advance farther than the acute man, to whom we owe the first spark of light.",
+      "url": "https://www.gutenberg.org/ebooks/52821"
+    },
+    {
+      "title": "An Answer to the Question: What Is Enlightenment?",
       "year": 1784,
-      "synopsis": "A short essay: enlightenment is humanity's emergence from self-incurred immaturity. Its motto: ‘Dare to know!’"
+      "synopsis": "A short essay in the Berlinische Monatsschrift. Enlightenment is release from self-incurred immaturity; it requires freedom for the public use of one’s reason, even while one obeys in one’s office. The excerpt is from an English translation of 1798.",
+      "excerpt": "Enlightening is, Man’s quitting the nonage occasioned by himself. Nonage or minority is the inability of making use of one’s own understanding without the guidance of another. This nonage is occasioned by one’s self, when the cause of it is not from want of understanding, but of resolution and courage to use one’s own understanding without the guidance of another. Sapere aude! Have courage to make use of thy own understanding! is therefore the dictum of enlightening.",
+      "url": "https://archive.org/details/essaysandtreati01kantgoog"
     },
     {
       "title": "Groundwork of the Metaphysics of Morals",
       "year": 1785,
-      "synopsis": "The shortest route into his ethics: the good will, duty, and the categorical imperative in its famous formulations.",
+      "synopsis": "A search for the supreme principle of morality. Starting from the good will and the idea of duty, it states the categorical imperative in several forms (universal law, humanity as an end in itself, autonomy and the kingdom of ends) and argues that it binds every rational being.",
+      "excerpt": "There is therefore but one categorical imperative, namely, this: Act only on that maxim whereby thou canst at the same time will that it should become a universal law. Now if all imperatives of duty can be deduced from this one imperative as from their principle, then, although it should remain undecided what is called duty is not merely a vain notion, yet at least we shall be able to show what we understand by it and what this notion means.",
       "url": "https://www.gutenberg.org/ebooks/5682"
     },
     {
       "title": "Critique of Practical Reason",
       "year": 1788,
-      "synopsis": "Pure reason can move us to act: the moral law, freedom, and the hope for God and immortality.",
+      "synopsis": "Pure reason can by itself determine the will: we are aware of the moral law as a ‘fact of reason’ and, through it, of our freedom. The book develops the highest good, virtue joined with proportionate happiness, and the postulates of God and immortality.",
+      "excerpt": "Two things fill the mind with ever new and increasing admiration and awe, the oftener and the more steadily we reflect on them: the starry heavens above and the moral law within. I have not to search for them and conjecture them as though they were veiled in darkness or were in the transcendent region beyond my horizon; I see them before me and connect them directly with the consciousness of my existence.",
       "url": "https://www.gutenberg.org/ebooks/5683"
     },
     {
       "title": "Critique of the Power of Judgement",
       "year": 1790,
-      "synopsis": "The third Critique: the beautiful and the sublime, and how we judge nature as if it had purposes."
+      "synopsis": "The third Critique. Judgements of beauty rest on feeling yet claim everyone’s agreement; the sublime shows reason’s superiority to nature; and living things must be judged as if they had purposes. It links the theoretical and practical halves of his system.",
+      "excerpt": "First, we must be fully convinced of the fact that in a judgement of taste (about the Beautiful) the satisfaction in the object is imputed to every one, without being based on a concept (for then it would be the Good). Further, this claim to universal validity so essentially belongs to a judgement by which we describe anything as beautiful, that if this were not thought in it, it would never come into our thoughts to use the expression at all, but everything which pleases without a concept would be counted as pleasant.",
+      "url": "https://www.gutenberg.org/ebooks/48433"
+    },
+    {
+      "title": "Religion within the Boundaries of Mere Reason",
+      "year": 1793,
+      "synopsis": "Human beings have a ‘radical evil’, a propensity to put self-love above the moral law, yet remain capable of a change of heart. Christianity is read as a vehicle of moral religion. The book led to a royal censure in 1794.",
+      "excerpt": "Ethic, in so far as founded on the Idea of Humanity as a free Agent, binding himself, by virtue of that very Freedom, to an unconditionate Law of Reason, is by itself complete and entire; so that mankind neither requires the idea of any Superior Person to enable him to investigate his duty, nor does he need any incentive or spring to its execution other than the law itself. At least it must be his own fault if there exist any such want or need; a defect, however, quite without remedy from any foreign sources; since, whatsoever is not originated by himself from his own freedom, cannot supply or make up the want of his own morality.",
+      "url": "https://archive.org/details/religionwithin00kantuoft"
     },
     {
       "title": "Toward Perpetual Peace",
       "year": 1795,
-      "synopsis": "A philosophical sketch, written as a mock treaty, for ending war through a federation of free republics.",
+      "synopsis": "Written in the form of a peace treaty: preliminary articles for ending wars, then three definitive articles requiring republican constitutions, a federation of free states and a right of hospitality for all. Modern theorists of the ‘democratic peace’ cite it.",
+      "excerpt": "Now the republican constitution apart from the soundness of its origin, since it arose from the pure source of the concept of right, has also the prospect of attaining the desired result, namely, perpetual peace. And the reason is this. If, as must be so under this constitution, the consent of the subjects is required to determine whether there shall be war or not, nothing is more natural than that they should weigh the matter well, before undertaking such a bad business. For in decreeing war, they would of necessity be resolving to bring down the miseries of war upon their country.",
       "url": "https://www.gutenberg.org/ebooks/50922"
     }
   ]

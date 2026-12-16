@@ -6,8 +6,8 @@
   "birthYear": 1711,
   "deathYear": 1776,
   "coreBranch": "Epistemology",
-  "hookQuote": "Reason is, and ought only to be the slave of the passions.",
-  "shortSummary": "Hume, the great Scottish sceptic, argued that our beliefs about cause and effect rest on habit, not reason — and that reason is the slave of the passions.",
+  "hookQuote": "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.",
+  "shortSummary": "A Scottish philosopher, essayist and historian of the Enlightenment, Hume argued that our beliefs about cause and effect, the self and morality rest on custom and feeling rather than on reason. His scepticism about induction, miracles and the design argument still sets the terms of debate.",
   "avatarUrl": "/media/portraits/hume-obQaZPSjN0gdEmRWUSaULrf4il55t3.jpg",
   "networkX": 69.55556,
   "networkY": 52,
@@ -19,47 +19,85 @@
     },
     {
       "thinker": "russell",
-      "strength": "weak"
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "All our ideas are copies of sense impressions.",
-    "We never see causes — only one thing regularly following another; the rest is habit.",
-    "Reason is, and ought only to be, the slave of the passions.",
-    "You cannot derive an ‘ought’ from an ‘is’.",
-    "The self is a bundle of perceptions, not a fixed thing behind them."
+    "We never observe a necessary connection between cause and effect, only events of one kind regularly followed by events of another. The idea of necessity comes from the mind’s habit of expecting the usual effect once it sees the cause.",
+    "No argument can prove that the future will resemble the past, because every such argument already assumes it. This ‘problem of induction’ shows that our beliefs about anything unobserved rest on custom, which Hume calls ‘the great guide of human life’.",
+    "Everything in the mind is either an impression (a sensation or feeling) or an idea, a fainter copy of one. To test a philosophical term, Hume asks from what impression it is derived; if none can be found, the term has no clear meaning.",
+    "Reason alone cannot move us to act; it can only tell the passions about facts and about means to their ends. That is why Hume says reason is ‘the slave of the passions’: what we aim at is set by what we feel.",
+    "Moral distinctions come from sentiment rather than reason. We approve of qualities of mind that are useful or agreeable to their owner or to others, and sympathy lets us share that approval even where our own interests are not involved.",
+    "No conclusion about what ought to be follows from premises only about what is. A short remark in the Treatise about moralists who slide from one to the other became the ‘is–ought’ problem, a basic question of moral philosophy.",
+    "A wise man proportions his belief to the evidence. Applied to miracles, this means that no testimony should convince us unless its falsehood would be more miraculous than the event it reports.",
+    "Looking within, Hume finds no constant self, only ‘a bundle or collection of different perceptions’ in perpetual flux. Personal identity, like causal necessity, is something the imagination adds to experience."
   ],
   "biography": [
-    "David Hume was born in Edinburgh on 7 May 1711 (26 April by the old calendar), the younger son of a small landowner of Ninewells in the Scottish Borders. He entered Edinburgh University as a boy and was meant for the law, but found an ‘insurmountable aversion to everything but the pursuits of philosophy and general learning’. After a breakdown brought on by overwork, he went to France and, at La Flèche, wrote A Treatise of Human Nature.",
-    "Published in 1739–40, when he was twenty-eight, the Treatise ‘fell dead-born from the press’, as he put it. He recast its ideas in shorter, more elegant books — An Enquiry Concerning Human Understanding (1748) and An Enquiry Concerning the Principles of Morals (1751) — and found fame with his Essays and his six-volume History of England. His reputation for irreligion cost him professorships at Edinburgh and Glasgow.",
-    "Hume set out to build a science of human nature on experience. All ideas are copies of impressions. When we judge that one event causes another, we observe only constant conjunction — this is always followed by that — never a necessary connection. Our expectation that the future will resemble the past is a habit of the mind, not a conclusion of reason. Even the self, looked for in experience, turns out to be ‘a bundle or collection of different perceptions’.",
-    "In ethics, reason alone cannot move us to act: ‘reason is, and ought only to be the slave of the passions’. Moral distinctions come from sentiment — our feelings of approval and disapproval, rooted in sympathy — and no ‘ought’ follows from an ‘is’ alone. His essay on miracles and the posthumous Dialogues Concerning Natural Religion took apart the standard arguments for religion.",
-    "He served at the British embassy in Paris (1763–65), where the salons adored ‘le bon David’, and briefly sheltered Rousseau, who soon turned on him. Dying of a bowel disease in 1776, he met death with a cheerful calm that astonished James Boswell; Adam Smith wrote that Hume came as near to perfect wisdom and virtue as human frailty allows. Kant said that Hume had woken him from his ‘dogmatic slumber’."
+    "David Hume was born in Edinburgh on 7 May 1711 (26 April by the old calendar), the younger son of Joseph Home of Ninewells, a small estate near Chirnside in Berwickshire; he later changed the spelling of his name to match its pronunciation. His father died when he was an infant, and his mother, Katherine Falconer, brought up him, his elder brother and his sister. He entered the University of Edinburgh at about eleven. His family meant him for the law, but, as he wrote in his short autobiography My Own Life, he found ‘an unsurmountable aversion to every thing but the pursuits of philosophy and general learning’.",
+    "Years of solitary study brought on a breakdown in 1729 that took several years to overcome. In 1734 he spent a few months with a merchant in Bristol, then went to France, living first at Reims and then at La Flèche in Anjou, where Descartes had been at school. There he wrote A Treatise of Human Nature. Books 1 and 2 were published anonymously in London in 1739 and Book 3 in 1740. He later said that it ‘fell dead-born from the press’; that exaggerates, but it sold poorly and was badly reviewed. His Essays, Moral and Political (1741–42), written for a general reader, did much better.",
+    "His name for irreligion cost him the chair of moral philosophy at Edinburgh in 1745 and a chair at Glasgow in 1751–52, and he never held a university post. In 1745–46 he was tutor to the young Marquess of Annandale, and he then served as secretary to General James St Clair, on a raid on the French coast in 1746 and an embassy to Vienna and Turin in 1748. He recast the Treatise in shorter books: the Philosophical Essays concerning Human Understanding (1748, later retitled An Enquiry), An Enquiry concerning the Principles of Morals (1751), which he thought ‘incomparably the best’ of his writings, and the Political Discourses (1752), his first immediate success. In 1752 he became keeper of the Advocates’ Library in Edinburgh, where he wrote The History of England (six volumes, 1754–62), which brought him fame and money.",
+    "Hume set out to build a ‘science of man’ on experience and observation. All our perceptions are impressions or ideas, and ideas are copies of impressions. When we call one event the cause of another, we observe only that events of the first kind have always been followed by events of the second; we never perceive a necessary connection. No reasoning can show that the future will resemble the past, so our expectation rests on custom. Looking inward, he found no self beyond a bundle of perceptions. His scepticism is nonetheless ‘mitigated’: nature compels us to believe, and philosophy should temper our confidence, not abolish it.",
+    "In morals, reason alone cannot move us to act; it only shows how to obtain what the passions want. Moral distinctions arise from sentiment: we call virtuous the qualities of mind that are useful or agreeable to their owner or to others, and we come to feel this approval through sympathy. A famous passage of the Treatise observes that writers on morality pass unnoticed from what is to what ought to be, without explaining how the one can follow from the other. Justice and property, he argued, are artificial virtues, conventions that last because they serve the common interest, and all government rests finally on the opinion of the governed.",
+    "His writings on religion were the most controversial. The section ‘Of Miracles’ in the first Enquiry argues that no testimony can establish a miracle unless its falsehood would be more miraculous than the event reported. The Natural History of Religion (1757) traced religious belief to hope and fear rather than to reasoning. The Dialogues Concerning Natural Religion, which he revised from the early 1750s to his last months but held back on the advice of friends, take apart the argument that the order of the world proves a wise designer. They were published in 1779.",
+    "In 1763 he went to Paris as secretary to the British ambassador, Lord Hertford, was fêted in the salons, and acted as chargé d’affaires in 1765. In 1766 he brought Jean-Jacques Rousseau to England, only to be accused by him of plotting against him, and published an account of their quarrel. After serving as an under-secretary of state in London in 1767–68, he settled in Edinburgh in 1769. In the spring of 1775 he fell ill with a disorder of the bowels. James Boswell, who visited him on 7 July 1776, was disturbed to find him untroubled by the prospect of annihilation. He died in Edinburgh on 25 August 1776. His friend Adam Smith wrote that he had always thought him ‘as approaching as nearly to the idea of a perfectly wise and virtuous man as perhaps the nature of human frailty will permit’.",
+    "Kant wrote that Hume had interrupted his ‘dogmatic slumber’, and the Critique of Pure Reason is in large part an answer to Hume on causation. Jeremy Bentham acknowledged a direct debt to his account of utility, and his economic essays influenced Adam Smith. In the twentieth century Bertrand Russell and the logical empiricists treated him as a forerunner. The problem of induction, the gap between ‘is’ and ‘ought’, and his arguments against miracles and design remain standard starting points in philosophy."
   ],
   "importantWorks": [
     {
       "title": "A Treatise of Human Nature",
       "year": 1739,
-      "synopsis": "His youthful masterpiece: a science of the mind built on experience — causation as habit, the self as a bundle of perceptions, morals from sentiment.",
+      "synopsis": "Written in France in his twenties and published anonymously in three books (1739–40): of the understanding, of the passions and of morals. It sets out the copy principle, causation as custom, the bundle theory of the self and an ethics of sentiment, and sold poorly.",
+      "excerpt": "For my part, when I enter most intimately into what I call myself, I always stumble on some particular perception or other, of heat or cold, light or shade, love or hatred, pain or pleasure. I never can catch myself at any time without a perception, and never can observe any thing but the perception. When my perceptions are removed for any time, as by sound sleep; so long am I insensible of myself, and may truly be said not to exist.",
       "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "title": "Essays, Moral and Political",
+      "year": 1741,
+      "synopsis": "Short essays on politics, parties, taste and manners for a general reader, published in two volumes in 1741–42. ‘Of the First Principles of Government’ argues that all government, however despotic, rests on the opinion of the governed. They succeeded where the Treatise had failed.",
+      "excerpt": "Nothing is more surprising to those, who consider human Affairs with a Philosophical Eye; than to see the Easiness with which the many are governed by the few, and to observe the implicite Submission with which Men resign their own Sentiments and Passions to those of their Rulers. When we enquire by what Means this Wonder is brought about, we shall find, that as Force is always on the Side of the Governed, the Governors have nothing to support them but Opinion. ’Tis therefore, on Opinion only that Government is founded; and this Maxim extends to the most despotick and most military Governments, as well as to the most free and most popular.",
+      "url": "https://archive.org/details/bim_eighteenth-century_essays-moral-and-politi_hume-david_1741"
     },
     {
       "title": "An Enquiry Concerning Human Understanding",
       "year": 1748,
-      "synopsis": "The Treatise's theory of knowledge, rewritten for a wider public: the problem of induction, necessary connection, and the essay on miracles.",
-      "excerpt": "When we run over libraries, persuaded of these principles, what havoc must we make? If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion.",
+      "synopsis": "First published as Philosophical Essays concerning Human Understanding and retitled in 1758: a shorter, more readable version of Book 1 of the Treatise. It contains his classic statements of the problem of induction and of causation as custom, a reconciliation of liberty and necessity, and the section ‘Of Miracles’.",
+      "excerpt": "Custom, then, is the great guide of human life. It is that principle alone which renders our experience useful to us, and makes us expect, for the future, a similar train of events with those which have appeared in the past. Without the influence of custom, we should be entirely ignorant of every matter of fact beyond what is immediately present to the memory and senses. We should never know how to adjust means to ends, or to employ our natural powers in the production of any effect. There would be an end at once of all action, as well as of the chief part of speculation.",
       "url": "https://www.gutenberg.org/ebooks/9662",
       "text": "enquiry-concerning-human-understanding"
     },
     {
       "title": "An Enquiry Concerning the Principles of Morals",
       "year": 1751,
-      "synopsis": "Morality rests on sentiment and on the usefulness and agreeableness of qualities to ourselves and others. Hume thought it his best book."
+      "synopsis": "A recasting of Book 3 of the Treatise. Personal merit consists in qualities useful or agreeable to ourselves or to others, and moral approval rests on a sentiment of humanity, not on reason alone. Hume judged it ‘incomparably the best’ of his writings.",
+      "excerpt": "The hypothesis which we embrace is plain. It maintains that morality is determined by sentiment. It defines virtue to be whatever mental action or quality gives to a spectator the pleasing sentiment of approbation; and vice the contrary. We then proceed to examine a plain matter of fact, to wit, what actions have this influence. We consider all the circumstances in which these actions agree, and thence endeavour to extract some general observations with regard to these sentiments. If you call this metaphysics, and find anything abstruse here, you need only conclude that your turn of mind is not suited to the moral sciences.",
+      "url": "https://www.gutenberg.org/ebooks/4320"
+    },
+    {
+      "title": "Political Discourses",
+      "year": 1752,
+      "synopsis": "Twelve essays, mostly on economics (commerce, money, interest, the balance of trade, public credit) and on the populousness of ancient nations. His only book to succeed on first publication, it influenced Adam Smith and later economists.",
+      "excerpt": "Money is not, properly speaking, one of the subjects of commerce, but only the instrument which men have agreed upon to facilitate the exchange of one commodity for another. It is none of the wheels of trade; it is the oil which renders the motion of the wheels more smooth and easy. If we consider any one kingdom by itself, it is evident that the greater or less plenty of money is of no consequence, since the prices of commodities are always proportioned to the plenty of money, and a crown in Henry VII.’s time served the same purpose as a pound does at present.",
+      "url": "https://www.gutenberg.org/ebooks/59792"
+    },
+    {
+      "title": "The History of England",
+      "year": 1754,
+      "synopsis": "Six volumes published from 1754 to 1762, beginning with the Stuarts and working back to Julius Caesar’s invasion. Attacked at first for its sympathy with Charles I, it became his most successful work in his lifetime.",
+      "excerpt": "It must be confessed, that the former articles of the great charter contain such mitigations and explanations of the feudal law as are reasonable and equitable; and that the latter involve all the chief outlines of a legal government, and provide for the equal distribution of justice and free enjoyment of property; the great objects for which political society was at first founded by men, which the people have a perpetual and unalienable right to recall, and which no time, nor precedent, nor statute, nor positive institution, ought to deter them from keeping ever uppermost in their thoughts and attention.",
+      "url": "https://www.gutenberg.org/ebooks/10574"
+    },
+    {
+      "title": "The Natural History of Religion",
+      "year": 1757,
+      "synopsis": "Published in Four Dissertations (1757). Rather than asking whether religion is true, it asks where religious belief comes from in human nature, tracing the first religions to hope and fear of unknown causes and arguing that polytheism came before monotheism.",
+      "excerpt": "As every enquiry, which regards Religion, is of the utmost importance, there are two questions in particular, which challenge our principal attention, to wit, that concerning it’s foundation in reason, and that concerning its origin in human nature. Happily, the first question, which is the most important, admits of the most obvious, at least, the clearest solution. The whole frame of nature bespeaks an intelligent author; and no rational enquirer can, after serious reflexion, suspend his belief a moment with regard to the primary principles of genuine Theism and Religion. But the other question, concerning the origin of religion in human nature, admits of some more difficulty.",
+      "url": "https://archive.org/details/fourdissertatio00humegoog"
     },
     {
       "title": "Dialogues Concerning Natural Religion",
       "year": 1779,
-      "synopsis": "Published after his death: three characters debate whether the order of the world proves a designer — and the case for design comes off badly.",
+      "synopsis": "The orthodox Demea, the empirical theist Cleanthes and the sceptic Philo debate whether the order of the world proves a designer, and Philo’s objections leave the argument badly damaged. Hume revised it over some twenty-five years; it appeared three years after his death.",
+      "excerpt": "This world, for aught he knows, is very faulty and imperfect, compared to a superior standard; and was only the first rude essay of some infant deity, who afterwards abandoned it, ashamed of his lame performance: it is the work only of some dependent, inferior deity; and is the object of derision to his superiors: it is the production of old age and dotage in some superannuated deity; and ever since his death, has run on at adventures, from the first impulse and active force which it received from him.",
       "url": "https://www.gutenberg.org/ebooks/4583"
     }
   ]

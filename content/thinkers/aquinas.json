@@ -7,42 +7,66 @@
   "deathYear": 1274,
   "coreBranch": "Theology",
   "hookQuote": "Grace does not destroy nature but perfects it.",
-  "shortSummary": "Thomas Aquinas joined Aristotle's philosophy to Christian theology in a vast, orderly synthesis, arguing that reason and faith are two roads to one truth.",
+  "shortSummary": "A Dominican friar and Paris master of theology who joined Aristotle’s philosophy to Christian doctrine, above all in the Summa Theologiae. He held that reason and faith cannot conflict, and his accounts of God, the soul and natural law remain central to Catholic thought.",
   "avatarUrl": "/media/portraits/aquinas-sVaXbYfrGcUmu4hygaYurG1xUgXHDC.jpg",
   "networkX": 57.333332,
   "networkY": 58,
   "taught": [],
   "influenced": [],
   "keyTakeaways": [
-    "Faith and reason are two roads to one truth; they cannot truly conflict.",
-    "God's existence can be shown by reason — the ‘five ways’.",
-    "The soul is the form of the body; a human being is one unified whole.",
-    "Natural law is reason's grasp of what fulfils human nature.",
-    "Grace does not destroy nature but perfects it."
+    "Faith and reason cannot truly conflict, because both come from God. An argument that seems to refute the faith must contain a mistake, and philosophy rightly used serves theology rather than threatening it.",
+    "God’s existence can be demonstrated from his effects. The ‘five ways’ argue from motion, efficient causation, contingency, degrees of perfection and the order of nature to a first cause that ‘everyone understands to be God’.",
+    "Some truths exceed reason. The Trinity and the Incarnation are known only by revelation, and revelation also teaches truths that reason can reach, since found by reason alone they ‘would only be known by a few, and that after a long time, and with the admixture of many errors’.",
+    "We know better what God is not than what he is. Words such as ‘good’ or ‘wise’ apply to God by analogy: neither in exactly the sense they have for creatures nor in an unrelated one.",
+    "In every creature essence and existence are distinct; only in God are they the same. Everything else receives its existence, which is why the world depends on God at every moment and not only at its beginning.",
+    "The soul is the form of the body. A human being is one substance, not a soul using a body, so each person has a single substantial form and an intellect of their own — against the Averroist view of one intellect for all.",
+    "Natural law is the rational creature’s share in God’s eternal law. Its first precept, that ‘good is to be done and pursued, and evil is to be avoided’, unfolds into further precepts that follow the natural inclinations of human beings.",
+    "Whether the world had a beginning cannot be proved by reason either way. Aquinas held that it did begin, but as a truth of faith, and thought it harmed the faith to defend it with weak demonstrations."
   ],
   "biography": [
-    "Thomas was born around 1225 at Roccasecca, his family's castle between Rome and Naples; his father was Landulf of Aquino, a minor noble. At five he was placed as an oblate at the great Benedictine abbey of Monte Cassino, his family hoping he would one day be its abbot. He studied at the University of Naples, where he met both the newly translated works of Aristotle and the new Dominican order of friars.",
-    "In 1244 he joined the Dominicans, to his family's fury: his brothers seized him on the road and held him at home for about a year to change his mind. He did not change it. He went on to study at Paris and Cologne under Albert the Great, whose students nicknamed the large, silent Thomas ‘the dumb ox’; Albert is said to have replied that the bellowing of this ox would one day be heard throughout the world.",
-    "He taught as a master of theology at Paris (1256–59 and 1268–72) and in Italy, and wrote at astonishing speed, sometimes dictating to several secretaries at once. His works fill dozens of volumes: commentaries on Aristotle and Scripture, disputed questions, the Summa contra Gentiles, and the unfinished Summa Theologiae, built as a long chain of questions, objections and replies.",
-    "Aquinas held that reason and faith cannot truly conflict, since both come from God. Reason can prove that God exists — his ‘five ways’ argue from motion, causation, contingency, degrees of perfection and the order of nature — while truths such as the Trinity are known only by revelation. Following Aristotle he held the soul to be the form of the body, and he set out a theory of natural law: morality is reason's grasp of what fulfils human nature.",
-    "On 6 December 1273, after an experience during Mass, he stopped writing, telling his secretary that everything he had written seemed like straw compared with what he had seen. He died on 7 March 1274 at the abbey of Fossanova, on his way to the Council of Lyon. Some of his positions were caught up in the Paris condemnations of 1277, but he was canonised in 1323, named a Doctor of the Church in 1567, and in 1879 Pope Leo XIII made his thought the foundation of Catholic philosophical teaching."
+    "Thomas was born around 1225 at Roccasecca, the castle of the Aquino family halfway between Rome and Naples, the youngest of at least nine children of a well-to-do noble family. At about five he was placed at the Benedictine abbey of Monte Cassino, where he received his early education; his parents probably hoped he would one day become its abbot. In 1239 he went to the University of Naples, where he studied the liberal arts and read the works of Aristotle that had recently been translated into Latin.",
+    "At Naples he was drawn to the Dominicans, a new order of friars devoted to preaching and study, and he received their habit in April 1244. His family opposed the choice: his brothers took him back to the family castle, where he was held for about a year. Later stories, many from the testimony gathered for his canonisation, add colourful details, such as his driving out with a burning brand a woman sent to tempt him. In 1245 his mother relented and he rejoined the order.",
+    "He studied in Paris and from 1248 in Cologne under Albert the Great, the leading Dominican advocate of joining Christian theology with Greek and Arabic philosophy. Early biographers tell that fellow students called the large, quiet Thomas ‘the dumb ox’. In 1252 Albert chose him for advanced study in theology at Paris, where he lectured on the Bible and Peter Lombard’s Sentences. In 1256, younger than the statutes allowed, he became a master of theology and held a Dominican chair until 1259.",
+    "He then spent about a decade in Italy, teaching at Naples, Orvieto and Rome, where he completed the Summa contra Gentiles and began the Summa Theologiae. In 1268 he returned to Paris for an unusual second term as master. There he wrote On the Unity of the Intellect (1270) against those who held that all human beings share one intellect, a short treatise On the Eternity of the World, and commentaries on most of Aristotle’s major works. In 1272 he returned to Naples. In about twenty years of writing he left more than eight million words.",
+    "Aquinas held that reason can prove some truths about God and that revelation teaches others. The Summa Theologiae opens with ‘five ways’ of showing that God exists, arguing from motion, causation, contingency, degrees of perfection and the ordered activity of nature to a first cause. He rejected Anselm’s ontological argument. Reason can go on to show that this first cause is simple, perfect, eternal and one, but it cannot reach the Trinity or the Incarnation, and even what it can know of God it knows imperfectly: words are said of God only by analogy.",
+    "He built on Aristotle while changing him. In every creature what a thing is (its essence) differs from the fact that it is (its existence); in God alone the two are identical. The human soul is the single substantial form of the body, so a person is one thing rather than a soul lodged in a body, though the intellect can survive death. In ethics, happiness is the last end of human life, reached through the virtues and finally through the vision of God, and natural law is the share of the eternal law that human reason grasps, beginning from the precept that good is to be done and evil avoided.",
+    "In December 1273, after an experience during Mass, he stopped writing, leaving the Summa Theologiae unfinished. According to testimony given at his canonisation inquiry, he told his companion Reginald of Piperno that everything he had written seemed like straw compared with what had been revealed to him. Summoned to the Second Council of Lyon, he died on the journey, at the Cistercian abbey of Fossanova, on 7 March 1274.",
+    "Some of his teachings were controversial. Among the 219 propositions condemned in Paris in 1277 were several that seemed to touch his views, and later that month the Archbishop of Canterbury, Robert Kilwardby, condemned two of his distinctive doctrines at Oxford. He was canonised on 18 July 1323, and in 1325 the bishop of Paris declared that the 1277 condemnation did not apply to his teaching. Pope Pius V named him a Doctor of the Church in 1567, and in 1879 Leo XIII’s encyclical Aeterni Patris made his thought the model for Catholic philosophy. In the twentieth century Jacques Maritain, Étienne Gilson, Elizabeth Anscombe and Alasdair MacIntyre drew on him in different ways."
   ],
   "importantWorks": [
     {
       "title": "On Being and Essence",
       "year": 1256,
-      "synopsis": "A short early treatise distinguishing what a thing is (its essence) from the fact that it is (its existence) — identical only in God."
+      "synopsis": "A short early treatise, written while he was a bachelor in Paris, on the basic terms of metaphysics. It argues that in every creature essence and existence are distinct, and that only in God are they the same."
+    },
+    {
+      "title": "Disputed Questions on Truth",
+      "year": 1259,
+      "synopsis": "His first and largest set of disputed questions, from his first term as master in Paris: 29 questions on truth, knowledge, providence, conscience, the will and grace."
     },
     {
       "title": "Summa contra Gentiles",
-      "year": 1264,
-      "synopsis": "A defence of Christian belief that argues from reason, for readers who do not accept Scripture: God, creation, providence and salvation."
+      "year": 1265,
+      "synopsis": "A defence of Christian belief that argues as far as possible from reason alone: God, creation, providence and human happiness in three books, then the truths known only by revelation in a fourth.",
+      "excerpt": "The natural dictates of reason must certainly be quite true: it is impossible to think of their being otherwise. Nor again is it permissible to believe that the tenets of faith are false, being so evidently confirmed by God. Since therefore falsehood alone is contrary to truth, it is impossible for the truth of faith to be contrary to principles known by natural reason.",
+      "url": "https://archive.org/details/OfGodAndHisCreatures"
+    },
+    {
+      "title": "On the Unity of the Intellect against the Averroists",
+      "year": 1270,
+      "synopsis": "A polemic against masters at Paris who followed Averroes in holding that all human beings share a single intellect. Aquinas argues from Aristotle’s own text that each person has an intellect of their own."
+    },
+    {
+      "title": "On the Eternity of the World",
+      "year": 1271,
+      "synopsis": "A short treatise arguing that reason cannot prove that the world had a beginning, nor that it did not: a world created by God yet without beginning involves no contradiction."
     },
     {
       "title": "Summa Theologiae",
       "year": 1273,
-      "synopsis": "His unfinished masterpiece: a systematic theology in thousands of articles, including the five ways and the treatise on law.",
-      "url": "https://www.newadvent.org/summa/"
+      "synopsis": "His unfinished masterpiece, written for beginners in theology: thousands of articles on God, creation, human nature, happiness, law, the virtues, Christ and the sacraments, each set out as objections, a reply and answers.",
+      "excerpt": "The fifth way is taken from the governance of the world. We see that things which lack intelligence, such as natural bodies, act for an end, and this is evident from their acting always, or nearly always, in the same way, so as to obtain the best result. Hence it is plain that not fortuitously, but designedly, do they achieve their end. Now whatever lacks intelligence cannot move towards an end, unless it be directed by some being endowed with knowledge and intelligence; as the arrow is shot to its mark by the archer. Therefore some intelligent being exists by whom all natural things are directed to their end; and this being we call God.",
+      "url": "https://www.gutenberg.org/ebooks/17611"
     }
   ]
 }

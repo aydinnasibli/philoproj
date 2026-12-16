@@ -7,7 +7,7 @@
   "deathYear": 1650,
   "coreBranch": "Epistemology",
   "hookQuote": "I think, therefore I am.",
-  "shortSummary": "Descartes doubted everything he could, found one certainty — ‘I think, therefore I am’ — and rebuilt knowledge on it, launching modern philosophy and coordinate geometry.",
+  "shortSummary": "A French philosopher and mathematician who doubted everything he could, found one certainty in ‘I think, therefore I am’, and tried to rebuild knowledge on it. His dualism of mind and matter, mechanical physics and algebraic geometry shaped modern philosophy and science.",
   "avatarUrl": "/media/portraits/descartes-3YMhDTC8jwcq3TAd7zT2wc1Xq4D0Rd.jpg",
   "networkX": 59.77778,
   "networkY": 78,
@@ -24,23 +24,45 @@
     {
       "thinker": "spinoza",
       "strength": "strong"
+    },
+    {
+      "thinker": "sartre",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "Doubt everything that can be doubted, to find what cannot be.",
-    "I think, therefore I am: the thinking self is the first certainty.",
-    "Accept as true only what you perceive clearly and distinctly.",
-    "Mind and body are distinct substances — one thinks, the other is extended.",
-    "Nature can be described with mathematics, like a great machine."
+    "Begin by doubting whatever can be doubted. Descartes set aside the senses, the waking world and even mathematics, not because he believed them false, but to find something so certain that no doubt could touch it.",
+    "‘I think, therefore I am’: a mind deceived about everything else must still exist while it thinks. This first certainty, reached from within, became the foundation on which he rebuilt knowledge.",
+    "Whatever is perceived clearly and distinctly is true, because a perfect God would not deceive us. The guarantee makes all knowledge depend on proving God, and critics from Arnauld onward asked whether the reasoning runs in a circle.",
+    "Mind and body are distinct substances: the mind thinks and has no extension, the body is extended and does not think. How two such different things act on each other was the question Princess Elisabeth pressed on him, and it became the mind–body problem.",
+    "The physical world is matter in motion. Size, shape and motion, governed by laws of nature, explain everything material from the planets to animal bodies, so the ‘substantial forms’ and hidden qualities of scholastic science can be dropped.",
+    "A good mind is not enough; ‘the prime requisite is rightly to apply it’. The Discourse gives four rules: accept only what is clearly known, divide each difficulty into parts, proceed in order from simple to complex, and review everything so that nothing is left out.",
+    "Algebra and geometry can be joined. In the Geometry curves are expressed as equations relating lengths, so geometrical problems can be solved by calculation — the basis of what came to be called Cartesian coordinates.",
+    "The passions should be governed, not rooted out. They arise from the union of soul and body and are good in their nature; wisdom lies in mastering them so that the evils they cause become bearable."
   ],
   "biography": [
-    "René Descartes was born on 31 March 1596 at La Haye in Touraine, a town now named Descartes after him. His mother died when he was a year old. He studied at the Jesuit college of La Flèche, where he loved mathematics for the certainty of its reasoning, and then took a law degree at Poitiers.",
-    "Wanting to read ‘the great book of the world’, he joined the army of Maurice of Nassau in the Netherlands in 1618 and there met the scientist Isaac Beeckman, who rekindled his interest in mathematics and physics. On the night of 10 November 1619, alone in a stove-heated room in Germany, he had three dreams that convinced him his mission was to found a unified science on reason.",
-    "From 1628 he lived in the Dutch Republic, changing address often to guard his privacy. He withheld his treatise on physics, The World, after hearing of Galileo's condemnation in 1633. In 1637 he published the Discourse on the Method with three essays — on optics, meteorology and geometry; the Geometry introduced the coordinates that unite algebra and geometry. The Meditations on First Philosophy (1641) appeared with objections from Hobbes, Gassendi, Arnauld and others, and his replies.",
-    "His method was radical doubt: reject anything open to the slightest doubt — the senses, which sometimes deceive; even mathematics, since an evil demon might be deceiving him. One thing survives: while he doubts, he is thinking, and so he exists. From this ‘I think, therefore I am’ he argued to a God who is no deceiver, and so to the reliability of clear and distinct ideas. Mind, a thinking thing, is wholly distinct from body, an extended thing — a dualism that left later philosophy the ‘mind–body problem’.",
-    "He corresponded with Princess Elisabeth of Bohemia, whose sharp questions about how mind and body interact led to his Passions of the Soul (1649). That year Queen Christina of Sweden invited him to Stockholm to teach her philosophy at five in the morning. In the hard winter he fell ill with pneumonia and died on 11 February 1650. His rationalism, mechanical physics and mathematics shaped Spinoza, Leibniz, Locke and the whole of modern thought."
+    "René Descartes was born on 31 March 1596 in his grandmother’s house at La Haye in Touraine, a town since renamed Descartes. His father, Joachim, was a lawyer and a counsellor in the Parliament of Brittany at Rennes; his mother, Jeanne Brochard, died in childbirth when he was thirteen months old, and he was brought up by his grandmother. In 1606 or 1607 he entered the new Jesuit college of La Flèche, where the curriculum followed Aristotle and included mathematics, and in 1616 he took a law degree at Poitiers. He never practised law.",
+    "Instead he became a gentleman soldier. In 1618 he went to Breda to serve Prince Maurice of Nassau, and there met the Dutch scholar Isaac Beeckman, who drew him into applying mathematics to physical problems. In 1619 he joined the army of Maximilian of Bavaria. On the night of 10 November 1619, shut in a stove-heated room in southern Germany, he had three dreams that he took as a call to reform all knowledge, beginning with philosophy. He travelled in the early 1620s, spent 1623–25 in Italy, and then lived in Paris among the mathematicians around Marin Mersenne, his lifelong correspondent. There he found the sine law of refraction and worked on the Rules for the Direction of the Mind, which he abandoned unfinished in 1628.",
+    "Late in 1628 he moved to the Dutch Republic, where he lived for most of the next twenty years, changing address often to protect his privacy. He set out to explain ‘the whole of physics’ in The World, but in 1633, on hearing that Galileo had been condemned in Rome, he withheld it; it appeared only in 1664. In 1635 his housekeeper Helena Jans bore him a daughter, Francine, whose death in 1640 grieved him greatly. In 1637 he published anonymously, in French, the Discourse on the Method together with three essays, the Dioptrics, the Meteorology and the Geometry. The Geometry showed how curves could be described by algebraic equations.",
+    "His metaphysics appeared in Latin in the Meditations on First Philosophy (1641), printed with objections from Hobbes, Gassendi, Arnauld, Mersenne and others, and his replies. The method is doubt. He sets aside whatever can be doubted: the senses, which sometimes deceive; the waking world, which dreams can imitate; even mathematics, since a powerful deceiver might mislead him. One thing resists: as long as he thinks, he exists. From this first certainty he argues that God exists and is no deceiver, so that whatever he perceives clearly and distinctly is true. Arnauld objected that the argument is circular, since clear and distinct perception is used to prove the God who guarantees it.",
+    "On this basis he divided created reality into two kinds of substance. Mind is a thinking thing without extension; body is extended and does not think. The physical world, human and animal bodies included, is matter whose real properties are size, shape and motion, governed by laws of nature that God sustains; the qualities and ‘substantial forms’ of the schools are not needed. The Principles of Philosophy (1644) set out the whole system as a textbook meant to replace Aristotle in the schools. Its French translation of 1647 compares philosophy to a tree whose roots are metaphysics, whose trunk is physics, and whose branches are medicine, mechanics and morals.",
+    "The new philosophy brought conflict. At Utrecht the theologian Gisbertus Voetius had the university condemn it in 1642. From 1643 Princess Elisabeth of Bohemia questioned him in letters about how an unextended soul could move a body, and their correspondence on the union of mind and body and on the emotions led to The Passions of the Soul (1649). It explains the passions through the movements of the ‘animal spirits’ and a small gland in the brain, and teaches how reason can master them.",
+    "In 1649 he accepted Queen Christina’s invitation to Stockholm, where she received him for philosophy lessons at five in the morning. He fell ill in February 1650, probably with pneumonia, and died on 11 February 1650, aged fifty-three. In 1663 his works were placed on the Catholic Index of Prohibited Books.",
+    "His physics remained influential into the eighteenth century and was taught by Cartesians such as Jacques Rohault, Pierre-Sylvain Régis and Nicolas Malebranche, while François Poulain de la Barre used his dualism to argue that the mind has no sex. Spinoza and Leibniz built their systems in argument with his, and Locke, Berkeley, Hume and Kant took up his project of examining the mind’s own powers before claiming knowledge of the world, though they reached different conclusions. His division of mind and matter left later philosophy the mind–body problem; in 1949 Gilbert Ryle attacked it as ‘the dogma of the Ghost in the Machine’, while Husserl and Sartre took the thinking subject as their starting point."
   ],
   "importantWorks": [
+    {
+      "title": "Rules for the Direction of the Mind",
+      "year": 1628,
+      "synopsis": "An unfinished early treatise that tries to generalise the method of mathematics into a route to certain knowledge in every field. It circulated in manuscript and was first printed in 1701.",
+      "excerpt": "In the subjects we propose to investigate, our inquiries should be directed, not to what others have thought, nor to what we ourselves conjecture, but to what we can clearly and perspicuously behold and with certainty deduce; for knowledge is not won in any other way. To study the writings of the ancients is right, because it is a great boon for us to be able to make use of the labours of so many men; and we should do so, both in order to discover what they have correctly made out in previous ages, and also that we may inform ourselves as to what in the various sciences is still left for investigation.",
+      "url": "https://archive.org/details/philosophicalwor01desc"
+    },
+    {
+      "title": "The World",
+      "year": 1633,
+      "synopsis": "His first full physics, explaining light, the heavens and the earth as matter in motion under a few laws. He withheld it after Galileo’s condemnation, and it was published only in 1664."
+    },
     {
       "title": "Discourse on the Method",
       "year": 1637,
@@ -52,23 +74,30 @@
     {
       "title": "Geometry",
       "year": 1637,
-      "synopsis": "An essay published with the Discourse that introduced coordinate geometry, uniting algebra and geometry."
+      "synopsis": "An essay published with the Discourse that treats geometrical problems algebraically, expressing curves as equations; the foundation of analytic geometry.",
+      "excerpt": "Any problem in geometry can easily be reduced to such terms that a knowledge of the lengths of certain straight lines is sufficient for its construction. Just as arithmetic consists of only four or five operations, namely, addition, subtraction, multiplication, division and the extraction of roots, which may be considered a kind of division, so in geometry, to find required lines it is merely necessary to add or subtract other lines …",
+      "url": "https://archive.org/details/geometryofrene00desc"
     },
     {
       "title": "Meditations on First Philosophy",
       "year": 1641,
-      "synopsis": "Six days of meditation: radical doubt, the certainty of the thinking self, proofs of God, and the real distinction of mind and body.",
+      "synopsis": "Six meditations that move from radical doubt to the certainty of the thinking self, proofs of God, and the real distinction of mind and body, published with objections and replies.",
+      "excerpt": "But there is I know not what sort of Deceivour very powerful and very crafty, who always strives to deceive Me; without Doubt therefore I am, if he can decieve me; And let him Deceive me as much as he can, yet he can never make me not to Be, whilst I think that I am. Wherefore I may lay this down as a Principle, that whenever this sentence I am, I exist, is spoken or thought of by Me, ’tis necessarily True.",
       "url": "https://www.gutenberg.org/ebooks/70091"
     },
     {
       "title": "Principles of Philosophy",
       "year": 1644,
-      "synopsis": "His whole system as a textbook, from the first certainty of the self to a mechanical physics of matter in motion."
+      "synopsis": "His whole system as a textbook in numbered articles, from the first certainty of the self to the laws of motion and a mechanical account of the heavens and the earth.",
+      "excerpt": "Thus, all Philosophy is like a tree, of which Metaphysics is the root, Physics the trunk, and all the other sciences the branches that grow out of this trunk, which are reduced to three principal, namely, Medicine, Mechanics, and Ethics. By the science of Morals, I understand the highest and most perfect which, presupposing an entire knowledge of the other sciences, is the last degree of wisdom. But as it is not from the roots or the trunks of trees that we gather the fruit, but only from the extremities of their branches, so the principal utility of philosophy depends on the separate uses of its parts, which we can only learn last of all.",
+      "url": "https://www.gutenberg.org/ebooks/4391"
     },
     {
       "title": "The Passions of the Soul",
       "year": 1649,
-      "synopsis": "Written after his letters with Princess Elisabeth: how the emotions arise from the union of mind and body, and how reason can govern them."
+      "synopsis": "Written after his letters with Princess Elisabeth: how the emotions arise from the union of mind and body, and how reason can govern them.",
+      "excerpt": "For the rest, the soul may have pleasures of its own, but as to those which are common to it and the body, they depend entirely on the passions, so that the men whom they can most move are capable of partaking most of enjoyment in this life. It is true that such men may also find most bitterness when they do not know how to employ them well, or fortune is contrary to them. But the principal use of prudence or self-control is that it teaches us to be masters of our passions, and to so control and guide them that the evils which they cause are quite bearable, and that we even derive joy from them all.",
+      "url": "https://archive.org/details/philosophicalwor01desc"
     }
   ]
 }

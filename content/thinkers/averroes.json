@@ -6,8 +6,8 @@
   "birthYear": 1126,
   "deathYear": 1198,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Truth does not contradict truth.",
-  "shortSummary": "Ibn Rushd of Córdoba — Averroes to Latin readers — wrote the great commentaries on Aristotle and argued that philosophy and revealed religion, rightly understood, cannot conflict.",
+  "hookQuote": "Truth cannot contradict truth.",
+  "shortSummary": "An Andalusian judge, physician and philosopher whose commentaries on nearly all of Aristotle made him ‘the Commentator’ for medieval Europe. He argued that Islamic law commands philosophy for those able to pursue it, and that demonstrated truth cannot conflict with revelation.",
   "avatarUrl": "/media/portraits/averroes-CjIkQAQnS83bRNgUhQl2zP0M9JmgIG.jpg",
   "networkX": 54.88889,
   "networkY": 30,
@@ -19,35 +19,64 @@
     }
   ],
   "keyTakeaways": [
-    "Truth does not contradict truth: sound reasoning and true revelation agree.",
-    "When reason requires it, Scripture's outward meaning may be read allegorically.",
-    "Religious law itself commands those able to do so to study nature by reason.",
-    "Natural causes are real; to deny them is to destroy knowledge.",
-    "Aristotle is the surest guide to what human reason can know."
+    "Truth cannot contradict truth: the revealed Law is true and demonstration yields truth, so the two cannot really conflict. An apparent clash means that a text has been read too literally, not that reason or faith must be given up.",
+    "Philosophy is a religious duty for those able to pursue it. The Decisive Treatise argues, as a legal ruling, that the Qur’an’s call to reflect on creation obliges qualified people to learn demonstration, even from the books of non-Muslim ancients.",
+    "Scripture speaks to everyone in the way each can follow: by demonstration to philosophers, by dialectic to theologians and by rhetoric to most people. Interpretations that depart from the literal sense belong to the learned and should not be spread among the public.",
+    "Natural causes are real. Against al-Ghazālī’s view that God directly creates every event, things act through their own natures, and to deny real causes would abolish definitions and with them all knowledge.",
+    "The world is eternal yet caused. An unchanging First Cause cannot start acting after an eternity of inaction, so the world it moves must always have existed while depending on it.",
+    "In his final view there is one intellect for all humankind: the power by which we understand is a single, eternal substance, and each person’s thoughts are their own only through the images they supply to it. The thesis made ‘Averroism’ a byword in Latin Europe.",
+    "Aristotle is the surest guide to what reason can know. Ibn Rushd’s commentaries try to recover what Aristotle actually meant, and often criticise Avicenna for departing from it.",
+    "Law needs principles as well as cases. His Distinguished Jurist’s Primer traces the disagreements of the law schools back to the rules behind them, so that a judge can reason about cases no book foresaw."
   ],
   "biography": [
-    "Abū al-Walīd Muḥammad ibn Aḥmad ibn Rushd was born in 1126 in Córdoba, in Muslim al-Andalus, into a family of distinguished jurists; his grandfather had been the city's chief judge. He studied law, theology, medicine and philosophy, and became an authority on Maliki jurisprudence.",
-    "Around 1169 his friend the philosopher Ibn Tufayl presented him to the Almohad caliph Abu Yaqub Yusuf, who complained that Aristotle's works were obscure and wished someone would explain them. Ibn Rushd took on the task. While serving as judge in Seville and Córdoba and as physician to the caliph, he produced a vast series of commentaries — short, middle and long — on nearly all of Aristotle's works, as well as a major medical encyclopedia.",
-    "In the Decisive Treatise he argued, as a jurist, that the Qur'an commands those capable of it to study the world through demonstrative reasoning, and that where such reasoning conflicts with the apparent sense of Scripture, the text should be interpreted — for truth does not contradict truth. In The Incoherence of the Incoherence he answered al-Ghazali's famous attack on the philosophers point by point, defending natural causation and the eternity of the world.",
-    "Around 1195 he fell from favour: his books were burned and he was banished to Lucena, perhaps to placate conservative scholars at a time of war. He was soon restored, and died in Marrakesh in 1198.",
-    "His influence faded in the Islamic world, but in Latin translation his commentaries transformed European thought. For the scholastics he was simply ‘the Commentator’, as Aristotle was ‘the Philosopher’. A group of ‘Latin Averroists’ at Paris, including Siger of Brabant, defended doctrines such as a single intellect shared by all humans, which Aquinas attacked and the Bishop of Paris condemned in 1270 and 1277. Raphael painted him into The School of Athens."
+    "Abū al-Walīd Muḥammad ibn Aḥmad ibn Rushd was born in Córdoba, in Muslim al-Andalus, in 1126, into a family of judges and scholars of the Mālikī school of law. His grandfather and namesake, who died that year, had been chief judge of Córdoba under the Almoravid dynasty and wrote on law, so Arabic sources call the philosopher ‘the grandson’; his father was also a judge. ‘Averroes’ is the Latin corruption of his name. He left no autobiography, and much of his life is obscure: his biographers name his teachers in law, theology and medicine but say little about how he learned philosophy.",
+    "He was about twenty-two when the Almohads, a Berber reform movement from the Maghreb, came to power in North Africa and al-Andalus, and he made his career in their service. According to an account preserved by the historian ʿAbd al-Wāḥid al-Marrākushī, the philosopher Ibn Ṭufayl presented him to the Almohad ruler Abū Yaʿqūb Yūsuf (ruled 1163–84), who questioned him on whether the heavens were eternal. Ibn Ṭufayl later passed on the ruler’s complaint that Aristotle’s books were obscure and needed explaining, and Ibn Rushd took on the task. He was made judge of Seville in 1169, later served as a judge in Córdoba, and in the early 1180s succeeded Ibn Ṭufayl as the ruler’s physician.",
+    "Over four decades he wrote on law, theology, medicine and every branch of philosophy. His commentaries cover nearly all of Aristotle’s works and come in three kinds: short epitomes, middle paraphrases and, late in life, five long commentaries that quote and explain the text line by line. He believed that no one since Aristotle had added anything of weight to what Aristotle said. He also commented on Galen and, because Aristotle’s Politics had not reached Spain, on Plato’s Republic, and he wrote a textbook of medicine, the Kulliyyāt, and a handbook of comparative law, the Distinguished Jurist’s Primer. Many of these works survive only in medieval Hebrew or Latin translations.",
+    "Around 1179–80 he wrote three works on religion and philosophy. The Decisive Treatise asks, as a question of law, whether Islam permits the study of philosophy, and answers that it makes it obligatory for those able to do it, since the Qur’an commands reflection on creation and demonstration is the most perfect kind of reflection. Because truth cannot contradict truth, wherever a demonstrated conclusion conflicts with the apparent sense of Scripture the text must be interpreted, though such interpretations belong to the learned. The Exposition of the Methods of Proof attacks the arguments of the Ashʿarite theologians and finds in the Qur’an two proofs of God open to everyone: from providence and from creation.",
+    "The Incoherence of the Incoherence, written about 1180, answers al-Ghazālī’s Incoherence of the Philosophers, which had branded three philosophical theses as unbelief: the eternity of the world, the claim that God knows particulars only in a universal way, and the denial of bodily resurrection. Ibn Rushd replies point by point. Against al-Ghazālī’s view that God directly creates every event, he argues that things act through their own natures and that to deny real causes would abolish knowledge. He defends an eternal world moved by an eternal, unchanging First Cause, and holds that God knows the world as its cause, in a way that is neither universal nor particular.",
+    "In the Long Commentary on Aristotle’s De anima (about 1186) he reached his most controversial view: the material intellect, the power by which human beings understand, is a single, separate and eternal substance shared by all, and each person’s thoughts are their own because each supplies the images it works on. He wrote that the idea came to him only after long reflection. It seems to leave no room for the survival of each individual soul, though scholars disagree. His commentary on the Republic argues that women share the same nature as men and could serve as guardians and rulers, and it criticises the Almohad government of his own day.",
+    "Around 1195, for reasons that remain unclear, he fell from favour with the caliph Abū Yūsuf Yaʿqūb al-Manṣūr: his teaching was condemned, his books were burned and he was confined at Lucena, south-east of Córdoba. Accounts differ on whether he was fully restored before he died in Marrakesh in December 1198. His body was later taken back to Córdoba.",
+    "In the Islamic world his philosophy never matched Avicenna’s influence, though he had disciples and his works were read in North Africa and as far away as Safavid Iran. In Hebrew he became the main authority on Aristotle: Maimonides obtained his commentaries around 1190, and by 1340 nearly all of them had been translated. Latin translation began with Michael Scot around 1220, and by the 1230s he was known simply as ‘the Commentator’; Dante placed him in Limbo as the author of the great commentary. Masters of the Paris arts faculty such as Siger of Brabant were called ‘Averroists’, Aquinas wrote On the Unity of the Intellect against them in 1270, and views associated with Ibn Rushd were condemned at Paris in 1270 and 1277. His commentaries were still printed with Aristotle’s works in the Venice editions of 1552 and 1562."
   ],
   "importantWorks": [
     {
+      "title": "General Principles of Medicine (al-Kulliyyāt)",
+      "year": 1169,
+      "synopsis": "A textbook of medical theory that ties medicine to Aristotle’s natural philosophy. It circulated in Latin translation as the Colliget."
+    },
+    {
       "title": "The Decisive Treatise",
+      "year": 1179,
+      "synopsis": "A legal ruling on philosophy: the religious Law commands those able to do so to study creation by demonstrative reasoning, and where demonstration conflicts with the literal sense of Scripture, the text is to be interpreted.",
+      "excerpt": "As this Law is true and leads to the consideration of the knowledge of God, we Muslims should believe that rational investigation is not contrary to Law, for truth cannot contradict truth, but verifies it and bears testimony to it. … But if the Law speaks of it, either it will agree with that which has been proved by inference, or else it will disagree with it. If it is in agreement it needs no comment, and if it is opposed to the Law, an interpretation is to be sought.",
+      "url": "https://www.gutenberg.org/ebooks/65708"
+    },
+    {
+      "title": "Exposition of the Methods of Proof",
       "year": 1180,
-      "synopsis": "A legal ruling on philosophy: religious law commands the study of nature by reason, and true reasoning cannot contradict revelation.",
+      "synopsis": "A critique of Ashʿarite theology that sets out the arguments for God’s existence, unity and attributes which, he argues, the Qur’an itself offers to every reader: from providence and from creation.",
+      "excerpt": "We would say that the method which the Divine Book has adopted, and by which it has invited all to believe, is, when thoroughly investigated from the Quran, dependent upon two principles. The one is a knowledge of God’s solicitude for man, and the creation of everything for his sake. We would call this the argument of solicitude. The second is the creation of the essences of the existent things, as for example, the creation of life in the minerals, and feeling and intelligence. We would call this method the “argument of creation.”",
       "url": "https://www.gutenberg.org/ebooks/65708"
     },
     {
       "title": "The Incoherence of the Incoherence",
       "year": 1180,
-      "synopsis": "A point-by-point reply to al-Ghazali's Incoherence of the Philosophers, defending causality, the eternity of the world and the philosophers' God."
+      "synopsis": "A point-by-point reply to al-Ghazālī’s Incoherence of the Philosophers, defending natural causation, the eternity of the world and the philosophers’ account of God’s knowledge."
     },
     {
-      "title": "Long Commentary on Aristotle's Metaphysics",
+      "title": "Long Commentary on Aristotle’s De Anima",
+      "year": 1186,
+      "synopsis": "A line-by-line commentary on Aristotle’s On the Soul, surviving whole only in Latin, in which he argues that a single intellect is shared by all human beings — the doctrine Latin Averroism made famous."
+    },
+    {
+      "title": "The Distinguished Jurist’s Primer",
+      "year": 1188,
+      "synopsis": "A handbook of Islamic law that compares the rulings of the Sunni schools and explains their disagreements by the principles behind them."
+    },
+    {
+      "title": "Long Commentary on Aristotle’s Metaphysics",
       "year": 1190,
-      "synopsis": "A line-by-line commentary on Aristotle's Metaphysics, one of the works that made him ‘the Commentator’ for Latin Europe."
+      "synopsis": "A line-by-line commentary on Aristotle’s Metaphysics, including his account of the First Cause and the celestial movers; one of the works that made him ‘the Commentator’ for Latin and Hebrew readers."
     }
   ]
 }
