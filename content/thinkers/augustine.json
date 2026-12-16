@@ -26,8 +26,20 @@
       "strength": "medium"
     },
     {
+      "thinker": "boethius",
+      "strength": "medium"
+    },
+    {
       "thinker": "descartes",
       "strength": "weak"
+    },
+    {
+      "thinker": "pascal",
+      "strength": "strong"
+    },
+    {
+      "thinker": "william-of-ockham",
+      "strength": "medium"
     },
     {
       "thinker": "wittgenstein",

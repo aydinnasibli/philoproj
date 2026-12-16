@@ -1,0 +1,89 @@
+{
+  "slug": "democritus",
+  "name": "Democritus",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -460,
+  "deathYear": -370,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Opinion says hot or cold, but the reality is atoms and empty space.",
+  "shortSummary": "A Greek philosopher from Abdera in Thrace who, with his teacher Leucippus, founded atomism: the view that the world consists of nothing but indivisible bodies moving in empty space. He wrote on almost every subject and held that the aim of life is cheerfulness.",
+  "avatarUrl": "",
+  "networkX": 21.8889,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aristotle",
+      "strength": "medium"
+    },
+    {
+      "thinker": "epicurus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "francis-bacon",
+      "strength": "weak"
+    },
+    {
+      "thinker": "lucretius",
+      "strength": "medium"
+    },
+    {
+      "thinker": "marx",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Everything consists of atoms and void. Atoms — the word means ‘uncuttable’ — are solid, unchangeable and infinite in number, differing only in shape, arrangement, position and size; every change in the visible world is atoms combining and separating.",
+    "Against Parmenides, Democritus held that ‘what is not’ — empty space — exists no less than what is. The void gives atoms room to move, so change and plurality are possible without anything coming from nothing or passing into nothing.",
+    "Sweet, bitter, hot, cold and colour exist only ‘by convention’; in reality there are atoms and void. This is the first clear statement of the gap between how things appear to us and how they are, later developed as the distinction between primary and secondary qualities.",
+    "There are two kinds of knowledge: a ‘dark’ one through the senses and a ‘genuine’ one through the intellect, which reaches what is too small to perceive. Yet the intellect draws its evidence from the senses, and some of his sayings deny that we know anything truly — a tension scholars still debate.",
+    "Nature has no purposes. Worlds form when a whirl gathers colliding atoms, and countless worlds arise and perish in the infinite void, all by necessity. Aristotle objected that this leaves out final causes; it became the model of mechanical explanation for later materialists.",
+    "The soul is a body too, made of fine, round, fire-like atoms spread through the living body. Perception happens when thin images streaming off objects reach the sense organs, so thinking and sensing are physical processes like any other.",
+    "The goal of life is euthymia, ‘cheerfulness’: a calm and steady state of soul, undisturbed by fear. It comes from moderation in pleasure and a balanced life rather than from wealth or luck, and it anticipates the ethics of tranquillity of later Greek schools.",
+    "Many ethical and political sayings survive under his name, among them that poverty in a democracy is as much better than prosperity under despots as freedom is better than slavery. Their authenticity is partly disputed, but they show he thought about law, conscience and the city."
+  ],
+  "biography": [
+    "Democritus was born in Abdera, a prosperous Greek city on the coast of Thrace, probably around 460 BC. The chronographer Apollodorus placed his birth in 460–457 BC, while Thrasyllus put it about ten years earlier; some sources call him a Milesian. Diogenes Laertius gives his father’s name as Hegesistratus, Damasippus or Athenocritus, and says the family was rich enough to entertain the Persian king Xerxes on his march through Abdera in 480 BC, leaving Magi and Chaldaeans behind to teach the boy — a story the dates make hard to believe. Democritus himself wrote, in his Little World-System, that he was a young man when Anaxagoras was old, and forty years his junior.",
+    "His teacher, or older associate, was Leucippus, of whom almost nothing is known; Aristotle and Theophrastus name him as the founder of atomism, while Epicurus is said to have denied that he ever existed. Their contributions are hard to separate, but the developed atomist system is usually credited to Democritus. He is said to have taken his share of the family estate in money and spent it on travel — to Egypt, to Persia and, according to less reliable reports, to India and Ethiopia. He visited Athens but made no mark there: ‘I came to Athens and no one knew me,’ he is reported to have said. Plato, who discusses many earlier thinkers, never mentions him by name.",
+    "He was a prolific writer. In the first century AD Thrasyllus catalogued some seventy works under his name, grouped by subject into ethics, natural philosophy, mathematics, music and literature, and technical arts such as medicine, farming and warfare. None survives. His views are known from Aristotle and Theophrastus, from later writers such as Sextus Empiricus, Diogenes Laertius and Simplicius, and from many short ethical sayings preserved chiefly in the fifth-century anthology of Stobaeus, some of doubtful authenticity. He lived to a great age — reports range from about ninety to 109 — and is conventionally said to have died around 370 BC. The story that he blinded himself to think undistracted is a legend.",
+    "Atomism was a reply to Parmenides, who had argued that what is not cannot be, so that nothing can come into being, change or be many. The atomists agreed that nothing comes from nothing and that what is cannot perish, but held that the void, ‘what is not’, exists just as much as what is. Reality is made of atoms — solid, indivisible, unchangeable bodies, infinite in number and varied in shape — moving in an infinite void. According to Aristotle they differ in shape, arrangement and position, as A differs from N, AN from NA, and Z from N; they also differ in size, though whether Democritus gave them weight is disputed. Atoms collide, rebound and become entangled, and every coming to be is a combining of atoms, every perishing a dispersal.",
+    "There was no beginning to atomic motion and no design behind it. A whirl gathers atoms in a region of the void and forms a world; there are countless worlds, coming into being and perishing, some without sun or moon. Everything happens by necessity, and Aristotle complained that Democritus explained things without reference to purposes. The soul too is physical, made of fine spherical atoms like those of fire, and perception occurs when thin films or images flowing off objects strike the sense organs, an account preserved in detail in Theophrastus’ On the Senses.",
+    "From this physics came a sharp view of knowledge. Tastes, colours and temperatures exist ‘by convention’, in how things affect us; in reality there are only atoms and void. In a work called the Canons, Sextus Empiricus reports, Democritus distinguished a ‘dark’ knowledge through the senses from a ‘genuine’ one through the intellect, which takes over where the senses can discern nothing finer. Other sayings sound sceptical — ‘in reality we know nothing, for truth is in the depths’ — and scholars disagree about how far his doubts went. In ethics he made the goal of life euthymia, ‘cheerfulness’, a calm and stable condition of soul reached through moderation. He also worked in mathematics: Archimedes credits him with first stating, without proof, that a cone is one third of the cylinder with the same base and height.",
+    "Aristotle discussed Democritus at length and with respect, praising him for arguing from considerations proper to natural science and writing a monograph on him, now lost except for a passage quoted by Simplicius. A line of followers carried his ideas on: Metrodorus of Chios; Anaxarchus, who accompanied Pyrrho with Alexander’s army; and Nausiphanes, who taught Epicurus. Epicurus rebuilt atomism as the basis of an ethics of tranquillity, and Lucretius set it out in Latin verse. Later writers, among them Seneca and Juvenal, made him the ‘laughing philosopher’ who mocked human folly, set against the weeping Heraclitus; Robert Burton published The Anatomy of Melancholy in 1621 as ‘Democritus Junior’.",
+    "Atomism was revived in the seventeenth century, when Francis Bacon praised the school of Democritus for dissecting nature and Pierre Gassendi restored Epicurean atomism to respectability. In 1841 Karl Marx wrote his doctoral dissertation on the difference between the Democritean and Epicurean philosophy of nature. When John Dalton took up the word ‘atom’ for his chemical theory in the early nineteenth century, he gave it a very different meaning. Democritus’ deeper legacy is the idea that the world we perceive can be explained by unseen bodies obeying necessity, without purposes or gods."
+  ],
+  "importantWorks": [
+    {
+      "title": "Little World-System",
+      "year": 0,
+      "synopsis": "Lost. Apparently a companion to the Great World-System; Diogenes Laertius reports that in it Democritus called himself forty years younger than Anaxagoras. Its contents are otherwise uncertain."
+    },
+    {
+      "title": "On Cheerfulness",
+      "year": 0,
+      "synopsis": "Lost. The ethical work (Peri euthymiēs) in which he presented a calm, steady state of soul as the goal of life. Seneca, in On Tranquillity of Mind, called it an excellent book and rendered its key term as tranquillitas."
+    },
+    {
+      "title": "Canons",
+      "year": 0,
+      "synopsis": "Lost. A work on the criteria of knowledge. Sextus Empiricus quotes from it the distinction between ‘dark’ knowledge through the senses and ‘genuine’ knowledge through the intellect, which grasps what is too fine for the senses."
+    },
+    {
+      "title": "Confirmations",
+      "year": 0,
+      "synopsis": "Lost. According to Sextus Empiricus, Democritus promised in it to give the senses authority as evidence but ended by condemning them, saying that we know nothing firmly and that what we perceive changes with the state of our bodies."
+    },
+    {
+      "title": "On Forms",
+      "year": 0,
+      "synopsis": "Lost. Sextus Empiricus quotes from it some of Democritus’ most sceptical sayings: that by this rule a human being must recognise that he is cut off from reality, and that opinion is for each person something that flows in from outside."
+    },
+    {
+      "title": "Great World-System",
+      "year": 0,
+      "synopsis": "Lost. An account of how worlds form from atoms in the void, listed among Democritus’ works by Thrasyllus but attributed by Theophrastus and his followers to Leucippus. It stands for the joint cosmology of the two atomists."
+    }
+  ]
+}

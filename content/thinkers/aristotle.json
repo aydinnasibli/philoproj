@@ -26,6 +26,18 @@
       "strength": "strong"
     },
     {
+      "thinker": "avicenna",
+      "strength": "strong"
+    },
+    {
+      "thinker": "boethius",
+      "strength": "strong"
+    },
+    {
+      "thinker": "cicero",
+      "strength": "weak"
+    },
+    {
       "thinker": "francis-bacon",
       "strength": "weak"
     },
@@ -38,12 +50,20 @@
       "strength": "strong"
     },
     {
+      "thinker": "maimonides",
+      "strength": "strong"
+    },
+    {
       "thinker": "marx",
       "strength": "medium"
     },
     {
       "thinker": "plotinus",
       "strength": "medium"
+    },
+    {
+      "thinker": "william-of-ockham",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [

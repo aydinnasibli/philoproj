@@ -1,0 +1,73 @@
+{
+  "slug": "william-of-ockham",
+  "name": "William of Ockham",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1287,
+  "deathYear": 1347,
+  "coreBranch": "Logic",
+  "hookQuote": "Plurality is never to be posited without necessity.",
+  "shortSummary": "An English Franciscan logician and theologian, the leading nominalist of the Middle Ages, who held that only individual things exist and gave his name to ‘Ockham’s razor’. Accused of heresy, he fled the pope’s court in 1328 and spent his last years in Munich writing against papal power.",
+  "avatarUrl": "",
+  "networkX": 57.6389,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Only individual things exist. Universals such as ‘man’ or ‘whiteness’ are not natures shared by things but concepts in the mind, each of which signifies many individuals; this nominalism rejected the realism of Duns Scotus and most earlier scholastics.",
+    "‘Plurality is never to be posited without necessity.’ Ockham did not invent this principle of economy, but he used it so often that it became known as his razor: nothing should be assumed unless it is self-evident, known by experience, or proved by the authority of Scripture.",
+    "Thought is itself a kind of language. Concepts are natural signs with their own grammar, and spoken and written words signify only by being subordinated to them by convention; many metaphysical puzzles arise from misunderstanding how terms signify and what they stand for in a sentence.",
+    "Of Aristotle’s ten categories, only substance and quality name really distinct kinds of thing. Quantity, relation, motion and time are not extra entities: terms for them are ‘connotative’, signifying substances and qualities while referring indirectly to others.",
+    "Through ‘intuitive cognition’ the intellect knows directly whether a thing exists and what it is like, with no intermediary ‘species’ standing between mind and object. Knowledge of contingent fact thus rests on direct acquaintance with individual things.",
+    "God can do anything that does not involve a contradiction. Ockham’s use of the distinction between God’s absolute power and the order he has actually established stresses that the world and its laws are contingent, so that how things are must be learned from experience rather than deduced.",
+    "Moral goodness lies first in the free act of the will. A good act is one willed in accordance with right reason, yet God is bound by nothing outside his own will; how these two strands fit together has made his ethics a subject of lasting debate.",
+    "The pope’s power is limited. Against John XXII, Ockham argued that a pope can fall into heresy, that secular rulers do not hold their authority from the papacy, and that the pope may not take away the rights and liberties that people have from God and nature."
+  ],
+  "biography": [
+    "William was born around 1287, probably in the village of Ockham in Surrey, south-west of London. The date is estimated backwards from later events, and nothing is known of his family. Some time between the ages of seven and thirteen he was given to the Franciscan order, the Greyfriars; the nearest Franciscan house was in London, and he probably had his early training there. By 1317 he was at Oxford, where he began the required two-year cycle of lectures on Peter Lombard’s Sentences, the standard textbook of theology. He took the first steps towards the degree of master of theology but never became a regent master, which is why he was later called the ‘Venerable Inceptor’, or beginner.",
+    "Probably in 1321 he returned to the London Greyfriars, where he lived alongside Walter Chatton and Adam Wodeham, both sharp critics of his views. Here he wrote much of his most important work, including the Quodlibetal Questions and, around 1323, the Summa of Logic. Meanwhile someone charged him with heresy at the papal court in Avignon. The former Oxford chancellor John Lutterell drew up a list of suspect passages from his Sentences commentary, though whether he was the original accuser is unclear. A commission of theologians was set up, and in May 1324 Ockham was summoned to Avignon. He never returned to England.",
+    "In Avignon he lived in the Franciscan convent, apparently with considerable freedom. The commission censured a number of his propositions, but his views were never officially condemned as heretical. Late in 1327 the minister general of the Franciscans, Michael of Cesena, arrived in Avignon in the midst of a dispute with Pope John XXII over apostolic poverty: the Franciscans held that Christ and the apostles had owned nothing, individually or in common, and John had rejected this in a series of bulls. At Michael’s request Ockham studied them and concluded that the pope was not merely wrong but a heretic. On the night of 26 May 1328 Michael, Ockham, Bonagratia of Bergamo and a few other friars fled Avignon and placed themselves under the protection of Louis IV of Bavaria, who was himself in conflict with the pope. They were excommunicated on 6 June 1328.",
+    "Around 1329 Louis returned to Munich with the fugitives, and Ockham spent the rest of his life there. He wrote nothing more on the logic and theology of his English years and turned to political polemic: The Work of Ninety Days (1332–34), the vast and unfinished Dialogue (begun around 1334) and A Short Discourse on Tyrannical Government (1341–42). He died in Munich on the night of 9–10 April 1347, at about sixty. The old story that he died of the Black Death is unlikely, since the plague seems not yet to have reached the city.",
+    "Ockham’s philosophy starts from the claim that everything that exists is individual. Universals are not common natures in things, as Duns Scotus had held, but concepts in the mind, natural signs that each signify many individuals. He worked this out in a theory of ‘mental language’: concepts combine into mental propositions with their own grammar, and spoken and written words signify by being conventionally subordinated to concepts. His theory of supposition, which explains what a term stands for in a given sentence, let him analyse statements apparently about universals, quantities or relations as statements about individual substances and qualities.",
+    "Ockham refused to posit any entity without reason, unless it was self-evident, known by experience or required by Scripture, and so reduced Aristotle’s categories to substance and quality, dropped the ‘species’ that earlier theories placed between the mind and its objects, and grounded knowledge of the world in intuitive cognition of individual things. Behind this lay a strong doctrine of divine omnipotence: God can do anything that is not contradictory, and could produce directly whatever he normally produces through secondary causes, so the order of nature is contingent and must be discovered by experience. Many propositions of natural theology, he held, cannot be strictly demonstrated and are known only by faith.",
+    "In ethics he placed moral value chiefly in free acts of will, and held that a virtuous act is one done in accordance with right reason because it is right reason, while insisting that God is under no obligation to anyone. In his political writings he defended the Franciscan claim that friars could use things without having any legal right to them, analysing the notion of a right with new care, and he argued that papal power is limited by the rights and liberties of others, that emperors do not receive their authority from the pope, and that a pope who falls into heresy can be judged by the Church.",
+    "His followers and opponents made ‘nominalism’ one of the main currents of late medieval thought. In 1339 and 1340 the arts faculty at Paris issued statutes against the teaching of his doctrines, yet the ‘modern way’ (via moderna) associated with him spread through the universities, carried by Pierre d’Ailly, Gabriel Biel and others; Martin Luther was trained at Erfurt in this tradition. The phrase ‘Ockham’s razor’ dates from the seventeenth century, and the familiar formula ‘entities must not be multiplied beyond necessity’ is not found in his works. A critical edition of his philosophical and theological writings was published at St Bonaventure, New York, between 1967 and 1988, and he is now studied both as a philosopher of language and as an early theorist of natural rights."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Sentences",
+      "year": 1317,
+      "synopsis": "Lectures on Peter Lombard’s Sentences given at Oxford from 1317; the first book survives in Ockham’s own revised version, the Ordinatio, and the other three as reports of the lectures. Here he set out his nominalism, his theory of cognition and his views on divine power, and stated the principle of economy later called his razor."
+    },
+    {
+      "title": "Treatise on Predestination and God’s Foreknowledge with Respect to Future Contingents",
+      "year": 1322,
+      "synopsis": "A short treatise of about 1321–24 on how God can know with certainty what free creatures will do, while their actions remain contingent. Ockham holds that God does know future contingents but admits that how he knows them cannot be clearly explained in this life."
+    },
+    {
+      "title": "Summa of Logic",
+      "year": 1323,
+      "synopsis": "His masterwork in logic, written around 1323–25: a systematic treatment of terms, propositions and arguments. It sets out the theory of mental language, signification, connotation and supposition on which his nominalism rests, and was widely studied in the later Middle Ages."
+    },
+    {
+      "title": "Quodlibetal Questions",
+      "year": 1324,
+      "synopsis": "Seven sets of questions from public disputations held mainly in London around 1321–24, on topics from the existence of God and intuitive cognition to quantity, relations and the categories. They contain some of the clearest statements of his ontology."
+    },
+    {
+      "title": "The Work of Ninety Days",
+      "year": 1332,
+      "synopsis": "A long reply, written in Munich between 1332 and 1334, to John XXII’s bull Quia vir reprobus. Defending Franciscan poverty, it distinguishes the mere use of things from rights of ownership and use, and is an important text in the history of the idea of rights."
+    },
+    {
+      "title": "Dialogue",
+      "year": 1334,
+      "synopsis": "An enormous, unfinished political work in the form of a conversation between a master and a student, begun around 1334. It examines heretical popes, the authority of councils and the relation between papal and imperial power, setting out many positions without always stating the author’s own."
+    },
+    {
+      "title": "A Short Discourse on Tyrannical Government",
+      "year": 1341,
+      "synopsis": "Written in 1341–42, it argues that the pope does not hold ‘fullness of power’ in temporal matters, that legitimate secular rule existed before and apart from the Church, and that the empire does not derive from the papacy."
+    }
+  ]
+}

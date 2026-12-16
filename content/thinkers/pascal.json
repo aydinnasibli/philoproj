@@ -1,0 +1,98 @@
+{
+  "slug": "pascal",
+  "name": "Blaise Pascal",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1623,
+  "deathYear": 1662,
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "The heart has its reasons, which reason does not know.",
+  "shortSummary": "A French mathematician, physicist and Christian writer who built a calculating machine, helped found the theory of probability and showed by experiment that the air has weight. His Provincial Letters and his posthumous Pensées, with its wager, probe the limits of reason and the human condition.",
+  "avatarUrl": "",
+  "networkX": 62.2222,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kierkegaard",
+      "strength": "weak"
+    },
+    {
+      "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "medium"
+    },
+    {
+      "thinker": "voltaire",
+      "strength": "medium"
+    },
+    {
+      "thinker": "william-james",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Human beings are at once great and wretched: ‘Man is but a reed, the most feeble thing in nature; but he is a thinking reed.’ The universe can crush us, but we know that we die and it does not, so our dignity lies in thought.",
+    "We know first principles — space, time, motion, number — by the ‘heart’, an immediate intuition, not by proof. ‘The heart has its reasons, which reason does not know’ is not a praise of feeling over thought but a claim that reason rests on what it cannot demonstrate.",
+    "The wager: since reason cannot settle whether God exists, and we must choose, compare what is at stake. ‘If you gain, you gain all; if you lose, you lose nothing.’ The argument is an early piece of reasoning about decisions under uncertainty.",
+    "Much of human activity is diversion, a way of not thinking about our condition and our death: ‘all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber’. Hunting, gambling and ambition are valued for the distraction, not the prize.",
+    "Man is suspended between two infinities, the infinitely large and the infinitely small, and can know neither the beginning nor the end of things. ‘The eternal silence of these infinite spaces frightens me’ voices the unease of a mind facing the boundless universe of the new science.",
+    "God is hidden: there is enough evidence for those who seek him and enough obscurity for those who do not. Only Christianity, with its doctrines of the fall and redemption, explains why human beings are both great and wretched, and Pascal meant to show this to sceptics.",
+    "The ‘geometrical mind’ reasons step by step from a few clear principles, while the ‘intuitive mind’ grasps at once many subtle principles that cannot be spelled out. Good judgement in life and in persuasion needs the second as much as the first.",
+    "In physics, authority counts for nothing; experiment and reason decide. His barometric experiments helped overturn the doctrine that nature abhors a vacuum, and his letters with Fermat in 1654 founded the mathematics of probability."
+  ],
+  "biography": [
+    "Blaise Pascal was born on 19 June 1623 at Clermont (now Clermont-Ferrand) in the Auvergne, the only son of Étienne Pascal, a senior magistrate in the local tax court, and Antoinette Begon, who died in 1626. His sisters were Gilberte, born in 1620, and Jacqueline, born in 1625. In 1631 Étienne moved the family to Paris and educated the children himself; Blaise never attended a school or university. Étienne belonged to the circle of the friar Marin Mersenne and took his son to its meetings while still a boy. At sixteen Blaise wrote a short Essay on Conics (1640), containing the theorem on hexagons inscribed in a conic that bears his name.",
+    "In 1640 the family settled in Rouen, where Étienne had been made royal commissioner for taxes. To ease his father’s calculations Pascal designed a mechanical calculator; after many prototypes it was presented in 1645. In January 1646 Étienne injured his hip and was treated by two brothers who followed the Abbé de Saint-Cyran, spiritual director of the convent of Port-Royal; through them the family took up the austere Augustinian piety later called Jansenism. Later that year Pascal repeated Torricelli’s experiment with a tube of mercury, publishing New Experiments Concerning the Vacuum in 1647. That September, in Paris, he met Descartes, who denied that a vacuum could exist. On 19 September 1648, at Pascal’s request, his brother-in-law Florin Périer took barometers up the Puy de Dôme and found the mercury lower at the summit, evidence that the column is held up by the weight of the air.",
+    "Étienne died in September 1651, and in January 1652 Jacqueline entered Port-Royal against her brother’s wishes. In the summer of 1654 he corresponded with Pierre de Fermat on how to divide the stakes in an interrupted game of chance, laying the foundations of the mathematics of probability. On the night of 23 November 1654 he had an intense religious experience, which he recorded in a short text, the Memorial, invoking the ‘God of Abraham, God of Isaac, God of Jacob, not of the philosophers and scholars’; he sewed it into his coat, where it was found after his death. In January 1655 he made a retreat at Port-Royal des Champs.",
+    "Early in 1656 the theologian Antoine Arnauld, Port-Royal’s leading defender, was condemned by the Sorbonne for his views on grace. On 23 January Pascal published anonymously the first of eighteen letters, later signed ‘Louis de Montalte’, which appeared until 24 March 1657. They mocked the manoeuvres against Arnauld and then attacked Jesuit casuists, quoting their manuals to show how their methods could excuse almost anything. The Provincial Letters were a great popular success, became a model of classical French prose, and were placed on the Index in 1657. In 1658 he returned to mathematics with a public challenge on the cycloid; Leibniz later said that one of Pascal’s papers from this work gave him the idea of the ‘characteristic triangle’ he used in developing the calculus.",
+    "From the mid-1650s he gathered notes for an apology for the Christian religion, addressed to sceptics and the indifferent. Seriously ill from 1659, he wrote little more for publication. Jacqueline died in October 1661, and he then broke with Arnauld and Pierre Nicole over how far Port-Royal could go in signing a formulary condemning propositions attributed to Jansen. In March 1662 he and the Duc de Roannez launched the first public coach service in Paris. He died at Gilberte’s house in Paris on 19 August 1662, aged thirty-nine; the nature of his long illness is uncertain.",
+    "The notes survived as hundreds of fragments, some sorted by Pascal into bundles. Their argument starts from the human condition rather than from proofs of God, which Pascal thought persuaded few. Human beings are a contradiction of greatness and wretchedness: lost between two infinities, ruled by imagination, custom and self-love, distracting themselves from death, yet able to know their own misery. Sceptics and dogmatists refute each other, and first principles are known by the ‘heart’. Only Christianity, with its doctrines of the fall and redemption, accounts for both sides of human nature, and it teaches a hidden God, found by those who seek him. The wager is addressed to someone who finds the evidence indecisive: an infinite gain against a finite loss favours belief, and practice can then help bring belief about. Pascal also distinguished three orders — bodies, minds and charity — each infinitely above the one before.",
+    "His science shows the same concern with method. In physics, he wrote, authority is useless and only experiment and reason decide; a hypothesis is refuted if it implies something false, but not proved merely because the facts agree with it. In a short work on the geometrical mind he admitted that perfect demonstration is impossible, because first terms and principles cannot themselves be defined or proved.",
+    "His friends at Port-Royal published a cautious selection of the fragments in 1670 as the Pensées; later editors returned to the manuscripts, and their order is still debated. In his Philosophical Letters (1734) Voltaire attacked Pascal’s dark view of humanity. Nietzsche both admired and opposed him, and Kierkegaard and later existentialist writers were read as his heirs in their stress on anxiety, choice and the limits of reason. The wager remains a standard topic in the philosophy of religion and decision theory."
+  ],
+  "importantWorks": [
+    {
+      "title": "Pensées",
+      "year": 1670,
+      "synopsis": "Notes for an unfinished defence of Christianity, published after his death by his friends at Port-Royal. Its fragments on human greatness and wretchedness, the limits of reason, diversion, the wager and the hidden God make it a classic of French prose and of the philosophy of religion.",
+      "url": "https://www.gutenberg.org/ebooks/18269",
+      "excerpt": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him. A vapour, a drop of water suffices to kill him. But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies and the advantage which the universe has over him; the universe knows nothing of this. All our dignity consists, then, in thought. By it we must elevate ourselves, and not by space and time which we cannot fill. Let us endeavour, then, to think well; this is the principle of morality."
+    },
+    {
+      "title": "The Provincial Letters",
+      "year": 1656,
+      "synopsis": "Eighteen anonymous letters (1656–57) defending Antoine Arnauld and satirising the lax moral theology of Jesuit casuists. Their irony and clarity made them a model of French prose and a lasting attack on reasoning that bends moral rules to suit convenience.",
+      "url": "https://www.gutenberg.org/ebooks/73959",
+      "excerpt": "It is a strange and tedious war, when violence attempts to vanquish truth. All the efforts of violence cannot weaken truth, and only serve to give it fresh vigor. All the lights of truth cannot arrest violence, and only serve to exasperate it."
+    },
+    {
+      "title": "Treatise on the Arithmetical Triangle",
+      "year": 1665,
+      "synopsis": "Written in 1654 and published after his death, it sets out the properties of the triangle of numbers now named after him and applies them to combinations and to the fair division of stakes, alongside his correspondence with Fermat on probability. It contains an early explicit use of mathematical induction."
+    },
+    {
+      "title": "New Experiments Concerning the Vacuum",
+      "year": 1647,
+      "synopsis": "Reports his repetitions of Torricelli’s experiment at Rouen with tubes, syringes and siphons, arguing that the space above the mercury is not filled by any known matter and that nature’s supposed horror of a vacuum is limited. It began his dispute with defenders of the plenum."
+    },
+    {
+      "title": "Treatises on the Equilibrium of Liquids and on the Weight of the Mass of the Air",
+      "year": 1663,
+      "synopsis": "Two treatises written in the early 1650s and published after his death. They explain the behaviour of fluids by the principle that pressure is transmitted equally in all directions, and the barometer, with the Puy de Dôme results first reported in 1648, by the weight of the air."
+    },
+    {
+      "title": "Essay on Conics",
+      "year": 1640,
+      "synopsis": "A single printed sheet written at sixteen, stating that the three points where opposite sides of a hexagon inscribed in a conic meet lie on a straight line. The theorem became a basic result of projective geometry."
+    },
+    {
+      "title": "Memorial",
+      "year": 1654,
+      "synopsis": "A brief record of his religious experience on the night of 23 November 1654, sewn into his coat and found after his death. Its contrast between the God of the Bible and the God ‘of the philosophers and scholars’ is a key to his later thought."
+    }
+  ]
+}

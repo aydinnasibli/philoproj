@@ -1,0 +1,92 @@
+{
+  "slug": "husserl",
+  "name": "Edmund Husserl",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1859,
+  "deathYear": 1938,
+  "coreBranch": "Phenomenology",
+  "hookQuote": "We must go back to the ‘things themselves’.",
+  "shortSummary": "A philosopher born in Moravia and trained as a mathematician who founded phenomenology, the rigorous description of how things are given in conscious experience. His work on intentionality, meaning, time and the lifeworld shaped Heidegger, Sartre, Merleau-Ponty and much of twentieth-century philosophy.",
+  "avatarUrl": "",
+  "networkX": 85.037,
+  "networkY": 52,
+  "taught": [
+    {
+      "thinker": "heidegger",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "de-beauvoir",
+      "strength": "weak"
+    },
+    {
+      "thinker": "sartre",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Phenomenology begins by setting theories aside and describing experience exactly as it presents itself. Husserl’s call to go back to ‘the things themselves’ meant attending to how objects, meanings and values are actually given to consciousness before explaining them.",
+    "Consciousness is intentional: every perceiving, remembering, judging or wishing is of or about something. Taking the idea from Brentano, Husserl analysed the structure of such acts and the many ways one object can be meant, making intentionality a central topic of modern philosophy.",
+    "Logic is not a branch of psychology. In the Prolegomena to the Logical Investigations Husserl argued that logical laws hold of ideal meanings and truths, not of how people happen to think, and that treating them as psychological facts leads to relativism.",
+    "In the ‘natural attitude’ we take the world’s existence for granted. The epoché, or phenomenological reduction, suspends that belief without denying it, so the world can be studied as it appears — as the correlate of the acts that give it sense. Husserl called the result transcendental idealism.",
+    "Phenomenology seeks essences, not facts about particular minds. By varying an example freely in imagination and noting what cannot change without its ceasing to be that kind of thing, one can grasp the essential structure of perception, memory or a material object.",
+    "Time is lived before it is measured. Each moment of experience holds the just-past in ‘retention’ and anticipates what is about to come in ‘protention’, which is why we hear a melody rather than a series of isolated notes.",
+    "Other people are given in experience as other subjects, through a form of empathy, rather than inferred as hidden minds behind bodies. In the Cartesian Meditations Husserl argued that the objective world is constituted intersubjectively, as a world shared by many subjects.",
+    "Modern science grew out of the ‘lifeworld’ of everyday experience, but since Galileo it has put a mathematically idealised nature in its place and forgotten its own origins. In the Crisis Husserl traced the crisis of meaning in European science and culture to this forgetting."
+  ],
+  "biography": [
+    "Edmund Gustav Albrecht Husserl was born on 8 April 1859 in Prossnitz (now Prostějov in the Czech Republic), in Moravia, then part of the Austrian Empire, into a non-orthodox Jewish family. From 1876 to 1878 he studied astronomy, mathematics, physics and philosophy at Leipzig, where he heard Wilhelm Wundt lecture and came to know Tomáš Masaryk, a former student of Franz Brentano and later the first president of Czechoslovakia. From 1878 to 1881 he studied mathematics in Berlin under Leopold Kronecker and Karl Weierstrass, and in January 1883 he took his doctorate in mathematics at Vienna with a thesis on the calculus of variations. He then worked for a short time as Weierstrass’ assistant in Berlin.",
+    "After brief military service in Vienna he followed Masaryk’s advice and attended Brentano’s lectures there from 1884 to 1886. They turned him to philosophy and gave him the ideal of a strictly scientific philosophy. In 1886 he converted to Protestantism. Brentano sent him to his former pupil Carl Stumpf at Halle, where in 1887 Husserl qualified as a university teacher with a thesis On the Concept of Number; in the same year he married Malvine Steinschneider, and they had three children. He spent fourteen years at Halle as an unsalaried lecturer. His first book, Philosophy of Arithmetic (1891), sought a psychological foundation for arithmetic. Gottlob Frege attacked it as ‘psychologism’ in an 1894 review; how far this, rather than his own reading of Bolzano and Lotze, turned Husserl against psychologism is disputed.",
+    "The Logical Investigations (1900–01) made his name and brought him a post at Göttingen, where he taught from 1901 to 1916, as a full professor from 1906. His students there included Adolf Reinach, Edith Stein and Roman Ingarden. In the essay ‘Philosophy as Rigorous Science’ (1911) he attacked both naturalism and historicism, and in 1913 he published Ideas I in the first volume of the Yearbook for Philosophy and Phenomenological Research, which he edited. Its turn to transcendental idealism dismayed many followers, who had read the Logical Investigations as realist. On 8 March 1916 his younger son Wolfgang was killed at Verdun. That year he moved to Freiburg to take over Heinrich Rickert’s chair; Edith Stein was his assistant from 1916 to 1918, and Martin Heidegger from 1919 to 1923.",
+    "Husserl saw Heidegger as his successor, and Being and Time (1927) was dedicated to him, but their attempt that year to write the article ‘Phenomenology’ for the Encyclopaedia Britannica together failed, and Husserl came to think that Heidegger had abandoned phenomenology. He retired in 1928 and Heidegger succeeded him. On 23 and 25 February 1929 Husserl lectured at the Sorbonne; expanded with his assistant Eugen Fink, the lectures became the Cartesian Meditations, published in French in 1931 in a translation by Gabrielle Peiffer and Emmanuel Levinas.",
+    "After the Nazis came to power in 1933 Husserl, as a man of Jewish descent, was barred from official academic activity in Germany. In 1935 he lectured in Vienna and Prague on the crisis of European culture and science, and the first two parts of the resulting work, The Crisis of European Sciences and Transcendental Phenomenology, appeared in 1936 in Philosophia, a journal published in Belgrade. He died in Freiburg on 27 April 1938, aged seventy-nine. He left more than 40,000 pages of manuscripts in shorthand, which a young Franciscan, Herman Leo Van Breda, smuggled out of Germany to Leuven in Belgium, where the first Husserl Archives was founded in 1939. The critical edition, Husserliana, has appeared since 1950.",
+    "Phenomenology, as Husserl conceived it, is the careful description of experience as it is given, before any theory about its causes. Its central theme, taken from Brentano, is intentionality: every act of consciousness is directed at an object, and the same object can be meant in many ways. The Logical Investigations argued that logical laws and meanings are ideal, not facts about how minds work, and analysed how meaningful expressions are ‘fulfilled’ when what they intend is given in intuition. Phenomenology aims at essences: by varying an example freely in imagination one can see what is essential to a kind of experience or object.",
+    "From about 1905 Husserl developed the ‘phenomenological reduction’. In ordinary life we take the world’s existence for granted; the epoché suspends this belief so that the world can be studied purely as it appears, as the correlate of the acts of a ‘transcendental’ ego that give it sense. There followed detailed analyses of how things are ‘constituted’ in perception, of inner time, of the body, and of other subjects, through whom a shared, objective world is given. In the Crisis he argued that the mathematical sciences, since Galileo, had replaced the ‘lifeworld’ of everyday experience with an idealised nature and forgotten that their meaning depends on it.",
+    "Phenomenology quickly became a movement, first in Göttingen and Munich and then, through Heidegger, in a new existential and hermeneutic form. Levinas’s thesis on Husserl’s theory of intuition (1930) introduced him to French readers; Jean-Paul Sartre studied his work in Berlin in 1933–34, and Maurice Merleau-Ponty was the archives’ first foreign visitor, in 1939. Jacques Derrida’s first books were studies of Husserl. Analytic philosophers have since compared his theory of meaning with Frege’s, and his analyses of consciousness are used in philosophy of mind."
+  ],
+  "importantWorks": [
+    {
+      "title": "Philosophy of Arithmetic",
+      "year": 1891,
+      "synopsis": "His first book, which incorporated his habilitation thesis On the Concept of Number, sought to clarify the basic concepts of arithmetic by tracing them to the mental acts in which they arise, drawing on Brentano’s descriptive psychology. Frege’s 1894 review attacked it as psychologism."
+    },
+    {
+      "title": "Logical Investigations",
+      "year": 1900,
+      "synopsis": "Published in two volumes in 1900–01. The Prolegomena to Pure Logic refutes psychologism; six investigations follow on expression and meaning, universals, parts and wholes, pure grammar, intentional experiences, and knowledge as the fulfilment of meaning in intuition. Husserl later called it a work of ‘breakthrough’, and it founded the phenomenological movement."
+    },
+    {
+      "title": "Philosophy as Rigorous Science",
+      "year": 1911,
+      "synopsis": "A programmatic essay in the journal Logos. It rejects naturalism, which treats consciousness and its norms as natural facts, and historicism, which reduces philosophy to changing world-views, and demands that philosophy become a rigorous science grounded in the study of essences."
+    },
+    {
+      "title": "Ideas: General Introduction to Pure Phenomenology",
+      "year": 1913,
+      "synopsis": "The first book of Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy, usually called Ideas I. It introduces the natural attitude, the epoché and the transcendental reduction, the correlation of noesis and noema, and the ‘principle of all principles’ that whatever is originally given in intuition is a legitimate source of knowledge. The second and third books were published after his death."
+    },
+    {
+      "title": "On the Phenomenology of the Consciousness of Internal Time",
+      "year": 1928,
+      "synopsis": "Lectures from 1905 with later additions, prepared by Edith Stein and published with Heidegger as editor. It analyses how the flow of consciousness is structured by primal impression, retention and protention, and how temporal objects such as melodies are given."
+    },
+    {
+      "title": "Formal and Transcendental Logic",
+      "year": 1929,
+      "synopsis": "An account of formal logic as a theory of possible judgements and of possible objects, followed by the argument that logic’s ideal structures must be clarified by tracing them back to the subjective acts in which they are constituted."
+    },
+    {
+      "title": "Cartesian Meditations",
+      "year": 1931,
+      "synopsis": "An expansion of his Paris lectures of 1929, first published in French. Starting from Descartes’ ‘I think’, it presents phenomenology as transcendental egology; the long Fifth Meditation tries to show how other subjects and an objective, shared world are constituted. The German text appeared only in 1950."
+    },
+    {
+      "title": "The Crisis of European Sciences and Transcendental Phenomenology",
+      "year": 1936,
+      "synopsis": "His last work, left unfinished; only the first two parts were published in his lifetime. It argues that the mathematisation of nature since Galileo cut the sciences off from the lifeworld that gives them meaning, reads modern philosophy from Descartes to Kant as a struggle over this, and presents phenomenology as the remedy."
+    }
+  ]
+}

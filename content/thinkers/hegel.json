@@ -18,6 +18,10 @@
       "strength": "medium"
     },
     {
+      "thinker": "dewey",
+      "strength": "strong"
+    },
+    {
       "thinker": "heidegger",
       "strength": "weak"
     },
@@ -28,6 +32,10 @@
     {
       "thinker": "marx",
       "strength": "strong"
+    },
+    {
+      "thinker": "peirce",
+      "strength": "weak"
     },
     {
       "thinker": "russell",

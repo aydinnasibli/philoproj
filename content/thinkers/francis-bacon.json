@@ -32,6 +32,10 @@
     {
       "thinker": "mill",
       "strength": "medium"
+    },
+    {
+      "thinker": "voltaire",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

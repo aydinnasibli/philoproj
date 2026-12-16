@@ -23,6 +23,14 @@
       "strength": "medium"
     },
     {
+      "thinker": "boethius",
+      "strength": "strong"
+    },
+    {
+      "thinker": "cicero",
+      "strength": "strong"
+    },
+    {
       "thinker": "mill",
       "strength": "weak"
     },

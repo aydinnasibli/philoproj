@@ -1,0 +1,79 @@
+{
+  "slug": "bentham",
+  "name": "Jeremy Bentham",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1748,
+  "deathYear": 1832,
+  "coreBranch": "Ethics",
+  "hookQuote": "Nature has placed mankind under the governance of two sovereign masters, pain and pleasure.",
+  "shortSummary": "An English philosopher and legal reformer who founded modern utilitarianism, holding that actions and laws should be judged by how far they promote the greatest happiness. He attacked natural rights, designed the Panopticon prison and campaigned for democratic, legal and penal reform.",
+  "avatarUrl": "",
+  "networkX": 73.2222,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "mill",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "The principle of utility judges every action, and every law, by its tendency to increase or diminish the happiness of those it affects. In A Fragment on Government he wrote that ‘it is the greatest happiness of the greatest number that is the measure of right and wrong’.",
+    "Pleasure and pain are the only things good or bad in themselves, and they also explain what people actually do. Morality and law work by attaching pleasures and pains — which Bentham called ‘sanctions’ — to conduct, so the legislator can steer behaviour by arranging them.",
+    "Pleasures and pains can be compared by their intensity, duration, certainty, nearness, fecundity, purity and extent, and summed across everyone affected, each person counting equally. This method, later called the ‘felicific calculus’, was meant to make legislation as exact as a science.",
+    "‘All punishment in itself is evil’, because it inflicts pain; it is justified only when it prevents a greater evil, chiefly by deterring crime. Punishment should therefore be proportioned to the offence and never used where it would be groundless, inefficacious, unprofitable or needless.",
+    "A law is the expressed will of a sovereign backed by sanctions, and what the law is must be kept apart from what it ought to be. Bentham’s distinction between the ‘expositor’, who describes the law, and the ‘censor’, who judges it, is a root of modern legal positivism.",
+    "Rights are created by laws, so there are no natural rights that exist before or above the law. Against the French declarations of rights he wrote that natural and imprescriptible rights were ‘nonsense upon stilts’, and that appeals to them encouraged disorder.",
+    "Rulers, like everyone else, pursue their own interest, so government by a few serves a ‘sinister interest’ against the many. In later life Bentham argued that only representative democracy, with a wide franchise, secret ballot and frequent elections, could tie rulers’ interests to the general happiness.",
+    "What gives a being moral standing is its capacity to feel pleasure and pain, not its reason or speech. ‘The question is not, Can they reason? nor, Can they talk? but, Can they suffer?’ he wrote of animals, in a footnote much cited by later defenders of animals."
+  ],
+  "biography": [
+    "Jeremy Bentham was born in London on 15 February 1748, the elder son of Jeremiah Bentham (1712–92), a prosperous attorney, and his first wife, Alicia Whitehorn, who died in 1759. His younger brother Samuel (1757–1831) became a naval architect and engineer. A precocious child, he was sent to Westminster School (1755–60) and entered Queen’s College, Oxford, at the age of twelve, taking his BA in 1763 and his MA in 1766. He remembered both places as dreary and unstimulating. At Oxford he heard William Blackstone lecture on English law, and he later recalled that even then he had found Blackstone’s reasoning about natural rights unconvincing.",
+    "His father expected him to become a great lawyer. He trained at Lincoln’s Inn and was called to the bar in 1769, but he never practised: repelled by the expense, delay and obscurity of English law, he resolved to reform it instead. Reading Helvétius, Beccaria, Priestley and Hume persuaded him that the test of every law was its effect on human happiness. His first book, A Fragment on Government (1776), published anonymously, attacked the account of government in Blackstone’s Commentaries on the Laws of England; it was an offshoot of a longer critique, A Comment on the Commentaries, not published until the twentieth century. An Introduction to the Principles of Morals and Legislation was printed in 1780 but held back until 1789.",
+    "In 1785 he travelled by way of Italy and Constantinople to join Samuel at Krichev in White Russia (now Krychaw in Belarus), where Samuel was managing estates for Prince Potemkin. There he wrote Defence of Usury (1787) and a series of letters on the Panopticon, a circular building, adapted from a design of Samuel’s, in which an unseen inspector at the centre could watch every inmate. He returned to England in 1788. In 1792 revolutionary France made him an honorary citizen, and his father’s death that year left him financially independent. He spent much of the next twenty years and a good part of his fortune trying to build a Panopticon prison; Parliament passed a Penitentiary Act in 1794 and a site was bought at Millbank, but successive governments let the scheme lapse, and in 1813 he was voted £23,000 in compensation.",
+    "The Genevan writer Étienne Dumont edited and translated his manuscripts into French, and the Traités de législation civile et pénale (1802) made him better known on the Continent and in Spanish America than at home. In 1808 he met James Mill, who became his chief disciple. The defeat of the Panopticon helped convince him that the governing few pursued a ‘sinister interest’ opposed to that of the people, and he turned to radical democracy: his Plan of Parliamentary Reform (1817) called for a wide franchise, annual parliaments and the secret ballot. He offered to draw up codes of law for the United States, Russia, Portugal and the new states of Spanish America. His money launched the Westminster Review in 1824; the young John Stuart Mill edited his Rationale of Judicial Evidence (1827); and the first volume of his Constitutional Code appeared in 1830.",
+    "Bentham died at his house in Queen Square Place, Westminster, on 6 June 1832, the day before the Great Reform Act received royal assent. As his will directed, his body was publicly dissected by his friend the physician Thomas Southwood Smith, and his skeleton, dressed in his own clothes and topped with a wax head, was preserved as an ‘auto-icon’. It is kept at University College London, whose founders in 1826 included James Mill.",
+    "His thought begins from the claim that pleasure and pain alone are good and bad in themselves and alone determine what we do. The principle of utility judges every action and every law by its tendency to increase or diminish the happiness of all those affected, each counting equally; pleasures and pains differ in intensity, duration, certainty, nearness, fecundity, purity and extent, and the legislator should weigh them as exactly as possible. Since all punishment is itself an evil, it is justified only to prevent a greater one. Law is the command of a sovereign backed by sanctions, and the question of what the law is must be kept apart from the question of what it ought to be. Talk of natural rights he dismissed as ‘nonsense upon stilts’: real rights are made by real laws.",
+    "Bentham wrote vast quantities, much of it unpublished in his lifetime, on law, punishment, poor relief, education, economics, logic and language. Some of it was far ahead of its time: in a footnote to the Introduction he argued that animals count morally because they can suffer, and in an essay written around 1785, published only in 1978, he argued that there were no good grounds for punishing sex between men. He coined the words ‘international’ and ‘codification’.",
+    "James Mill, John Stuart Mill and the ‘philosophic radicals’ carried his ideas into politics, and his last secretary, Edwin Chadwick, into the reform of the Poor Law and public health. John Stuart Mill’s essay ‘Bentham’ (1838) praised him as a great reformer but judged his picture of human nature narrow; Marx, in Capital, mocked him as an ‘arch-philistine’. His jurisprudence shaped the legal positivism of John Austin and H. L. A. Hart, and Michel Foucault’s Discipline and Punish (1975) made the Panopticon an emblem of modern surveillance. John Bowring’s eleven-volume edition (1838–43) was incomplete and unreliable; since the 1960s the Bentham Project at University College London has been publishing a new Collected Works from his manuscripts."
+  ],
+  "importantWorks": [
+    {
+      "title": "A Fragment on Government",
+      "year": 1776,
+      "synopsis": "Published anonymously, it attacks the account of government in Blackstone’s Commentaries, rejects the social contract as a fiction, and grounds political obligation on utility. Its preface first announces the principle of ‘the greatest happiness of the greatest number’.",
+      "url": "https://archive.org/details/afragmentongover00bentuoft"
+    },
+    {
+      "title": "Defence of Usury",
+      "year": 1787,
+      "synopsis": "Letters written in Russia arguing that the law should not cap rates of interest, since adults should be free to make their own money bargains. A closing letter to Adam Smith disputes his support for a legal maximum rate, arguing that it discourages inventive enterprise.",
+      "url": "https://archive.org/details/defenceofusurysh00bentiala",
+      "excerpt": "The proposition I have been accustomed to lay down to myself on this subject is the following one, viz. that no man of ripe years and of sound mind, acting freely, and with his eyes open, ought to be hindered, with a view to his advantage, from making such bargain, in the way of obtaining money, as he thinks fit: nor, (what is a necessary consequence) any body hindered from supplying him, upon any terms he thinks proper to accede to."
+    },
+    {
+      "title": "An Introduction to the Principles of Morals and Legislation",
+      "year": 1789,
+      "synopsis": "Printed in 1780 and published in 1789 as the preface to a penal code, it sets out the principle of utility, the measurement of pleasures and pains, the sanctions, and a theory of offences and punishment. It is the classic statement of Bentham’s utilitarianism.",
+      "url": "https://archive.org/details/introductiontopr01bent",
+      "excerpt": "Nature has placed mankind under the governance of two sovereign masters, pain and pleasure. It is for them alone to point out what we ought to do, as well as to determine what we shall do. On the one hand the standard of right and wrong, on the other the chain of causes and effects, are fastened to their throne. They govern us in all we do, in all we say, in all we think: every effort we can make to throw off our subjection, will serve but to demonstrate and confirm it. In words a man may pretend to abjure their empire: but in reality he will remain subject to it all the while."
+    },
+    {
+      "title": "Panopticon; or, The Inspection-House",
+      "year": 1791,
+      "synopsis": "Letters written at Krichev in 1787 describing a circular building in which a hidden inspector can watch every inmate, proposed for prisons, workhouses, hospitals and schools. Bentham spent two decades trying to build it; Foucault later made it a model of disciplinary power.",
+      "url": "https://archive.org/details/panopticonorins01bentgoog"
+    },
+    {
+      "title": "Constitutional Code",
+      "year": 1830,
+      "synopsis": "His unfinished model constitution for a representative democracy, of which the first volume appeared in 1830. It sets out a legislature chosen by secret ballot and a system of checks, publicity and accountability designed to make officials serve the greatest happiness."
+    },
+    {
+      "title": "Anarchical Fallacies",
+      "year": 1843,
+      "synopsis": "A clause-by-clause attack on the French declarations of the rights of man, written in the mid-1790s and first published in English in Bowring’s edition of his works. It argues that rights are creatures of law and that natural rights are ‘nonsense upon stilts’."
+    }
+  ]
+}

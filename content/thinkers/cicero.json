@@ -1,0 +1,116 @@
+{
+  "slug": "cicero",
+  "name": "Marcus Tullius Cicero",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -106,
+  "deathYear": -43,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "True law is right reason in agreement with nature.",
+  "shortSummary": "A Roman orator, lawyer and statesman, consul in 63 BC, who in his last years wrote a series of dialogues that brought Greek philosophy into Latin. His works on the commonwealth, natural law and moral duty shaped Christian, humanist and Enlightenment thought.",
+  "avatarUrl": "",
+  "networkX": 36.1481,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "augustine",
+      "strength": "strong"
+    },
+    {
+      "thinker": "boethius",
+      "strength": "weak"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "locke",
+      "strength": "weak"
+    },
+    {
+      "thinker": "machiavelli",
+      "strength": "medium"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Cicero was an Academic sceptic in the line of Carneades and Philo of Larissa: certain knowledge is out of reach, but we can follow what is ‘probable’ or persuasive. This left him free to weigh every school and to adopt whichever view seemed most convincing on each question.",
+    "His dialogues set out the case of each major school — Epicurean, Stoic and the ‘Old Academy’ of Antiochus — and then criticise it. Because most Hellenistic writings are lost, they are among our main sources for the philosophy of the period.",
+    "There is a true law, right reason in agreement with nature, the same at Rome and at Athens, which no senate or people can repeal. This idea of a natural law binding on all nations passed through the Church Fathers to medieval and early modern theories of law.",
+    "A commonwealth (res publica) is ‘the property of the people’, and a people is not any crowd but a community joined by agreement about justice and by a shared interest. The most stable constitution mixes monarchy, aristocracy and democracy, as Rome’s once did.",
+    "What is morally right and what is useful can never truly conflict; an advantage gained by wrongdoing is only apparent. On Duties applies this to public and private life and condemns both force and fraud as unworthy of a human being.",
+    "Philosophy is a remedy for the soul: the Tusculan Disputations argue that death is not an evil, that pain and grief can be borne, and that virtue is enough for a happy life. Cicero wrote them in part to cope with the death of his daughter.",
+    "He created much of the Latin vocabulary of philosophy, coining words such as qualitas (‘quality’) and moralis (‘moral’), and rendering Greek technical terms in Latin. Through him Western Europe learned to do philosophy in Latin.",
+    "The ideal orator must join eloquence to wisdom, with a broad knowledge of philosophy, law and history. This ideal of learned, persuasive public life became the core of Renaissance humanism and its education."
+  ],
+  "biography": [
+    "Marcus Tullius Cicero was born on 3 January 106 BC at Arpinum, a hill town about 110 kilometres south-east of Rome, into a wealthy family of equestrian rank that had never held office in Rome. His father took him and his younger brother Quintus to Rome to be educated; he studied with the Greek poet Archias, whom he later defended in court, and learned law from the jurist Quintus Mucius Scaevola the Augur. In 88 BC Philo of Larissa, head of Plato’s Academy, came to Rome as a refugee from the Mithridatic war, and Cicero became his devoted pupil. He also studied with the Stoic Diodotus, who lived in his house until his death, and heard Epicurean teachers.",
+    "He made his name as an advocate in 80 BC by defending Sextus Roscius of Ameria against a charge of parricide backed by a favourite of the dictator Sulla. From 79 to 77 BC he travelled in Greece and Asia, hearing Antiochus of Ascalon in Athens and, at Rhodes, the rhetorician Apollonius Molon and the Stoic Posidonius. He served as quaestor in Sicily in 75 BC, and in 70 BC his prosecution of Gaius Verres, the corrupt former governor of Sicily, drove Verres into exile. He married Terentia; their daughter Tullia was born in the late 70s and their son Marcus in 65 BC.",
+    "In 63 BC, as a ‘new man’ without consular ancestors, he became consul. He exposed the conspiracy of Catiline, and on 5 December, after a debate in the Senate, five conspirators were executed without trial. That act was used against him: in 58 BC the tribune Publius Clodius passed a law against anyone who had put citizens to death without trial, and Cicero went into exile in Greece. He was recalled in 57 BC but had to accommodate the alliance of Pompey, Caesar and Crassus, and turned to writing On the Orator (55), On the Republic (54–51) and On the Laws. He governed the province of Cilicia in 51–50 BC, joined Pompey in the civil war of 49 and was pardoned by Caesar in 47.",
+    "He divorced Terentia around 46 BC, and in February 45 Tullia died after giving birth. Out of grief and political inactivity came an intense burst of writing: the Hortensius, an exhortation to philosophy now lost, the Academica, On Ends, the Tusculan Disputations and On the Nature of the Gods in 45, and On Divination, On Fate, On Old Age, On Friendship and On Duties in 44. After Caesar’s murder on 15 March 44 he attacked Mark Antony in fourteen speeches, the Philippics, and backed the young Octavian. When Octavian, Antony and Lepidus formed the Second Triumvirate in November 43 they proscribed him. He was killed by Antony’s soldiers near his villa at Formiae on 7 December 43 BC, and his head and hands were displayed on the speakers’ platform in the Forum.",
+    "Cicero called himself a follower of the New Academy. Following Carneades as interpreted by Philo, he held that nothing can be known with certainty, but that a wise person can act on what is probable, a word (probabile) he used to render the Greek pithanon. The method suited a lawyer: argue on both sides of a question and accept what seems most persuasive. In his dialogues spokesmen for the Epicureans, the Stoics and Antiochus present their cases and are answered, and in ethics Cicero most often leaned towards the Stoics. He modestly told his friend Atticus that these works were largely copies of Greek sources to which he supplied the words, and scholars still debate how original they are.",
+    "His political thought joins Greek theory to Roman experience. In On the Republic, a dialogue set in 129 BC and led by Scipio Aemilianus, a commonwealth is the property of a people united by agreement about justice and a common interest, and Rome’s mixed constitution is the best. On the Laws grounds law in a reason shared by gods and humans. On Duties, written for his son, follows the Stoic Panaetius: the four virtues of wisdom, justice, courage and propriety define our duties, and the honourable and the useful never truly conflict.",
+    "His influence was long and wide. Lactantius preserved his passage on natural law, Ambrose modelled a treatise on Christian duties on On Duties, and Augustine recalled in the Confessions that reading the Hortensius at nineteen turned him to philosophy. Petrarch’s discovery of the letters to Atticus at Verona in 1345 helped launch humanism, and On Duties was among the first classical works to be printed, in 1465. Machiavelli turned its lion and fox upside down in The Prince; Locke recommended it for the education of gentlemen; Hume modelled his Dialogues Concerning Natural Religion on On the Nature of the Gods. Most of On the Republic was lost until 1819, when Angelo Mai found large parts of it beneath a copy of Augustine’s commentary on the Psalms in a Vatican manuscript."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Orator",
+      "year": -55,
+      "synopsis": "A dialogue in three books, set in 91 BC, between the leading orators Lucius Crassus and Marcus Antonius. It argues that the perfect orator must unite eloquence with wide learning, above all in philosophy, and became a founding text of humanist education.",
+      "url": "https://archive.org/details/ciceroonoratorya00ciceuoft",
+      "excerpt": "This ought to seem the more wonderful, as attainments in other sciences are drawn from recluse and hidden springs; but the whole art of speaking lies before us, and is concerned with common usage and the custom and language of all men; so that while in other things that is most excellent which is most remote from the knowledge and understanding of the illiterate, it is in speaking even the greatest of faults to vary from the ordinary kind of language, and the practice sanctioned by universal reason."
+    },
+    {
+      "title": "On the Republic",
+      "year": -51,
+      "synopsis": "A dialogue led by Scipio Aemilianus on the best form of state, which defines a commonwealth as the property of a people united by justice and common interest and defends Rome’s mixed constitution. It survives in fragments, including the passage on natural law and the closing Dream of Scipio.",
+      "url": "https://archive.org/details/cicero-in-28-volumes.-vol.-16-loeb-213",
+      "excerpt": "True law is right reason in agreement with nature; it is of universal application, unchanging and everlasting; it summons to duty by its commands, and averts from wrongdoing by its prohibitions. And it does not lay its commands or prohibitions upon good men in vain, though neither have any effect on the wicked. It is a sin to try to alter this law, nor is it allowable to attempt to repeal any part of it, and it is impossible to abolish it entirely. We cannot be freed from its obligations by senate or people, and we need not look outside ourselves for an expounder or interpreter of it."
+    },
+    {
+      "title": "On the Laws",
+      "year": -52,
+      "synopsis": "A companion to On the Republic, begun around 52 BC and left unfinished, in which Cicero, his brother Quintus and Atticus discuss law. It grounds law in a reason shared by gods and humans and then proposes laws on religion and magistracies for the ideal state.",
+      "url": "https://archive.org/details/cicero-in-28-volumes.-vol.-16-loeb-213",
+      "excerpt": "Well then, the most learned men have determined to begin with Law, and it would seem that they are right, if, according to their definition, Law is the highest reason, implanted in Nature, which commands what ought to be done and forbids the opposite. This reason, when firmly fixed and fully developed in the human mind, is Law. And so they believe that Law is intelligence, whose natural function it is to command right conduct and forbid wrongdoing."
+    },
+    {
+      "title": "On Ends",
+      "year": -45,
+      "synopsis": "Five books on the highest good, in which the Epicurean, Stoic and Antiochean theories are each stated by a spokesman and then criticised. It is the fullest comparative survey of Hellenistic ethics to survive.",
+      "url": "https://www.gutenberg.org/ebooks/29247"
+    },
+    {
+      "title": "Tusculan Disputations",
+      "year": -45,
+      "synopsis": "Five conversations, set at Cicero’s villa at Tusculum, arguing that death is not an evil, that pain and grief can be borne, that emotions can be cured by reason and that virtue suffices for a happy life. It is the most complete ancient statement of philosophy as therapy for the soul.",
+      "url": "https://www.gutenberg.org/ebooks/14988"
+    },
+    {
+      "title": "On the Nature of the Gods",
+      "year": -45,
+      "synopsis": "A dialogue in which an Epicurean, a Stoic and an Academic sceptic debate whether the gods exist and care for the world. Cicero leaves the question open, saying only that the Stoic case seemed to him nearer to probability; Hume took it as the model for his Dialogues Concerning Natural Religion.",
+      "url": "https://www.gutenberg.org/ebooks/14988",
+      "excerpt": "There are many things in philosophy, my dear Brutus, which are not as yet fully explained to us, and particularly (as you very well know) that most obscure and difficult question concerning the Nature of the Gods, so extremely necessary both towards a knowledge of the human mind and the practice of true religion: concerning which the opinions of men are so various, and so different from each other, as to lead strongly to the inference that ignorance is the cause, or origin, of philosophy, and that the Academic philosophers have been prudent in refusing their assent to things uncertain: for what is more unbecoming to a wise man than to judge rashly?"
+    },
+    {
+      "title": "On Friendship",
+      "year": -44,
+      "synopsis": "A dialogue in which Gaius Laelius recalls his friendship with Scipio Aemilianus. True friendship is possible only between good people, rests on virtue rather than advantage, and is, after wisdom, the best gift of the gods.",
+      "url": "https://www.gutenberg.org/ebooks/2808",
+      "excerpt": "Now friendship may be thus defined: a complete accord on all subjects human and divine, joined with mutual goodwill and affection. And with the exception of wisdom, I am inclined to think nothing better than this has been given to man by the immortal gods. There are people who give the palm to riches or to good health, or to power and office, many even to sensual pleasures."
+    },
+    {
+      "title": "On Duties",
+      "year": -44,
+      "synopsis": "Three books addressed to his son Marcus, then a student in Athens, drawing on the Stoic Panaetius. They derive our duties from the four cardinal virtues and argue that the honourable and the useful never truly conflict; for centuries it was the most widely read guide to public and private ethics.",
+      "url": "https://www.gutenberg.org/ebooks/47001",
+      "excerpt": "But since, as Plato has admirably expressed it, we are not born for ourselves alone, but our country claims a share of our being, and our friends a share; and since, as the Stoics hold, everything that the earth produces is created for man's use; and as men, too, are born for the sake of men, that they may be able mutually to help one another; in this direction we ought to follow Nature as our guide, to contribute to the general good by an interchange of acts of kindness, by giving and receiving, and thus by our skill, our industry, and our talents to cement human society more closely together, man to man."
+    }
+  ]
+}

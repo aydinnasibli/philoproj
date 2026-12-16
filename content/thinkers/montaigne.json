@@ -1,0 +1,100 @@
+{
+  "slug": "montaigne",
+  "name": "Michel de Montaigne",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1533,
+  "deathYear": 1592,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Every man carries the entire form of human condition.",
+  "shortSummary": "A French magistrate, country nobleman and mayor of Bordeaux who created the essay as a form and made himself its subject. His sceptical Essays, on custom, reason, death and the changing self, shaped Pascal, Descartes and the modern habit of self-examination.",
+  "avatarUrl": "",
+  "networkX": 58.25,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "descartes",
+      "strength": "medium"
+    },
+    {
+      "thinker": "francis-bacon",
+      "strength": "weak"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "medium"
+    },
+    {
+      "thinker": "pascal",
+      "strength": "strong"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Montaigne made himself the subject of his book as a method, not out of vanity: because ‘every man carries the entire form of human condition’, an honest account of one ordinary, inconsistent person can reveal human nature more truly than abstract theories of man.",
+    "He created the essay as a literary form. An essai is a trial or attempt: a way of testing one’s judgment on any subject without claiming a final conclusion, adding and revising as one’s thinking changes.",
+    "Drawing on the ancient Pyrrhonists, he argued that the senses deceive, that reason can defend either side of any question and that philosophers never agree. His motto ‘Que sais-je?’ (‘What do I know?’) made doubt a settled habit of mind rather than a stage to pass through.",
+    "Because reason cannot prove the truths of religion, faith must rest on grace and revelation — a position known as fideism. In practice his scepticism made him conservative: he kept to the Catholic Church and the laws and customs of his country rather than risk the violence of innovation.",
+    "Customs vary so widely that each people mistakes its own for reason itself. In ‘Of Cannibals’ he concluded that Europeans call barbarous whatever is not their own usage, and that torturing the living, as his contemporaries did in the Wars of Religion, is worse than eating the dead.",
+    "Human beings have no sound grounds for setting themselves above other animals, whose minds we judge only from outside. Presumption — the belief that we are the centre and purpose of creation — is, in the ‘Apology for Raymond Sebond’, the root of human error.",
+    "The self is not fixed but constantly changing with mood, health, age and circumstance. Montaigne portrays not a settled character but the passage of a life, and treats inconsistency as a fact about people rather than a failing to be hidden.",
+    "Philosophy should teach us how to live, not only how to die. Moving away from the Stoic rehearsal of death in his early essays, he came to value ordinary pleasures, bodily experience and moderation, calling it ‘a divine perfection’ for a man ‘to know how loyally to enjoy his being’."
+  ],
+  "biography": [
+    "Michel Eyquem de Montaigne was born on 28 February 1533 at the Château de Montaigne in Périgord, east of Bordeaux, into a family enriched by trade. His father, Pierre, had fought in the Italian wars and later served as mayor of Bordeaux; his mother, Antoinette de Louppes de Villeneuve, came from a merchant family of Iberian origin which may have had Jewish ancestry, though the evidence is debated. Pierre had the infant nursed in a nearby village, to bind him to ordinary people, and then placed him with a German tutor who spoke no French; the household spoke only Latin to him, and Latin, he later wrote, was his first language.",
+    "At six he was sent to the Collège de Guyenne in Bordeaux, where he acted in Latin tragedies by his teachers George Buchanan and Marc-Antoine Muret. He probably then studied law, though where is uncertain. By 1554 he was a counsellor in the Cour des Aides at Périgueux, and from 1557 a magistrate in the Parlement of Bordeaux. There he met Étienne de La Boétie, author of the Discourse on Voluntary Servitude, whose friendship he described in ‘Of Friendship’; La Boétie died in August 1563 with Montaigne at his bedside. In 1565 Montaigne married Françoise de La Chassaigne; of their six daughters only Léonor survived infancy. At his father’s request he translated the Natural Theology of the Catalan theologian Raymond Sebond, published in 1569, the year after Pierre’s death made him lord of Montaigne.",
+    "In 1570 he sold his office, and on his thirty-eighth birthday, 28 February 1571, he had a Latin inscription painted in his study announcing his retirement to the company of the Muses. He worked in the tower of the château, in a library whose beams he had painted with sentences from Sextus Empiricus, Ecclesiastes and other sources. The first two books of the Essays appeared at Bordeaux in 1580. That June he set out on a seventeen-month journey through Switzerland and Germany to Italy, partly seeking relief from kidney stones; in Rome papal censors examined the Essays and he was made a Roman citizen. His journal of the trip was found at the château in the 1770s and published in 1774.",
+    "In September 1581, while taking the waters in Tuscany, he learned he had been elected mayor of Bordeaux, and at Henry III’s urging he served two terms, until 1585. The Wars of Religion made him a go-between: a Catholic trusted by the Protestant Henry of Navarre, heir to the throne from 1584, who stayed at his château that December. In 1588 he went to Paris to publish a new edition with a third book and hundreds of additions; in July, during the Catholic League’s rising, he spent some hours in the Bastille before Catherine de’ Medici secured his release. In Paris he met Marie de Gournay, a young admirer he called his adopted daughter. He spent his last years adding to the Essays in the margins of a copy of the 1588 edition, and died at Montaigne on 13 September 1592, aged fifty-nine, after a throat infection had taken away his speech.",
+    "Montaigne called his writings essais — ‘trials’ or ‘attempts’ — and so named a form. Each chapter tests his judgment on a subject, from thumbs and coaches to cruelty and death, through anecdote and quotation from Plutarch, Seneca and Lucretius, towards no fixed system. He added rather than corrected, so the text carries layers of revision and sometimes contradicts itself. Its subject, he told the reader, was himself — as method, not vanity: since ‘every man carries the entire form of human condition’, an honest record of one changeable man is a study of human nature.",
+    "The longest chapter, the ‘Apology for Raymond Sebond’, nominally defends Sebond’s attempt to prove the faith by natural reason but becomes an attack on human presumption. Drawing on Sextus Empiricus, newly translated into Latin in 1562 and 1569, Montaigne argues that the senses deceive, that reason can argue either side of a question, that philosophers never agree, and that humans have no grounds for ranking themselves above animals. His motto was ‘Que sais-je?’ — ‘What do I know?’ Since reason cannot establish religious truth, faith must rest on grace, and in practice he kept to the Church and the customs of his country. In ‘Of Cannibals’ the same doubt turns on Europe: we call barbarous whatever is not our custom, and the tortures of the Wars of Religion are worse than eating the dead. The third book, written after his time as mayor, moves from Stoic rehearsal of death to the art of living, and ‘Of Experience’ ends by commending an ordinary life lived well.",
+    "The Essays were widely read at once. Pierre Charron systematised their scepticism in Of Wisdom (1601), and John Florio’s English translation of 1603 was used by Shakespeare in The Tempest. Descartes echoed Montaigne on custom and animals in the Discourse on Method (1637) while seeking a certainty proof against such doubts; Pascal borrowed from him and argued against him in the Pensées. The Church placed the Essays on the Index in 1676. Rousseau, Emerson, who made him the sceptic of Representative Men (1850), and Nietzsche all read him as a model of candid self-examination. Modern editions are based either on the ‘Bordeaux Copy’, his annotated 1588 edition, or on the posthumous edition of 1595 prepared by Marie de Gournay."
+  ],
+  "importantWorks": [
+    {
+      "title": "Essays",
+      "year": 1580,
+      "synopsis": "Books I and II appeared at Bordeaux in 1580; the Paris edition of 1588 added Book III and hundreds of additions, and a posthumous edition followed in 1595. Some 107 chapters test his judgment on every kind of subject and together form an unprecedented portrait of a single mind.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "I propose a life ordinary and without lustre: ’tis all one; all moral philosophy may as well be applied to a common and private life, as to one of richer composition: every man carries the entire form of human condition. Authors communicate themselves to the people by some especial and extrinsic mark; I, the first of any, by my universal being; as Michel de Montaigne, not as a grammarian, a poet, or a lawyer."
+    },
+    {
+      "title": "Apology for Raymond Sebond",
+      "year": 1580,
+      "synopsis": "The longest chapter of the Essays (Book II, chapter 12). Ostensibly a defence of Sebond’s natural theology, it uses Pyrrhonian arguments to humble human reason and pride, and did much to bring ancient scepticism into modern philosophy.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "When I play with my cat who knows whether I do not make her more sport than she makes me? We mutually divert one another with our play. If I have my hour to begin or to refuse, she also has hers."
+    },
+    {
+      "title": "Of Cannibals",
+      "year": 1580,
+      "synopsis": "An essay on the indigenous peoples of Brazil which turns the charge of barbarism back on Europe, arguing that each nation judges by its own customs and that European cruelty outdoes the cannibals’.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "Now, to return to my subject, I find that there is nothing barbarous and savage in this nation, by anything that I can gather, excepting, that every one gives the title of barbarism to everything that is not in use in his own country. As, indeed, we have no other level of truth and reason than the example and idea of the opinions and customs of the place wherein we live: there is always the perfect religion, there the perfect government, there the most exact and accomplished usage of all things."
+    },
+    {
+      "title": "Of Experience",
+      "year": 1588,
+      "synopsis": "The final chapter of the Essays. It sets self-knowledge drawn from one’s own body, habits and illnesses above the abstractions of law and learning, and ends by commending an ordinary life lived well.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "’Tis an absolute and, as it were, a divine perfection, for a man to know how loyally to enjoy his being. We seek other conditions, by reason we do not understand the use of our own; and go out of ourselves, because we know not how there to reside. ’Tis to much purpose to go upon stilts, for, when upon stilts, we must yet walk with our legs; and when seated upon the most elevated throne in the world, we are but seated upon our breech."
+    },
+    {
+      "title": "Of the Education of Children",
+      "year": 1580,
+      "synopsis": "Addressed to Diane de Foix, it argues that education should form judgment and character rather than fill the memory, and that a tutor should have ‘rather a well-made than a well-filled head’. Locke and Rousseau echoed it in their writing on education.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "Now we who, quite contrary, do not here pretend to breed a grammarian or a logician, but a gentleman, let us leave them to abuse their leisure; our business lies elsewhere. Let but our pupil be well furnished with things, words will follow but too fast; he will pull them after him if they do not voluntarily follow."
+    },
+    {
+      "title": "Of Friendship",
+      "year": 1580,
+      "synopsis": "A tribute to Étienne de La Boétie and an account of perfect friendship as a complete union of two souls, distinct from family ties, marriage and ordinary acquaintance.",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "excerpt": "If a man should importune me to give a reason why I loved him, I find it could no otherwise be expressed, than by making answer: because it was he, because it was I. There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union."
+    }
+  ]
+}

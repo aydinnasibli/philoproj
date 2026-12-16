@@ -1,0 +1,102 @@
+{
+  "slug": "william-james",
+  "name": "William James",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1842,
+  "deathYear": 1910,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Believe that life is worth living, and your belief will help create the fact.",
+  "shortSummary": "An American philosopher and psychologist, brother of the novelist Henry James, whose Principles of Psychology described the ‘stream of thought’ and who made pragmatism a public movement: the meaning and truth of ideas lie in the difference they make to experience.",
+  "avatarUrl": "",
+  "networkX": 81.3704,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "dewey",
+      "strength": "strong"
+    },
+    {
+      "thinker": "husserl",
+      "strength": "weak"
+    },
+    {
+      "thinker": "russell",
+      "strength": "medium"
+    },
+    {
+      "thinker": "wittgenstein",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The pragmatic method settles disputes by asking what practical difference it would make if one view rather than the other were true. If no difference in experience can be traced, the alternatives mean the same thing and the dispute is idle.",
+    "Truth is not a static copy of reality but something that happens to an idea: ideas become true as they are verified and as they lead us usefully through experience. Critics such as Russell and Moore read this as equating truth with convenience, a charge James always denied.",
+    "Consciousness is not a chain of separate ideas but a ‘stream’: continuous, always changing, personal and selective, with a ‘fringe’ of felt relations around its focus. This picture, set out in The Principles of Psychology, reshaped psychology and later literary criticism.",
+    "In the James–Lange theory, emotion follows bodily change rather than causing it: we do not cry because we are sorry but are sorry because we cry. The feeling of the body’s changes as they occur is the emotion.",
+    "Where a choice between beliefs is live, forced and momentous and cannot be settled by evidence, as in religion, we have the right to let our ‘passional nature’ decide. Refusing to decide is itself a passional decision and carries the same risk of missing the truth.",
+    "Religion should be studied in the experience of individuals rather than in creeds and institutions, and judged by its fruits for life rather than by its origins. The Varieties of Religious Experience treats conversion, saintliness and mysticism as data for an empirical science of religion.",
+    "Radical empiricism holds that relations between things are themselves experienced, so experience needs no transcendent glue to hold it together. Mind and matter are two ways of grouping one ‘pure experience’, a view later called neutral monism.",
+    "The universe is plural and unfinished rather than a single complete Absolute, as idealists such as Royce and Bradley held. This leaves room for real novelty, free will and ‘meliorism’, the view that human effort can make the world better though nothing guarantees it."
+  ],
+  "biography": [
+    "William James was born on 11 January 1842 at the Astor House hotel in New York City, the eldest of five children of Henry James Sr. and Mary Walsh James. His grandfather, an Irish immigrant merchant in Albany, had left a fortune that freed his father to devote himself to an unorthodox theology shaped by Emanuel Swedenborg; Ralph Waldo Emerson was a friend of the family. His brother Henry became the novelist and his sister Alice a diarist. William was educated by tutors and in schools in New York, Geneva, Paris and Boulogne-sur-Mer as the family moved back and forth across the Atlantic. In 1858 they settled in Newport, Rhode Island, where he studied painting with William Morris Hunt.",
+    "In 1861 he gave up painting and entered Harvard’s Lawrence Scientific School, studying chemistry and then comparative anatomy, and in 1864 he entered the Harvard Medical School. In 1865–66 he joined Louis Agassiz’s collecting expedition to Brazil. Poor health took him to Germany in 1867–68, where he read the new physiological psychology. He took his medical degree in 1869 but never practised. A long depression followed; in a diary entry of 30 April 1870 he recorded that reading the French philosopher Charles Renouvier had persuaded him that his ‘first act of free will’ would be ‘to believe in free will’.",
+    "In 1872 Harvard’s president Charles Eliot offered him a post teaching physiology, and Harvard remained his base for the rest of his career. Around this time he met with Charles Sanders Peirce, Oliver Wendell Holmes Jr., Chauncey Wright and others in a discussion group that Peirce later called the Metaphysical Club. In 1874–75 he began teaching psychology and set up a small laboratory for demonstrations, often counted as the first in America. In 1878 he married Alice Howe Gibbens and contracted with the publisher Henry Holt for a textbook of psychology; it took twelve years. He became assistant professor of philosophy in 1880 and professor in 1885. His students included G. Stanley Hall, George Santayana, Mary Whiton Calkins, Gertrude Stein and W. E. B. Du Bois.",
+    "The Principles of Psychology appeared in two volumes in 1890. James then turned more to philosophy. He took psychical research seriously and in the mid-1890s was president of the Society for Psychical Research in London. The Will to Believe appeared in 1897. In a lecture at the University of California at Berkeley in August 1898 he launched ‘pragmatism’, crediting the idea to Peirce. That summer he strained his heart hiking in the Adirondacks, and it troubled him for the rest of his life. He gave the Gifford Lectures at Edinburgh in 1901–02, published as The Varieties of Religious Experience (1902); lectures in Boston and New York in 1906–07 became Pragmatism (1907), and the Hibbert Lectures at Manchester College, Oxford, in 1908 became A Pluralistic Universe (1909). He retired from Harvard in 1907. A public opponent of the American war in the Philippines, he wrote ‘The Moral Equivalent of War’ in 1910. He died of heart failure at his summer home in Chocorua, New Hampshire, on 26 August 1910.",
+    "The Principles treats the mind as a function of a living organism adapting to its surroundings. Habit is grounded in the plasticity of the nervous system; thought is a continuous ‘stream’ in which each state is unique and in which we feel relations, such as ‘and’ or ‘but’, as well as things. The self includes a material, a social and a spiritual self, and a person ‘has as many social selves as there are individuals who recognize him’. With the Danish physician Carl Lange, who reached a similar view independently, James argued that emotions are our feeling of bodily changes rather than their cause.",
+    "Pragmatism, as James developed it from Peirce, is first a method: to clarify an idea, trace its practical consequences in experience. It is also a theory of truth, on which true ideas are those we can assimilate, validate and verify, and which lead us successfully among other parts of experience. In ‘The Will to Believe’ he answered W. K. Clifford’s claim that it is always wrong to believe on insufficient evidence, arguing that some questions can only be met by a choice of the whole person. The Varieties applied the same temper to religion, judging religious states by their fruits in life.",
+    "In his last years James set out a metaphysics he called radical empiricism. In ‘Does “Consciousness” Exist?’ (1904) he denied that consciousness is an entity and proposed that there is one ‘primal stuff’, pure experience, which counts as mind in one context and as physical thing in another. Against the absolute idealism of his colleague Josiah Royce and of F. H. Bradley he defended a ‘pluralistic universe’, many and loosely connected, still in the making. He did not live to complete a systematic statement; Some Problems of Philosophy (1911) and Essays in Radical Empiricism (1912) were published after his death.",
+    "James’s psychology shaped American functionalism. The phrase ‘stream of consciousness’ passed into literary criticism, used from 1918 of Dorothy Richardson’s fiction and later of Joyce and Woolf. John Dewey built his instrumentalism partly on the Principles, Husserl read the book closely in the 1890s, Bergson became a friend and ally, and Russell adopted a version of his neutral monism in The Analysis of Mind (1921) while attacking his theory of truth. Wittgenstein read the Varieties in 1912 and returned to the Principles in his later work on psychology. Pragmatism was revived in the late twentieth century by Richard Rorty and Hilary Putnam."
+  ],
+  "importantWorks": [
+    {
+      "title": "What Is an Emotion?",
+      "year": 1884,
+      "synopsis": "An article in the journal Mind arguing that emotion is the feeling of bodily changes that follow directly on the perception of an exciting fact. With Lange’s work of 1885 it became the James–Lange theory, which James restated in the Principles."
+    },
+    {
+      "title": "The Principles of Psychology",
+      "year": 1890,
+      "synopsis": "Twelve years in the writing, a two-volume survey of psychology as a natural science that mixes physiology, introspection and philosophy. Its chapters on habit, the stream of thought, the self, attention and emotion became classics.",
+      "url": "https://www.gutenberg.org/ebooks/57628",
+      "excerpt": "Consciousness, then, does not appear to itself chopped up in bits. Such words as ‘chain’ or ‘train’ do not describe it fitly as it presents itself in the first instance. It is nothing jointed; it flows. A ‘river’ or a ‘stream’ are the metaphors by which it is most naturally described. In talking of it hereafter, let us call it the stream of thought, of consciousness, or of subjective life."
+    },
+    {
+      "title": "The Will to Believe and Other Essays in Popular Philosophy",
+      "year": 1897,
+      "synopsis": "A collection of lectures and essays, including ‘Is Life Worth Living?’ and ‘The Dilemma of Determinism’. The title essay defends the right to adopt a belief, especially a religious one, when the choice is genuine and evidence cannot decide it.",
+      "url": "https://www.gutenberg.org/ebooks/26659",
+      "excerpt": "The thesis I defend is, briefly stated, this: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds; for to say, under such circumstances, ‘Do not decide, but leave the question open,’ is itself a passional decision,—just like deciding yes or no,—and is attended with the same risk of losing the truth."
+    },
+    {
+      "title": "The Varieties of Religious Experience",
+      "year": 1902,
+      "synopsis": "The Gifford Lectures delivered at Edinburgh in 1901–02: a study of conversion, saintliness and mysticism from first-hand accounts. It judges religion by its fruits in life and concludes cautiously that religious experience points to a ‘more’ continuous with the self.",
+      "url": "https://www.gutenberg.org/ebooks/621",
+      "excerpt": "Religion, therefore, as I now ask you arbitrarily to take it, shall mean for us the feelings, acts, and experiences of individual men in their solitude, so far as they apprehend themselves to stand in relation to whatever they may consider the divine. Since the relation may be either moral, physical, or ritual, it is evident that out of religion in the sense in which we take it, theologies, philosophies, and ecclesiastical organizations may secondarily grow."
+    },
+    {
+      "title": "Pragmatism",
+      "year": 1907,
+      "synopsis": "Lectures given at the Lowell Institute in Boston and at Columbia University in 1906–07, subtitled ‘A New Name for Some Old Ways of Thinking’ and dedicated to the memory of John Stuart Mill. It presents pragmatism as a method for settling disputes and as a theory of truth.",
+      "url": "https://www.gutenberg.org/ebooks/5116",
+      "excerpt": "The pragmatic method is primarily a method of settling metaphysical disputes that otherwise might be interminable. Is the world one or many? — fated or free? — material or spiritual? — here are notions either of which may or may not hold good of the world; and disputes over such notions are unending. The pragmatic method in such cases is to try to interpret each notion by tracing its respective practical consequences. What difference would it practically make to anyone if this notion rather than that notion were true? If no practical difference whatever can be traced, then the alternatives mean practically the same thing, and all dispute is idle."
+    },
+    {
+      "title": "A Pluralistic Universe",
+      "year": 1909,
+      "synopsis": "The Hibbert Lectures at Manchester College, Oxford, in 1908. James criticises the absolute idealism of Hegel, Royce and Bradley, praises Fechner and Bergson, and argues for a world of many loosely connected parts that is never wholly unified.",
+      "url": "https://www.gutenberg.org/ebooks/11984",
+      "excerpt": "Pragmatically interpreted, pluralism or the doctrine that it is many means only that the sundry parts of reality may be externally related. Everything you can think of, however vast or inclusive, has on the pluralistic view a genuinely ‘external’ environment of some sort or amount. Things are ‘with’ one another in many ways, but nothing includes everything, or dominates over everything. The word ‘and’ trails along after every sentence. Something always escapes. ‘Ever not quite’ has to be said of the best attempts made anywhere in the universe at attaining all-inclusiveness."
+    },
+    {
+      "title": "Essays in Radical Empiricism",
+      "year": 1912,
+      "synopsis": "Essays from 1904–05 collected after his death by Ralph Barton Perry, including ‘Does “Consciousness” Exist?’ and ‘A World of Pure Experience’. They argue that relations are given in experience and that mind and matter are arrangements of a single neutral ‘pure experience’.",
+      "url": "https://www.gutenberg.org/ebooks/32547",
+      "excerpt": "My thesis is that if we start with the supposition that there is only one primal stuff or material in the world, a stuff of which everything is composed, and if we call that stuff 'pure experience,' then knowing can easily be explained as a particular sort of relation towards one another into which portions of pure experience may enter. The relation itself is a part of pure experience; one of its 'terms' becomes the subject or bearer of the knowledge, the knower, the other becomes the object known."
+    }
+  ]
+}

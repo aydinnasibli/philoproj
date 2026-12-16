@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "bentham",
+      "strength": "medium"
+    },
+    {
       "thinker": "kant",
       "strength": "strong"
     },

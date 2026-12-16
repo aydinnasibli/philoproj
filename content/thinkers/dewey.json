@@ -1,0 +1,86 @@
+{
+  "slug": "dewey",
+  "name": "John Dewey",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1859,
+  "deathYear": 1952,
+  "coreBranch": "Epistemology",
+  "hookQuote": "A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience.",
+  "shortSummary": "An American philosopher, psychologist and educational reformer who, with Peirce and James, founded pragmatism. He treated thinking as a tool for solving problems and argued that democracy is a way of life and that schooling should grow out of children’s experience.",
+  "avatarUrl": "",
+  "networkX": 85.8518,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Thinking is a form of action. Inquiry begins when a situation is doubtful or blocked and ends when it has been turned into a settled one; ideas are hypotheses, plans for action, whose worth is shown by what happens when they are acted on. Dewey called this view ‘instrumentalism’.",
+    "Knowing is not the passive viewing of a fixed reality, the ‘spectator theory’ Dewey rejected, but an activity that changes its objects, as an experiment does. Dropping that picture dissolves the old dualisms of mind and body, theory and practice, fact and value.",
+    "Experience is not a veil of private sensations between us and the world but the interaction of a living creature with its surroundings. It includes both what is experienced and the experiencing — what Dewey, after James, called a ‘double-barrelled’ word.",
+    "‘A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience.’ Democracy is tested less by elections than by how far everyone can share in shaping common aims.",
+    "Education is the continual reconstruction of experience, not the storing of facts for later use. Schools should be small communities in which children learn by working on real problems, because that is how habits of intelligent and cooperative living are formed.",
+    "There are no fixed moral ends to be read off from reason or nature. Character is made of habits; deliberation is ‘a dramatic rehearsal (in imagination)’ of possible lines of action, and growth itself is the moral aim.",
+    "A public consists of all those affected by the indirect consequences of others’ actions seriously enough to need systematic care, and the state is that public organised through officials. Dewey feared that modern publics could not recognise themselves, which he called the ‘eclipse of the public’.",
+    "Art is continuous with ordinary life. Any experience that is complete and unified — ‘an experience’ rather than a stream of events — has aesthetic quality, and works of art are refinements of it, not objects to be set apart in museums."
+  ],
+  "biography": [
+    "John Dewey was born in Burlington, Vermont, on 20 October 1859, the third of four sons of Archibald Sprague Dewey, a merchant, and Lucina Rich Dewey; the eldest, also named John, had died in infancy. He was raised in the Congregationalist church and entered the University of Vermont at fifteen, graduating in 1879. He later recalled that a course using T. H. Huxley’s textbook of physiology gave him a lasting picture of the interdependence of living things. He taught school for two years in Oil City, Pennsylvania, and then for a year in Charlotte, Vermont, while reading philosophy privately with his former professor H. A. P. Torrey. W. T. Harris published his first essays in the Journal of Speculative Philosophy.",
+    "In 1882 he entered the new graduate school of Johns Hopkins University in Baltimore. There he studied with George Sylvester Morris, a neo-Hegelian, and with G. Stanley Hall, a pioneer of experimental psychology, and he attended Charles Sanders Peirce’s course in logic, which made little impression on him at the time. His doctoral dissertation of 1884, ‘The Psychology of Kant’, is lost. Morris brought him to the University of Michigan that year; apart from 1888–89 at the University of Minnesota, he stayed there until 1894. In 1886 he married Alice Chipman, a former student who strengthened his interest in social questions; they had six children, two of whom died in childhood. William James’s Principles of Psychology (1890) helped turn him from idealism towards a biological, functional account of mind.",
+    "In 1894 he became head of the department of philosophy, psychology and pedagogy at the new University of Chicago. His paper ‘The Reflex Arc Concept in Psychology’ (1896) became a founding text of functional psychology, and in 1896 he opened the University Laboratory School to test his ideas on teaching; The School and Society (1899) reported on it. Studies in Logical Theory (1903), written with colleagues, led James to hail a new ‘Chicago School’. After quarrels with the university’s president, William Rainey Harper, over the school, he moved in 1904 to Columbia University in New York, where he taught until he retired in 1930.",
+    "At Columbia he became the best-known philosopher in the United States and a constant public voice. He was the first president of the American Association of University Professors in 1915, signed the call that led to the founding of the NAACP in 1909, and helped found the New School for Social Research. He supported American entry into the First World War, for which his former student Randolph Bourne attacked him. In 1919 he lectured at Tokyo Imperial University and then spent two years lecturing in China; later he reported on schools in Turkey, Mexico and the Soviet Union. Alice died in 1927. In 1937, aged seventy-seven, he chaired the commission that heard Leon Trotsky in Coyoacán, Mexico, and found the charges of the Moscow trials against him false. He married Roberta Lowitz Grant in 1946 and died in New York on 1 June 1952, aged ninety-two.",
+    "Dewey started from Darwin: a human being is a living creature acting within an environment, and thinking is one of the ways it copes. Inquiry begins when a situation becomes doubtful or blocked; we define the problem, frame ideas as hypotheses, reason out their consequences and test them in action, and inquiry ends when the situation is again settled. He called this view ‘instrumentalism’ and preferred the phrase ‘warranted assertibility’ to ‘truth’. He attacked what he called the ‘spectator theory of knowledge’, the idea that knowing is passive viewing of a fixed reality, and the dualisms built on it — mind and body, theory and practice, fact and value.",
+    "Experience, for Dewey, is not a screen of private sensations between us and the world but the interaction of organism and surroundings. His ethics and politics apply the same method. Character is a matter of habits, which intelligence must keep revising; there are no fixed final ends, and ‘growth’ is itself the aim. Democracy is not just a system of voting but a way of living together in which everyone shares in forming common purposes, and schools should be small communities where children learn by working on real problems rather than by memorising. Art as Experience (1934) extended the account to aesthetics, and A Common Faith (1934) found the ‘religious’ in a quality of experience rather than in creeds.",
+    "His influence on education reached Japan, China, Turkey and Latin America as well as American schools, though critics blamed him for the excesses of ‘progressive education’, which he himself criticised in Experience and Education (1938). After 1945 analytic philosophy pushed him to the margins of academic philosophy. W. V. O. Quine, who gave the first John Dewey Lectures at Columbia in 1968, acknowledged a shared naturalism, and from the 1970s Richard Rorty, Hilary Putnam and others revived interest in his work. His writings, some forty books and hundreds of articles, are collected in thirty-seven volumes published by Southern Illinois University Press."
+  ],
+  "importantWorks": [
+    {
+      "title": "Democracy and Education",
+      "year": 1916,
+      "synopsis": "Subtitled An Introduction to the Philosophy of Education. Society exists through communication, education is the reconstruction of experience, and democracy is a shared way of life; the book criticises the dualisms of mind and body, work and leisure, theory and practice that shaped traditional schooling. Dewey later called it the fullest statement of his philosophy for many years.",
+      "url": "https://www.gutenberg.org/ebooks/852",
+      "excerpt": "Society not only continues to exist by transmission, by communication, but it may fairly be said to exist in transmission, in communication. There is more than a verbal tie between the words common, community, and communication. Men live in a community in virtue of the things which they have in common; and communication is the way in which they come to possess things in common. What they must have in common in order to form a community or society are aims, beliefs, aspirations, knowledge—a common understanding—like-mindedness as the sociologists say."
+    },
+    {
+      "title": "Reconstruction in Philosophy",
+      "year": 1920,
+      "synopsis": "Lectures given at Tokyo Imperial University in 1919. Traditional philosophy sought a fixed reality behind change; Dewey proposes instead that ideas are instruments for solving problems, tested by their consequences, and that growth, not a fixed end, is the aim of moral life.",
+      "url": "https://www.gutenberg.org/ebooks/40089",
+      "excerpt": "If ideas, meanings, conceptions, notions, theories, systems are instrumental to an active reorganization of the given environment, to a removal of some specific trouble and perplexity, then the test of their validity and value lies in accomplishing this work. If they succeed in their office, they are reliable, sound, valid, good, true. If they fail to clear up confusion, to eliminate defects, if they increase confusion, uncertainty and evil when they are acted upon, then are they false."
+    },
+    {
+      "title": "Human Nature and Conduct",
+      "year": 1922,
+      "synopsis": "Subtitled An Introduction to Social Psychology. Conduct is shaped by habit, impulse and intelligence; habits are social, and morality is the intelligent reshaping of them rather than obedience to fixed rules or ends. It contains his account of deliberation as imaginative rehearsal of possible actions.",
+      "url": "https://www.gutenberg.org/ebooks/41386",
+      "excerpt": "The word habit may seem twisted somewhat from its customary use when employed as we have been using it. But we need a word to express that kind of human activity which is influenced by prior activity and in that sense acquired; which contains within itself a certain ordering or systematization of minor elements of action; which is projective, dynamic in quality, ready for overt manifestation; and which is operative in some subdued subordinate form even when not obviously dominating activity."
+    },
+    {
+      "title": "Experience and Nature",
+      "year": 1925,
+      "synopsis": "His main work of metaphysics, developed from the first Carus Lectures (1922) and revised in 1929. Experience is a way into nature, not a veil over it; existence is both precarious and stable, and mind and meaning arise from language and communication.",
+      "url": "https://archive.org/details/experienceandnat029343mbp",
+      "excerpt": "We begin by noting that \"experience\" is what James called a double-barrelled word. Like its congeners, life and history, it includes what men do and suffer, what they strive for, love, believe and endure, and also how men act and are acted upon, the ways in which they do and suffer, desire and enjoy, see, believe, imagine—in short, processes of experiencing."
+    },
+    {
+      "title": "The Public and Its Problems",
+      "year": 1927,
+      "synopsis": "Lectures given at Kenyon College in January 1926, in part a reply to Walter Lippmann’s doubts about democratic competence. A public is formed by the indirect consequences of actions; in an interdependent industrial society publics cannot find themselves, and democracy depends on better inquiry and communication.",
+      "url": "https://archive.org/details/publicitsproblem00dewe"
+    },
+    {
+      "title": "The Quest for Certainty",
+      "year": 1929,
+      "synopsis": "His Gifford Lectures at Edinburgh, subtitled A Study of the Relation of Knowledge and Action. Philosophy’s long search for certainty in a fixed reality, and the ‘spectator theory of knowledge’ that came with it, should give way to the experimental method, in which knowing is an action that changes things and values are judged by their consequences."
+    },
+    {
+      "title": "Art as Experience",
+      "year": 1934,
+      "synopsis": "Based on lectures at Harvard. Aesthetic experience grows out of ordinary experience whenever an experience is complete and unified; works of art should not be set apart from life in museums, and their value lies in the experience they make possible."
+    },
+    {
+      "title": "Logic: The Theory of Inquiry",
+      "year": 1938,
+      "synopsis": "His fullest account of inquiry as the controlled transformation of an unsettled situation into a settled one. Logical forms arise within inquiry rather than being fixed in advance, and ‘warranted assertibility’ replaces truth as the aim; Dewey acknowledged a debt to Peirce."
+    }
+  ]
+}

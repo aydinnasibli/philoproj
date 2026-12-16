@@ -1,0 +1,87 @@
+{
+  "slug": "boethius",
+  "name": "Boethius",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 477,
+  "deathYear": 524,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "So true is it that nothing is wretched, but thinking makes it so, and conversely every lot is happy if borne with equanimity.",
+  "shortSummary": "A Roman senator and official under the Ostrogothic king Theoderic whose Latin translations and commentaries carried Aristotle’s logic into the medieval West. Imprisoned and executed for treason, he wrote The Consolation of Philosophy, one of the most widely read books of the Middle Ages.",
+  "avatarUrl": "",
+  "networkX": 50.8148,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "anselm",
+      "strength": "weak"
+    },
+    {
+      "thinker": "aquinas",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Boethius planned to put all of Plato and Aristotle into Latin and show that they agreed. He finished only the logic, but his translations and commentaries were for six centuries almost all of Aristotle that the Latin West could read, and they formed the basis of medieval logic.",
+    "God is eternal rather than everlasting: eternity is ‘the complete possession all at once of illimitable life’. God does not foresee events in sequence but sees everything, past, present and future, in a single present — a definition medieval theologians took as standard.",
+    "God’s knowing what I will freely do does not force me to do it, any more than seeing a man walk makes him walk. Boethius distinguished simple necessity, as in ‘all men are mortal’, from conditional necessity: what is known must be happening, but that does not make it necessary in itself.",
+    "Fortune’s nature is to change, and wealth, office, fame and pleasure are hers to take back, never truly ours. Adversity can therefore do more good than prosperity, because it shows which friends are real and frees us from false goods.",
+    "True happiness is the perfect good, which nothing can be lacking, and that good is God. People become happy not by gathering partial goods but by sharing in divinity, so that every happy person is, by participation, a god.",
+    "Evil has no real power: everyone seeks the good, and only the good attain it, so the wicked fail at what they themselves want. Boethius drew the hard conclusion that wrongdoers are more wretched when they go unpunished than when they are justly punished.",
+    "Commenting on Porphyry, he asked whether genera and species are real things or only thoughts, and gave Aristotle’s answer: universals exist in sensible things but can be understood apart from them. These questions launched the medieval debate on universals.",
+    "He defined a person as ‘the individual substance of a rational nature’ to explain how Christ is one person in two natures. Aquinas and the scholastics adopted the definition, and it shaped later Western thinking about what a person is."
+  ],
+  "biography": [
+    "Anicius Manlius Severinus Boethius was born in Rome around 475–7, at about the time the last western emperor, Romulus Augustulus, was deposed in 476. He belonged to the Anicii, one of the oldest and richest senatorial families. His father, also named Boethius, was consul in 487 but died while his son was still a boy, and the orphan was taken into the household of Quintus Aurelius Memmius Symmachus, a leading senator and man of letters, whose daughter Rusticiana he later married. Boethius learned Greek thoroughly, which was by then rare in the Latin West; where he studied is unknown, and the suggestion that he was trained in the Neoplatonic schools of Alexandria or Athens remains unproven.",
+    "Italy was then ruled by Theoderic, king of the Ostrogoths, an Arian Christian who governed from Ravenna through the old Roman offices and the Senate. Boethius was consul in 510. Letters written in the king’s name by Cassiodorus show him valued for his learning: he was asked to design a water clock and a sundial for Gundobad, king of the Burgundians, and to choose a lyre-player for Clovis, king of the Franks. In 522 his two sons were consuls together, an honour he recalls in the Consolation, and in the same year he became master of offices, the head of the palace administration at Theoderic’s court.",
+    "His fall came soon afterwards, probably in 523. When the senator Albinus was accused of treasonable correspondence with the emperor Justin in Constantinople, Boethius defended him, declaring that if Albinus was guilty so was the whole Senate. He was himself accused of treason, on the evidence, he insisted, of forged letters, and of sacrilege, meaning the practice of magic. The background was the king’s growing suspicion of Roman senators’ ties with Constantinople, which had healed its schism with the Roman church in 519. Condemned without a hearing, he was imprisoned, according to tradition at Pavia, and there wrote The Consolation of Philosophy. He was executed in 524, or perhaps as late as 526; one early chronicle says he was tortured and then clubbed to death. Symmachus was put to death soon after.",
+    "Boethius’ scholarly aim, stated in his second commentary on Aristotle’s On Interpretation, was to translate into Latin every work of Aristotle he could obtain and all the dialogues of Plato, to explain them, and to show that the two philosophers agreed on most points. He got no further than logic. He translated Porphyry’s Isagoge and Aristotle’s Categories, On Interpretation, Prior Analytics, Topics and Sophistical Refutations, wrote commentaries on several of them, and composed handbooks on categorical and hypothetical syllogisms, division and topical argument. Earlier he had written Latin textbooks on arithmetic and music adapted from Greek sources, and in the Arithmetic he called the four mathematical arts of arithmetic, music, geometry and astronomy the ‘quadruvium’, or fourfold way, the source of the medieval term quadrivium.",
+    "Boethius was a Christian, and five short theological treatises are attributed to him. In Against Eutyches and Nestorius he defined a person as ‘the individual substance of a rational nature’ in order to explain how Christ can be one person in two natures. On the Trinity applies Aristotle’s categories to God, and says it hopes to bear fruit from seeds sown by Augustine’s writings; the treatise known as the De hebdomadibus asks how things can be good merely by existing without being the Good itself, distinguishing a thing’s being from what it is.",
+    "The Consolation is written in alternating prose and verse. Philosophy appears to the prisoner as a woman of majestic presence, drives away the Muses of poetry, and cures him by argument. Fortune, she shows, is by nature changeable, and her gifts — wealth, office, fame and pleasure — were never his own. True happiness is the perfect good, which is God, and people become happy by sharing in divinity. Evil is powerless, because all people seek the good and only the good attain it. Finally she reconciles God’s foreknowledge with human freedom: God is eternal, not everlasting in time, and sees all events at once as present, so his knowledge does not make them necessary. The book argues from reason alone and never mentions Christ, which has long puzzled readers.",
+    "For six centuries Boethius’ translations and commentaries were nearly all of Aristotle that Latin readers possessed, the ‘old logic’ on which Peter Abelard and other twelfth-century logicians built. His discussion of Porphyry’s questions about genera and species set the terms of the medieval debate on universals, and his theological treatises were commented on by Gilbert of Poitiers in the twelfth century and by Thomas Aquinas in the thirteenth. The Consolation was among the most copied books of the Middle Ages; it was translated into Old English in the circle of King Alfred, into French by Jean de Meun, into English by Chaucer and later by Elizabeth I. Dante placed Boethius among the wise in the heaven of the Sun. He was venerated at Pavia as Saint Severinus Boethius and is buried there in the church of San Pietro in Ciel d’Oro."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Consolation of Philosophy",
+      "year": 524,
+      "synopsis": "Written in prison while awaiting execution, in alternating prose and verse. Philosophy leads the condemned author from grief over lost fortune to the knowledge that happiness is God, that evil is powerless, and that divine foreknowledge leaves human choice free.",
+      "url": "https://www.gutenberg.org/ebooks/14328",
+      "excerpt": "This is my art, this the game I never cease to play. I turn the wheel that spins. I delight to see the high come down and the low ascend. Mount up, if thou wilt, but only on condition that thou wilt not think it a hardship to come down when the rules of my game require it."
+    },
+    {
+      "title": "Second Commentary on Porphyry’s Isagoge",
+      "year": 0,
+      "synopsis": "A detailed commentary on Boethius’ own translation of Porphyry’s introduction to Aristotle’s Categories. Its discussion of whether genera and species exist outside the mind, answered on Aristotle’s lines, set the terms of the medieval problem of universals."
+    },
+    {
+      "title": "Commentaries on Aristotle’s On Interpretation",
+      "year": 0,
+      "synopsis": "Two commentaries, a short one for beginners and a long one for advanced readers, on Aristotle’s treatise on statements and their truth. The longer states his plan to translate Plato and Aristotle and treats at length the problem of future contingent events."
+    },
+    {
+      "title": "Against Eutyches and Nestorius",
+      "year": 513,
+      "synopsis": "A theological treatise that uses Aristotelian logic to defend the doctrine that Christ is one person in two natures, against those who held two persons or one nature. It gives the classic definition of a person as the individual substance of a rational nature.",
+      "url": "https://www.gutenberg.org/ebooks/13316",
+      "excerpt": "If the Person of Christ is not single, and if it is clear that there are in Him two natures, to wit, divine and human (and no one will be so foolish as to fail to include either in the definition), it follows that there must apparently be two persons; for Person, as has been said, is the individual substance of a rational nature."
+    },
+    {
+      "title": "On the Trinity",
+      "year": 0,
+      "synopsis": "Dedicated to his father-in-law Symmachus, it explains how Father, Son and Holy Spirit can be one God by examining how Aristotle’s categories apply when said of God. Its use of logic in theology drew commentaries from several twelfth-century masters and from Aquinas.",
+      "url": "https://www.gutenberg.org/ebooks/13316",
+      "excerpt": "I have long pondered this problem with such mind as I have and all the light that God has lent me. Now, having set it forth in logical order and cast it into literary form, I venture to submit it to your judgment, for which I care as much as for the results of my own research."
+    },
+    {
+      "title": "Commentary on Aristotle’s Categories",
+      "year": 510,
+      "synopsis": "A commentary on Aristotle’s classification of the kinds of things that are said to be, written, as he mentions in it, during his consulship. With the Isagoge it introduced medieval readers to substance, quantity, quality, relation and the other categories."
+    },
+    {
+      "title": "Fundamentals of Arithmetic",
+      "year": 0,
+      "synopsis": "A Latin adaptation of the Introduction to Arithmetic of Nicomachus of Gerasa, dedicated to Symmachus, and one of his earliest works. With its companion on music it was a standard school text in the Middle Ages, and its preface names the quadrivium."
+    }
+  ]
+}

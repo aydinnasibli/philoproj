@@ -1,0 +1,88 @@
+{
+  "slug": "avicenna",
+  "name": "Avicenna (Ibn Sina)",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 980,
+  "deathYear": 1037,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The death of the body does not render obligatory the death of the soul.",
+  "shortSummary": "A Persian philosopher and physician, writing mostly in Arabic, who built the most influential philosophical system of the medieval Islamic world, centred on the distinction between essence and existence and on God as the Necessary Existent. His Canon of Medicine was used in Europe for centuries.",
+  "avatarUrl": "",
+  "networkX": 51.6296,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "averroes",
+      "strength": "medium"
+    },
+    {
+      "thinker": "maimonides",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "What a thing is, its essence, is distinct from the fact that it exists: one can understand what a triangle or a horse is without knowing whether any exists. For everything except God, existence comes from a cause, a distinction that Latin scholastics such as Aquinas made basic to their metaphysics.",
+    "Everything is either necessary in itself or merely possible in itself, and the possible needs a cause. Even an endless chain of possible things needs a cause outside itself, so there must be a Necessary Existent. This proof argues from existence itself rather than, like Aristotle’s, from motion.",
+    "Imagine a man created in mid-air with his eyes covered and his limbs apart, perceiving nothing at all. He would still affirm that he exists without affirming that he has a body — Avicenna’s ‘floating man’, meant to show that the self is something other than the body.",
+    "An essence considered in itself is neither universal nor particular, neither one nor many: ‘horseness’ is just horseness. It becomes universal in the mind and particular in individual things, a view that shaped later medieval debates on universals, above all Duns Scotus’s theory of common natures.",
+    "From God, who is one, only one thing can come directly, so the world emanates through a series of intellects and heavenly spheres. The last of these, the Active Intellect, gives forms to matter and knowledge to human minds. The world is eternal, yet depends on God at every moment.",
+    "The rational soul is an immaterial substance that comes into being with its body but survives its death as an individual. Its happiness lies in knowledge, and its destiny after death depends on how far it has perfected its intellect in life.",
+    "Besides the five external senses there are internal senses, among them ‘estimation’, by which a sheep perceives the wolf’s hostility without being taught. This account of perception and memory was widely adopted in both Islamic and Latin psychology.",
+    "Prophets have the power of intellectual intuition in the highest degree, together with an imagination strong enough to turn truths into vivid images. Revealed religion thus teaches the many, in symbols, what philosophy demonstrates to the few."
+  ],
+  "biography": [
+    "Abu ʿAli al-Husayn ibn ʿAbd Allah ibn Sina, known in Latin Europe as Avicenna, was born at Afshana, a village near Bukhara, the capital of the Persian Samanid dynasty. His birth is traditionally dated to 980, though Dimitri Gutas has argued that it fell some time in the 970s. His father, who came from Balkh, was a Samanid official, and the family moved to Bukhara while Avicenna was a boy. Most of what is known of his life comes from an autobiography he dictated to his student Abu ʿUbayd al-Juzjani, who continued it after his master’s death.",
+    "By his own account he knew the Qur’an and much Arabic literature by the age of ten, learned Indian arithmetic from a greengrocer, and began logic with a tutor, Abu ʿAbd Allah al-Natili, whom he soon outstripped. He then worked through the rest of the philosophical curriculum largely on his own, and took up medicine, which he found easy. He read Aristotle’s Metaphysics forty times without grasping its aim, until he bought, for three dirhams, a short treatise by al-Farabi on the purposes of that work, which made it clear. In his teens he helped to treat the Samanid ruler, Nuh ibn Mansur, and was allowed to study in the palace library. His first work, the Compendium on the Soul, was dedicated to the ruler.",
+    "The Samanid state collapsed at the end of the 990s, and Avicenna, saying only that ‘necessity’ forced him to leave Bukhara, began a lifelong search for patrons, serving local rulers as physician and adviser. He lived at Gurganj in Khwarazm (about 999–1012), then at Jurjan near the Caspian, where al-Juzjani joined him, then at Rayy and at Hamadan (about 1015–1024). At Hamadan he treated the Buyid amir Shams al-Dawla and twice served as his vizier. There he began The Cure, his philosophical encyclopaedia, and worked on The Canon of Medicine.",
+    "After Shams al-Dawla’s death in 1021 Avicenna corresponded secretly with ʿAlaʾ al-Dawla, the Kakuyid ruler of Isfahan. When this was discovered he was imprisoned for about four months in the fortress of Fardajan, where he wrote the allegory Hayy ibn Yaqzan. Around 1024 he escaped to Isfahan disguised as a Sufi and spent his last thirteen years or so at ʿAlaʾ al-Dawla’s court. There he finished The Cure and wrote shorter summaries of his philosophy: The Salvation, the Persian Book of Knowledge and, late in life, Pointers and Reminders. In 1037, accompanying ʿAlaʾ al-Dawla on a campaign, he fell ill with severe colic; he died at Hamadan in June that year and was buried there.",
+    "Avicenna did not simply comment on Aristotle; he rebuilt the inherited Greek philosophy into a single system. Its centre is a distinction between what a thing is, its essence, and the fact that it exists. Nothing in an essence guarantees its existence, so whatever is merely possible in itself needs a cause. Since a chain of possible things, taken as a whole, still needs a cause outside it, there must be something that exists necessarily through itself, the Necessary Existent, which is God. Because from what is one only one thing can come, the world proceeds from God by emanation through a series of intellects linked to the heavenly spheres. The last, the Active Intellect, gives forms to matter below the moon and intelligible forms to human minds. The world is therefore eternal, yet wholly dependent on God.",
+    "The human rational soul is an immaterial substance. It comes into being with its body but does not perish with it, and the ‘floating man’ of The Cure — a person created in mid-air, unable to perceive anything, who would still be aware that he exists — is meant to show that the self is known without the body. The soul’s perfection is knowledge, received from the Active Intellect once the senses have prepared it. Prophets have this power of intuition in the highest degree, together with a strong imagination that turns truths into images, so that revealed religion conveys in symbols what philosophy demonstrates.",
+    "His system soon became the philosophy that Muslim thinkers argued with. Al-Ghazali summarised it in The Aims of the Philosophers and attacked it in The Incoherence of the Philosophers (1095), condemning as unbelief its teachings that the world is eternal, that God knows particulars only ‘in a universal way’, and that there is no bodily resurrection. Averroes defended philosophy against al-Ghazali but faulted Avicenna for departing from Aristotle. In the Islamic East Avicenna, rather than Aristotle, became the main point of reference for philosophy and much theology; Fakhr al-Din al-Razi and Nasir al-Din al-Tusi wrote opposing commentaries on the Pointers.",
+    "In twelfth-century Toledo the books of The Cure on the soul and on metaphysics were translated into Latin by Avendauth and Dominicus Gundissalinus, and the Canon by Gerard of Cremona. The Canon became a standard medical textbook in Europe and was still taught in some universities in the seventeenth century. Aquinas took from Avicenna the distinction of essence and existence and the claim that being is the first thing the intellect conceives, and Duns Scotus built his account of common natures on Avicenna’s doctrine of essence. The floating man has often been compared with Descartes’ cogito, though no direct influence has been shown."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Cure (al-Shifaʾ)",
+      "year": 1027,
+      "synopsis": "His philosophical encyclopaedia, begun at Hamadan and finished at Isfahan, in four parts: logic, natural science (including the book on the soul with the floating man), mathematics and metaphysics. It follows Aristotle’s curriculum but reorganises and revises it; its books on the soul and on metaphysics, translated into Latin, were widely read by the scholastics."
+    },
+    {
+      "title": "The Canon of Medicine",
+      "year": 1025,
+      "synopsis": "A systematic summary of medicine in five books, from general principles and simple drugs to diseases of each organ, general diseases and compound remedies, built largely on Galen and Aristotle. It was a standard textbook in the Islamic world and, in Gerard of Cremona’s Latin version, in Europe for centuries."
+    },
+    {
+      "title": "Pointers and Reminders (al-Isharat wa-l-tanbihat)",
+      "year": 0,
+      "synopsis": "A late, compressed and allusive summary of his logic, physics and metaphysics, containing his proof of the Necessary Existent from existence itself and ending with chapters on the stations of the mystics. It was much commented on in the Islamic East, notably by Fakhr al-Din al-Razi and Nasir al-Din al-Tusi."
+    },
+    {
+      "title": "The Salvation (al-Najat)",
+      "year": 1027,
+      "synopsis": "A shorter exposition of logic, natural science and metaphysics, written after The Cure and put together partly from his earlier writings. It made his system available in a handier form."
+    },
+    {
+      "title": "Book of Knowledge for ʿAlaʾ al-Dawla (Danishnama-yi ʿAlaʾi)",
+      "year": 0,
+      "synopsis": "A summary of logic, metaphysics and natural science written in Persian for his patron at Isfahan, among the first works of philosophy in that language. Al-Ghazali drew heavily on it in The Aims of the Philosophers."
+    },
+    {
+      "title": "Hayy ibn Yaqzan",
+      "year": 0,
+      "synopsis": "A short allegory, written in prison at Fardajan, in which the narrator meets a sage named Hayy ibn Yaqzan, ‘Alive, son of Awake’, a figure for the Active Intellect, who describes the structure of the cosmos. Ibn Tufayl later took the name for his philosophical tale."
+    },
+    {
+      "title": "Compendium on the Soul",
+      "year": 0,
+      "synopsis": "His first work, written in his teens and dedicated to the Samanid ruler: a short treatise on the faculties of the soul, arguing that the rational soul is an immaterial substance that survives the body and receives knowledge from a separate intellect.",
+      "url": "https://www.gutenberg.org/ebooks/58186",
+      "excerpt": "Therefore this outflow unto which the soul reaches is a mental essence, not a body, not in a body, standing of itself, and one which stands towards the rational soul in the stead of light to sight; yet however with this difference, namely that light supplies unto sight the power of perceiving only, and not the perceived form, whereas this essence supplies, exclusively by and through its sole and single self, unto the rational power, the power of perceiving, and brings about therein the perceived forms also, as we have set forth above."
+    }
+  ]
+}

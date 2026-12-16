@@ -1,0 +1,78 @@
+{
+  "slug": "moore",
+  "name": "G. E. Moore",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1873,
+  "deathYear": 1958,
+  "coreBranch": "Ethics",
+  "hookQuote": "If I am asked ‘What is good?’ my answer is that good is good, and that is the end of the matter.",
+  "shortSummary": "A Cambridge philosopher who, with Bertrand Russell, led the break with British idealism around 1900 and helped found analytic philosophy. His Principia Ethica argued that goodness is simple and indefinable, and his defence of common sense reshaped arguments about scepticism.",
+  "avatarUrl": "",
+  "networkX": 88.5,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "wittgenstein",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "‘Good’ names a simple property that cannot be defined, just as yellow cannot be explained to someone who has never seen it. Goodness can be recognised, but it cannot be analysed into anything else.",
+    "To identify goodness with some other property, such as pleasure or being desired, is what Moore called the ‘naturalistic fallacy’. For any such definition, his ‘open question’ argument runs, it still makes sense to ask whether that thing is good, so the definition cannot give the word’s meaning.",
+    "Moral philosophy must separate two questions: what things are good in themselves, and what actions we ought to do. To decide what has intrinsic value, Moore asked whether a thing would be worth having if it existed in complete isolation.",
+    "By the ‘principle of organic unities’, the value of a whole need not equal the sum of the values of its parts. Enjoying a beautiful object can be far better than the beauty and the enjoyment taken separately.",
+    "‘By far the most valuable things, which we know or can imagine’, he wrote, are ‘the pleasures of human intercourse and the enjoyment of beautiful objects’. This ideal of friendship and beauty was taken up by Keynes, Strachey and the Bloomsbury Group.",
+    "The right action is the one with the best consequences. Because we can rarely foresee those consequences, Moore held that we should almost always keep to the generally accepted moral rules rather than trust our own calculations.",
+    "In ‘The Refutation of Idealism’ he distinguished the act of being aware from the object we are aware of. The idealist claim that to be is to be perceived blurs this distinction, so experience gives no reason to think that the world we perceive depends on the mind.",
+    "We know with certainty many common-sense truths, such as that we have bodies and that the earth existed long before we were born. No philosophical argument against them has premises as certain as they are. Philosophy’s task is to analyse such truths, not to doubt them."
+  ],
+  "biography": [
+    "George Edward Moore was born on 4 November 1873 at Upper Norwood, in south London, the son of Daniel Moore, a doctor, and Henrietta Sturge, who came from a well-known Quaker family. One of his elder brothers was the poet and artist Thomas Sturge Moore. He disliked his first names and never used them; his wife called him ‘Bill’. From 1882 he attended Dulwich College as a day boy, where his education was mainly in Greek and Latin.",
+    "In 1892 he went up to Trinity College, Cambridge, to read classics. Bertrand Russell, then in his third year, got to know him and urged him to study philosophy, and after a first in Part I of the Classical Tripos in 1894 Moore took Part II of the Moral Sciences Tripos, gaining another first in 1896. His teachers included Henry Sidgwick, James Ward and above all J. M. E. McTaggart, through whom he fell for a time under the spell of British idealism, especially that of F. H. Bradley. In 1894 he was elected to the Apostles, a secret discussion society. His first dissertation for a Trinity Prize Fellowship, ‘The Metaphysical Basis of Ethics’ (1897), was idealist in outlook and did not succeed; the rewritten version of 1898 turned against both Kant and Bradley and won him a six-year fellowship. His article ‘The Nature of Judgment’ (1899) argued that propositions and concepts are what they are whether or not anyone thinks them, and helped draw Russell away from idealism too.",
+    "In 1903 he published Principia Ethica and, in the journal Mind, ‘The Refutation of Idealism’. Among the Apostles and their friends — Lytton Strachey, Leonard Woolf, John Maynard Keynes — the book was greeted almost as a manifesto by the circle later called the Bloomsbury Group. When his fellowship ended in 1904 a small inheritance let him live independently, first in Edinburgh and later in Richmond, Surrey. In the winter of 1910–11 he gave a course of lectures at Morley College in London, published only in 1953 as Some Main Problems of Philosophy, and he wrote the short book Ethics (1912) for the Home University Library. In 1911 he returned to Cambridge as a university lecturer in moral science, and Cambridge remained his home for the rest of his life.",
+    "Ludwig Wittgenstein, who came to Cambridge in 1911 to work with Russell, attended Moore’s lectures and became a close but difficult friend; in 1914 Moore visited him in Norway, where Wittgenstein dictated notes on logic to him. In 1916 Moore married Dorothy Ely; they had two sons, the poet Nicholas Moore and the composer Timothy Moore. In 1921 he became editor of Mind, the leading British philosophical journal, which he edited for over twenty years, and in 1922 he collected his main papers as Philosophical Studies. ‘A Defence of Common Sense’ appeared in 1925, the year he succeeded Ward as Professor of Mental Philosophy and Logic at Cambridge. When Wittgenstein returned in 1929, Moore and Russell examined him for his doctorate on the Tractatus, and from 1930 to 1933 Moore attended Wittgenstein’s lectures, later publishing his notes on them.",
+    "In 1939 he gave the British Academy lecture ‘Proof of an External World’ and retired from his chair, in which Wittgenstein succeeded him. From 1940 to 1944 he lectured in the United States. In 1942 The Philosophy of G. E. Moore appeared in the Library of Living Philosophers. He was appointed to the Order of Merit in 1951. He died in Cambridge on 24 October 1958, aged eighty-four; his Philosophical Papers were published the following year.",
+    "Principia Ethica takes as its motto Bishop Butler’s ‘Everything is what it is, and not another thing’. Moore argued that ‘good’ names a simple, indefinable property, neither a natural one such as pleasure nor a metaphysical one such as what a supreme will commands; to define it in any such terms is to commit the ‘naturalistic fallacy’, as the persistent openness of the question ‘but is that good?’ shows. What is good in itself is known by intuition; what we ought to do is whatever produces the best results. The things of greatest intrinsic value are personal affection and the appreciation of beauty, and the value of such complex wholes is not simply the sum of the values of their parts.",
+    "His other work concerned knowledge and perception. Against idealism he insisted that the object of awareness is distinct from the awareness of it, so that nothing follows about the mind-dependence of the world. Later he argued that he knew with certainty many common-sense truths — that he had a body, that the earth had existed for many years — and that any argument to the contrary must have a false premise. In ‘Proof of an External World’ he held up his hands, saying ‘Here is one hand’ and ‘here is another’, and claimed that this was a rigorous proof that external things exist. Much of his later work tried, without final success by his own account, to analyse how sense data are related to physical objects.",
+    "With Russell, Moore is counted a founder of analytic philosophy, and his exact way of asking what a claim means became a model for it. His open question argument shaped twentieth-century moral philosophy: the emotivists, Ayer among them, and later R. M. Hare took it to show that moral words do not describe facts, while recent non-naturalists have revived his realism. Oxford ordinary-language philosophers saw him as a forerunner, and Wittgenstein’s last notes, published as On Certainty, are a long engagement with his common-sense papers. Wittgenstein also gave the name ‘Moore’s paradox’ to Moore’s observation that it is absurd to say ‘it is raining but I do not believe it is’."
+  ],
+  "importantWorks": [
+    {
+      "title": "Principia Ethica",
+      "year": 1903,
+      "synopsis": "His most famous book: ‘good’ is a simple, indefinable property, and every attempt to define it commits the naturalistic fallacy. It ends with a consequentialist account of right action and a final chapter naming personal affection and aesthetic enjoyment as the greatest goods.",
+      "url": "https://www.gutenberg.org/ebooks/53430",
+      "excerpt": "If I am asked ‘What is good?’ my answer is that good is good, and that is the end of the matter. Or if I am asked ‘How is good to be defined?’ my answer is that it cannot be defined, and that is all I have to say about it. But disappointing as these answers may appear, they are of the very last importance. To readers who are familiar with philosophic terminology, I can express their importance by saying that they amount to this: That propositions about the good are all of them synthetic and never analytic; and that is plainly no trivial matter."
+    },
+    {
+      "title": "The Refutation of Idealism",
+      "year": 1903,
+      "synopsis": "An article in Mind arguing that idealism rests on the premise that to be is to be perceived, and that this premise confuses the act of awareness with its object. It became a founding text of the realist turn in British philosophy.",
+      "url": "https://en.wikisource.org/wiki/The_Refutation_of_Idealism",
+      "excerpt": "Reality may be spiritual, for all I know; and I devoutly hope it is. But I take ‘Idealism’ to be a wide term and to include not only this interesting conclusion, but a number of arguments which are supposed to be, if not sufficient, at least necessary, to prove it."
+    },
+    {
+      "title": "Ethics",
+      "year": 1912,
+      "synopsis": "A short book for general readers that restates his consequentialism without the claim, made in Principia Ethica, that ‘right’ simply means ‘productive of the best results’. It also discusses free will and argues that moral judgements are objective.",
+      "url": "https://en.wikisource.org/wiki/Ethics_(Moore)"
+    },
+    {
+      "title": "A Defence of Common Sense",
+      "year": 1925,
+      "synopsis": "Moore lists truisms that he claims to know with certainty, such as that he has a body and that the earth existed long before his birth, and argues that philosophers who deny them contradict themselves. What remains uncertain is their correct analysis, not their truth."
+    },
+    {
+      "title": "Proof of an External World",
+      "year": 1939,
+      "synopsis": "His British Academy lecture, which offers as a proof that external things exist the premises ‘here is one hand’ and ‘here is another’. It argues that a proof need not prove its premises, and it remains a starting point for discussions of scepticism."
+    },
+    {
+      "title": "Some Main Problems of Philosophy",
+      "year": 1953,
+      "synopsis": "Lectures given at Morley College in 1910–11 and published more than forty years later. They set out his views on common-sense belief, sense data, propositions, truth and universals, and show the agenda of his work in its fullest early form."
+    }
+  ]
+}

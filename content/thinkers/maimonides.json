@@ -1,0 +1,88 @@
+{
+  "slug": "maimonides",
+  "name": "Moses Maimonides",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1138,
+  "deathYear": 1204,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Know that the negative attributes of God are the true attributes.",
+  "shortSummary": "A Jewish philosopher, legal scholar and physician, born in Córdoba, who spent most of his life in Egypt. His Mishneh Torah codified Jewish law, and his Guide for the Perplexed brought the Bible and Aristotelian philosophy together, shaping Jewish thought and Latin scholasticism alike.",
+  "avatarUrl": "",
+  "networkX": 56.1111,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "leibniz",
+      "strength": "weak"
+    },
+    {
+      "thinker": "spinoza",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "God is absolutely one and incorporeal, so no positive attribute can be ascribed to Him without implying plurality. The true attributes are negations or descriptions of His actions; each negation established by proof brings the mind nearer to God, though never to knowing what He is.",
+    "Scripture and demonstrated truth cannot conflict. Where the Bible speaks of God’s hand, face or anger, its words are homonyms or figures to be read in the light of reason — much of the first part of the Guide is a lexicon of such terms.",
+    "Neither the eternity of the world nor its creation can be demonstrated, and Aristotle’s arguments for eternity are not proofs. Maimonides judged creation the more probable view, and held that if eternity were ever proved, the verses on creation could be interpreted, as those on God’s body are.",
+    "Prophecy is an overflow from God, through the Active Intellect, to the rational and then the imaginative faculty of a person perfected in both. Only someone so prepared can prophesy, yet God may withhold it; the prophecy of Moses differed in kind from all others.",
+    "Every commandment has a reason, serving the welfare of the body or of the soul. Some, such as animal sacrifice, he explained historically, as concessions that weaned the Israelites gradually from the idolatrous worship of their time.",
+    "Evil is a privation rather than something God creates, and most of the evils people suffer they bring on themselves or on one another. Divine providence watches over individuals in proportion to their intellectual perfection.",
+    "Virtue is a disposition at the mean between two extremes, as Aristotle taught, and a vice is cured by practising the opposite extreme for a time. Moral virtue prepares for the highest human perfection, knowledge of God, which issues in imitating His loving-kindness, justice and righteousness.",
+    "In the Mishneh Torah he set out the whole of Jewish law in a systematic order and clear Hebrew, beginning with the knowledge of God. His Thirteen Principles, stating the beliefs a Jew must hold, became the most widely used summary of Jewish faith."
+  ],
+  "biography": [
+    "Moses ben Maimon — known in Hebrew by the acronym Rambam and in Latin as Maimonides — was born in Córdoba, then under Muslim rule, on the eve of Passover. The traditional year is 1135, but his own remark that he finished his Commentary on the Mishnah in 1168 at the age of thirty points to 1138, the date most scholars now accept. His father, Maimon, was a rabbinic judge and scholar and his first teacher in Bible, Talmud and Jewish law. Maimonides wrote mostly in Arabic, and took his philosophy, astronomy and medicine from the Arabic learning of al-Andalus.",
+    "In 1148 the Almohads, a Berber dynasty that pressed Jews and Christians to convert, took Córdoba. The family left and moved about southern Spain for roughly a decade, and around 1160 settled in Fez, in Morocco, also under Almohad rule. Whether they outwardly professed Islam during these years, as some medieval Arabic sources claim, is disputed. In 1165 they sailed to Acre, arriving in May, visited Jerusalem and Hebron that autumn, and went on to Egypt, where, after a stay in Alexandria, Maimonides settled in Fustat, the old city beside Cairo.",
+    "There he completed the Commentary on the Mishnah in 1168, and over the next decade wrote the Book of the Commandments, the Epistle to Yemen (1172) and his code of Jewish law, the Mishneh Torah, finished in the late 1170s. Documents from the Cairo Geniza show that for a time, at least in the early 1170s, he served as head of Egypt’s Jewish community. He had been supported by his younger brother David, a merchant; when David drowned in the Indian Ocean, some time between 1169 and 1177, with much of the family’s money, Maimonides fell ill with grief for about a year. He then made his living as a physician.",
+    "He became physician to al-Qadi al-Fadil, the head of Saladin’s chancery, and later to Saladin’s son al-Afdal, for whom he wrote the Regimen of Health. In a letter of 1199 to Samuel ibn Tibbon, who was translating the Guide into Hebrew, he described mornings at court in Cairo and afternoons treating the patients who filled his house. He married in Egypt; his son Abraham, born in 1186, later led the community. Besides about ten medical treatises, he answered legal questions from communities across the Jewish world. The Guide for the Perplexed, written in Arabic in Hebrew letters for his former pupil Joseph ben Judah, was finished around 1190. He died in Fustat on 13 December 1204; tradition holds that he was buried in Tiberias.",
+    "The Guide is addressed to a religious Jew who has studied philosophy and is perplexed by the literal sense of Scripture. Its first part explains the biblical terms that seem to give God a body or emotions and argues that God can be described only by negations and by His actions. Maimonides then rejects the proofs of the Islamic theologians of the kalam and proves the existence, unity and incorporeality of God from Aristotelian premises, granting for the sake of argument the eternity of the world. He warns that the book contains deliberate contradictions, meant to keep its deepest teachings from readers unready for them.",
+    "The second part argues that neither creation nor eternity can be demonstrated and that creation is the more probable view; it then gives a naturalistic account of prophecy in which God can still withhold the gift, and sets Moses apart from all other prophets. The third part treats evil as privation, ties providence to intellectual perfection, reads the Book of Job as a parable, and gives reasons for the commandments. It ends with the claim that the highest human perfection is knowledge of God, expressed in imitating His loving-kindness, justice and righteousness. His ethics, set out in the Eight Chapters and in the Mishneh Torah, follows Aristotle’s doctrine of the mean.",
+    "The Guide divided Jewish opinion. In the 1230s a controversy over his philosophy split the communities of Provence and Spain, and copies of his writings were reportedly burned in Montpellier. Samuel ibn Tibbon’s Hebrew translation, completed in 1204, and a Latin version made by the 1240s carried the book to Christian readers. Albert the Great and Thomas Aquinas cited ‘Rabbi Moses’ on the divine names and the eternity of the world, and Meister Eckhart drew on him often. Spinoza attacked his method of reading Scripture in the Theological-Political Treatise, yet learned much from him, and Leibniz made notes on the Guide. The Mishneh Torah remains a standard work of Jewish law, and a later saying ran: ‘From Moses to Moses there arose none like Moses.’"
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Mishnah",
+      "year": 1168,
+      "synopsis": "An Arabic commentary on the whole Mishnah, begun in Spain and finished in Egypt. Its introductions include the Thirteen Principles of faith, in the preface to the tenth chapter of tractate Sanhedrin, and the Eight Chapters on ethics."
+    },
+    {
+      "title": "Eight Chapters",
+      "year": 1168,
+      "synopsis": "The introduction to his commentary on the tractate Avot: a short treatise on the soul and its powers, virtue as a mean between extremes, the cure of moral faults, and free will. It adapts Aristotle’s and al-Farabi’s ethics to rabbinic teaching.",
+      "url": "https://archive.org/details/eightchaptersofm00maim"
+    },
+    {
+      "title": "Book of the Commandments",
+      "year": 1170,
+      "synopsis": "An Arabic enumeration of the 613 commandments of the Torah, 248 positive and 365 negative, with the principles for counting them. Written as groundwork for the Mishneh Torah; its date is approximate."
+    },
+    {
+      "title": "Epistle to Yemen",
+      "year": 1172,
+      "synopsis": "A letter to the Jews of Yemen, then suffering forced conversions and stirred by a messianic pretender. Maimonides urges steadfastness, explains persecution and rejects the pretender’s claims."
+    },
+    {
+      "title": "Mishneh Torah",
+      "year": 1178,
+      "synopsis": "A code of the whole of Jewish law in fourteen books, written in clear Hebrew and arranged by subject, without the debates and sources of the Talmud. It opens with the Book of Knowledge, on God, ethics and study, and was finished in the late 1170s."
+    },
+    {
+      "title": "Guide for the Perplexed",
+      "year": 1190,
+      "synopsis": "His philosophical masterpiece, written in Arabic: a reading of the Bible’s language about God, negative theology, the debate over creation and eternity, prophecy, providence and the reasons for the commandments. Through Hebrew and Latin translations it shaped both Jewish philosophy and scholasticism.",
+      "url": "https://www.gutenberg.org/ebooks/73584",
+      "excerpt": "We do not reject the Eternity of the Universe, because certain passages in Scripture confirm the Creation; for such passages are not more numerous than those in which God is represented as a corporeal being; nor is it impossible or difficult to find for them a suitable interpretation. We might have explained them in the same manner as we did in respect to the Incorporeality of God."
+    },
+    {
+      "title": "Treatise on Resurrection",
+      "year": 1191,
+      "synopsis": "A reply to critics who accused him of denying the resurrection of the dead. He affirms it as a principle of faith while maintaining that the ultimate reward is the immortal life of the soul."
+    }
+  ]
+}

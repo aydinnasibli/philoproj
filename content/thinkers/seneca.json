@@ -16,6 +16,10 @@
     {
       "thinker": "descartes",
       "strength": "weak"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [

@@ -1,0 +1,57 @@
+{
+  "slug": "lucretius",
+  "name": "Lucretius",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -99,
+  "deathYear": -55,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Such are the crimes to which Religion leads.",
+  "shortSummary": "A Roman poet of the late Republic whose six-book poem On the Nature of Things sets out Epicurus’ atomism in Latin verse to free its readers from fear of the gods and of death. It is the fullest surviving account of Epicurean physics, and its rediscovery in 1417 fed early modern science and freethinking.",
+  "avatarUrl": "",
+  "networkX": 36.963,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "marx",
+      "strength": "weak"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "strong"
+    },
+    {
+      "thinker": "seneca",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Nothing comes into being from nothing and nothing is destroyed into nothing; all that exists is bodies and the void they move in. Everything else, from colour and heat to war and slavery, is a property or an accident of these two.",
+    "The aim of studying nature is peace of mind. The terrors that darken human life, above all fear of the gods and of punishment after death, can be dispelled only by understanding how the world actually works.",
+    "The gods exist but live in perfect tranquillity, neither making the world nor governing it. Religion that pictures them as angry and demanding has bred crime, as when Agamemnon sacrificed his daughter at Aulis: ‘Such are the crimes to which Religion leads.’",
+    "Mind and soul are made of very fine atoms, bound up with the body and scattered when it dies. ‘Therefore death to us Is nothing’: once we no longer exist nothing can harm us, and the endless time after death will matter to us no more than the time before our birth.",
+    "Atoms falling through the void sometimes swerve very slightly, at no fixed time or place. Without this swerve they would never collide to form anything, and living things would have no free will to break the chain of causes Lucretius calls the bonds of fate.",
+    "The universe is infinite in extent and in its number of atoms, so other worlds with other living kinds must exist elsewhere. Our own world was born and, like every compound, will one day die.",
+    "The senses do not lie; errors come from the judgements the mind adds to what they report. Someone who claims that nothing can be known refutes himself, since he cannot know even that.",
+    "The world was not made for human beings, as its many flaws show. Life arose from the earth, forms unable to feed or breed died out, and people slowly invented language, law and the arts, along with the fears and ambitions that trouble them."
+  ],
+  "biography": [
+    "Almost nothing is known about the life of Titus Lucretius Carus beyond what can be inferred from his poem. The only contemporary witness is a letter of February 54 BC from Cicero to his brother Quintus, then serving with Caesar in Gaul, agreeing that Lucretius’ poetry shows flashes of genius and also great craftsmanship. More than four centuries later Jerome, in his Chronicle, placed his birth in 94 BC and reported that he was driven mad by a love potion, wrote his books in intervals of sanity and killed himself, and that Cicero afterwards corrected the poem. Most scholars regard the madness and suicide as a fiction shaped by Christian hostility to a poet who denied divine providence. A Life of Virgil attributed to Donatus links his death to the year 55 BC, but its figures are not consistent, and the conventional dates of about 99 to 55 BC are approximate.",
+    "Nothing certain is known of his family, birthplace or education. He wrote in what he calls a troubled time for his country, the decades of civil strife, proscription and conspiracy that ended the Roman Republic. The poem is addressed to a Memmius, usually identified with Gaius Memmius, praetor in 58 BC, whose friendship Lucretius says he hopes to win. Epicureanism had a following among educated Romans in these years, and the Greek Epicurean Philodemus was then active in Italy, but Lucretius names no contemporary teacher; his master is Epicurus himself, whom he praises as a god among men. The poem shows signs of lacking a final revision, with passages repeated or left over from earlier drafts and an abrupt ending, which fits the tradition that he died before he could finish it.",
+    "On the Nature of Things (De Rerum Natura) runs to some 7,400 hexameters in six books, arranged in three pairs: atoms and void (I–II), the soul and the senses (III–IV), and the world and its phenomena (V–VI). It opens with a hymn to Venus as the power of birth, and Books III, V and VI open with praise of Epicurus. Lucretius complains of the poverty of Latin for expressing Greek discoveries and explains that he uses verse as a doctor smears honey on the rim of a cup of bitter medicine for a child. His literary models included the Greek philosopher-poet Empedocles, whom he admires while rejecting his physics, and the Latin epic poet Ennius.",
+    "The physics begins from the principle that nothing comes from nothing. There are only atoms, too small to be seen, solid and indestructible, and the void in which they move; the universe has no limit, and contains innumerable atoms and other worlds. Atoms have shape, size and weight but no colour, heat or feeling, which arise from their arrangements. To explain why atoms falling through the void ever collide, and how living things can act freely, Lucretius describes a minimal swerve at an undetermined time and place. The poem is the main ancient source for this Epicurean doctrine.",
+    "Book III argues, with some thirty proofs, that mind and soul are bodily and die with the body, and concludes that death is nothing to us. Nature herself is made to rebuke those who complain of dying, and the torments of the underworld are read as pictures of the anxieties people suffer in this life. Book IV explains perception by thin films given off by the surfaces of things, defends the senses against the sceptic and ends with a sharp attack on the delusions of passionate love. Book V argues that the world is mortal and was not made by gods, traces the first appearance of life and the slow growth of human society, and explains belief in the gods as arising from dreams and ignorance of the causes of celestial events. Book VI accounts for thunder, earthquakes, volcanoes, magnets and disease, and ends with the plague of Athens, drawn from Thucydides.",
+    "The poem was read and imitated by the generation that followed. Virgil’s Georgics is widely taken to allude to Lucretius in praising the man who has been able to learn the causes of things, and Ovid wrote that his verses would perish only when the world itself did. Seneca quoted him, while Christian writers such as Lactantius treated him as an enemy of providence. The text survived the Middle Ages in very few copies, among them two ninth-century manuscripts now at Leiden known as the Oblongus and the Quadratus.",
+    "In 1417 the Italian humanist Poggio Bracciolini found a manuscript in a German monastery and had it copied, and the poem was first printed at Brescia in about 1473. Denis Lambin’s edition of 1563 became standard, and Montaigne quoted Lucretius again and again in his Essays. Giordano Bruno took up his infinite universe and plurality of worlds, and Pierre Gassendi’s revival of Epicurean atomism, recast to fit Christian belief, drew heavily on the poem. In England Lucy Hutchinson made a complete verse translation that circulated in manuscript, John Evelyn published the first book in 1656 and Thomas Creech the whole poem in 1682. Lucretius remained a touchstone for materialists and critics of religion, and his account of how unfit forms died out and civilisation arose made him a reference point in later debates about evolution and the origins of society."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Nature of Things",
+      "year": -55,
+      "synopsis": "Lucretius’ only work, a didactic poem in six books that sets out Epicurus’ philosophy in Latin verse. Books I and II argue that nothing comes from nothing, that only atoms and void exist and that atoms swerve, which makes room for free will; Book III shows that the mind and soul are material and mortal, so that death is nothing to us; Book IV explains the senses and attacks romantic love; Book V traces the origin of the world, of life and of human society without the gods; and Book VI explains thunder, earthquakes and disease naturally, ending abruptly with the plague of Athens.",
+      "excerpt": "Therefore death to us Is nothing, nor concerns us in the least, Since nature of mind is mortal evermore. And just as in the ages gone before We felt no touch of ill, when all sides round To battle came the Carthaginian host, And the times, shaken by tumultuous war, Under the aery coasts of arching heaven Shuddered and trembled, and all humankind Doubted to which the empery should fall By land and sea, thus when we are no more, When comes that sundering of our body and soul Through which we're fashioned to a single state, Verily naught to us, us then no more, Can come to pass, naught move our senses then …",
+      "url": "https://www.gutenberg.org/ebooks/785"
+    }
+  ]
+}

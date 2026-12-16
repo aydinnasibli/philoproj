@@ -17,7 +17,12 @@
       "strength": "strong"
     }
   ],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "moore",
+      "strength": "weak"
+    }
+  ],
   "keyTakeaways": [
     "The grammar of a sentence can hide its logical form, and many philosophical puzzles come from mistaking one for the other. Finding the true form by analysis became the central method of analytic philosophy.",
     "The theory of descriptions: ‘the present King of France is bald’ says that there is exactly one King of France and that he is bald. Since there is none, the sentence is false — not about a shadowy non-existent king.",

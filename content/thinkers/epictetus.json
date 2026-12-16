@@ -16,6 +16,10 @@
     {
       "thinker": "marcus-aurelius",
       "strength": "strong"
+    },
+    {
+      "thinker": "pascal",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

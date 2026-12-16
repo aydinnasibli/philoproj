@@ -27,12 +27,20 @@
       "strength": "medium"
     },
     {
+      "thinker": "cicero",
+      "strength": "medium"
+    },
+    {
       "thinker": "epictetus",
       "strength": "strong"
     },
     {
       "thinker": "kierkegaard",
       "strength": "medium"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "strong"
     },
     {
       "thinker": "zeno-of-citium",

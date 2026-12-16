@@ -18,6 +18,10 @@
       "strength": "strong"
     },
     {
+      "thinker": "fichte",
+      "strength": "strong"
+    },
+    {
       "thinker": "frege",
       "strength": "medium"
     },
@@ -30,12 +34,20 @@
       "strength": "medium"
     },
     {
+      "thinker": "husserl",
+      "strength": "medium"
+    },
+    {
       "thinker": "kierkegaard",
       "strength": "weak"
     },
     {
       "thinker": "nietzsche",
       "strength": "weak"
+    },
+    {
+      "thinker": "peirce",
+      "strength": "strong"
     },
     {
       "thinker": "schopenhauer",

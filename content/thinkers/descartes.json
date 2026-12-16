@@ -18,11 +18,19 @@
       "strength": "medium"
     },
     {
+      "thinker": "husserl",
+      "strength": "strong"
+    },
+    {
       "thinker": "leibniz",
       "strength": "strong"
     },
     {
       "thinker": "locke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "pascal",
       "strength": "medium"
     },
     {

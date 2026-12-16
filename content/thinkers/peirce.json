@@ -1,0 +1,97 @@
+{
+  "slug": "peirce",
+  "name": "Charles Sanders Peirce",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1839,
+  "deathYear": 1914,
+  "coreBranch": "Logic",
+  "hookQuote": "Let us not pretend to doubt in philosophy what we do not doubt in our hearts.",
+  "shortSummary": "An American logician, scientist and philosopher, the founder of pragmatism, who held that the meaning of an idea lies in its conceivable practical effects and that truth is what inquiry would finally settle on. He also did pioneering work in formal logic and the general theory of signs.",
+  "avatarUrl": "",
+  "networkX": 80.963,
+  "networkY": 36,
+  "taught": [
+    {
+      "thinker": "dewey",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "william-james",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "The pragmatic maxim: ‘consider what effects, that might conceivably have practical bearings, we conceive the object of our conception to have’. Our conception of those effects is our whole conception of the object, so a difference in meaning must make a possible difference in experience or conduct.",
+    "Inquiry is the struggle to pass from the irritation of doubt to a settled belief, and a belief is a habit of action. Of the four ways of fixing belief — tenacity, authority, a priori reasoning and science — only science makes belief answer to real things that are independent of anyone’s opinion.",
+    "Truth is ‘the opinion which is fated to be ultimately agreed to by all who investigate’, and the real is what that opinion represents. Truth is thus tied to a community of inquirers over time rather than to any single mind.",
+    "Any of our beliefs might be mistaken, and this fallibilism is a reason to keep inquiring, not to despair of knowledge. Hence his rule, written around 1899: ‘Do not block the way of inquiry.’",
+    "Against Descartes, we cannot begin by doubting everything, since real doubt needs a positive reason. We have no intuition or introspection independent of inference and no thinking without signs, so knowledge rests on shared, self-correcting reasoning rather than private certainty.",
+    "Every sign stands for an object to an ‘interpretant’, a further thought or response, so meaning is a three-term relation, not a two-term one. Signs are icons (by likeness), indices (by real connection, as smoke indicates fire) or symbols (by convention or habit) — the basis of modern semiotics.",
+    "Besides deduction and induction there is a third kind of inference, abduction or hypothesis, which proposes an explanation of surprising facts. It is the only kind of reasoning that introduces new ideas, and Peirce saw it as the first stage of scientific inquiry.",
+    "He developed the logic of relations and, independently of Frege, a logic of quantifiers. In metaphysics he argued that chance and continuity are real and that laws of nature are habits the universe has grown into; his three categories, Firstness, Secondness and Thirdness, underlie both projects."
+  ],
+  "biography": [
+    "Charles Sanders Peirce — the name is pronounced ‘purse’ — was born in Cambridge, Massachusetts, on 10 September 1839, the second son of Sarah Hunt Mills Peirce and Benjamin Peirce, professor of mathematics and astronomy at Harvard and one of the leading American scientists of his day. His father took charge of much of his education. By his own later account, at about twelve he found Richard Whately’s Elements of Logic in his elder brother’s room, and from then on logic was his chief interest. He was an indifferent student at Harvard, graduating in 1859, but in 1863 he took a bachelor of science degree in chemistry summa cum laude. He also spent, he said, more than three years studying Kant’s Critique of Pure Reason for two hours a day.",
+    "From 1859 until the last day of 1891 he worked for the United States Coast Survey, later the Coast and Geodetic Survey, chiefly on measurements of gravity with pendulums, and he travelled to Europe several times on its business. Astronomical work at the Harvard Observatory produced Photometric Researches (1878), the only book of his own published in his lifetime. In 1862 he married Harriet Melusina (Zina) Fay. Meanwhile he lectured on the logic of science at Harvard and, in 1866, at the Lowell Institute in Boston, and published ‘On a New List of Categories’ (1867) and a series of essays in the Journal of Speculative Philosophy (1868–69) attacking the Cartesian starting point of modern philosophy.",
+    "In the early 1870s he met with William James, Oliver Wendell Holmes Jr., Chauncey Wright and others in an informal discussion group in Cambridge that he later called the Metaphysical Club. The ideas he presented there became ‘The Fixation of Belief’ (1877) and ‘How to Make Our Ideas Clear’ (1878), the first of six papers in Popular Science Monthly entitled ‘Illustrations of the Logic of Science’. Zina left him in 1876. From 1879 to 1884 he lectured on logic at the new Johns Hopkins University in Baltimore, his only academic post; his students included Christine Ladd-Franklin, Allan Marquand, Oscar Howard Mitchell and, in 1882–83, John Dewey, and he edited their Studies in Logic (1883). In 1883 he divorced Zina and two days later married Juliette Froissy, also known as Juliette Pourtalai, whose origins remain obscure. In 1884 the university ended his appointment, apparently because it had learned that he had lived with Juliette before his divorce.",
+    "In 1887 the couple moved to Milford, Pennsylvania, where he spent the rest of his life in a house he named Arisbe. After leaving the Survey he had no regular income and lived by writing reviews for the Nation and definitions for the Century Dictionary and Baldwin’s Dictionary of Philosophy and Psychology, while failed business ventures led him into debt and, in his last years, poverty. His series of essays in The Monist (1891–93) set out an evolutionary metaphysics. In 1898 James, in a lecture at Berkeley, named Peirce as the originator of pragmatism, and he arranged lectures for him in Cambridge that year and at Harvard in 1903. Peirce died of cancer at Milford on 19 April 1914, leaving most of his work, some 80,000 manuscript pages, unpublished.",
+    "Peirce treated philosophy as part of a general logic of inquiry. Inquiry, he argued, is the struggle to pass from the irritation of doubt to settled belief, and belief is a habit of action. Of the ways of fixing belief — tenacity, authority, a priori reasoning and science — only science lets belief be determined by something independent of what we think. His pragmatic maxim says that our conception of an object is our conception of its conceivable practical effects, and he defined truth as the opinion that inquiry, pursued far enough, is fated to reach. Any belief may turn out to be wrong; this ‘fallibilism’ was to him a reason for continuing inquiry, not for scepticism.",
+    "He held that all thought is in signs, and he developed a general theory of signs, which he called ‘semeiotic’, in which a sign stands for an object to an interpretant, and signs are icons, indices or symbols. Behind this lay his three categories, Firstness, Secondness and Thirdness — quality, brute reaction and mediation or law. He distinguished hypothesis, later called abduction, from deduction and induction as the kind of inference that proposes explanations. In formal logic he developed the logic of relations, introduced quantifiers independently of Frege, and from the late 1890s worked on a diagrammatic logic he called existential graphs. In metaphysics he defended the reality of chance (tychism), of continuity (synechism) and of general laws, which he took to be habits the universe has acquired.",
+    "James’s Pragmatism (1907) made the movement famous, but Peirce disliked how the word was being used and in 1905 renamed his own view ‘pragmaticism’. Through Dewey, Josiah Royce and later Frank Ramsey his ideas entered American and British philosophy, and his notation for quantifiers reached other logicians through Ernst Schröder. Harvard acquired his papers from his widow, and the Collected Papers appeared in 1931–35 and 1958; a chronological edition, the Writings, has appeared since 1982. His theory of signs became a founding source for semiotics, and many philosophers now count him among the most original thinkers the United States has produced."
+  ],
+  "importantWorks": [
+    {
+      "title": "On a New List of Categories",
+      "year": 1867,
+      "synopsis": "A short paper read to the American Academy of Arts and Sciences that reduces Kant’s table of categories to three intermediate conceptions, quality, relation and representation, and divides representations into likenesses, indices and symbols. It is the seed of his later categories and theory of signs."
+    },
+    {
+      "title": "Some Consequences of Four Incapacities",
+      "year": 1868,
+      "synopsis": "Published in the Journal of Speculative Philosophy, it rejects Cartesian universal doubt and individual certainty, and argues that we have no power of introspection or intuition, no thought without signs and no conception of the absolutely unknowable. Philosophy, like science, must proceed as the work of a community.",
+      "url": "https://en.wikisource.org/wiki/Some_Consequences_of_Four_Incapacities",
+      "excerpt": "We cannot begin with complete doubt. We must begin with all the prejudices which we actually have when we enter upon the study of philosophy. These prejudices are not to be dispelled by a maxim, for they are things which it does not occur to us can be questioned. Hence this initial scepticism will be a mere self-deception, and not real doubt; and no one who follows the Carte  sian method will ever be satisfied until be has formally recovered all those beliefs which in form he has given up."
+    },
+    {
+      "title": "The Fixation of Belief",
+      "year": 1877,
+      "synopsis": "The first of the ‘Illustrations of the Logic of Science’ in Popular Science Monthly. Inquiry is the struggle from doubt to belief, and of four methods of settling opinion — tenacity, authority, the a priori method and science — only science can satisfy doubt in the long run.",
+      "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/November_1877/Illustrations_of_the_Logic_of_Science_I",
+      "excerpt": "The irritation of doubt causes a struggle to attain a state of belief. I shall term this struggle inquiry, though it must be admitted that this is sometimes not a very apt designation. The irritation of doubt is the only immediate motive for the struggle to attain belief. It is certainly best for us that our beliefs should be such as may truly guide our actions so as to satisfy our desires; and this reflection will make us reject any belief which does not seem to have been so formed as to insure this result."
+    },
+    {
+      "title": "How to Make Our Ideas Clear",
+      "year": 1878,
+      "synopsis": "The second paper of the series, which adds to Descartes’ and Leibniz’s clearness and distinctness a third grade of clearness given by the pragmatic maxim, and defines truth and reality through the final agreement of inquirers. It is usually taken as the founding text of pragmatism.",
+      "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/January_1878/Illustrations_of_the_Logic_of_Science_II",
+      "excerpt": "It appears, then, that the rule for attaining the third grade of clearness of apprehension is as follows: Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object."
+    },
+    {
+      "title": "On the Algebra of Logic: A Contribution to the Philosophy of Notation",
+      "year": 1885,
+      "synopsis": "Published in the American Journal of Mathematics, it sets out a general notation for the logic of propositions and of quantified relations, with quantifiers written Σ and Π. Taken up by Ernst Schröder, it was one of the main routes by which quantification theory reached other logicians."
+    },
+    {
+      "title": "The Architecture of Theories",
+      "year": 1891,
+      "synopsis": "The first of his Monist essays, arguing that a philosophy should be built from carefully chosen conceptions, as a building is planned, and sketching an evolutionary cosmology in which law grows out of chance through the tendency to take habits.",
+      "url": "https://www.gutenberg.org/ebooks/56634",
+      "excerpt": "The one intelligible theory of the universe is that of objective idealism, that matter is effete mind, inveterate habits becoming physical laws. But before this can be accepted it must show itself capable of explaining the tridimensionality of space, the laws of motion, and the general characteristics of the universe, with mathematical clearness and precision; for no less should be demanded of every Philosophy."
+    },
+    {
+      "title": "The Doctrine of Necessity Examined",
+      "year": 1892,
+      "synopsis": "A Monist essay attacking the view that the state of the universe at one time, together with fixed laws, determines every other state. Observation can never establish exact conformity to law, and the growth and variety of the world require real chance — the doctrine he called tychism.",
+      "url": "https://www.gutenberg.org/ebooks/65274",
+      "excerpt": "The proposition in question is that the state of things existing at any time, together with certain immutable laws, completely determine the state of things at every other time (for a limitation to future time is indefensible). Thus, given the state of the universe in the original nebula, and given the laws of mechanics, a sufficiently powerful mind could deduce from these data the precise form of every curlicue of every letter I am now writing."
+    },
+    {
+      "title": "What Pragmatism Is",
+      "year": 1905,
+      "synopsis": "Published in The Monist, it restates the pragmatic maxim in terms of general conditional habits of conduct and, distancing himself from other uses of the word, coins ‘pragmaticism’ for his own view."
+    }
+  ]
+}
