@@ -7,54 +7,91 @@
   "deathYear": 65,
   "coreBranch": "Ethics",
   "hookQuote": "We suffer more often in imagination than in reality.",
-  "shortSummary": "Statesman, playwright and Stoic, Seneca advised the emperor Nero and wrote letters and essays that still teach how to face anger, grief, time and death.",
-  "avatarUrl": "",
+  "shortSummary": "A Roman Stoic, senator and playwright who tutored the young Nero and then helped govern for him. His essays and his letters to Lucilius turned Stoicism into a practical art of handling anger, grief, fear and time, and shaped how later centuries read the Stoics.",
+  "avatarUrl": "/media/portraits/seneca-xNzUMPaALBiQ8AoxOdtWEC90SavtVo.jpg",
   "networkX": 37.77778,
   "networkY": 44,
   "taught": [],
   "influenced": [
     {
-      "thinker": "marcus-aurelius",
-      "strength": "medium"
+      "thinker": "descartes",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "We suffer more often in imagination than in reality.",
-    "Life is long enough if you know how to use it; time is our one true possession.",
-    "Anger is a brief madness, better prevented than indulged.",
-    "Rehearse hardship now, so that fortune cannot frighten you later.",
-    "Take the truth wherever you find it, even from a rival school."
+    "Time is the one thing that is truly ours. Life is not short but wasted, Seneca argues in On the Shortness of Life and the first letter to Lucilius, so the task is to stop postponing and to use each day deliberately.",
+    "Passions such as anger are errors of judgement to be removed, not natural forces to be kept in moderation. Anger begins only when the mind accepts the impression that it has been wronged and that revenge is right, so it can be stopped by withholding that consent.",
+    "We suffer more often in imagination than in reality. Many fears concern things that may never happen, so rehearsing misfortune in advance and judging present troubles soberly takes away much of their power.",
+    "Philosophy is a daily discipline. Following the Roman philosopher Quintus Sextius, Seneca reviewed each day at bedtime, asking what fault he had cured and where he had gone wrong, so that conduct improves through steady self-examination.",
+    "Everything external — wealth, office, even the people we love — is on loan from fortune and may be recalled at any time. Seeing this in advance, as the Consolation to Marcia urges, is meant to make loss bearable, not to make love colder.",
+    "Hardship is training, not punishment. On Providence argues that God tests good people as a strict father tests his sons, and that adversity cannot harm a good person because it cannot reach the reasoning mind.",
+    "The aim is progress, not perfection. Seneca admits that he is not a wise man, only someone trying each day to take something away from his vices, and he writes for people still on the way rather than for the ideal sage.",
+    "All human beings share one nature and the same exposure to fortune. Letter 47 urges Lucilius to treat his slaves as fellow human beings and to judge people by character, not rank — humane by ancient standards, though Seneca never called for slavery to end."
   ],
   "biography": [
-    "Lucius Annaeus Seneca was born around 4 BC at Corduba (Córdoba) in Spain, the son of a wealthy writer on rhetoric, Seneca the Elder. Brought to Rome as a child, he studied rhetoric and philosophy, including Stoicism under Attalus, and suffered from poor health all his life.",
-    "He became a celebrated orator and senator, but in AD 41 the emperor Claudius exiled him to Corsica on a charge of adultery with the emperor's niece. Eight years later the empress Agrippina recalled him to tutor her son, Nero. When Nero became emperor in 54, Seneca and the praetorian prefect Burrus guided the government for several years, a period later remembered as good rule. He also became one of the richest men in Rome — a contradiction with his praise of simple living that critics pointed out even then.",
-    "As Nero grew more violent — he had his own mother killed in 59 — Seneca's position became impossible. He withdrew from public life in 62 and spent his last years writing. In 65 he was accused of joining the Pisonian conspiracy against Nero and ordered to take his own life, which he did with a composure that the historian Tacitus describes in detail.",
-    "His philosophy is practical. He wrote essays on anger, mercy, peace of mind, the happy life and the shortness of life; consolations for the grieving; and 124 letters to his friend Lucilius on how to live. His Latin is vivid and quotable, and he borrowed freely from Epicurus whenever he found him right. Time, he insisted, is the only thing truly ours, and we squander it; we must learn to live while we can, and to die well.",
-    "He also wrote tragedies — Medea, Phaedra, Thyestes — that shaped Renaissance drama, and a study of natural phenomena. Early Christians admired him so much that a forged correspondence between Seneca and St Paul circulated for centuries. Montaigne drew on him constantly, and his letters remain among the most widely read works of ancient philosophy."
+    "Lucius Annaeus Seneca was born at Corduba (Córdoba) in southern Spain, probably around 4 BC, into a wealthy family of equestrian rank. His father, also Lucius Annaeus Seneca and now called Seneca the Elder, wrote on rhetoric; his mother was Helvia. His elder brother Novatus later took the name Gallio by adoption and, as proconsul of Achaea, is the Roman governor before whom Paul was brought at Corinth in the Acts of the Apostles; his younger brother Mela was the father of the poet Lucan. Seneca was taken to Rome as a small child by his mother’s stepsister.",
+    "In Rome he trained in rhetoric and turned early to philosophy. His teachers included the Stoic Attalus, and Sotion and Papirius Fabianus of the school of the Sextii, a short-lived Roman movement that blended Stoic and Pythagorean ideas; in Letter 108 he recalls giving up meat for a year under Sotion’s influence. A chest complaint troubled him all his life, and he spent several years recovering in Egypt, where his aunt’s husband Gaius Galerius was prefect, before returning to Rome in AD 31. With his aunt’s help he became quaestor, entered the Senate and made his name as an orator. Cassius Dio reports that the emperor Caligula ordered his death after Seneca pleaded a case brilliantly in his presence, and relented only when told that Seneca was consumptive and would soon die anyway.",
+    "In 41, early in the reign of Claudius, the empress Messalina had him charged with adultery with Julia Livilla, Caligula’s sister. The Senate condemned him and Claudius commuted the sentence to exile on Corsica; modern historians doubt the charge. He spent eight years on the island, writing consolations to his mother and to Polybius, a powerful freedman of the emperor. In 49 Claudius’ new wife Agrippina had him recalled, secured him a praetorship and made him tutor to her son Nero. When Nero became emperor in 54, Seneca and the praetorian prefect Sextus Afranius Burrus guided policy for several years, and Seneca wrote the young emperor’s speeches. He was suffect consul in 56.",
+    "Service at court made him one of the richest men in Rome, and the gap between his wealth and his praise of simple living was pointed out in his own lifetime: in 58, Tacitus reports, the senator Publius Suillius accused him of amassing 300 million sesterces in four years of imperial favour. In On the Happy Life Seneca answers critics of this kind by saying that he is not a wise man but someone trying to become better. Nero’s rule grew darker. In 59 he had his mother Agrippina murdered, and Seneca was blamed for the letter in which Nero justified the killing to the Senate. After Burrus died in 62, Seneca asked leave to retire and offered his fortune to the emperor. Nero refused both, but Seneca withdrew from public life and spent his last years writing.",
+    "In 65 he was accused of a part in the conspiracy of Gaius Calpurnius Piso to kill Nero; whether he was really involved is uncertain. Ordered to die, he took his own life at his villa outside Rome, in a scene Tacitus describes at length (Annals 15.60–64). Refused leave to make a will, he told his friends that he left them the one thing he still had, the pattern of his life. He and his wife Pompeia Paulina opened their veins, but Nero ordered Paulina saved. When the bleeding was too slow, Seneca took hemlock, the poison Athens had used for its condemned prisoners, and was finally suffocated in a steam bath.",
+    "Seneca was a Stoic, but an independent one. He holds the school’s central doctrines: virtue is the only good, the world is ordered by a rational providence, and passions such as anger and fear are mistaken judgements to be removed rather than moderated. But he writes as a guide rather than a builder of systems. On Anger shows how anger grows from an involuntary first shock into a passion only once the mind assents to the thought that it has been injured. On the Shortness of Life argues that life is long enough if well used; On Providence that hardship is the training God gives to good people. His attention is on the person making progress rather than the perfect sage, and in the early letters to Lucilius, written between 62 and 65, he regularly quotes Epicurus, treating any true saying as common property. He also wrote tragedies, among them Medea, Phaedra and Thyestes, the Natural Questions on the physical world, and a satire on the deification of Claudius, the Apocolocyntosis.",
+    "Early Christians claimed him as one of their own. Tertullian called him ‘often ours’, Jerome listed him among Christian writers, and a forged correspondence between Seneca and the apostle Paul circulated from the fourth century. Dante placed him in Limbo among the virtuous pagans, and Petrarch quoted him constantly. Erasmus edited his works, the young Calvin published a commentary on On Mercy in 1532, and Justus Lipsius made him the model of the Neostoicism of the late sixteenth century. Montaigne drew on him throughout the Essays, his tragedies shaped Elizabethan drama, and in 1645 Descartes took On the Happy Life as the starting point for his letters on ethics to Princess Elisabeth of Bohemia."
   ],
   "importantWorks": [
     {
+      "title": "Consolation to Marcia",
+      "year": 40,
+      "synopsis": "Written to a Roman noblewoman still mourning her son three years after his death, it argues that grief should have a limit, that everything we hold is only on loan from fortune, and that death is no evil. It is probably his earliest surviving work.",
+      "excerpt": "My Marcia, all these adventitious circumstances which glitter around us, such as children, office in the state, wealth, large halls, vestibules crowded with clients seeking vainly for admittance, a noble name, a well-born or beautiful wife, and every other thing which depends entirely upon uncertain and changeful fortune, are but furniture which is not our own, but entrusted to us on loan: none of these things are given to us outright: the stage of our lives is adorned with properties gathered from various sources, and soon to be returned to their several owners: some of them will be taken away on the first day, some on the second, and but few will remain till the end.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
       "title": "On Anger",
-      "year": 45,
-      "synopsis": "Anger is a brief madness: how it arises, why it is never useful, and how to prevent and cure it.",
+      "year": 41,
+      "synopsis": "Three books addressed to his brother Novatus. Anger is a short madness that arises when the mind assents to an impression of injury; it is never useful, even in war or punishment, and must be prevented and cured rather than kept within limits.",
+      "excerpt": "Some of the wisest of men have in consequence of this called anger a short madness: for it is equally devoid of self control, regardless of decorum, forgetful of kinship, obstinately engrossed in whatever it begins to do, deaf to reason and advice, excited by trifling causes, awkward at perceiving what is true and just, and very like a falling rock which breaks itself to pieces upon the very thing which it crushes.",
       "url": "https://www.gutenberg.org/ebooks/64576"
     },
     {
       "title": "On the Shortness of Life",
       "year": 49,
-      "synopsis": "Life is not short; we make it short by wasting it. Only those who give their time to wisdom truly live.",
+      "synopsis": "Addressed to Paulinus, probably the official in charge of Rome’s grain supply. Life is long enough if it is well used; people waste it on business, pleasure and other people’s demands, and only those who give their time to philosophy truly live.",
+      "excerpt": "We do not have a very short time assigned to us, but we lose a great deal of it: life is long enough to carry out the most important projects: we have an ample portion, if we do but arrange the whole of it aright: but when it all runs to waste through luxury and carelessness, when it is not devoted to any good purpose, then at the last we are forced to feel that it is all over, although we never noticed how it glided away. Thus it is: we do not receive a short life, but we make it a short one, and we are not poor in days, but wasteful of them.",
       "url": "https://www.gutenberg.org/ebooks/64576"
     },
     {
       "title": "On Mercy",
       "year": 56,
-      "synopsis": "Addressed to the young emperor Nero: a ruler's greatest strength is clemency, not cruelty.",
+      "synopsis": "Written for the young Nero early in his reign, as a mirror in which the emperor can see himself: clemency is the virtue that best befits a ruler, and a prince who is loved is safer than one who is feared.",
+      "excerpt": "Now clemency becomes no one more than a king or a prince; for great power is glorious and admirable only when it is beneficent; since to be powerful only for mischief is the power of a pestilence. That man’s greatness alone rests upon a secure foundation, whom all men know to be as much on their side as he is above them, of whose watchful care for the safety of each and all of them they receive daily proofs, at whose approach they do not fly in terror, as though some evil and dangerous animal had sprung out from its den, but flock to him as they would to the bright and health-giving sunshine.",
       "url": "https://www.gutenberg.org/ebooks/64576"
     },
     {
-      "title": "Letters to Lucilius",
-      "year": 65,
-      "synopsis": "124 letters to a younger friend on the practice of philosophy — friendship, reading, slavery, fear, death, and how to live each day.",
+      "title": "On the Happy Life",
+      "year": 58,
+      "synopsis": "Addressed to his brother Gallio. Happiness is a life in accordance with nature and virtue, not pleasure; the second half answers critics who said that a philosopher who praises poverty should not be rich.",
+      "excerpt": "Meanwhile I follow nature, which is a point upon which every one of the Stoic philosophers are agreed: true wisdom consists in not departing from nature and in moulding our conduct according to her laws and model. A happy life, therefore, is one which is in accordance with its own nature, and cannot be brought about unless in the first place the mind be sound and remain so without interruption, and next, be bold and vigorous, enduring all things with most admirable courage, suited to the times in which it lives, careful of the body and its appurtenances, yet not troublesomely careful.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "title": "On Benefits",
+      "year": 63,
+      "synopsis": "Seven books on giving, receiving and returning favours, the bonds of Roman social life. A benefit lies in the goodwill of the giver, not in the object given, and gratitude is a duty even when it cannot be enforced.",
+      "excerpt": "A benefit is not to be felt and handled, it is a thing which exists only in the mind. There is a great difference between the subject-matter of a benefit, and the benefit itself. Wherefore neither gold, nor silver, nor any of those things which are most highly esteemed, are benefits, but the benefit lies in the goodwill of him who gives them. The ignorant take notice only of that which comes before their eyes, and which can be owned and passed from hand to hand, while they disregard that which gives these things their value.",
+      "url": "https://www.gutenberg.org/ebooks/3794"
+    },
+    {
+      "title": "On Providence",
+      "year": 64,
+      "synopsis": "Addressed to Lucilius: if the world is ruled by providence, why do good people suffer? Seneca answers that no real evil can befall a good person, and that hardship is the training by which God strengthens those he loves.",
+      "excerpt": "Why do many things turn out badly for good men? Why, no evil can befall a good man: contraries cannot combine. Just as so many rivers, so many showers of rain from the clouds, such a number of medicinal springs, do not alter the taste of the sea, indeed, do not so much as soften it, so the pressure of adversity does not affect the mind of a brave man; for the mind of a brave man maintains its balance and throws its own complexion over all that takes place, because it is more powerful than any external circumstances.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "title": "Moral Letters to Lucilius",
+      "year": 64,
+      "synopsis": "124 letters in twenty books to his younger friend Lucilius, then procurator of Sicily, written in his last years. Each takes a practical theme — time, friendship, reading, fear, illness, slavery, death — and together they form a course in living by Stoic principles.",
+      "excerpt": "What man can you show me who places any value on his time, who reckons the worth of each day, who understands that he is dying daily? For we are mistaken when we look forward to death; the major portion of death has already passed. Whatever years lie behind us are in death’s hands. Therefore, Lucilius, do as you write me that you are doing: hold every hour in your grasp. Lay hold of to-day’s task, and you will not need to depend so much upon to-morrow’s. While we are postponing, life speeds by.",
       "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
     }
   ]

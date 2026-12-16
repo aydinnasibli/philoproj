@@ -6,8 +6,8 @@
   "birthYear": -384,
   "deathYear": -322,
   "coreBranch": "Logic",
-  "hookQuote": "Man is by nature a political animal.",
-  "shortSummary": "Plato's greatest student, Aristotle studied almost everything — logic, biology, physics, ethics, politics, poetry — and brought philosophy back from the Forms to the things of this world.",
+  "hookQuote": "All men by nature desire to know.",
+  "shortSummary": "A student of Plato for twenty years and tutor to the young Alexander the Great, Aristotle founded the Lyceum in Athens and wrote on almost every field of knowledge. His logic, metaphysics, biology and ethics of virtue shaped Islamic, Jewish and Christian thought and are still studied.",
   "avatarUrl": "/media/portraits/aristotle-dOvb4YgSmEBAStrmAAwjqSQvkyOH9v.jpg",
   "networkX": 30.444445,
   "networkY": 30,
@@ -20,52 +20,92 @@
     {
       "thinker": "averroes",
       "strength": "strong"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plotinus",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "Forms are not in a separate realm; they are the organisation within things.",
-    "To explain anything, ask its four causes: matter, form, maker and purpose.",
-    "Happiness is flourishing — living and acting well over a whole life.",
-    "Virtue is a habit, a mean between too much and too little, learned by practice.",
-    "Humans are political animals; the good life is lived with others."
+    "Individual things — this man, this horse — are the primary realities, and their forms exist in them, not in a separate world. This was his central break with Plato and the starting point of his metaphysics.",
+    "Every natural thing is a compound of matter and form, and change is the passage from potentiality to actuality. The scheme lets him explain growth, motion and making without denying either change or stability.",
+    "A full explanation gives four causes: what a thing is made of, its form, what brought it about and what it is for. Explanation by purpose shaped natural science until the seventeenth century.",
+    "He founded formal logic. The syllogism shows which combinations of premises make a conclusion follow by necessity, and it remained the core of logic for more than two thousand years.",
+    "The human good is eudaimonia, flourishing: the activity of the soul in accordance with virtue over a complete life. Happiness is a way of living well over a lifetime, not a passing feeling — one swallow does not make a spring.",
+    "Virtues of character are habits formed by practice, each a mean between excess and deficiency, as courage lies between rashness and cowardice. Because practical wisdom must find the mean in each situation, ethics cannot be reduced to fixed rules.",
+    "The soul is the form of a living body — its capacities to feed, perceive and think — not a separate thing inside it. This view avoids Plato’s dualism and still figures in debates about the mind.",
+    "Human beings are political animals who fulfil their nature only in a community under law. His comparison of constitutions began the empirical study of politics, though his defence of natural slavery is now rejected."
   ],
   "biography": [
-    "Aristotle was born in 384 BC at Stagira, a small town in northern Greece. His father, Nicomachus, was physician to King Amyntas III of Macedon, the grandfather of Alexander the Great. At seventeen he went to Athens to study at Plato's Academy, and stayed twenty years, until Plato's death in 348/347 BC.",
-    "He then left Athens, living at Assos in Asia Minor and on the island of Lesbos, where he made extensive studies of marine life. In 343 BC Philip II of Macedon invited him to tutor his thirteen-year-old son, Alexander. In 335 BC he returned to Athens and founded his own school, the Lyceum, whose members were called Peripatetics after the covered walk where they met. When Alexander died in 323 BC, anti-Macedonian feeling brought a charge of impiety against him; he left the city, saying he would not let Athens sin twice against philosophy, and died the next year at Chalcis.",
-    "The works that survive — perhaps a third of what he wrote — are mostly lecture notes and treatises rather than polished dialogues. They range over logic, physics, astronomy, biology, psychology, metaphysics, ethics, politics, rhetoric and poetry. He founded formal logic with his theory of the syllogism, and his biology, built on observation and dissection, was not surpassed for nearly two thousand years.",
-    "Against Plato, Aristotle held that forms do not exist apart from things: the form of a horse is in each horse, the organisation that makes it what it is. To understand anything we must know its four causes — what it is made of, its form, what brought it about, and what it is for. Nature does nothing in vain. At the summit of reality is the unmoved mover, pure thought thinking itself, which moves the heavens as an object of love.",
-    "In ethics, the human good is eudaimonia, flourishing: activity of the soul in accordance with virtue over a complete life. Virtues are habits, a mean between extremes — courage lies between rashness and cowardice — and are learned by practice. Because ‘man is by nature a political animal’, the good life is lived in a community. Recovered by the Islamic world and then by medieval Europe, Aristotle became simply ‘the Philosopher’ for Averroes and Aquinas, and his ethics of virtue has been revived in our own time."
+    "Aristotle was born in 384 BC at Stagira, a small Greek city in Chalcidice, in the north of Greece. According to Diogenes Laertius, his father, Nicomachus, claimed descent from Asclepius, the god of medicine, and lived at the court of Amyntas III of Macedon as the king’s physician and friend; his mother was Phaestis. At seventeen, in 367 BC, he went to Athens and joined Plato’s Academy. He stayed for twenty years, first as a student and then as a teacher and researcher, until Plato’s death in 348/347 BC.",
+    "He then left Athens. For about three years he lived at Assos, on the coast of Asia Minor, under the protection of its ruler Hermias, a former member of the Academy, and married Pythias, Hermias’ niece (Diogenes says niece or daughter); they had a daughter, also named Pythias. After Hermias’ death he moved to the nearby island of Lesbos, where he worked for about two years with Theophrastus, his future successor. In these years he seems to have begun the close observation of animals, especially sea creatures, that fills his biological works. In 343 BC Philip II of Macedon invited him to tutor his thirteen-year-old son, Alexander. Little is known about the lessons; they probably lasted two or three years.",
+    "In 335 BC he returned to Athens and opened his own school in the Lyceum, a public exercise ground sacred to Apollo Lykeios outside the city walls. Its members came to be called Peripatetics, probably after the peripatos, a covered walk on its grounds. The school collected books and carried out research on a large scale: the descriptions of 158 Greek constitutions listed among his works were compiled there, and the one on Athens, the Constitution of the Athenians, was recovered on papyrus and published in 1891. After the death of Pythias he lived with Herpyllis, with whom he had a son, Nicomachus, after whom the Nicomachean Ethics is probably named.",
+    "When Alexander died in Babylon in 323 BC, hostility to Macedon flared up in Athens. Diogenes Laertius reports that Aristotle was indicted for impiety by Eurymedon the hierophant, the charge resting on a hymn he had written in honour of Hermias. He withdrew to Chalcis on the island of Euboea, saying, in an often-repeated ancient story, that he would not let Athens sin twice against philosophy — the first time being the execution of Socrates. He died there of an illness in 322 BC, aged about sixty-two. His will, preserved by Diogenes, provides for Herpyllis and his children and frees several of his slaves.",
+    "What survives is a body of about thirty treatises that read like lecture notes and working drafts; the polished dialogues he published, whose style Cicero compared to a flowing river of gold, are lost. The logical works later grouped as the Organon (‘instrument’) contain the first formal logic, the theory of the syllogism, which shows which pairs of premises make a conclusion follow by necessity. Against Plato, he held that the primary realities are individual substances — this man, this horse — and that their forms exist in them, not in a separate world. A natural thing is a compound of matter and form, and change is the passage from what something is potentially to what it is actually.",
+    "To understand anything, he argued, we must know its four causes: what it is made of, its form, what brought it about, and what it is for. Nature, in his view, does nothing in vain, and living things develop and act for the sake of ends. The soul is not a separate thing lodged in the body but its form: the capacities for nutrition, perception and thought that make a body alive. His biological works describe hundreds of kinds of animal from observation and dissection; in 1882 Darwin wrote that Linnaeus and Cuvier were ‘mere school-boys to old Aristotle’. At the summit of his cosmos stands an unmoved mover, eternal and immaterial, whose activity is pure thought thinking about itself, and which moves the heavens as an object of desire.",
+    "In ethics, the highest human good is eudaimonia, usually translated ‘happiness’ but closer to flourishing: activity of the soul in accordance with virtue over a complete life. Virtues of character are settled dispositions formed by practice, each a mean between excess and deficiency — courage lies between rashness and cowardice — and practical wisdom finds the mean in each case. In the Politics the city exists by nature, for ‘man is naturally a political animal’; he compared many constitutions and favoured a mixed one resting on a large middle class, but he also defended natural slavery and the subordination of women. The Rhetoric analyses persuasion, and the Poetics defines tragedy by its power to arouse pity and fear.",
+    "Theophrastus succeeded him at the Lyceum. His treatises were edited in the first century BC, traditionally by Andronicus of Rhodes, in roughly the order still used, and commentators such as Alexander of Aphrodisias explained them; the Neoplatonists Plotinus and Porphyry absorbed much of his thought. In Arabic philosophy he was ‘the First Teacher’, and the commentaries of Avicenna and Averroes reached Latin Europe with his works in the twelfth and thirteenth centuries. Albert the Great and Thomas Aquinas joined his philosophy to Christian theology, and for Dante he was ‘the master of those who know’. His physics was overturned in the seventeenth century, but his syllogistic remained the core of logic until Frege, and since Elizabeth Anscombe’s ‘Modern Moral Philosophy’ (1958) his ethics of virtue has been revived."
   ],
   "importantWorks": [
     {
       "title": "Categories",
       "year": -350,
-      "synopsis": "Ten basic kinds of thing that can be said to be — substance, quantity, quality, relation and the rest — the starting point of his logic and metaphysics.",
+      "synopsis": "A short treatise on the kinds of thing that can be said to be — substance, quantity, quality, relation, place, time, position, state, action and affection. It distinguishes individual substances from the species and genera they belong to, and stands first among his logical works.",
+      "excerpt": "Expressions which are in no way composite signify substance, quantity, quality, relation, place, time, position, state, action, or affection. To sketch my meaning roughly, examples of substance are 'man' or 'the horse', of quantity, such terms as 'two cubits long' or 'three cubits long', of quality, such attributes as 'white', 'grammatical'. 'Double', 'half', 'greater', fall under the category of relation; 'in the market place', 'in the Lyceum', under that of place; 'yesterday', 'last year', under that of time. 'Lying', 'sitting', are terms indicating position, 'shod', 'armed', state; 'to lance', 'to cauterize', action; 'to be lanced', 'to be cauterized', affection.",
       "url": "https://www.gutenberg.org/ebooks/2412"
     },
     {
-      "title": "Politics",
+      "title": "Physics",
       "year": -350,
-      "synopsis": "The city as a natural community: the household, citizenship, and a comparison of constitutions in search of the best one.",
-      "url": "https://www.gutenberg.org/ebooks/6762"
+      "synopsis": "Lectures on nature and change: matter and form, the four causes, chance, motion, place, time and the infinite, ending with the argument for a first unmoved mover. ‘Physics’ here means the general study of nature.",
+      "excerpt": "Knowledge is the object of our inquiry, and men do not think they know a thing till they have grasped the 'why' of it (which is to grasp its primary cause). So clearly we too must do this as regards both coming to be and passing away and every kind of physical change, in order that, knowing their principles, we may try to refer to these principles each of our problems. In one sense, then, (1) that out of which a thing comes to be and which persists, is called 'cause', e.g. the bronze of the statue, the silver of the bowl, and the genera of which the bronze and the silver are species.",
+      "url": "https://archive.org/details/worksofaristotle02aris"
+    },
+    {
+      "title": "On the Soul",
+      "year": -350,
+      "synopsis": "Defines the soul as the form of a living body and studies its powers in turn — nutrition, perception, imagination and thought. Its brief remarks on an intellect that is ‘separable’ were debated by commentators for centuries.",
+      "excerpt": "Thus then, if we be required to frame some one common definition, which will apply to every form of soul, it would be that soul is the earlier perfect realization of a natural organic body. The definition we have just given should make it evident that we must no more ask whether the soul and the body are one, than ask whether the wax and the figure impressed upon it are one, or generally inquire whether the material and that of which it is the material are one; for though unity and being are used in a variety of senses, their most distinctive sense is that of perfect realization.",
+      "url": "https://en.wikisource.org/wiki/Aristotle%27s_Psychology"
     },
     {
       "title": "Metaphysics",
       "year": -340,
-      "synopsis": "The study of being as being: substance, form and matter, potentiality and actuality, and the unmoved mover."
+      "synopsis": "Fourteen books on what he called first philosophy, the study of being as being: the principle of non-contradiction, substance and form, potentiality and actuality, and, in Book XII, the unmoved mover. The title comes from its place after the Physics in the ancient edition.",
+      "excerpt": "There is a science which investigates being as being and the attributes which belong to this in virtue of its own nature. Now this is not the same as any of the so-called special sciences; for none of these others deals generally with being as being. They cut off a part of being and investigate the attributes of this part—this is what the mathematical sciences for instance do. Now since we are seeking the first principles and the highest causes, clearly there must be some thing to which these belong in virtue of its own nature.",
+      "url": "https://en.wikisource.org/wiki/Metaphysics_(Ross,_1908)"
     },
     {
       "title": "Nicomachean Ethics",
       "year": -340,
-      "synopsis": "Happiness as flourishing, virtue as a mean between extremes, the nature of friendship, and the life of contemplation.",
-      "excerpt": "…for as it is not one swallow or one fine day that makes a spring, so it is not one day or a short time that makes a man blessed and happy.",
+      "synopsis": "Happiness as the activity of the soul in accordance with virtue, virtue of character as a mean between extremes, practical wisdom, weakness of will, friendship, and the contemplative life as the highest. The most influential work of ethics in the Western tradition.",
+      "excerpt": "Again, one may go wrong in many different ways (because, as the Pythagoreans expressed it, evil is of the class of the infinite, good of the finite), but right only in one; and so the former is easy, the latter difficult; easy to miss the mark, but hard to hit it: and for these reasons, therefore, both the excess and defect belong to Vice, and the mean state to Virtue; for, as the poet has it, “Men may be bad in many ways, But good in one alone.”",
       "url": "https://www.gutenberg.org/ebooks/8438",
       "text": "nicomachean-ethics"
     },
     {
+      "title": "Politics",
+      "year": -335,
+      "synopsis": "The city as a natural community that exists for the sake of the good life: the household and slavery, citizenship, a comparison of constitutions and their decline, and the best constitution. It mentions the murder of Philip II in 336 BC, so parts at least are late.",
+      "excerpt": "Hence it is evident that a city is a natural production, and that man is naturally a political animal, and that whosoever is naturally and not accidentally unfit for society, must be either inferior or superior to man: thus the man in Homer, who is reviled for being \"without society, without law, without family.\" Such a one must naturally be of a quarrelsome disposition, and as solitary as the birds. The gift of speech also evidently proves that man is a more social animal than the bees, or any of the herding cattle: for nature, as we say, does nothing in vain, and man is the only animal who enjoys it.",
+      "url": "https://www.gutenberg.org/ebooks/6762"
+    },
+    {
+      "title": "Rhetoric",
+      "year": -340,
+      "synopsis": "The art of persuasion treated as a counterpart of logic: proof through the speaker’s character, the hearers’ emotions and the argument itself, the three kinds of public speech, and style.",
+      "excerpt": "Rhetoric then may be defined as the faculty of discovering the possible means of persuasion in reference to any subject whatever. This is the function of no other of the arts, each of which is able to instruct and persuade in its own special subject; thus, medicine deals with health and sickness, geometry with the properties of magnitudes, arithmetic with number, and similarly with all the other arts and sciences. But Rhetoric, so to say, appears to be able to discover the means of persuasion in reference to any given subject. That is why we say that as an art its rules are not applied to any particular definite class of things.",
+      "url": "https://en.wikisource.org/wiki/Rhetoric_(Freese)"
+    },
+    {
       "title": "Poetics",
       "year": -335,
-      "synopsis": "The first theory of literature: tragedy as the imitation of an action that arouses pity and fear and brings about their catharsis.",
+      "synopsis": "The first surviving theory of literature: poetry as imitation, and tragedy as the imitation of a serious action that through pity and fear brings about catharsis. Plot, he argues, matters more than character. A second book, on comedy, is lost.",
+      "excerpt": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play; in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions. By 'language embellished,' I mean language into which rhythm, 'harmony,' and song enter. By 'the several kinds in separate parts,' I mean, that some parts are rendered through the medium of verse alone, others again with the aid of song.",
       "url": "https://www.gutenberg.org/ebooks/1974"
     }
   ]

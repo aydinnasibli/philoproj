@@ -7,36 +7,66 @@
   "deathYear": 415,
   "coreBranch": "Mathematics",
   "hookQuote": "",
-  "shortSummary": "Hypatia of Alexandria was the most renowned mathematician and Platonist teacher of her day, until a Christian mob murdered her in 415. None of her own words survive.",
-  "avatarUrl": "",
+  "shortSummary": "A mathematician, astronomer and Platonist philosopher who taught in Alexandria, Hypatia was the city’s most respected teacher until a Christian mob killed her in March 415. Her writings are lost; what is known comes from a few ancient accounts.",
+  "avatarUrl": "/media/portraits/hypatia-eTmCbiSB2jNRVCl6wyHKCn9DzWP6rZ.jpg",
   "networkX": 50,
   "networkY": 36,
   "taught": [],
   "influenced": [],
   "keyTakeaways": [
-    "Mathematics and philosophy are two roads to the same understanding.",
-    "Following Plotinus, the soul rises toward the One through reason and virtue.",
-    "Wisdom can be taught to anyone who seeks it, pagan or Christian.",
-    "Careful editing and commentary keep the knowledge of the past alive.",
-    "Learning brings public influence, and with it political danger."
+    "She led a Platonist school in Alexandria around 400 in the tradition of Plotinus. Socrates Scholasticus says students came from far away to hear her explain the principles of philosophy.",
+    "Her mathematical work was editing and commentary: making the classic texts of Diophantus, Apollonius and Ptolemy usable for students. In her time this was how advanced mathematics was preserved and taught.",
+    "Her father’s commentary on Ptolemy’s Almagest credits her with revising the edition. Most scholars now read this as evidence that she prepared the text of the Almagest itself.",
+    "She taught pagans and Christians together. Her student Synesius became a Christian bishop yet kept writing to her as his teacher, which shows that Platonist philosophy and Christianity could share a classroom.",
+    "Learning brought her public influence: she spoke before magistrates and in assemblies of men with an ease that impressed contemporaries. That influence drew her into the feud between the prefect Orestes and Bishop Cyril.",
+    "Her murder in 415 was political as much as religious. Socrates, himself a Christian, blamed ‘political jealousy’ and condemned the killing; later pagan writers made her a martyr for philosophy.",
+    "None of her writings survives under her name, and the evidence for her life fills only a few pages of ancient text. Telling those sources apart from later legend is the first step to understanding her.",
+    "Many popular claims about her are modern inventions: she did not invent the astrolabe or the hydrometer, no ancient source links her to the Library of Alexandria, and the sayings credited to her come from a 1908 work of fiction."
   ],
   "biography": [
-    "Hypatia was the daughter of Theon, a mathematician and astronomer who taught in Alexandria and produced editions of Euclid's Elements and of Ptolemy's astronomical works. Her birth date is unknown; modern estimates range from about 350 to 370. She was educated by her father and came to surpass him.",
-    "She led a school of philosophy in Alexandria in the Platonist tradition of Plotinus, lecturing on Plato, Aristotle and mathematics to students from across the eastern Mediterranean, pagan and Christian alike. One of them, Synesius of Cyrene, later a bishop, wrote her letters that survive; he calls her ‘mother, sister, teacher, benefactor’ and asks her help in making an astrolabe and a hydroscope.",
-    "Ancient sources say she wrote commentaries on Diophantus' Arithmetica and on Apollonius' Conics, and Theon's commentary on Ptolemy's Almagest notes that its text was revised by ‘the philosopher Hypatia, my daughter’. None of her writings survive under her own name, though scholars believe parts of the surviving texts preserve her work.",
-    "She was famous for her learning and her self-command, and for her public standing: magistrates consulted her, and she moved freely among the city's leading men. That influence drew her into a bitter feud between Orestes, the Roman prefect of Egypt, and Cyril, the bishop of Alexandria, and rumour spread that she was preventing their reconciliation.",
-    "In March 415 a Christian mob led by a man named Peter seized her from her carriage, dragged her into a church and killed her. The church historian Socrates Scholasticus, himself a Christian, condemned the murder as a disgrace. Since the Enlightenment she has become a symbol of reason against fanaticism and of women in science — though many popular stories and quotations attributed to her are later inventions."
+    "Hypatia was the daughter of Theon of Alexandria, a mathematician and astronomer who wrote commentaries on Ptolemy and produced an edition of Euclid’s Elements that became the standard text for centuries. Nothing is known of her mother. Her year of birth is uncertain: modern estimates run from about 350 to 370, the later date resting on an inference from the Byzantine encyclopedia called the Suda, the earlier on the chronicler John Malalas, who calls her old at the time of her death.",
+    "What is known of her comes from a handful of sources. The church historian Socrates Scholasticus, writing in Constantinople around 439, gives the fullest account by a contemporary. Seven letters to her from her student Synesius of Cyrene survive, though none of her replies. The pagan philosopher Damascius, writing about a century after her death, added anecdotes in his Life of Isidore, which survives in fragments, many of them in the Suda; the seventh-century Egyptian bishop John of Nikiu, hostile to her, calls her a pagan devoted to magic. The church historian Philostorgius is reported to have said that she surpassed her father, especially in astronomy.",
+    "Socrates says that she ‘succeeded to the school of Plato and Plotinus’ and explained the principles of philosophy to listeners, many of whom came from a distance. Damascius says that she wore the philosopher’s cloak, lectured in public on Plato and Aristotle, and never married. Her pupils included Christians: Synesius, later bishop of Ptolemais, wrote to her as ‘mother, sister, teacher, and withal benefactress’, sent her his books for her judgement, and asked her to have a hydroscope cast for him in brass. He also credited her teaching when he made a silver astrolabe as a gift for an official.",
+    "Like her father she worked chiefly as a commentator and editor, preparing the classic mathematical texts for teaching. The Suda lists three works: a commentary on Diophantus’ Arithmetica, an ‘Astronomical Canon’ and a commentary on the Conics of Apollonius. None survives under her name. Theon’s commentary on the third book of Ptolemy’s Almagest is headed as an edition revised by ‘my daughter Hypatia, the philosopher’, which most scholars now take to mean that she prepared the text of the Almagest itself. Some think her notes survive in the extra material of the Arabic books of the Arithmetica; others reject this. No original mathematical discovery can be credited to her.",
+    "Her learning gave her public standing. Socrates says that she appeared before the magistrates with self-possession and was not abashed to come into an assembly of men, and that all admired her for her dignity and virtue. In 391 Bishop Theophilus had the great temple of Serapis destroyed, yet she went on teaching. After his nephew Cyril succeeded him as bishop in 412, Cyril came into bitter conflict with Orestes, the imperial prefect of Egypt, who often met Hypatia. A rumour spread among Christians that she was preventing the two men from being reconciled.",
+    "In March 415, during Lent, a crowd of Christians led by a church reader named Peter stopped her carriage, dragged her into the church called the Caesareum, stripped her and killed her with shards of tile, then burned her remains at a place called Cinaron. Socrates, himself a Christian, wrote that the deed brought great discredit on Cyril and the whole Alexandrian church. Damascius blamed Cyril’s envy directly, but no surviving evidence shows that Cyril ordered the killing. In 416 an imperial law limited the number and activities of the parabalani, the bishop’s hospital attendants, a measure often connected with her death.",
+    "Hypatia became a symbol long after her death. Scholars think her story fed into the medieval legend of St Catherine of Alexandria; Enlightenment writers such as Voltaire and Edward Gibbon made her a victim of the Church; Charles Kingsley’s novel Hypatia (1853) cast her as the last of the Greeks; and in the twentieth century she became an emblem of women in science and philosophy.",
+    "Much of the modern story is invented. She did not invent the astrolabe or the hydrometer, both of which are older than she was. No ancient source connects her death with the Library of Alexandria, which no longer existed in her lifetime. And the sayings attributed to her in popular books and websites come from Elbert Hubbard’s largely fictional sketch of 1908, not from any ancient text."
   ],
   "importantWorks": [
     {
-      "title": "Commentary on Diophantus' Arithmetica",
+      "title": "Commentary on Diophantus’ Arithmetica",
       "year": 0,
-      "synopsis": "Listed among her works by the Byzantine encyclopedia, the Suda. Lost — though parts of the surviving Greek books of the Arithmetica may carry her notes."
+      "synopsis": "Listed among her works in the Suda; no copy survives under her name. Since the nineteenth century some scholars have argued that her notes are preserved in the additional material of the Arabic books of the Arithmetica, while others reject this."
     },
     {
-      "title": "Revision of Ptolemy's Almagest",
+      "title": "Commentary on Apollonius’ Conics",
       "year": 0,
-      "synopsis": "Her father's commentary on the third book of Ptolemy's astronomy says its text was revised by ‘the philosopher Hypatia, my daughter’."
+      "synopsis": "Listed in the Suda and lost. A commentary on Apollonius’ demanding treatise on conic sections is one reason scholars count her among the leading mathematicians of her day."
+    },
+    {
+      "title": "Astronomical Canon",
+      "year": 0,
+      "synopsis": "Listed in the Suda and lost. It may have been an edition of Ptolemy’s Handy Tables, the astronomical tables used for calculation, or part of her work on the Almagest."
+    },
+    {
+      "title": "Edition of Ptolemy’s Almagest, Book III",
+      "year": 0,
+      "synopsis": "Theon’s commentary on the third book of Ptolemy’s Almagest is headed as an edition revised by ‘my daughter Hypatia, the philosopher’. Most scholars now take this to mean that she prepared the text of the Almagest itself."
+    },
+    {
+      "title": "Synesius of Cyrene, Letters to Hypatia",
+      "year": 0,
+      "synopsis": "Seven letters from her student Synesius, later bishop of Ptolemais, written between the 390s and about 413. They are the only first-hand evidence of her circle, and show her as teacher, adviser and friend.",
+      "excerpt": "I am dictating this letter to you from my bed, but may you receive it in good health, mother, sister, teacher, and withal benefactress, and whatsoever is honoured in name and deed. For me bodily weakness has followed in the wake of mental suffering. The remembrance of my departed children is consuming my forces, little by little.",
+      "url": "https://en.wikisource.org/wiki/The_Letters_of_Synesius_of_Cyrene"
+    },
+    {
+      "title": "Socrates Scholasticus, Ecclesiastical History VII.15",
+      "year": 439,
+      "synopsis": "The fullest account of her by a contemporary, written in Constantinople around 439 by a Christian historian. It describes her teaching and public standing and her murder in March 415, and condemns the killing.",
+      "excerpt": "There was a woman at Alexandria named Hypatia, daughter of the philosopher Theon, who made such attainments in literature and science, as to far surpass all the philosophers of her own time. Having succeeded to the school of Plato and Plotinus, she explained the principles of philosophy to her auditors, many of whom came from a distance to receive her instructions. On account of the self-possession and ease of manner, which she had acquired in consequence of the cultivation of her mind, she not unfrequently appeared in public in presence of the magistrates. Neither did she feel abashed in coming to an assembly of men. For all men on account of her extraordinary dignity and virtue admired her the more.",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Socrates/Book_VII/Chapter_15"
     }
   ]
 }

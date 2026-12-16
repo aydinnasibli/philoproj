@@ -6,44 +6,74 @@
   "birthYear": -341,
   "deathYear": -270,
   "coreBranch": "Ethics",
-  "hookQuote": "Death is nothing to us.",
-  "shortSummary": "Epicurus taught that the goal of life is pleasure — understood as freedom from pain and fear — and that friendship, simple living and a clear view of nature are the way to it.",
+  "hookQuote": "Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not.",
+  "shortSummary": "Epicurus founded the Garden in Athens around 306 BC and taught that the goal of life is pleasure, understood as freedom from bodily pain and mental trouble. His atomism, his case that death is nothing to us and his ideal of friendship lived on through Lucretius into modern times.",
   "avatarUrl": "/media/portraits/epicurus-MYLTVHLOwAeb2vecF3mcsRwmjUnkr6.jpg",
   "networkX": 32.88889,
   "networkY": 58,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "nietzsche",
+      "strength": "weak"
+    },
+    {
+      "thinker": "seneca",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
-    "The goal of life is pleasure, understood as peace of mind and freedom from pain.",
-    "Many desires are empty: satisfy the natural and necessary ones, and let the rest go.",
-    "Death is nothing to us — where death is, we are not.",
-    "The gods do not punish or interfere; there is nothing to fear from them.",
-    "Friendship is the greatest good that wisdom provides."
+    "The goal of life is pleasure, but the highest pleasure is not indulgence: it is the absence of pain in the body and of trouble in the mind. A simple life free of fear is the most pleasant one.",
+    "Death is nothing to us. Good and evil require sensation, and death is the end of sensation, so being dead cannot harm us and fearing it is a mistake that spoils life.",
+    "The gods are blessed and immortal and do not interfere in the world. Since they neither reward nor punish, fear of divine anger rests on false beliefs.",
+    "Everything that exists is atoms and void, and natural events have natural causes. Understanding nature matters because it removes the fears that disturb the mind.",
+    "Desires are natural and necessary, natural only, or groundless. Satisfying the first kind is easy, and letting go of desires for luxury, fame and power is the surest way to contentment.",
+    "Prudence is the greatest virtue, because it teaches that one cannot live pleasantly without living wisely, honourably and justly. For Epicurus virtue and pleasure are inseparable.",
+    "Of all the things wisdom provides for a happy life, the most important is friendship. The Garden was a community built on it.",
+    "Justice is not a law of nature but an agreement for mutual advantage, neither to harm nor to be harmed. This early version of the social contract makes justice depend on what is useful to a community."
   ],
   "biography": [
-    "Epicurus was born in 341 BC on the island of Samos, to Athenian settler parents. He said he turned to philosophy at fourteen, when his teacher could not explain where the Chaos of Hesiod's poem had come from. He studied with Nausiphanes, a follower of the atomist Democritus, and taught at Mytilene and Lampsacus before moving to Athens around 306 BC.",
-    "There he bought a house with a garden and founded a community known simply as the Garden. Unusually for the time, it welcomed women and slaves. Its members lived plainly, on bread and water with a little cheese for a feast, and cultivated friendship, which Epicurus called the greatest of all the things wisdom provides for a blessed life.",
-    "His ethics begins with pleasure, the natural good that every creature pursues. But the pleasure he meant is not luxury: it is ataraxia, an untroubled mind, and aponia, a body free of pain. Some desires are natural and necessary, like food and shelter; some natural but unnecessary, like rich food; and some empty, like fame and power. Happiness comes from satisfying the first and letting go of the last. Prudence is the greatest virtue, because it teaches which pleasures to choose.",
-    "To free people from fear, Epicurus adopted Democritus' physics: everything, the soul included, is atoms moving in the void. The gods exist, but they live in blissful indifference and neither reward nor punish. Death is simply the scattering of our atoms — where death is, we are not — so ‘death is nothing to us’. To leave room for free will, he added the ‘swerve’, a tiny unpredictable deviation in the motion of atoms.",
-    "He wrote around three hundred works, but only three letters and two collections of sayings survive, mostly through Diogenes Laertius. Dying of a painful illness in 270 BC, he wrote to a friend that the joy of remembering their conversations outweighed his suffering. Epicureanism flourished for centuries; the Roman poet Lucretius set it out in his poem On the Nature of Things, whose rediscovery in 1417 helped revive atomism in early modern science."
+    "Epicurus was born in 341 BC on the island of Samos, where Athens had settled colonists; he was an Athenian citizen of the deme of Gargettus. His parents were Neocles and Chaerestrate, and hostile writers later mocked him as a schoolmaster’s son. According to Diogenes Laertius, Epicurus said that he first came into contact with philosophy at fourteen, and a later Epicurean told the story that he turned to it in disgust at teachers who could not explain what Hesiod meant by ‘chaos’. He is said to have heard the Platonist Pamphilus on Samos and the Democritean Nausiphanes, though he denied having learned from Nausiphanes and called himself self-taught.",
+    "At eighteen, in 323 BC, he went to Athens, probably for the military training required of young citizens. When Alexander died that year and the Athenian settlers were expelled from Samos, his family moved to Colophon on the coast of Asia Minor, and he joined them there. At thirty-two he began teaching, first at Mytilene on Lesbos and then at Lampsacus on the Hellespont, where he won friends who stayed with him for life, among them Hermarchus and Metrodorus. In 307/306 BC he settled in Athens and bought, for eighty minae, the house and garden that gave his school its name: the Garden.",
+    "The Garden was a community of friends who lived and studied together, simply. Diogenes reports that they drank mostly water, and Epicurus himself wrote asking for ‘a little pot of cheese, that, when I like, I may fare sumptuously’. Its members included women, such as Leontion and Themista, and slaves, among them Mys, whom Epicurus freed in his will — a mixture that gave his enemies material for scandal. He kept out of public life. He wrote a great deal, about three hundred rolls by Diogenes’ count, including the thirty-seven books On Nature, and had his pupils learn summaries by heart. He died in 270 BC after a fortnight’s illness from a kidney stone, leaving the school to Hermarchus. On his last day he wrote to Idomeneus that against his pain he set ‘gladness of mind at the remembrance of our past conversations’.",
+    "His philosophy has three parts. The Canon, or theory of knowledge, makes sensations, preconceptions and feelings the standards of truth. His physics, adapted from Democritus, holds that the whole of being consists of bodies and void: bodies are made of indivisible atoms moving through infinite space, and there are countless worlds, which form and dissolve. The soul too is made of fine atoms and scatters at death. The gods exist, blessed and immortal, but for that very reason they neither made the world nor concern themselves with human affairs. Later sources, chiefly Lucretius and Cicero, add the ‘swerve’, a minimal, unpredictable deviation in the motion of atoms that seems meant to leave room for free action; it does not appear in his surviving writings.",
+    "The purpose of this physics is ethical. Fear of the gods and fear of death, Epicurus argued, are the main sources of human misery, and both rest on false beliefs about nature. Death is nothing to us, because good and evil require sensation and death is the end of sensation: while we exist death is not present, and when it is present we no longer exist. Even the study of the heavens, he told Pythocles, has no other end than ‘peace of mind and firm conviction’.",
+    "Pleasure, he taught, is the beginning and end of the blessed life — but by pleasure he meant ‘the absence of pain in the body and of trouble in the soul’, not the pleasures of the prodigal. Desires are either natural and necessary, natural only, or groundless; the first are easy to satisfy, and bread and water give the highest pleasure to the hungry. Prudence is the greatest good, because it shows that one cannot live pleasantly without living wisely, honourably and justly. Justice is an agreement neither to harm nor to be harmed, and friendship is the most important of all the means wisdom provides for a happy life.",
+    "Epicureanism spread widely and survived into late antiquity. In the first century BC Philodemus taught it in Italy, and charred remains of his library, buried at Herculaneum by Vesuvius in AD 79, include pieces of On Nature; his contemporary Lucretius set out the system in the Latin poem On the Nature of Things. In the second century AD Diogenes of Oenoanda had its tenets carved on a great wall in his city in Lycia. Seneca quoted Epicurus with approval, while Stoics and Christians attacked him as a hedonist and an atheist. Of his own writings only the three letters and the Principal Doctrines preserved by Diogenes Laertius, and a collection called the Vatican Sayings, survive whole. The rediscovery of Lucretius’ poem in 1417 and Pierre Gassendi’s revival of atomism in the seventeenth century made him a presence in early modern science, and Thomas Jefferson called himself an Epicurean."
   ],
   "importantWorks": [
     {
+      "title": "Letter to Herodotus",
+      "year": 0,
+      "synopsis": "A summary of his physics for students who could not read the longer treatises: nothing comes from nothing, the universe consists of bodies and void, atoms and their properties, countless worlds, perception and the mortality of the soul.",
+      "excerpt": "Further, the whole of being consists of bodies and space. For the existence of bodies is everywhere attested by sense itself, and it is upon sensation that reason must rely when it attempts to infer the unknown from the known. And if there were no space (which we call also void and place and intangible nature), bodies would have nothing in which to be and through which to move, as they are plainly seen to move.",
+      "url": "https://en.wikisource.org/wiki/Letter_to_Herodotus"
+    },
+    {
+      "title": "Letter to Pythocles",
+      "year": 0,
+      "synopsis": "On the heavens and the weather — the sun and moon, eclipses, clouds, thunder, earthquakes. Where several natural explanations fit the evidence, all should be kept, since the aim is peace of mind, not a single certain answer. Some scholars have doubted that Epicurus wrote it himself.",
+      "excerpt": "In the first place, remember that, like everything else, knowledge of celestial phenomena, whether taken along with other things or in isolation, has no other end in view than peace of mind and firm conviction. We do not seek to wrest by force what is impossible, nor to understand all matters equally well, nor make our treatment always as clear as when we discuss human life or explain the principles of physics in general — for instance, that the whole of being consists of bodies and intangible nature, or that the ultimate elements of things are indivisible, or any other proposition which admits only one explanation of the phenomena to be possible.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+    },
+    {
       "title": "Letter to Menoeceus",
       "year": 0,
-      "synopsis": "A short summary of his ethics: the gods are not to be feared, death is nothing to us, and pleasure rightly understood is the beginning and end of the blessed life.",
+      "synopsis": "A short summary of his ethics: the gods are not to be feared, death is nothing to us, desires must be sorted, and pleasure rightly understood — freedom from pain and trouble — is the beginning and end of the blessed life.",
+      "excerpt": "When we say, then, that pleasure is the end and aim, we do not mean the pleasures of the prodigal or the pleasures of sensuality, as we are understood to do by some through ignorance, prejudice, or wilful misrepresentation. By pleasure we mean the absence of pain in the body and of trouble in the soul. It is not an unbroken succession of drinking-bouts and of revelry, not sexual love, not the enjoyment of the fish and other delicacies of a luxurious table, which produce a pleasant life; it is sober reasoning, searching out the grounds of every choice and avoidance, and banishing those beliefs through which the greatest tumults take possession of the soul.",
       "url": "https://en.wikisource.org/wiki/Letter_to_Menoeceus"
     },
     {
       "title": "Principal Doctrines",
       "year": 0,
-      "synopsis": "Forty short maxims his followers learned by heart, from ‘death is nothing to us’ to friendship and justice as a pact neither to harm nor be harmed.",
-      "url": "https://en.wikisource.org/wiki/Principal_Doctrines"
+      "synopsis": "Forty short maxims, preserved at the end of Diogenes Laertius’ Lives, on the gods, death, pleasure, desire, friendship and justice — from ‘death is nothing to us’ to justice as a pact neither to harm nor be harmed. They were meant to be memorised.",
+      "excerpt": "Of all the means which are procured by wisdom to ensure happiness throughout the whole of life, by far the most important is the acquisition of friends. The same conviction which inspires confidence that nothing we have to fear is eternal or even of long duration, also enables us to see that even in our limited conditions of life nothing enhances our security so much as friendship.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
     },
     {
       "title": "On Nature",
       "year": 0,
-      "synopsis": "His major work in thirty-seven books, lost except for charred fragments found in a villa at Herculaneum buried by Vesuvius in AD 79."
+      "synopsis": "His major work, thirty-seven books of lectures on physics and related questions. It was lost in antiquity; charred fragments of several books have been recovered from the papyrus library of a villa at Herculaneum, buried by Vesuvius in AD 79."
     }
   ]
 }

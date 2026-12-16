@@ -3,11 +3,11 @@
   "name": "Epictetus",
   "status": "published",
   "era": "hellenistic-roman",
-  "birthYear": 50,
+  "birthYear": 55,
   "deathYear": 135,
   "coreBranch": "Ethics",
-  "hookQuote": "It is not things that disturb us, but our judgements about things.",
-  "shortSummary": "Born a slave, Epictetus became the great teacher of Stoic freedom: some things are up to us and some are not, and peace comes from knowing the difference.",
+  "hookQuote": "Men are disturbed not by things, but by the views which they take of things.",
+  "shortSummary": "A Greek Stoic born into slavery who taught at Nicopolis in north-western Greece. His lectures, written down by his pupil Arrian, teach that some things are up to us and some are not, and that freedom lies in the right use of our own judgements.",
   "avatarUrl": "/media/portraits/epictetus-gM8Nn4HOAUa1Zokc17rMlzg1Hwz8ni.jpg",
   "networkX": 40.22222,
   "networkY": 66,
@@ -19,31 +19,37 @@
     }
   ],
   "keyTakeaways": [
-    "Some things are up to us and some are not — know the difference.",
-    "We are disturbed not by things, but by our judgements about them.",
-    "Freedom is an inner state that no master or tyrant can take away.",
-    "Test every impression before you accept it.",
-    "Play the role you are given well; choosing the role is not up to you."
+    "Some things are up to us and some are not. Our judgements, desires, aversions and choices are ours; body, property, reputation and office are not, and peace of mind depends on treating each for what it is.",
+    "People are disturbed not by things but by their judgements about things. Death is not terrible, he says, or it would have seemed so to Socrates; the terror lies in our opinion of death, and opinions can be examined and changed.",
+    "Test every impression before you assent to it. Ask of each appearance whether it concerns something in your power, and if it does not, be ready to say that it is nothing to you.",
+    "Freedom is an inner condition, not a legal status. A tyrant can chain the leg or cut off the head but cannot compel the will, so a slave can be free while an emperor is enslaved by his desires.",
+    "Desire only what is up to you. Wanting things outside our control guarantees disappointment and fear, so training begins by redirecting desire and aversion toward our own choices.",
+    "Our duties follow from our roles as child, parent, citizen or friend. Each person’s task is to play well the part they have been given, since choosing the part belongs to another.",
+    "Philosophy is practice, not display. He mocked students who could expound the Stoic logician Chrysippus but stayed anxious and angry, and challenged them to show him one person whose life had been shaped by Stoic principles.",
+    "Every human being carries a share of the divine reason that orders the world. That kinship is a ground for gratitude for one’s own powers and for patience with others, including slaves, who share the same descent from Zeus."
   ],
   "biography": [
-    "Epictetus was born around AD 50 at Hierapolis in Phrygia, in what is now Turkey; his name simply means ‘acquired’. He was a slave in Rome, owned by Epaphroditus, a rich freedman who served as secretary to the emperor Nero. He was lame, perhaps from mistreatment, perhaps from illness. His master let him study with the Stoic Musonius Rufus, and at some point he was freed.",
-    "He taught philosophy in Rome until about 93, when the emperor Domitian banished the philosophers from the city. He moved to Nicopolis in north-western Greece and opened a school that became famous across the empire; the emperor Hadrian is said to have visited him. He lived simply, and late in life took in a child who would otherwise have been left to die.",
-    "Like Socrates, he wrote nothing. His student Arrian, later a historian and Roman governor, took down his lectures and published them as the Discourses, of which four books survive, together with a short handbook of the main teachings, the Enchiridion.",
-    "His central teaching is the distinction between what is up to us and what is not. Our judgements, desires, aversions and choices are ours; our body, property, reputation and office are not. Trouble comes from treating what is not ours as if it were. People are disturbed not by things but by their judgements about things, so the daily work of philosophy is to examine each impression before assenting to it.",
-    "Freedom, then, has nothing to do with legal status: a slave can be free and an emperor a slave to his desires. Epictetus' direct, forceful voice made him the most widely read of the Stoics. Marcus Aurelius thanked his teacher for lending him notes of Epictetus' lectures; the Enchiridion was adapted as a handbook for Christian monks; and in modern times it inspired cognitive behavioural therapy."
+    "Epictetus was born around AD 55 at Hierapolis in Phrygia, in south-western Asia Minor, near modern Pamukkale in Turkey. His birth name is unknown: Epiktētos is Greek for ‘acquired’, a common name for a slave. He came to Rome as the slave of Epaphroditus, a wealthy freedman who had served Nero as a secretary. He was lame. The pagan writer Celsus, quoted by Origen, says that his master twisted his leg until it broke; the much later Suda blames rheumatism. In the Discourses he calls himself ‘a lame old man’ but does not explain the cause.",
+    "While still a slave he studied with Gaius Musonius Rufus, the leading Roman Stoic of the day, whom he quotes with respect in the Discourses. At some point he was freed and began to teach philosophy in Rome. Around 89 the emperor Domitian expelled the philosophers from Rome and Italy, and Epictetus moved to Nicopolis in Epirus, on the west coast of Greece. There he opened a school that drew students from across the empire, many of them young men of good family preparing for public careers.",
+    "He lived simply, never married, and late in life adopted a child whose parents could not support it. The Historia Augusta, a late and unreliable source, counts him among the friends of the emperor Hadrian, and Aulus Gellius reports that the orator Herodes Atticus called him the greatest of the Stoics. A century after his death Origen remarked that Epictetus was admired by ordinary people, while Plato was read only by the learned. He died at Nicopolis around 135.",
+    "Like Socrates, whom he took as his model, Epictetus wrote nothing. His pupil Arrian of Nicomedia, later a Roman consul, governor of Cappadocia and historian of Alexander the Great, took down his lectures as nearly word for word as he could and published them as the Discourses. Photius in the ninth century knew eight books; four survive. Arrian also compiled the Enchiridion, or Handbook, a short digest of the main teachings. The Discourses are usually dated to around 108, when Arrian is thought to have been a student at Nicopolis.",
+    "The heart of the teaching is the distinction with which the Enchiridion opens: some things are up to us and some are not. Up to us are our judgements, impulses, desires and aversions — the work of what Epictetus calls prohairesis, the faculty of choice. Not up to us are body, property, reputation and office. Only the use of choice can be good or bad; everything else is material for it. People are disturbed not by things but by their judgements about things, so the daily work of philosophy is to test each impression before assenting to it and to ask whether it concerns something in our power.",
+    "He arranged the training under three headings (Discourses 3.2): desire and aversion, so that one wants only what is up to oneself; impulse and action, so that one fulfils one’s duties as son, citizen or friend; and assent, so that one is not carried away by hasty judgement. Freedom in this sense has nothing to do with legal status: a slave can be free and a consul a slave to his desires. Human beings are kin to Zeus, whose reason runs through the world, and each has a part to play in it; the task is to play it well and to accept what happens as the will of God.",
+    "Marcus Aurelius thanks his teacher Junius Rusticus for lending him notes of Epictetus’ lectures and quotes him repeatedly in the Meditations. In the sixth century the Neoplatonist Simplicius wrote a long commentary on the Enchiridion, and Byzantine monks adapted it as a guide to monastic life, replacing Socrates with St Paul. Angelo Poliziano’s Latin translation was printed in 1497, and the Handbook became a key text of the Neostoicism of Justus Lipsius; Pascal discussed Epictetus at length in his conversation with Isaac Le Maistre de Sacy. In the twentieth century the psychologist Albert Ellis named Epictetus as a source of rational emotive behaviour therapy, a forerunner of cognitive behavioural therapy, and the American naval officer James Stockdale credited his teaching with sustaining him through more than seven years as a prisoner of war in Vietnam."
   ],
   "importantWorks": [
     {
       "title": "Discourses",
       "year": 108,
-      "synopsis": "Arrian's notes of his lectures: blunt, lively conversations on freedom, judgement, and holding on to what is truly yours.",
-      "url": "https://www.gutenberg.org/ebooks/10661"
+      "synopsis": "Arrian’s record of Epictetus’ lectures and conversations at Nicopolis, of which four of perhaps eight books survive. Blunt, funny and often confrontational, they press home the difference between what is and is not in our power and apply it to illness, exile, family, office and death.",
+      "excerpt": "I must die. Must I then die lamenting? I must be put in chains. Must I then also lament? I must go into exile. Does any man then hinder me from going with smiles and cheerfulness and contentment? Tell me the secret which you possess. I will not, for this is in my power. But I will put you in chains. Man, what are you talking about? Me, in chains? You may fetter my leg, but my will not even Zeus himself can overpower. I will throw you into prison. My poor body, you mean. I will cut your head off. When then have I told you that my head alone cannot be cut off?",
+      "url": "https://archive.org/details/discoursesofepic00epicrich"
     },
     {
       "title": "Enchiridion",
       "year": 125,
-      "synopsis": "A short handbook of his core teaching, compiled by Arrian: what is in our power, what is not, and how to live by that difference.",
-      "excerpt": "There are things which are within our power, and there are things which are beyond our power.",
+      "synopsis": "A short handbook of Epictetus’ core teaching, compiled by Arrian from the Discourses: what is in our power and what is not, how to handle impressions, desires and roles, and how to make progress. It became the most widely read summary of Stoic ethics.",
+      "excerpt": "There are things which are within our power, and there are things which are beyond our power. Within our power are opinion, aim, desire, aversion, and, in one word, whatever affairs are our own. Beyond our power are body, property, reputation, office, and, in one word, whatever are not properly our own affairs. Now the things within our power are by nature free, unrestricted, unhindered; but those beyond our power are weak, dependent, restricted, alien.",
       "url": "https://www.gutenberg.org/ebooks/45109",
       "text": "enchiridion"
     }

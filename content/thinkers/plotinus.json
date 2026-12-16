@@ -7,7 +7,7 @@
   "deathYear": 270,
   "coreBranch": "Metaphysics",
   "hookQuote": "Never cease chiselling your statue.",
-  "shortSummary": "Plotinus reworked Plato into a vision of all reality flowing from a single source, the One, and taught that the soul can return to it through contemplation. He founded Neoplatonism.",
+  "shortSummary": "A Greek-speaking philosopher from Egypt who taught in Rome, Plotinus recast Plato’s thought as a picture of all things flowing from a single source, the One, and of the soul’s return to it. His Enneads founded what is now called Neoplatonism.",
   "avatarUrl": "/media/portraits/plotinus-PVUGxrpTdlJeECq4JufuRxRxHwdRvW.jpg",
   "networkX": 45.11111,
   "networkY": 52,
@@ -23,30 +23,74 @@
     }
   ],
   "keyTakeaways": [
-    "All reality flows from one source, the One, which is beyond being and thought.",
-    "Reality has levels: the One, Intellect, Soul, and finally matter.",
-    "The soul has never wholly left its divine source, and can return to it.",
-    "Beauty in the world is a trace of a higher Beauty that draws us upward.",
-    "Philosophy is an inward ascent — ‘never cease chiselling your statue’."
+    "Everything comes from a single first principle, the One or the Good. It is wholly simple and beyond being and thought, so it can be approached only by saying what it is not.",
+    "Reality comes in levels: the One, then Intellect, then Soul, then the material world. Each level flows from the one above without diminishing it, as light streams from the sun.",
+    "Intellect is the realm of Plato’s Forms, where thinking and what is thought are one. True knowledge is not grasping something outside the mind but the mind possessing its objects within itself.",
+    "Part of the human soul never comes down into the body. That is why the soul can turn inward and rise again: the way to the highest is the discovery of one’s own true self.",
+    "The goal of philosophy is union with the One, reached through virtue, reasoning and contemplation. Porphyry reports that Plotinus reached it four times in the six years they spent together.",
+    "Beauty in bodies is the presence of form, a trace of a higher Beauty. Rightly loved, beautiful things lead the soul upward, and the soul must make itself beautiful to see Beauty itself.",
+    "Matter, the formless limit of the outflow, is evil understood as a lack of good rather than a power in its own right. This view later gave Augustine his answer to the Manichaeans.",
+    "The visible world is a good and beautiful image of the intelligible one. Against the Gnostics of his day he argued that despising the cosmos and its maker is not the way to goodness."
   ],
   "biography": [
-    "Almost everything known about Plotinus comes from the Life written by his student Porphyry. He was born around 204 or 205, probably at Lycopolis in Egypt, though he never spoke of his family or birthplace; Porphyry says he seemed ashamed of being in a body. At twenty-seven he turned to philosophy in Alexandria, and after trying several teachers found the one he was seeking in Ammonius Saccas, with whom he studied for eleven years.",
-    "Hoping to learn the wisdom of Persia and India, he joined the emperor Gordian III's campaign against Persia in 243; when Gordian was killed, Plotinus escaped with difficulty to Antioch. In 244 or 245 he settled in Rome, where he taught for twenty-five years. His circle included senators, physicians and women, and the emperor Gallienus and his wife were among his admirers; he even asked them to refound a ruined city in Campania as Platonopolis, to be governed by Plato's laws.",
-    "He began to write only at about fifty. After his death Porphyry arranged his fifty-four treatises into six groups of nine, the Enneads (from the Greek for ‘nine’). At the source of everything is the One, perfectly simple, beyond being and thought. From it, as light from the sun, comes Intellect, which holds the Forms; from Intellect comes Soul, which gives life to the visible cosmos; and at the farthest remove lies matter.",
-    "The human soul has descended into the body but never entirely left its source. By turning inward through virtue, philosophy and contemplation, it can rise back through Intellect to union with the One. Porphyry reports that his teacher reached that union four times during the six years they spent together.",
-    "Plotinus died in Campania in 270. The movement he began, later called Neoplatonism, was the last great school of pagan philosophy. Through Augustine, Pseudo-Dionysius and Islamic philosophers it passed into medieval theology, and it inspired Renaissance thinkers and artists from Marsilio Ficino to Michelangelo."
+    "Almost everything known about Plotinus comes from the Life of Plotinus that his student Porphyry wrote around 301 as the preface to his edition of the treatises. Plotinus, Porphyry says, ‘seemed ashamed of being in the body’: he would not talk about his parents, his people or his home, and he refused to sit for a portrait. Counting back from his age at death, Porphyry placed his birth in 204 or 205; the later writer Eunapius names Lycopolis in Upper Egypt as his home town. He wrote and taught in Greek.",
+    "In his twenty-eighth year he turned to philosophy at Alexandria. He went from one well-known teacher to another and came away from each disheartened, until a friend took him to Ammonius Saccas. ‘This was the man I was looking for,’ he said, and he stayed with Ammonius for eleven years. Eager to learn the wisdom of the Persians and the Indians, he joined the emperor Gordian III’s campaign against Persia in 243; when Gordian was killed in Mesopotamia, Plotinus escaped with difficulty to Antioch.",
+    "At forty, in the reign of Philip the Arab, he settled in Rome, where he taught for the rest of his life. His meetings were open to anyone: passages from commentators on Plato and Aristotle were read out, and he encouraged questions. His circle included Amelius, who stayed with him for twenty-four years, the physicians Eustochius and Zethus, several senators — one of whom, Rogatianus, gave up his property and his praetorship to live as a philosopher — and women such as Gemina and her daughter. Dying friends left their children and estates in his care, and he was often asked to settle disputes. The emperor Gallienus and his wife Salonina honoured him, and he asked them to rebuild a ruined city in Campania as ‘Platonopolis’, to live under Plato’s laws; jealousy at court stopped the plan.",
+    "For ten years he taught without writing. From about 254 he set down treatises on questions raised in the meetings, and by the time Porphyry joined him in 263 there were twenty-one. Twenty-four more followed during Porphyry’s six years with him, and the last nine were sent to Porphyry in Sicily, where he had gone in 268 on Plotinus’ advice. After his teacher’s death Porphyry arranged all fifty-four by subject into six sets of nine — the Enneads, from the Greek for ‘nine’.",
+    "At the source of everything, Plotinus taught, is the One, also called the Good: perfectly simple, without parts or qualities, beyond being and beyond thought, so that nothing can strictly be said of it. Because it is complete and lacks nothing, it overflows, and what comes from it turns back to contemplate it and so becomes Intellect, the realm of the Platonic Forms, where the thinker and what it thinks are one. Intellect in turn gives rise to Soul, which orders the visible cosmos and gives it life. Each level comes from the one above without diminishing it, as light comes from the sun. At the farthest edge lies matter, which has no form of its own and which Plotinus identified with evil, understood as a lack of good.",
+    "The human soul has come down into a body, but Plotinus held that part of it never left the intelligible world. The task of life is to turn inward: through virtue, philosophy and contemplation the soul can rise to Intellect and finally to a union with the One that words cannot describe. Porphyry reports that Plotinus reached this union four times in the six years they spent together. Beauty is one path upward: in his first treatise, On Beauty, the beauty of bodies is a trace of form that points the soul toward Beauty itself. Against the Gnostics of his day, who despised the world as the work of an ignorant maker, he defended the cosmos as a beautiful image of the higher order.",
+    "In his last years his health failed, and he withdrew to the Campanian estate of his late friend Zethus. He died there in 270, aged sixty-six. Eustochius, who reached him at the end, reported his last words: ‘I am striving to give back the Divine in myself to the Divine in the All.’",
+    "The tradition he began, called ‘Neoplatonism’ only by modern scholars, was carried on by Porphyry, Iamblichus and Proclus and remained the leading school of pagan philosophy until the sixth century. Treatises of Plotinus in Latin translation helped bring Augustine to Christianity in 386; a ninth-century Arabic paraphrase of parts of the Enneads, circulated as the ‘Theology of Aristotle’, shaped philosophy in the Islamic world; and Marsilio Ficino’s Latin translation, printed in 1492, made him a central author of the Renaissance."
   ],
   "importantWorks": [
     {
       "title": "On Beauty",
-      "year": 253,
-      "synopsis": "His first treatise (Ennead I.6): beauty is not mere symmetry but the presence of form, and the purified soul can come to see Beauty itself."
+      "year": 254,
+      "synopsis": "The first treatise Plotinus wrote, placed by Porphyry as Ennead I.6. Beauty is not mere symmetry but the presence of form; the soul that purifies itself becomes able to see Beauty itself, and the Good beyond it.",
+      "excerpt": "Withdraw into yourself and look. And if you do not find yourself beautiful yet, act as does the creator of a statue that is to be made beautiful: he cuts away here, he smoothes there, he makes this line lighter, this other purer, until a lovely face has grown upon his work. So do you also: cut away all that is excessive, straighten all that is crooked, bring light to all that is overcast, labour to make all one glow of beauty and never cease chiselling your statue, until there shall shine out on you from it the godlike splendour of virtue, until you shall see the perfect goodness surely established in the stainless shrine.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6"
+    },
+    {
+      "title": "On the Descent of the Soul into Bodies",
+      "year": 0,
+      "synopsis": "An early treatise (Ennead IV.8), written before 263, that opens with Plotinus’ own account of being lifted out of the body. It asks why souls enter bodies and answers that the descent is both a service to the cosmos and a fault, while the soul’s highest part never leaves the intelligible world.",
+      "excerpt": "Many times it has happened: Lifted out of the body into myself; becoming external to all other things and self-encentered; beholding a marvellous beauty; then, more than ever, assured of community with the loftiest order; enacting the noblest life, acquiring identity with the divine; stationing within It by having attained that activity; poised above whatsoever within the Intellectual is less than the Supreme: yet, there comes the moment of descent from intellection to reasoning, and after that sojourn in the divine, I ask myself how it happens that I can now be descending, and how did the soul ever enter into my body, the soul which, even within the body, is the high thing it has shown itself to be.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_3/Ennead_4.8"
+    },
+    {
+      "title": "On the Good, or the One",
+      "year": 0,
+      "synopsis": "One of the early treatises, though Porphyry placed it last in the Enneads (VI.9). Everything that exists depends on unity; the One is beyond all being and thought, and the soul reaches it only by setting aside every form and becoming one itself.",
+      "excerpt": "There is thus a converse in virtue of which the essential man outgrows Being, becomes identical with the Transcendent of Being. The self thus lifted, we are in the likeness of the Supreme: if from that heightened self we pass still higher—image to archetype—we have won the Term of all our journeying. Fallen back again, we waken the virtue within until we know ourselves all order once more; once more we are lightened of the burden and move by virtue towards Intellectual-Principle and through the Wisdom in That to the Supreme.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_5/Ennead_6.9"
+    },
+    {
+      "title": "On the Three Primary Hypostases",
+      "year": 0,
+      "synopsis": "An early treatise (Ennead V.1) that sets out the three levels of reality — the One, Intellect and Soul — and asks why souls forget their divine origin and how they can be brought back to it.",
+      "excerpt": "What can it be that has brought the souls to forget the father, God, and, though members of the Divine and entirely of that world, to ignore at once themselves and It? The evil that has overtaken them has its source in self-will, in the entry into the sphere of process, and in the primal differentiation with the desire for self ownership. They conceived a pleasure in this freedom and largely indulged their own motion; thus they were hurried down the wrong path, and in the end, drifting further and further, they came to lose even the thought of their origin in the Divine.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_4/Ennead_5.1"
+    },
+    {
+      "title": "On Nature, Contemplation and the One",
+      "year": 0,
+      "synopsis": "Written during Porphyry’s years in Rome, 263–268, as the first part of a long work that ends with Against the Gnostics (Ennead III.8). Its startling claim is that all things, even plants and the earth, strive after contemplation, and that action and making are a weaker form of contemplation.",
+      "excerpt": "Supposing we played a little before entering upon our serious concern and maintained that all things are striving after Contemplation, looking to Vision as their one end—and this, not merely beings endowed with reason but even the unreasoning animals, the Principle that rules in growing things, and the Earth that produces these—and that all achieve their purpose in the measure possible to their kind, each attaining Vision and possessing itself of the End in its own way and degree, some things in entire reality, others in mimicry and in image—we would scarcely find anyone to endure so strange a thesis.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_2/Ennead_3.8"
+    },
+    {
+      "title": "Against the Gnostics",
+      "year": 0,
+      "synopsis": "The last part of the same long work (Ennead II.9), written against Gnostic Christians in Plotinus’ own circle who held that the world was made by an ignorant or evil maker. He defends the cosmos as a good and beautiful image of the intelligible order.",
+      "excerpt": "Those, then, that censure the constitution of the Kosmos do not understand what they are doing or where this audacity leads them. They do not understand that there is a successive order of Primals, Secondaries, Tertiaries and so on continuously to the Ultimates; that nothing is to be blamed for being inferior to the First; that we can but accept, meekly, the constitution of the total, and make our best way towards the Primals, withdrawing from the tragic spectacle, as they see it, of the Kosmic spheres—which in reality are all suave graciousness.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_2/Ennead_2.9"
     },
     {
       "title": "Enneads",
-      "year": 270,
-      "synopsis": "His fifty-four treatises, arranged by Porphyry in six sets of nine: on beauty, the soul, Intellect, and the One from which all things flow.",
-      "url": "https://www.gutenberg.org/ebooks/42930"
+      "year": 301,
+      "synopsis": "All fifty-four of his treatises, published by Porphyry around 301 in six sets of nine, arranged from ethics through the physical world and the soul to Intellect and the One. Almost nothing of his writing has been lost.",
+      "excerpt": "It is precisely because there is nothing within the One that all things are from it: in order that Being may be brought about the source must be no Being but Being's generator, in what is to be thought of as the primal act of generation. Seeking nothing, possessing nothing, lacking nothing, the One is perfect and, in our metaphor, has overflowed, and its exuberance has produced the new: this product has turned again to its begetter and been filled and has become its contemplator and so an Intellectual-Principle.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)"
     }
   ]
 }

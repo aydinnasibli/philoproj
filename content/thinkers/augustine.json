@@ -6,8 +6,8 @@
   "birthYear": 354,
   "deathYear": 430,
   "coreBranch": "Theology",
-  "hookQuote": "Our heart is restless until it rests in you.",
-  "shortSummary": "Augustine of Hippo told the story of his restless search for truth in the Confessions and joined Christian faith to Platonist philosophy, shaping Western thought for a thousand years.",
+  "hookQuote": "Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+  "shortSummary": "A North African teacher of rhetoric who became bishop of Hippo, Augustine joined Christian faith to Platonist philosophy. His Confessions and The City of God shaped Western thinking about the self, time, evil, grace and politics for more than a thousand years.",
   "avatarUrl": "/media/portraits/augustine-xgkPiVJxCYZgEkSB2egtn2frgB4qig.jpg",
   "networkX": 47.555557,
   "networkY": 84,
@@ -24,45 +24,65 @@
     {
       "thinker": "descartes",
       "strength": "weak"
+    },
+    {
+      "thinker": "wittgenstein",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "Our heart is restless until it rests in God.",
-    "Evil is not a thing in itself but the absence or corruption of good.",
-    "Faith seeks understanding: believe, so that you may understand.",
-    "Time lives in the mind, as memory, attention and expectation.",
-    "Two loves build two cities: love of self, and love of God."
+    "The human heart is made for God and finds no lasting rest in anything less. The Confessions tells his life as a search for that rest through ambition, pleasure and false philosophy.",
+    "Evil is not a substance but the lack or corruption of good. This answered the Manichaean claim that evil is a rival power, and it made the will, not matter, the source of moral evil.",
+    "Sin begins when the will freely turns from a higher good to a lower one. On Free Choice of the Will argues that free will is a good gift, even though it can be misused.",
+    "Faith seeks understanding: belief comes first, but it should grow into knowledge. Medieval thinkers from Anselm onward took this as the programme of Christian philosophy.",
+    "Certainty can be found within: whoever doubts knows that he exists, lives and thinks — ‘if I am deceived, I am’. He used this against the sceptics more than twelve centuries before Descartes.",
+    "Time exists in the mind, as memory of the past, attention to the present and expectation of the future. God, who made time, is not in time at all.",
+    "Two loves make two cities: love of self, and love of God. Every political order belongs to the passing earthly city; its peace is worth seeking but never final.",
+    "Since the Fall human beings cannot will the good without God’s grace, which is freely given and not earned. His teaching on grace, original sin and predestination shaped both Catholic and Protestant theology."
   ],
   "biography": [
-    "Aurelius Augustinus was born on 13 November 354 at Thagaste in Roman North Africa (now Souk Ahras in Algeria), to a pagan father, Patricius, and a devout Christian mother, Monica. A gifted student, he studied rhetoric at Carthage, lived with a woman whose name he never recorded, with whom he had a son, Adeodatus, and for nine years followed the Manichaeans, who taught that the world is a battleground between equal powers of good and evil.",
-    "Reading Cicero's Hortensius at nineteen set him on fire for wisdom. He taught rhetoric at Carthage and Rome, and in 384 won the prestigious chair of rhetoric at Milan. There he heard the sermons of Bishop Ambrose and read ‘the books of the Platonists’ — Plotinus and Porphyry in Latin translation — which taught him to think of God as immaterial and of evil as an absence of good rather than a substance.",
-    "In the summer of 386, weeping in a garden in Milan, he heard a child's voice chanting ‘take up and read’, opened Paul's letters, and resolved to change his life. Ambrose baptised him at Easter 387. Monica died soon after at Ostia, following a shared moment of contemplation he describes in the Confessions. Back in Africa he founded a religious community, was ordained priest at Hippo Regius in 391, and became its bishop a few years later.",
-    "For the next thirty-five years he preached, ran a busy church and wrote — more than five million of his words survive. The Confessions, written around 397–400, is the first great autobiography in Western literature and a deep reflection on memory, time and the will. In controversies with the Donatists and the Pelagians he worked out doctrines of the Church, original sin, grace and predestination that dominated Western theology.",
-    "When the Visigoths sacked Rome in 410 and pagans blamed the Christians, he began The City of God, contrasting the earthly city, built on love of self, with the heavenly city, built on love of God. He died on 28 August 430 while the Vandals besieged Hippo. His thought shaped medieval philosophy, the Reformers Luther and Calvin, and Descartes, whose ‘I think, therefore I am’ echoes Augustine's ‘if I am mistaken, I exist’."
+    "Aurelius Augustinus was born on 13 November 354 at Thagaste in Roman North Africa (now Souk Ahras in Algeria). His father, Patricius, was a pagan who was baptised only on his deathbed; his mother, Monica, was a devout Christian. His parents stretched their means to educate him at Thagaste, Madauros and Carthage, hoping for a career in the imperial service. At Carthage, at about eighteen, he began living with a woman whose name he never gives; they stayed together for some fourteen years, and she bore him a son, Adeodatus.",
+    "In his nineteenth year Cicero’s Hortensius, a dialogue now lost, fired him with the love of wisdom. The Bible disappointed him by its plain style, and for nine years he was a ‘hearer’ among the Manichaeans, who taught that the world is a battleground between two powers, light and darkness. He taught rhetoric at Thagaste and Carthage, moved to Rome in 383, and in 384 became the official professor of rhetoric at Milan, then the seat of the western imperial court. There he heard the sermons of Bishop Ambrose and read ‘the books of the Platonists’ — treatises of Plotinus and Porphyry in the Latin of Marius Victorinus — which taught him to think of God as immaterial and of evil as a lack of good rather than a substance.",
+    "His conversion came in the summer of 386. In the Confessions he describes weeping in a garden in Milan, hearing a child’s voice chanting ‘Take up and read’, and opening Paul’s letter to the Romans. He gave up his post, spent the winter in philosophical retreat at Cassiciacum outside Milan, where he wrote his first dialogues, and was baptised by Ambrose at Easter 387 together with Adeodatus and his friend Alypius. On the way home Monica died at Ostia, soon after a shared moment of contemplation that he describes in Book IX.",
+    "Back in Africa he lived in a small religious community at Thagaste; Adeodatus died around 390. In 391, on a visit to Hippo Regius, the congregation pressed him into the priesthood, and about 396 he succeeded Valerius as its bishop. For more than thirty years he preached, ran his church and wrote: about a hundred books, three hundred letters and six hundred sermons survive. Much of this work grew out of controversy — with the Manichaeans; with the Donatists, a rival African church; and, from about 412, with Pelagius and his followers, who held that human beings are able by nature not to sin.",
+    "His thought starts from the inner life. Even a sceptic who doubts, he argued, knows that he lives, remembers and thinks: ‘if I am deceived, I am’. Turning inward, the mind finds truths it did not make, such as the truths of number, and so finds God, the light in which it sees them. Faith comes first, but it seeks understanding; he often quoted Isaiah: ‘unless you believe, you will not understand’. In Book XI of the Confessions he asked what time is, and answered that past and future exist only in the mind, as memory and expectation, while God is outside time altogether.",
+    "Against the Manichaeans he held that evil is not a thing but the absence or corruption of good, and that moral evil comes from the will freely turning from a higher good to a lower one. In his later writings against the Pelagians he stressed that since Adam’s fall human beings cannot will the good without God’s grace, which is freely given and not earned. His doctrines of original sin, grace and predestination came to dominate Western theology, and his On the Trinity looked for an image of God in the mind’s memory, understanding and will.",
+    "When the Visigoths sacked Rome in 410 and pagans blamed the abandonment of the old gods, he began The City of God (413–426). Its twenty-two books describe two cities formed by two loves — the earthly city by love of self, the heavenly by love of God — mixed together in history until the end of time. He died at Hippo on 28 August 430, while the Vandals were besieging the city; his biographer Possidius says that during the siege he consoled himself with a saying of Plotinus.",
+    "His writings were copied and read throughout the Middle Ages. Anselm built on him, Aquinas engaged with him constantly, and Luther, an Augustinian friar, and Calvin drew their teaching on grace from his works against the Pelagians. Philosophers kept returning to him: his ‘if I am deceived, I am’ was compared with Descartes’ ‘I think, therefore I am’ in Descartes’ own lifetime, and Wittgenstein began his Philosophical Investigations with a passage from the Confessions on how a child learns words."
   ],
   "importantWorks": [
     {
       "title": "On Free Choice of the Will",
       "year": 395,
-      "synopsis": "A dialogue on the origin of evil: sin comes not from God but from the will freely turning away from the higher good."
+      "synopsis": "A dialogue with his friend Evodius, begun in Rome in 388 and finished in Africa around 395. It traces evil to the will’s free turning away from the unchanging good, and argues that God gave free will because without it no one could live rightly."
+    },
+    {
+      "title": "On Christian Doctrine",
+      "year": 397,
+      "synopsis": "A handbook for reading and preaching Scripture, begun in 396–397 and finished in 426–427. It distinguishes things from signs, and things to be enjoyed from things to be used, and defends putting pagan learning to Christian use.",
+      "excerpt": "Such is a picture of our condition in this life of mortality. We have wandered far from God; and if we wish to return to our Father’s home, this world must be used, not enjoyed, that so the invisible things of God may be clearly seen, being understood by the things that are made,—that is, that by means of what is material and temporary we may lay hold upon that which is spiritual and eternal.",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_II/On_Christian_Doctrine"
     },
     {
       "title": "Confessions",
       "year": 400,
-      "synopsis": "Thirteen books addressed to God: his restless youth, his conversion in a Milan garden, and meditations on memory and time.",
-      "excerpt": "Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+      "synopsis": "Thirteen books addressed to God, written around 397–400. The first nine retell his life up to his conversion and his mother’s death; the last four turn to memory, time and the creation story in Genesis.",
+      "excerpt": "Great art Thou, O Lord, and greatly to be praised; great is Thy power, and Thy wisdom infinite. And Thee would man praise; man, but a particle of Thy creation; man, that bears about him his mortality, the witness of his sin, the witness that Thou resistest the proud: yet would man praise Thee; he, but a particle of Thy creation. Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
       "url": "https://www.gutenberg.org/ebooks/3296",
       "text": "confessions"
     },
     {
       "title": "On the Trinity",
-      "year": 417,
-      "synopsis": "Fifteen books searching for images of the Trinity in the human mind — above all memory, understanding and will."
+      "year": 419,
+      "synopsis": "Fifteen books written over two decades from 399. After setting out the doctrine from Scripture, he looks for its image in the human mind — above all in the triad of memory, understanding and will.",
+      "excerpt": "Since, then, these three, memory, understanding, will, are not three lives, but one life; nor three minds, but one mind; it follows certainly that neither are they three substances, but one substance. Since memory, which is called life, and mind, and substance, is so called in respect to itself; but it is called memory, relatively to something. And I should say the same also of understanding and of will, since they are called understanding and will relatively to something; but each in respect to itself is life, and mind, and essence.",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_III/Doctrinal_Treatises_of_St._Augustin/On_the_Holy_Trinity"
     },
     {
       "title": "The City of God",
       "year": 426,
-      "synopsis": "Begun after the sack of Rome in 410: a history of two cities, the earthly and the heavenly, built on two kinds of love.",
+      "synopsis": "Twenty-two books begun in 413 after the sack of Rome. The first ten answer pagan critics of Christianity; the last twelve trace the origin, history and ends of two cities, the earthly and the heavenly.",
+      "excerpt": "Accordingly, two cities have been formed by two loves: the earthly by the love of self, even to the contempt of God; the heavenly by the love of God, even to the contempt of self. The former, in a word, glories in itself, the latter in the Lord. For the one seeks glory from men; but the greatest glory of the other is God, the witness of conscience. The one lifts up its head in its own glory; the other says to its God, \"Thou art my glory, and the lifter up of mine head.\"",
       "url": "https://www.gutenberg.org/ebooks/45304"
     }
   ]

@@ -6,9 +6,9 @@
   "birthYear": -334,
   "deathYear": -262,
   "coreBranch": "Ethics",
-  "hookQuote": "Happiness is a good flow of life.",
-  "shortSummary": "Zeno, a merchant shipwrecked into philosophy, founded Stoicism in a painted porch in Athens: live in agreement with nature, for virtue is the only good.",
-  "avatarUrl": "",
+  "hookQuote": "I made a prosperous voyage when I suffered shipwreck.",
+  "shortSummary": "Zeno of Citium, a merchant from Cyprus who turned to philosophy after a shipwreck, founded Stoicism in Athens around 300 BC. He taught that virtue is the only good and that happiness is a life in agreement with nature. His books are lost and his teaching is known from later reports.",
+  "avatarUrl": "/media/portraits/zeno-of-citium-AaoPAgj6Mtnb39cM3f8XCvTH5h99Va.jpg",
   "networkX": 35.333332,
   "networkY": 78,
   "taught": [],
@@ -23,24 +23,46 @@
     }
   ],
   "keyTakeaways": [
-    "Live in agreement with nature, which is ordered by reason.",
-    "Virtue is the only good; everything else is ‘indifferent’.",
-    "Passions such as fear and greed are mistaken judgements, and can be corrected.",
-    "Happiness is ‘a good flow of life’.",
-    "All rational beings belong to one community."
+    "Virtue is the only good and vice the only evil. Health, wealth and reputation are ‘indifferent’: they can be used well or badly but cannot by themselves make a life happy or miserable.",
+    "The goal of life is to live in agreement — consistently with oneself and with nature, which is ordered by reason. According to Diogenes Laertius, Zeno was the first to define the end of life in these terms.",
+    "Passions such as fear, grief and craving are irrational, excessive impulses that rest on false judgements. Because they come from judgements, they can be corrected, and the wise person is free of them.",
+    "Knowledge starts from the ‘cognitive impression’, one so clear that it cannot be false, and from our assent to it. This theory began the long Stoic debate with the sceptics of Plato’s Academy.",
+    "The cosmos is a single whole in which passive matter is shaped by an active principle, reason, which is God. Everything happens by fate, and human reason is part of the reason that orders the world.",
+    "Philosophy has three parts — logic, physics and ethics — which support one another. Zeno was the first to divide it this way, and the division was widely adopted in antiquity.",
+    "Zeno introduced the idea of ‘appropriate actions’ (kathēkonta), the acts that suit a being’s nature. The concept gave guidance to people who are not yet wise and became the root of Cicero’s On Duties.",
+    "His Republic pictured a community of the wise without temples, law courts or money, whose members regard all as fellow citizens. It is an early source of the idea of a single human community."
   ],
   "biography": [
-    "Zeno was born around 334 BC at Citium in Cyprus, a city with a large Phoenician population. According to Diogenes Laertius he was a merchant, trading in purple dye, when at about thirty he was shipwrecked near Athens. Sitting in a bookshop, he read Xenophon's memoir of Socrates and asked where men like that could be found. The bookseller pointed to the Cynic Crates, who happened to be passing, and said: ‘Follow him.’",
-    "He studied for years with Crates and then with other teachers, including Stilpo of Megara and Polemo, head of Plato's Academy. Around 300 BC he began teaching in the Stoa Poikilē, the ‘Painted Porch’ on the Athenian agora, and his followers were named Stoics after it.",
-    "Zeno divided philosophy into logic, physics and ethics, comparing it to a field in which logic is the fence, physics the soil and ethics the fruit. The cosmos, he taught, is a single living whole ordered by logos, divine reason, which he identified with a creative fire — an idea from Heraclitus. Human reason is a fragment of that reason, so living well means living in agreement with nature.",
-    "In ethics he kept the Cynic core — virtue is the only good and is enough for happiness — while dropping its shock tactics. Health, wealth and reputation are ‘indifferents’: some are preferable to others, but none can make a life good or bad. Passions such as fear and greed are errors of judgement, and the wise person is free of them. Happiness, he said, is ‘a good flow of life’.",
-    "His Republic, now lost, imagined a community of the wise without temples, law courts or money. Athens honoured him with a golden crown and a public tomb for his self-control and his good influence on the young. He died around 262 BC. His successors Cleanthes and Chrysippus built Stoicism into a complete system, and through Seneca, Epictetus and Marcus Aurelius it became the leading philosophy of the Roman world."
+    "Zeno was born around 334 BC at Citium in Cyprus, a Greek city that had received Phoenician settlers; his father was Mnaseas (or, in another report, Demeas). None of his writings survives. The main source for his life is the biography in Book VII of Diogenes Laertius’ Lives of Eminent Philosophers, written some five centuries later and full of anecdotes, which describes him as lean, fairly tall and swarthy, with a wry neck. One of Diogenes’ sources says that his father, a merchant, brought him back books about Socrates from Athens when he was a boy.",
+    "According to the best-known story, Zeno was himself a merchant and was shipwrecked on a voyage from Phoenicia to the Piraeus with a cargo of purple dye. He went up to Athens and, at the age of thirty, sat down in a bookshop, where he read the second book of Xenophon’s Memorabilia and asked where men like Socrates were to be found. The Cynic Crates happened to pass by, and the bookseller said, ‘Follow yonder man.’ Diogenes also gives other versions — that Zeno was already in Athens when he heard of the wreck, or that he sold his cargo first — and the tale may have been polished in the telling.",
+    "Zeno studied with Crates, though, Diogenes says, he was too modest to take on Cynic shamelessness. He then studied with Stilpo of Megara and with Polemo, head of Plato’s Academy, and practised dialectic with Diodorus Cronus and Philo the logician, for some twenty years in all. Polemo is said to have complained that Zeno slipped in by the garden door to steal his doctrines and give them a Phoenician make-up. Around 300 BC Zeno began to teach in the Stoa Poikilē, the Painted Colonnade on the Athenian agora, named for the paintings of Polygnotus. His followers, first called Zenonians, became known as Stoics, ‘men of the Stoa’.",
+    "He lived frugally and became a byword for self-control: ‘more temperate than Zeno the philosopher’ was a saying in Athens. King Antigonus Gonatas of Macedon attended his lectures and invited him to court; Zeno declined on account of his age and sent his pupil Persaeus instead. The Athenians entrusted him with the keys of the city walls and honoured him with a bronze statue, and a decree, moved by Antigonus’ agent Thraso, awarded him a golden crown and a tomb in the Ceramicus at public expense for exhorting the young to virtue and temperance and living as he taught. He died around 262 BC. Diogenes says that he tripped leaving the school, broke a toe, struck the ground and quoted a line from the Niobe — ‘I come, I come, why dost thou call for me?’ — and died at once; his age at death is given as seventy-two or as ninety-eight.",
+    "Zeno was, says Diogenes, the first to divide philosophy into logic, physics and ethics, and the Stoics compared it to a field in which logic is the fence, physics the soil or the trees and ethics the crop. In the theory of knowledge he introduced the ‘cognitive impression’ (katalēpsis), an impression so clear that it cannot be false, to which the wise give their assent; Cicero reports that he illustrated the steps from impression to knowledge with his hand, from open palm to clenched fist. In physics he held that there are two principles: matter, which is passive, and the reason in it, which is active and is God. The whole world is God’s substance, everything happens by fate, and the soul is a warm breath. Cicero records his definition of nature as a fire that works like a craftsman, an idea that owes much to Heraclitus.",
+    "In ethics, Diogenes reports that Zeno was the first to name the goal of life as ‘life in agreement with nature’, which is the same as a life of virtue; another report gives his shorter formula, ‘living in agreement’, a life consistent with itself. Virtue is the only good and is enough for happiness; health, wealth and reputation are neither good nor bad in themselves. Zeno defined passion as ‘an irrational and unnatural movement in the soul’, an impulse in excess, and placed the passions in four classes — grief, fear, desire and pleasure — from which, in Stoic teaching, the wise are free. He is also said to have introduced the term kathēkon, the ‘appropriate’ or ‘befitting’ action, which guides those who are not yet wise. Stobaeus preserves his definition of happiness as ‘a good flow of life’.",
+    "His most notorious book was the Republic, written while he was still with Crates. Its critics, reported by Diogenes, objected that it called the usual education useless, proposed a community of wives, banned the building of temples, law courts and gymnasia, saw no need for money, and had men and women dress alike; Plutarch says its main idea was that people should not live in separate cities with their own laws but regard everyone as fellow citizens. Zeno was succeeded by Cleanthes and then by Chrysippus, who built Stoicism into a complete system. Through Panaetius, Posidonius and Cicero it reached Rome, where Seneca, Epictetus and Marcus Aurelius made it the leading moral philosophy of the imperial age."
   ],
   "importantWorks": [
     {
       "title": "Republic",
       "year": 0,
-      "synopsis": "His first and most notorious book, now lost: a community of the wise with no temples, law courts or money, held together by friendship."
+      "synopsis": "His first and most notorious book, written while he was a pupil of Crates; now lost. Later reports say it rejected the usual education, money, temples and law courts, proposed a community of wives, and imagined a city of the wise bound by friendship and virtue."
+    },
+    {
+      "title": "On Human Nature",
+      "year": 0,
+      "synopsis": "A lost work, probably the book Diogenes Laertius lists as ‘Of Impulse, or Human Nature’. He cites it as On the Nature of Man and reports that in it Zeno first defined the goal of life as ‘life in agreement with nature’."
+    },
+    {
+      "title": "On the Passions",
+      "year": 0,
+      "synopsis": "A lost work on the emotions, listed by Diogenes Laertius as ‘Of Emotions’. Later reports preserve its definition of passion as an irrational and unnatural movement of the soul and its division of the passions into four classes: grief, fear, desire and pleasure."
+    },
+    {
+      "title": "Lives of Eminent Philosophers, Book VII (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "The main source for Zeno, written probably in the third century AD: his life and sayings, the list of his works, the Athenian decree in his honour, and a long summary of Stoic doctrine that often names him. It rests on earlier writers whose works are lost.",
+      "excerpt": "This is why Zeno was the first (in his treatise On the Nature of Man) to designate as the end “life in agreement with nature” (or living agreeably to nature), which is the same as a virtuous life, virtue being the goal towards which nature guides us. So too Cleanthes in his treatise On Pleasure, as also Posidonius, and Hecato in his work On Ends. Again, living virtuously is equivalent to living in accordance with experience of the actual course of nature, as Chrysippus says in the first book of his De finibus; for our individual natures are parts of the nature of the whole universe.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
     }
   ]
 }

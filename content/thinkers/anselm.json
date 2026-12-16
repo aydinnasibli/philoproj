@@ -7,12 +7,16 @@
   "deathYear": 1109,
   "coreBranch": "Theology",
   "hookQuote": "I do not seek to understand that I may believe, but I believe in order to understand.",
-  "shortSummary": "Archbishop of Canterbury and the ‘father of scholasticism’, Anselm set out to show by reason alone what faith believes — including his famous ontological argument for God's existence.",
-  "avatarUrl": "",
+  "shortSummary": "An Italian-born monk who became Archbishop of Canterbury, Anselm tried to show by reason alone what Christians believe. His Proslogion contains the ontological argument — God is a being ‘than which nothing greater can be conceived’ — which philosophers still debate.",
+  "avatarUrl": "/media/portraits/anselm-F8VaCSfGkqS2ioKA2SHffnF1dF7O4b.jpg",
   "networkX": 52.444443,
   "networkY": 70,
   "taught": [],
   "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "medium"
+    },
     {
       "thinker": "descartes",
       "strength": "medium"
@@ -23,35 +27,63 @@
     }
   ],
   "keyTakeaways": [
-    "Faith seeks understanding: believe in order to understand.",
-    "God is ‘that than which nothing greater can be thought’.",
-    "If God can be thought of at all, God must exist — the ontological argument.",
-    "Reason alone can reach truths that faith also teaches.",
-    "Sin is an infinite debt that only one who is both God and man can repay."
+    "God is ‘a being than which nothing greater can be conceived’. From this definition alone Anselm argued that God must exist, since a being that existed only in the mind would not be the greatest conceivable.",
+    "Faith seeks understanding: the believer does not reason in order to believe, but believes in order to understand. Reason’s task is to see why what faith holds is true.",
+    "Such a being cannot even be conceived not to exist. This second form of the argument, in Proslogion III, is about necessary existence and is the one most discussed by modern philosophers.",
+    "Arguments should work without appeal to Scripture. The Monologion and Why God Became Man reason ‘as if nothing were known of Christ’, so that an unbeliever could follow them.",
+    "Gaunilo’s ‘lost island’ objection asked whether the same reasoning could prove that anything perfect exists. Anselm replied that it applies only to the greatest conceivable being; the exchange set the pattern of the debate ever since.",
+    "Truth is ‘rightness’: a statement, a will or an action is true when it is or does what it ought. This single idea links his logic, his ethics and his theology.",
+    "Freedom is the power to keep rightness of will for its own sake, not the power to sin. God and the good angels, who cannot sin, are therefore free in the fullest sense.",
+    "Sin leaves a debt of honour that humanity owes God but cannot pay; only one who is both God and man can make satisfaction. This theory of the atonement became standard in Western theology."
   ],
   "biography": [
-    "Anselm was born in 1033 at Aosta, in the Alps of northern Italy, into a noble family. After quarrelling with his father he left home in his twenties and crossed into France, drawn by the fame of Lanfranc, prior of the Benedictine abbey of Bec in Normandy. He became a monk there in 1060, succeeded Lanfranc as prior in 1063, and was elected abbot in 1078.",
-    "At Bec, at the request of his fellow monks, he wrote the Monologion (1076), which tries to prove the existence and nature of God ‘by reason alone’, without appealing to Scripture. Dissatisfied with its long chain of arguments, he searched for a single argument that would need nothing but itself. It came to him, his biographer Eadmer says, one night during the night office, and he set it out in the Proslogion.",
-    "The argument starts from a definition: God is ‘that than which nothing greater can be thought’. Even the fool who says in his heart that there is no God understands these words, so this being exists at least in his understanding. But a being that existed in reality as well would be greater; so if it existed only in the mind, something greater could be thought — a contradiction. Therefore God exists in reality. A monk named Gaunilo objected at once that the same reasoning would prove the existence of a perfect island, and Anselm replied. The debate has never ended; Kant later named it the ‘ontological argument’.",
-    "In 1093 Anselm reluctantly became Archbishop of Canterbury. His years there were dominated by conflict with the kings William II and Henry I over the rights of the Church, and he was twice exiled. In exile he finished Why God Became Man (1098), which explains the incarnation as satisfaction for the infinite debt of human sin — a theory of atonement that became central to Western theology.",
-    "He died at Canterbury on 21 April 1109 and was later canonised; in 1720 he was named a Doctor of the Church. His motto, ‘faith seeking understanding’, describes the programme of medieval scholasticism: not to replace faith with reason, but to understand by reason what one already believes."
+    "Anselm was born in 1033 near Aosta, in the Alps of north-western Italy, then a town of the kingdom of Burgundy on the border with Lombardy. Little is known of his early life. At twenty-three he left home, and after three years of travelling through Burgundy and France he came in 1059 to Normandy, drawn to the Benedictine abbey of Bec by the school of its prior, Lanfranc, a teacher of wide reputation, above all in dialectic.",
+    "He entered the abbey as a novice in 1060. When Lanfranc left to become abbot of Caen in 1063, Anselm succeeded him as prior, and in 1078, on the death of the founder Herluin, he was elected abbot. He taught the monks, ran the abbey and corresponded with rulers and churchmen across Europe. At the request of his fellow monks he wrote the Monologion (1075–76), which tries to show the existence and nature of God without appeal to Scripture, ‘by the force of reason alone’.",
+    "Dissatisfied with the Monologion’s long chain of reasoning, he looked for ‘a single argument which would require no other for its proof than itself alone’. In the preface to the Proslogion (1077–78) he describes how the search wore him down until, just as he tried to give it up, the argument ‘offered itself’. He first called the work Faith Seeking Understanding.",
+    "The argument begins from what the believer means by God: ‘a being than which nothing greater can be conceived’. Even the fool of the Psalm, who says in his heart that there is no God, understands these words, so such a being exists at least in his understanding. But a being that existed in reality as well would be greater; so if it existed only in the mind, something greater than it could be conceived, which is a contradiction. Therefore it exists in reality. In the next chapter Anselm adds that such a being cannot even be conceived not to exist.",
+    "A monk of Marmoutier named Gaunilo replied ‘in behalf of the fool’ that the same reasoning would prove the existence of a perfect ‘lost island’ in the ocean; Anselm answered that the argument holds only for that than which nothing greater can be conceived. At Bec he also wrote three dialogues, On Truth, On Freedom of Choice and On the Fall of the Devil (1080–86), which define truth as ‘rightness’ and freedom as the power to keep rightness of will for its own sake.",
+    "In 1093 Anselm reluctantly became Archbishop of Canterbury; King William II had left the see empty for four years after Lanfranc’s death so as to take its revenues. His time in office was a long conflict, first with William and then with Henry I, over the king’s power in Church affairs. He went to Rome without the king’s leave in 1097 and was not allowed back until William’s death in 1100, and he was in exile again from 1103 to 1107. In these years he wrote Why God Became Man (1095–98), begun in England and finished, its preface says, in exile.",
+    "Why God Became Man argues, ‘as if nothing were known of Christ’, that sin dishonours God and leaves a debt that humanity owes but cannot pay; only one who is both God and man could make satisfaction for it. This ‘satisfaction’ account of the atonement became central to Western theology. Anselm died at Canterbury on 21 April 1109. He was canonised in 1494 and named a Doctor of the Church in 1720.",
+    "His method — starting from faith and seeking to understand it by argument — made him a forerunner of scholasticism, and his works were read by Bonaventure, Aquinas, Duns Scotus and Ockham. Aquinas rejected the Proslogion argument, but Descartes and Leibniz defended versions of it; the name ‘ontological argument’ dates only from Kant, who attacked it, and in the twentieth century Norman Malcolm and Alvin Plantinga revived it in new forms."
   ],
   "importantWorks": [
     {
       "title": "Monologion",
       "year": 1076,
-      "synopsis": "A ‘soliloquy’ that reasons, without appeal to Scripture, from the goods we know to a supreme Good that is God."
+      "synopsis": "A ‘soliloquy’ written at Bec at his monks’ request. Starting from the many good things we experience, it reasons without appeal to Scripture to one supreme good through which all are good, and from there to the nature of God and the Trinity.",
+      "excerpt": "It is easy, then, for one to say to himself: Since there are goods so innumerable, whose great diversity we experience by the bodily senses, and discern by our mental faculties, must we not believe that there is some one thing, through which all goods whatever are good? Or are they good one through one thing and another through another?",
+      "url": "https://en.wikisource.org/wiki/Proslogium_and_Monologium/Monologium"
     },
     {
       "title": "Proslogion",
       "year": 1078,
-      "synopsis": "A prayerful meditation containing the ontological argument: God is that than which nothing greater can be thought, and so must exist.",
-      "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+      "synopsis": "A short ‘discourse’ addressed to God, first titled Faith Seeking Understanding. Its second to fourth chapters argue that a being than which nothing greater can be conceived must exist in reality, and cannot even be conceived not to exist.",
+      "excerpt": "And assuredly that, than which nothing greater can be conceived, cannot exist in the understanding alone. For, suppose it exists in the understanding alone: then it can be conceived to exist in reality; which is greater. Therefore, if that, than which nothing greater can be conceived, exists in the understanding alone, the very being, than which nothing greater can be conceived, is one, than which a greater can be conceived. But obviously this is impossible. Hence, there is no doubt that there exists a being, than which nothing greater can be conceived, and it exists both in the understanding and in reality.",
+      "url": "https://en.wikisource.org/wiki/Proslogium_and_Monologium/Proslogium"
+    },
+    {
+      "title": "Reply to Gaunilo",
+      "year": 0,
+      "synopsis": "His answer to the monk Gaunilo, who had argued ‘in behalf of the fool’ that the same reasoning would prove a perfect island exists. Anselm insists that the argument holds only for a being than which nothing greater can be conceived, which cannot be conceived to begin or cease.",
+      "excerpt": "In answer to this, I maintain positively: if that being can be even conceived to be, it must exist in reality. For that than which a greater is inconceivable cannot be conceived except as without beginning. But whatever can be conceived to exist, and does not exist, can be conceived to exist through a beginning. Hence what can be conceived to exist, but does not exist, is not the being than which a greater cannot be conceived. Therefore, if such a being can be conceived to exist, necessarily it does exist.",
+      "url": "https://archive.org/details/stanselmeproslog00anseuoft"
+    },
+    {
+      "title": "On Truth",
+      "year": 0,
+      "synopsis": "A dialogue between a teacher and a student, written at Bec between 1080 and 1086. Truth in statements, thoughts, wills, actions and things is one and the same: rightness, a thing’s being or doing what it ought."
+    },
+    {
+      "title": "On Freedom of Choice",
+      "year": 0,
+      "synopsis": "A companion dialogue from the same years. Freedom is not the ability to sin but ‘the power to preserve rightness of will for its own sake’, which God and the good angels have most fully."
     },
     {
       "title": "Why God Became Man",
       "year": 1098,
-      "synopsis": "A dialogue explaining the incarnation: human sin is a debt so great that only one who is both God and man could repay it."
+      "synopsis": "A dialogue with the monk Boso, begun in England and finished in exile in 1098. It argues that human sin is a debt to God’s honour that only one who is both God and man could repay.",
+      "excerpt": "If it be necessary, therefore, as it appears, that the heavenly kingdom be made up of men, and this cannot be effected unless the aforesaid satisfaction be made, which none but God can make and none but man ought to make, it is necessary for the God-man to make it.",
+      "url": "https://en.wikisource.org/wiki/Cur_Deus_Homo"
     }
   ]
 }
