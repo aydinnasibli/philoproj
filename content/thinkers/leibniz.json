@@ -6,8 +6,8 @@
   "birthYear": 1646,
   "deathYear": 1716,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Nothing takes place without sufficient reason.",
-  "shortSummary": "A universal genius, Leibniz invented the calculus independently of Newton and pictured the world as made of monads in a harmony pre-established by God — the best of all possible worlds.",
+  "hookQuote": "The Monads have no windows, through which anything could come in or go out.",
+  "shortSummary": "A German philosopher, mathematician and court official who invented the calculus independently of Newton and described the world as made of simple substances, monads, in a harmony pre-established by God. His logic, metaphysics and optimism shaped German philosophy up to Kant.",
   "avatarUrl": "/media/portraits/leibniz-LJOX4wK1BRHQ05ljSBwHuu1immYLt4.jpg",
   "networkX": 67.111115,
   "networkY": 20,
@@ -20,43 +20,71 @@
     {
       "thinker": "kant",
       "strength": "strong"
+    },
+    {
+      "thinker": "russell",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "Nothing happens without a sufficient reason why it is so and not otherwise.",
-    "The world is made of monads — simple substances, each mirroring the universe.",
-    "Mind and body agree through a harmony pre-established by God.",
-    "Of all possible worlds, God created the best.",
-    "Reasoning could become exact as calculation: ‘Let us calculate!’"
+    "Nothing is or happens without a sufficient reason why it is so and not otherwise. With the principle of contradiction, this principle of sufficient reason governs all reasoning, and Leibniz used it against atoms and Newton’s absolute space.",
+    "In every true proposition the predicate is contained in the subject. So the complete concept of an individual, such as Alexander the Great, contains everything that will ever be true of him, though only God can see it all.",
+    "Reality ultimately consists of monads: simple substances without parts or extension, whose whole activity is perception and appetite. Bodies are aggregates of monads, and the physical world described by mechanics is a well-founded appearance of them.",
+    "Monads ‘have no windows’ and do not act on one another, yet each mirrors the whole universe from its own point of view. Their states agree because God set up a pre-established harmony at creation — his answer to how mind and body correspond.",
+    "God, being perfectly wise and good, chose to create the best of all possible worlds, and the evil in it belongs to a whole that could not be better. The Theodicy defended this against Pierre Bayle, and Voltaire mocked it in Candide.",
+    "Space and time are not things existing in their own right but orders of relations: space an order of coexisting things, time an order of successive ones. Leibniz pressed this against Newton’s absolute space in his letters to Samuel Clarke.",
+    "Ideas and truths are innate in the mind as dispositions, like veins in a block of marble that mark out a statue, and we always have perceptions too slight to notice. This was his reply to Locke’s blank slate in the New Essays.",
+    "Reasoning could become as exact as arithmetic with the right symbols. Leibniz gave the calculus the notation still used today, worked out binary arithmetic and built calculating machines, and his logic anticipated modern formal logic."
   ],
   "biography": [
-    "Gottfried Wilhelm Leibniz was born in Leipzig on 1 July 1646, the son of a professor of moral philosophy who died when he was six. He taught himself Latin from his father's library, entered the University of Leipzig at fourteen, and took a doctorate in law at Altdorf at twenty, turning down the professorship offered him there.",
-    "He spent his life in the service of princes — first the Elector of Mainz, then, from 1676, the dukes of Brunswick-Lüneburg at Hanover — as lawyer, diplomat, librarian, engineer and court historian. A diplomatic mission to Paris (1672–76) brought him into contact with the leading scientists of Europe, and there he developed the differential and integral calculus, independently of Newton and with the notation still used today. A bitter dispute over priority poisoned his last years.",
-    "His interests had no limit. He built a calculating machine that could multiply, studied binary arithmetic, worked on mining engineering and on reuniting the Catholic and Protestant churches, dreamed of a universal logical language, and founded the Berlin Academy of Sciences. He published only one full-length philosophical book, the Theodicy (1710); most of his philosophy lies in letters, essays and short summaries such as the Monadology (1714).",
-    "Reality, he argued, consists of monads: simple, unextended, soul-like substances, each mirroring the whole universe from its own point of view. Monads do not act on one another — they ‘have no windows’ — yet their states correspond, because God established a pre-established harmony at creation. Two great principles govern all reasoning: the principle of contradiction, and the principle of sufficient reason — nothing happens without a reason why it is so and not otherwise.",
-    "Since God is perfectly wise and good, he chose to create the best of all possible worlds — a claim Voltaire mocked in Candide. Leibniz died in Hanover on 14 November 1716, out of favour at court; only his secretary followed his coffin. His logic anticipated modern symbolic logic and computing, and his rationalism, systematised by Christian Wolff, formed the philosophy in which Kant was trained."
+    "Gottfried Wilhelm Leibniz was born in Leipzig on 1 July 1646, two years before the end of the Thirty Years War, into a Lutheran family of scholars. His father, Friedrich, was a jurist and professor of moral philosophy at the University of Leipzig; his mother, Catharina Schmuck, came from a family of law professors. After his father’s death in 1652 he was educated by his mother, an uncle and, above all, himself, reading through his father’s library. He entered the University of Leipzig in 1661, at fourteen, where Jacob Thomasius supervised his first philosophical treatise, On the Principle of Individuation.",
+    "He continued at Altdorf, near Nuremberg, published a Dissertation on the Art of Combinations in 1666 and took a doctorate in law in 1667, turning down the teaching post he was offered. After a spell as paid secretary to an alchemical society in Nuremberg he met Johann Christian von Boineburg, who found him a place in the service of the Elector of Mainz. In 1672 the Elector sent him on a diplomatic mission to Paris, where he stayed four years. There he met Antoine Arnauld and Nicolas Malebranche, studied mathematics under Christiaan Huygens, and read unpublished manuscripts of Descartes and Pascal. On a visit to London in 1673 he showed a calculating machine of his own design to the Royal Society, which elected him a member.",
+    "In Paris he invented the differential and integral calculus. His notebooks show him using it in 1675, and in 1684 he published the first account of it, the Nova Methodus, in the Leipzig journal Acta Eruditorum. Newton had reached his own method of fluxions some years earlier but had not published it, and from 1708 Newton’s supporters accused Leibniz of plagiarism; a Royal Society inquiry, in which Newton took an unacknowledged part, found against him. Historians now agree that the two discovered the calculus independently, Newton first and Leibniz first to publish, and it is Leibniz’s notation that mathematicians use.",
+    "His Mainz patrons having died, he became librarian to Duke Johann Friedrich of Brunswick at Hanover. On the way there, in November 1676, he spent several days with Spinoza discussing the still unpublished Ethics. He served the house of Hanover for the rest of his life, under Johann Friedrich, Ernst August and Georg Ludwig, as librarian, legal adviser, engineer and historian. He spent years trying to drain the Harz silver mines with windmills, and from 1687 to 1690 travelled through Germany, Austria and Italy gathering documents for a history of the ducal house. He worked to reunite the Catholic and Protestant churches, corresponded with more than a thousand people, became a close friend of the Electress Sophia and her daughter Sophie Charlotte, Queen in Prussia, and saw the Berlin Academy of Sciences founded in 1700 at his urging.",
+    "When Georg Ludwig became King George I of Great Britain in 1714, Leibniz was told to stay behind in Hanover. He was out of favour at court and mocked for his old-fashioned wig and clothes. He died in Hanover on 14 November 1716, and no courtier except his secretary attended his funeral. He left no single great treatise: his philosophy lies in thousands of letters and short essays, such as the Discourse on Metaphysics (1686), the New System (1695) and the Monadology (1714). The only philosophical book he published was the Theodicy (1710); he withheld the New Essays, his reply to Locke, when Locke died in 1704.",
+    "His metaphysics starts from logic. In every true proposition the predicate is contained in the subject, so the complete concept of each individual contains everything that will happen to it. Two principles govern reasoning: contradiction, by which we judge false whatever implies a contradiction, and sufficient reason, by which nothing is true or real without a reason why it is so and not otherwise. From these follow the identity of indiscernibles — no two things can be exactly alike — and his rejection of atoms and of Newton’s absolute space.",
+    "The ultimate constituents of reality are monads, simple substances without parts, each with its own perceptions and appetites. They cannot act on one another, but each mirrors the whole universe from its own point of view, and their states correspond because God established a harmony among them from the start. The same pre-established harmony explains why mind and body agree. Since God is wise, good and powerful, he chose to create the best of all possible worlds, and the Theodicy argues that the evils in it do not count against his goodness.",
+    "His follower Christian Wolff systematised his ideas, and Kant was trained in this Leibniz–Wolffian philosophy, following Wolff on most points in his early years before turning against it. Voltaire’s Candide made ‘the best of all possible worlds’ a byword for complacent optimism. Much of his logic remained unpublished until Louis Couturat’s editions of 1901 and 1903; Bertrand Russell’s study of 1900 argued that his metaphysics follows from his logic, though he called the Monadology ‘a kind of fantastic fairy tale’. His binary arithmetic and plans for reasoning by calculation are now seen as forerunners of computing."
   ],
   "importantWorks": [
     {
+      "title": "Nova Methodus pro Maximis et Minimis",
+      "year": 1684,
+      "synopsis": "‘A new method for maxima and minima’, published in the Acta Eruditorum: the first published account of the differential calculus, with the rules and the d notation still in use."
+    },
+    {
       "title": "Discourse on Metaphysics",
       "year": 1686,
-      "synopsis": "The first full sketch of his system: each substance contains its whole history, and God has chosen the most perfect world."
+      "synopsis": "The first full sketch of his system, sent in summary to Arnauld: the complete concept of each substance contains its whole history, every substance expresses the universe, and God has chosen the most perfect world.",
+      "excerpt": "This being so, we are able to say that this is the nature of an individual substance or of a complete being, namely, to afford a conception so complete that the concept shall be sufficient for the understanding of it and for the deduction of all the predicates of which the substance is or may become the subject. Thus the quality of king, which belonged to Alexander the Great, an abstraction from the subject, is not sufficiently determined to constitute an individual, and does not contain the other qualities of the same subject, nor everything which the idea of this prince includes.",
+      "url": "https://archive.org/details/cu31924032339511"
     },
     {
       "title": "New Essays on Human Understanding",
       "year": 1704,
-      "synopsis": "A dialogue answering Locke chapter by chapter: the mind is not blank paper but a block of veined marble, with ideas and truths innate in it."
+      "synopsis": "A dialogue that answers Locke’s Essay chapter by chapter: the mind is not blank paper but a block of veined marble, with ideas and truths innate in it as dispositions. Finished in 1704 but withheld after Locke’s death, it was first published in 1765.",
+      "excerpt": "But if there were veins in the block which should indicate the figure of Hercules rather than other figures, this block would be more determined thereto, and Hercules would be in it as in some sense innate, although it would be needful to labor to discover these veins, to clear them by polishing, and by cutting away what prevents them from appearing. Thus it is that ideas and truths are for us innate, as inclinations, dispositions, habits, or natural potentialities, and not as actions; although these potentialities are always accompanied by some actions, often insensible, which correspond to them.",
+      "url": "https://archive.org/details/newessaysconcern00leibuoft"
     },
     {
       "title": "Theodicy",
       "year": 1710,
-      "synopsis": "The only book he published in his lifetime: how a good God can permit evil, and why this is the best of all possible worlds.",
+      "synopsis": "The only philosophical book he published: written largely in answer to Pierre Bayle, it argues that God’s goodness and justice are compatible with evil and human freedom, because God chose the best of all possible worlds.",
       "url": "https://www.gutenberg.org/ebooks/17147"
     },
     {
       "title": "Monadology",
       "year": 1714,
-      "synopsis": "Ninety short paragraphs summing up his metaphysics: monads, pre-established harmony, sufficient reason and the best possible world."
+      "synopsis": "Ninety short sections summing up his metaphysics, written in 1714 and published after his death: monads, perception, the principles of contradiction and sufficient reason, pre-established harmony and the best possible world.",
+      "excerpt": "Now this connexion or adaptation of all created things to each and of each to all, means that each simple substance has relations which express all the others, and, consequently, that it is a perpetual living mirror of the universe. And as the same town, looked at from various sides, appears quite different and becomes as it were numerous in aspects [perspectivement]; even so, as a result of the infinite number of simple substances, it is as if there were so many different universes, which, nevertheless are nothing but aspects [perspectives] of a single universe, according to the special point of view of each Monad.",
+      "url": "https://archive.org/details/monadologyotherp00leib_2"
+    },
+    {
+      "title": "Leibniz–Clarke Correspondence",
+      "year": 1716,
+      "synopsis": "Ten papers exchanged in 1715–16 with Samuel Clarke, Newton’s defender, and published by Clarke in 1717: Leibniz argues that space and time are relations, not absolute realities, and challenges the Newtonians’ account of how God relates to the world.",
+      "excerpt": "But since Space consists of Parts, it is not a thing which can belong to God. As for my Own Opinion, I have said more than once, that I hold Space to be something merely relative, as Time is; that I hold it to be an Order of Coexistences, as Time is an Order of Successions.",
+      "url": "https://archive.org/details/b30520022"
     }
   ]
 }

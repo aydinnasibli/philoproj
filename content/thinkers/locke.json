@@ -6,8 +6,8 @@
   "birthYear": 1632,
   "deathYear": 1704,
   "coreBranch": "Epistemology",
-  "hookQuote": "No man's knowledge here can go beyond his experience.",
-  "shortSummary": "Locke argued that all our ideas come from experience and that government rests on the consent of the governed — founding British empiricism and modern liberalism.",
+  "hookQuote": "No man’s knowledge here can go beyond his experience.",
+  "shortSummary": "An English physician and philosopher who argued that all our ideas come from experience and that lawful government rests on the consent of the governed. His Essay and Two Treatises of Government shaped empiricism and liberal political thought.",
   "avatarUrl": "/media/portraits/locke-NHzQTwRY9EVY5Blz3l8dA0LnMZIovq.jpg",
   "networkX": 64.666664,
   "networkY": 66,
@@ -18,34 +18,46 @@
       "strength": "strong"
     },
     {
+      "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
       "thinker": "wollstonecraft",
       "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "The mind begins as blank paper; all our ideas come from experience.",
-    "Some qualities are in things (shape, motion); others are effects in us (colour, taste).",
-    "A person stays the same person through continuity of consciousness and memory.",
-    "Government rests on the consent of the governed and exists to protect natural rights.",
-    "The state should tolerate differences of religious belief."
+    "The mind has no innate ideas or principles. At birth it is like ‘white paper’, and every idea comes from experience — from sensation of outer things or reflection on the mind’s own workings — so experience, not inborn reason, sets the bounds of what we can know.",
+    "Before arguing about God, morality or nature, we should first examine what our understanding is fitted to know. Locke called himself an ‘under-labourer’ clearing the ground for the sciences, and the Essay set the agenda for later theories of knowledge.",
+    "Primary qualities such as size, shape and motion really belong to bodies; secondary qualities such as colour, taste and warmth are only powers in bodies to produce sensations in us. The distinction, taken from Boyle’s science, separates the world as physics describes it from the world as it appears.",
+    "A person is a thinking being that can consider itself the same self at different times and places, and personal identity consists in continuity of consciousness, not in the sameness of a soul or a body. This view opened the modern debate about what makes someone the same person.",
+    "In the state of nature all people are free and equal under a law of nature that forbids harming another in ‘life, health, liberty, or possessions’. No one is born with political power over others; it can only be created by the consent of those who will live under it.",
+    "People make things their property by mixing their labour with what nature provides, and government exists to secure lives, liberties and estates. A government that betrays this trust dissolves itself, and the people may resist it and set up another.",
+    "Belief cannot be compelled, so the magistrate’s authority reaches only civil interests, not the care of souls. The Letter Concerning Toleration became a founding argument for separating church and state, though Locke excluded atheists and churches owing allegiance to a foreign prince.",
+    "Education shapes people more than birth: Locke judged that ‘nine parts of ten’ are what they are by their education. He began with a child’s health and habits, and warned that beating which does the mind no good is ‘mere cruelty’."
   ],
   "biography": [
-    "John Locke was born on 29 August 1632 at Wrington in Somerset, the son of a country lawyer who fought for Parliament in the Civil War. He was educated at Westminster School and Christ Church, Oxford, where he found the scholastic curriculum tedious and turned instead to Descartes, experimental science and medicine, working with the chemist Robert Boyle.",
-    "In 1667 he joined the household of Anthony Ashley Cooper, later Earl of Shaftesbury, as physician and adviser, and supervised an operation that saved his patron's life. Through Shaftesbury he was drawn into politics and the campaign to exclude the Catholic heir, James, from the throne. When Shaftesbury fell and fled abroad, Locke came under suspicion too, and in 1683 he went into exile in the Netherlands.",
-    "He came home in 1689, after the Glorious Revolution had brought William and Mary to the throne, and within a year published the works that made him famous: An Essay Concerning Human Understanding, the Two Treatises of Government (anonymously) and A Letter Concerning Toleration.",
-    "The Essay rejects innate ideas. At birth the mind is ‘white paper, void of all characters’, and all our ideas come from experience — from sensation of the world outside and reflection on the workings of our own minds. Locke distinguished primary qualities, such as shape and motion, which are really in objects, from secondary qualities, such as colour and taste, which are powers in objects to produce sensations in us. He also gave an influential account of personal identity as continuity of consciousness.",
-    "In the Second Treatise, people in a state of nature have natural rights to life, liberty and property, and set up governments by consent to protect them; a government that violates those rights may rightly be resisted. These ideas shaped the American Declaration of Independence. Locke spent his last years at Oates in Essex, in the home of his friend the philosopher Damaris Masham, and died there on 28 October 1704."
+    "John Locke was born on 29 August 1632 at Wrington in Somerset, into a Puritan family of modest means. His father, also John, was a country lawyer who served in a cavalry company on the Parliamentary side early in the Civil War. His commander, Alexander Popham, later became the local member of Parliament, and his patronage sent the boy to Westminster School in 1647. In the autumn of 1652 Locke went up to Christ Church, Oxford.",
+    "He found the Aristotelian philosophy taught at Oxford of little use, but he stayed on for fifteen years. He took his BA in 1656 and his MA in 1658, became a Senior Student of Christ Church, and lectured in Greek (1660) and rhetoric (1663). Rather than take holy orders he studied medicine and joined the circle of experimental scientists around Robert Boyle, his scientific mentor; later he worked with the physician Thomas Sydenham. Reading Descartes showed him an alternative to scholasticism, and he took over Descartes’ ‘way of ideas’ while rejecting his rationalism.",
+    "In 1666 he met Lord Ashley, later first Earl of Shaftesbury, one of the richest and most powerful men in England, and in 1667 moved into his London house as physician, secretary and political adviser. In 1668 he organised an operation that saved Ashley’s life, and that year he was elected to the Royal Society. Through Ashley he served as secretary to the Lords Proprietors of Carolina, and he had a hand, of disputed extent, in drafting the colony’s Fundamental Constitutions, which gave every freeman ‘absolute power and authority’ over his slaves. Around 1671 a discussion among five or six friends in his rooms led him to write the first drafts of what became An Essay Concerning Human Understanding.",
+    "From 1675 to 1679 he lived in France, including some fifteen months at Montpellier. Back in England he found Shaftesbury leading the campaign to exclude the Catholic Duke of York from the throne; it was probably in these years that he wrote the Two Treatises of Government. Shaftesbury fled to Holland in 1682 and died there. After the Rye House Plot to kill Charles II and his brother was discovered in June 1683, Locke left too, and by September he was in exile in the Netherlands, where the government tried to have him extradited and Christ Church took away his studentship. In Holland he finished the Essay and wrote, in Latin, his Letter Concerning Toleration.",
+    "He returned in February 1689, after the Glorious Revolution had put William and Mary on the throne. Within a year the Essay appeared, while the Two Treatises and William Popple’s English translation of the Letter Concerning Toleration appeared anonymously. From 1691 he lived at Oates in Essex with Sir Francis Masham and his wife Damaris, daughter of the philosopher Ralph Cudworth and a philosopher herself. He revised the Essay through four more editions, defended it in published letters against Edward Stillingfleet, Bishop of Worcester, and published Some Thoughts Concerning Education (1693) and, anonymously, The Reasonableness of Christianity (1695). From 1696 to 1700 he was the leading member of the new Board of Trade. Weakened by asthma, he died at Oates on 28 October 1704 while Lady Masham read him the Psalms, and was buried at High Laver.",
+    "The Essay asks what the human understanding can and cannot know. Locke denies that any ideas or principles are innate: the mind starts as ‘white paper’ and is furnished by experience, through sensation and reflection. Simple ideas are combined into complex ones such as substance, cause and number. Primary qualities — solidity, extension, figure, motion — resemble something in bodies; secondary qualities such as colour are powers in bodies to cause sensations. A person is the same person as far back as consciousness reaches. Real knowledge is narrow, and in most matters we must live by probability and judgement.",
+    "The First Treatise refutes Sir Robert Filmer’s Patriarcha, which derived the power of kings from that of Adam. The Second Treatise starts from a state of nature in which all are free and equal under natural law, and in which people acquire property by their labour. To protect their ‘lives, liberties and estates’ they agree to form a political society, in which the majority acts for the whole. Government holds its power on trust, and when it breaks that trust the people may resist it. The Letter Concerning Toleration argues that the state’s business is civil goods, not salvation, because force cannot produce belief.",
+    "The Essay was widely read and debated, and Pierre Coste’s French translation appeared in 1704. Leibniz answered it chapter by chapter in his New Essays, and Berkeley and Hume took up its empiricism and pushed it further. Voltaire admired him as ‘le sage Locke’. His theory of natural rights, consent and resistance fed into the ideas of the American and French revolutions, and the Declaration of Independence of 1776 repeats its phrase ‘a long train of abuses’."
   ],
   "importantWorks": [
     {
       "title": "A Letter Concerning Toleration",
       "year": 1689,
-      "synopsis": "The state's business is civil goods, not souls: governments should tolerate differences of religion that pose no threat to public order."
+      "synopsis": "Written in Latin in exile and published in English by William Popple. The magistrate’s power covers only civil interests, and since belief cannot be forced, churches should be voluntary societies tolerated by the state — though Locke excluded atheists.",
+      "excerpt": "The commonwealth seems to me to be a society of men constituted only for the procuring, preserving, and advancing their own civil interests. Civil interests I call life, liberty, health, and indolency of body; and the possession of outward things, such as money, lands, houses, furniture, and the like. It is the duty of the civil magistrate, by the impartial execution of equal laws, to secure unto all the people in general and to every one of his subjects in particular the just possession of these things belonging to this life.",
+      "url": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration"
     },
     {
       "title": "An Essay Concerning Human Understanding",
       "year": 1689,
-      "synopsis": "Against innate ideas: everything in the mind comes from sensation and reflection — the founding work of British empiricism.",
+      "synopsis": "Twenty years in the making: no innate ideas, all knowledge built from the ideas of sensation and reflection, with accounts of qualities, substance, personal identity, language and the limits of knowledge. The founding work of British empiricism.",
       "excerpt": "Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished? Whence comes it by that vast store which the busy and boundless fancy of man has painted on it with an almost endless variety? Whence has it all the MATERIALS of reason and knowledge? To this I answer, in one word, from EXPERIENCE.",
       "url": "https://www.gutenberg.org/ebooks/10615",
       "text": "essay-concerning-human-understanding"
@@ -53,13 +65,23 @@
     {
       "title": "Two Treatises of Government",
       "year": 1689,
-      "synopsis": "Natural rights to life, liberty and property, government by consent, and the right to resist a ruler who betrays that trust.",
+      "synopsis": "Published anonymously. The first refutes Filmer’s divine right of kings; the second grounds government in natural rights, property earned by labour and the consent of the governed, and defends the right to resist a government that betrays its trust.",
+      "excerpt": "Men being, as has been said, by nature, all free, equal, and independent, no one can be put out of this estate, and subjected to the political power of another, without his own consent. The only way whereby any one divests himself of his natural liberty, and puts on the bonds of civil society, is by agreeing with other men to join and unite into a community for their comfortable, safe, and peaceable living one amongst another, in a secure enjoyment of their properties, and a greater security against any, that are not of it.",
       "url": "https://www.gutenberg.org/ebooks/7370"
     },
     {
       "title": "Some Thoughts Concerning Education",
       "year": 1693,
-      "synopsis": "Practical advice on raising a child: form good habits early, teach through curiosity, and build character before learning."
+      "synopsis": "Grown from letters of advice to his friend Edward Clarke about his children. It covers health, habits, character, the choice of a tutor and studies, and holds that children should seldom be beaten.",
+      "excerpt": "But examples of this kind are but few; and I think I may say, that of all the men we meet with, nine parts of ten are what they are, good or evil, useful or not, by their education. 'Tis that which makes the great difference in mankind.",
+      "url": "https://en.wikisource.org/wiki/Some_Thoughts_Concerning_Education"
+    },
+    {
+      "title": "The Reasonableness of Christianity",
+      "year": 1695,
+      "synopsis": "Published anonymously. Read from the Gospels themselves, the faith required of a Christian is simple: to believe that Jesus is the Messiah and to live a good life. Attacked by the clergyman John Edwards, Locke defended it in two Vindications.",
+      "excerpt": "There are works to follow belonging to repentance, as well as sorrow for what is past. These two, faith and repentance, i. e. believing Jesus to be the Messiah, and a good life, are the indispensable conditions of the new covenant, to be performed by all those who would obtain eternal life.",
+      "url": "https://archive.org/details/thereasonablenes00lockuoft"
     }
   ]
 }

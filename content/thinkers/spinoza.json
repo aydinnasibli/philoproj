@@ -6,8 +6,8 @@
   "birthYear": 1632,
   "deathYear": 1677,
   "coreBranch": "Metaphysics",
-  "hookQuote": "All things excellent are as difficult as they are rare.",
-  "shortSummary": "Expelled from his Jewish community at twenty-three, Spinoza argued that God and Nature are one substance, and that freedom comes from understanding the necessity of all things.",
+  "hookQuote": "A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.",
+  "shortSummary": "A Dutch philosopher of Portuguese-Jewish descent, expelled from Amsterdam’s Jewish community in 1656, who identified God with Nature and argued that freedom and happiness come from understanding the necessity of things. He also defended freedom of thought and a historical reading of the Bible.",
   "avatarUrl": "/media/portraits/spinoza-p34p0pp48zh6P5FoawJxFnwwM92DnK.jpg",
   "networkX": 62.22222,
   "networkY": 44,
@@ -27,38 +27,68 @@
     }
   ],
   "keyTakeaways": [
-    "There is one substance — God, or Nature — and everything is part of it.",
-    "Mind and body are one and the same thing, seen under two attributes.",
-    "Everything follows by necessity; nature has no hidden purposes.",
-    "Freedom is understanding the causes that move us, not escaping them.",
-    "A free state lets people think what they like and say what they think."
+    "There is only one substance, infinite and the cause of itself, which Spinoza calls ‘God or Nature’; everything else is a mode of it. God is not a creator standing outside the world but the cause of things that remains within them.",
+    "Thought and extension are two attributes of the one substance, so a mind and its body are one thing conceived in two ways: ‘the order and connection of ideas is the same as the order and connection of things’. This removes Descartes’ problem of how two substances interact.",
+    "Everything follows necessarily from the nature of God, and nature does not work towards ends. People believe in free will and in purposes in nature because they are aware of their desires but ignorant of the causes that determine them.",
+    "‘Everything, in so far as it is in itself, endeavours to persist in its own being.’ This striving is the essence of each thing, and joy and sadness are a person’s passage to greater or lesser power — the basis of Spinoza’s account of the emotions.",
+    "We are in bondage while passions we do not understand drive us; forming clear and distinct ideas of their causes turns them from passions into actions. Freedom is not escape from necessity but understanding it.",
+    "The highest good is the third kind of knowledge, an intuitive grasp of things as following from God, from which arises the ‘intellectual love of God’ and a lasting peace of mind. ‘Blessedness is not the reward of virtue, but virtue itself.’",
+    "Scripture must be interpreted from its own text and history, as nature is studied from nature. Its core is a moral teaching of justice and charity, not philosophy, and the prophets were distinguished by vivid imaginations rather than superior knowledge.",
+    "The state exists to free people from fear, not to make them obey; it should keep the peace while leaving each person free to think what they like and say what they think. ‘The true aim of government is liberty,’ he wrote in the Theological-Political Treatise."
   ],
   "biography": [
-    "Baruch (later Benedictus) de Spinoza was born on 24 November 1632 in Amsterdam, into a family of Portuguese Jews whose ancestors had fled the Inquisition. He studied at the community's school and helped run the family's trading business after his father's death.",
-    "On 27 July 1656 the Amsterdam synagogue placed him under a herem, a ban of exceptional severity, for ‘abominable heresies’ and ‘monstrous deeds’ that it never specified. He was twenty-three. He left the community, Latinised his name, and earned his living grinding lenses for microscopes and telescopes, a craft in which he was admired; the glass dust may have worsened the lung disease that killed him.",
-    "He lived quietly in Rijnsburg, Voorburg and The Hague, corresponding with scientists and philosophers, among them Henry Oldenburg of the Royal Society; Leibniz visited him in 1676. In 1673 he declined a professorship at Heidelberg to protect his freedom to think. His Theological-Political Treatise (1670), published anonymously, argued that the Bible should be read historically, like any other book, and that the state should permit freedom of thought and speech. It was banned and denounced as a book forged in hell.",
-    "His masterpiece, the Ethics, is written in the manner of Euclid's geometry, with definitions, axioms and propositions, and was published only after his death. There is one substance, he argues — God, or Nature (Deus sive Natura) — infinite and necessary; minds and bodies are its modes, expressed under the attributes of thought and extension. Everything follows from God's nature by necessity: there is no free will in the usual sense, and no purpose in nature.",
-    "Yet the Ethics is a book about freedom and happiness. We are in bondage to our passions so long as we do not understand their causes; by understanding them, and seeing things ‘under the aspect of eternity’, we gain active joy and the ‘intellectual love of God’. Spinoza died in The Hague on 21 February 1677, aged forty-four. Long condemned as an atheist, he was rediscovered by Lessing, Goethe and Hegel, who said that to be a philosopher one must first be a Spinozist; Einstein said he believed in Spinoza's God."
+    "Bento de Spinoza — Baruch in Hebrew, Benedictus in Latin, all names meaning ‘blessed’ — was born in Amsterdam on 24 November 1632 into the city’s community of Portuguese Jews. His parents came from families that had fled the Inquisition in Portugal. His father, Michael, was a merchant and a respected member of the congregation; his mother, Hanna, died in 1638, before he was six. He was a gifted pupil at the congregation’s Talmud Torah school but did not go on to the advanced Talmud classes that prepared rabbis, and at about seventeen he left school to work in the family’s import business, which he ran with his brother Gabriel after his father’s death in 1654.",
+    "Trade brought him into contact with Protestant freethinkers who met in study groups and discussed the new philosophy of Descartes. He learned Latin from Franciscus van den Enden, a former Jesuit, physician and radical democrat. On 27 July 1656 the community’s leaders pronounced a herem, or ban, against him, the harshest the community ever issued, and it was never lifted. The writ condemns his ‘abominable heresies’ and ‘monstrous deeds’ without naming them; scholars think they were the views later found in his books — that the soul is not immortal, that God is not a providential lawgiver, and that the Law of Moses no longer binds Jews. He was twenty-three.",
+    "He left the community and, unable to trade, earned his living grinding lenses for microscopes and telescopes, work for which he was admired. By 1661 he was living in Rijnsburg, near Leiden, where he wrote the Treatise on the Emendation of the Intellect and the Short Treatise on God, Man and His Well-Being. In 1663 he moved to Voorburg, near The Hague, and published an exposition of Descartes’ Principles of Philosophy in geometrical form, the only book that appeared under his name in his lifetime. He corresponded with Henry Oldenburg, secretary of the Royal Society, and others, and by 1665 drafts of the Ethics were circulating among his friends in Amsterdam.",
+    "Seeing toleration in the Dutch Republic threatened by reactionary forces, including the Reformed Church, he set the Ethics aside to write the Theological-Political Treatise, published anonymously in 1670 under a false imprint. It was denounced as ‘a book forged in hell by the devil himself’. That year he moved to The Hague. In 1672 he was horrified when an Orangist mob murdered the statesman Jan de Witt, whom he admired, and his brother Cornelis. On 16 February 1673 Johann Ludwig Fabritius offered him, on behalf of the Elector Palatine, a professorship of philosophy at Heidelberg with ‘the most ample freedom in philosophical teaching’; on 30 March Spinoza declined, saying that teaching would take him from his research and that he did not know the limits of that freedom.",
+    "By 1675 the Ethics was finished, but he decided not to publish it. In November 1676 Leibniz visited him and they discussed the manuscript. His health was failing, and he spent his last months on a Political Treatise, left unfinished. He died at The Hague on 21 February 1677, aged forty-four, of a lung disease, probably tuberculosis. His friends published his unpublished works, the Ethics among them, as the Opera Posthuma within the year; in 1678 they were banned throughout Holland.",
+    "The Ethics is set out like Euclid’s geometry, in definitions, axioms, propositions and proofs. There is only one substance, God or Nature, with infinitely many attributes, of which we know two, thought and extension. Minds and bodies are modes of this substance; the human mind is the idea of its body, and ‘the order and connection of ideas is the same as the order and connection of things’. Everything follows from God’s nature by necessity; there are no purposes in nature and no free will in the usual sense.",
+    "The aim of the work is ethical. Every thing strives to persist in its being, and our emotions are changes in that power. We are in bondage to passions so long as we do not understand their causes; reason, and above all intuitive knowledge of things as following from God, frees us and brings the ‘intellectual love of God’. In the Theological-Political Treatise Spinoza applied the same naturalism to religion and politics: the Bible is to be read historically, miracles as departures from natural law are impossible, and the state should protect freedom of thought and speech.",
+    "Long after his death his critics equated ‘Spinozism’ with atheism or materialism. In the 1780s the so-called Pantheism controversy, begun when Friedrich Heinrich Jacobi reported that Lessing had confessed himself a Spinozist, made the Ethics a touchstone for German philosophy. Hegel wrote in his Lectures on the History of Philosophy that ‘to be a follower of Spinoza is the essential commencement of all Philosophy’. His historical reading of the Bible helped shape modern biblical criticism, and his political works made him an early defender of a secular, democratic state."
   ],
   "importantWorks": [
     {
+      "title": "Short Treatise on God, Man and His Well-Being",
+      "year": 1661,
+      "synopsis": "An early, unfinished sketch of his system, written in Rijnsburg and already identifying God with Nature. It survived only in a Dutch translation and was first published in 1862.",
+      "excerpt": "From all this it follows then: that of Nature all in all is predicated, and that consequently Nature consists of infinite attributes, each of which is perfect in its kind. And this is just equivalent to the definition usually given of God.",
+      "url": "https://archive.org/details/spinozasshorttre00spinuoft"
+    },
+    {
       "title": "Principles of Cartesian Philosophy",
       "year": 1663,
-      "synopsis": "The only book published under his own name in his lifetime: Descartes' Principles set out in geometrical order."
+      "synopsis": "Descartes’ Principles of Philosophy, parts one and two, recast in geometrical order from lessons Spinoza gave a student, with an appendix of Metaphysical Thoughts. The only book published under his name in his lifetime; its preface, by his friend Lodewijk Meyer, warns that Spinoza does not accept all of Descartes’ conclusions.",
+      "excerpt": "Concerning this it should be noted in the first place, that it is not a syllogism in which the major premise is omitted. If it were, the premise cogito ought to be better known than the conclusion, ergo sum. And if this were so the ergo sum would not be the foundation of all knowledge. Beside it would not be a certain conclusion, for its truth depends upon universal premises which the author had called in question. Therefore Cogito ergo sum is one proposition equivalent to the statement ego sum cogitans.",
+      "url": "https://archive.org/details/cu31924029050636"
     },
     {
       "title": "Theological-Political Treatise",
       "year": 1670,
-      "synopsis": "Read the Bible as a historical document, and let the state protect freedom of thought — a founding text of secular liberalism.",
+      "synopsis": "Published anonymously. The Bible is to be read historically, from its own text; prophecy rests on imagination, and the core of religion is justice and charity. The state should hold authority over public religion and leave everyone free to think and speak.",
+      "excerpt": "Now, seeing that we have the rare happiness of living in a republic, where everyone's judgment is free and unshackled, where each may worship God as his conscience dictates, and where freedom is esteemed before all things dear and precious, I have believed that I should be undertaking no ungrateful or unprofitable task, in demonstrating that not only can such freedom be granted without prejudice to the public peace, but also, that without such freedom, piety cannot flourish nor the public peace be secure.",
       "url": "https://www.gutenberg.org/ebooks/989"
     },
     {
       "title": "Ethics",
       "year": 1677,
-      "synopsis": "God, mind and emotion set out like geometry, leading from one infinite substance to human freedom and the intellectual love of God.",
+      "synopsis": "His masterpiece, set out in geometrical order and published after his death: from one infinite substance, God or Nature, through mind and the emotions, to human bondage, freedom and the intellectual love of God.",
       "excerpt": "If the way which I have pointed out as leading to this result seems exceedingly hard, it may nevertheless be discovered. Needs must it be hard, since it is so seldom found. How would it be possible, if salvation were ready to our hand, and could without great labour be found, that it should be by almost all men neglected? But all things excellent are as difficult as they are rare.",
       "url": "https://www.gutenberg.org/ebooks/3800",
       "text": "ethics"
+    },
+    {
+      "title": "Treatise on the Emendation of the Intellect",
+      "year": 1677,
+      "synopsis": "An unfinished essay on method, published after his death. It opens with his turn from riches, fame and the pleasures of sense to the search for a true good, and asks how the mind can reach clear and true ideas.",
+      "excerpt": "After experience had taught me that all the usual surroundings of social life are vain and futile; seeing that none of the objects of my fears contained in themselves anything either good or bad, except in so far as the mind is affected by them, I finally resolved to inquire whether there might be some real good having power to communicate itself, which would affect the mind singly, to the exclusion of all else: whether, in fact, there might be anything of which the discovery and attainment would enable me to enjoy continuous, supreme, and unending happiness.",
+      "url": "https://www.gutenberg.org/ebooks/1016"
+    },
+    {
+      "title": "Political Treatise",
+      "year": 1677,
+      "synopsis": "His last work, unfinished at his death: a realistic study, based on human nature as it is, of how monarchies and aristocracies can be made stable; the chapters on democracy were barely begun.",
+      "excerpt": "And that I might investigate the subject-matter of this science with the same freedom of spirit as we generally use in mathematics, I have laboured carefully, not to mock, lament, or execrate, but to understand human actions; and to this end I have looked upon passions, such as love, hatred, anger, envy, ambition, pity, and the other perturbations of the mind, not in the light of vices of human nature, but as properties, just as pertinent to it, as are heat, cold, storm, thunder, and the like to the nature of the atmosphere, which phenomena, though inconvenient, are yet necessary, and have fixed causes …",
+      "url": "https://archive.org/details/chiefworksofbene01spin"
     }
   ]
 }
