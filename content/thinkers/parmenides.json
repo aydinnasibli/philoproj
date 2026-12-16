@@ -22,6 +22,10 @@
       "strength": "medium"
     },
     {
+      "thinker": "heidegger",
+      "strength": "weak"
+    },
+    {
       "thinker": "plato",
       "strength": "strong"
     }

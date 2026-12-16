@@ -23,6 +23,10 @@
   ],
   "influenced": [
     {
+      "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
       "thinker": "epictetus",
       "strength": "strong"
     },

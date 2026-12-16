@@ -1,0 +1,97 @@
+{
+  "slug": "berkeley",
+  "name": "George Berkeley",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1685,
+  "deathYear": 1753,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Their esse is percipi, nor is it possible they should have any existence out of the minds or thinking things which perceive them.",
+  "shortSummary": "An Irish philosopher and Anglican bishop who argued that physical things exist only in being perceived and that there is no material substance — the view he called immaterialism. His criticisms of Locke, of abstract ideas and of Newton’s calculus shaped Hume and later empiricism.",
+  "avatarUrl": "",
+  "networkX": 68.3333,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hume",
+      "strength": "strong"
+    },
+    {
+      "thinker": "kant",
+      "strength": "weak"
+    },
+    {
+      "thinker": "mill",
+      "strength": "medium"
+    },
+    {
+      "thinker": "schopenhauer",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Sensible things — an apple, a table, a tree — are collections of ideas, and ideas exist only in being perceived: ‘their esse is percipi’. The only substances are minds, which perceive and act; there is no unthinking matter behind what we see and touch.",
+    "The idea of material substance is empty or contradictory. Matter is supposed to be unperceiving yet to resemble our ideas, but ‘an idea can be like nothing but an idea’, and no one can say what the ‘substratum’ that supports qualities is supposed to be.",
+    "Locke held that colours, tastes and sounds exist only in the mind, while extension, figure and motion belong to bodies themselves. Berkeley argued that the same arguments apply to both, and that no one can conceive extension or motion without some colour or other sensible quality.",
+    "There are no abstract general ideas, such as Locke’s idea of a triangle that is ‘neither oblique nor rectangle’. A word or idea becomes general by standing for any of many particular ones; belief in abstraction, Berkeley thought, lay behind the belief in matter itself.",
+    "The ideas of sense are not produced by my will, and their order is steady and regular, so they must be caused by another spirit, God. What we call the laws of nature are the regular ways in which God produces ideas in us.",
+    "We do not see distance directly. Sight and touch have entirely different objects, and we learn by experience to read visual signs for tangible distance and size, much as we learn the meaning of words; visible nature is in effect a language.",
+    "Berkeley presented immaterialism as a defence of common sense against scepticism and atheism. If real things just are what we perceive, there is no gap between appearance and reality for the sceptic to exploit, and the world depends at every moment on God.",
+    "In physics, ‘force’ and ‘attraction’ are useful mathematical hypotheses for calculating motions, not names of real causes. In The Analyst he showed that Newton’s calculus relied on infinitely small quantities no one could clearly conceive, a problem not fully resolved until the nineteenth century."
+  ],
+  "biography": [
+    "George Berkeley was born on 12 March 1685 in County Kilkenny, Ireland, probably at Dysart Castle near Thomastown. His father, William, was of English family and is said to have been a customs officer; almost nothing is known of his mother. He entered Kilkenny College in July 1696 and Trinity College Dublin in March 1700, at fifteen. He graduated in 1704, became a fellow in 1707 and was ordained in the Church of Ireland soon afterwards. At Trinity he read Locke, Descartes, Malebranche and Newton, and in 1707–08 he filled two notebooks, first published in 1871 and now called the Philosophical Commentaries, in which his ‘immaterialism’ can be watched taking shape.",
+    "His three main philosophical books followed quickly: An Essay towards a New Theory of Vision (Dublin, 1709), A Treatise concerning the Principles of Human Knowledge, Part I (Dublin, 1710), and Three Dialogues between Hylas and Philonous (London, 1713). The Principles met mostly with incomprehension, and the Dialogues restated its case more popularly. In London in 1713 he became a friend of Steele, Addison, Swift and Pope and wrote essays for Steele’s Guardian. Late that year he went to Italy as chaplain to the Earl of Peterborough, and from 1716 to 1720 he made a longer tour as tutor to the son of St George Ashe, Bishop of Clogher. In Italy he lost the manuscript of a second part of the Principles, which he never rewrote. On the way home he wrote De Motu, an essay on motion, published in London in 1721.",
+    "Back in Dublin he held college posts, and in May 1724 he became Dean of Derry and resigned his fellowship. From 1722 he pursued a plan for a college in Bermuda to educate the sons of colonists and Native Americans for the ministry, and he obtained a royal charter, private subscriptions and the promise of a grant of £20,000 from Parliament. He married Anne Forster on 1 August 1728 and in September sailed for America, settling near Newport, Rhode Island, where he bought a farm and built a house he called Whitehall. There he came to know the American philosopher Samuel Johnson and wrote most of Alciphron. He also bought enslaved Africans to work the farm; in 2023 Trinity College Dublin removed his name from its library for this reason. In 1731 he learned that the government would not pay the grant, and he was back in London by early 1732. He gave his farm to Yale to fund scholarships, and nearly 1,000 books to its library.",
+    "In London he published Alciphron (1732), a defence of Christianity against the freethinkers, and The Analyst (1734), a critique of the foundations of Newton’s calculus. On 19 May 1734 he was consecrated Bishop of Cloyne in County Cork, where he lived for eighteen years. The Querist (1735–37), a book made entirely of questions, addressed money, employment and the poverty of Ireland. During the famine and epidemics of 1739–41 he promoted tar-water, an infusion of pine tar, as a remedy, and Siris (1744), which moves from tar-water to God, sold better than anything else he wrote. In August 1752 he moved to Oxford, where his son George was a student at Christ Church. He died there suddenly on 14 January 1753, aged sixty-seven, and was buried in Christ Church Cathedral.",
+    "Berkeley began from Locke’s ‘way of ideas’: the immediate objects of knowledge are ideas. An apple, he argued, is a collection of ideas — a certain colour, taste, smell, shape and consistency — and the existence of such ideas consists in their being perceived. ‘Matter’, an unthinking substance supporting qualities and resembling our ideas, is either meaningless or contradictory, for ‘an idea can be like nothing but an idea’. Locke’s distinction between primary qualities in things and secondary qualities in the mind fails, because the arguments that put colour in the mind apply equally to shape and motion. Behind the belief in matter he found the doctrine of abstract general ideas, which he attacked in the Introduction to the Principles.",
+    "Ideas are passive; only minds, or spirits, act. Since the ideas of sense are not produced by my will, and arrive in a steady order, they must be caused by another spirit — God. The laws of nature are the regular ways in which God produces ideas in us, and the connections we learn between sight and touch work like a language. Minds and God are known not through ideas but through what he called ‘notions’. Berkeley saw this as a defence of common sense against scepticism and atheism: if real things are what we perceive, the sceptic cannot open a gap between appearance and reality, and nature depends at every moment on God. In De Motu and The Analyst he treated forces and infinitesimals as useful mathematical fictions rather than real things.",
+    "Many early readers took him to deny that the world exists. In 1763, as Boswell records, Samuel Johnson kicked a large stone and said ‘I refute it thus’. Hume adopted Berkeley’s account of general ideas, calling it ‘one of the greatest and most valuable discoveries that has been made of late years in the republic of letters’, but judged that his arguments ‘admit of no answer and produce no conviction’. Thomas Reid was a follower of Berkeley before turning against the whole way of ideas, and Kant took pains to distinguish his own idealism from Berkeley’s. John Stuart Mill’s account of matter as the ‘permanent possibility of sensation’ developed Berkeley’s view, and Karl Popper presented him as a forerunner of Ernst Mach’s view of physics. The city of Berkeley in California was named after him in 1866."
+  ],
+  "importantWorks": [
+    {
+      "title": "An Essay towards a New Theory of Vision",
+      "year": 1709,
+      "synopsis": "Argues that distance, size and position are not seen directly but suggested by visual signs that experience has linked with touch, and that the objects of sight and touch are wholly different. The connection between them is like that between words and what they signify.",
+      "url": "https://www.gutenberg.org/ebooks/4722",
+      "excerpt": "Upon the whole, I think we may fairly conclude that the proper objects of vision constitute an universal language of the Author of nature, whereby we are instructed how to regulate our actions in order to attain those things that are necessary to the preservation and well-being of our bodies, as also to avoid whatever may be hurtful and destructive of them. It is by their information that we are principally guided in all the transactions and concerns of life."
+    },
+    {
+      "title": "A Treatise concerning the Principles of Human Knowledge",
+      "year": 1710,
+      "synopsis": "Published as Part I of a larger work that was never completed. Its Introduction attacks abstract ideas; the body argues that sensible things exist only in being perceived, answers objections, and draws consequences for science, mathematics and religion.",
+      "url": "https://www.gutenberg.org/ebooks/4723",
+      "excerpt": "Some truths there are so near and obvious to the mind that a man need only open his eyes to see them. Such I take this important one to be, viz., that all the choir of heaven and furniture of the earth, in a word all those bodies which compose the mighty frame of the world, have not any subsistence without a mind, that their being is to be perceived or known; that consequently so long as they are not actually perceived by me, or do not exist in my mind or that of any other created spirit, they must either have no existence at all, or else subsist in the mind of some Eternal Spirit …"
+    },
+    {
+      "title": "Three Dialogues between Hylas and Philonous",
+      "year": 1713,
+      "synopsis": "A restatement of the Principles in which Philonous (‘lover of mind’) leads Hylas (from the Greek for ‘matter’) from belief in matter to immaterialism. It argues that the materialist, not the immaterialist, ends in scepticism.",
+      "url": "https://www.gutenberg.org/ebooks/4724",
+      "excerpt": "You see, Hylas, the water of yonder fountain, how it is forced upwards, in a round column, to a certain height; at which it breaks, and falls back into the basin from whence it rose: its ascent, as well as descent, proceeding from the same uniform law or principle of gravitation. Just so, the same Principles which, at first view, lead to Scepticism, pursued to a certain point, bring men back to Common Sense."
+    },
+    {
+      "title": "De Motu",
+      "year": 1721,
+      "synopsis": "A Latin essay on motion. It argues that ‘force’, ‘gravity’ and ‘attraction’ are mathematical hypotheses useful for calculation rather than real causes, which are to be found only in minds, and it criticises Newton’s absolute space."
+    },
+    {
+      "title": "Alciphron, or the Minute Philosopher",
+      "year": 1732,
+      "synopsis": "Seven dialogues, mostly written in Rhode Island, defending Christianity against the ‘minute philosophers’ or freethinkers, including Mandeville and Shaftesbury. The fourth dialogue argues from the language of vision to the existence of God."
+    },
+    {
+      "title": "The Analyst",
+      "year": 1734,
+      "synopsis": "Addressed to an ‘infidel mathematician’, usually taken to be Edmond Halley, it argues that the fluxions and infinitesimals of the new calculus are no more clearly conceived than the mysteries of religion. It provoked a long controversy over the foundations of calculus.",
+      "url": "https://en.wikisource.org/wiki/The_Analyst:_a_Discourse_addressed_to_an_Infidel_Mathematician",
+      "excerpt": "And what are these Fluxions? The Velocities of evanescent Increments? And what are these same evanescent Increments? They are neither finite Quantities nor Quantities infinitely small, nor yet nothing. May we not call them the Ghosts of departed Quantities?"
+    },
+    {
+      "title": "Siris",
+      "year": 1744,
+      "synopsis": "A chain of reflections that begins with the medicinal virtues of tar-water and rises, through chemistry and Neoplatonic speculation about fire and the soul of the world, to God and the Trinity. It was his best-selling work in his lifetime."
+    }
+  ]
+}

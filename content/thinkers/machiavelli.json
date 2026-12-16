@@ -1,0 +1,101 @@
+{
+  "slug": "machiavelli",
+  "name": "Niccolò Machiavelli",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1469,
+  "deathYear": 1527,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "I hold it to be true that Fortune is the arbiter of one-half of our actions, but that she still leaves us to direct the other half, or perhaps a little less.",
+  "shortSummary": "A Florentine civil servant and diplomat who, after losing office in 1512, wrote The Prince and the Discourses on Livy. By describing how power is actually won and kept, rather than how rulers ought to behave, he set political judgement apart from conventional morality.",
+  "avatarUrl": "",
+  "networkX": 57.9444,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "francis-bacon",
+      "strength": "medium"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "weak"
+    },
+    {
+      "thinker": "hobbes",
+      "strength": "weak"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "weak"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "medium"
+    },
+    {
+      "thinker": "spinoza",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Politics should be studied as it actually is, not as moralists imagine it. Because ‘how one lives is so far distant from how one ought to live’, a ruler who acts only as he ought will be ruined among so many who are not good.",
+    "Human affairs are shaped by fortune and by virtù — the energy, skill and boldness to seize an occasion and master events. Fortune rules perhaps half of what happens, and the rest is left to us; a ruler who adapts to the times can contain her, as dykes contain a river in flood.",
+    "A ruler who wants to keep his state must learn to be able not to be good, and to use that ability according to necessity. He should seem merciful, faithful and religious, but be ready to act otherwise, combining the strength of the lion with the cunning of the fox.",
+    "If a ruler cannot be both loved and feared, ‘it is much safer to be feared than loved’ — but he must never be hated. He avoids hatred above all by leaving his subjects’ property and women alone.",
+    "The foundations of every state are good laws and good arms, and there cannot be good laws without good arms. Mercenaries and auxiliaries are useless and dangerous; a state should be defended by its own citizens, a conviction Machiavelli tried to put into practice with the Florentine militia.",
+    "In the Discourses Machiavelli argues that the conflict between Rome’s nobles and common people, far from being a weakness, produced the laws that kept Rome free. A well-ordered republic channels conflict through its institutions rather than suppressing it.",
+    "A free people, bound by laws, is wiser and more constant than a prince, and republics last longer and do better than principalities because they can draw on citizens of varied abilities. But founding or reforming a state may require one person acting alone and outside ordinary rules.",
+    "Religion matters politically because it makes citizens keep oaths, obey laws and fight bravely. Machiavelli blamed the Roman Church for keeping Italy divided, and argued that Christianity, as then interpreted, had made people value humility over the civic strength of the ancients."
+  ],
+  "biography": [
+    "Niccolò di Bernardo Machiavelli was born in Florence on 3 May 1469, the son of Bernardo di Niccolò Machiavelli, a lawyer from an old Florentine family of modest means, and Bartolomea de’ Nelli. Relatively little is known of his early life. His father’s surviving notebook records that the boy was taught Latin, among others by the teacher Paolo da Ronciglione, and that Bernardo obtained a printed copy of Livy’s history of Rome in return for compiling an index of its place names. His writings show a thorough humanist education; in the 1490s he copied out Lucretius’ poem On the Nature of Things in his own hand.",
+    "He enters the historical record in 1498. After the friar Girolamo Savonarola was executed in May of that year, the republican government elected Machiavelli head of the Second Chancery, and soon afterwards he became secretary to the Ten, the magistracy for war and foreign affairs. Over the next fourteen years he served on many diplomatic missions: to King Louis XII of France, to Cesare Borgia in 1502–03, when he witnessed Borgia’s trap for his rebellious captains at Senigallia, to the papal court at the election of Julius II in 1503, and to the Emperor Maximilian in 1507–08. He became a trusted aide of Piero Soderini, head of the republic for life from 1502. Convinced that Florence’s reliance on mercenaries was ruinous, he organised a citizen militia from 1505–06, which helped to force the surrender of Pisa in 1509. In 1501 he married Marietta Corsini, with whom he had several children.",
+    "In 1512 Spanish troops sacked the nearby town of Prato, the militia failed, Soderini fled and the Medici returned to power. Machiavelli was dismissed from office in November 1512. Early in 1513, wrongly suspected of taking part in a conspiracy against the Medici, he was imprisoned and tortured with the strappado. He was released in March in the amnesty that followed the election of Giovanni de’ Medici as Pope Leo X, and withdrew to his small farm at Sant’Andrea in Percussina, south of Florence. In a letter of 10 December 1513 to his friend Francesco Vettori he described passing his days with woodcutters and at the inn, and his evenings in his study, in formal dress, conversing with the ancients; from this, he wrote, came a little work on principalities. The Prince was eventually dedicated to Lorenzo de’ Medici, grandson of Lorenzo the Magnificent, but it did not win him back a post.",
+    "In the following years he attended the literary gatherings held in the Rucellai family’s gardens, the Orti Oricellari, and dedicated the Discourses on Livy to two of its members, Zanobi Buondelmonti and Cosimo Rucellai. He also wrote poetry, comedies such as The Mandrake, and The Art of War, published in 1521. In 1520 the Medici at last gave him commissions, including the writing of a history of Florence, which he presented to Pope Clement VII, formerly Cardinal Giulio de’ Medici, in 1525. In 1526 he was secretary to the body overseeing the city’s fortifications. In May 1527, after imperial troops sacked Rome, the Medici were again driven from Florence and the republic restored; Machiavelli was not given a post in the new government. He died in Florence on 21 June 1527 and was buried in Santa Croce.",
+    "The Prince is a short handbook on how principalities are acquired and kept, written above all for a ‘new prince’ who has no inherited authority to rely on. Its novelty lies less in recommending ruthlessness than in its open refusal to measure political action by the traditional princely virtues. A ruler must be ready to break faith, to be cruel when cruelty is necessary and quickly over, and to appear good while knowing how not to be. Machiavelli’s key terms are virtù, the ability and daring to impose order on events, fortuna, the changeable force of circumstance, and necessità. Cesare Borgia is held up as a model of a new prince undone only by bad luck, and the book ends with an appeal to the Medici to free Italy from the foreign ‘barbarians’.",
+    "The Discourses on Livy, written over several years from about 1513 and published in 1531, show that his sympathies lay with republics. Using Livy’s account of early Rome, Machiavelli argues that a mixed constitution, in which consuls, senate and people share power, is the most stable; that the quarrels between nobles and plebeians made Rome free and great; that a people living under good laws is more prudent and constant than a prince; and that states decay unless they are periodically brought back to their first principles. How the advice to princes fits with this republicanism is still debated; some read The Prince as sincere counsel, others as a bid for employment or even a warning.",
+    "The Prince was printed in 1532, and in 1559 all Machiavelli’s works were placed on the Catholic Church’s Index of Prohibited Books. ‘Machiavel’ became a byword for cunning and atheism in the drama of Elizabethan England, and refutations followed, among them the Anti-Machiavel (1740) of the future Frederick II of Prussia. Others read him differently: Francis Bacon thanked him for writing ‘what men do, and not what they ought to do’, Spinoza called him ‘most ingenious’, and Rousseau thought that The Prince, though it pretended to teach kings, was ‘the book of republicans’. In the twentieth century Leo Strauss called him a teacher of evil, Isaiah Berlin argued that he showed the ends of politics and of Christian morality to be incompatible, and historians such as Quentin Skinner and J. G. A. Pocock placed him in a republican tradition that reached the English and American revolutions."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Prince",
+      "year": 1532,
+      "synopsis": "Written in 1513–14 and printed after his death, a short treatise on how new rulers can gain and keep power. It sets aside the conventional virtues where they conflict with keeping the state, and analyses the parts played by virtù and fortune in political success.",
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "excerpt": "But, it being my intention to write a thing which shall be useful to him who apprehends it, it appears to me more appropriate to follow up the real truth of the matter than the imagination of it; for many have pictured republics and principalities which in fact have never been known or seen, because how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation; for a man who wishes to act entirely up to his professions of virtue soon meets with what destroys him among so much that is evil."
+    },
+    {
+      "title": "Discourses on the First Decade of Titus Livius",
+      "year": 1531,
+      "synopsis": "A long commentary on the first ten books of Livy’s history of Rome, used to draw general lessons about founding, ordering and preserving free states. It is the fullest statement of Machiavelli’s republicanism and of his view that civic conflict, properly channelled, sustains liberty.",
+      "url": "https://www.gutenberg.org/ebooks/10827",
+      "excerpt": "I maintain that those who condemn these dissensions between the nobles and the commons, condemn what was the prime cause of Rome becoming free; and give more heed to the clamour and din which these occasioned, than to the good results which followed from them; not considering that in every republic there are two conflicting factions, that of the people and that of the nobles, and that all the laws which are favourable to freedom result from the opposition of these parties to one another."
+    },
+    {
+      "title": "Florentine Histories",
+      "year": 1532,
+      "synopsis": "A history of Florence from its origins to the death of Lorenzo de’ Medici in 1492, commissioned by the Medici in 1520 and presented to Pope Clement VII in 1525. It traces the city’s weakness to its factional divisions and reflects on the cycles through which states rise and fall.",
+      "url": "https://www.gutenberg.org/ebooks/2464",
+      "excerpt": "It may be observed, that provinces amid the vicissitudes to which they are subject, pass from order into confusion, and afterward recur to a state of order again; for the nature of mundane affairs not allowing them to continue in an even course, when they have arrived at their greatest perfection, they soon begin to decline. In the same manner, having been reduced by disorder, and sunk to their utmost state of depression, unable to descend lower, they, of necessity, reascend; and thus from good they gradually decline to evil, and from evil again return to good."
+    },
+    {
+      "title": "The Art of War",
+      "year": 1521,
+      "synopsis": "A dialogue, set in the Rucellai gardens, in which the condottiere Fabrizio Colonna argues for armies of citizen soldiers modelled on those of Rome. It was the only major prose work by Machiavelli printed in his lifetime.",
+      "url": "https://www.gutenberg.org/ebooks/15772"
+    },
+    {
+      "title": "The Mandrake",
+      "year": 1518,
+      "synopsis": "A comedy, conventionally dated to about 1518, in which a young man wins a married woman through an elaborate deception involving her foolish husband and a corrupt friar. It turns the themes of his political writing — cunning, appearances and opportunity — to domestic life and satire."
+    },
+    {
+      "title": "The Life of Castruccio Castracani of Lucca",
+      "year": 1520,
+      "synopsis": "A short, partly invented life of the fourteenth-century ruler of Lucca, written in 1520 and dedicated to two friends from the Rucellai circle. It portrays an ideal of a self-made leader whose rise depended on virtù and fortune.",
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "excerpt": "It appears, dear Zanobi and Luigi, a wonderful thing to those who have considered the matter, that all men, or the larger number of them, who have performed great deeds in the world, and excelled all others in their day, have had their birth and beginning in baseness and obscurity; or have been aided by Fortune in some outrageous way."
+    }
+  ]
+}

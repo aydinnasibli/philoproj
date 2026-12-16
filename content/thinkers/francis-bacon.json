@@ -1,0 +1,99 @@
+{
+  "slug": "francis-bacon",
+  "name": "Francis Bacon",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1561,
+  "deathYear": 1626,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties.",
+  "shortSummary": "An English lawyer and Lord Chancellor who argued that natural philosophy must be rebuilt on observation, experiment and a new method of induction, aimed at ‘the relief of man’s estate’. He became the emblem of experimental science for the Royal Society and the Enlightenment.",
+  "avatarUrl": "",
+  "networkX": 58.5556,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hobbes",
+      "strength": "weak"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kant",
+      "strength": "weak"
+    },
+    {
+      "thinker": "locke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "mill",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The aim of knowledge is not disputation or ornament but works that improve human life — ‘the relief of man’s estate’. Because an effect cannot be produced unless its cause is known, human knowledge and human power coincide, and nature can be commanded only by first obeying it.",
+    "The mind distorts what it receives through four ‘idols’: of the Tribe (errors natural to all humans), the Cave (individual bias), the Market Place (misleading words) and the Theatre (inherited philosophical systems). Recognising them is the first step to sound inquiry.",
+    "Syllogistic logic cannot discover anything new, and induction by simply listing agreeing cases is unreliable, since one contrary instance can overturn it. Bacon proposed instead an induction that proceeds by exclusion, rejecting candidate explanations that the evidence rules out.",
+    "Inquiry should compare tables of instances where a quality is present, where it is absent in similar circumstances, and where it varies in degree. Applied to heat, this led him to conclude provisionally that heat is a kind of motion.",
+    "Mere experimenters are like ants that only collect, and rationalists like spiders spinning webs from themselves; the true philosopher is like the bee, gathering material from nature and transforming it. The image sums up his demand that observation and reason work together.",
+    "Science must rest on large, carefully compiled natural histories and must be a slow, cooperative and cumulative enterprise rather than the work of a single genius. This view of research as a collective institution was new and lasting.",
+    "In New Atlantis Salomon’s House, a body of researchers working for the public good, pictures science as an organised, state-supported institution. Early members of the Royal Society took it as a model.",
+    "Natural philosophy and theology should be kept apart: God is known through both Scripture and creation, but mixing them corrupts both. This let him pursue the study of nature without challenging religious authority."
+  ],
+  "biography": [
+    "Francis Bacon was born on 22 January 1561 at York House in the Strand, London, the younger of the two sons of Sir Nicholas Bacon, Lord Keeper of the Great Seal under Elizabeth I, and his second wife, Anne, a daughter of the humanist Sir Anthony Cooke. Anne’s sister Mildred was the wife of William Cecil, Lord Burghley, the queen’s chief minister. After schooling at home, Francis went up on 5 April 1573, aged twelve, with his elder brother Anthony to Trinity College, Cambridge, where they were tutored by the master, John Whitgift, later Archbishop of Canterbury. His chaplain and first biographer, William Rawley, reports that at Cambridge he came to dislike the philosophy of Aristotle as fit for disputation but barren of works for the benefit of human life.",
+    "He was admitted to Gray’s Inn in 1576, but in September that year went to France in the train of the English ambassador, Sir Amias Paulet. He returned in the spring of 1579 on his father’s death, which left him, as a younger son, with little money. He entered the House of Commons in 1581 and was called to the bar in 1582. In 1593 he opposed the terms of a grant of taxes requested by the queen and lost her favour; despite the support of his patron, Robert Devereux, Earl of Essex, the posts of Attorney General and Solicitor General went to others. When Essex rebelled in 1601, Bacon took part in his prosecution, and Essex was executed — an episode long held against him.",
+    "His fortunes changed under James I, who knighted him in 1603. In 1605 he published The Advancement of Learning, a survey in English of the state of knowledge, dedicated to the king, and in 1606 he married Alice Barnham, the daughter of a London alderman; they had no children. He became Solicitor General in 1607, Attorney General in 1613, a privy councillor in 1616, Lord Keeper in 1617 and Lord Chancellor in 1618, when he was made Baron Verulam; in January 1621 he was created Viscount St Alban. In October 1620 he published the Instauratio Magna (Great Instauration), whose main part was the Novum Organum.",
+    "Within months, in 1621, parliament charged him with taking gifts from people whose cases were before him. He admitted the charges, while maintaining that the gifts had never swayed his judgments, and the House of Lords fined him £40,000, ordered him imprisoned in the Tower at the king’s pleasure and barred him from office; he was released after a few days. In his last five years he wrote The History of the Reign of King Henry VII (1622), natural histories, the enlarged Latin De Augmentis Scientiarum (1623) and the final Essays (1625). He died on 9 April 1626 at the Earl of Arundel’s house in Highgate. John Aubrey, citing Hobbes, wrote that Bacon caught his fatal chill stuffing a hen with snow to see whether cold would preserve it; the tale is famous but cannot be confirmed.",
+    "Bacon’s lifelong project was a ‘great instauration’, or renewal, of learning. Inherited natural philosophy, he argued, had produced disputes but no works, resting on hasty generalisations defended by syllogism. The mind itself was a distorting mirror, beset by four kinds of ‘idols’: those of the Tribe, common to human nature, such as seeing more order than exists; of the Cave, from each person’s temperament and education; of the Market Place, from the misleading use of words; and of the Theatre, from received philosophical systems. Only a method that guarded against these at every step could make knowledge both certain and useful, for ‘human knowledge and human power meet in one’.",
+    "That method was a new kind of induction. Instead of generalising from agreeing cases, the inquirer was to assemble a careful natural history, then draw up tables of instances where a nature such as heat is present, where it is absent in otherwise similar cases, and where it varies in degree, and to exclude every candidate cause that fails to match. Applying it to heat in the Novum Organum, he concluded provisionally that heat is a kind of motion of the small parts of bodies. He compared mere experimenters to ants and system-builders to spiders, and wanted philosophy to be like the bee, which gathers material and transforms it. Knowledge was to be built collectively and slowly, and kept separate from theology, which rests on revelation.",
+    "The same practical temper runs through his other writings: the Essays give terse, worldly counsel on ambition, friendship, power and study, and in The Advancement of Learning he praised Machiavelli and others for writing ‘what men do, and not what they ought to do’. In the unfinished New Atlantis, published by Rawley in 1626, travellers reach an island governed with the help of Salomon’s House, a society of researchers who conduct experiments for the public good — a picture of organised, state-supported science.",
+    "The founders of the Royal Society, chartered in 1662, treated Bacon as their prophet, and Thomas Sprat’s History of the Royal Society (1667) presented their programme as his. Hobbes had worked for him as a secretary; Locke shared his preference for natural history over speculative systems, and Hume subtitled his Treatise of Human Nature an attempt to introduce the experimental method into moral subjects. Diderot and d’Alembert took the division of learning in their Encyclopédie from Bacon, and Kant chose a passage from the Great Instauration as the motto of the second edition of the Critique of Pure Reason (1787). Critics have noted that he underrated mathematics and the role of hypotheses, and he doubted Copernicus’ system."
+  ],
+  "importantWorks": [
+    {
+      "title": "Essays",
+      "year": 1597,
+      "synopsis": "Short, aphoristic pieces of practical and moral counsel on subjects such as truth, death, ambition, friendship and studies. The first edition of 1597 held ten essays; the last, The Essays or Counsels, Civil and Moral (1625), held fifty-eight, and they made his literary reputation.",
+      "url": "https://www.gutenberg.org/ebooks/575",
+      "excerpt": "Studies serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best, from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar."
+    },
+    {
+      "title": "The Advancement of Learning",
+      "year": 1605,
+      "synopsis": "Written in English and dedicated to James I, it defends learning against its critics and then surveys all branches of knowledge, sorted by the faculties of memory, imagination and reason into history, poetry and philosophy, noting what is lacking in each. It is the first sketch of his programme for reform.",
+      "url": "https://www.gutenberg.org/ebooks/5500",
+      "excerpt": "But the greatest error of all the rest is the mistaking or misplacing of the last or furthest end of knowledge. For men have entered into a desire of learning and knowledge, sometimes upon a natural curiosity and inquisitive appetite; sometimes to entertain their minds with variety and delight; sometimes for ornament and reputation; and sometimes to enable them to victory of wit and contradiction; and most times for lucre and profession; and seldom sincerely to give a true account of their gift of reason, to the benefit and use of men."
+    },
+    {
+      "title": "Novum Organum",
+      "year": 1620,
+      "synopsis": "The ‘new instrument’, published in Latin as the second part of the Great Instauration. Book I diagnoses the errors of past philosophy, including the four idols of the mind; Book II sets out his method of induction by tables and exclusion, worked through on the example of heat.",
+      "url": "https://www.gutenberg.org/ebooks/45988",
+      "excerpt": "Those who have treated of the sciences have been either empirics or dogmatical. The former like ants only heap up and use their store, the latter like spiders spin out their own webs. The bee, a mean between both, extracts matter from the flowers of the garden and the field, but works and fashions it by its own efforts. The true labor of philosophy resembles hers, for it neither relies entirely or principally on the powers of the mind, nor yet lays up in the memory the matter afforded by the experiments of natural history and mechanics in its raw state, but changes and works it in the understanding."
+    },
+    {
+      "title": "The History of the Reign of King Henry VII",
+      "year": 1622,
+      "synopsis": "Written after his fall, a history of the first Tudor king that explains events through the motives and policy of the ruler. It was reprinted at least six times in the seventeenth century.",
+      "url": "https://archive.org/details/baconshistoryofr00bacouoft",
+      "excerpt": "After that Richard, the third of that name, king in fact only, but tyrant both in title and regiment, and so commonly termed and reputed in all times since, was by the Divine revenge, favouring the design of an exiled man, overthrown and slain at Bosworth Field; there succeeded in the kingdom the Earl of Richmond, thenceforth styled Henry the Seventh."
+    },
+    {
+      "title": "De Augmentis Scientiarum",
+      "year": 1623,
+      "synopsis": "A much enlarged Latin version of The Advancement of Learning, in nine books, meant to carry his survey of the sciences to readers across Europe. Bacon offered it as the first part of the Great Instauration."
+    },
+    {
+      "title": "New Atlantis",
+      "year": 1626,
+      "synopsis": "An unfinished utopia, published after his death, in which travellers reach the island of Bensalem, whose life centres on Salomon’s House, a college of researchers investigating nature for the public good. It became a model for later scientific societies.",
+      "url": "https://www.gutenberg.org/ebooks/2434",
+      "excerpt": "Son, to make you know the true state of Salomon's House, I will keep this order. First, I will set forth unto you the end of our foundation. Secondly, the preparations and instruments we have for our works. Thirdly, the several employments and functions whereto our fellows are assigned. And fourthly, the ordinances and rites which we observe. The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible."
+    }
+  ]
+}

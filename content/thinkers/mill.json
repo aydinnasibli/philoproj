@@ -1,0 +1,91 @@
+{
+  "slug": "mill",
+  "name": "John Stuart Mill",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1806,
+  "deathYear": 1873,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "Over himself, over his own body and mind, the individual is sovereign.",
+  "shortSummary": "An English philosopher, economist and Member of Parliament, educated at home by his father as a Benthamite reformer, who gave classic statements of liberalism in On Liberty, of utilitarian ethics in Utilitarianism and of women’s equality in The Subjection of Women.",
+  "avatarUrl": "",
+  "networkX": 78.5185,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "russell",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Society may coerce an individual, by law or by the pressure of opinion, only to prevent harm to others. A person’s own good is not a sufficient reason, so in matters that concern only themselves adults must be left free — the ‘harm principle’ of On Liberty.",
+    "Actions are right in so far as they tend to promote happiness and wrong as they tend to produce its reverse. Mill’s Utilitarianism set out this ‘Greatest Happiness Principle’ and defended it against the charge that it was ‘a doctrine worthy only of swine’.",
+    "Pleasures differ in quality as well as quantity, and those who know both prefer the pleasures of the intellect, feeling and imagination: ‘better to be Socrates dissatisfied than a fool satisfied’. This revision of Bentham remains the most debated part of his ethics.",
+    "Silencing an opinion is always a loss: it may be true; if false, it may contain part of the truth; and even a wholly true belief that is never challenged becomes a ‘dead dogma’ held as prejudice. Free discussion is how people come to know why they believe what they do.",
+    "Individuality is one of the chief elements of human well-being, and the greatest modern threat to it is not tyrannical rulers but the ‘tyranny of the majority’ — the pressure of custom and public opinion that makes people choose what is usual rather than what suits them.",
+    "The legal subordination of women to men is wrong in itself and holds back human improvement. Since women had never been allowed to develop freely, nobody could know what their nature was, and the claim that they were unfit for public life rested on custom, not evidence.",
+    "All knowledge, including logic and mathematics, comes from experience by induction. His System of Logic described methods for finding causes — the methods of agreement, difference, residues and concomitant variations — and argued that the social sciences could be built on the same lines.",
+    "The best government is representative democracy, because taking part in public affairs educates and improves citizens. Mill also proposed proportional representation and, more controversially, extra votes for the educated, to protect minorities and guard against an ignorant majority."
+  ],
+  "biography": [
+    "John Stuart Mill was born on 20 May 1806 in Pentonville, London, the eldest son of Harriet Barrow and James Mill, a Scottish writer, historian of British India and close ally of Jeremy Bentham. His father educated him at home with an intensity that became famous. He began Greek at three and Latin at eight, studied logic from about twelve, and in 1819 was taken through the political economy of David Ricardo, a family friend. He spent 1820–21 in France with the family of Bentham’s brother Samuel, and on his return, reading Bentham’s ideas in Étienne Dumont’s French edition, Traité de législation, he became a committed utilitarian reformer.",
+    "In May 1823, aged seventeen, he joined his father at India House, the London headquarters of the East India Company, where he worked for thirty-five years, rising in 1856 to Examiner of India Correspondence. He never attended a university. In the autumn of 1826 he fell into a depression which he later described in his Autobiography: he asked himself whether achieving all the reforms he worked for would make him happy, and found that it would not. He recovered slowly, helped by Marmontel’s Memoirs and the poetry of Wordsworth, and concluded that his education had trained analysis at the expense of feeling. He turned to writers outside Bentham’s school — Coleridge, Carlyle, the Saint-Simonians, Tocqueville, whose Democracy in America he reviewed in 1835 and 1840, and Auguste Comte. From 1836 to 1840 he ran the radical London and Westminster Review, where his essays on Bentham (1838) and Coleridge (1840) set the two side by side as the seminal minds of their age.",
+    "In 1830 he met Harriet Taylor, the wife of a London merchant, John Taylor. Their close friendship drew gossip and estranged him from friends and family. John Taylor died in 1849, and they married in April 1851. How far she shaped his later work, which he called their joint production, is disputed. A System of Logic (1843) and Principles of Political Economy (1848) made his reputation. When the Company’s rule of India passed to the Crown after the rebellion of 1857, Mill wrote its defence and retired. That November Harriet died at Avignon. He bought a house near her grave and spent much of the rest of his life there with his stepdaughter, Helen Taylor, who became his collaborator. On Liberty, dedicated to Harriet’s memory, appeared in 1859.",
+    "Considerations on Representative Government and Utilitarianism followed in 1861, and An Examination of Sir William Hamilton’s Philosophy in 1865. In 1865 he was elected Liberal Member of Parliament for Westminster after declining to canvass or pay election expenses, and was chosen Rector of the University of St Andrews. On 20 May 1867 he moved an amendment to the Reform Bill replacing ‘man’ with ‘person’, which would have given qualified women the vote; it gained 73 votes and was lost by a majority of 123. He chaired the Jamaica Committee, which sought to prosecute Governor Edward Eyre for the brutal suppression of the Morant Bay rebellion. He lost his seat in 1868. The Subjection of Women, written in 1861, was published in 1869. He died at Avignon on 7 May 1873 of erysipelas and was buried beside his wife. Helen Taylor published his Autobiography in 1873 and Three Essays on Religion in 1874.",
+    "Mill was an empiricist and a naturalist. The Logic argues that all knowledge, the axioms of geometry and arithmetic included, rests on generalisation from experience, and that a syllogism’s conclusion adds nothing not already assumed in its premises. It sets out methods for discovering causes, which he understood as invariable and unconditional sequences, and argues that the social sciences can be built on the same model. The Examination of Hamilton defended a phenomenalist view of the external world, defining matter as a ‘permanent possibility of sensation’.",
+    "His moral and political thought rests on utility, but a utility revised from Bentham’s. Pleasures differ in quality; justice is grounded in especially important interests; and happiness includes the free development of character. On Liberty limits society’s power over the individual to the prevention of harm to others and defends free discussion and ‘experiments of living’. Mill applied these principles only to peoples he considered civilised and thought despotism legitimate for ‘barbarians’ if it aimed at their improvement, a view critics link to his work for the Company in India. The Subjection of Women compared the marriage law of the day to slavery and called for perfect legal equality of the sexes. In economics he held that the laws of production are fixed by nature but the distribution of wealth is a matter of human institutions, welcomed a future ‘stationary state’ of capital and population and grew sympathetic to workers’ co-operatives.",
+    "Principles of Political Economy was the standard textbook of economics in English until Alfred Marshall’s Principles of Economics (1890). The Logic set the terms of the philosophy of science in Britain for a generation, though Frege attacked its empiricist account of arithmetic in The Foundations of Arithmetic (1884). Bertrand Russell, whose parents chose Mill as his secular godfather, wrote that reading the Autobiography at eighteen led him to abandon the argument from a First Cause. On Liberty remains the classic statement of liberal principle; it was at the centre of the debate between H. L. A. Hart and Patrick Devlin over the legal enforcement of morality around 1960. The Subjection of Women was widely translated and used by campaigners for women’s suffrage."
+  ],
+  "importantWorks": [
+    {
+      "title": "A System of Logic",
+      "year": 1843,
+      "synopsis": "His first major book and the most influential work of logic and philosophy of science in nineteenth-century Britain. It treats all reasoning as resting ultimately on induction from experience, sets out methods for discovering causes, and argues for a science of human nature and society.",
+      "url": "https://www.gutenberg.org/ebooks/27942",
+      "excerpt": "If an instance in which the phenomenon under investigation occurs, and an instance in which it does not occur, have every circumstance in common save one, that one occurring only in the former; the circumstance in which alone the two instances differ, is the effect, or the cause, or an indispensable part of the cause, of the phenomenon."
+    },
+    {
+      "title": "Principles of Political Economy",
+      "year": 1848,
+      "synopsis": "A synthesis of classical economics after Adam Smith and Ricardo, with what Mill called ‘applications to social philosophy’. It separates the natural laws of production from the human institutions that govern distribution, and discusses property, co-operation, socialism and the stationary state.",
+      "url": "https://www.gutenberg.org/ebooks/30107",
+      "excerpt": "It is not so with the Distribution of Wealth. That is a matter of human institution solely. The things once there, mankind, individually or collectively, can do with them as they like. They can place them at the disposal of whomsoever they please, and on whatever terms."
+    },
+    {
+      "title": "On Liberty",
+      "year": 1859,
+      "synopsis": "Argues that society may interfere with individual liberty only to prevent harm to others, defends freedom of thought and discussion, and presents individuality as essential to well-being. Dedicated to the memory of Harriet Taylor Mill, it is the classic statement of liberal principle.",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "excerpt": "The object of this Essay is to assert one very simple principle, as entitled to govern absolutely the dealings of society with the individual in the way of compulsion and control, whether the means used be physical force in the form of legal penalties, or the moral coercion of public opinion. That principle is, that the sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection. That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others."
+    },
+    {
+      "title": "Considerations on Representative Government",
+      "year": 1861,
+      "synopsis": "Defends representative democracy as the best form of government because participation educates citizens. It supports Thomas Hare’s scheme of proportional representation and votes for women, and also proposes plural votes for the better educated.",
+      "url": "https://www.gutenberg.org/ebooks/5669",
+      "excerpt": "There is no difficulty in showing that the ideally best form of government is that in which the sovereignty, or supreme controlling power in the last resort, is vested in the entire aggregate of the community; every citizen not only having a voice in the exercise of that ultimate sovereignty, but being, at least occasionally, called on to take an actual part in the government, by the personal discharge of some public function, local or general."
+    },
+    {
+      "title": "Utilitarianism",
+      "year": 1861,
+      "synopsis": "First published in Fraser’s Magazine and as a book in 1863. It defends the Greatest Happiness Principle against common objections, distinguishes higher from lower pleasures, offers a much-debated ‘proof’ of the principle and explains justice in terms of utility.",
+      "url": "https://www.gutenberg.org/ebooks/11224",
+      "excerpt": "The creed which accepts as the foundation of morals, Utility, or the Greatest Happiness Principle, holds that actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness. By happiness is intended pleasure, and the absence of pain; by unhappiness, pain, and the privation of pleasure."
+    },
+    {
+      "title": "The Subjection of Women",
+      "year": 1869,
+      "synopsis": "Written in 1861 and drawing on ideas developed with Harriet Taylor Mill and Helen Taylor. It argues that the legal subordination of women, above all in marriage, is unjust and harmful to society, and that it should be replaced by perfect equality.",
+      "url": "https://www.gutenberg.org/ebooks/27083",
+      "excerpt": "The object of this Essay is to explain as clearly as I am able, the grounds of an opinion which I have held from the very earliest period when I had formed any opinions at all on social or political matters, and which, instead of being weakened or modified, has been constantly growing stronger by the progress of reflection and the experience of life: That the principle which regulates the existing social relations between the two sexes—the legal subordination of one sex to the other—is wrong in itself, and now one of the chief hindrances to human improvement …"
+    },
+    {
+      "title": "Autobiography",
+      "year": 1873,
+      "synopsis": "Published after his death by Helen Taylor. It describes his intensive education, his mental crisis of 1826 and recovery, and his partnership with Harriet Taylor, and traces the development of his opinions.",
+      "url": "https://www.gutenberg.org/ebooks/10378",
+      "excerpt": "In this frame of mind it occurred to me to put the question directly to myself: “Suppose that all your objects in life were realized; that all the changes in institutions and opinions which you are looking forward to, could be completely effected at this very instant: would this be a great joy and happiness to you?” And an irrepressible self-consciousness distinctly answered, “No!” At this my heart sank within me: the whole foundation on which my life was constructed fell down."
+    }
+  ]
+}

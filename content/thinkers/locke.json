@@ -14,11 +14,19 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "berkeley",
+      "strength": "strong"
+    },
+    {
       "thinker": "hume",
       "strength": "strong"
     },
     {
       "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rousseau",
       "strength": "medium"
     },
     {

@@ -23,8 +23,20 @@
       "strength": "medium"
     },
     {
+      "thinker": "mill",
+      "strength": "weak"
+    },
+    {
       "thinker": "plotinus",
       "strength": "strong"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "medium"
+    },
+    {
+      "thinker": "schopenhauer",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

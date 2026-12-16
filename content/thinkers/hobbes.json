@@ -1,0 +1,93 @@
+{
+  "slug": "hobbes",
+  "name": "Thomas Hobbes",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1588,
+  "deathYear": 1679,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "Covenants, without the Sword, are but Words, and of no strength to secure a man at all.",
+  "shortSummary": "An English philosopher who argued that without a common power to keep them in awe people live in a war of all against all, and that peace requires an undivided sovereign authorised by their consent. His Leviathan (1651) set political philosophy on a materialist account of human nature.",
+  "avatarUrl": "",
+  "networkX": 59.1667,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "leibniz",
+      "strength": "weak"
+    },
+    {
+      "thinker": "locke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "medium"
+    },
+    {
+      "thinker": "spinoza",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Without a government, people who are roughly equal and moved by competition, distrust and the desire for glory would live in a war ‘of every man, against every man’. There would be no industry, property or justice, and the life of man would be ‘solitary, poore, nasty, brutish, and short’.",
+    "Peace requires that each person agree with every other to authorise one man or assembly to act in all their names. The sovereign is not a party to this covenant and so cannot break it, which is why, for Hobbes, subjects may not depose a ruler for governing badly.",
+    "Sovereign power must be absolute and undivided, covering law, war, property, censorship and public religion. Hobbes blamed the English civil wars on divided authority — between king and parliament, and between church and state — and judged the risks of unchecked power smaller than those of anarchy.",
+    "‘Covenants, without the Sword, are but Words.’ Reason discovers laws of nature — seek peace, give up the right to all things if others will do the same, keep your agreements — but no one can safely obey them until a common power makes it safe to do so.",
+    "Some rights cannot be given up. A subject may resist those who come to kill or wound him and need not accuse himself, and he owes obedience only as long as the sovereign can protect him; when protection fails, the obligation ends.",
+    "Everything that exists is body, and all change is motion. Sensation is motion caused in the organs by external bodies, and thought, passion and will are motions within us — an extension of the new mechanical science of Galileo to mind and society.",
+    "Reason is ‘Reckoning (that is, Adding and Subtracting)’ of names, and only names are universal. Science begins from clear definitions, and much scholastic philosophy, with its talk of incorporeal substances, is not false but absurd speech without meaning.",
+    "Free will in the sense of an uncaused choice is an illusion, but freedom is real: a free man is one who is not hindered from doing what he wills. Liberty and necessity are therefore compatible, a view Hobbes defended against Bishop John Bramhall and an early form of modern compatibilism."
+  ],
+  "biography": [
+    "Thomas Hobbes was born on 5 April 1588 at Westport, beside Malmesbury in Wiltshire, the second son of Thomas Hobbes, vicar of Charlton and Westport. In a Latin verse autobiography written in old age he said that his mother, frightened by news of the approaching Spanish Armada, gave birth to twins, himself and fear. His father later fled the district after a brawl with another clergyman, and the children were supported by his uncle Francis, a prosperous glover of Malmesbury. Hobbes learned Latin and Greek at local schools and in 1602 or 1603 went to Magdalen Hall, Oxford, where he thought little of the scholastic logic and physics he was taught. He graduated BA in February 1608.",
+    "That year he became tutor to William Cavendish (1590–1628), later second Earl of Devonshire, and he served the Cavendish family, with interruptions, for the rest of his life; the post gave him books, travel and patrons. In the early 1620s, according to his friend and biographer John Aubrey, he sometimes took down Francis Bacon’s thoughts and helped translate some of Bacon’s essays into Latin. His first publication was an English translation of Thucydides (1629). On a journey abroad as tutor to the son of Sir Gervase Clifton, Aubrey reports, he came upon Euclid’s Elements in a gentleman’s library and was captivated by its method of proving each proposition from those before it.",
+    "In the early 1630s he returned to the Cavendishes as tutor to the young third Earl. On a continental tour with him in 1634–36 he joined the circle of the friar Marin Mersenne in Paris and in 1636 visited Galileo in Florence. He now planned a philosophy in three parts — on body, on man and on the citizen — built on the principle that all things are matter in motion. In 1640 he circulated in manuscript The Elements of Law, which defended the undivided authority of the king, and in November, as the Long Parliament turned on the king’s ministers, he fled to Paris. There he wrote objections to Descartes’ Meditations (1641), published De Cive (1642), and from 1646 taught mathematics to the exiled Prince of Wales, the future Charles II.",
+    "Leviathan, his fullest statement, was published in London in 1651. Its attack on the political power of the clergy, and its argument that subjects may submit to whatever power actually protects them, offended royalists at the exiled court. In the winter of 1651–52 Hobbes returned to England and submitted to the Council of State. He lived in London, completing his system with De Corpore (1655) and De Homine (1658), and was drawn into long disputes: with Bishop John Bramhall over free will, and from 1655 into the 1670s with the Oxford mathematician John Wallis, who exposed the errors in Hobbes’s claimed squaring of the circle.",
+    "At the Restoration in 1660 Charles II granted his old tutor a pension of £100 a year, but Hobbes’s reputation for atheism left him exposed. In 1666 a committee of the House of Commons was empowered to receive information about books tending to atheism, Leviathan among them, and Aubrey says Hobbes burned some of his papers. He could not afterwards obtain a licence to publish on politics or religion in England, and his collected Latin works, including a Latin Leviathan, were printed in Amsterdam in 1668. In his eighties he translated Homer into English verse. He died at Hardwick Hall, Derbyshire, on 4 December 1679, aged ninety-one. In 1683 the University of Oxford condemned Leviathan and De Cive and had them burned.",
+    "Hobbes held that everything that exists is body and that all change is motion. Sensation is motion pressed on the sense organs by external bodies; colours and sounds are ‘phantasms’ in the perceiver, not qualities in things. Only names are universal, and reasoning is the ‘Adding and Subtracting’ of names, so that much of scholastic philosophy, with its talk of incorporeal substances, is not false but meaningless. Human actions are caused like everything else; liberty is simply the absence of external impediments, so freedom and necessity are compatible.",
+    "His politics begins from human beings who are roughly equal and driven by a restless desire for power. Without a common power to keep them in awe, competition, distrust and the desire for glory produce a war of every man against every man, in which there are no arts, no letters and no justice, and life is ‘solitary, poore, nasty, brutish, and short’. Reason discovers laws of nature that point to peace, but since covenants without the sword are only words, peace requires that people agree among themselves to authorise one man or assembly to act for them all. This sovereign, that ‘Mortall God’, must hold undivided power, including control over public worship and doctrine; yet subjects keep the right to defend their own lives, and their obligation lasts only as long as the sovereign can protect them.",
+    "In his own century ‘Hobbism’ was a byword for atheism, materialism and moral cynicism, and much English moral philosophy of the next hundred years, by Ralph Cudworth, Richard Cumberland and others, was written against him. Yet even critics absorbed his arguments. Spinoza built on De Cive and Leviathan in his political writings; Locke’s account of the state of nature and of limited government is widely read as an answer to Hobbes, though Locke seldom named him; and Rousseau objected that Hobbes had read the passions of civilised men back into the state of nature. He is now generally regarded as a founder of modern political philosophy based on individual consent."
+  ],
+  "importantWorks": [
+    {
+      "title": "Leviathan",
+      "year": 1651,
+      "synopsis": "His masterpiece, in four parts: of man, of commonwealth, of a Christian commonwealth and of the ‘kingdom of darkness’. It builds from sense, language and the passions to the state of nature, the social contract and absolute sovereignty, then argues from Scripture that the civil sovereign should govern the church.",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "excerpt": "Hereby it is manifest, that during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man. For WARRE, consisteth not in Battell onely, or the act of fighting; but in a tract of time, wherein the Will to contend by Battell is sufficiently known: and therefore the notion of Time, is to be considered in the nature of Warre; as it is in the nature of Weather."
+    },
+    {
+      "title": "De Cive (On the Citizen)",
+      "year": 1642,
+      "synopsis": "Planned as the third part of his system but published first because of the political crisis. It sets out the state of nature, the laws of nature, the rights of sovereigns and the relation of religion to civil power; an English version, Philosophical Rudiments concerning Government and Society, appeared in 1651.",
+      "url": "https://www.gutenberg.org/ebooks/73906"
+    },
+    {
+      "title": "The Elements of Law, Natural and Politic",
+      "year": 1640,
+      "synopsis": "His first political treatise, circulated in manuscript in 1640 in support of the king’s authority. It already contains his account of human nature, the state of nature and sovereignty; its two parts were printed separately in 1650 as Human Nature and De Corpore Politico."
+    },
+    {
+      "title": "De Corpore (Concerning Body)",
+      "year": 1655,
+      "synopsis": "The first part of his Elements of Philosophy, setting out logic, scientific method and a mechanical account of the physical world as bodies in motion. Its geometry, including a claimed squaring of the circle, drew the long attack of John Wallis."
+    },
+    {
+      "title": "Of Liberty and Necessity",
+      "year": 1654,
+      "synopsis": "A short treatise written in Paris for the Marquess of Newcastle after a debate with Bishop John Bramhall, and published without Hobbes’s consent. It argues that every action has necessary causes and that liberty is the absence of impediments to doing what one wills."
+    },
+    {
+      "title": "Behemoth",
+      "year": 1682,
+      "synopsis": "A dialogue on the causes and course of the English civil wars from 1640 to 1660, blaming ambitious clergy, sectaries and men educated in the political ideas of ancient Greece and Rome. Written in the late 1660s, it was refused a licence by Charles II and appeared in an authorised edition only after Hobbes’s death."
+    },
+    {
+      "title": "Thucydides’ History of the Peloponnesian War (translation)",
+      "year": 1629,
+      "synopsis": "His first publication, an English translation made from the Greek, with an introduction praising Thucydides as the most political of historians. Hobbes later wrote that Thucydides had shown him how foolish democracy is."
+    }
+  ]
+}

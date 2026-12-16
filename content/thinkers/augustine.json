@@ -22,6 +22,10 @@
       "strength": "strong"
     },
     {
+      "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
       "thinker": "descartes",
       "strength": "weak"
     },

@@ -18,7 +18,15 @@
       "strength": "medium"
     },
     {
+      "thinker": "heidegger",
+      "strength": "weak"
+    },
+    {
       "thinker": "kierkegaard",
+      "strength": "strong"
+    },
+    {
+      "thinker": "marx",
       "strength": "strong"
     },
     {

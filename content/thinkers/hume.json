@@ -18,6 +18,10 @@
       "strength": "strong"
     },
     {
+      "thinker": "mill",
+      "strength": "medium"
+    },
+    {
       "thinker": "russell",
       "strength": "medium"
     }

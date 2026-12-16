@@ -18,11 +18,27 @@
       "strength": "strong"
     },
     {
+      "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
       "thinker": "averroes",
       "strength": "strong"
     },
     {
+      "thinker": "francis-bacon",
+      "strength": "weak"
+    },
+    {
       "thinker": "hegel",
+      "strength": "medium"
+    },
+    {
+      "thinker": "heidegger",
+      "strength": "strong"
+    },
+    {
+      "thinker": "marx",
       "strength": "medium"
     },
     {
