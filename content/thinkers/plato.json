@@ -6,8 +6,8 @@
   "birthYear": -428,
   "deathYear": -348,
   "coreBranch": "Metaphysics",
-  "hookQuote": "The beginning is the most important part of any work.",
-  "shortSummary": "Plato turned Socrates' questions into a philosophy of everything. His dialogues on justice, love, knowledge and the soul point to a realm of eternal Forms, and his Academy taught for nine centuries.",
+  "hookQuote": "Wonder is the feeling of a philosopher, and philosophy begins in wonder.",
+  "shortSummary": "An Athenian follower of Socrates who founded the Academy in the 380s BC. His dialogues on justice, love, knowledge and the soul, built around the theory of eternal Forms, set many of the questions Western philosophy still asks.",
   "avatarUrl": "/media/portraits/plato-jPfDduG6ZZne0McEMXuZvT2ITxF22Q.png",
   "networkX": 25.555555,
   "networkY": 36,
@@ -28,42 +28,50 @@
     }
   ],
   "keyTakeaways": [
-    "The visible world is a changing copy of eternal, unchanging Forms.",
-    "Learning is recollection: the soul knew the truth before it was born.",
-    "Justice is each part of the soul — reason, spirit and appetite — doing its own work, with reason in charge.",
-    "Education turns the whole soul from shadows toward the light.",
-    "Love, rightly directed, climbs from beautiful bodies to Beauty itself."
+    "Behind the changing things we perceive stand eternal, unchanging Forms — Beauty itself, Justice itself, the Good — and only these can be truly known; the senses give at best opinion.",
+    "Justice is an inner order: each part of the soul — reason, spirit and appetite — does its own work, with reason ruling. A just city has the same structure, which is why the Republic studies the two together.",
+    "Cities will have no rest from their evils until philosophers rule or rulers become philosophers, because only those who know the Good can govern well rather than by opinion or appetite.",
+    "Education is not putting knowledge into an empty mind ‘like sight into blind eyes’ but turning the whole soul from shadows toward the light, as the allegory of the cave pictures it.",
+    "Learning is recollection: in the Meno and Phaedo the immortal soul knew the truth before birth, which is why careful questioning can draw out knowledge a person did not know they had.",
+    "True opinion is not yet knowledge: in the Meno it becomes knowledge only when ‘fastened by the tie of the cause’, an idea that still shapes theories of knowledge.",
+    "Love (erōs) is desire for beauty and goodness. Rightly guided, it rises from one beautiful body to beautiful souls, practices and kinds of knowledge, and finally to Beauty itself.",
+    "Philosophy lives in dialogue: Plato wrote conversations, not treatises, and in the Phaedrus warns that written words cannot answer questions or defend themselves."
   ],
   "biography": [
-    "Plato was born in Athens in 428 or 427 BC into one of the city's most distinguished families; his relatives included Critias and Charmides, later among the Thirty Tyrants. As a young man he seemed headed for politics, but he fell under the spell of Socrates, and his teacher's execution in 399 BC turned him away from public life. In the Seventh Letter, if it is genuine, he says he concluded that cities would never be well governed until philosophers ruled or rulers became philosophers.",
-    "After Socrates' death he travelled, probably to Megara and to southern Italy, where he came to know the Pythagorean Archytas. Three times he sailed to Syracuse in Sicily, hoping to educate its rulers Dionysius I and II, and each venture ended in disappointment or danger. Around 387 BC he founded the Academy in a grove outside Athens, a school of research and teaching where Aristotle studied for twenty years. In one form or another it lasted until the emperor Justinian closed the pagan schools in AD 529.",
-    "Plato wrote dialogues, not treatises, and all of his known works seem to have survived — some thirty-five dialogues. In the early ones Socrates questions people about virtues such as courage and piety; in the great middle dialogues — Phaedo, Symposium, Republic, Phaedrus — Plato develops his own philosophy; in later works such as the Theaetetus, Sophist and Timaeus he criticises and refines it.",
-    "At the heart of that philosophy is the theory of Forms. The things we see are changing, imperfect copies; true knowledge is of unchanging realities — the Beautiful itself, the Just itself, and above all the Good — grasped by reason alone. The soul is immortal and knew the Forms before birth, so learning is recollection. In the Republic's allegory of the cave, ordinary people are prisoners watching shadows on a wall, and philosophy is the painful turn toward the light.",
-    "The Republic also designs a just city ruled by philosopher-kings, in which justice in the city mirrors justice in the soul. Plato's influence is so great that Alfred North Whitehead called the European philosophical tradition ‘a series of footnotes to Plato’. Through Plotinus and Augustine his ideas shaped Christian theology, and his questions — what is knowledge, what is justice, what is real — remain at the centre of philosophy."
+    "Plato was born in Athens in 428 or 427 BC, the son of Ariston and Perictione, into one of the city’s oldest and wealthiest families. His elder brothers Glaucon and Adeimantus appear as speakers in the Republic, and his sister Potone was the mother of Speusippus, who would succeed him. His mother’s brother Charmides and her cousin Critias were among the Thirty, the oligarchy that ruled Athens by terror in 404–403 BC. Diogenes Laertius reports that his given name was Aristocles and that ‘Plato’, from the Greek for ‘broad’, was a nickname, but the story is late and uncertain.",
+    "He grew up during the Peloponnesian War and seemed headed for politics, but he joined the young men who followed Socrates. He was present at Socrates’ trial in 399 BC, as his Apology records, though the Phaedo notes that he was ill on the day of the execution. In the Seventh Letter, whose authenticity is still debated, he says that the crimes of the Thirty and then the democracy’s execution of Socrates turned him away from public life, and that he came to believe cities would never be well governed until philosophers ruled or rulers became philosophers.",
+    "After Socrates’ death he is said to have stayed at Megara with Euclides and to have travelled. When he was about forty, around 388 BC, he visited southern Italy, where he came to know the Pythagorean Archytas of Tarentum, and Syracuse in Sicily, where he befriended Dion, brother-in-law of the tyrant Dionysius I. Back in Athens he began teaching in the Academy, a public gymnasium and grove outside the walls named after the hero Hecademus; the founding is usually dated around 387 BC. Aristotle joined the school at seventeen and stayed for twenty years. In 367 and again in 361 BC Plato sailed to Syracuse at Dion’s urging to educate the young ruler Dionysius II; both visits failed, and on the second he was held as a virtual prisoner. He died in Athens in 348 or 347 BC, aged about eighty, and Speusippus took over the Academy.",
+    "Plato wrote dialogues, not treatises, and as far as is known every work he published survives. The ancient edition of Thrasyllus arranges thirty-six works, counting the Letters as one, in nine groups of four, though several are probably not by him. Plato never speaks in his own name; Socrates leads most of the conversations. Scholars commonly divide the dialogues into early works, in which Socrates questions people about courage, piety or virtue and leaves them at a loss; middle works such as the Phaedo, Symposium and Republic, which set out a positive philosophy; and late works such as the Theaetetus, Sophist, Timaeus and Laws, which examine and revise it. The order is inferred from style and content and is not certain.",
+    "The best-known part of that philosophy is the theory of Forms. Beautiful bodies, just acts and equal sticks are many, changing and imperfect, but each shares in a single, unchanging Form — the Beautiful itself, Justice itself, the Equal itself — that can be grasped only by thought. Knowledge in the full sense is of Forms; the senses yield only opinion. In the Meno and Phaedo the soul is immortal and learning is the recollection of what it knew before birth. In the Republic the highest Form is the Good, which Socrates compares to the sun, and the allegory of the cave pictures ordinary people as prisoners watching shadows on a wall and education as the turning of the whole soul toward the light.",
+    "The Republic asks what justice is and whether the just person is better off than the unjust. Its answer is that justice has the same structure in a city and in a soul: each part — in the soul, reason, spirit and appetite — does its own work, with reason ruling. Since only those who know the Good can rule well, the just city is governed by philosopher-rulers, educated for decades and denied private property and families. In the Laws, probably his last work, an Athenian visitor instead drafts a detailed code for a city in which the law rules even the officials. The Symposium and Phaedrus treat love (erōs) as a desire for beauty that, rightly guided, leads the soul upward toward the Forms.",
+    "The Academy outlived him. In the third century BC it turned to scepticism, and it ceased to exist as an institution in the first century BC, but Platonists later taught again in Athens until the emperor Justinian’s ban on pagan teaching in AD 529. Aristotle built much of his own philosophy in argument with his teacher. In the third century AD Plotinus recast Plato’s thought into what is now called Neoplatonism, and through it Augustine and many Christian, Jewish and Muslim thinkers absorbed Platonic ideas. Medieval western Europe read only a few dialogues in Latin, chief among them the Timaeus, until Marsilio Ficino’s Latin translation of the complete works was printed in 1484. In 1929 Alfred North Whitehead described the European philosophical tradition as ‘a series of footnotes to Plato’."
   ],
   "importantWorks": [
     {
       "title": "Meno",
       "year": -385,
-      "synopsis": "Can virtue be taught? Socrates leads an enslaved boy to solve a geometry problem, to show that learning is recollection.",
+      "synopsis": "Can virtue be taught? Socrates leads an enslaved boy through a geometry problem to argue that learning is recollection, and distinguishes knowledge from true opinion.",
+      "excerpt": "The soul, then, as being immortal, and having been born again many times, and having seen all things that exist, whether in this world or in the world below, has knowledge of them all; and it is no wonder that she should be able to call to remembrance all that she ever knew about virtue, and about everything; for as all nature is akin, and the soul has learned all things; there is no difficulty in her eliciting or as men say learning, out of a single recollection all the rest, if a man is strenuous and does not faint; for all enquiry and all learning is but recollection.",
       "url": "https://www.gutenberg.org/ebooks/1643"
     },
     {
       "title": "Symposium",
       "year": -385,
-      "synopsis": "Guests at a dinner party take turns praising love, ending with Socrates on the soul's ascent from beautiful bodies to Beauty itself.",
+      "synopsis": "Guests at a dinner party give speeches in praise of love. Socrates recounts the teaching of the priestess Diotima: love rises from beautiful bodies to beautiful souls and knowledge, and finally to Beauty itself.",
+      "excerpt": "And the true order of going, or being led by another, to the things of love, is to begin from the beauties of earth and mount upwards for the sake of that other beauty, using these as steps only, and from one going on to two, and from two to all fair forms, and from fair forms to fair practices, and from fair practices to fair notions, until from fair notions he arrives at the notion of absolute beauty, and at last knows what the essence of beauty is.",
       "url": "https://www.gutenberg.org/ebooks/1600"
     },
     {
       "title": "Phaedo",
       "year": -380,
-      "synopsis": "Socrates' last day in prison: arguments for the immortality of the soul, ending with his calm death by hemlock.",
+      "synopsis": "Socrates’ last day in prison: arguments for the immortality of the soul, an early statement of the theory of Forms, and the account of his death by hemlock.",
+      "excerpt": "For I deem that the true votary of philosophy is likely to be misunderstood by other men; they do not perceive that he is always pursuing death and dying; and if this be so, and he has had the desire of death all his life long, why when his time comes should he repine at that which he has been always pursuing and desiring?",
       "url": "https://www.gutenberg.org/ebooks/1658"
     },
     {
       "title": "Republic",
       "year": -375,
-      "synopsis": "A dialogue on justice that designs an ideal city ruled by philosopher-kings and contains the allegory of the cave.",
+      "synopsis": "What is justice, and is the just life the happiest? The answer designs an ideal city ruled by philosopher-kings, and includes the images of the sun, the divided line and the cave.",
       "excerpt": "And now, I said, let me show in a figure how far our nature is enlightened or unenlightened:—Behold! human beings living in a underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them, being prevented by the chains from turning round their heads.",
       "url": "https://www.gutenberg.org/ebooks/1497",
       "text": "republic"
@@ -71,14 +79,30 @@
     {
       "title": "Phaedrus",
       "year": -370,
-      "synopsis": "On love and madness, the soul pictured as a charioteer driving two winged horses, and the difference between true rhetoric and mere persuasion.",
+      "synopsis": "A conversation outside the city walls about love and rhetoric: the soul as a charioteer with two winged horses, love as a divine madness, and a critique of writing.",
+      "excerpt": "Of the nature of the soul, though her true form be ever a theme of large and more than mortal discourse, let me speak briefly, and in a figure. And let the figure be composite—a pair of winged horses and a charioteer. Now the winged horses and the charioteers of the gods are all of them noble and of noble descent, but those of other races are mixed; the human charioteer drives his in a pair; and one of them is noble and of noble breed, and the other is ignoble and of ignoble breed; and the driving of them of necessity gives a great deal of trouble to him.",
       "url": "https://www.gutenberg.org/ebooks/1636"
+    },
+    {
+      "title": "Theaetetus",
+      "year": -369,
+      "synopsis": "What is knowledge? Three answers — perception, true judgement, and true judgement with an account — are examined and found wanting, with Socrates as the midwife who tests the ideas of others.",
+      "excerpt": "Well, my art of midwifery is in most respects like theirs; but differs, in that I attend men and not women; and look after their souls when they are in labour, and not after their bodies: and the triumph of my art is in thoroughly examining whether the thought which the mind of the young man brings forth is a false idol or a noble and true birth.",
+      "url": "https://www.gutenberg.org/ebooks/1726"
     },
     {
       "title": "Timaeus",
       "year": -360,
-      "synopsis": "A divine craftsman shapes the cosmos after the eternal Forms — Plato's mathematical account of how the world came to be.",
+      "synopsis": "A divine craftsman shapes the world after an eternal model, giving it a soul and building its matter from geometrical figures. It was the dialogue most read in medieval western Europe.",
+      "excerpt": "That which is apprehended by intelligence and reason is always in the same state; but that which is conceived by opinion with the help of sensation and without reason, is always in a process of becoming and perishing and never really is. Now everything that becomes or is created must of necessity be created by some cause, for without a cause nothing can be created. The work of the creator, whenever he looks to the unchangeable and fashions the form and nature of his work after an unchangeable pattern, must necessarily be made fair and perfect; but when he looks to the created only, and uses a created pattern, it is not fair or perfect.",
       "url": "https://www.gutenberg.org/ebooks/1572"
+    },
+    {
+      "title": "Laws",
+      "year": -348,
+      "synopsis": "Plato’s longest and probably last work: an Athenian, a Cretan and a Spartan draft the laws of a new city, Magnesia, covering education, religion, crime and government, with law ruling over the rulers.",
+      "excerpt": "And when I call the rulers servants or ministers of the law, I give them this name not for the sake of novelty, but because I certainly believe that upon such service or ministry depends the well- or ill-being of the state. For that state in which the law is subject and has no authority, I perceive to be on the highway to ruin; but I see that the state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation, and every blessing which the Gods can confer.",
+      "url": "https://www.gutenberg.org/ebooks/1750"
     }
   ]
 }

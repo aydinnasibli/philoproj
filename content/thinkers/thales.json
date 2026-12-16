@@ -7,8 +7,8 @@
   "deathYear": -546,
   "coreBranch": "Metaphysics",
   "hookQuote": "All things are full of gods.",
-  "shortSummary": "Often called the first philosopher, Thales of Miletus explained the world through a natural principle — water — rather than through stories about the gods.",
-  "avatarUrl": "",
+  "shortSummary": "Thales of Miletus, whom Aristotle called the founder of natural philosophy, held that water is the origin of all things. He wrote nothing that survives, but his attempt to explain the world through one natural principle is where Greek philosophy begins.",
+  "avatarUrl": "/media/portraits/thales-7SgWW7uxHxdIX0qjDW5UEf5qC4dCd9.jpg",
   "networkX": 6,
   "networkY": 30,
   "taught": [
@@ -24,18 +24,59 @@
     }
   ],
   "keyTakeaways": [
-    "Look for natural causes, not mythical ones, to explain how the world works.",
-    "Behind the variety of things there may be one underlying principle — for Thales, water.",
-    "The world itself is alive with power: ‘all things are full of gods’.",
-    "Knowledge can be practical: geometry measures pyramids, astronomy predicts eclipses.",
-    "A theory offered for others to criticise is the start of a tradition of inquiry."
+    "Water is the origin of all things. As Aristotle reports it, Thales looked for the one stuff that persists through every change and named a familiar natural substance rather than a god — the first answer to the question of what the world is made of.",
+    "Nature can be explained through nature. Aristotle names Thales the founder of natural philosophy because he gave a material account of the world instead of a story about the gods, and histories of Western philosophy have begun with him ever since.",
+    "The earth floats on water, like wood. It was an attempt to say what holds the earth up; Aristotle objected that the water would itself need a support, and Anaximander answered the problem by letting the earth rest on nothing.",
+    "‘All things are full of gods.’ Thales is said to have thought that the magnet has a soul because it moves iron: matter is alive and able to move, not inert stuff pushed about from outside.",
+    "The heavens follow patterns that can be known in advance. Herodotus says Thales foretold the eclipse that halted a battle, identified with that of 28 May 585 BC; whatever his method, the story made him the model of the wise man who reads order in the sky.",
+    "Geometry can measure the world. Later writers say he found the height of the pyramids from their shadows and the distance of ships at sea, applying knowledge brought from Egypt to practical problems.",
+    "A theory offered to others invites criticism. Within a generation Anaximander and Anaximenes had rejected water for other principles, and that habit of reasoned disagreement, more than any single doctrine, is what began with the Milesians.",
+    "Much of what is told of Thales is legend. He wrote nothing, and our picture rests on Herodotus, a few lines of Aristotle and anecdotes gathered centuries later, so the stories are best read as what the Greeks thought a wise man should be."
   ],
   "biography": [
-    "Thales lived in Miletus, a wealthy Greek trading city on the coast of Ionia, in what is now western Turkey. Miletus traded with Egypt, Phoenicia and Babylon, and Thales seems to have learned from all of them: ancient writers say he travelled to Egypt, brought geometry back to Greece, and measured the height of the pyramids from the length of their shadows.",
-    "Herodotus reports that he foretold an eclipse of the sun that halted a battle between the Lydians and the Medes, an event usually dated to 28 May 585 BC. Other stories show him as a practical man. Aristotle tells how, mocked for his poverty, Thales foresaw a large olive harvest, hired every olive press around Miletus and Chios in advance, and made a fortune — to show that philosophers could be rich if they cared to be. Plato tells the opposite tale, of Thales falling into a well while gazing at the stars.",
-    "He left no writings, and much of what is told about him is legend. Our main source is Aristotle, who named him the founder of natural philosophy because he held that water is the origin of all things and that the earth floats on water like a log. Aristotle guessed that Thales reached this view by noticing that all living things are nourished by moisture and that seeds are moist.",
-    "Aristotle also reports that Thales said ‘all things are full of gods’, and that the magnet has a soul because it moves iron. These sayings suggest that he saw nature itself as alive and active, rather than pushed about from outside by the Olympian gods.",
-    "What mattered most was less his answer than his kind of question. By looking for a single natural principle behind all change, and offering it for others to argue with, Thales began the inquiry that his fellow Milesians Anaximander and Anaximenes carried on — the inquiry that became Greek philosophy and science. Later Greeks counted him first among the Seven Sages."
+    "Thales lived in Miletus, the richest of the Greek cities of Ionia, on the coast of what is now western Turkey, in the first half of the sixth century BC. Miletus traded with Egypt, Phoenicia and the Black Sea, and was a natural meeting point for Greek and Eastern learning. Herodotus says Thales was of Phoenician descent, but his father’s name, Examyes, is Carian, and he was most likely a Milesian citizen of a well-born family. Diogenes Laertius, citing the chronographer Apollodorus, says he died aged seventy-eight in the 58th Olympiad (548–545 BC); the usual modern dates, about 624 to about 546 BC, rest on reports of this kind.",
+    "Our earliest witness is Herodotus, writing about a century later. During a war between the Lydians and the Medes, he says, day suddenly turned to night in the middle of a battle, and this change ‘Thales the Milesian had foretold to the Ionians’, naming the year in which it would come; the two armies stopped fighting and made peace. Modern astronomers identify the event with the eclipse of the sun of 28 May 585 BC. How Thales could have foretold it is unclear. He cannot have known the true cause of eclipses, and the historian John Burnet suggested that he relied on Babylonian records, which showed at what intervals eclipses recur but not where they would be seen.",
+    "Herodotus also shows Thales as a man of affairs. Before the Persian conquest of Ionia, Thales advised the Ionian cities to set up a single seat of government at Teos, in the middle of Ionia, with the other cities becoming like districts of one state. Herodotus repeats, without believing it, a story that Thales got the army of King Croesus of Lydia across the river Halys by digging a channel that split the river in two. Later Greeks counted him first among the Seven Sages, and Diogenes, citing Demetrius of Phalerum, says he was the first to be called wise, when Damasias was archon at Athens.",
+    "Ancient writers say he travelled to Egypt and brought geometry back to Greece. Diogenes, citing Hieronymus of Rhodes, says he measured the height of the pyramids from their shadows, and Proclus, drawing on Aristotle’s pupil Eudemus, credits him with several theorems — that a diameter bisects a circle, that the angles at the base of an isosceles triangle are equal — and with a way of finding the distance of ships at sea. Burnet thought these were practical rules of measurement rather than proofs. Two famous stories pull in opposite directions. In Plato’s Theaetetus a Thracian servant girl laughs at Thales for falling into a well while gazing at the stars. In Aristotle’s Politics, mocked for his poverty, he foresees a large olive harvest, hires all the olive presses of Miletus and Chios cheaply in winter and lets them out at his own price when the crop comes in, to show that philosophers could easily be rich if they chose. Diogenes says he died very old, of heat and thirst, while watching an athletic contest.",
+    "As far as later Greeks could tell, Thales left no writings; Diogenes notes that a book on navigation by the stars that went under his name was said to be the work of Phocus of Samos. Almost all we know of his ideas comes from Aristotle, writing two centuries later, who calls him the founder of the kind of philosophy that looks for the material origin of things. In the first book of the Metaphysics Aristotle reports that Thales said this origin is water, and that the earth floats on water. He guesses — ‘perhaps’, he says — that Thales reached this view by seeing that the nourishment of all things is moist and that seeds are moist. In On the Heavens he adds that the earth was thought to stay still because it floats like wood, and objects that the water would itself need something to rest on.",
+    "Aristotle’s On the Soul records two further sayings. Thales held, ‘if it be true’, that the magnet has a soul because it moves iron, and Aristotle suggests that this may be why he thought ‘all things are full of gods’. Hippias, cited by Diogenes, said he credited amber with a soul as well. Together these suggest that Thales did not picture matter as dead stuff pushed about from outside: the world itself was alive and had the power of movement within it. Burnet warned that, strictly speaking, we know almost nothing of his teaching, since even Aristotle did not know his arguments and could only guess at them.",
+    "What made Thales the first philosopher in Greek eyes was less his answer than his question — what is the world made of — and the kind of answer he gave: one natural substance rather than a family of gods, stated plainly enough to be disputed. It was disputed at once. His younger fellow citizens Anaximander and Anaximenes replaced water with ‘the boundless’ and with air, and so began a tradition in which each thinker criticised the last. By placing Thales at the head of his survey of earlier thinkers in the Metaphysics, Aristotle fixed the starting point that histories of Western philosophy still use."
   ],
-  "importantWorks": []
+  "importantWorks": [
+    {
+      "title": "Histories, Book I (by Herodotus)",
+      "year": -430,
+      "synopsis": "The earliest account of Thales, written about a century after him. Herodotus reports that he foretold the eclipse that ended a battle between the Lydians and the Medes, retells (and doubts) the story of his diverting the river Halys, and records his advice that the Ionians unite under one government at Teos.",
+      "excerpt": "And this change of the day Thales the Milesian had foretold to the Ionians laying down as a limit this very year in which the change took place. The Lydians however and the Medes, when they saw that it had become night instead of day, ceased from their fighting and were much more eager both of them that peace should be made between them.",
+      "url": "https://www.gutenberg.org/ebooks/2707"
+    },
+    {
+      "title": "Theaetetus (by Plato)",
+      "year": -369,
+      "synopsis": "In a digression on the philosopher’s unworldliness, Socrates tells how a Thracian servant girl laughed at Thales for falling into a well while looking at the stars — the first appearance of the absent-minded philosopher.",
+      "excerpt": "SOCRATES: I will illustrate my meaning, Theodorus, by the jest which the clever witty Thracian handmaid is said to have made about Thales, when he fell into a well as he was looking up at the stars. She said, that he was so eager to know what was going on in heaven, that he could not see what was before his feet. This is a jest which is equally applicable to all philosophers.",
+      "url": "https://www.gutenberg.org/ebooks/1726"
+    },
+    {
+      "title": "Metaphysics, Book I (by Aristotle)",
+      "year": -340,
+      "synopsis": "Aristotle’s survey of earlier thinkers, the first history of philosophy, names Thales the founder of natural philosophy, reports that he made water the first principle and held that the earth floats on water, and offers its own guesses at his reasons. It is the main source for his ideas.",
+      "excerpt": "Thales, the founder of this type of philosophy, says it is water. Hence, he also put forward the view that the earth floats on the water. Perhaps he was led to this conviction by observing that the nutriment of all things is moist, and that even heat is generated from moisture, and lives upon it. (Now, that from which anything is generated is in every case a first principle of it.) He based his conviction, then, on this, and on the fact that the germs of all things are of a moist nature, while water is the first principle of the nature of moist things.",
+      "url": "https://archive.org/details/aristotlemetaphy00arisuoft"
+    },
+    {
+      "title": "On the Soul (by Aristotle)",
+      "year": 0,
+      "synopsis": "In surveying earlier views of the soul, Aristotle reports that Thales thought the magnet has a soul because it moves iron, and suggests that this may be why he held that all things are full of gods.",
+      "excerpt": "Certain philosophers maintain that the soul is diffused throughout the universe, which may account for Thales' thinking that all things are full of gods. This view is also attended by certain difficulties. Why is it that the soul which is in the air or in the fire does not generate an animal, while such generation takes place in compound bodies, although they regard that which is contained in the former elements as superior to that which is contained in compound bodies.",
+      "url": "https://archive.org/details/aristotlespsycho00arisuoft"
+    },
+    {
+      "title": "Life of Thales (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "The fullest ancient life, written probably in the third century AD, more than seven centuries after his death: a gathering of dates, sayings, letters and anecdotes from many earlier writers, of very uneven reliability.",
+      "excerpt": "He asserted water to be the principle of all things, and that the world had life, and was full of dæmons: they say, too, that he was the original definer of the seasons of the year, and that it was he who divided the year into three hundred and sixty-five days. And he never had any teacher except during the time that he went to Egypt, and associated with the priests. Hieronymus also says that he measured the Pyramids: watching their shadow, and calculating when they were of the same size as that was.",
+      "url": "https://www.gutenberg.org/ebooks/57342"
+    }
+  ]
 }

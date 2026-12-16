@@ -7,30 +7,47 @@
   "deathYear": -323,
   "coreBranch": "Ethics",
   "hookQuote": "I am a citizen of the world.",
-  "shortSummary": "Diogenes of Sinope lived in a storage jar in Athens and made his life a provocation: by owning almost nothing, he set out to show how little anyone needs to be free and happy.",
+  "shortSummary": "A philosopher from Sinope on the Black Sea who lived in Athens and Corinth with almost no possessions. The most famous of the Cynics, he used shocking acts and sharp sayings to argue that freedom comes from living by nature, not convention.",
   "avatarUrl": "/media/portraits/diogenes-rK5evJBLZNBc5LtzgIsnRWLaAMKkbE.jpg",
   "networkX": 28,
   "networkY": 70,
   "taught": [],
   "influenced": [
     {
+      "thinker": "epictetus",
+      "strength": "medium"
+    },
+    {
       "thinker": "zeno-of-citium",
       "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "Live according to nature, not according to convention.",
-    "Freedom is needing as little as possible.",
-    "Nothing natural is shameful.",
-    "‘Deface the currency’: strike out the false values that custom stamps on life.",
-    "Your homeland is the world — be a citizen of the cosmos."
+    "Live according to nature, not convention: customs about food, dress, wealth and shame have no authority of their own, and much unhappiness comes from obeying them.",
+    "Freedom comes from needing little. Whoever depends on few things cannot be enslaved by fortune, rulers or other people’s opinions — the Cynic ideal of self-sufficiency.",
+    "Virtue comes from training: like an athlete or a musician, a person becomes good through hard, repeated practice of body and mind, until even despising pleasure becomes a pleasure.",
+    "‘Deface the currency’: Diogenes turned the charge that drove him from Sinope into a programme of exposing the false values that custom stamps on things.",
+    "Philosophy is a way of life lived in public: his shocking acts were demonstrations meant to make people question what they took for granted.",
+    "Frank speech (parrhēsia) is the most beautiful thing in the world, he said, and he practised it on everyone, from passers-by to Plato and Alexander.",
+    "A person can be a citizen of the world: by calling himself kosmopolitēs he refused to define himself by his city, an idea the Stoics later developed.",
+    "Words without deeds are empty: he mocked orators who spoke of justice without practising it, and judged people by how they lived, not by what they said."
   ],
   "biography": [
-    "Diogenes was born in Sinope, a Greek city on the southern shore of the Black Sea, where his father, Hicesias, was in charge of the mint. Father and son were caught ‘defacing the currency’ — debasing the city's coins — and Diogenes went into exile. Coins found at Sinope bearing the name of a magistrate Hicesias, some of them defaced, lend the story support. He later made ‘deface the currency’ his motto: strike out the false values that custom stamps on life.",
-    "In Athens he is said to have attached himself to Antisthenes, Socrates' austere companion, though whether the two actually met is uncertain. He took the Socratic idea that virtue is enough for happiness and lived it to the extreme. He slept in a large clay storage jar in the marketplace, owned only a cloak, a staff and a wallet, and threw away his cup when he saw a child drinking from cupped hands.",
-    "His aim was self-sufficiency and freedom: to live according to nature rather than convention, needing nothing that fortune could take away. He ate and slept in public to show that nothing natural is shameful, and he mocked the pretensions of the powerful. People called him ‘the dog’ (kyōn) for his shamelessness — the origin of the word Cynic — and he accepted the name.",
-    "Dozens of anecdotes, most collected centuries later by Diogenes Laertius, show his wit. He walked through the agora in daylight with a lamp, ‘looking for a human being’. When Plato defined a human as a featherless biped, Diogenes plucked a chicken and announced, ‘Here is Plato's human.’ When Alexander the Great stood over him and offered him whatever he wished, he replied, ‘Stand out of my sunlight.’ Asked where he came from, he said, ‘I am a citizen of the world’ — kosmopolitēs, the first recorded use of the word.",
-    "In later life he is said to have been captured by pirates and sold as a slave at Corinth, where he became tutor to his buyer's sons; he died there in 323 BC. His own writings, including a Republic, are lost. Through his pupil Crates, who taught Zeno of Citium, his ideas flowed into Stoicism."
+    "Diogenes was born in Sinope, a Greek city on the southern coast of the Black Sea, probably around 412 BC, though some scholars prefer a date nearer 404. He wrote nothing that survives, and almost everything known of him comes from anecdotes collected centuries later, above all in Book VI of Diogenes Laertius’ Lives of the Eminent Philosophers. Many of these stories are probably invented or borrowed, and Diogenes Laertius himself sometimes notes that a saying is also credited to someone else.",
+    "His father, Hicesias, was a banker entrusted with the city’s money. The ancient accounts agree that Sinope’s coinage was debased but not on who did it: Diocles blamed the father, Eubulides the son, and Diogenes was said to have admitted it in one of his own works. One version adds that he had asked the oracle of Apollo what to do and was told to ‘alter the political currency’, a phrase he later took as a mission to deface the false values of custom. Coins from Sinope suggest that its currency was indeed defaced in this period, though the details are unclear. Banished or in flight, he went to Athens; reproached with his exile, he answered that it was through that he came to be a philosopher.",
+    "In Athens, the story goes, he attached himself to Antisthenes, who did not want pupils, and wore him down, offering his head to Antisthenes’ staff with the words ‘you will find no wood hard enough to keep me away from you’. Since Antisthenes probably died around 366 BC, scholars doubt that the two ever met. Diogenes took up the doubled cloak, wallet and staff and lived wherever he could, for a time in a large storage jar by the Metroön, the shrine of the Mother of the Gods. He hardened himself by rolling in hot sand in summer and embracing snow-covered statues in winter, and when he saw a child drinking from cupped hands he threw away his cup: ‘A child has beaten me in plainness of living.’",
+    "His aim was freedom and self-sufficiency. According to Diogenes Laertius he claimed that ‘to fortune he could oppose courage, to convention nature, to passion reason’. The gods had given people an easy way of living, he said, but it was hidden by their demand for luxuries; the remedy was strenuous training of body and mind in what nature requires. He ate and did everything else in public, arguing that what is not wrong in itself is not wrong in the marketplace either. People called him ‘the dog’ (kyōn), the source of the word Cynic, and he accepted the name. Asked what was the most beautiful thing in the world, he answered, ‘Freedom of speech.’",
+    "Many of the stories turn on his contempt for convention, power and theory. He lit a lamp in broad daylight and went about saying, ‘I am looking for a man.’ When Plato defined man as a featherless biped, he is said to have plucked a fowl and brought it into the lecture-room: ‘Here is Plato’s man.’ When Alexander the Great found him sunning himself in the Craneum at Corinth and told him to ask any favour he liked, he replied, ‘Stand out of my light.’ Asked where he came from, he said, ‘I am a citizen of the world’ (kosmopolitēs), often taken as the first explicit statement of cosmopolitanism in Western philosophy. Plato, asked what sort of man Diogenes was, reportedly called him ‘a Socrates gone mad’.",
+    "Later reports say that on a voyage to Aegina he was captured by pirates and offered for sale in Crete. Asked what he could do, he answered, ‘Govern men,’ and asked to be sold to a Corinthian, Xeniades, who put him in charge of his sons and his household. Diogenes Laertius’ sources for this include Menippus’ satire The Sale of Diogenes, and some scholars think the story invented. He spent his last years in Corinth and died there, said to be nearly ninety, by one tradition on the same day as Alexander in 323 BC; the ancient accounts of his death — eating raw octopus, a dog’s bite, holding his breath — conflict. He was buried by the gate to the Isthmus under a pillar topped by a dog in Parian marble.",
+    "Diogenes Laertius lists dialogues, letters and seven tragedies under his name, among them a Republic, but already in antiquity some writers said he left nothing in writing, and nothing survives. His way of life passed to followers such as Monimus, Onesicritus and above all Crates of Thebes, who taught Zeno of Citium, the founder of Stoicism; Zeno wrote his own Republic while studying with Crates. Cynics went on preaching in the streets under the Roman Empire, Dio Chrysostom made Diogenes the hero of several speeches, and the Stoic Epictetus held him up as a model of the free man. The modern word ‘cynic’, meaning one who distrusts other people’s motives, keeps little of his meaning."
   ],
-  "importantWorks": []
+  "importantWorks": [
+    {
+      "title": "Lives of the Eminent Philosophers, Book VI (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "Written probably in the third century AD, it is the main source for Diogenes: his longest life gathers his sayings, anecdotes and doctrines and the conflicting reports of his exile, slavery and death, alongside lives of Antisthenes, Crates and other Cynics.",
+      "excerpt": "Nothing in life, however, he maintained, has any chance of succeeding without strenuous practice; and this is capable of overcoming anything. Accordingly, instead of useless toils men should choose such as nature recommends, whereby they might have lived happily. Yet such is their madness that they choose to be miserable. For even the despising of pleasure is itself most pleasurable, when we are habituated to it; and just as those accustomed to a life of pleasure feel disgust when they pass over to the opposite experience, so those whose training has been of the opposite kind derive more pleasure from despising pleasure than from the pleasures themselves.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    }
+  ]
 }

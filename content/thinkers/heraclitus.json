@@ -6,9 +6,9 @@
   "birthYear": -535,
   "deathYear": -475,
   "coreBranch": "Metaphysics",
-  "hookQuote": "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
-  "shortSummary": "Heraclitus of Ephesus taught that everything is in flux, held together by a hidden logos — an order in which opposites are united and strife is the father of all.",
-  "avatarUrl": "",
+  "hookQuote": "It is wise to hearken, not to me, but to my Word, and to confess that all things are one.",
+  "shortSummary": "Heraclitus of Ephesus, active around 500 BC, wrote a book of compressed, riddling sayings. He taught that a single logos governs a world of constant change, in which opposites are bound together and the cosmos is an ever-living fire.",
+  "avatarUrl": "/media/portraits/heraclitus-vIXOPYPrWbvWv31Nt7KlJEkiXjBE7M.jpg",
   "networkX": 13.333333,
   "networkY": 44,
   "taught": [],
@@ -16,6 +16,10 @@
     {
       "thinker": "hegel",
       "strength": "strong"
+    },
+    {
+      "thinker": "marcus-aurelius",
+      "strength": "weak"
     },
     {
       "thinker": "nietzsche",
@@ -31,25 +35,52 @@
     }
   ],
   "keyTakeaways": [
-    "Everything flows: the world is a process, not a collection of fixed things.",
-    "A hidden logos — an order common to all — governs every change.",
-    "Opposites belong together, and their tension holds things in being.",
-    "Strife is creative as well as destructive: ‘war is the father of all’.",
-    "Most people sleepwalk through life; wisdom means attending to what is common to all."
+    "A single logos governs everything that happens. It is common to all and open to anyone who attends, yet most people live as if they had a private wisdom of their own; Heraclitus was the first to make one rational order of the world the theme of his philosophy.",
+    "Opposites belong together. What is at variance ‘agrees with itself’, like the bow and the lyre: things are held together by opposing tensions, and day and night or life and death are phases of a single process.",
+    "‘War is the father of all.’ Conflict is the condition of order rather than its enemy, and ‘strife is justice’ — a reply to Anaximander, for whom the encroachment of one opposite on another was an injustice.",
+    "The world is an ever-living fire that kindles and goes out in measures. Change never stops, but it keeps fixed proportions, as goods are exchanged for gold: the pattern lasts while the material changes.",
+    "A river stays the same because its waters change. Identity can depend on constant replacement; Plato’s summary, that everything moves and nothing stays, made Heraclitus the philosopher of flux.",
+    "Much learning does not teach understanding. Collecting facts, as he said Hesiod and Pythagoras had done, is not wisdom; wisdom is knowing the thought by which all things are steered.",
+    "‘Man’s character is his fate.’ What happens to a person follows from what kind of person he is, not from an outside power — one of the earliest Greek statements of the link between character and life.",
+    "He wrote obscurely on purpose. ‘Nature loves to hide’, and his riddling sayings make the reader work out the hidden connection, as the god at Delphi ‘neither utters nor hides his meaning, but shows it by a sign’."
   ],
   "biography": [
-    "Heraclitus belonged to an aristocratic family of Ephesus, an Ionian city not far from Miletus, and was at the height of his powers around 500 BC. Ancient tradition says he handed a hereditary royal office to his brother and kept apart from the city's politics, which he despised.",
-    "He wrote a single book, later deposited in the temple of Artemis at Ephesus. About a hundred short fragments survive, quoted by later writers. They are compressed, paradoxical sayings — ‘the way up and the way down are one and the same’, ‘the sea is the purest and the foulest water’ — which earned him the nickname ‘the Obscure’. He was famously scornful of others: much learning, he said, does not teach understanding, or it would have taught Hesiod and Pythagoras.",
-    "At the centre of his thought is the logos, the account or law according to which all things happen. It is common to all, he said, yet most people live as though they had a private understanding of their own. The world is an ever-living fire, kindling in measures and going out in measures; all things are exchanged for fire, and fire for all things, as goods are exchanged for gold.",
-    "Change is not a defect of the world but its very structure. Opposites are bound together — day and night, war and peace, life and death — and their tension, like that of a bow or a lyre, keeps things in being. ‘War is the father of all’, and justice is strife. The river makes the point: it remains the same river only because new waters keep flowing in.",
-    "Plato took Heraclitus to mean that everything in the world of the senses is in constant flux, and concluded that true knowledge must be of unchanging Forms. The Stoics adopted his fire and his logos as the basis of their physics. In the nineteenth century Hegel declared that there was no proposition of Heraclitus that he had not taken into his own Logic, and Nietzsche admired him above all the early Greeks."
+    "Heraclitus was a citizen of Ephesus, a great Ionian city on the coast of Asia Minor, north of Miletus, then under Persian rule. Diogenes Laertius, following the chronographer Apollodorus, says he flourished in the 69th Olympiad (504–501 BC), in the reign of Darius; his father is named as Bloson. Diogenes adds that he belonged to the old royal family and gave up to his brother the hereditary title of king, which by then was largely ceremonial. That is almost all we know of his life; the historian John Burnet wrote that beyond it ‘we really know nothing’.",
+    "He was proud and scornful, and his surviving sayings attack nearly everyone. ‘The learning of many things teacheth not understanding,’ he wrote, ‘else would it have taught Hesiod and Pythagoras, and again Xenophanes and Hekataios.’ Homer, he said, should be thrown out of the contests and whipped. When the Ephesians banished his friend Hermodorus, he wrote that every grown man of them would do well to hang himself and leave the city to the boys. Diogenes tells that he refused to give the city laws, played dice with children in the temple of Artemis, withdrew to the mountains to live on grasses, and died of dropsy after plastering himself with dung. Burnet showed that such stories were spun out of his own sayings — that it is death to souls to become water, that corpses are fitter to be cast out than dung — and they are not evidence about his life.",
+    "He wrote a single book, which he is said to have deposited in the temple of Artemis. Its title, if it had one, is unknown, and the ancient division into three discourses, on the universe, on politics and on theology, is probably an editor’s. Over a hundred fragments survive, quoted by writers from Plato to the Church Fathers, most of them single sentences in a compressed, paradoxical style full of wordplay that later earned him the name ‘the Obscure’. The book opened by announcing its subject, the logos, at once his own account and the order of things it describes: ‘Though this Word is true evermore, yet men are as unable to understand it when they hear it for the first time as before they have heard it at all.’",
+    "The logos is common to all, yet ‘the many live as if they had a wisdom of their own’; ‘the waking have one common world, but the sleeping turn aside each into a world of his own’. Wisdom is one thing: ‘to know the thought by which all things are steered through all things’. It is not reached by piling up information but by attending to the structure hidden in what everyone already sees, for ‘nature loves to hide’ and ‘the hidden attunement is better than the open’.",
+    "That structure is a unity of opposites. ‘Men do not know how what is at variance agrees with itself. It is an attunement of opposite tensions, like that of the bow and the lyre.’ ‘The way up and the way down is one and the same’; the sea is the purest and the impurest water, good for fish and deadly to men; God is day and night, winter and summer, war and peace. Conflict is not a disorder but the condition of order: ‘War is the father of all and the king of all’, and ‘strife is justice’, which reads as a reply to Anaximander, for whom the encroachment of one opposite on another was an injustice to be paid for.",
+    "The world, he wrote, ‘no one of gods or men has made; but it was ever, is now, and ever shall be an ever-living Fire, with measures of it kindling, and measures going out’. All things are an exchange for fire, and fire for all things, ‘even as wares for gold and gold for wares’; the first transformation of fire is sea, and half of the sea is earth. The soul too is fiery: ‘the dry soul is the wisest and best’, and it is death to souls to become water. The famous river belongs here. Its authentic form seems to be that ever different waters flow upon those who step into the same rivers: the river stays the same because its waters change. The slogan that ‘all things are in motion and nothing at rest’, and that ‘you cannot go into the same water twice’, comes from Plato’s retelling in the Cratylus.",
+    "Parmenides may have had him in view when he attacked mortals for whom being and not-being are the same and not the same. His follower Cratylus pushed the doctrine of flux further, and Aristotle reports that Plato, familiar in his youth with Cratylus and ‘the Heraclitean doctrines’, held throughout his life that the things we perceive are in incessant flux and cannot be known — one reason he made knowledge a matter of unchanging Forms. The Stoics took Heraclitus’ fire and logos as the basis of their physics; Cleanthes wrote explanations of his work, and Marcus Aurelius quoted him. Hegel said there was no proposition of Heraclitus that he had not taken into his Logic, and Nietzsche admired him above all the early Greeks."
   ],
   "importantWorks": [
     {
       "title": "On Nature (fragments)",
       "year": -500,
-      "synopsis": "About a hundred riddling sayings survive from his one book: on the logos, on fire, on the unity of opposites, and on the river that is never the same.",
+      "synopsis": "His single book survives only in over a hundred quotations by later writers. They set out the common logos, the unity of opposites, the ever-living fire and the river whose waters are always new; the title is a later one.",
+      "excerpt": "Though this Word is true evermore, yet men are as unable to understand it when they hear it for the first time as before they have heard it at all. For, though all things come to pass in accordance with this Word, men seem as if they had no experience of them, when they make trial of words and deeds such as I set forth, dividing each thing according to its kind and showing how it truly is. But other men know not what they are doing when awake, even as they forget what they do in sleep.",
       "url": "https://en.wikisource.org/wiki/Fragments_of_Heraclitus_(annotated)"
+    },
+    {
+      "title": "Life of Heraclitus (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "Book IX of the Lives collects reports of his life, sayings and death with a summary of his doctrine. The vivid anecdotes, of his scorn for the Ephesians and his death from dropsy, were largely spun from his own sayings.",
+      "excerpt": "There is a book of his extant, which is about nature generally, and it is divided into three discourses; one on the Universe; one on Politics; and one on Theology. And he deposited this book in the temple of Diana, as some authors report, having written it intentionally in an obscure style, in order that only those who were able men might comprehend it, and that it might not be exposed to ridicule at the hands of the common people.",
+      "url": "https://www.gutenberg.org/ebooks/57342"
+    },
+    {
+      "title": "Cratylus (by Plato)",
+      "year": 0,
+      "synopsis": "In a dialogue on whether names are correct by nature, Socrates attributes to Heraclitus the view that all things are in motion and nothing at rest. This retelling became the standard picture of Heraclitus as the philosopher of flux.",
+      "excerpt": "SOCRATES: I fancy to myself Heracleitus repeating wise traditions of antiquity as old as the days of Cronos and Rhea, and of which Homer also spoke. HERMOGENES: How do you mean? SOCRATES: Heracleitus is supposed to say that all things are in motion and nothing at rest; he compares them to the stream of a river, and says that you cannot go into the same water twice.",
+      "url": "https://www.gutenberg.org/ebooks/1616"
+    },
+    {
+      "title": "Metaphysics, Book I (by Aristotle)",
+      "year": -340,
+      "synopsis": "Aristotle lists Heraclitus among those who made fire the first principle, and reports that Plato took from Cratylus and the Heraclitean doctrines the view that the things we perceive are in constant flux and cannot be known.",
+      "excerpt": "The said philosophies were succeeded by the system of Plato, which was for the most part in harmony with them, but had also some distinctive peculiarities by which it was discriminated from the philosophy of the Italians. In his youth Plato had been familiar with Cratylus and with the Heraclitean doctrines, according to which all things perceived by the senses are in incessant flux, and there is no such thing as scientific knowledge of them, and to this part of the doctrine he remained true through life.",
+      "url": "https://archive.org/details/aristotlemetaphy00arisuoft"
     }
   ]
 }

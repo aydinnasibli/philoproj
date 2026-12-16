@@ -6,38 +6,69 @@
   "birthYear": -610,
   "deathYear": -546,
   "coreBranch": "Cosmology",
-  "hookQuote": "Whence things have their origin, there they must also pass away according to necessity.",
-  "shortSummary": "A student of Thales, Anaximander argued that everything comes from the apeiron — ‘the boundless’ — and drew one of the first maps of the known world.",
+  "hookQuote": "They make reparation and satisfaction to one another for their injustice according to the ordering of time.",
+  "shortSummary": "Anaximander of Miletus, Thales’ younger associate, held that all things arise from and return to the apeiron, ‘the boundless’. He left the oldest surviving sentence of Greek philosophy, drew the first Greek map of the world and pictured the earth resting unsupported at the centre.",
   "avatarUrl": "/media/portraits/anaximander-aKw5l42l9rKGf7nPetz1AtViV8pYKm.jpg",
   "networkX": 8.444445,
   "networkY": 58,
   "taught": [],
   "influenced": [
     {
+      "thinker": "heraclitus",
+      "strength": "weak"
+    },
+    {
       "thinker": "pythagoras",
       "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "The origin of things need not be any familiar element: it may be ‘the boundless’.",
-    "Opposites pay ‘penalty’ to one another — nature keeps a lawful balance over time.",
-    "The earth needs no support: it rests at the centre because nothing pushes it one way rather than another.",
-    "The world can be mapped and modelled, not only told in myth.",
-    "Living things, humans included, may have developed from earlier forms."
+    "The source of everything is the apeiron, ‘the boundless’ or ‘the indefinite’. Because it has no fixed character of its own, it can give rise to hot and cold, wet and dry without being any one of them — a first principle that is not one of the familiar stuffs.",
+    "If any one of the opposed elements were boundless, it would long ago have destroyed the others. Aristotle preserves this argument against making water the source, an early case of one philosopher reasoning against another’s theory.",
+    "Opposites ‘make reparation and satisfaction to one another for their injustice according to the ordering of time’. Nature is pictured as a balance kept under law, in which every encroachment of one opposite on another is paid back in turn.",
+    "The earth rests at the centre held up by nothing, because it has no reason to move one way rather than another. The argument, reported by Aristotle, gave up the old need for a foundation beneath the earth and reasons from symmetry alone.",
+    "The heavens can be modelled. He described the sun, moon and stars as rings of fire seen through vents in mist, at distances given in multiples of the earth’s size — one of the first attempts to give the cosmos a geometrical structure.",
+    "Living things began in moisture, and human beings developed from another kind of animal, since a helpless infant could not have survived alone as the first of its kind. It is a conclusion backed by an argument from observation, not a myth of creation.",
+    "The world can be measured and drawn. He is credited with the first Greek map of the inhabited world and with setting up a gnomon at Sparta to mark the solstices and equinoxes.",
+    "Philosophy began to be written down. His book set out a whole account of the world — its source, the heavens, the earth and living things — for readers to examine and dispute."
   ],
   "biography": [
-    "Anaximander was a younger fellow citizen of Thales in Miletus; later writers call him Thales' pupil and successor. He is the first Greek known to have written a book in prose about nature. It is lost, but the chronicler Apollodorus, who seems to have seen it, says Anaximander was sixty-four years old in 547/546 BC.",
-    "He disagreed with his teacher about the basic stuff of the world. Water could not be the origin of everything, he reasoned, because the elements are opposites — hot and cold, wet and dry — and if any one of them were unlimited it would long ago have destroyed the rest. The source must be something with no fixed character of its own: the apeiron, ‘the boundless’ or ‘the indefinite’, eternal and ageless, from which all the heavens and worlds arise.",
-    "One sentence of his book survives, quoted by Simplicius from Aristotle's pupil Theophrastus: things pass away into that from which they came, ‘according to necessity; for they pay penalty and retribution to each other for their injustice according to the ordering of time’. It is the oldest surviving sentence of Western philosophy, and it pictures nature as a law-governed balance in which no opposite is allowed to dominate for ever.",
-    "His picture of the cosmos was startlingly bold. The earth is a short, drum-shaped cylinder floating freely at the centre of everything, held up by nothing: it stays where it is because it is equally far from all things and has no reason to move in one direction rather than another. The sun, moon and stars are rings of fire wrapped in mist, seen through openings. He is said to have made the first Greek map of the inhabited world and to have set up a gnomon, a shadow-casting sundial, at Sparta.",
-    "He also speculated that the first living creatures arose in moisture, and that human beings must once have developed from another kind of animal, since a human infant is too helpless to have survived on its own. With Thales and Anaximenes he forms the Milesian school, the first chapter in the history of Greek philosophy."
+    "Anaximander, son of Praxiades, was a citizen of Miletus, the leading Greek city of Ionia. Aristotle’s pupil Theophrastus called him a fellow citizen and associate of Thales; later writers made him Thales’ pupil and successor, and Anaximenes, the third of the Milesian thinkers, his pupil in turn. The chronographer Apollodorus, who had seen his book, reported that he was sixty-four years old in the second year of the 58th Olympiad (547/6 BC) and that he died soon afterwards; Hippolytus puts his birth in 610/609 BC.",
+    "Like Thales, he was remembered for practical work. Diogenes Laertius, citing Favorinus, says he set up a gnomon — the upright pointer of a sundial — at Sparta, which showed the solstices and the equinoxes; since Herodotus says the Greeks learned of the gnomon from Babylon, he probably introduced it rather than invented it. The geographer Eratosthenes said he was the first to draw a map of the inhabited world, which his fellow Milesian Hecataeus later improved. Aelian, writing in the Roman period, says he led the colony Miletus sent to Apollonia on the Black Sea, and a damaged statue bearing his name has been found at Miletus.",
+    "He set out his views in a book, later known as On Nature, which Diogenes describes as a concise statement of his opinions. It was written in prose, and Theophrastus remarked on its ‘somewhat poetical terms’. One sentence of it survives, quoted by Simplicius in the sixth century AD from Theophrastus: things pass away into that from which they arose, ‘as is meet; for they make reparation and satisfaction to one another for their injustice according to the ordering of time’. Scholars disagree about where his own words begin, but this is the oldest sentence of Greek philosophy that we have in its author’s words.",
+    "The sentence pictures the opposites — hot and cold, wet and dry — as rivals that encroach on one another, as summer does on winter and day on night, and then pay for it in turn, so that over time nature keeps a lawful balance. That is also why the source of things could not be water, as Thales had said. Aristotle preserves the argument: the elements are opposed to one another, and if any one of them were boundless the rest would have been destroyed by now, so the source must be something other than them. Anaximander called it to apeiron, ‘the boundless’ or ‘the indefinite’. It is eternal and ageless and encompasses all the worlds, and through an eternal motion the opposites are separated out of it.",
+    "His picture of the heavens was bold. As the world formed, a sphere of flame grew around its cold, moist core; it burst into rings of fire, each enclosed in mist, and the sun, moon and stars are the fire we see through openings in the mist, so that eclipses and the phases of the moon come from the blocking of these vents. The sun’s ring is the highest, some twenty-seven or twenty-eight times the size of the earth, the moon’s eighteen or nineteen, and the stars are lowest. The earth is a squat cylinder, its depth a third of its breadth, and we live on its upper face. It rests at the centre held up by nothing: as Aristotle reports, it stays where it is because, being equally related to every extreme, it has no reason to move one way rather than another.",
+    "He also gave an account of the origin of life. The first animals arose in moisture as it was dried by the sun, enclosed in prickly bark, and came out onto dry land as they grew. Human beings, he argued, cannot have been as they are now from the start, since an infant needs a long period of nursing and the first humans would not have survived; they must have developed from another kind of animal, a fish or something like one. Burnet noted that this is one of the rare early theories for which we have the observation and the argument as well as the conclusion.",
+    "With Thales and Anaximenes, who made air the source, Anaximander forms the Milesian school, the first chapter of Greek philosophy. His idea of justice among the opposites was taken up and turned round by Heraclitus, who declared that ‘strife is justice’, and his argument that the earth needs no support reappears in Plato’s Phaedo. Late biographers of Pythagoras, Porphyry and Iamblichus, made him one of Anaximander’s hearers. In modern times Nietzsche discussed him in Philosophy in the Tragic Age of the Greeks, and Heidegger devoted a long essay to the single surviving fragment."
   ],
   "importantWorks": [
     {
       "title": "On Nature (fragment)",
       "year": -547,
-      "synopsis": "The first Greek prose book about nature. One sentence survives: things pay penalty to one another for their injustice ‘according to the ordering of time’.",
+      "synopsis": "His book set out the boundless source of all things and the formation of the heavens, the earth and living creatures. It is lost except for one sentence, preserved by Simplicius from Theophrastus — the oldest surviving words of Greek philosophy.",
+      "excerpt": "And into that from which things take their rise they pass away once more, \"as is meet; for they make reparation and satisfaction to one another for their injustice according to the ordering of time,\" as he says in these somewhat poetical terms.",
       "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "title": "On the Heavens (by Aristotle)",
+      "year": 0,
+      "synopsis": "In Book II Aristotle records Anaximander’s argument that the earth stays at the centre because it has no reason to move one way rather than another, and rejects it as ingenious but not true.",
+      "excerpt": "It is to these causes that most writers pay attention: but there are some, Anaximander, for instance, among the ancients, who say that the earth keeps its place because of its indifference. Motion upward and downward and sideways were all, they thought, equally inappropriate to that which is set at the centre and indifferently related to every extreme point; and to move in contrary directions at the same time was impossible: so it must needs remain still. This view is ingenious but not true.",
+      "url": "https://archive.org/details/decaelo00aris"
+    },
+    {
+      "title": "Refutation of All Heresies, Book I (by Hippolytus)",
+      "year": 0,
+      "synopsis": "A Christian writer of the early third century AD summarises the Greek philosophers, drawing on Theophrastus’ lost history. His chapter on Anaximander is the fullest account of the cosmology: the boundless, the cylindrical earth, the rings of the heavenly bodies and the fish-like first humans.",
+      "excerpt": "And that the earth is a heavenly body supported by nothing, but remaining in its place by reason of its equal distance from everything. And that its form is a watery cylinder like a stone pillar; and that we tread on one of its surfaces, but that there is another opposite to it. And that the stars are a circle of fire distinct from the fire in the cosmos, but surrounded by air.",
+      "url": "https://www.gutenberg.org/ebooks/65478"
+    },
+    {
+      "title": "Life of Anaximander (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "A short life in Book II of the Lives: his dates from Apollodorus, his map, globe and gnomon, and a brief summary of his teaching, which wrongly makes the earth spherical.",
+      "excerpt": "He also was the first discoverer of the gnomon; and he placed some in Lacedæmon on the sun-dials there, as Phavorinus says in his Universal History, and they showed the solstices and the equinoxes; he also made clocks. He was the first person, too, who drew a map of the earth and sea, and he also made a globe; and he published a concise statement of whatever opinions he embraced or entertained; and this treatise was met with by Apollodorus, the Athenian.",
+      "url": "https://www.gutenberg.org/ebooks/57342"
     }
   ]
 }

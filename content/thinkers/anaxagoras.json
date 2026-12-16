@@ -6,30 +6,53 @@
   "birthYear": -500,
   "deathYear": -428,
   "coreBranch": "Cosmology",
-  "hookQuote": "Mind set in order all things that were to be.",
-  "shortSummary": "Anaxagoras brought philosophy to Athens. He taught that everything contains a portion of everything, and that Mind — nous — set the cosmos in motion.",
+  "hookQuote": "In everything there is a portion of everything except Nous, and there are some things in which there is Nous also.",
+  "shortSummary": "Anaxagoras of Clazomenae was the first philosopher to settle in Athens. He held that everything contains a portion of everything and that Mind (nous) set the cosmos in motion, and he explained the sun, moon and eclipses in natural terms — a view that led to his trial for impiety.",
   "avatarUrl": "/media/portraits/anaxagoras-kaiQ89AufBVQocxRqQR5EHYRuAdkd9.jpg",
   "networkX": 18.222221,
   "networkY": 20,
   "taught": [],
   "influenced": [
     {
+      "thinker": "aristotle",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    },
+    {
       "thinker": "socrates",
       "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "Nothing comes to be or perishes; things only mix and separate.",
-    "In everything there is a portion of everything.",
-    "Mind — nous — set the cosmos in order and keeps it turning.",
-    "The heavens are made of ordinary matter: the sun is a fiery stone, the moon shines by its light.",
-    "Free inquiry into nature can collide with a city's religion."
+    "Nothing truly comes into being or perishes; there is only mixing and separating of things that already exist. This was his answer to Parmenides: change is real, but it never brings something out of nothing.",
+    "‘In everything there is a portion of everything.’ Bread can become flesh and hair only because flesh and hair are already in it; each thing is named after the ingredient that predominates in it.",
+    "There is no smallest piece of matter: however far you divide, there is always something smaller. Because of this, the mixture can never be fully sorted into pure stuffs.",
+    "Mind (nous) is the one thing that is unmixed — ‘infinite and self-ruled’, the finest and purest of all things — and it knows all things and governs the whole revolution. Diogenes calls him the first to set mind above matter.",
+    "Mind began a whirling rotation in a small region of the original mixture, and the rotation, still spreading outward, separates rare from dense, hot from cold and bright from dark to produce the world we see.",
+    "The heavens are made of ordinary matter. The sun is a red-hot mass larger than the Peloponnese, the moon is earthy and shines by the sun’s light, and eclipses happen when one body blocks another — he was the first Greek to explain eclipses this way.",
+    "Plato’s Socrates was thrilled to learn that Mind orders everything and disappointed that Anaxagoras then explained the world by air and water instead of by what is best. Plato’s later account of a purposeful cosmos answers that complaint.",
+    "His trial for impiety in Athens, for calling the sun a stone, showed how natural inquiry could collide with a city’s religion and politics."
   ],
   "biography": [
-    "Anaxagoras was born at Clazomenae in Ionia and moved to Athens around 480 BC, where he lived for some thirty years. He was the first philosopher to settle in the city, and a friend and teacher of the statesman Pericles; the playwright Euripides is also said to have heard him.",
-    "His account of matter answered Parmenides' challenge that nothing can come from what is not. Nothing truly comes into being or perishes, Anaxagoras argued; there is only mixing and separating. In the beginning all things were together, and still ‘in everything there is a portion of everything’: bread can become flesh and hair only because flesh and hair were already in it. We name each thing after what predominates in it.",
-    "The power that began the separating is nous, Mind — unlimited, self-ruling, mixed with nothing, the finest and purest of all things. Mind set up a whirling rotation that is still spreading outward, sorting the original mixture into the world we see. In Plato's Phaedo, Socrates recalls how excited he was to read this — and how disappointed when Anaxagoras went on to explain everything by air and water instead of by what is best.",
-    "He also gave natural explanations of the heavens: the sun is a red-hot mass of stone larger than the Peloponnese, the moon takes its light from the sun, and eclipses happen when one body blocks the light of another. These views brought a charge of impiety against him in Athens, probably aimed at his friend Pericles. He left for Lampsacus on the Hellespont, where he died, honoured by its citizens."
+    "Anaxagoras was born around 500 BC at Clazomenae, an Ionian Greek city on the western coast of Asia Minor. Diogenes Laertius gives his father’s name as Hegesibulus or Eubulus and says the family was wealthy and well born. His dates come from the chronographer Apollodorus, reported by Diogenes: he was twenty at the time of Xerxes’ invasion of Greece in 480 BC and died in 428/7 BC at the age of seventy-two. Later stories tell that he gave up his inheritance to his relatives so as to study nature, and that when asked whether he cared nothing for his native land he pointed to the sky and said that he cared for it greatly.",
+    "He was the first philosopher to make his home in Athens. Demetrius of Phalerum, cited by Diogenes, said he began to practise philosophy there in 480 BC and stayed thirty years; modern scholars place his arrival anywhere from 480 to the mid-450s and his stay at twenty to thirty years. He became a close associate of Pericles, the leading Athenian statesman: in Plato’s Phaedrus, Socrates says that Pericles learned from Anaxagoras about the nature of mind and of the things on high. His ideas were known to Euripides, whom later writers call his pupil, and to the comic poet Aristophanes. According to Diogenes, the natural philosopher Archelaus, later named as a teacher of Socrates, was his pupil. A large meteorite that fell at Aegospotami in the 460s BC became linked with his name; later writers said he had predicted it.",
+    "Diogenes lists him among the philosophers who wrote only one book, which was praised for its dignified and attractive style. In Plato’s Apology, Socrates says it could be bought in Athens for a drachma. It began with the words ‘All things were together’. About twenty-two fragments survive, some 118 lines in all, nearly all quoted by the sixth-century commentator Simplicius; when it was written is disputed, with modern estimates ranging from the 470s to about 440 BC.",
+    "Anaxagoras accepted the lesson of Parmenides that nothing can come from what is not. The Greeks, he wrote, are wrong to speak of coming into being and passing away, ‘for nothing comes into being or passes away, but there is mingling and separation of things that are’. In the beginning everything was mixed together, and even now ‘in everything there is a portion of everything’. Food can nourish flesh and hair only because flesh and hair are already in it: ‘How can hair come from what is not hair, or flesh from what is not flesh?’ Each thing is called after what predominates in it, and since there is no smallest part, no stuff can ever be found entirely pure.",
+    "What set the mixture in motion was nous, Mind. Mind alone is unmixed; it is ‘infinite and self-ruled’, ‘the thinnest of all things and the purest’, it has knowledge of everything, and it ‘set in order all things that were to be’. It started a rotation in a small region of the mixture, and the rotation, still spreading outward, separated the rare from the dense, the warm from the cold and the bright from the dark, so that earth, water, air and the heavens took shape. In Plato’s Phaedo, Socrates recalls how delighted he was to hear that Mind was the cause of all things, and how disappointed when he read the book and found Anaxagoras explaining everything by air, aether and water instead of by what is best.",
+    "His astronomy was bold and largely naturalistic. He held that the sun is a red-hot stone larger than the Peloponnese, that the moon is made of earth, with plains and ravines, and gets its light from the sun, and that eclipses happen when the moon blocks the sun or the earth blocks the moon’s light. He also gave natural explanations of thunder, rainbows, meteors, the Milky Way and the summer flooding of the Nile, which he put down to melting snow in Ethiopia.",
+    "These views led to a charge of impiety. Plato’s Apology confirms that he was known for calling the sun a stone and the moon earth. The ancient accounts of the trial disagree: one says he was prosecuted by Cleon, fined five talents and banished, another that the accuser was Thucydides son of Melesias, the rival of Pericles, and that he was condemned to death in his absence for impiety and for sympathy with Persia. Modern dates range from about 450 to 430 BC, and the prosecution is often read as an attack on Pericles through his friends. Anaxagoras withdrew to Lampsacus on the Hellespont, where he died. The citizens buried him with honour, and, according to Diogenes, kept an annual holiday for schoolboys in the month of his death, as he had asked.",
+    "His idea of a cosmic mind had a long afterlife. Plato’s account of a cosmic intelligence in the Timaeus draws on it, and Aristotle, who said that in making mind the cause of order he seemed like a sober man among random talkers, built his account of the human intellect in On the Soul partly on the requirement that mind be unmixed; his unmoved mover also owes something to it. Diogenes of Apollonia took over the idea of an intelligent principle, and Melissus wrote against his theory."
   ],
-  "importantWorks": []
+  "importantWorks": [
+    {
+      "title": "Fragments",
+      "year": 0,
+      "synopsis": "About twenty-two fragments of his single book, which opened ‘All things were together’, quoted mainly by Simplicius. They set out the original mixture, the principle that everything contains a portion of everything, and Mind as the unmixed cause of the cosmic rotation.",
+      "excerpt": "All other things partake in a portion of everything, while Nous is infinite and self-ruled, and is mixed with nothing, but is alone itself by itself. For if it were not by itself, but were mixed with anything else, it would partake in all things if it were mixed with any; for in everything there is a portion of everything, as has been said by me in what goes before, and the things mixed with it would hinder it, so that it would have power over nothing in the same way that it has now being alone by itself.",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    }
+  ]
 }

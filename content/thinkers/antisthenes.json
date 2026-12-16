@@ -6,9 +6,9 @@
   "birthYear": -446,
   "deathYear": -366,
   "coreBranch": "Ethics",
-  "hookQuote": "Virtue is sufficient for happiness.",
-  "shortSummary": "A devoted companion of Socrates, Antisthenes taught that virtue alone is enough for happiness and that it shows in hard, simple living — the root from which the Cynics and Stoics grew.",
-  "avatarUrl": "",
+  "hookQuote": "Virtue is a weapon that cannot be taken away.",
+  "shortSummary": "An Athenian companion of Socrates who taught that virtue is enough for happiness and shows itself in deeds, not words. Ancient writers made him the founder of the Cynics and a forerunner of the Stoics.",
+  "avatarUrl": "/media/portraits/antisthenes-cnzuPZRtbtZDlvG9ZoalyeFTRkFfFX.jpg",
   "networkX": 23.11111,
   "networkY": 84,
   "taught": [
@@ -24,24 +24,40 @@
     }
   ],
   "keyTakeaways": [
-    "Virtue is enough for happiness; nothing else is needed.",
-    "Virtue can be taught, and once learned it cannot be lost.",
-    "Hard effort is a good that trains the soul.",
-    "Wealth, pleasure and reputation distract from living well.",
-    "Philosophy shows in how you live, not only in what you know."
+    "Virtue is sufficient for happiness: it needs nothing beyond ‘the strength of a Socrates’, so wealth, rank and pleasure add nothing essential to a good life.",
+    "Virtue is an affair of deeds, not words: it shows in how a person lives and acts and does not need a store of learning — a view the Cynics took to its extreme.",
+    "Virtue can be taught and, once acquired, cannot be lost. It is ‘a weapon that cannot be taken away’, which makes the good person secure against fortune.",
+    "Hard effort is a good: like Heracles, a person grows strong and free by enduring toil, while the pursuit of pleasure makes one its slave.",
+    "The wise person is self-sufficient and lives by the law of virtue rather than by the established laws, an idea that became central to Cynic and Stoic ethics.",
+    "True wealth lies in the soul: in Xenophon’s Symposium he argues that a person with few needs is richer than the greedy rich, who always feel poor.",
+    "Each thing has only its own proper account. By holding that a thing can be described only by its own definition, he raised puzzles about whether contradiction or false statement is possible, which Aristotle set out to answer."
   ],
   "biography": [
-    "Antisthenes was born in Athens around 446 BC to an Athenian father and a Thracian mother, so he was not a full citizen. He first studied rhetoric with the famous sophist Gorgias and taught it himself, but then turned to Socrates, walking some five miles from the port of Piraeus each day to hear him. Plato's Phaedo names him among the friends present at Socrates' death.",
-    "After Socrates died, Antisthenes taught at the Cynosarges, a gymnasium outside the city walls meant for those who were not of pure Athenian birth. He took from Socrates not a theory of the world but an example: self-control, endurance, and indifference to wealth and opinion. Virtue, he argued, can be taught, and once acquired cannot be lost; it is sufficient for happiness, needing nothing beyond ‘the strength of a Socrates’.",
-    "He held effort and hardship to be good, scorned pleasure — ‘I would rather go mad than feel pleasure,’ he reportedly said — and wore the doubled cloak, staff and wallet that became the Cynic uniform. He was sharp-tongued: told that many people praised him, he asked, ‘Why, what wrong have I done?’",
-    "He was a prolific writer — Diogenes Laertius lists about sixty titles on ethics, language, logic and Homer — but only two short speeches survive, Ajax and Odysseus. In logic he argued that each thing can be described only by its own proper account, which led him to doubt that contradiction or false statement is possible, a view Aristotle thought naive.",
-    "Ancient writers made him the founder of Cynicism through his pupil Diogenes of Sinope, though modern scholars doubt that the two ever met. Through the Cynic Crates his ethics passed to Zeno of Citium, and so to the Stoics."
+    "Antisthenes was born in Athens around 446 BC. His father, also called Antisthenes, was an Athenian, but his mother was said to be Thracian, so he was not of full Athenian birth; taunted for it, he is reported to have replied that the mother of the gods was a Phrygian too. Most of what is known of his life comes from Book VI of Diogenes Laertius’ Lives of the Eminent Philosophers, written some six centuries later, which also says he fought with distinction at the battle of Tanagra, probably in 426 BC.",
+    "He first studied rhetoric with the sophist Gorgias, and ancient readers traced the polished style of his writings to that training. He then turned to Socrates and became so devoted that he urged his own pupils to study with Socrates too; he lived at the Piraeus and walked the five miles into Athens every day to hear him. Plato’s Phaedo names him among the friends present at Socrates’ death in 399 BC, and Xenophon gives him a large part in his Symposium, where he explains that wealth and poverty lie not in a person’s estate but in the soul. Xenophon, Diogenes Laertius says, called him the most agreeable of men in conversation and the most temperate in everything else.",
+    "After Socrates’ death he taught at the Cynosarges, a gymnasium outside the city gates that Plutarch associates with Athenians of mixed birth. He was nicknamed ‘a hound pure and simple’, and some ancient writers derived the name Cynic from Cynosarges. Citing Diocles, Diogenes Laertius says he was the first to double his cloak and carry only a staff and a wallet — later the Cynic uniform — though another source gave the credit to Diodorus of Aspendus. He had few pupils, and joked that he drove them away with a silver rod. He also mocked Plato’s pride: visiting him when he was ill, he looked at the basin and remarked, ‘The bile I see, but not the pride.’",
+    "His ethics, as Diogenes Laertius summarises it, holds that virtue can be taught and, once acquired, cannot be lost; that it is sufficient for happiness, needing nothing besides ‘the strength of a Socrates’; and that it is ‘an affair of deeds’ that does not need many words or much learning. The wise man is self-sufficient and is guided in public life by the law of virtue rather than by the established laws. Pleasure enslaves — ‘I’d rather be mad than feel pleasure’ was one of his sayings — while pain and hard effort are goods, as he argued from the examples of Heracles and the Persian king Cyrus. Among the sayings recorded of him is that virtue is the same for women as for men.",
+    "He also wrote on language and logic. Diogenes Laertius says he was the first to define a statement as ‘that which sets forth what a thing was or is’. Aristotle reports that he claimed nothing could be described except by the account proper to it, one predicate to one subject, from which ‘the conclusion used to be drawn that there could be no contradiction, and almost that there could be no error’; Aristotle thought this ‘too simple-minded’. Aristotle adds that his followers denied that one can define what a thing is, only what it is like: silver, for instance, can be said to be like tin.",
+    "He wrote a great deal. Diogenes Laertius lists about sixty titles in ten volumes — on rhetoric, ethics, politics, knowledge, names, nature and above all Homer, with dialogues named after Heracles, Cyrus, Aspasia and Alcibiades — and the satirist Timon called him a ‘prolific trifler’. All are lost except two short display speeches, Ajax and Odysseus, in which the heroes argue before judges over who should receive the armour of the dead Achilles. He died of illness, probably around 366 BC. According to one anecdote, Diogenes visited him at the end and offered a dagger to free him from his pains, to which Antisthenes answered, ‘I said from my pains, not from life.’",
+    "Ancient writers placed him at the head of a line running from Socrates through Diogenes of Sinope and Crates to Zeno of Citium, the founder of Stoicism: he ‘gave the impulse to the indifference of Diogenes, the continence of Crates, and the hardihood of Zeno’, Diogenes Laertius writes. Many modern scholars, following Donald Dudley’s History of Cynicism (1937), doubt that he was a Cynic or that he ever taught Diogenes, who may have reached Athens only after his death, and suspect that the succession was built later to give the Stoics a Socratic pedigree. Even so, his central claims — that virtue is enough for happiness and shows in a way of life rather than in theory — passed into both Cynic and Stoic ethics."
   ],
   "importantWorks": [
     {
-      "title": "Ajax and Odysseus",
+      "title": "Ajax",
       "year": 0,
-      "synopsis": "Two short speeches, his only surviving writings, in which the heroes argue over who deserves the dead Achilles' armour: brute courage or resourceful intelligence."
+      "synopsis": "A short display speech in which Ajax addresses the judges of the contest for Achilles’ armour, insisting that war is decided by deeds, not arguments, and attacking Odysseus as a coward who works by night and in disguise."
+    },
+    {
+      "title": "Odysseus",
+      "year": 0,
+      "synopsis": "Odysseus’ reply to Ajax: his secret and dangerous services, such as entering Troy disguised as a beggar, did more for the army than Ajax’s strength, which he calls ignorance mistaken for courage. With Ajax, the only writing of Antisthenes to survive."
+    },
+    {
+      "title": "Symposium (by Xenophon)",
+      "year": 0,
+      "synopsis": "Xenophon’s account of a dinner party attended by Socrates and his friends, in which Antisthenes explains why, with little money, he counts himself rich. It is the fullest portrait of him by someone who knew him.",
+      "excerpt": "Because (he answered) I hold to the belief, sirs, that wealth and poverty do not lie in a man's estate, but in men's souls. Even in private life how many scores of people have I seen, who, although they roll in wealth, yet deem themselves so poor, there is nothing they will shrink from, neither toil nor danger, in order to add a little to their store.",
+      "url": "https://www.gutenberg.org/ebooks/1181"
     }
   ]
 }

@@ -4,10 +4,10 @@
   "status": "published",
   "era": "pre-socratic",
   "birthYear": -570,
-  "deathYear": -495,
+  "deathYear": -490,
   "coreBranch": "Mathematics",
-  "hookQuote": "All things are number.",
-  "shortSummary": "Pythagoras founded a community at Croton that joined mathematics, music and a strict way of life, teaching that number is the key to the cosmos and that the soul is reborn.",
+  "hookQuote": "Stop! don’t hit it! It is the soul of a friend! I knew it when I heard its voice.",
+  "shortSummary": "Pythagoras of Samos founded a community at Croton in southern Italy around 530 BC that joined a strict way of life with teaching on the soul’s rebirth. His followers made number the key to the cosmos, though how much of that was his own is uncertain.",
   "avatarUrl": "/media/portraits/pythagoras-7543SiSWs0AKsmIS8CEe8mpOP8mLqZ.jpg",
   "networkX": 10.888889,
   "networkY": 78,
@@ -23,18 +23,52 @@
     }
   ],
   "keyTakeaways": [
-    "Number and proportion reveal the hidden order of the world.",
-    "Musical harmony rests on simple ratios — perhaps the first law of nature stated in mathematics.",
-    "The soul is immortal and passes through many lives.",
-    "Philosophy is a way of life, lived with others under shared rules.",
-    "Study, music and discipline purify the soul."
+    "The soul is immortal and passes into other living things. This is the best-attested doctrine of Pythagoras, and it explains much of his way of life: rules of diet and purity, and kindness to animals, follow from the kinship of all souls.",
+    "Philosophy can be a whole way of life, shared by a community under common rules. Plato remembered Pythagoras for exactly this, and it made him the model of the philosopher as a teacher of how to live, not only of what to think.",
+    "Number may be the key to nature. The fifth-century Pythagoreans, Aristotle reports, took the principles of mathematics to be the principles of all things — the root of the conviction that the world has a mathematical structure.",
+    "Musical concords match simple ratios of whole numbers: 2:1 for the octave, 3:2 for the fifth, 4:3 for the fourth. It was one of the first cases of a quality we perceive being found to rest on number, and it led to the idea of a harmony of the heavens.",
+    "Numbers can carry meaning beyond counting. The Pythagoreans revered the tetractys — one, two, three and four, which add up to ten — as a sacred figure, a sign of how closely they joined mathematics and religion.",
+    "The famous theorem was not his discovery. It was known in Babylon long before, and no early source says that Pythagoras proved it; the attribution shows how later admirers credited him with everything Pythagorean.",
+    "Legend can bury a historical figure. Stories of a golden thigh, a river that greeted him and his appearing in two cities at once were told by Aristotle’s time, and lives written seven or eight centuries later made him a near-divine sage.",
+    "A philosophical society could become a political power, and pay for it. The Pythagoreans’ influence in Croton provoked the attack led by Cylon and, later, the burning of their meeting houses across southern Italy."
   ],
   "biography": [
-    "Pythagoras was born on the island of Samos, off the coast of Ionia, and is said to have travelled widely, perhaps as far as Egypt. Around 530 BC he left Samos, possibly to escape the tyrant Polycrates, and settled at Croton in southern Italy, where he founded a community of followers bound by shared rules and by secrecy.",
-    "The Pythagoreans lived as a brotherhood. They held property in common, kept rules about food and dress, practised silence and daily self-examination, and studied together. Their teaching centred on the soul, which they held to be immortal and to pass after death into other bodies, human or animal. The poet Xenophanes mocked Pythagoras for telling a man to stop beating a puppy because he recognised the voice of a dead friend in its cries.",
-    "The movement also gained political power in Croton and other Greek cities of Italy, which provoked a violent reaction: Pythagorean meeting houses were attacked, and Pythagoras is said to have withdrawn to Metapontum, where he died.",
-    "Pythagoras wrote nothing, and his followers credited their own discoveries to the master, so his ideas are hard to separate from later Pythagoreanism. The theorem about right-angled triangles that bears his name was known in Babylon long before him. What is well attested is the school's discovery that musical harmonies match simple ratios of whole numbers — 2:1 for the octave, 3:2 for the fifth, 4:3 for the fourth. From this grew the conviction, reported by Aristotle, that the principles of number are the principles of all things, and that the heavens themselves move in harmony.",
-    "Through later Pythagoreans such as Philolaus and Archytas, these ideas reached Plato, whose dialogues — above all the Timaeus — are full of mathematical cosmology and of the immortal, reincarnated soul. The conviction that nature is written in the language of mathematics, taken up again by Kepler and Galileo, has Pythagorean roots."
+    "Pythagoras was born on the island of Samos, off the coast of Ionia, about 570 BC; Heraclitus names his father as Mnesarchus, whom later writers call a gem-engraver. He wrote nothing, and the full biographies we have, by Diogenes Laertius, Porphyry and Iamblichus, were written seven or eight centuries after his death and portray a semi-divine sage. The earliest evidence is a handful of remarks by near-contemporaries: Xenophanes mocked him, Heraclitus named him among those whose great learning had not taught them understanding, Empedocles praised his knowledge, and Herodotus mentioned him in passing. Because his followers credited their own ideas to the master, what Pythagoras himself taught is one of the hardest questions in ancient philosophy.",
+    "Later writers say he studied with Pherecydes of Syros and travelled to Egypt and Babylon; none of this can be checked. According to the early biographical tradition he left Samos at about the age of forty, when the tyranny of Polycrates, who seized power around 535 BC, became unbearable. Around 530 BC he settled at Croton, a Greek city in the south of Italy, where he soon won a large following. He and his associates came to hold great political influence in Croton and in neighbouring cities.",
+    "His followers formed a society bound by a way of life. Some of its rules were moral, others ritual taboos handed down as akousmata, ‘things heard’: not to stir the fire with a sword, not to wear the image of a god on a ring, not to eat beans, a rule Aristotle attributes to Pythagoras himself though Aristoxenus denied it. The historian Timaeus said that Pythagoras was the first to declare that friends hold their property in common, and later writers describe novices keeping years of silence. Plato, who names him only once, says that Pythagoras established a way of life and was ‘so greatly beloved for his wisdom’ that his followers were still celebrated in Plato’s own day.",
+    "At the centre of the teaching was the soul. According to Aristotle’s pupil Dicaearchus, the doctrines best known to everyone were that the soul is immortal and that it passes into other kinds of living things. Xenophanes’ satire is the earliest evidence: seeing a dog being beaten, Pythagoras is said to have cried, ‘Stop! don’t hit it! It is the soul of a friend! I knew it when I heard its voice.’ Heraclides of Pontus later told that Pythagoras remembered earlier lives, among them that of Euphorbus, a Trojan wounded by Menelaus. Wonder-stories gathered round him early. Aristotle, in a lost work on the Pythagoreans, reported tales that he had a golden thigh, that a river greeted him and that he was seen in Metapontum and Croton at the same hour; Iamblichus adds that he showed the golden thigh to Abaris, a priest of the Hyperborean Apollo.",
+    "Pythagoras is most famous for mathematics, but here the evidence is weakest. The theorem about right-angled triangles that bears his name was known in Babylon more than a thousand years earlier, the link with Pythagoras rests on late sources, and there is no early evidence that he proved it. The discovery that the main musical concords correspond to simple ratios of whole numbers — 2:1 for the octave, 3:2 for the fifth, 4:3 for the fourth — is Pythagorean, but the tale of Pythagoras hearing it in the hammers of a smithy is a later legend, and the ratios are first securely attested in Philolaus. What Pythagoras himself seems to have done is to give numbers a religious and cosmic meaning, as in the saying that the oracle at Delphi is the tetractys, the numbers one to four that add up to ten, linked with the music the Sirens sing.",
+    "Aristotle never claims to know Pythagoras’ own views. He writes instead of the ‘so-called Pythagoreans’ of the fifth century, who were ‘led to suppose that the principles of mathematics are the principles of all things’ and that the whole heaven is harmony and number — a doctrine that belongs to Philolaus and his contemporaries more than to the founder. The society’s power provoked a reaction. Around 510 BC Cylon, a wealthy citizen of Croton whom Pythagoras had refused to admit, turned the city against him and his followers, and Pythagoras withdrew to Metapontum, where he died, by the usual reckoning around 490 BC; later writers tell several conflicting stories of his death. In the middle of the fifth century Pythagorean meeting places across southern Italy were attacked and burned, and the survivors scattered to mainland Greece.",
+    "Through Philolaus and Archytas of Tarentum, Plato’s friend, Pythagorean ideas reached Plato, whose myths of the soul in the Phaedo, Gorgias and Republic and whose mathematical cosmology in the Timaeus owe much to them. From the first century BC the Neopythagoreans, and after them the Neoplatonists Porphyry and Iamblichus, made Pythagoras the founder of all true philosophy, and texts such as the Golden Verses circulated under his name. The conviction that the world has a mathematical order kept his name alive in the scientific revolution: Copernicus cited the Pythagorean Philolaus as holding that the earth moves, and Kepler sought musical ratios in the motions of the planets in his Harmony of the World (1619)."
   ],
-  "importantWorks": []
+  "importantWorks": [
+    {
+      "title": "Republic, Book X (by Plato)",
+      "year": -375,
+      "synopsis": "Plato’s only mention of Pythagoras. Arguing that Homer founded no school, Socrates contrasts him with Pythagoras, who left his followers a way of life still celebrated in Plato’s day.",
+      "excerpt": "But, if Homer never did any public service, was he privately a guide or teacher of any? Had he in his lifetime friends who loved to associate with him, and who handed down to posterity an Homeric way of life, such as was established by Pythagoras who was so greatly beloved for his wisdom, and whose followers are to this day quite celebrated for the order which was named after him? Nothing of the kind is recorded of him.",
+      "url": "https://www.gutenberg.org/ebooks/1497"
+    },
+    {
+      "title": "Metaphysics, Book I (by Aristotle)",
+      "year": -340,
+      "synopsis": "The earliest systematic account of Pythagorean philosophy. Aristotle describes the ‘so-called Pythagoreans’ of the fifth century, who took the principles of mathematics to be the principles of all things, and never claims to know the views of Pythagoras himself.",
+      "excerpt": "At the same time, and even earlier, the so-called Pythagoreans attached themselves to the mathematics and were the first to advance that science by their education, in which they were led to suppose that the principles of mathematics are the principles of all things.",
+      "url": "https://archive.org/details/aristotlemetaphy00arisuoft"
+    },
+    {
+      "title": "Life of Pythagoras (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "Book VIII of the Lives, written probably in the third century AD: his travels, the rules of the society, the doctrine of rebirth, Xenophanes’ satire and several conflicting accounts of his death, each credited to an earlier writer.",
+      "excerpt": "He was the first person, as Timæus says, who asserted that the property of friends is common, and that friendship is equality. And his disciples used to put all their possessions together into one store, and use them in common; and for five years they kept silence, doing nothing but listen to discourses, and never once seeing Pythagoras, until they were approved; after that time they were admitted into his house, and allowed to see him.",
+      "url": "https://www.gutenberg.org/ebooks/57342"
+    },
+    {
+      "title": "On the Pythagorean Life (by Iamblichus)",
+      "year": 0,
+      "synopsis": "Written by the Neoplatonist Iamblichus, who died about AD 325, it presents Pythagoras as a divine teacher and gathers the fullest set of stories about him, from the golden thigh to the discovery of musical ratios in a smithy, alongside older material on the society’s rules.",
+      "excerpt": "The report, also, is very much disseminated, that he showed his golden thigh to the Hyperborean Abaris, who said that he resembled the Apollo among the Hyperboreans, and of whom Abaris was the priest; and that he did this in order that Abaris might apprehend this to be true, and that he was not deceived in his opinion.",
+      "url": "https://www.gutenberg.org/ebooks/63300"
+    }
+  ]
 }

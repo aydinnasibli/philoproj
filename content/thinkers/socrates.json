@@ -7,7 +7,7 @@
   "deathYear": -399,
   "coreBranch": "Ethics",
   "hookQuote": "The unexamined life is not worth living.",
-  "shortSummary": "Socrates wrote nothing, yet changed philosophy for ever: by questioning his fellow Athenians about justice, courage and the good life, he showed how little they — and he — really knew.",
+  "shortSummary": "Socrates of Athens wrote nothing, yet his life of questioning — about virtue, justice and how to live — and his execution in 399 BC made ethics the centre of Greek philosophy. We know him through Plato, Xenophon, Aristophanes and Aristotle, whose portraits differ.",
   "avatarUrl": "/media/portraits/socrates-DNzaZhKqvlUjP16kEXbShuUvJRvH1k.jpg",
   "networkX": 20.666666,
   "networkY": 52,
@@ -23,44 +23,88 @@
   ],
   "influenced": [
     {
+      "thinker": "epictetus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "kierkegaard",
+      "strength": "medium"
+    },
+    {
       "thinker": "zeno-of-citium",
       "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "The unexamined life is not worth living.",
-    "Wisdom begins with knowing what you do not know.",
-    "Virtue is a kind of knowledge; no one does wrong willingly.",
-    "It is better to suffer injustice than to commit it.",
-    "The care of your soul matters more than wealth, fame or even survival."
+    "Socrates claimed no wisdom except this: he did not think he knew what he did not know. Plato’s Apology makes this awareness of ignorance the meaning of the Delphic oracle and the starting point of all inquiry.",
+    "His method, the elenchus, was to ask someone who claimed to know — what is courage, what is piety? — and then test the answer against the person’s other beliefs until a contradiction appeared. It exposed false confidence rather than handing down doctrine.",
+    "‘The unexamined life is not worth living.’ For Socrates, testing one’s beliefs about how to live in daily conversation was not a pastime but the greatest good a human being can have.",
+    "The care of the soul comes before money, reputation and even survival. He told the jury he would not stop urging Athenians to attend to ‘wisdom and truth and the greatest improvement of the soul’.",
+    "Virtue is a kind of knowledge, so no one does wrong willingly: people who act badly are mistaken about what is good for them. This view, called Socratic intellectualism, set an agenda for Plato’s and Aristotle’s ethics.",
+    "One must never do wrong, even in return for a wrong. In the Crito he refuses to escape from prison on these grounds, and in the Gorgias he argues that it is better to suffer injustice than to commit it.",
+    "He looked for definitions of the virtues — what all courageous or pious acts have in common. Aristotle credits him with being the first to seek universal definitions in ethics.",
+    "What we know of him comes from others whose accounts disagree — the ‘Socratic problem’. Plato’s Socrates, Xenophon’s practical adviser and Aristophanes’ comic sophist are three different portraits of one man."
   ],
   "biography": [
-    "Socrates was born in Athens around 470 BC, the son of Sophroniscus, a stonemason, and Phaenarete, a midwife. He served as a hoplite in the Peloponnesian War, at Potidaea, Delium and Amphipolis, where his endurance and courage were remembered. He married Xanthippe and had three sons. He lived in poverty, went barefoot in all weathers, and spent his days in the marketplace and gymnasia of Athens, talking with anyone who would talk with him.",
-    "He wrote nothing. We know him through others: the dialogues of his student Plato, the memoirs of the soldier Xenophon, a caricature in Aristophanes' comedy The Clouds, and remarks by Aristotle. Because Plato's Socrates often voices Plato's own theories, separating the historical man from the literary character — ‘the Socratic problem’ — is still debated.",
-    "What is clear is his method. Socrates asked people who claimed to know — a general about courage, a priest about piety — to define what they knew, then drew a contradiction out of their own answers. This questioning, the elenchus, left many angry and some humbled. When his friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates, the oracle said no. Socrates concluded that he was wiser only in this: he did not think he knew what he did not know.",
-    "His concerns were ethical. Virtue, he argued, is a kind of knowledge, so no one does wrong willingly; it is better to suffer injustice than to commit it; and the care of one's soul matters more than money, reputation or life itself.",
-    "In 399 BC, in a city still raw from defeat by Sparta and the rule of the Thirty Tyrants — two of whom, Critias and Charmides, had been in his circle — he was tried for impiety and for corrupting the young. In the defence Plato recorded as the Apology, he refused to promise to stop philosophising. A jury of 501 citizens condemned him; he declined his friends' plan of escape and drank hemlock in prison, talking calmly to the end. Almost every later school of Greek philosophy — Platonists, Cynics, Stoics — claimed him as its model."
+    "Socrates was born in Athens around 470 BC, in the deme of Alopece. His father, Sophroniscus, was a stonemason or sculptor; his mother, Phaenarete, is called a midwife in Plato’s Theaetetus, where Socrates compares his own questioning to a midwife’s work, helping others bring their ideas to birth. He would have had the ordinary education of an Athenian boy. In Plato’s Phaedo he recalls reading the books of Anaxagoras eagerly as a young man, and Diogenes Laertius reports that he studied with Archelaus, a pupil of Anaxagoras.",
+    "He served as a hoplite, a heavy-armed infantryman, in the Peloponnesian War: at Potidaea from 432 BC, at Delium in 424 and at Amphipolis in 422. In Plato’s Symposium, Alcibiades describes him walking barefoot on the ice at Potidaea, saving Alcibiades’ life in battle, and retreating calmly from Delium beside the general Laches. He married Xanthippe, probably late in life, and had three sons, Lamprocles, Sophroniscus and Menexenus. He was poor, took no fees, denied that he was anyone’s teacher, and spent his days in the marketplace, gymnasia and private houses talking with whoever would talk with him. He spoke of a daimonion, a divine sign or voice that had come to him since childhood and that warned him off certain actions but never told him what to do.",
+    "Socrates wrote nothing, and everything known about him comes from others. The earliest witness is Aristophanes, whose comedy The Clouds (423 BC) shows him running a ‘thinking-shop’ where he studies the heavens and teaches young men to win arguments right or wrong. Plato, about forty-five years younger, knew him in his last years and made him the main speaker of most of his dialogues, written after his death. The soldier and historian Xenophon recorded conversations in his Memorabilia, Apology and Symposium. Aristotle, born fifteen years after the execution, says that Socrates sought universal definitions in ethics and used inductive arguments, but did not treat the definitions as separate Forms, as Plato did. These portraits differ so much that separating the historical Socrates from his literary images — the ‘Socratic problem’ — has no agreed solution.",
+    "In Plato’s Apology, Socrates explains his mission. His friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates, and the priestess answered that no one was. Puzzled, Socrates questioned politicians, poets and craftsmen who had a reputation for wisdom, and found that they believed they knew things they did not. He concluded that his only advantage was that he did not think he knew what he did not know. His method, which scholars call the elenchus, follows from this: he asks a person who claims to know what piety or courage is for a definition, draws out the consequences from the person’s own answers, and shows that they contradict one another. The conversations often end in perplexity, and they made him both admirers and enemies.",
+    "His concerns were ethical. He told the jury that he would keep urging every Athenian he met to care less for money, honour and reputation and more for ‘wisdom and truth and the greatest improvement of the soul’. In Plato’s early dialogues he holds that virtue is a kind of knowledge, so that no one does wrong willingly; that one must never return wrong for wrong; and, in the Gorgias, that it is better to suffer injustice than to commit it.",
+    "He took part in public life only when duty required. In 406 BC, after the naval victory at Arginusae, he was serving on the presiding committee of the Council and was the only member to oppose the illegal proposal to try the generals together rather than one by one. Under the oligarchy of the Thirty in 404, he refused their order to arrest Leon of Salamis for execution and went home. Yet his associates had included Alcibiades, who defected to Sparta, Critias, the leading figure among the Thirty, and Plato’s uncle Charmides, one of their officials, and after the democracy was restored in 403 that record counted against him.",
+    "In 399 BC a young man named Meletus, supported by Anytus and Lycon, charged him with failing to recognise the gods of the city, introducing new divinities and corrupting the young. A large citizen jury found him guilty; Plato’s Socrates remarks that if thirty votes had gone the other way he would have been acquitted. Asked to propose a penalty, he first suggested free meals in the Prytaneum, an honour given to Olympic victors, then a fine of thirty minae guaranteed by Plato, Crito and others. The jury chose death. Because no execution could take place while the sacred ship was away at Delos, he lived about a month in prison. He refused his friend Crito’s plan of escape, and, as Plato tells it in the Phaedo, spent his last day discussing the immortality of the soul before drinking the hemlock. He was about seventy.",
+    "Almost every school of ancient philosophy claimed him. Plato, Xenophon, Antisthenes, Aristippus and Euclides of Megara all wrote or taught in his name; the Cynics traced their way of life to him through Antisthenes; the Stoics treated him as the nearest thing to a wise man, and Zeno of Citium is said to have turned to philosophy after reading Xenophon’s memoir of him. Epictetus held him up as the model of a free and examined life. In modern times Kierkegaard wrote his dissertation on Socratic irony (1841) and treated Socrates as a model, and the figure of the philosopher who would rather die than stop questioning has remained a fixed point of Western thought."
   ],
   "importantWorks": [
     {
+      "title": "The Clouds (by Aristophanes)",
+      "year": -423,
+      "synopsis": "A comedy produced in 423 BC, the only portrait of Socrates written in his lifetime. It shows him as a fraudulent natural philosopher and sophist; Plato’s Apology names it as a source of the prejudice against him. The surviving text is a partial revision.",
+      "excerpt": "Strep. Socrates! My little Socrates! Socrates. Why callest thou me, thou creature of a day? Strep. First tell me, I beseech you, what are you doing. Soc. I am walking in the air, and speculating about the sun. Strep. And so you look down upon the gods from your basket, and not from the earth? Soc. For I should not have rightly discovered things celestial if I had not suspended the intellect, and mixed the thought in a subtle form with its kindred air. But if, being on the ground, I speculated from below on things above, I should never have discovered them. For the earth forcibly attracts to itself the meditative moisture. Water-cresses also suffer the very same thing.",
+      "url": "https://www.gutenberg.org/ebooks/2562"
+    },
+    {
       "title": "Euthyphro (by Plato)",
       "year": -399,
-      "synopsis": "On his way to be charged, Socrates asks a confident priest what piety is — and every definition the priest offers falls apart.",
+      "synopsis": "On his way to answer the charge of impiety, Socrates asks a confident priest what piety is. Every definition fails, and his question — is the pious loved by the gods because it is pious, or pious because they love it? — is still discussed.",
+      "excerpt": "EUTHYPHRO: Yes, I should say that what all the gods love is pious and holy, and the opposite which they all hate, impious. SOCRATES: Ought we to enquire into the truth of this, Euthyphro, or simply to accept the mere statement on our own authority and that of others? What do you say? EUTHYPHRO: We should enquire; and I believe that the statement will stand the test of enquiry. SOCRATES: We shall know better, my good friend, in a little while. The point which I should first wish to understand is whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.",
       "url": "https://www.gutenberg.org/ebooks/1642"
     },
     {
       "title": "Apology (by Plato)",
       "year": -399,
-      "synopsis": "Socrates' defence at his trial in 399 BC: the oracle, his mission of questioning, and his refusal to stop philosophising even to save his life.",
-      "excerpt": "I am better off than he is,—for he knows nothing, and thinks that he knows; I neither know nor think that I know.",
+      "synopsis": "Plato’s version of Socrates’ defence at his trial in 399 BC: the oracle, his mission of questioning, his refusal to stop philosophising even to save his life, and his calm acceptance of the death sentence.",
+      "excerpt": "For if I tell you that to do as you say would be a disobedience to the God, and therefore that I cannot hold my tongue, you will not believe that I am serious; and if I say again that daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and that the unexamined life is not worth living, you are still less likely to believe me. Yet I say what is true, although a thing of which it is hard for me to persuade you.",
       "url": "https://www.gutenberg.org/ebooks/1656",
       "text": "apology"
     },
     {
       "title": "Crito (by Plato)",
       "year": -399,
-      "synopsis": "In prison, an old friend begs Socrates to escape. Socrates argues that he must not answer injustice with injustice by breaking the laws of Athens.",
+      "synopsis": "In prison, an old friend begs Socrates to escape. Socrates argues that one must never do wrong, even in return for a wrong, and imagines the Laws of Athens explaining why he should not break them.",
+      "excerpt": "Are all our former admissions which were made within a few days to be thrown away? And have we, at our age, been earnestly discoursing with one another all our life long only to discover that we are no better than children? Or, in spite of the opinion of the many, and in spite of consequences whether better or worse, shall we insist on the truth of what was then said, that injustice is always an evil and dishonour to him who acts unjustly?",
       "url": "https://www.gutenberg.org/ebooks/1657"
+    },
+    {
+      "title": "Symposium (by Plato)",
+      "year": -385,
+      "synopsis": "Speeches in praise of love at a drinking party, ending with Alcibiades’ portrait of Socrates — his endurance, his courage at Potidaea and Delium, and the power of his words to shame and move.",
+      "excerpt": "For he makes me confess that I ought not to live as I do, neglecting the wants of my own soul, and busying myself with the concerns of the Athenians; therefore I hold my ears and tear myself away from him. And he is the only person who ever made me ashamed, which you might think not to be in my nature, and there is no one else who does the same.",
+      "url": "https://www.gutenberg.org/ebooks/1600"
+    },
+    {
+      "title": "Phaedo (by Plato)",
+      "year": -380,
+      "synopsis": "Socrates’ last day in prison, spent arguing for the immortality of the soul, followed by the account of his death. It is Plato’s most influential picture of the philosopher who does not fear dying.",
+      "excerpt": "He was beginning to grow cold about the groin, when he uncovered his face, for he had covered himself up, and said--they were his last words--he said: Crito, I owe a cock to Asclepius; will you remember to pay the debt? The debt shall be paid, said Crito; is there anything else? There was no answer to this question; but in a minute or two a movement was heard, and the attendants uncovered him; his eyes were set, and Crito closed his eyes and mouth. Such was the end, Echecrates, of our friend; concerning whom I may truly say, that of all the men of his time whom I have known, he was the wisest and justest and best.",
+      "url": "https://www.gutenberg.org/ebooks/1658"
+    },
+    {
+      "title": "Memorabilia (by Xenophon)",
+      "year": 0,
+      "synopsis": "Xenophon’s defence and recollections of Socrates: a refutation of the charges, followed by conversations in which Socrates gives practical advice on piety, self-control, friendship and public life. It is the main alternative to Plato’s portrait.",
+      "excerpt": "Capable of reasonably setting forth and defining moral questions, he was also able to test others, and where they erred, to cross-examine and convict them, and so to impel and guide them in the path of virtue and noble manhood. With these characteristics, he seemed to be the very impersonation of human perfection and happiness.",
+      "url": "https://www.gutenberg.org/ebooks/1177"
     }
   ]
 }
