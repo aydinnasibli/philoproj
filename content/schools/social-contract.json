@@ -1,0 +1,37 @@
+{
+  "slug": "social-contract",
+  "title": "Social Contract Theory",
+  "status": "published",
+  "eraRange": "c. 1651 – 1778",
+  "startYear": 1651,
+  "tagline": "Government by consent",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "hobbes",
+      "key": true
+    },
+    {
+      "thinker": "locke",
+      "key": true
+    },
+    {
+      "thinker": "rousseau",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Political authority rests on the agreement of the governed, not on nature or divine right.",
+    "Picturing a state of nature without government shows what government is for.",
+    "Human beings are by nature free and equal; no one is born subject to another.",
+    "Laws bind because those who obey them have, in some sense, authorised them.",
+    "A just order is one that free and reasonable people could agree to."
+  ],
+  "description": [
+    "Social contract theory holds that political authority is not given by nature or by God but rests on an agreement among those who live under it. The idea is old — Glaucon sketches a version of it in Plato's Republic — but it became the leading account of the state in the seventeenth and eighteenth centuries, in the work of Thomas Hobbes, John Locke and Jean-Jacques Rousseau.",
+    "Each began from a ‘state of nature’ without government. For Hobbes, in Leviathan (1651), it is a war of every man against every man, in which life is ‘solitary, poore, nasty, brutish, and short’, so people authorise an undivided sovereign to keep the peace. For Locke, in the Two Treatises of Government (1689), people already have natural rights to life, liberty and property; they set up government by consent to protect them and may resist one that betrays its trust. Rousseau's The Social Contract (1762) asks how people can live under law and stay free, and answers that each must obey the general will, the law that citizens together give themselves.",
+    "Locke's arguments shaped the American Declaration of Independence, and Rousseau's were invoked throughout the French Revolution. Hume objected in ‘Of the Original Contract’ (1748) that almost every government began in conquest or usurpation, not consent; Kant replied that the contract is not a historical event but an idea of reason, a test of whether a whole people could have agreed to a law. John Rawls revived the tradition in A Theory of Justice (1971), asking which principles people would choose behind a ‘veil of ignorance’."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "utilitarianism",
+  "title": "Utilitarianism",
+  "status": "published",
+  "eraRange": "1789 onward",
+  "startYear": 1789,
+  "tagline": "The greatest happiness",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "mill",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "An action is right in so far as it promotes happiness, wrong in so far as it produces the reverse.",
+    "Happiness is pleasure and the absence of pain.",
+    "Everyone's happiness counts, and counts equally.",
+    "Pleasures differ in quality as well as quantity.",
+    "Laws and institutions should be judged by their effects on human welfare."
+  ],
+  "description": [
+    "Utilitarianism is the moral theory that the right action is the one that produces the most happiness, counting everyone's happiness equally. Francis Hutcheson and David Hume had already made usefulness a mark of virtue, but the classical theory begins with Jeremy Bentham's An Introduction to the Principles of Morals and Legislation (1789), which opens by declaring that nature has placed mankind under ‘two sovereign masters, pain and pleasure’.",
+    "Bentham, a legal reformer, wanted a science of legislation: laws and punishments were to be judged by their effects on the pleasures and pains of everyone they touched, each person counting for one and no one for more than one. John Stuart Mill, brought up by his father James Mill as a follower of Bentham, gave the theory its best-known defence in Utilitarianism (1861). He argued that pleasures differ in quality as well as quantity — ‘better to be Socrates dissatisfied than a fool satisfied’ — and that justice is the name for the most important social utilities, which is why its rules bind so strongly.",
+    "Henry Sidgwick's The Methods of Ethics (1874) gave the classical theory its most careful statement. In the twentieth century utilitarianism became one branch of a wider family of ‘consequentialist’ theories, divided over whether to judge single acts or general rules, and Peter Singer used it to argue for the claims of animals and of the world's poor. Critics from Kant's followers to John Rawls reply that adding up happiness ignores the separateness of persons and can sacrifice the few to the many."
+  ]
+}

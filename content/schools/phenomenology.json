@@ -1,0 +1,39 @@
+{
+  "slug": "phenomenology",
+  "title": "Phenomenology",
+  "status": "published",
+  "eraRange": "1900 onward",
+  "startYear": 1900,
+  "tagline": "To the things themselves",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "heidegger",
+      "key": true
+    },
+    {
+      "thinker": "sartre",
+      "key": false
+    },
+    {
+      "thinker": "arendt",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "existentialism"
+  ],
+  "coreIdeas": [
+    "Philosophy should describe experience as it is lived, before any theory about it.",
+    "Consciousness is intentional: it is always consciousness of something.",
+    "Setting aside our assumptions about the world lets us study how things show themselves.",
+    "We are first of all engaged in a world, not minds looking out at objects.",
+    "The body, time and other people shape every experience."
+  ],
+  "description": [
+    "Phenomenology is the study of experience as it is lived, from the first-person point of view. It was founded by Edmund Husserl (1859–1938), whose Logical Investigations (1900–01) called philosophy back ‘to the things themselves’. From his teacher Franz Brentano he took the idea that consciousness is always directed at something — its ‘intentionality’ — and in Ideas I (1913) he proposed to ‘bracket’ the question of whether the world exists as we take it to, so as to describe how things appear in perceiving, remembering and judging.",
+    "Martin Heidegger, Husserl's assistant at Freiburg, turned the method from consciousness to existence: Being and Time (1927), dedicated to Husserl, describes human beings as already involved in a world of things, tasks and other people, and uses that description to ask what it means to be. Jean-Paul Sartre, who studied Husserl in Berlin in 1933–34, subtitled Being and Nothingness (1943) an essay in phenomenological ontology, and Maurice Merleau-Ponty's Phenomenology of Perception (1945) put the lived body at the centre of experience. Hannah Arendt, Heidegger's student, brought the method to political life.",
+    "Phenomenology gave existentialism its method and much of its vocabulary. Through Heidegger it led to the hermeneutics of Hans-Georg Gadamer and the deconstruction of Jacques Derrida, who began as a reader of Husserl, while Max Scheler, Edith Stein and Emmanuel Levinas extended it to value, empathy and ethics. It remains at the core of what is called ‘continental’ philosophy."
+  ]
+}

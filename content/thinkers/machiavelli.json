@@ -70,7 +70,7 @@
       "year": 1531,
       "synopsis": "A long commentary on the first ten books of Livy’s history of Rome, used to draw general lessons about founding, ordering and preserving free states. It is the fullest statement of Machiavelli’s republicanism and of his view that civic conflict, properly channelled, sustains liberty.",
       "url": "https://www.gutenberg.org/ebooks/10827",
-      "excerpt": "I maintain that those who condemn these dissensions between the nobles and the commons, condemn what was the prime cause of Rome becoming free; and give more heed to the clamour and din which these occasioned, than to the good results which followed from them; not considering that in every republic there are two conflicting factions, that of the people and that of the nobles, and that all the laws which are favourable to freedom result from the opposition of these parties to one another."
+      "excerpt": "And looking to the other circumstances of this city, I affirm that those who condemn these dissensions between the nobles and the commons, condemn what was the prime cause of Rome becoming free; and give more heed to the tumult and uproar wherewith these dissensions were attended, than to the good results which followed from them; not reflecting that while in every republic there are two conflicting factions, that of the people and that of the nobles, it is in this conflict that all laws favourable to freedom have their origin, as may readily be seen to have been the case in Rome."
     },
     {
       "title": "Florentine Histories",
@@ -82,8 +82,9 @@
     {
       "title": "The Art of War",
       "year": 1521,
-      "synopsis": "A dialogue, set in the Rucellai gardens, in which the condottiere Fabrizio Colonna argues for armies of citizen soldiers modelled on those of Rome. It was the only major prose work by Machiavelli printed in his lifetime.",
-      "url": "https://www.gutenberg.org/ebooks/15772"
+      "synopsis": "A dialogue, set in the Rucellai gardens, in which the condottiere Fabrizio Colonna argues for armies of citizen soldiers modelled on those of Rome. It was the only one of his political or historical works printed in his lifetime; the linked volume gives Peter Whitehorne’s English translation of 1560.",
+      "url": "https://www.gutenberg.org/ebooks/15772",
+      "excerpt": "But if thei should consider thauncient orders, there should nothing be founde more united, more confirmable, and that of necessitie ought to love so much the one the other, as these: for as muche as all the artes that are ordeined in a common weale, in regarde or respecte of common profite of menne, all the orders made in the same, to live with feare of the Lawe, and of God should be vaine, if by force of armes their defence wer not prepared, which, well ordeined, doe maintain those also whiche be not well ordeined."
     },
     {
       "title": "The Mandrake",
@@ -95,7 +96,7 @@
       "year": 1520,
       "synopsis": "A short, partly invented life of the fourteenth-century ruler of Lucca, written in 1520 and dedicated to two friends from the Rucellai circle. It portrays an ideal of a self-made leader whose rise depended on virtù and fortune.",
       "url": "https://www.gutenberg.org/ebooks/1232",
-      "excerpt": "It appears, dear Zanobi and Luigi, a wonderful thing to those who have considered the matter, that all men, or the larger number of them, who have performed great deeds in the world, and excelled all others in their day, have had their birth and beginning in baseness and obscurity; or have been aided by Fortune in some outrageous way."
+      "excerpt": "It appears, dearest Zanobi and Luigi, a wonderful thing to those who have considered the matter, that all men, or the larger number of them, who have performed great deeds in the world, and excelled all others in their day, have had their birth and beginning in baseness and obscurity; or have been aggrieved by Fortune in some outrageous way. They have either been exposed to the mercy of wild beasts, or they have had so mean a parentage that in shame they have given themselves out to be sons of Jove or of some other deity."
     }
   ]
 }

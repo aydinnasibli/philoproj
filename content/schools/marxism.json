@@ -1,0 +1,29 @@
+{
+  "slug": "marxism",
+  "title": "Marxism",
+  "status": "published",
+  "eraRange": "1848 onward",
+  "startYear": 1848,
+  "tagline": "History as class struggle",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "marx",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "The way a society produces its material life shapes its law, politics and ideas.",
+    "History is driven by struggles between classes with opposed economic interests.",
+    "Under capitalism workers are exploited and estranged from what they make.",
+    "Capitalism's own contradictions prepare its replacement by a classless society.",
+    "The point of philosophy is not only to interpret the world but to change it."
+  ],
+  "description": [
+    "Marxism is the body of thought founded by Karl Marx and Friedrich Engels, who began their lifelong partnership in Paris in 1844. Its first public statement was the Manifesto of the Communist Party (1848), which declared that all written history is ‘the history of class struggles’; its fullest theoretical work is Marx's Capital, whose first volume appeared in 1867.",
+    "Marx took from Hegel the idea that history develops through conflict, but held that its motor is material, not spiritual: the way people produce their means of life shapes their law, politics, religion and philosophy, and each way of producing divides society into opposed classes. Under capitalism workers own nothing but their capacity to labour, and the profit their employers keep is unpaid labour, or ‘surplus value’. Marx expected capitalism's recurring crises to unite the working class and bring a revolution leading to a classless, communist society.",
+    "After Marx's death in 1883, Engels and the parties of the Second International made Marxism the doctrine of the European labour movement. Lenin's version guided the Russian Revolution of 1917 and became the official creed of the Soviet Union and other communist states. In the West, György Lukács, Antonio Gramsci and the Frankfurt School revived its philosophical side, and its ideas of class, ideology and alienation passed into history, sociology and literary criticism."
+  ]
+}

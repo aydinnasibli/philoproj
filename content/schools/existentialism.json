@@ -17,6 +17,10 @@
       "key": false
     },
     {
+      "thinker": "heidegger",
+      "key": false
+    },
+    {
       "thinker": "sartre",
       "key": true
     },
@@ -36,6 +40,6 @@
   "description": [
     "Existentialism is a family of philosophies that begin from the concrete situation of the individual human being — who exists, chooses and dies — rather than from abstract systems. The name was coined in the 1940s and taken up by Jean-Paul Sartre, but the movement looked back to two nineteenth-century forerunners: Kierkegaard, who insisted that truth must be lived, and Nietzsche, who confronted the death of God.",
     "Its central claim, in Sartre's phrase, is that ‘existence precedes essence’: there is no fixed human nature or God-given purpose, so we must make ourselves through our choices. This freedom brings anxiety and responsibility, and fleeing from it is ‘bad faith’. Existentialists wrote about anguish, absurdity, authenticity, death and our relations with others — often in novels and plays as well as treatises.",
-    "In post-war Paris it became an intellectual fashion centred on Sartre, Simone de Beauvoir, Albert Camus and Maurice Merleau-Ponty, closely linked to the phenomenology of Husserl and Heidegger. Beauvoir's The Second Sex turned its tools on the situation of women. Its influence spread into theology, psychotherapy, literature and film."
+    "In post-war Paris it became an intellectual fashion centred on Sartre, Simone de Beauvoir, Albert Camus and Maurice Merleau-Ponty, closely linked to the phenomenology of Husserl and Heidegger, whose Being and Time (1927) supplied much of its vocabulary, though Heidegger himself rejected the label. Beauvoir's The Second Sex turned its tools on the situation of women. Its influence spread into theology, psychotherapy, literature and film."
   ]
 }
