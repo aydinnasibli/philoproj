@@ -9,6 +9,7 @@
  *
  * Content = eras, thinkers, connections, schools, learning paths (+ their portraits in Blob).
  * It is fully replaced on every run. Run `npm run db:migrate` first.
+ * Replacing the thinkers also deletes the reader's books: run `npm run texts:import` afterwards.
  */
 
 import { neon } from "@neondatabase/serverless";
@@ -17,6 +18,7 @@ import { drizzle } from "drizzle-orm/neon-http";
 import { eq, inArray, isNotNull } from "drizzle-orm";
 import type { BatchItem } from "drizzle-orm/batch";
 import * as t from "../schema";
+import { mergeSources } from "../texts/works";
 import { mediaPathname, mediaUrl, PORTRAIT_FOLDER } from "../../lib/media";
 import {
   CONVERSATIONS,
@@ -205,9 +207,9 @@ async function seedContent() {
         networkY: netPos.get(p.slug)!.y,
         shortSummary: p.shortSummary,
         fullBiography: p.fullBiography,
-        importantWorks: p.importantWorks,
+        // The seed still lists free copies as "primary sources"; they live on the works now.
+        importantWorks: mergeSources(p.importantWorks, p.primarySources),
         keyTakeaways: p.keyTakeaways,
-        primarySources: p.primarySources,
       })),
     ),
     db.insert(t.philosopherLinks).values([

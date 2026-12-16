@@ -19,8 +19,8 @@ import {
 } from "./form-kit";
 import { buttonClass, Field, Section, Select, TextArea, TextInput } from "./ui";
 
-type Work = { title: string; year: string; synopsis: string };
-type Source = PhilosopherInput["primarySources"][number];
+type Work = Omit<PhilosopherInput["importantWorks"][number], "year"> & { year: string };
+const EMPTY_WORK: Work = { title: "", year: "", synopsis: "", excerpt: "", url: "", text: "" };
 
 type FormState = Omit<
   PhilosopherInput,
@@ -70,10 +70,13 @@ export default function PhilosopherForm({
   initial,
   eras,
   philosophers,
+  texts,
 }: {
   initial: PhilosopherInput;
   eras: Option[];
   philosophers: Option[];
+  /** Books imported for this thinker's reader, to attach to a work. */
+  texts: { slug: string; title: string }[];
 }) {
   const [form, setForm] = useState<FormState>(() => toState(initial));
   const [slugTouched, setSlugTouched] = useState(Boolean(initial.id));
@@ -198,117 +201,73 @@ export default function PhilosopherForm({
         </Field>
       </Section>
 
-      <Section title="Important works">
-        {form.importantWorks.map((work, i) => (
-          <div key={i} className="grid gap-3 rounded-sm border border-zinc-200 p-3 dark:border-stone-800">
-            <div className="grid gap-3 sm:grid-cols-[1fr_8rem]">
-              <Field label="Title" htmlFor={`work-${i}-title`}>
-                <TextInput
-                  id={`work-${i}-title`}
-                  value={work.title}
-                  onChange={(e) =>
-                    set(
-                      "importantWorks",
-                      form.importantWorks.map((w, j) => (j === i ? { ...w, title: e.target.value } : w)),
-                    )
-                  }
-                />
-              </Field>
-              <Field label="Year" htmlFor={`work-${i}-year`}>
-                <TextInput
-                  id={`work-${i}-year`}
-                  inputMode="numeric"
-                  value={work.year}
-                  onChange={(e) =>
-                    set(
-                      "importantWorks",
-                      form.importantWorks.map((w, j) => (j === i ? { ...w, year: e.target.value } : w)),
-                    )
-                  }
-                />
-              </Field>
-            </div>
-            <Field label="Synopsis" htmlFor={`work-${i}-synopsis`}>
-              <TextArea
-                id={`work-${i}-synopsis`}
-                rows={3}
-                value={work.synopsis}
-                onChange={(e) =>
-                  set(
-                    "importantWorks",
-                    form.importantWorks.map((w, j) => (j === i ? { ...w, synopsis: e.target.value } : w)),
-                  )
-                }
-              />
-            </Field>
-            <div className="flex items-center gap-2">
-              <MoveButtons
-                index={i}
-                length={form.importantWorks.length}
-                onMove={(a, b) => set("importantWorks", move(form.importantWorks, a, b))}
-              />
-              <button
-                type="button"
-                className={buttonClass.ghost}
-                onClick={() => set("importantWorks", form.importantWorks.filter((_, j) => j !== i))}
-              >
-                Remove work
-              </button>
-            </div>
-          </div>
-        ))}
-        <div>
-          <button
-            type="button"
-            className={buttonClass.secondary}
-            onClick={() => set("importantWorks", [...form.importantWorks, { title: "", year: "", synopsis: "" }])}
-          >
-            Add work
-          </button>
-        </div>
-      </Section>
-
-      <Section title="Primary sources" description="Public-domain texts readers can open, e.g. Project Gutenberg or Perseus.">
-        {form.primarySources.map((source, i) => {
-          const update = (patch: Partial<Source>) =>
+      <Section
+        title="Works"
+        description="Each work can carry a short excerpt, a link to a free copy elsewhere, and a full text to read in the app (imported with npm run texts:import)."
+      >
+        {form.importantWorks.map((work, i) => {
+          const update = (patch: Partial<Work>) =>
             set(
-              "primarySources",
-              form.primarySources.map((s, j) => (j === i ? { ...s, ...patch } : s)),
+              "importantWorks",
+              form.importantWorks.map((w, j) => (j === i ? { ...w, ...patch } : w)),
             );
           return (
             <div key={i} className="grid gap-3 rounded-sm border border-zinc-200 p-3 dark:border-stone-800">
-              <div className="grid gap-3 sm:grid-cols-2">
-                <Field label="Title" htmlFor={`src-${i}-title`}>
-                  <TextInput id={`src-${i}-title`} value={source.title} onChange={(e) => update({ title: e.target.value })} />
+              <div className="grid gap-3 sm:grid-cols-[1fr_8rem]">
+                <Field label="Title" htmlFor={`work-${i}-title`}>
+                  <TextInput id={`work-${i}-title`} value={work.title} onChange={(e) => update({ title: e.target.value })} />
                 </Field>
-                <Field label="Link" htmlFor={`src-${i}-url`}>
+                <Field label="Year" htmlFor={`work-${i}-year`}>
                   <TextInput
-                    id={`src-${i}-url`}
+                    id={`work-${i}-year`}
+                    inputMode="numeric"
+                    value={work.year}
+                    onChange={(e) => update({ year: e.target.value })}
+                  />
+                </Field>
+              </div>
+              <Field label="Synopsis" htmlFor={`work-${i}-synopsis`}>
+                <TextArea id={`work-${i}-synopsis`} rows={3} value={work.synopsis} onChange={(e) => update({ synopsis: e.target.value })} />
+              </Field>
+              <Field label="Featured excerpt (optional)" htmlFor={`work-${i}-excerpt`}>
+                <TextArea id={`work-${i}-excerpt`} rows={2} value={work.excerpt} onChange={(e) => update({ excerpt: e.target.value })} />
+              </Field>
+              <div className="grid gap-3 sm:grid-cols-2">
+                <Field label="Read in the app" hint="Shows a “Read it here” button." htmlFor={`work-${i}-text`}>
+                  <Select id={`work-${i}-text`} value={work.text} onChange={(e) => update({ text: e.target.value })}>
+                    <option value="">No full text</option>
+                    {texts.map((t) => (
+                      <option key={t.slug} value={t.slug}>
+                        {t.title}
+                      </option>
+                    ))}
+                    {work.text && !texts.some((t) => t.slug === work.text) && (
+                      <option value={work.text}>{work.text} (not imported)</option>
+                    )}
+                  </Select>
+                </Field>
+                <Field label="Free copy elsewhere (optional)" hint="Used when there is no full text here." htmlFor={`work-${i}-url`}>
+                  <TextInput
+                    id={`work-${i}-url`}
                     type="url"
                     placeholder="https://"
-                    value={source.url}
+                    value={work.url}
                     onChange={(e) => update({ url: e.target.value })}
                   />
                 </Field>
               </div>
-              <Field label="Description" htmlFor={`src-${i}-desc`}>
-                <TextArea id={`src-${i}-desc`} rows={2} value={source.description} onChange={(e) => update({ description: e.target.value })} />
-              </Field>
-              <Field label="Featured excerpt (optional)" htmlFor={`src-${i}-excerpt`}>
-                <TextArea id={`src-${i}-excerpt`} rows={3} value={source.excerpt} onChange={(e) => update({ excerpt: e.target.value })} />
-              </Field>
               <div className="flex items-center gap-2">
                 <MoveButtons
                   index={i}
-                  length={form.primarySources.length}
-                  onMove={(a, b) => set("primarySources", move(form.primarySources, a, b))}
+                  length={form.importantWorks.length}
+                  onMove={(a, b) => set("importantWorks", move(form.importantWorks, a, b))}
                 />
                 <button
                   type="button"
                   className={buttonClass.ghost}
-                  onClick={() => set("primarySources", form.primarySources.filter((_, j) => j !== i))}
+                  onClick={() => set("importantWorks", form.importantWorks.filter((_, j) => j !== i))}
                 >
-                  Remove source
+                  Remove work
                 </button>
               </div>
             </div>
@@ -318,9 +277,9 @@ export default function PhilosopherForm({
           <button
             type="button"
             className={buttonClass.secondary}
-            onClick={() => set("primarySources", [...form.primarySources, { title: "", url: "", description: "", excerpt: "" }])}
+            onClick={() => set("importantWorks", [...form.importantWorks, EMPTY_WORK])}
           >
-            Add source
+            Add work
           </button>
         </div>
       </Section>

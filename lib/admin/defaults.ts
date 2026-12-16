@@ -19,7 +19,6 @@ export const EMPTY_PHILOSOPHER: PhilosopherInput = {
   avatarUrl: "",
   importantWorks: [],
   keyTakeaways: [],
-  primarySources: [],
   mentors: [],
   students: [],
   influencedBy: [],

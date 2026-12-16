@@ -68,20 +68,16 @@ export const philosopherInput = z.object({
         title: required("Work title", 300),
         year: z.number().int().min(-5000).max(3000),
         synopsis: text(5000),
+        /** A short passage shown with the work. */
+        excerpt: text(5000),
+        /** Where a free copy can be read elsewhere. */
+        url: httpUrl,
+        /** The slug of an imported text (db/texts) to read in the app; empty for none. */
+        text: z.string().max(120).regex(/^([a-z0-9]+(-[a-z0-9]+)*)?$/, "Choose a text from the list"),
       }),
     )
     .max(50),
   keyTakeaways: z.array(required("Takeaway", 500)).max(30),
-  primarySources: z
-    .array(
-      z.object({
-        title: required("Source title", 300),
-        url: httpUrl,
-        description: text(2000),
-        excerpt: text(5000),
-      }),
-    )
-    .max(30),
   /** Teachers of this thinker. */
   mentors: linkList,
   /** People this thinker taught. */

@@ -2,7 +2,7 @@
 
 import { useRef, useState, type ReactNode } from "react";
 
-/* Life / Ideas / Works / Read the original on the thinker page: an ARIA tab set
+/* Life / Ideas / Works on the thinker page: an ARIA tab set
  * with arrow-key, Home and End movement. Panels are rendered on the server and only shown or hidden here. */
 
 export type ThinkerTab = { id: string; label: string; count?: number; content: ReactNode };

@@ -4,9 +4,10 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
+import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
 import { lastName, shortName } from "@/lib/thinker-names";
+import { readingTime } from "@/lib/reading-time";
 import ViewTracker from "@/components/profile/ViewTracker";
 import ShareButton from "@/components/profile/ShareButton";
 import SourceExcerpt from "@/components/profile/SourceExcerpt";
@@ -59,7 +60,7 @@ function fmtSpan(a: number, b: number): string {
   return b < 1000 ? `${a}–${b} AD` : `${a}–${b}`;
 }
 
-/** Where a primary source can be read, from its link ("Project Gutenberg", or the site's name). */
+/** Where a free copy can be read, from its link ("Project Gutenberg", or the site's name). */
 function sourceHost(url: string): string {
   try {
     const host = new URL(url).hostname.replace(/^www\./, "");
@@ -203,46 +204,47 @@ export default async function PhilosopherPage({ params }: Props) {
     });
   }
   if (works.length) {
+    const readable = works.some((w) => w.read);
     tabs.push({
       id: "works",
       label: "Works",
       count: works.length,
       content: (
-        <ol className="works">
-          {works.map((w) => (
-            <li key={w.title}>
-              <span className="yr">{w.year ? (w.year < 0 ? `${-w.year} BC` : `${w.year}`) : ""}</span>
-              <div><h3>{w.title}</h3>{w.synopsis && <p>{w.synopsis}</p>}</div>
-            </li>
-          ))}
-        </ol>
-      ),
-    });
-  }
-  if (p.primarySources.length) {
-    tabs.push({
-      id: "read",
-      label: "Read the original",
-      content: (
         <>
-          {p.primarySources.map((s, i) => (
-            <div key={s.title + i} className="source">
-              <div>
-                <h3>{s.title}</h3>
-                {s.url && sourceHost(s.url) && <p className="via">Free to read via {sourceHost(s.url)}</p>}
-                {s.description && <p>{s.description}</p>}
-                {s.excerpt && <div className="mt-4"><SourceExcerpt excerpt={s.excerpt} author={p.name} /></div>}
-              </div>
-              {s.url && (
-                <a className="btn ghost" href={s.url} target="_blank" rel="noopener noreferrer">
-                  Open the text
-                  <ExternalLink size={15} strokeWidth={1.6} aria-hidden="true" />
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
-              )}
-            </div>
-          ))}
-          <p className="panel-note">Public-domain translations open on the source’s own site.</p>
+          <ol className="works">
+            {works.map((w) => (
+              <li key={w.title}>
+                <span className="yr">{w.year ? (w.year < 0 ? `${-w.year} BC` : `${w.year}`) : ""}</span>
+                <div>
+                  <h3>{w.title}</h3>
+                  {w.synopsis && <p>{w.synopsis}</p>}
+                  {w.excerpt && <div className="w-excerpt"><SourceExcerpt excerpt={w.excerpt} author={p.name} /></div>}
+                  {w.read ? (
+                    <div className="w-read">
+                      <Link className="btn ghost" href={w.read.href}>
+                        <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
+                        Read it here
+                      </Link>
+                      <span className="via">
+                        Full text{w.read.translator ? `, translated by ${w.read.translator}` : ""} · about {readingTime(w.read.words)}
+                      </span>
+                    </div>
+                  ) : (
+                    w.url && sourceHost(w.url) && (
+                      <div className="w-read">
+                        <a className="btn ghost" href={w.url} target="_blank" rel="noopener noreferrer">
+                          Read on {sourceHost(w.url)}
+                          <ExternalLink size={15} strokeWidth={1.6} aria-hidden="true" />
+                          <span className="sr-only">(opens in a new tab)</span>
+                        </a>
+                      </div>
+                    )
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
+          {readable && <p className="panel-note">Full texts are public-domain translations from Project Gutenberg.</p>}
         </>
       ),
     });

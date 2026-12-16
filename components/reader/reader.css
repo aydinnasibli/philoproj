@@ -1,0 +1,90 @@
+/* The in-app reader: a book's contents page and its chapter pages. Built on the thinker page's
+ * tokens and atoms (thinker-page.css, scoped under .tp), so colours and dark mode follow. */
+
+.rd { --measure: var(--container-measure, 44rem); padding-bottom: clamp(72px, 8vw, 140px); }
+
+/* Progress through the chapter: a hairline under the mobile top bar, or at the top of the window. */
+.rd-progress { position: sticky; top: var(--mobile-header-h); z-index: 30; height: 2px; margin-inline: calc(-1 * var(--spacing-gutter)); background: transparent; }
+.rd-progress div { height: 100%; background: var(--ink-2); transform: scaleX(0); transform-origin: 0 50%; }
+@media (min-width: 768px) { .rd-progress { top: 0; } }
+
+.rd .rd-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0; margin: 14px 0 0; font-size: 14px; letter-spacing: 0.02em; color: var(--meta); }
+.rd .rd-meta span + span::before { content: "·"; margin: 0 10px; color: var(--sep); }
+
+/* ---------- Contents page ---------- */
+.rd-book { display: flex; flex-direction: column; align-items: center; text-align: center; max-width: var(--measure); margin: clamp(36px, 5vw, 80px) auto clamp(40px, 4.4vw, 64px); }
+.rd-book h1 { font-style: italic; font-size: clamp(44px, 4.6vw, 84px); line-height: 0.98; letter-spacing: -0.02em; margin: 14px 0 0; text-wrap: balance; color: var(--ink); }
+.rd-acts { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 30px; }
+.rd-place { font-size: 14px; color: var(--meta); max-width: 40ch; line-height: 1.5; }
+.rd-place b { font-weight: 500; color: var(--ink-2); }
+.rd-place a { color: var(--ink-2); text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.25); text-underline-offset: 3px; }
+.rd-place a:hover { text-decoration-color: currentColor; }
+
+.rd-contents { max-width: var(--measure); margin: 0 auto; }
+.rd-contents > h2 { display: block; margin: 0 0 8px; padding-bottom: 12px; border-bottom: 1px solid rgb(var(--ink-rgb) / 0.12); }
+.rd-group + .rd-group { margin-top: 26px; }
+.rd-group h3 { margin: 22px 0 4px; font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--ink); }
+.rd-group ol { list-style: none; margin: 0; padding: 0; }
+.rd-group li + li { border-top: 1px solid var(--line); }
+.rd-group a { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; min-height: 48px; padding: 12px 2px; }
+.rd-group a:hover .t { text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.3); text-underline-offset: 3px; }
+.rd-group .t { font-family: var(--serif); font-size: 19px; line-height: 1.35; color: var(--ink-2); }
+.rd-group .t small { display: block; margin-top: 2px; font-family: var(--sans); font-size: 12px; letter-spacing: 0.02em; color: var(--meta); }
+.rd-group .m { flex: none; font-size: 12.5px; color: var(--meta); white-space: nowrap; }
+
+.rd-front { margin-top: 26px; border-top: 1px solid rgb(var(--ink-rgb) / 0.12); }
+.rd-front summary { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 2px; cursor: pointer; list-style: none; }
+.rd-front summary::-webkit-details-marker { display: none; }
+.rd-front summary::before { content: "+"; flex: none; width: 1em; font-size: 20px; line-height: 1; color: var(--meta); }
+.rd-front[open] summary::before { content: "−"; }
+.rd-front summary:hover .t { text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.3); text-underline-offset: 3px; }
+.rd-front summary:focus-visible { outline: 2px solid var(--meta); outline-offset: 2px; }
+.rd-front ol { padding-left: calc(1em + 12px); }
+.rd-credit { max-width: var(--measure); margin: 40px auto 0; font-size: 13px; line-height: 1.55; color: var(--meta); }
+.rd-credit a { display: inline-flex; align-items: center; gap: 4px; color: var(--ink-2); text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.25); text-underline-offset: 3px; }
+
+/* ---------- Chapter page ---------- */
+.rd-chapter { max-width: var(--measure); margin: 0 auto; }
+.rd-chapter > header { text-align: center; margin: clamp(32px, 4.4vw, 72px) 0 clamp(36px, 4vw, 56px); }
+.rd-chapter h1 { font-style: italic; font-size: clamp(36px, 3.4vw, 60px); line-height: 1.05; letter-spacing: -0.015em; margin: 12px 0 0; text-wrap: balance; color: var(--ink); }
+
+.rd-text { font-family: var(--serif); font-size: var(--text); line-height: 1.72; color: var(--ink-2); hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+.rd-text p { margin: 0; }
+.rd-text p + p { text-indent: 1.4em; }
+.rd-text > :first-child { margin-top: 0; }
+.rd-text h2 { margin: 2.2em 0 0.8em; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.3em; line-height: 1.25; color: var(--ink); text-align: center; text-wrap: balance; }
+.rd-text h2 + p, .rd-text blockquote + p, .rd-text .verse + p, .rd-text .table + p, .rd-text .note + p { text-indent: 0; }
+.rd-text blockquote { margin: 1em 0 1em 1.4em; padding: 0; }
+.rd-text blockquote p { text-indent: 0; font-size: 0.94em; color: var(--ink-soft); }
+.rd-text .verse { margin: 1em 0 1em 1.4em; text-indent: 0; font-style: italic; color: var(--ink-soft); }
+.rd-text .table { margin: 1.2em 0; overflow-x: auto; border-radius: 3px; background: rgb(var(--ink-rgb) / 0.03); }
+.rd-text .table:focus-visible { outline: 2px solid var(--meta); outline-offset: 2px; }
+.rd-text .table pre { margin: 0; padding: 14px 16px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
+.rd-text .note { margin: 0.7em 0; padding-left: 1.4em; text-indent: 0; font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--meta); }
+.rd-text .note-n { display: inline-block; min-width: 1.4em; margin-left: -1.4em; font-variant-numeric: tabular-nums; color: var(--faint); }
+.rd-text .note + .note { margin-top: 0.4em; }
+.rd-text .mark { font-family: var(--sans); font-size: 0.62em; line-height: 0; color: var(--meta); padding-left: 1px; }
+
+.rd-next { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: var(--measure); margin: clamp(56px, 6vw, 96px) auto 0; padding-top: 28px; border-top: 1px solid rgb(var(--ink-rgb) / 0.12); }
+.rd-step { display: flex; flex-direction: column; gap: 6px; min-height: 44px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 4px; background: rgb(var(--paper-rgb) / 0.7); transition: border-color 0.18s var(--ease), background 0.18s var(--ease); }
+.rd-step:hover { border-color: rgb(var(--ink-rgb) / 0.22); background: var(--vellum); }
+.rd-step.next { text-align: right; align-items: flex-end; }
+.rd-step small { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--meta); }
+.rd-step span { font-family: var(--serif); font-style: italic; font-size: 19px; line-height: 1.3; color: var(--ink-2); }
+.rd-back { max-width: var(--measure); margin: 18px auto 0; text-align: center; }
+.rd-back a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; color: var(--meta); }
+.rd-back a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 640px) {
+  /* The meta line stacks rather than wrapping with a stray "·" at a line start. */
+  .rd .rd-meta { flex-direction: column; align-items: center; gap: 2px; }
+  .rd .rd-meta span + span::before { content: none; }
+  .rd-group .t { font-size: 17.5px; }
+  .rd-next { grid-template-columns: minmax(0, 1fr); }
+  .rd-step.next { order: -1; }
+  .rd-text p + p { text-indent: 1.1em; }
+  .rd-text blockquote, .rd-text .verse { margin-left: 0.9em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-step { transition: none; }
+}

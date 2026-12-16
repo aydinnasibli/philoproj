@@ -11,6 +11,7 @@ import {
   real,
   text,
   timestamp,
+  uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
 
@@ -39,7 +40,13 @@ const updatedAt = () =>
 
 /* ── JSON column shapes ────────────────────────────────────────────────── */
 
-export type ImportantWork = { title: string; year: number; synopsis: string };
+/**
+ * A work on the thinker page. `text` names a book in `texts` (by its slug, under the same thinker)
+ * that can be read in the app; `url` is where a free copy can be read elsewhere; `excerpt` is a short
+ * passage shown with the work. All three are optional: older rows were saved before they existed.
+ */
+export type ImportantWork = { title: string; year: number; synopsis: string; excerpt?: string; url?: string; text?: string };
+/** No longer read: these now live on the works (see ImportantWork). Kept until the column is dropped. */
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
 export type Marginalium = { id: string; text: string; createdAt: number };
 export type CustomTag = { name: string; color: string };
@@ -80,11 +87,64 @@ export const philosophers = pgTable(
     avatarUrl: text().notNull().default(""),
     importantWorks: jsonb().$type<ImportantWork[]>().notNull().default([]),
     keyTakeaways: jsonb().$type<string[]>().notNull().default([]),
+    /** Deprecated: moved into `importantWorks` (excerpt + url). The site no longer reads it; drop once the new code is live. */
     primarySources: jsonb().$type<PrimarySource[]>().notNull().default([]),
     createdAt: createdAt(),
     updatedAt: updatedAt(),
   },
   (t) => [index().on(t.status), index().on(t.eraId)],
+);
+
+/**
+ * A public-domain book stored in full so it can be read in the app, imported by `npm run texts:import`
+ * (see db/texts). A work on the thinker page points at it by `slug`; the reader lives at
+ * /philosophers/<thinker>/read/<slug>.
+ */
+export const texts = pgTable(
+  "texts",
+  {
+    id: uuid().primaryKey().defaultRandom(),
+    philosopherId: uuid()
+      .notNull()
+      .references(() => philosophers.id, { onDelete: "cascade" }),
+    slug: text().notNull(),
+    title: text().notNull(),
+    /** "Benjamin Jowett"; empty when the book was written in English. */
+    translator: text().notNull().default(""),
+    /** Where the text was taken from, for the credit line: "Project Gutenberg" and the book's page there. */
+    sourceName: text().notNull().default(""),
+    sourceUrl: text().notNull().default(""),
+    /** Words in the author's own text (from `startPosition` on). */
+    wordCount: integer().notNull().default(0),
+    /** The chapter the author's own text starts at, after a translator's introduction ("Start reading" goes here). */
+    startPosition: integer().notNull().default(1),
+    createdAt: createdAt(),
+    updatedAt: updatedAt(),
+  },
+  (t) => [uniqueIndex().on(t.philosopherId, t.slug)],
+);
+
+/**
+ * One chapter of a text, read one at a time. `body` is plain text in blocks split by a blank line:
+ * a block starting "## " is a heading inside the chapter, "> " lines are verse or a quotation
+ * (line breaks kept), "| " lines are a table kept in its columns, "^ " is a translator's note;
+ * anything else is a paragraph, with _italics_.
+ */
+export const textChapters = pgTable(
+  "text_chapters",
+  {
+    textId: uuid()
+      .notNull()
+      .references(() => texts.id, { onDelete: "cascade" }),
+    /** 1-based reading order; also the chapter's number in its URL. */
+    position: integer().notNull(),
+    /** The larger division the chapter sits in ("First Part"), shown as a group in the contents; empty if none. */
+    part: text().notNull().default(""),
+    title: text().notNull(),
+    body: text().notNull(),
+    wordCount: integer().notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.textId, t.position] })],
 );
 
 export const philosopherLinks = pgTable(

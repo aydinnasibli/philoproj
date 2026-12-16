@@ -106,14 +106,29 @@ export async function getPhilosopherForEdit(id: string): Promise<PhilosopherInpu
     shortSummary: p.shortSummary,
     fullBiography: p.fullBiography,
     avatarUrl: p.avatarUrl,
-    importantWorks: p.importantWorks,
+    importantWorks: p.importantWorks.map((w) => ({
+      title: w.title,
+      year: w.year,
+      synopsis: w.synopsis,
+      excerpt: w.excerpt ?? "",
+      url: w.url ?? "",
+      text: w.text ?? "",
+    })),
     keyTakeaways: p.keyTakeaways,
-    primarySources: p.primarySources,
     mentors: pick("mentorship", "incoming"),
     students: pick("mentorship", "outgoing"),
     influencedBy: pick("influence", "incoming"),
     influenced: pick("influence", "outgoing"),
   };
+}
+
+/** The books imported for a thinker's reader (npm run texts:import), to attach to their works. */
+export async function getTextOptions(philosopherId: string): Promise<{ slug: string; title: string }[]> {
+  return db
+    .select({ slug: t.texts.slug, title: t.texts.title })
+    .from(t.texts)
+    .where(eq(t.texts.philosopherId, philosopherId))
+    .orderBy(asc(t.texts.title));
 }
 
 /* ── Eras ── */

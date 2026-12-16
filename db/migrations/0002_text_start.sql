@@ -1,0 +1,1 @@
+ALTER TABLE "texts" ADD COLUMN "start_position" integer DEFAULT 1 NOT NULL;

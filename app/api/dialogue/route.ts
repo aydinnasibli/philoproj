@@ -26,7 +26,7 @@ function buildSystemPrompt(p: {
   hookQuote: string;
 }): string {
   const works = p.importantWorks
-    .map((w) => `${w.title} (${w.year})`)
+    .map((w) => (w.year ? `${w.title} (${w.year})` : w.title))
     .join(", ");
   const ideas = p.keyTakeaways.join("; ");
 

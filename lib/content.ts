@@ -13,6 +13,8 @@ import type {
   LearningPathStep,
   LineageNode,
   PhilosopherListItem,
+  ReaderChapter,
+  ReaderText,
   SchoolListItem,
   SchoolWithPhilosophers,
   ThinkerIndexItem,
@@ -305,7 +307,7 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
       )
       .orderBy(birthOrderOf(linkSource));
 
-  const [mentorRows, studentRows, influencedByRows, influencedRows, schoolRows] = await Promise.all([
+  const [mentorRows, studentRows, influencedByRows, influencedRows, schoolRows, textRows] = await Promise.all([
     linked("mentorship", "incoming"), // teachers
     linked("mentorship", "outgoing"), // students
     linked("influence", "incoming"),
@@ -316,7 +318,12 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
       .innerJoin(t.schools, and(eq(t.schools.id, t.schoolMembers.schoolId), published(t.schools.status)))
       .where(eq(t.schoolMembers.philosopherId, philosopher.id))
       .orderBy(schoolOrder),
+    db
+      .select({ slug: t.texts.slug, wordCount: t.texts.wordCount, translator: t.texts.translator })
+      .from(t.texts)
+      .where(eq(t.texts.philosopherId, philosopher.id)),
   ]);
+  const textBySlug = new Map(textRows.map((r) => [r.slug, r]));
 
   const toRef = (r: (typeof mentorRows)[number]) => ({
     _id: r.id,
@@ -339,9 +346,20 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     shortSummary: philosopher.shortSummary,
     fullBiography: philosopher.fullBiography,
     avatarUrl: philosopher.avatarUrl,
-    importantWorks: philosopher.importantWorks,
+    importantWorks: philosopher.importantWorks.map((w) => {
+      const text = w.text ? textBySlug.get(w.text) : undefined;
+      return {
+        title: w.title,
+        year: w.year,
+        synopsis: w.synopsis,
+        excerpt: w.excerpt ?? "",
+        url: w.url ?? "",
+        ...(text && {
+          read: { href: `/philosophers/${philosopher.slug}/read/${text.slug}`, words: text.wordCount, translator: text.translator },
+        }),
+      };
+    }),
     keyTakeaways: philosopher.keyTakeaways,
-    primarySources: philosopher.primarySources,
     eraTitle: p.eraTitle ?? "",
     eraSlug: p.eraSlug ?? "",
     eraId: p.eraId ?? "",
@@ -351,6 +369,93 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     influenced: influencedRows.map(toRef),
     schools: schoolRows.map((r) => ({ _id: r.id, title: r.title, slug: r.slug, eraRange: r.eraRange, tagline: r.tagline || undefined })),
   };
+}
+
+/* ── Reader: public-domain books stored in full ────────────────────────── */
+
+/** Every book's thinker and slug, for the reader's static params. */
+export async function getTextParams(): Promise<{ slug: string; text: string }[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  const rows = await db
+    .select({ slug: t.philosophers.slug, text: t.texts.slug })
+    .from(t.texts)
+    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)));
+  return rows.length > 0 ? rows : [{ slug: PLACEHOLDER_SLUG, text: PLACEHOLDER_SLUG }];
+}
+
+/** Every chapter's address, for the chapter pages' static params. */
+export async function getChapterParams(): Promise<{ slug: string; text: string; chapter: string }[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  const rows = await db
+    .select({ slug: t.philosophers.slug, text: t.texts.slug, position: t.textChapters.position })
+    .from(t.textChapters)
+    .innerJoin(t.texts, eq(t.texts.id, t.textChapters.textId))
+    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)));
+  return rows.length > 0
+    ? rows.map((r) => ({ slug: r.slug, text: r.text, chapter: String(r.position) }))
+    : [{ slug: PLACEHOLDER_SLUG, text: PLACEHOLDER_SLUG, chapter: "1" }];
+}
+
+/** A book and its contents (no chapter text), by thinker and book slug. */
+export async function getReaderText(slug: string, textSlug: string): Promise<ReaderText | null> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  if (slug === PLACEHOLDER_SLUG) return null;
+
+  const [row] = await db
+    .select({ text: t.texts, thinkerName: t.philosophers.name, works: t.philosophers.importantWorks })
+    .from(t.texts)
+    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)))
+    .where(and(eq(t.philosophers.slug, slug), eq(t.texts.slug, textSlug)))
+    .limit(1);
+  if (!row) return null;
+
+  const chapters = await db
+    .select({ position: t.textChapters.position, part: t.textChapters.part, title: t.textChapters.title, wordCount: t.textChapters.wordCount })
+    .from(t.textChapters)
+    .where(eq(t.textChapters.textId, row.text.id))
+    .orderBy(asc(t.textChapters.position));
+
+  return {
+    slug: row.text.slug,
+    title: row.text.title,
+    translator: row.text.translator,
+    sourceName: row.text.sourceName,
+    sourceUrl: row.text.sourceUrl,
+    wordCount: row.text.wordCount,
+    startPosition: Math.min(row.text.startPosition, chapters.length || 1),
+    thinker: { name: row.thinkerName, slug },
+    year: row.works.find((w) => w.text === row.text.slug)?.year ?? 0,
+    chapters,
+  };
+}
+
+/** One chapter's text. */
+export async function getReaderChapter(slug: string, textSlug: string, position: number): Promise<ReaderChapter | null> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  if (slug === PLACEHOLDER_SLUG || !Number.isInteger(position) || position < 1) return null;
+
+  const [row] = await db
+    .select({
+      position: t.textChapters.position,
+      part: t.textChapters.part,
+      title: t.textChapters.title,
+      wordCount: t.textChapters.wordCount,
+      body: t.textChapters.body,
+    })
+    .from(t.textChapters)
+    .innerJoin(t.texts, eq(t.texts.id, t.textChapters.textId))
+    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)))
+    .where(and(eq(t.philosophers.slug, slug), eq(t.texts.slug, textSlug), eq(t.textChapters.position, position)))
+    .limit(1);
+  return row ?? null;
 }
 
 function birthOrderOf(table: typeof linkSource) {
@@ -602,12 +707,14 @@ export async function getSitemapEntries(): Promise<{
   philosophers: SitemapEntry[];
   schools: SitemapEntry[];
   paths: SitemapEntry[];
+  /** Books in the reader, as "<thinker>/read/<book>". */
+  texts: SitemapEntry[];
 }> {
   "use cache";
   cacheLife("days");
   cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.schools, CONTENT_TAGS.paths);
 
-  const [philosophers, schools, paths] = await Promise.all([
+  const [philosophers, schools, paths, textRows] = await Promise.all([
     db
       .select({ slug: t.philosophers.slug, updatedAt: t.philosophers.updatedAt })
       .from(t.philosophers)
@@ -617,6 +724,11 @@ export async function getSitemapEntries(): Promise<{
       .select({ slug: t.learningPaths.slug, updatedAt: t.learningPaths.updatedAt })
       .from(t.learningPaths)
       .where(published(t.learningPaths.status)),
+    db
+      .select({ thinker: t.philosophers.slug, text: t.texts.slug, updatedAt: t.texts.updatedAt })
+      .from(t.texts)
+      .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status))),
   ]);
-  return { philosophers, schools, paths };
+  const texts = textRows.map((r) => ({ slug: `${r.thinker}/read/${r.text}`, updatedAt: r.updatedAt }));
+  return { philosophers, schools, paths, texts };
 }

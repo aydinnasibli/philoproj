@@ -8,6 +8,20 @@
       "when": 1793915513977,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797377589438,
+      "tag": "0001_texts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797377975018,
+      "tag": "0002_text_start",
+      "breakpoints": true
     }
   ]
 }

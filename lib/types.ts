@@ -58,9 +58,8 @@ export type FullPhilosopher = {
   shortSummary: string;
   fullBiography: string;
   avatarUrl: string;
-  importantWorks: { title: string; year: number; synopsis: string }[];
+  importantWorks: ThinkerWork[];
   keyTakeaways: string[];
-  primarySources: { title: string; url: string; description: string; excerpt: string }[];
   eraTitle: string;
   eraSlug: string;
   eraId: string;
@@ -72,6 +71,37 @@ export type FullPhilosopher = {
   influenced: PersonRef[];
   schools: { _id: string; title: string; slug: string; eraRange: string; tagline?: string }[];
 };
+
+/** A work on the thinker page, with where it can be read: in the app (`read`) or elsewhere (`url`). */
+export type ThinkerWork = {
+  title: string;
+  year: number;
+  synopsis: string;
+  excerpt: string;
+  url: string;
+  /** Set when the full text is stored for the in-app reader. */
+  read?: { href: string; words: number; translator: string };
+};
+
+/** A book in the in-app reader, with its contents (no chapter text). */
+export type ReaderText = {
+  slug: string;
+  title: string;
+  translator: string;
+  sourceName: string;
+  sourceUrl: string;
+  wordCount: number;
+  /** The chapter the author's own text starts at (after a translator's introduction). */
+  startPosition: number;
+  thinker: { name: string; slug: string };
+  /** The work on the thinker page it belongs to: its year, when known. */
+  year: number;
+  chapters: ReaderChapterRef[];
+};
+
+export type ReaderChapterRef = { position: number; part: string; title: string; wordCount: number };
+
+export type ReaderChapter = ReaderChapterRef & { body: string };
 
 export type PersonRef = {
   _id: string;
