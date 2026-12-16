@@ -1,0 +1,34 @@
+{
+  "slug": "logical-positivism",
+  "title": "Logical Positivism",
+  "status": "published",
+  "eraRange": "c. 1924 – 1960",
+  "startYear": 1924,
+  "tagline": "Meaning through verification",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "carnap",
+      "key": true
+    },
+    {
+      "thinker": "ayer",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "A statement means something only if experience could show it true or false, or if it is true by definition.",
+    "The claims of metaphysics and theology are neither true nor false but meaningless.",
+    "Logic and mathematics are true by virtue of meaning alone and say nothing about the world.",
+    "The task of philosophy is the logical analysis of the language of science.",
+    "All the sciences can be unified in a single language grounded in observation.",
+    "Moral judgements express feelings rather than state facts."
+  ],
+  "description": [
+    "Logical positivism, also called logical empiricism, was a movement that tried to make philosophy as rigorous as the natural sciences by joining empiricism to the new logic of Frege and Russell. It grew out of the Vienna Circle, a discussion group that met around Moritz Schlick from 1924 and published a manifesto in 1929. A related group led by Hans Reichenbach worked in Berlin. The Circle read Wittgenstein’s Tractatus (1921) closely, but Wittgenstein never joined it.",
+    "Its central doctrine was the verification principle. A statement that is not true by definition has meaning only if experience could, in principle, show it to be true or false. Logic and mathematics were treated as analytic — true by virtue of meaning alone. The movement dismissed most of the rest of traditional philosophy, above all metaphysics and theology, as literally meaningless. What remained for philosophy was the logical analysis of the language of science. In Language, Truth and Logic (1936), A. J. Ayer brought these views to English readers and argued that moral judgements express feelings.",
+    "Rudolf Carnap, Otto Neurath, Hans Hahn and Herbert Feigl were among its leading members. Schlick was murdered in 1936, and with the rise of Nazism most of the others emigrated, chiefly to America. There Carnap, Reichenbach and Carl Hempel shaped the philosophy of science. The movement ran into its own difficulties. The verification principle seemed unable to meet its own test, Karl Popper proposed falsifiability in its place, and Quine’s ‘Two Dogmas of Empiricism’ (1951) attacked the line between analytic and other truths. Its demand for clarity lived on in analytic philosophy."
+  ]
+}

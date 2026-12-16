@@ -1,0 +1,40 @@
+{
+  "slug": "falsafa",
+  "title": "Falsafa (Islamic Philosophy)",
+  "status": "published",
+  "eraRange": "c. 830 – 1200",
+  "startYear": 830,
+  "tagline": "Greek reason in Arabic",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "avicenna",
+      "key": true
+    },
+    {
+      "thinker": "al-ghazali",
+      "key": false
+    },
+    {
+      "thinker": "averroes",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "scholasticism"
+  ],
+  "coreIdeas": [
+    "Demonstrative reason and revealed religion, rightly understood, do not conflict.",
+    "Aristotle is the surest guide to truth, read in the light of Neoplatonism.",
+    "God is the Necessary Existent, whose essence is his existence.",
+    "In every other thing, essence is distinct from existence, which it receives.",
+    "The world flows eternally from God through a hierarchy of intellects.",
+    "Scripture presents in images what philosophy proves by argument."
+  ],
+  "description": [
+    "Falsafa — the Arabic form of the Greek philosophia — is philosophy in the Greek manner pursued in Arabic within the Islamic world. It arose in ninth-century Baghdad, where a translation movement backed by the Abbasid caliphs put Aristotle, Galen and the Neoplatonists into Arabic. Al-Kindi, the first of the falasifa, argued that Greek learning could serve Islam; al-Farabi, called the ‘Second Teacher’ after Aristotle, gave the tradition systematic form.",
+    "The falasifa followed Aristotle but read him through Neoplatonism, helped by a paraphrase of Plotinus that circulated as the ‘Theology of Aristotle’. Avicenna built the most influential system: God is the Necessary Existent, in whom essence and existence are one, and the world flows eternally from him through a chain of intellects. His ‘flying man’ argued that the soul knows itself apart from the body. Philosophy, they held, proves what scripture teaches in images.",
+    "Al-Ghazali attacked them in The Incoherence of the Philosophers (1095), condemning as unbelief their claims that the world is eternal, that God does not know particulars and that bodies are not resurrected. Averroes replied in The Incoherence of the Incoherence, and his commentaries on Aristotle led Latin readers to call him simply ‘the Commentator’. Translated into Latin from the twelfth century, Avicenna and Averroes shaped scholasticism, while in the East the tradition continued through Suhrawardi and Mulla Sadra."
+  ]
+}

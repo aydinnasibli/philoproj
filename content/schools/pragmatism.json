@@ -1,0 +1,38 @@
+{
+  "slug": "pragmatism",
+  "title": "Pragmatism",
+  "status": "published",
+  "eraRange": "1872 onward",
+  "startYear": 1872,
+  "tagline": "Ideas judged by consequences",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "peirce",
+      "key": true
+    },
+    {
+      "thinker": "william-james",
+      "key": true
+    },
+    {
+      "thinker": "dewey",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "The meaning of an idea lies in its practical consequences.",
+    "A difference that makes no difference in experience is no real difference.",
+    "Beliefs are habits of action, and inquiry is the move from doubt to settled belief.",
+    "Every belief is fallible and open to revision.",
+    "Ideas are tools for solving problems, not copies of reality.",
+    "Knowledge is the product of shared, continuing inquiry rather than fixed foundations."
+  ],
+  "description": [
+    "Pragmatism is the philosophical tradition that judges ideas by their practical consequences. It was the first major school of philosophy to arise in the United States. It grew out of the discussions of the ‘Metaphysical Club’, an informal group that met in Cambridge, Massachusetts, in the early 1870s. Its members included Charles Sanders Peirce, William James and the future judge Oliver Wendell Holmes Jr. Peirce set out its founding principle in ‘How to Make Our Ideas Clear’ (1878), but the name became widely known only after James used it in a lecture of 1898.",
+    "Peirce’s ‘pragmatic maxim’ holds that our idea of an object is simply our idea of the practical effects it could conceivably have. A distinction that could make no difference in experience is therefore no real distinction. Belief is a habit of action, and inquiry is the effort to get from the irritation of doubt to settled belief. Pragmatists are fallibilists: any belief may need revising, and knowledge comes from a continuing, shared inquiry rather than from a foundation of certainties.",
+    "In Pragmatism (1907), James applied the method to religion and metaphysics and described true ideas as those that ‘work’. Peirce disliked this formulation and renamed his own view ‘pragmaticism’. Dewey developed the tradition as ‘instrumentalism’, which treats ideas as tools for solving problems, and carried it into education, politics and the theory of democracy. In Chicago, George Herbert Mead and Jane Addams worked alongside him. Pragmatism fell out of favour in the mid-twentieth century, but its themes returned through W. V. O. Quine, Hilary Putnam and Richard Rorty, and the tradition is still active today."
+  ]
+}

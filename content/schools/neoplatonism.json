@@ -13,12 +13,22 @@
       "key": true
     },
     {
+      "thinker": "porphyry",
+      "key": false
+    },
+    {
       "thinker": "hypatia",
       "key": false
+    },
+    {
+      "thinker": "proclus",
+      "key": true
     }
   ],
   "ledTo": [
-    "scholasticism"
+    "scholasticism",
+    "falsafa",
+    "transcendentalism"
   ],
   "coreIdeas": [
     "All reality flows from the One, beyond being and thought.",

@@ -13,6 +13,10 @@
       "key": true
     },
     {
+      "thinker": "chrysippus",
+      "key": true
+    },
+    {
       "thinker": "seneca",
       "key": true
     },
@@ -25,7 +29,9 @@
       "key": true
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "renaissance-humanism"
+  ],
   "coreIdeas": [
     "Live in agreement with nature, which is governed by reason.",
     "Virtue is the only good; external things are ‘indifferent’.",

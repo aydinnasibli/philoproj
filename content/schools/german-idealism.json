@@ -9,14 +9,24 @@
   "networkY": 28,
   "members": [
     {
+      "thinker": "fichte",
+      "key": true
+    },
+    {
       "thinker": "hegel",
+      "key": true
+    },
+    {
+      "thinker": "schelling",
       "key": true
     }
   ],
   "ledTo": [
     "analytic-philosophy",
     "existentialism",
-    "marxism"
+    "marxism",
+    "frankfurt-school",
+    "transcendentalism"
   ],
   "coreIdeas": [
     "Reality is ultimately rational — the expression of mind, or Spirit.",

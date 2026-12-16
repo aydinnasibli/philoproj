@@ -13,15 +13,53 @@
       "key": true
     },
     {
+      "thinker": "whitehead",
+      "key": false
+    },
+    {
       "thinker": "russell",
+      "key": true
+    },
+    {
+      "thinker": "moore",
       "key": true
     },
     {
       "thinker": "wittgenstein",
       "key": true
+    },
+    {
+      "thinker": "carnap",
+      "key": false
+    },
+    {
+      "thinker": "ryle",
+      "key": false
+    },
+    {
+      "thinker": "quine",
+      "key": true
+    },
+    {
+      "thinker": "ayer",
+      "key": false
+    },
+    {
+      "thinker": "austin",
+      "key": false
+    },
+    {
+      "thinker": "anscombe",
+      "key": false
+    },
+    {
+      "thinker": "foot",
+      "key": false
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "logical-positivism"
+  ],
   "coreIdeas": [
     "Clarity first: analyse the meaning and logical form of statements.",
     "Modern logic is philosophy's essential tool.",

@@ -1,0 +1,38 @@
+{
+  "slug": "frankfurt-school",
+  "title": "The Frankfurt School",
+  "status": "published",
+  "eraRange": "1923 onward",
+  "startYear": 1923,
+  "tagline": "Critical theory of society",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "walter-benjamin",
+      "key": false
+    },
+    {
+      "thinker": "marcuse",
+      "key": true
+    },
+    {
+      "thinker": "adorno",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Philosophy should be a critical theory of society that aims at human freedom, not just a description of how things are.",
+    "Marx must be joined with Freud and social research to explain why revolution failed and fascism rose.",
+    "Reason that promised freedom has become an instrument of control over nature and people.",
+    "The ‘culture industry’ turns out standardised entertainment that encourages conformity.",
+    "Advanced industrial society absorbs its opposition and narrows thought to a single dimension.",
+    "No closed system can capture the whole of reality, so thought must keep criticising itself."
+  ],
+  "description": [
+    "The Frankfurt School is the name later given to a circle of Marxist thinkers connected with the Institute for Social Research, founded in Frankfurt in 1923. Under Max Horkheimer, its director from 1930, the circle developed a ‘critical theory’ of society that drew on Hegel, Marx, Max Weber and Freud. After the Nazis came to power the institute went into exile and settled at Columbia University in New York. It reopened in Frankfurt in 1951.",
+    "Critical theory set out to understand society in order to change it. Its members asked why the revolution Marx expected had not come and why so many people had accepted fascism. In Dialectic of Enlightenment (1947) Horkheimer and Theodor Adorno argued that the reason which had promised freedom had become a tool for dominating nature and people. They also argued that the ‘culture industry’ of film, radio and popular music bred conformity. Walter Benjamin was close to the circle and published in its journal. He wrote about how mechanical reproduction changes the work of art.",
+    "After the war Adorno developed a ‘negative dialectics’ that rejected every closed system. Herbert Marcuse stayed in America and became a leading figure for the New Left with One-Dimensional Man (1964), a study of how wealthy societies absorb dissent. Other members included Erich Fromm, Friedrich Pollock and Leo Löwenthal. In the next generation Jürgen Habermas rebuilt critical theory around communication and democracy, and Axel Honneth later rebuilt it around recognition."
+  ]
+}

@@ -11,9 +11,19 @@
     {
       "thinker": "marx",
       "key": true
+    },
+    {
+      "thinker": "gramsci",
+      "key": false
+    },
+    {
+      "thinker": "marcuse",
+      "key": false
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "frankfurt-school"
+  ],
   "coreIdeas": [
     "The way a society produces its material life shapes its law, politics and ideas.",
     "History is driven by struggles between classes with opposed economic interests.",

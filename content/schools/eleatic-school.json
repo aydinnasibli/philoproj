@@ -9,12 +9,21 @@
   "networkY": 48,
   "members": [
     {
+      "thinker": "xenophanes",
+      "key": false
+    },
+    {
       "thinker": "parmenides",
+      "key": true
+    },
+    {
+      "thinker": "zeno-of-elea",
       "key": true
     }
   ],
   "ledTo": [
-    "platonism"
+    "platonism",
+    "sophists"
   ],
   "coreIdeas": [
     "Reason, not the senses, decides what is real.",

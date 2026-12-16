@@ -17,12 +17,17 @@
       "key": true
     },
     {
+      "thinker": "malebranche",
+      "key": false
+    },
+    {
       "thinker": "leibniz",
       "key": true
     }
   ],
   "ledTo": [
-    "critical-philosophy"
+    "critical-philosophy",
+    "enlightenment"
   ],
   "coreIdeas": [
     "Reason, not the senses, is the chief source of knowledge.",

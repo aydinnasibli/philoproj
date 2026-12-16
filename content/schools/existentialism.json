@@ -17,6 +17,10 @@
       "key": false
     },
     {
+      "thinker": "jaspers",
+      "key": false
+    },
+    {
       "thinker": "heidegger",
       "key": false
     },
@@ -27,9 +31,15 @@
     {
       "thinker": "de-beauvoir",
       "key": true
+    },
+    {
+      "thinker": "camus",
+      "key": false
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "feminist-philosophy"
+  ],
   "coreIdeas": [
     "Existence precedes essence: we make ourselves through our choices.",
     "Freedom is inescapable, and so is responsibility.",

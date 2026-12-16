@@ -1,0 +1,42 @@
+{
+  "slug": "renaissance-humanism",
+  "title": "Renaissance Humanism",
+  "status": "published",
+  "eraRange": "c. 1350 – 1600",
+  "startYear": 1350,
+  "tagline": "Back to the sources",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "erasmus",
+      "key": true
+    },
+    {
+      "thinker": "thomas-more",
+      "key": false
+    },
+    {
+      "thinker": "machiavelli",
+      "key": false
+    },
+    {
+      "thinker": "montaigne",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "The writings of classical antiquity are the best guide to wisdom and eloquence.",
+    "Texts must be read in their original languages and restored to their true form.",
+    "Eloquence and practical moral wisdom matter more than abstract logical disputation.",
+    "Education in good letters forms virtuous citizens and good Christians.",
+    "Human beings have a distinctive dignity and the power to shape their own lives.",
+    "Ancient learning and Christian faith can be brought into harmony."
+  ],
+  "description": [
+    "Renaissance humanism was a movement of scholarship and education that began in fourteenth-century Italy and had spread across Europe by the sixteenth. It started with the recovery of classical antiquity. Humanists searched libraries for lost Latin manuscripts, learned Greek, and tried to write and think as the ancients had. Their programme, the studia humanitatis, covered grammar, rhetoric, poetry, history and moral philosophy, and at first a ‘humanist’ was simply a teacher of these subjects.",
+    "Humanists valued eloquence and practical wisdom above the technical logic of the scholastic universities, and looked to Cicero, Seneca and Plato as guides to living well. They read texts historically and compared manuscripts to recover what an author had actually written. Lorenzo Valla used this method to show that the Donation of Constantine was a forgery. Many celebrated human dignity, as Pico della Mirandola did in his Oration (1486), and believed that learning could make people better.",
+    "Petrarch is usually counted as the founder. He was followed in Florence by Coluccio Salutati and Leonardo Bruni, and Marsilio Ficino translated all of Plato into Latin. North of the Alps, Erasmus edited the Greek New Testament (1516) and mocked clerical folly, while his friend Thomas More imagined an ideal commonwealth in Utopia (1516). Machiavelli applied a humanist reading of Roman history to a frank analysis of power. In his Essays, Montaigne used classical learning for a sceptical study of himself. Humanist methods shaped the Reformation, modern textual scholarship and European education."
+  ]
+}

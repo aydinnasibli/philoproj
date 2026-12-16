@@ -9,11 +9,21 @@
   "networkY": null,
   "members": [
     {
+      "thinker": "bentham",
+      "key": true
+    },
+    {
       "thinker": "mill",
       "key": true
+    },
+    {
+      "thinker": "harriet-taylor-mill",
+      "key": false
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "feminist-philosophy"
+  ],
   "coreIdeas": [
     "An action is right in so far as it promotes happiness, wrong in so far as it produces the reverse.",
     "Happiness is pleasure and the absence of pain.",

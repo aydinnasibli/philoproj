@@ -1,0 +1,46 @@
+{
+  "slug": "feminist-philosophy",
+  "title": "Feminist Philosophy",
+  "status": "published",
+  "eraRange": "1792 onward",
+  "startYear": 1792,
+  "tagline": "Justice between the sexes",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "christine-de-pizan",
+      "key": false
+    },
+    {
+      "thinker": "mary-astell",
+      "key": false
+    },
+    {
+      "thinker": "wollstonecraft",
+      "key": true
+    },
+    {
+      "thinker": "harriet-taylor-mill",
+      "key": false
+    },
+    {
+      "thinker": "de-beauvoir",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Women share fully in reason and are equal to men in moral worth.",
+    "Much that passes for women’s nature is the product of education and custom.",
+    "One becomes a woman: gender is shaped by society, not fixed by biology.",
+    "Men have been treated as the norm, and women defined as ‘the Other’.",
+    "Justice applies within the family as well as in public life.",
+    "Gender intersects with race, class and other forms of power."
+  ],
+  "description": [
+    "Feminist philosophy examines how sex and gender shape ideas, institutions and lives, and what justice between women and men requires. Its roots lie in the ‘querelle des femmes’, the long debate on women’s nature to which Christine de Pizan contributed The Book of the City of Ladies (1405), and in Mary Astell, who used Cartesian arguments to defend women’s education. Mary Wollstonecraft’s A Vindication of the Rights of Woman (1792) is usually taken as its founding text.",
+    "Wollstonecraft argued that women share in reason and so in virtue, and that their apparent weakness is the product of an education designed to make them pleasing to men. Harriet Taylor Mill, in ‘The Enfranchisement of Women’ (1851), and John Stuart Mill, in The Subjection of Women (1869), made the case for women’s legal and political equality. Simone de Beauvoir’s The Second Sex (1949) gave the tradition a new foundation: ‘one is not born, but rather becomes, a woman’, and man has made himself the norm and woman ‘the Other’.",
+    "From the 1970s feminist philosophy became an academic field. It developed the distinction between biological sex and social gender, the ethics of care (Carol Gilligan, Nel Noddings), feminist epistemology and standpoint theory (Sandra Harding), and critiques of theories of justice that ignore the family (Susan Moller Okin). Luce Irigaray, Judith Butler and others questioned the categories of sex themselves, and Black feminists such as bell hooks and Kimberlé Crenshaw showed how gender intersects with race and class."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "post-structuralism",
+  "title": "Post-structuralism",
+  "status": "published",
+  "eraRange": "c. 1966 onward",
+  "startYear": 1966,
+  "tagline": "Meaning without a centre",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "foucault",
+      "key": true
+    },
+    {
+      "thinker": "derrida",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "feminist-philosophy"
+  ],
+  "coreIdeas": [
+    "Meaning comes from differences between signs and is never fully present or fixed.",
+    "No system of meaning has a stable centre or origin outside it.",
+    "Texts can be deconstructed to show how they undo the oppositions they rely on.",
+    "Knowledge and power are bound together: institutions shape what counts as true.",
+    "The subject is a product of language, discourse and history, not their sovereign source.",
+    "Ideas that seem natural, such as madness or sexuality, have histories."
+  ],
+  "description": [
+    "Post-structuralism is a loose name for a body of French thought that emerged in the 1960s both from structuralism and against it. Structuralists such as the anthropologist Claude Lévi-Strauss, drawing on the linguistics of Ferdinand de Saussure, had explained meaning through systems of differences. Post-structuralists accepted that meaning depends on such systems but denied that they are closed, stable or centred. The label came mainly from English-speaking commentators, and few of those it describes accepted it.",
+    "Jacques Derrida argued that Western philosophy has privileged presence — speech over writing, the original over the copy — and that meaning is always deferred along a chain of signs, which he called ‘différance’. His method of ‘deconstruction’ reads texts to show how they undo the oppositions they rely on. Michel Foucault studied how discourses about madness, punishment and sexuality fix what can be said and known, arguing that knowledge and power are bound together. Both treated the human subject as a product of language and history rather than their source.",
+    "Derrida’s 1966 lecture at Johns Hopkins University and his three books of 1967 announced the movement. Others linked with it include Roland Barthes, who proclaimed ‘the death of the author’, Gilles Deleuze, Julia Kristeva and Jean-François Lyotard. Its deepest sources were Nietzsche and Heidegger. It spread through American and British humanities departments and shaped postcolonial and queer theory; Judith Butler’s Gender Trouble (1990) drew on it to recast feminist thought. Critics, among them Jürgen Habermas, charged it with obscurity and relativism."
+  ]
+}

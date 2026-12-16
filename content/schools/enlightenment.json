@@ -1,0 +1,62 @@
+{
+  "slug": "enlightenment",
+  "title": "The Enlightenment",
+  "status": "published",
+  "eraRange": "c. 1687 – 1800",
+  "startYear": 1687,
+  "tagline": "Dare to know",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "montesquieu",
+      "key": false
+    },
+    {
+      "thinker": "voltaire",
+      "key": true
+    },
+    {
+      "thinker": "hume",
+      "key": false
+    },
+    {
+      "thinker": "du-chatelet",
+      "key": false
+    },
+    {
+      "thinker": "diderot",
+      "key": true
+    },
+    {
+      "thinker": "adam-smith",
+      "key": false
+    },
+    {
+      "thinker": "kant",
+      "key": false
+    },
+    {
+      "thinker": "condorcet",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "critical-philosophy",
+    "utilitarianism",
+    "feminist-philosophy"
+  ],
+  "coreIdeas": [
+    "Reason, not tradition or authority, is the proper judge of belief.",
+    "The methods of natural science can be extended to human nature and society.",
+    "Knowledge should be gathered, shared widely and open to public criticism.",
+    "Religious toleration and freedom of thought are essential.",
+    "Political authority must answer to the rights and welfare of the governed.",
+    "Education and reform can bring human progress."
+  ],
+  "description": [
+    "The Enlightenment was a broad intellectual movement of the late seventeenth and eighteenth centuries that sought to apply critical reason to religion, politics, morality and the study of nature. Inspired by Newton’s Principia (1687) and by Locke’s philosophy, it flourished above all in France, Scotland and the German lands. Kant gave it a motto in 1784 — ‘Sapere aude’, dare to know — and defined enlightenment as humanity’s emergence from its self-incurred immaturity.",
+    "Its thinkers held that beliefs should be tested by reason and evidence rather than accepted on the authority of Church, tradition or crown. They hoped to do for the study of human society what Newton had done for physics, and they argued for religious toleration, free expression and the reform of cruel laws. Montesquieu’s The Spirit of the Laws (1748) praised the separation of powers; Voltaire campaigned against religious persecution; Diderot and Jean le Rond d’Alembert edited the Encyclopédie, published from 1751, to gather and spread useful knowledge.",
+    "Émilie du Châtelet translated Newton’s Principia into French. In Scotland, Hume and Adam Smith built a science of human nature and of economic life. Rousseau questioned whether the arts and sciences had improved morals, while Condorcet, in hiding during the Terror, wrote a confident history of human progress. Mary Wollstonecraft extended its arguments to the rights of women. Its ideals shaped the American and French Revolutions and modern liberalism, while critics from Herder to Horkheimer and Adorno questioned its faith in reason."
+  ]
+}

@@ -28,7 +28,10 @@
   "ledTo": [
     "analytic-philosophy",
     "critical-philosophy",
-    "utilitarianism"
+    "utilitarianism",
+    "enlightenment",
+    "logical-positivism",
+    "pragmatism"
   ],
   "coreIdeas": [
     "All knowledge comes from experience.",

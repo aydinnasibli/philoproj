@@ -1,0 +1,40 @@
+{
+  "slug": "scepticism",
+  "title": "Scepticism",
+  "status": "published",
+  "eraRange": "c. 320 BC – c. AD 210",
+  "startYear": -320,
+  "tagline": "Suspend judgement",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "pyrrho",
+      "key": true
+    },
+    {
+      "thinker": "carneades",
+      "key": true
+    },
+    {
+      "thinker": "sextus-empiricus",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "rationalism"
+  ],
+  "coreIdeas": [
+    "We cannot know whether things really are as they appear.",
+    "For every argument an equally strong counter-argument can be found.",
+    "The senses and reason give conflicting reports.",
+    "The fitting response is to suspend judgement.",
+    "Suspending judgement brings tranquillity of mind.",
+    "One can still act by following appearances and what seems persuasive."
+  ],
+  "description": [
+    "Scepticism, in its ancient form, is the practice of suspending judgement about whether things really are as they appear. It had two strands in the Greek world. The first goes back to Pyrrho of Elis, who travelled to India with the army of Alexander the Great and afterwards taught a way of life free of firm beliefs; he wrote nothing, and his ideas were recorded by his pupil Timon of Phlius. The second arose in Plato’s Academy, which under Arcesilaus in the third century BC took Socrates’ professions of ignorance as its model.",
+    "Sceptics argued that for every argument an equally strong opposing argument can be found, and that the senses and reason give conflicting reports. The honest response is epochē, the suspension of judgement, and the Pyrrhonists held that tranquillity (ataraxia) follows from it. Against the Stoics, Carneades argued that no impression is so clear that it could not be false, while allowing that ‘persuasive’ impressions could still guide action.",
+    "Carneades, who caused a stir in Rome in 155 BC by arguing for and against justice on successive days, marked the high point of the Academic line, which faded in the first century BC. Aenesidemus then revived Pyrrhonism, and its arguments survive chiefly in the works of Sextus Empiricus, a Greek physician of around AD 200. The Latin printing of Sextus in 1562 fed a sceptical crisis in early modern thought: Montaigne asked ‘What do I know?’, Descartes built his philosophy on an answer to radical doubt, and Hume defended a ‘mitigated’ scepticism."
+  ]
+}

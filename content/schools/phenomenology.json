@@ -9,8 +9,16 @@
   "networkY": null,
   "members": [
     {
+      "thinker": "husserl",
+      "key": true
+    },
+    {
       "thinker": "heidegger",
       "key": true
+    },
+    {
+      "thinker": "gadamer",
+      "key": false
     },
     {
       "thinker": "sartre",
@@ -19,10 +27,19 @@
     {
       "thinker": "arendt",
       "key": false
+    },
+    {
+      "thinker": "levinas",
+      "key": false
+    },
+    {
+      "thinker": "merleau-ponty",
+      "key": false
     }
   ],
   "ledTo": [
-    "existentialism"
+    "existentialism",
+    "post-structuralism"
   ],
   "coreIdeas": [
     "Philosophy should describe experience as it is lived, before any theory about it.",

@@ -62,9 +62,16 @@ function buildSizes(edges: Edge[]): Map<string, Size> {
 
 /** Today's stagger (db/seed), with thinkers spread evenly by birth order: in % of the map. */
 const NET_Y = [30, 58, 78, 44, 66, 20, 52, 84, 36, 70];
-function layoutByBirth(ordered: LineageNode[]): Record<string, Pos> {
-  const span = Math.max(ordered.length - 1, 1);
-  return Object.fromEntries(ordered.map((n, i) => [n._id, { x: 6 + (i * 88) / span, y: NET_Y[i % NET_Y.length] * 0.92 + 1 }]));
+/** Least room between neighbours in birth order, in px: with ten rows, names in a row stay ~180px apart. */
+const MIN_STEP_PX = 18;
+/**
+ * Thinkers spread by birth order across the map's width (6–94%). When that would put neighbours closer
+ * than MIN_STEP_PX, the map grows wider than the screen (x past 100%) and is panned to the right.
+ */
+function layoutByBirth(ordered: LineageNode[], mapW: number): Record<string, Pos> {
+  const steps = Math.max(ordered.length - 1, 1);
+  const width = Math.max(88, (MIN_STEP_PX * steps * 100) / Math.max(mapW, 1));
+  return Object.fromEntries(ordered.map((n, i) => [n._id, { x: 6 + (i * width) / steps, y: NET_Y[i % NET_Y.length] * 0.92 + 1 }]));
 }
 
 function edgePath(kind: Kind, a: Pos, b: Pos, w: number, h: number): string {
@@ -216,7 +223,10 @@ export default function NetworkCanvas({ nodes, schools, paths = [], viewedIds = 
 
   // Oldest first: the order thinkers are laid out, draws them (later ones on top) and tabs through them.
   const ordered = useMemo(() => [...nodes].sort((a, b) => a.birthYear - b.birthYear), [nodes]);
-  const [nodePos, setNodePos] = useState<Record<string, Pos>>(() => layoutByBirth(ordered));
+  // The map's width here matches the container measured below (right of the sidebar from 768px up).
+  const [nodePos, setNodePos] = useState<Record<string, Pos>>(() =>
+    layoutByBirth(ordered, window.innerWidth - (window.innerWidth >= 768 ? 80 : 0)),
+  );
   // Read once on mount (this component is ssr:false).
   const [isTouch] = useState(() => typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches);
 

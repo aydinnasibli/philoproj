@@ -13,7 +13,23 @@
       "key": true
     },
     {
+      "thinker": "abelard",
+      "key": false
+    },
+    {
+      "thinker": "bonaventure",
+      "key": false
+    },
+    {
       "thinker": "aquinas",
+      "key": true
+    },
+    {
+      "thinker": "duns-scotus",
+      "key": true
+    },
+    {
+      "thinker": "william-of-ockham",
       "key": true
     }
   ],

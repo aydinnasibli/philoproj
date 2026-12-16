@@ -1,0 +1,36 @@
+{
+  "slug": "sophists",
+  "title": "The Sophists",
+  "status": "published",
+  "eraRange": "c. 450 – 380 BC",
+  "startYear": -450,
+  "tagline": "Teachers of persuasion",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "protagoras",
+      "key": true
+    },
+    {
+      "thinker": "gorgias",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "socratic-method"
+  ],
+  "coreIdeas": [
+    "Excellence in public and private life can be taught.",
+    "Human beings are the measure of all things: things are as they appear to each person.",
+    "On every question there are two opposing arguments.",
+    "Speech is a power that can shape belief and action.",
+    "Law and custom are human conventions, distinct from nature.",
+    "Whether the gods exist cannot be known with certainty."
+  ],
+  "description": [
+    "The Sophists were professional teachers who travelled among the Greek cities in the second half of the fifth century BC, offering instruction for a fee to young men seeking success in public life. They gathered above all in democratic Athens, where skill in speaking before the assembly and the law courts brought influence, and they taught rhetoric, argument, politics and ethics rather than a shared doctrine.",
+    "Protagoras of Abdera, who openly called himself a sophist, taught that ‘man is the measure of all things’ — that things are for each person as they appear — and said he could not know whether the gods exist. Gorgias of Leontini, who came to Athens as an envoy in 427 BC, praised the power of speech and, turning Eleatic reasoning on itself, argued that nothing exists, that if it did it could not be known, and that if known it could not be communicated. Others set law and custom against nature.",
+    "Prodicus, Hippias, Antiphon and Thrasymachus belonged to the same milieu. Much of what we know comes from Plato, who portrayed them as sellers of mere cleverness and set Socrates against them in dialogues named after Protagoras and Gorgias; from this hostile picture comes the word ‘sophistry’. Their questions about convention, relativism and the teaching of virtue nonetheless shaped Socratic ethics, and the historian George Grote began their rehabilitation in the nineteenth century."
+  ]
+}

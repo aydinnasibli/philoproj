@@ -19,9 +19,15 @@
     {
       "thinker": "rousseau",
       "key": true
+    },
+    {
+      "thinker": "rawls",
+      "key": true
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "enlightenment"
+  ],
   "coreIdeas": [
     "Political authority rests on the agreement of the governed, not on nature or divine right.",
     "Picturing a state of nature without government shows what government is for.",

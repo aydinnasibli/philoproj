@@ -11,6 +11,10 @@
     {
       "thinker": "epicurus",
       "key": true
+    },
+    {
+      "thinker": "lucretius",
+      "key": true
     }
   ],
   "ledTo": [],

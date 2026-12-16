@@ -43,6 +43,9 @@ const LABEL_GAP     = 10;  // dot → label
 const ROW_CLEARANCE = 28;  // space kept between two labels in the same row
 const TITLE_ABOVE   = 36;  // the title sits this far above the lifeline; the tagline just below it
 const BEAD_GAP      = 22;  // min distance between two thinker portraits on one lifeline
+/** When the rows don't fit, the map is laid out on a canvas 1/s times the screen (wider, so more schools share a
+ *  row) and scaled by s: it still fills the screen's width. The first s whose rows fit is used. */
+const SPREADS = [1, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.65, 0.6, 0.55, 0.5];
 
 const MODES: { id: Mode; label: string }[] = [
   { id: "explore", label: "Explore" },
@@ -118,6 +121,11 @@ function buildTimeScale(schools: SchoolWithPhilosophers[], eras: EraBand[]): Tim
   };
 }
 
+/** A year's x on a canvas `w` px wide. */
+function xOnCanvas(scale: { toFrac: (y: number) => number }, w: number, y: number): number {
+  return PAD_L + scale.toFrac(y) * (Math.max(PAD_L + 200, w - PAD_R) - PAD_L);
+}
+
 /** Left→right by start year; each school takes the free row closest to its parents' rows, so labels never collide
  *  and inheritance lines stay short. Labels near the right edge flip to the left of their dot. When a crowded
  *  stretch needs more rows than fit, rows are added below and the map is scaled down to fit (see fitViewport). */
@@ -128,8 +136,8 @@ function computeLayout(
   dims: { w: number; h: number },
   labelW: Map<string, number>,
   endXOf: (s: SchoolWithPhilosophers) => number,
+  top = TOP,
 ): Layout {
-  const top = TOP;
   const bottom = Math.max(top + ROW_MIN_GAP * 2, dims.h - RULER_H - LABEL_BLOCK_H);
   let rows = Math.max(3, Math.min(8, Math.floor((bottom - top) / ROW_MIN_GAP) + 1));
   const xOf = (s: SchoolWithPhilosophers) => xOfYear(s.startYear ?? lo);
@@ -176,14 +184,15 @@ function computeLayout(
 }
 
 /** The only camera: every school on screen. 100%, or scaled down when the rows run below the ruler, or when
- *  the map has to fit into `availW` (the width left beside an open chapter panel). Never panned by hand. */
-function fitViewport(layout: Layout, dims: { w: number; h: number }, availW = dims.w, clearTop = 0): Viewport {
+ *  the map has to fit into `availW` (the width left beside an open chapter panel). Never panned by hand.
+ *  `canvasW` is the width the map was laid out on: wider than the screen when it is spread (see SPREADS). */
+function fitViewport(layout: Layout, dims: { w: number; h: number }, canvasW: number, availW = dims.w, clearTop = 0): Viewport {
   // With a ribbon open, the schools (from just above the first row) must start below `clearTop`.
   const top = clearTop ? TOP - TITLE_ABOVE - 12 : 0;
   const zoomY = (dims.h - RULER_H - (clearTop || 0)) / (layout.contentBottom - top);
-  const zoomX = availW / dims.w;
+  const zoomX = availW / canvasW;
   const zoom = Math.max(MIN_ZOOM, Math.min(1, zoomX, zoomY));
-  const panX = zoom >= 0.999 ? 0 : Math.max(0, (availW - dims.w * zoom) / 2);
+  const panX = zoom >= 0.999 ? 0 : Math.max(0, (availW - canvasW * zoom) / 2);
   const panY = clearTop
     ? Math.max(0, clearTop - top * zoom)
     : zoom >= 0.999 ? 0 : Math.max(0, (dims.h - RULER_H - layout.contentBottom * zoom) / 2);
@@ -257,6 +266,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
   const [measureTick,    setMeasureTick]    = useState(0);
   const [cameraZoom,     setCameraZoom]     = useState(1);
+  const [spread,         setSpread]         = useState(1);
 
   const containerRef   = useRef<HTMLDivElement>(null);
   const transformRef   = useRef<HTMLDivElement>(null);
@@ -286,9 +296,10 @@ export default function LineageCanvas({ schools, eras }: Props) {
   useEffect(() => { schoolMapRef.current = schoolMap; }, [schoolMap]);
 
   const scale = useMemo(() => buildTimeScale(schools, eras), [schools, eras]);
+  const canvasW = dims.w / spread;
   const xOfYear = useCallback(
-    (y: number) => PAD_L + scale.toFrac(y) * (Math.max(PAD_L + 200, dims.w - PAD_R) - PAD_L),
-    [scale, dims.w],
+    (y: number) => xOnCanvas(scale, canvasW, y),
+    [scale, canvasW],
   );
 
   const [layout, setLayout] = useState<Layout>(() => {
@@ -389,10 +400,19 @@ export default function LineageCanvas({ schools, eras }: Props) {
   useLayoutEffect(() => {
     const widths = new Map<string, number>();
     for (const [id, el] of labelElsRef.current) widths.set(id, el.offsetWidth);
-    const next = computeLayout(schools, xOfYear, scale.lo, dims, widths, (s) => spans.get(s._id)?.x1 ?? 0);
-    posRef.current = next.pos;
-    setLayout(next);
-  }, [schools, xOfYear, scale.lo, dims, measureTick, spans]);
+    // The largest spread whose rows all fit above the ruler; the last one is used even if they don't.
+    let next: Layout | null = null, s = 1;
+    for (s of SPREADS) {
+      const w = dims.w / s;
+      const xOf = (y: number) => xOnCanvas(scale, w, y);
+      next = computeLayout(schools, xOf, scale.lo, { w, h: (dims.h - RULER_H) / s + RULER_H }, widths,
+        (school) => xOf(Math.min(schoolEndYear(school) ?? scale.hi, scale.hi)), TOP / s);
+      if (next.contentBottom * s <= dims.h - RULER_H + 1) break;
+    }
+    if (s !== spread) { setSpread(s); return; } // re-runs once the lifelines are drawn for the new width
+    posRef.current = next!.pos;
+    setLayout(next!);
+  }, [schools, scale, dims, measureTick, spread]);
 
 
   // Single write path for the camera: transform for the canvas, CSS vars for the ruler and era bands,
@@ -656,11 +676,11 @@ export default function LineageCanvas({ schools, eras }: Props) {
   }, [showRibbon]);
 
   useLayoutEffect(() => {
-    const target = fitViewport(layout, dims, availW, ribbonBottom);
+    const target = fitViewport(layout, dims, canvasW, availW, ribbonBottom);
     setCameraZoom(target.zoom);
     if (firstFitRef.current) { firstFitRef.current = false; commitViewport(target); }
     else animateViewportTo(target);
-  }, [layout, dims, availW, ribbonBottom, commitViewport, animateViewportTo]);
+  }, [layout, dims, canvasW, availW, ribbonBottom, commitViewport, animateViewportTo]);
 
   /* ── Ruler geometry (canvas px; screen position = panX + x × zoom, applied in CSS) ── */
 
@@ -753,7 +773,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
         style={{ transform: viewportTransform(initialViewport) }}
         className="absolute inset-0 origin-top-left"
       >
-        <svg className="absolute top-0 left-0 pointer-events-none overflow-visible" width={dims.w} height={dims.h} aria-hidden="true">
+        <svg className="absolute top-0 left-0 pointer-events-none overflow-visible" width={canvasW} height={dims.h} aria-hidden="true">
           {edges.map((edge) => {
             const fp = pos[edge.fromId], tp = pos[edge.toId];
             const parent = schoolMap.get(edge.fromId), child = schoolMap.get(edge.toId), pSpan = spans.get(edge.fromId);

@@ -1,0 +1,36 @@
+{
+  "slug": "transcendentalism",
+  "title": "Transcendentalism",
+  "status": "published",
+  "eraRange": "c. 1836 – 1860",
+  "startYear": 1836,
+  "tagline": "Self-reliance and nature",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "emerson",
+      "key": true
+    },
+    {
+      "thinker": "thoreau",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "pragmatism"
+  ],
+  "coreIdeas": [
+    "Truth can be known directly by intuition, beyond the evidence of the senses.",
+    "Each soul shares in a universal divine spirit, the ‘Over-Soul’.",
+    "Nature is a symbol of spirit and a source of moral insight.",
+    "Religion needs no church, creed or scripture to stand between God and the individual.",
+    "Self-reliance means trusting one’s own conscience over custom and authority.",
+    "Conscience may require a person to refuse obedience to unjust laws."
+  ],
+  "description": [
+    "Transcendentalism was a philosophical and literary movement that arose in New England in the 1830s. It centred on Concord, Massachusetts, and the circle around Ralph Waldo Emerson. It began as a revolt within Unitarianism, whose rational and restrained Christianity its members found spiritually thin. In 1836 the Transcendental Club began meeting, and Emerson published Nature, the first statement of the movement’s ideas.",
+    "Its members took the name from Kant. They drew more, however, on Coleridge’s distinction between the ‘Reason’ that grasps truth directly and the ‘Understanding’ that orders sense experience. Every person, they held, has access to the divine through intuition, without needing church or scripture. Nature is a symbol of spirit, and the individual should trust his own conscience over custom. Emerson’s essay ‘Self-Reliance’ (1841) gave this ethic its classic form.",
+    "The movement also included Margaret Fuller, editor of its journal The Dial, as well as Bronson Alcott, Theodore Parker and George Ripley, who founded the Brook Farm community. Thoreau put its ideas to the test. He lived by Walden Pond and refused to pay his poll tax in protest against slavery and the Mexican War. Walden (1854) and ‘Civil Disobedience’ (1849) came out of these experiences. As an organised movement Transcendentalism faded before the Civil War, but it shaped Walt Whitman, American pragmatism and the conservation movement. Through Thoreau, it also influenced the nonviolent resistance of Gandhi and Martin Luther King."
+  ]
+}
