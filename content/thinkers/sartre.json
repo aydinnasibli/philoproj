@@ -16,6 +16,18 @@
     {
       "thinker": "de-beauvoir",
       "strength": "strong"
+    },
+    {
+      "thinker": "fanon",
+      "strength": "strong"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "medium"
+    },
+    {
+      "thinker": "murdoch",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

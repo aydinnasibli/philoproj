@@ -1,0 +1,71 @@
+{
+  "slug": "empedocles",
+  "name": "Empedocles",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -494,
+  "deathYear": -434,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "For I have been ere now a boy and a girl, a bush and a bird and a dumb fish in the sea.",
+  "shortSummary": "A poet, physician and statesman of Acragas in Sicily who answered Parmenides by explaining all change as the mixing and separating of four eternal elements — fire, air, water and earth — moved by Love and Strife. His four-element scheme shaped natural philosophy for two thousand years.",
+  "avatarUrl": "",
+  "networkX": 18.7111,
+  "networkY": 58,
+  "taught": [
+    {
+      "thinker": "gorgias",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "aristotle",
+      "strength": "strong"
+    },
+    {
+      "thinker": "democritus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "lucretius",
+      "strength": "strong"
+    },
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Nothing comes to be from what is not, and nothing that is perishes utterly; what we call birth and death are only the mixing and separating of four everlasting ‘roots’ — fire, air, water and earth. This answered Parmenides’ denial of change while keeping his principle.",
+    "Two forces move the roots: Love, which joins unlike things together, and Strife, which pulls them apart. Aristotle saw in this pair an early attempt to name the causes of motion as distinct from the matter they act on.",
+    "The world passes through an endless cycle. Under Love the roots merge into a single motionless Sphere; Strife breaks it apart until they are wholly separated; Love gathers them again, and living things arise in the stages between.",
+    "Living things first arose from chance combinations of limbs and organs that once wandered separately, and only combinations fit to live survived. Aristotle rejected the idea, but it has often been compared with the later theory of natural selection.",
+    "Like is perceived by like: we see earth with the earth in us and water with water. Things give off effluences that enter fitting pores in the sense organs, and thought is chiefly the blood around the heart, where the roots are most evenly blended.",
+    "In his religious verses Empedocles presents himself as a fallen divine spirit, exiled from the gods for trusting Strife and condemned to pass through many mortal lives — as boy, girl, bush, bird and fish — before purity of life lets him return.",
+    "Because souls pass into animals, killing and eating them is murder, perhaps even of one’s own kin. His demand to abstain from bloodshed made him, with the Pythagoreans, one of the earliest Western advocates of a meatless life.",
+    "He wrote philosophy in Homeric hexameters, and the Strasbourg papyrus suggests that physics and religion were more closely joined in his poetry than scholars long assumed: the same Love and Strife govern the cosmos and the fate of the soul."
+  ],
+  "biography": [
+    "Empedocles was born in about 494 BC at Acragas (modern Agrigento), a wealthy Greek city on the south coast of Sicily. His dates are approximate: Aristotle reported that he died at sixty, and Apollodorus placed the height of his career around 444 BC. He came from a rich aristocratic family; his father is usually named as Meton, and his grandfather, also called Empedocles, won the horse race at the Olympic Games. In his youth Acragas was ruled by the tyrant Theron, whose dynasty fell soon after his death in 472 BC, and the city passed through oligarchy to democracy.",
+    "Almost everything told of his life comes from the late and colourful biography in Diogenes Laertius’ Lives of the Eminent Philosophers (third century AD), which draws on earlier writers of uneven reliability. They make him a champion of the people: Aristotle is cited for the report that he refused the kingship of Acragas, and he is said to have broken up an oligarchic body known as the Thousand. He was also a physician, credited with marvels such as reviving a woman who had lain without breath for thirty days. His own verses feed the legend: he promises his pupil Pausanias the power to calm the winds and bring back the dead from Hades, and in the Purifications he greets his fellow citizens as ‘an immortal god, no mortal now’.",
+    "Ancient writers linked him with earlier thinkers in ways that probably reflect his ideas more than documented meetings. Theophrastus called him an emulator and imitator of Parmenides, whose hexameter poem was his model; others tied him to the Pythagoreans, and one story held that he was excluded from their school for divulging its teachings; Hermippus made him a follower of Xenophanes. The biographer Satyrus said that Gorgias of Leontini was his pupil, and Aristotle, in a lost dialogue, called Empedocles the inventor of rhetoric. Glaucus of Rhegium reported that he visited Thurii, in southern Italy, soon after its foundation in 444/3 BC.",
+    "His death was obscure even in antiquity. According to Timaeus, the historian of Sicily, the descendants of his enemies prevented his return home and he died in the Peloponnese. Far more famous was the tale, reported by Diogenes from Hippobotus, that he leapt into the crater of Etna so that people would believe he had become a god, and that the volcano gave him away by throwing up one of his bronze sandals. Other versions had him vanish after a feast or die after falling from a carriage. The Etna story inspired Friedrich Hölderlin’s unfinished tragedy The Death of Empedocles and Matthew Arnold’s poem Empedocles on Etna (1852).",
+    "He wrote in Homeric hexameters. Ancient sources name two poems, On Nature, addressed to Pausanias, and Purifications, addressed to the people of Acragas; Diogenes says that together they ran to five thousand lines. Only several hundred survive, mostly as quotations in later authors such as Aristotle, Plutarch and Simplicius. In 1994 papyrus fragments of On Nature were identified in the university library at Strasbourg; Alain Martin and Oliver Primavesi published them in 1999. They contain lines once assigned to the Purifications, and some scholars now think the two titles may name a single work.",
+    "On Nature starts from Parmenides’ principle that nothing comes from what is not and nothing that is can perish, but rejects his conclusion that change and plurality are illusions. There are four eternal ‘roots’ — fire, air, water and earth, also given the names of the gods Zeus, Hera, Aidoneus and Nestis — and what mortals call birth and death is only their mixing and separation. Two forces act on them: Love, which unites unlike things, and Strife, which divides them. Under Love everything merges into a single motionless Sphere; Strife breaks it apart until the roots are wholly separated; Love gathers them again; and living things arise in the stages between. In one early phase, he wrote, limbs wandered singly and joined by chance into creatures such as oxen with the faces of men; Aristotle reports that on this view only the combinations fit to live survived.",
+    "Things give off effluences that enter pores in the sense organs, and we perceive like by like, earth by earth and water by water; thought is chiefly the blood around the heart, where the roots are most evenly blended. In the religious verses a divine spirit, or daimon, that has shed blood or put its trust in Strife is exiled from the gods and born for ages in mortal forms, and Empedocles counts himself among them. Since souls pass into animals and plants, killing and eating animals is murder, and he urged abstention from bloodshed and from beans. At the end of their wanderings, he says, the best become prophets, poets, physicians and princes, and then rise again as gods.",
+    "Plato’s Sophist contrasts the ‘Sicilian Muses’ of Empedocles, for whom the All is by turns one through Love and many through Strife, with Heraclitus, and the Timaeus builds the world from the same four bodies. Aristotle credited him with being the first to speak of four material elements, and the scheme of fire, air, water and earth, refined by Aristotle, shaped natural philosophy and medicine until early modern times. Lucretius praised him as the greatest glory of Sicily while rejecting his physics, and his poem is widely thought to take Empedocles as its literary model. Freud, in ‘Analysis Terminable and Interminable’ (1937), saw in Love and Strife an anticipation of his own pairing of Eros and the destructive instinct."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Nature",
+      "year": 0,
+      "synopsis": "A hexameter poem addressed to his pupil Pausanias, surviving in quotations and in the Strasbourg papyrus. It sets out the four roots, Love and Strife, the cosmic cycle, the origin of living things, and an account of perception and thought."
+    },
+    {
+      "title": "Purifications",
+      "year": 0,
+      "synopsis": "A religious poem addressed to the citizens of Acragas, in which Empedocles presents himself as a fallen daimon and teaches transmigration, a lost golden age under Love, and abstention from killing animals. Whether it was separate from On Nature is now debated.",
+      "url": "https://archive.org/details/cu31924028975923"
+    }
+  ]
+}

@@ -26,11 +26,19 @@
       "strength": "weak"
     },
     {
+      "thinker": "gassendi",
+      "strength": "weak"
+    },
+    {
       "thinker": "lucretius",
       "strength": "medium"
     },
     {
       "thinker": "marx",
+      "strength": "weak"
+    },
+    {
+      "thinker": "pyrrho",
       "strength": "weak"
     }
   ],

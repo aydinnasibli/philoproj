@@ -1,0 +1,88 @@
+{
+  "slug": "jaspers",
+  "name": "Karl Jaspers",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1883,
+  "deathYear": 1969,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Philosophy means to be on the way.",
+  "shortSummary": "A German psychiatrist turned philosopher whose General Psychopathology (1913) helped found phenomenological psychiatry and whose philosophy of Existenz centred on freedom, limit situations and communication. After 1945 he was a leading moral voice on German guilt and democracy.",
+  "avatarUrl": "",
+  "networkX": 89.4167,
+  "networkY": 70,
+  "taught": [
+    {
+      "thinker": "arendt",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "heidegger",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The self is not an object that science or psychology can fully describe. As ‘possible Existenz’ each person is a freedom that is realised only in choice and commitment, and philosophy can illuminate this freedom but never turn it into knowledge.",
+    "In ‘limit situations’ — death, suffering, struggle and guilt — we meet walls we cannot change or get round. Evading them keeps us on the surface of life; facing them openly is how a person becomes authentically themselves.",
+    "Transcendence, the ground of all being, never becomes an object. It is met only through ‘ciphers’ — in nature, myth, art and philosophical systems — which point beyond themselves, and even the final foundering of every attempt to grasp being is read as such a cipher.",
+    "Everything we know appears inside a horizon Jaspers calls ‘the Encompassing’, which can never itself be made an object. Its modes include empirical existence, consciousness as such, spirit, world, Existenz and Transcendence, with reason as the bond that holds them together.",
+    "Truth is achieved only in communication. Jaspers describes a ‘loving struggle’ in which people question each other openly without seeking to dominate, so that philosophy is a shared search rather than the possession of doctrine.",
+    "In psychiatry he distinguished explaining causes from understanding meaningful connections, and insisted that every method shows only one aspect of a person. His account of ‘primary’ delusions as not understandable from a patient’s experience still shapes psychiatric diagnosis.",
+    "Between about 800 and 200 BC, in China, India, Persia, Israel and Greece, humanity independently gained a new reflective consciousness. This ‘Axial Age’ offered, in his view, a shared starting point for a world history not centred on Europe or Christianity.",
+    "In 1945–46 he distinguished criminal, political, moral and metaphysical guilt, arguing that Germans as citizens bore political liability for the Nazi state even where they had committed no crime. Honest self-examination, he argued, was the condition of a democratic renewal."
+  ],
+  "biography": [
+    "Karl Theodor Jaspers was born on 23 February 1883 in Oldenburg, in north-western Germany near the North Sea, where his ancestors had lived for generations. His father, Carl Wilhelm Jaspers, was a banker and a member of the regional parliament; his mother, Henriette Tantzen, came from a family also active in local politics. He grew up in the liberal, Protestant milieu of the north German middle class, though he later said that no church faith had shaped him. He attended the Altes Gymnasium in Oldenburg. From childhood he suffered from chronic bronchiectasis, and a strict regime of rest and work governed the rest of his life.",
+    "He studied law at Heidelberg for three semesters in 1901–02 and then turned to medicine, studying in Berlin, Göttingen and Heidelberg. His dissertation, on homesickness and crime, was submitted in 1908 and he graduated in medicine in 1909. From 1909 to 1915 he worked as a research assistant at the Heidelberg university psychiatric clinic, under Franz Nissl. In 1910 he married Gertrud Mayer, the sister of his friend Ernst Mayer and a member of a Jewish family. In Heidelberg he also came to know Max Weber, whom he admired above all his contemporaries, and the circle around him. In 1913 he published General Psychopathology and qualified as a university teacher in psychology in the philosophy faculty, with Wilhelm Windelband as his supervisor.",
+    "His Psychology of Worldviews (1919) marked his move from psychology to philosophy, and in 1921 he became professor of philosophy at Heidelberg. At about this time he began a friendship with Martin Heidegger, who wrote long critical notes on the Psychology of Worldviews. Hannah Arendt studied with him and took her doctorate under his supervision in 1928 with a thesis on love in Augustine. After a decade of publishing little, he brought out Man in the Modern Age in 1931 and his three-volume Philosophy, dated 1932.",
+    "After 1933 his position worsened. His friendship with Heidegger, who became rector of Freiburg that year and joined the Nazi party, broke down. Because his wife was Jewish he was forced to retire in 1937, and in 1938 he was banned from publishing. He had still managed to publish Reason and Existenz (1935), Nietzsche (1936) and a study of Descartes (1937). The couple stayed in Heidelberg, under constant threat of deportation, until American troops occupied the city on 30 March 1945.",
+    "After the war he helped to reopen the university and in the winter of 1945–46 lectured on the question of German guilt. At the end of 1945 he wrote a report for the Freiburg denazification committee recommending that Heidegger be suspended from teaching. In 1948 he accepted a chair at Basel. There he wrote The Origin and Goal of History (1949), the radio talks published as Way to Wisdom (1950), The Great Philosophers (1957) and a book on the atomic bomb and the future of humanity, for which he received the Peace Prize of the German Book Trade in 1958, with Arendt giving the address in his honour. Growing critical of the Federal Republic, he gave up his German citizenship and became a Swiss citizen. He died in Basel on 26 February 1969, his wife’s ninetieth birthday.",
+    "Jaspers called his thought a philosophy of Existenz. The sciences give us ‘orientation in the world’, but they cannot grasp the world as a whole or the self that does the knowing. The three volumes of Philosophy move from this world orientation to the ‘illumination of Existenz’ — the free self revealed in choice, in limit situations such as death, suffering, struggle and guilt, and in communication with others — and finally to metaphysics, where Existenz relates to Transcendence. Transcendence is never an object of knowledge; it speaks only through ciphers, and the inevitable foundering of every attempt to capture being is itself a cipher.",
+    "In his later work the idea of the Encompassing gave this scheme a wider frame, and reason, understood as an unlimited will to communication, became central. Against both dogmatic religion and dogmatic unbelief he defended a ‘philosophical faith’ that holds to Transcendence without revelation or creed. He applied the same openness to history, proposing that the Axial Age gave humanity a common origin, and to politics, defending liberal democracy and warning against both totalitarianism and nuclear war.",
+    "With Heidegger he was the leading figure of German Existenzphilosophie between the wars, though he preferred that name to ‘existentialism’ and kept his distance from its French versions. His General Psychopathology became a founding text of phenomenological psychiatry and is still read. His idea of the Axial Age has been widely taken up and debated by historians and sociologists of religion. Arendt remained his closest student and correspondent, and her emphasis on plurality and public communication is often traced in part to him. His reputation as a philosopher has been overshadowed by Heidegger’s, but his post-war writings made him one of the chief moral voices of the early Federal Republic."
+  ],
+  "importantWorks": [
+    {
+      "title": "General Psychopathology",
+      "year": 1913,
+      "synopsis": "A systematic survey of mental illness that separates causal explanation from the understanding of meaningful connections and uses phenomenological description of patients’ experience. It shaped the method and vocabulary of twentieth-century psychiatry."
+    },
+    {
+      "title": "Psychology of Worldviews",
+      "year": 1919,
+      "synopsis": "A typology of the attitudes and world-pictures through which people live, and the book that carried him from psychology into philosophy. It introduced his idea of limit situations, which Heidegger and others took up."
+    },
+    {
+      "title": "Man in the Modern Age",
+      "year": 1931,
+      "synopsis": "A diagnosis of mass society, technology and bureaucratic order, which in his view threaten the individual’s freedom and responsibility. It made him known to a wide public on the eve of the Nazi seizure of power."
+    },
+    {
+      "title": "Philosophy",
+      "year": 1932,
+      "synopsis": "His main systematic work, in three volumes: world orientation, the illumination of Existenz, and metaphysics. It sets out limit situations, communication, Transcendence and the reading of ciphers."
+    },
+    {
+      "title": "Reason and Existenz",
+      "year": 1935,
+      "synopsis": "Five lectures given at Groningen that present Kierkegaard and Nietzsche as the thinkers who exposed the crisis of reason, and introduce the Encompassing. Reason and Existenz are presented as needing each other."
+    },
+    {
+      "title": "The Question of German Guilt",
+      "year": 1946,
+      "synopsis": "Lectures given in Heidelberg in 1945–46 distinguishing criminal, political, moral and metaphysical guilt. It argues that Germans must accept political liability for the Nazi state and examine themselves honestly as the basis for democracy."
+    },
+    {
+      "title": "The Origin and Goal of History",
+      "year": 1949,
+      "synopsis": "A philosophy of world history built around the Axial Age, when reflective thought arose independently in China, India, Persia, Israel and Greece. It argues for a history of humanity as a whole and against a Eurocentric view."
+    },
+    {
+      "title": "Way to Wisdom",
+      "year": 1950,
+      "synopsis": "Twelve radio talks introducing philosophy as a search rather than a body of doctrine, covering the origins of philosophy, the Encompassing, God, the unconditional imperative and communication. It is the most accessible entry into his thought."
+    }
+  ]
+}

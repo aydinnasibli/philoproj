@@ -1,0 +1,79 @@
+{
+  "slug": "bonaventure",
+  "name": "Bonaventure",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1221,
+  "deathYear": 1274,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Whoever, therefore, is not enlightened by such splendour of created things is blind.",
+  "shortSummary": "An Italian Franciscan friar, master of theology at Paris and Minister General of his order from 1257, who read the whole created world as a set of signs leading the mind back to God. He is the leading voice of the Augustinian tradition in thirteenth-century scholasticism.",
+  "avatarUrl": "",
+  "networkX": 56.9259,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "duns-scotus",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Everything that exists comes from God, is modelled on ideas in God’s mind, and is meant to return to God. ‘This is the whole of our metaphysics,’ Bonaventure said: ‘emanation, exemplarity and consummation’ — and the exemplar through whom it all happens is the divine Word.",
+    "Creatures are signs. Material things are ‘vestiges’ or footprints of God, while the human mind is God’s ‘image’ and, when renewed by grace, his ‘likeness’. The world can therefore be read like a book that points beyond itself.",
+    "Certain knowledge needs divine illumination. The mind forms its concepts by abstraction from the senses, as Aristotle taught, but its grasp of unchanging truth depends on the eternal reasons in God acting as a ‘regulative and moving cause’ alongside its own powers.",
+    "A world created from nothing cannot have existed from eternity. Bonaventure argued that an infinite past could never have been traversed to reach the present, and judged the idea of an eternal yet created world an outright contradiction.",
+    "Philosophy is a real but incomplete path. Reason working alone ends in error — he blamed Aristotle’s rejection of Plato’s Ideas for denying providence and the soul’s destiny — so philosophy must be completed by faith and centred on Christ.",
+    "In The Journey of the Mind into God the soul rises in six stages, from God’s traces in the senses to God as Being and as Good. At the summit the intellect falls silent and the soul passes over into God through love.",
+    "God’s existence is in a sense self-evident. Bonaventure offered arguments from illumination, from causes in the world, and in the manner of Anselm from the idea of God, holding that the first truth cannot rightly be thought not to exist.",
+    "All branches of learning, from the mechanical arts to natural philosophy, lead back to theology. In On Retracing the Arts to Theology each kind of knowledge is shown to reflect, in its own way, the Word through whom all things were made."
+  ],
+  "biography": [
+    "Bonaventure was born Giovanni di Fidanza at Bagnoregio, near Viterbo in central Italy, probably in 1221; an older tradition, reckoning back from the minimum age for the office he later held, puts his birth in 1217. He himself recorded that as a boy he was saved from a mortal illness through the invocation and merits of Francis of Assisi, who had died in 1226. In about 1235 he went to the University of Paris to study in the faculty of arts, and around 1243, by then a master of arts, he joined the Order of Friars Minor, taking the name Bonaventure.",
+    "He studied theology at the Franciscan house in Paris from 1243 to 1248, above all under Alexander of Hales, whom he called his ‘master and father’, and also under John of La Rochelle. He lectured on the Bible as a bachelor from 1248 and on Peter Lombard’s Sentences in the early 1250s; the revised Commentary on the Sentences is his largest philosophical and theological work. From 1254 to 1257 he taught as regent master of the Franciscan school. These were years of bitter conflict between the secular masters of the university, led by William of Saint-Amour, and the mendicant friars, and only after papal intervention in 1257 did the university formally receive him and the Dominican Thomas Aquinas as masters.",
+    "By then his academic career was over. On 2 February 1257 a chapter in Rome elected him Minister General of the Franciscans, after John of Parma resigned under suspicion of sympathy with the apocalyptic prophecies of Joachim of Fiore. The order was divided over how strictly to keep Francis’s poverty, and Bonaventure spent seventeen years travelling, preaching and governing. In October 1259 he visited Mount La Verna, where Francis had received the stigmata, and there conceived The Journey of the Mind into God. The Chapter of Narbonne in 1260 adopted constitutions he drew up and asked him for a new life of the founder; his Major Legend of Saint Francis was approved in 1263, and in 1266 the order decreed that earlier lives be destroyed. In 1269 he defended the friars’ poverty against the secular master Gerard of Abbeville in his Defence of the Poor.",
+    "In Paris he gave series of ‘collations’ aimed partly at masters of arts who followed Aristotle and his commentator Averroes into positions Christians could not accept, such as the eternity of the world and the unity of the intellect for all mankind: On the Ten Commandments in Lent 1267, On the Seven Gifts of the Holy Spirit in Lent 1268, and On the Six Days of Creation (the Hexaemeron) at Easter 1273, left unfinished. On 28 May 1273 Pope Gregory X made him a cardinal, and he was consecrated bishop of Albano in November. He helped prepare the Second Council of Lyon, which sought reunion with the Greek Church, gave up the leadership of his order on 19 May 1274, and died at Lyon on 15 July 1274 while the council was still sitting. Bonaventure was canonised in 1482 and declared a Doctor of the Church in 1588, with the title ‘Seraphic Doctor’.",
+    "Bonaventure’s thought is a theology that makes full use of philosophy. At its centre is the doctrine of exemplarism: God creates through the Word, in whom are the ideas or exemplars of all things, so that every creature expresses something of its source and is ordered to return to it. He agreed with Aristotle on much, but held that his rejection of Plato’s Ideas led to worse errors — the denial of God’s knowledge of particulars, of providence, and of reward and punishment after death. He also argued that the world, being made from nothing, must have had a beginning in time, since an actually infinite past could not have been passed through; Aquinas, by contrast, held that reason could not settle the question either way.",
+    "In the theory of knowledge he combined Augustine and Aristotle. The mind forms its concepts by abstraction from sense experience, through its own agent intellect, but the certainty with which it grasps unchanging truths requires the eternal reasons in God, which act on it as a ‘regulative and moving cause’ without being seen directly. Like other Franciscan masters of the time, he held that even souls and angels are composed of a kind of matter and form, and that a single being can have several substantial forms.",
+    "The Journey of the Mind into God gathers these ideas into a guide for contemplation, modelled on the six wings of the seraph Francis saw at La Verna. The mind considers God through his vestiges in the material world, then through his image in its own powers of memory, understanding and will, then in the names of Being and Good, and finally passes beyond all understanding into a union of love, in the manner of Pseudo-Dionysius. The short On Retracing the Arts to Theology makes the same point about learning: every art and science, rightly understood, leads back to the knowledge of God.",
+    "His influence was strongest in his own order. Franciscan masters such as John Pecham and Matthew of Aquasparta defended his Augustinian positions against the followers of Aquinas. Duns Scotus, trained in this tradition, abandoned the theory of illumination but kept its Franciscan emphasis on the will and love. The critical edition of his works by Franciscans at Quaracchi, near Florence (1882–1902), renewed study of him, and Étienne Gilson’s The Philosophy of St Bonaventure (1924) presented him as the great representative of Christian Augustinianism, a view Fernand Van Steenberghen disputed. Joseph Ratzinger, the future Pope Benedict XVI, wrote his habilitation thesis on Bonaventure’s theology of history."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Sentences",
+      "year": 1252,
+      "synopsis": "His lectures on Peter Lombard’s Sentences, given in the early 1250s and revised once he became a master. The largest and most systematic statement of his philosophy and theology, it contains his arguments against an eternal world and his account of illumination."
+    },
+    {
+      "title": "Disputed Questions on the Knowledge of Christ",
+      "year": 1254,
+      "synopsis": "Disputations probably held at the start of his time as master. The fourth question gives his classic account of how certain knowledge depends on the eternal reasons in God, working together with the mind’s own powers."
+    },
+    {
+      "title": "Breviloquium",
+      "year": 1257,
+      "synopsis": "A ‘short reading’ of the whole of theology, from the Trinity and creation to the last judgement, written probably as he left the university. It outlines the summa he never had time to write."
+    },
+    {
+      "title": "On Retracing the Arts to Theology",
+      "year": 0,
+      "synopsis": "A short work written while he was a master at Paris (1254–57). It shows how every kind of knowledge — mechanical, sensory, philosophical and scriptural — is a light from God that leads back to him."
+    },
+    {
+      "title": "The Journey of the Mind into God",
+      "year": 1259,
+      "synopsis": "Conceived at La Verna in October 1259, his best-known work traces six stages of ascent to God, through his traces in the world and his image in the soul, ending in a union of love beyond the intellect."
+    },
+    {
+      "title": "The Life of Saint Francis",
+      "year": 1263,
+      "synopsis": "The Major Legend, written at the order’s request and approved in 1263, which became the official life of Francis. It presents him as a model of poverty and contemplation, conformed to Christ in the stigmata.",
+      "url": "https://archive.org/details/TheLifeOfSaintFrancis"
+    },
+    {
+      "title": "Collations on the Hexaemeron",
+      "year": 1273,
+      "synopsis": "Conferences on the six days of creation given in Paris at Easter 1273 and left unfinished when he was made a cardinal. They set out his Christ-centred metaphysics and attack the errors of the radical Aristotelians."
+    }
+  ]
+}

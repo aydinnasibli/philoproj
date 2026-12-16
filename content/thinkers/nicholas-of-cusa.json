@@ -1,0 +1,80 @@
+{
+  "slug": "nicholas-of-cusa",
+  "name": "Nicholas of Cusa",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1401,
+  "deathYear": 1464,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The better a man will have known his own ignorance, the greater his learning will be.",
+  "shortSummary": "A German cardinal, church reformer and philosopher who argued that the infinite God lies beyond all comparison, so that wisdom begins in ‘learned ignorance’ and God is where opposites coincide. He also held that the universe has no fixed centre and pleaded for peace among religions.",
+  "avatarUrl": "",
+  "networkX": 57.8426,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "giordano-bruno",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Human knowing works by comparing the unknown with the known, but the infinite has no proportion to anything finite, so exact truth is beyond us. To know this limit, and to keep searching within it, is ‘learned ignorance’ — not scepticism but the right starting point for thinking about God and the world.",
+    "The mind relates to truth as a polygon to the circle around which it is drawn: by adding sides it comes ever closer, yet never coincides with it. Knowledge can grow without end, but it never reaches precision.",
+    "In God, the ‘absolute maximum’, opposites coincide: the greatest is also the least, since nothing can be added to or taken from it. Geometry stretched to infinity, where a circle of infinite size becomes a straight line, is meant to lead the mind beyond the rule that contradictories exclude each other.",
+    "God ‘enfolds’ all things and the world ‘unfolds’ God; the universe is a ‘contracted’ maximum in which everything is in everything in its own way. This lets him say that God is in all things without being any of them, though critics such as Johannes Wenck accused him of pantheism.",
+    "Since nothing in nature is an absolute maximum or minimum, the universe has no fixed centre or circumference, and the earth is not motionless at its centre but moves and is ‘a noble star’. The arguments are metaphysical rather than astronomical, but they broke with the closed cosmos of medieval thought.",
+    "All human knowledge is ‘conjecture’, a positive assertion that shares in truth in the form of otherness. The mind, which he linked with measuring, makes its world of concepts and numbers as God makes real things, and is therefore a living image of God.",
+    "In On the Vision of God a painted face that seems to look at every viewer at once becomes an image of God’s seeing, which attends to each person as if to no other. God is found beyond the ‘wall of paradise’ where contradictories coincide, which reason alone cannot pass.",
+    "After the fall of Constantinople he imagined a heavenly council at which wise men of many nations agree that there is ‘one religion in a variety of rites’. Earlier, in The Catholic Concordance, he had grounded authority in church and empire on the consent of the governed."
+  ],
+  "biography": [
+    "Nicholas of Cusa — Nikolaus Cryfftz or Krebs in German, Nicolaus Cusanus in Latin — was born in 1401 at Kues on the Moselle, between Trier and Koblenz. His father, Johann Cryfftz, was a prosperous boatman and merchant who owned vineyards and lent money to local nobles. A later story that he was schooled by the Brethren of the Common Life at Deventer has no firm evidence behind it. The first certain record is his study of the liberal arts at Heidelberg in 1416–17. He then moved to Padua, where he took a doctorate in canon law in 1423 and met Giuliano Cesarini, later a cardinal, and the physician and mathematician Paolo Toscanelli, who remained a lifelong friend.",
+    "In 1425 he enrolled at the University of Cologne, where the theologian Heymeric de Campo introduced him to the writings of Ramon Llull and to the Neoplatonic tradition of Albert the Great’s followers. Serving the archbishop of Trier as a lawyer and secretary, he also searched libraries for ancient texts, and in 1429 he brought to Rome a manuscript containing twelve comedies of Plautus that had been unknown for centuries. He was largely self-taught in philosophy and theology.",
+    "In 1432 he went to the Council of Basel as advocate for Ulrich von Manderscheid, whose claim to the archbishopric of Trier the pope had rejected. The case failed, but at Basel he wrote The Catholic Concordance (1433–34), a plan for reforming church and empire in which he also showed, some years before Lorenzo Valla, that the Donation of Constantine was a forgery. In 1437, when the council split, he joined the minority that sided with Pope Eugenius IV, and he was sent with a papal embassy to Constantinople to bring the Byzantine emperor John VIII and the patriarch Joseph to the council of union at Ferrara and Florence. On the voyage home early in 1438, he later wrote, he was led, by what he took to be a gift from above, to grasp incomprehensible things in a ‘learned ignorance’.",
+    "For the next decade he was the papacy’s most active envoy at the German imperial diets, arguing against the Basel council. He finished On Learned Ignorance at Kues on 12 February 1440 and soon afterwards On Conjectures. The Heidelberg theologian Johannes Wenck attacked the first book as pantheistic and heretical in On Unknown Learning; Nicholas replied in the Defence of Learned Ignorance (1449). On 20 December 1448 Pope Nicholas V created him a cardinal, with the titular church of San Pietro in Vincoli in Rome, and in 1450 named him bishop of Brixen (Bressanone) in the Tyrol. That year he also wrote the Layman dialogues. In 1451–52 he travelled through Germany and the Low Countries as papal legate, preaching and reforming monasteries and clergy.",
+    "From 1452 he lived in his diocese, where his efforts to reform convents and recover the see’s rights brought him into conflict with Duke Sigismund of Austria, count of Tyrol. In 1453, the year Constantinople fell to the Ottomans, he wrote On the Peace of Faith and, for the Benedictine monks of Tegernsee, On the Vision of God. In 1458 he went to Rome, where his friend Pope Pius II made him vicar general for the Papal States. When he returned to the Tyrol in 1460, Sigismund’s forces besieged him at Bruneck and forced concessions from him; Pius excommunicated the duke, but Nicholas never returned to his see. His late works, written mostly in Rome, include On Not-Other and On the Summit of Contemplation (1464). He died at Todi in Umbria on 11 August 1464, on his way to Ancona, where Pius was gathering a crusade. He was buried in San Pietro in Vincoli; his heart was sent to the hospice for old men he had founded at Kues, where his library is still kept.",
+    "On Learned Ignorance starts from the claim that we know by comparing the unknown with the known, while the infinite has no proportion to anything finite. Exact truth therefore lies beyond us, as a circle lies beyond any inscribed polygon, however many sides it is given. To know this limit is ‘learned ignorance’. In God, the ‘absolute maximum’, opposites coincide: the greatest is also the least. Mathematical figures stretched to infinity, as when an infinite circle becomes a straight line, are meant to lead the mind beyond the rule that contradictories exclude each other. God ‘enfolds’ all things and the universe ‘unfolds’ God; the universe is a ‘contracted’ maximum, so it has no fixed centre or circumference, and the earth, which moves, is ‘a noble star’ rather than the lowest point of creation.",
+    "In On Conjectures and the Layman dialogues he described all human knowledge as conjecture, a positive assertion that shares in truth without possessing it exactly. The mind, which he linked with measuring, makes its world of concepts and numbers as God makes real things, and so is a living image of God. On the Vision of God turns the coincidence of opposites into a meditation on God’s gaze, which sees each person as if no other existed. On the Peace of Faith imagines a heavenly council at which representatives of many nations and faiths agree that there is ‘one religion in a variety of rites’.",
+    "His works were edited at Paris in 1514 by Jacques Lefèvre d’Étaples. Giordano Bruno, who spoke of ‘the divine Cusanus’, took up his infinite universe without a centre and his coincidence of opposites, and Johannes Kepler also admired him. In 1927 Ernst Cassirer presented him as the first modern thinker, a view later scholars have qualified by stressing how firmly he stood within the Neoplatonic tradition of Proclus, Pseudo-Dionysius and Meister Eckhart."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Catholic Concordance",
+      "year": 1433,
+      "synopsis": "Written for the Council of Basel, it pictures church and empire as a harmony of ranks held together by consent, places a general council above the pope and proposes reforms of the empire. It also argues from historical evidence that the Donation of Constantine was a forgery."
+    },
+    {
+      "title": "On Learned Ignorance",
+      "year": 1440,
+      "synopsis": "His main work, in three books on God as the absolute maximum, the universe as the contracted maximum and Christ as the union of both. It introduces learned ignorance and the coincidence of opposites and argues that the universe has no fixed centre and the earth moves."
+    },
+    {
+      "title": "On Conjectures",
+      "year": 1443,
+      "synopsis": "A companion to On Learned Ignorance that treats all human knowledge as conjecture, which shares in truth without possessing it exactly. It maps the levels of knowing — sense, reason and intellect — with a diagram of two interpenetrating pyramids of unity and otherness."
+    },
+    {
+      "title": "The Layman on Mind",
+      "year": 1450,
+      "synopsis": "One of four dialogues of 1450 in which an unlettered layman, a carver of wooden spoons, instructs a philosopher and an orator. The mind is a living image of God that measures and makes its own concepts; a companion dialogue proposes learning about nature by weighing things."
+    },
+    {
+      "title": "On the Vision of God",
+      "year": 1453,
+      "synopsis": "Written for the monks of Tegernsee and sent with a painting of a face whose eyes seem to follow every viewer. Meditating on it, the work presents God as absolute seeing and the coincidence of opposites as the wall beyond which God is found.",
+      "url": "https://archive.org/details/visionofgod00nich",
+      "excerpt": "If I strive in human fashion to transport you to things divine, I must needs use a comparison of some kind. Now among men's works I have found no image better suited to our purpose than that of an image which is omnivoyant—its face, by the painter's cunning art, being made to appear as though looking on all around it."
+    },
+    {
+      "title": "On the Peace of Faith",
+      "year": 1453,
+      "synopsis": "Written after news of the fall of Constantinople in May 1453. In a vision, wise men of many nations and faiths meet in heaven before the Word of God and agree that a single religion underlies their different rites, so that religious peace is possible."
+    },
+    {
+      "title": "On Not-Other",
+      "year": 1462,
+      "synopsis": "A late dialogue proposing ‘not-other’ as the most fitting name for God, since not-other defines both itself and every other thing. It is the most compressed statement of his search for a way of naming God beyond all opposition."
+    }
+  ]
+}

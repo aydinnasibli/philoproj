@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "empedocles",
+      "strength": "medium"
+    },
+    {
       "thinker": "parmenides",
       "strength": "weak"
     },

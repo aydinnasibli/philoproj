@@ -1,0 +1,77 @@
+{
+  "slug": "levinas",
+  "name": "Emmanuel Levinas",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1906,
+  "deathYear": 1995,
+  "coreBranch": "Ethics",
+  "hookQuote": "Everyone will readily agree that it is of the highest importance to know whether we are not duped by morality.",
+  "shortSummary": "A Lithuanian-born French Jewish philosopher, trained in Husserl’s and Heidegger’s phenomenology, who argued that ethics is first philosophy: the face of another person calls me to a responsibility that comes before knowledge, freedom and being.",
+  "avatarUrl": "",
+  "networkX": 93.3889,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "derrida",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Ethics, not ontology or the theory of knowledge, is first philosophy. Before I know or understand anything, I already stand in a relation of responsibility to another person, and this relation is the source of meaning rather than a consequence of it.",
+    "The face of the other person is not an object of perception or knowledge: it exceeds every idea I form of it and addresses me, in effect saying ‘you shall not kill’. Its authority lies in its vulnerability, and it puts my freedom and self-satisfaction in question.",
+    "Much of Western philosophy reduces the other to the same, treating what is different as something to be grasped, comprehended and possessed. Levinas reads this ‘totality’ as a philosophy of power, and sets against it the relation to ‘infinity’ that the other person opens.",
+    "Responsibility is asymmetrical: I am bound to the other without waiting for reciprocity, and the other approaches me from a height, as the poor, the widow, the orphan and the stranger of the Hebrew Bible. Ethics begins not from rights I can claim but from obligations I cannot escape.",
+    "In Otherwise than Being responsibility precedes freedom and any agreement: the self is a ‘hostage’, substituted for the other. The ‘saying’ — the exposure of addressing someone — comes before the ‘said’, the content of what is stated, and never fully appears in it.",
+    "When a third person enters, responsibility to one must be weighed against responsibility to others, and so justice, comparison, law and the state become necessary. For Levinas these institutions are justified only so long as they remain answerable to the ethical relation they serve.",
+    "Beneath the world of things lies the ‘there is’ (il y a), an anonymous and impersonal being felt in insomnia and horror. The self arises by taking up its existence, but remains shut in itself until the other person opens it to time and to the future.",
+    "Descartes’ idea of the infinite, an idea that contains more than the mind that thinks it, serves Levinas as the formal model of the ethical relation. In thinking the other I am related to something I can never contain, which is why the relation is desire rather than need."
+  ],
+  "biography": [
+    "Emmanuel Levinas was born in Kaunas (Kovno), Lithuania, then part of the Russian Empire, on 12 January 1906 (30 December 1905 by the Julian calendar then in use). He was the eldest of three sons in a Jewish family; his father, Jehiel, kept a bookshop, and his brothers were Boris and Aminadab. As a boy he learned Hebrew and studied the Bible, and he read the Russian novelists, Dostoevsky above all, whom he later credited with first turning him towards philosophical questions. During the First World War the family moved to Kharkiv in Ukraine, where he lived through the revolutions of 1917, and in 1920 it returned to a newly independent Lithuania.",
+    "In 1923 he went to France to study philosophy at Strasbourg under Maurice Pradines, with psychology from Charles Blondel and sociology from Maurice Halbwachs; there he began a lifelong friendship with Maurice Blanchot. In 1928–29 he studied at Freiburg with Edmund Husserl and attended Martin Heidegger’s seminar, and in 1929 he was at Davos for the debate between Heidegger and Ernst Cassirer. His thesis, The Theory of Intuition in Husserl’s Phenomenology (1930), was one of the first studies of phenomenology in French; Simone de Beauvoir recalled that Sartre bought it to learn about the new method. In 1931 Levinas and Gabrielle Peiffer published the French translation of Husserl’s Cartesian Meditations. He settled in Paris, took a post with the Alliance Israélite Universelle, and in 1932 married Raïssa Levi, whom he had known since childhood. His essay ‘Reflections on the Philosophy of Hitlerism’ (1934) argued that Nazism, by chaining the spirit to the body, broke with the idea of human freedom common to Judaism, Christianity and liberalism.",
+    "Naturalised French by the time war came, he was mobilised in 1939 as an interpreter and captured with his unit in 1940. He spent the rest of the war as a prisoner in Stalag XI-B near Fallingbostel, north of Hanover, in a labour detachment set apart for Jewish prisoners; his status as a French soldier shielded him from the death camps. There he read Hegel and began Existence and Existents. In France, Blanchot helped his wife and their daughter Simone to find refuge, and they survived hidden in a convent near Orléans. His mother-in-law was deported and never returned, and his family in Lithuania, including his father and brothers, was murdered.",
+    "After the war he became director of the École Normale Israélite Orientale in Paris, the Alliance’s teacher-training school. He gave the lectures Time and the Other at Jean Wahl’s Collège philosophique in 1946–47 and published Existence and Existents in 1947. In the late 1940s he studied the Talmud with the enigmatic master known as Monsieur Chouchani, and from 1957 he gave Talmudic readings at the annual colloquium of French-speaking Jewish intellectuals. Totality and Infinity, submitted as his state doctorate, appeared in 1961; it brought him a university post at Poitiers, then at Paris-Nanterre in 1967 and the Sorbonne in 1973. Otherwise than Being or Beyond Essence followed in 1974. He died in Clichy, on the edge of Paris, on 25 December 1995, and Jacques Derrida spoke at his burial.",
+    "Levinas’s central claim is that ethics, not ontology, is first philosophy. Western philosophy, he argued, has mostly been a reduction of the other to the same: knowledge grasps, comprehends and possesses its object, and Heidegger’s question of being, which he admired, still subordinates the relation with another person to a relation with being in general. Totality and Infinity sets against this the face-to-face encounter. The face of the other person exceeds every idea I can form of it, as Descartes’ idea of the infinite exceeds the mind that thinks it, and it speaks before I can grasp it, saying in effect ‘you shall not kill’. The encounter calls my freedom into question and is the origin of language and reason.",
+    "His earlier works describe the ground from which this relation lifts us: the ‘there is’ (il y a), an anonymous, impersonal being that is felt in insomnia and horror, from which the self emerges by taking up its own existence. Time and the Other already argued that time is not the achievement of a lonely subject but its relation with what it cannot master — death, the other person, the child. Otherwise than Being radicalises the account: responsibility comes before freedom and before any commitment, the self is a ‘hostage’ substituted for the other, and the ‘saying’ of address is distinguished from the ‘said’ of statements and themes. When a third person appears, responsibility must weigh competing claims, and so give rise to justice, comparison, law and the state, which remain answerable to the ethical relation that underlies them.",
+    "Alongside the philosophy he wrote steadily on Judaism, in Difficult Freedom (1963) and several volumes of Talmudic readings, which bring the Talmud’s arguments into dialogue with philosophy. Derrida’s essay ‘Violence and Metaphysics’ (1964) drew wide attention to his work and pressed the objection that one cannot escape ontology using its language, and Simone de Beauvoir had earlier criticised, in The Second Sex, his description of the feminine as the absolutely other. From the 1980s, helped by English translations and the radio conversations published as Ethics and Infinity (1982), his ideas of the face and of asymmetrical responsibility spread into theology, literary theory, political thought and medical ethics, and shaped later French thinkers, Derrida and Jean-Luc Marion among them."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Theory of Intuition in Husserl’s Phenomenology",
+      "year": 1930,
+      "synopsis": "His doctoral thesis, one of the first books on phenomenology in French. It presents Husserl’s idea of intuition as the encounter with things themselves, while already suggesting, under Heidegger’s influence, that Husserl gave theoretical knowledge too much priority."
+    },
+    {
+      "title": "Existence and Existents",
+      "year": 1947,
+      "synopsis": "Begun in captivity, a description of the anonymous ‘there is’ (il y a) and of how a self emerges from it through fatigue, effort, sleep and the present instant. It marks his first open departure from Heidegger’s account of being."
+    },
+    {
+      "title": "Time and the Other",
+      "year": 1947,
+      "synopsis": "Four lectures given at Jean Wahl’s Collège philosophique in 1946–47. They argue that time is not the work of a solitary subject but arises from the relation with what cannot be mastered: death, the other person, eros and fecundity."
+    },
+    {
+      "title": "Totality and Infinity",
+      "year": 1961,
+      "synopsis": "His first major work, subtitled ‘An Essay on Exteriority’. Against a philosophy that reduces everything to a comprehensible whole, it describes the face-to-face relation with another person, in which the face resists possession and commands, and makes ethics the condition of language and reason."
+    },
+    {
+      "title": "Difficult Freedom",
+      "year": 1963,
+      "synopsis": "Essays on Judaism, Jewish education and the Jewish condition after the Holocaust. It presents Judaism as an adult religion of ethical responsibility rather than of the sacred or of mystical participation."
+    },
+    {
+      "title": "Otherwise than Being or Beyond Essence",
+      "year": 1974,
+      "synopsis": "His second major work, dedicated to the memory of those murdered by the National Socialists. In a deliberately strained language it describes responsibility as substitution for the other, prior to freedom, and distinguishes the ‘saying’ of address from the ‘said’ of statements."
+    },
+    {
+      "title": "Ethics and Infinity",
+      "year": 1982,
+      "synopsis": "Radio conversations with Philippe Nemo, a short and accessible account of his life, reading and main ideas, including the face and asymmetrical responsibility. It is widely used as an introduction to his thought."
+    }
+  ]
+}

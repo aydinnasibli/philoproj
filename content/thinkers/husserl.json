@@ -15,11 +15,43 @@
     {
       "thinker": "heidegger",
       "strength": "strong"
+    },
+    {
+      "thinker": "levinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "marcuse",
+      "strength": "weak"
     }
   ],
   "influenced": [
     {
+      "thinker": "adorno",
+      "strength": "weak"
+    },
+    {
       "thinker": "de-beauvoir",
+      "strength": "weak"
+    },
+    {
+      "thinker": "derrida",
+      "strength": "strong"
+    },
+    {
+      "thinker": "gadamer",
+      "strength": "medium"
+    },
+    {
+      "thinker": "jaspers",
+      "strength": "weak"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ryle",
       "strength": "weak"
     },
     {

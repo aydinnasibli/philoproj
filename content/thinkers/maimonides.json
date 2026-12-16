@@ -22,6 +22,10 @@
       "strength": "weak"
     },
     {
+      "thinker": "meister-eckhart",
+      "strength": "medium"
+    },
+    {
       "thinker": "spinoza",
       "strength": "medium"
     }

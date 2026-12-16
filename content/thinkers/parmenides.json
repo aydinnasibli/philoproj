@@ -11,7 +11,12 @@
   "avatarUrl": "/media/portraits/parmenides-P1INYFNImJh7zWKXVoGyAMXPgU8rJL.jpg",
   "networkX": 15.777778,
   "networkY": 66,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "zeno-of-elea",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
     {
       "thinker": "anaxagoras",
@@ -23,6 +28,14 @@
     },
     {
       "thinker": "democritus",
+      "strength": "medium"
+    },
+    {
+      "thinker": "empedocles",
+      "strength": "strong"
+    },
+    {
+      "thinker": "gorgias",
       "strength": "medium"
     },
     {

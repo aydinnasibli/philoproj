@@ -1,0 +1,99 @@
+{
+  "slug": "bergson",
+  "name": "Henri Bergson",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1859,
+  "deathYear": 1941,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "For a conscious being, to exist is to change, to change is to mature, to mature is to go on creating oneself endlessly.",
+  "shortSummary": "A French philosopher and Nobel laureate in literature who distinguished lived time, or duration, from the measured time of science. He used the distinction to rethink free will, memory, evolution and morality, and before the First World War his fame reached far beyond philosophy.",
+  "avatarUrl": "",
+  "networkX": 85.4444,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "levinas",
+      "strength": "medium"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "medium"
+    },
+    {
+      "thinker": "sartre",
+      "strength": "weak"
+    },
+    {
+      "thinker": "whitehead",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Lived time, or duration, is not a line of separate instants but a continuous flow in which past and present interpenetrate, like the notes of a melody. Science measures a spatialised time of points side by side, which is useful for action but misses what time is.",
+    "There are two kinds of multiplicity: the quantitative kind of distinct, countable units laid out in space, and the qualitative kind of conscious states that blend into one another. Many philosophical errors come from treating the second as if it were the first.",
+    "Free will is real, but the usual debate is badly posed: both determinists and libertarians picture the self as a chain of separate states. A free act is one that expresses the whole self as it has developed through its history, rather than following from any single motive.",
+    "Perception is a selection the body makes from the material world for the purposes of action, and the brain is an organ of action rather than a store of memories. This lets Bergson defend a form of dualism without making the mind a ghost lodged in the head.",
+    "Memory takes two forms: habit, the body’s learned routines, and pure memory, in which the whole past survives in itself. The past is not destroyed but preserved, and recollection brings into the present whatever is useful for what we are doing.",
+    "Metaphysics needs intuition, ‘intellectual sympathy’ by which the mind places itself within a thing, rather than analysis alone, which reconstructs things from ready-made concepts. Intelligence works like a cinematograph, taking static snapshots of a reality that is continuous change.",
+    "Evolution is creative: neither the mechanical outcome of chance nor the fulfilment of a preset plan, but the work of a vital impetus that divides into diverging lines such as instinct and intelligence, producing genuine novelty.",
+    "Morality and religion have two sources: a closed morality of social pressure with a static religion that binds the group, and an open morality of love for all humanity, whose source is the experience of the great mystics."
+  ],
+  "biography": [
+    "Henri-Louis Bergson was born in Paris on 18 October 1859, the second of seven children of Michał Bergson, a Polish-Jewish pianist and composer, and Katherine Levison, who came from an English Jewish family. At the Lycée Fontanes (later the Lycée Condorcet) he excelled in letters and mathematics; his prize-winning solution to a problem set in the Concours Général was published in a mathematics journal. Choosing philosophy, he entered the École Normale Supérieure in 1878, in the same intake as Jean Jaurès, and that year took French citizenship. As a student he admired Herbert Spencer’s evolutionary philosophy.",
+    "After the agrégation in philosophy in 1881 he taught at the lycée in Angers and, from 1883 to 1888, in Clermont-Ferrand. There, he later said, reflecting on the concept of time in mechanics showed him that the time measured by science leaves out what is essential to time as lived. In 1888 he submitted his doctoral theses: the Essay on the Immediate Data of Consciousness, published in 1889 and known in English as Time and Free Will, and a Latin thesis on Aristotle’s conception of place. He then taught in Paris, at the Collège Rollin and the Lycée Henri-IV. In 1892 he married Louise Neuburger, a cousin of Marcel Proust; their only child, Jeanne, was born deaf and became a painter and sculptor.",
+    "Matter and Memory appeared in 1896. In 1900, the year of Laughter, he was elected to the Collège de France, first to the chair of Greek and Latin philosophy and from 1904 to that of modern philosophy. ‘Introduction to Metaphysics’ came out in 1903, and Creative Evolution in 1907 made him famous far beyond philosophy; his lectures drew crowds of students, writers and fashionable Parisians. In 1913 he lectured at Columbia University in New York and was president of the Society for Psychical Research in London. In 1914 he was elected to the Académie française, its first Jewish member, while the Catholic Church placed his books on the Index of Prohibited Books; in May and June he gave the first series of his Gifford Lectures in Edinburgh, and the war prevented the second.",
+    "In 1917 he went on a diplomatic mission to the United States to urge President Wilson to enter the war. Édouard Le Roy took over his teaching at the Collège de France and succeeded him in 1921. From 1922 he presided over the League of Nations’ International Commission for Intellectual Cooperation, a forerunner of UNESCO. On 6 April 1922, at the Société française de philosophie in Paris, he debated the meaning of relativity with Albert Einstein, and that year published Duration and Simultaneity. From the mid-1920s severe arthritis largely confined him to his home. He received the Nobel Prize in Literature for 1927, awarded in 1928, and published The Two Sources of Morality and Religion in 1932. In a will of 1937 he wrote that his reflections had brought him close to Catholicism but that he wished to remain among those who would be persecuted as Jews; there is no evidence that he was baptised. He died in occupied Paris in January 1941, aged eighty-one.",
+    "At the centre of his thought is the distinction between time as lived, which he called duration (durée), and the time of clocks and physics, which treats moments as separate points laid side by side like positions in space. In consciousness, states interpenetrate as the notes of a melody do, forming a continuous, qualitative multiplicity that cannot be counted or measured. Many philosophical puzzles come from confusing the two. In the free-will debate both sides picture the self as a series of distinct states, whereas a free act springs from the whole personality as it has developed through time.",
+    "Matter and Memory applied this to mind and body. Perception is not a picture in the head but a selection, made by the body for the sake of action, from the material world; the brain is an organ of action, not a storehouse of memories. Bergson distinguished habit memory, the body’s learned routines, from pure memory, in which the past survives whole and is called into the present as action requires. In ‘Introduction to Metaphysics’ he contrasted analysis, which grasps things from outside through concepts, with intuition, by which the mind places itself within the movement of its object. Creative Evolution extended these ideas to life: evolution is neither mechanical nor directed to a fixed goal but the work of a vital impetus (élan vital) that splits into diverging lines, among them instinct and intelligence. Intelligence, formed for making tools, takes ‘snapshots’ of a reality that is in fact continuous change.",
+    "Laughter argued that we laugh when something mechanical appears in place of the suppleness life demands, and that laughter corrects such rigidity. The Two Sources set a closed morality of social pressure, and a static religion that protects the group, against an open morality of love for all humanity and a dynamic religion whose source is the experience of the mystics.",
+    "Before 1914 his influence was very wide: on William James, who welcomed him as an ally against intellectualism, on Charles Péguy and Proust, on the Catholic modernists and on Georges Sorel. Bertrand Russell and Julien Benda attacked his philosophy as anti-intellectual, and after the Second World War he was widely neglected, though Merleau-Ponty, Sartre and Levinas acknowledged his influence and Whitehead recorded a debt to him in Process and Reality. Gilles Deleuze’s Bergsonism of 1966 began a revival that continues in the philosophy of time, of biology and of memory."
+  ],
+  "importantWorks": [
+    {
+      "title": "Time and Free Will",
+      "year": 1889,
+      "synopsis": "His doctoral thesis, published in French as Essay on the Immediate Data of Consciousness. It argues that psychological states are intensive and qualitative, not measurable magnitudes, that lived duration differs in kind from spatialised time, and that the free-will problem dissolves once this confusion is removed.",
+      "url": "https://www.gutenberg.org/ebooks/56852",
+      "excerpt": "Pure duration is the form which the succession of our conscious states assumes when our ego lets itself live, when it refrains from separating its present state from its former states. For this purpose it need not be entirely absorbed in the passing sensation or idea; for then, on the contrary, it would no longer endure. Nor need it forget its former states: it is enough that, in recalling these states, it does not set them alongside its actual state as one point alongside another, but forms both the past and the present states into an organic whole, as happens when we recall the notes of a tune, melting, so to speak, into one another."
+    },
+    {
+      "title": "Matter and Memory",
+      "year": 1896,
+      "synopsis": "A study of the relation between mind and body through memory, drawing on the clinical literature on aphasia. Perception is selection for action, the brain is not a store of memories, and pure memory preserves the past in itself.",
+      "url": "https://en.wikisource.org/wiki/Matter_and_Memory"
+    },
+    {
+      "title": "Laughter: An Essay on the Meaning of the Comic",
+      "year": 1900,
+      "synopsis": "Three essays arguing that the comic arises when something mechanical is ‘encrusted upon the living’, in gestures, situations, words and character. Laughter is a social gesture that corrects rigidity and keeps people adaptable.",
+      "url": "https://www.gutenberg.org/ebooks/4352",
+      "excerpt": "The first point to which attention should be called is that the comic does not exist outside the pale of what is strictly HUMAN. A landscape may be beautiful, charming and sublime, or insignificant and ugly; it will never be laughable. You may laugh at an animal, but only because you have detected in it some human attitude or expression. You may laugh at a hat, but what you are making fun of, in this case, is not the piece of felt or straw, but the shape that men have given it,—the human caprice whose mould it has assumed."
+    },
+    {
+      "title": "An Introduction to Metaphysics",
+      "year": 1903,
+      "synopsis": "An essay first published in the Revue de métaphysique et de morale and later reprinted in The Creative Mind. It sets out his method, contrasting analysis, which knows things relatively through symbols, with intuition, which can grasp something absolutely from within.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.41278",
+      "excerpt": "It follows from this that an absolute could only be given in an intuition, whilst everything else falls within the province of analysis. By intuition is meant the kind of intellectual sympathy by which one places oneself within an object in order to coincide with what is unique in it and consequently inexpressible. Analysis, on the contrary, is the operation which reduces the object to elements already known, that is, to elements common both to it and other objects."
+    },
+    {
+      "title": "Creative Evolution",
+      "year": 1907,
+      "synopsis": "His most famous book. Life is a creative process driven by a vital impetus that diverges into plant and animal, instinct and intelligence; the intellect, shaped for action on matter, misrepresents becoming, and the idea of absolute nothingness is shown to be a pseudo-idea.",
+      "url": "https://www.gutenberg.org/ebooks/26163",
+      "excerpt": "If I want to mix a glass of sugar and water, I must, willy-nilly, wait until the sugar melts. This little fact is big with meaning. For here the time I have to wait is not that mathematical time which would apply equally well to the entire history of the material world, even if that history were spread out instantaneously in space. It coincides with my impatience, that is to say, with a certain portion of my own duration, which I cannot protract or contract as I like. It is no longer something thought, it is something lived."
+    },
+    {
+      "title": "Duration and Simultaneity",
+      "year": 1922,
+      "synopsis": "His response to Einstein’s special theory of relativity, arguing that the multiple times of relativity are mathematical constructions and that there is one real, lived time. Physicists largely judged that it misunderstood the theory, and its place in his work remains disputed."
+    },
+    {
+      "title": "The Two Sources of Morality and Religion",
+      "year": 1932,
+      "synopsis": "His last major book, distinguishing closed from open morality and static from dynamic religion. Social obligation and myth-making protect the group, while the mystics open a love that extends to all humanity; it ends by describing the universe as a machine for making gods."
+    }
+  ]
+}

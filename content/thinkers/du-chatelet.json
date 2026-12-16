@@ -1,0 +1,72 @@
+{
+  "slug": "du-chatelet",
+  "name": "Émilie du Châtelet",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1706,
+  "deathYear": 1749,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "I would have women participate in all the rights of humanity, and above all those of the mind.",
+  "shortSummary": "A French natural philosopher and mathematician who gave Newton’s physics a Leibnizian metaphysical foundation in her Foundations of Physics (1740), defended ‘living force’ in the vis viva debate, and made the French translation of Newton’s Principia that is still the standard one.",
+  "avatarUrl": "",
+  "networkX": 69.1481,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kant",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Newton’s mathematical physics describes how bodies move, but it does not say what bodies are or why the world is ordered at all. In the Foundations of Physics she supplied that missing ground from Leibniz and Wolff, joining the best physics of her day to a metaphysics of simple beings and forces.",
+    "All knowledge rests on two first principles: contradiction, which separates the possible from the impossible, and sufficient reason, which explains why something actual is so rather than otherwise. Without the second, she argued, there could be no science of contingent facts.",
+    "Hypotheses are not to be banished from physics, as many Newtonians wished, but used with care. A good hypothesis suggests experiments no one would otherwise have tried, and its probability grows with the number of phenomena it explains, though it must be dropped when the facts contradict it.",
+    "In the dispute over how to measure the force of a moving body she sided with Leibniz: ‘living force’ is proportional to mass times the square of velocity, not to mass times velocity. She drew on experiments in which balls dropped into soft clay made dents that grew with the square of their speed.",
+    "Space and time are not containers existing independently of things, as Newton held, but orders of relations: space the order of things that coexist, time the order of things that succeed one another. Extended bodies are, at bottom, appearances produced by unextended simple beings.",
+    "Women are kept from eminence in the arts and sciences not by any lack of ability but by being denied education. In the preface to her translation of Mandeville’s Fable of the Bees she called this exclusion an abuse that cuts off half of humankind.",
+    "Happiness, in the Discourse on Happiness, requires freedom from prejudice, virtue, health, tastes and passions, and some pleasant illusions. The love of study depends least on others and so most secures happiness, especially for women shut out of other kinds of glory.",
+    "Her translation of Newton’s Principia, with a commentary that restated key results in the calculus and added later work, made the book accessible to French readers and helped settle the shift in France from Cartesian to Newtonian physics."
+  ],
+  "biography": [
+    "Gabrielle Émilie Le Tonnelier de Breteuil was born in Paris on 17 December 1706, the only daughter among the six children of Louis Nicolas Le Tonnelier de Breteuil, an official at the court of Louis XIV who presented foreign ambassadors to the king, and Gabrielle Anne de Froulay. She was educated at home far beyond what was usual for girls of her rank, reading Latin and learning Italian and English. In 1725 she married Florent-Claude, marquis du Châtelet-Lomont, an army officer from an old family of Lorraine. They had three children: a daughter in 1726, a son in 1727, and a second son in 1733 who died the following year. As was common in their circle, husband and wife lived much of their lives apart, on friendly terms.",
+    "In 1733 she met Voltaire, who became her lover and her companion in study for the rest of her life. When his Philosophical Letters provoked a warrant for his arrest in 1734, he took refuge at her husband’s château at Cirey in Champagne, close to the border of Lorraine, and she joined him there. They turned the house into a place of research, with a library and a laboratory of instruments. From 1734 she took lessons in mathematics from Pierre Louis Moreau de Maupertuis, the leading French advocate of Newton, and later from Alexis-Claude Clairaut. Her work stands behind much of Voltaire’s Elements of Newton’s Philosophy (1738), which he acknowledged only indirectly.",
+    "In 1737 the Paris Academy of Sciences set a prize question on the nature of fire. Voltaire entered, and she wrote an entry of her own in secret. Neither won — the prize was shared by three entrants, Leonhard Euler among them — but both essays were published by the Academy with the winners in 1739. In 1739 Samuel König, a Swiss mathematician trained in the philosophy of Christian Wolff, came to Cirey as her tutor, and she recast a nearly finished textbook of physics around Leibnizian principles. It appeared in Paris in 1740 as the Institutions de physique, addressed to her son, and in a revised edition in 1742; German and Italian translations followed in 1743. König later claimed that she had taken his ideas, a charge most historians now reject, since Leibnizian material was already in the draft before he arrived.",
+    "The book drew her into the quarrel over ‘living force’. Jean-Jacques Dortous de Mairan, secretary of the Academy, published a letter to her defending the Cartesian measure of force; her reply of 1741 answered him point by point and left him with the worse of the exchange. In 1746 she was elected to the Academy of Sciences of the Institute of Bologna. From the mid-1740s she worked on a French translation of Newton’s Principia with a commentary, consulting Clairaut on the mathematics. In 1748 she and Voltaire were living at Lunéville, at the court of Stanisław Leszczyński, Duke of Lorraine, where she began an affair with the poet and officer Jean-François de Saint-Lambert and became pregnant. Fearing she would not survive the birth, she worked long hours to finish the translation. On 4 September 1749 she gave birth to a daughter, and she died at Lunéville on 10 September 1749, aged forty-two. The child died in 1751.",
+    "The Foundations of Physics opens with a metaphysics before it turns to Newtonian physics. All knowledge rests on the principle of contradiction and the principle of sufficient reason; from the second she argued to the existence of a wise God who chose this world for its order and interconnection. Space and time are relations among things, not independent realities, and what we see as extended matter is the appearance of unextended simple beings endowed with force. She defended the use of hypotheses against the Newtonians who distrusted them, arguing that they guide experiment and gain probability as they explain more phenomena, and she defended Leibniz’s measure of living force, mass times velocity squared, using Willem ’s Gravesande’s experiments with balls dropped into clay.",
+    "Her other writings show a wider philosophy. In the mid-1730s she translated parts of Bernard Mandeville’s Fable of the Bees, adding a preface that argued for the education of women; it remained unpublished until the twentieth century. Her Discourse on Happiness, written in the late 1740s and published in 1779, is a reflective and partly personal essay arguing that happiness depends on virtue, health, passions and well-chosen illusions, and above all on the love of study. A critical commentary on the Bible, the Examens de la Bible, survives in manuscript and is attributed to her, though its authorship and date have been debated.",
+    "Her translation of the Principia was published under Clairaut’s supervision, in part in 1756 and in full in 1759, with a preface by Voltaire; it remains the standard French version. Several articles in the Encyclopédie of Diderot and d’Alembert drew on her Foundations. The young Kant discussed her arguments in his first book, Thoughts on the True Estimation of Living Forces (1747), yet in 1764 he remarked that a woman who disputed about mechanics like the marquise du Châtelet might as well wear a beard. For two centuries she was remembered mainly as Voltaire’s companion. Since the late twentieth century, with new editions, translations and Judith Zinsser’s biography (2006), she has been studied as an original natural philosopher in her own right."
+  ],
+  "importantWorks": [
+    {
+      "title": "Foundations of Physics",
+      "year": 1740,
+      "synopsis": "Her major work, the Institutions de physique, written for her son. It sets out first principles of knowledge, God, space and time, and the nature of matter in Leibnizian and Wolffian terms, then treats motion, gravity and Newton’s physics, defending the careful use of hypotheses and the Leibnizian measure of force."
+    },
+    {
+      "title": "Dissertation on the Nature and Propagation of Fire",
+      "year": 1739,
+      "synopsis": "Her anonymous entry for the Paris Academy’s prize of 1738, published by the Academy with the winning essays. It treats fire and light together and argues against the view that fire is an ordinary heavy substance; she revised it for a second edition in 1744."
+    },
+    {
+      "title": "Reply to Mairan’s Letter on Living Forces",
+      "year": 1741,
+      "synopsis": "A point-by-point rebuttal of Jean-Jacques Dortous de Mairan, secretary of the Paris Academy, who had attacked her defence of Leibniz’s measure of force. It made her a public participant in the vis viva controversy."
+    },
+    {
+      "title": "Mathematical Principles of Natural Philosophy (translation and commentary)",
+      "year": 1759,
+      "synopsis": "Her French translation of Newton’s Principia, finished just before her death and published under Clairaut’s supervision, partially in 1756 and in full in 1759. The commentary restates central results in the language of the calculus and is still the standard French version."
+    },
+    {
+      "title": "Discourse on Happiness",
+      "year": 1779,
+      "synopsis": "A short, partly autobiographical essay written in the late 1740s and published long after her death. It argues that happiness depends on virtue, health, passions and some illusions, and that the love of study is the passion that most secures it."
+    },
+    {
+      "title": "Preface to the Translation of Mandeville’s Fable of the Bees",
+      "year": 1735,
+      "synopsis": "Written for her partial translation of Mandeville in the mid-1730s and unpublished until the twentieth century. It reflects on translation and on her own vocation and argues that women are excluded from the sciences by lack of education, not lack of talent."
+    }
+  ]
+}

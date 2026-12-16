@@ -1,0 +1,75 @@
+{
+  "slug": "abelard",
+  "name": "Peter Abelard",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1079,
+  "deathYear": 1142,
+  "coreBranch": "Logic",
+  "hookQuote": "By doubting we come to inquiry; through inquiry we perceive the truth.",
+  "shortSummary": "A French logician and theologian, the most celebrated teacher in the Paris schools of the early twelfth century, who held that universals are words rather than things and that the moral worth of an act lies in the intention behind it. His love affair with Heloise made him equally famous.",
+  "avatarUrl": "",
+  "networkX": 54.0741,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Only individual things exist; nothing in the world is itself universal. Universality belongs to words such as ‘man’, which can be predicated of many things — a position that makes Abelard the first great nominalist and set him against the realism of his teacher William of Champeaux.",
+    "A common word is not empty: it is applied to Socrates and Plato alike because each of them is a man. This ‘status’ of being a man is not a further thing they share but the real ground on which the word is imposed, which lets Abelard deny universal things without making classification arbitrary.",
+    "Sin lies neither in the deed nor in the desire but in consent — agreeing to do what one believes should not be done, which Abelard calls contempt of God. Outward acts are in themselves morally indifferent; their worth comes from the intention with which they are done.",
+    "Because only God sees intentions, human courts rightly punish deeds to deter harm, while God judges the mind. This sharp separation of moral guilt from outward action made the Ethics one of the most original works of medieval moral philosophy.",
+    "In the Sic et Non he set conflicting passages from the Church Fathers side by side and gave rules for reconciling them, such as checking the text and weighing the senses of words. ‘By doubting we come to inquiry’ — a method that fed into the question-and-answer form of scholastic teaching.",
+    "Doctrines such as the Trinity should be explained, through analogies and arguments, to people who want reasons and not mere words. He was among the first to use ‘theology’ in its modern sense, and his confidence in reason brought condemnations in 1121 and 1141.",
+    "In logic he analysed what a sentence says, its ‘dictum’, as distinct from the things it is about, and he examined when one proposition genuinely follows from another. Much of this work was lost to view until his logical writings were edited in the nineteenth and twentieth centuries.",
+    "Christ’s death redeems not by paying a debt to the Devil but by showing a love that awakens love in return, he argued in his commentary on Romans. This ‘moral influence’ view of the atonement became one of the standard positions in Christian theology."
+  ],
+  "biography": [
+    "Peter Abelard (in Latin Petrus Abaelardus) was born in 1079 at Le Pallet, a village in Brittany near Nantes, the eldest son of Berengar, a knight of the lesser nobility, and his wife Lucia. His father had some learning and had his sons taught letters before arms. He gave up his inheritance and the knighthood that went with it to study logic, moving from school to school. One of his teachers was Roscelin of Compiègne, a logician accused of treating universals as mere words, with whom he later quarrelled.",
+    "Around 1100 he came to Paris to study with William of Champeaux, master of the cathedral school, and soon challenged him in debate. He set up his own schools at Melun and then Corbeil, until illness sent him back to Brittany for several years. Returning to Paris between 1108 and 1113, he attacked William’s realism about universals and, by his own account, forced him to revise it. In about 1113 he went to Laon to study theology under the elderly Anselm of Laon, whom he found unimpressive; he began lecturing on Ezekiel himself and was made to leave. Back in Paris he became master at the cathedral school of Notre-Dame, then the most sought-after teacher in the city.",
+    "There he became tutor to Heloise, the learned young niece of Fulbert, a canon of the cathedral, and lodged in Fulbert’s house. They became lovers; she became pregnant, and he took her to Brittany, where their son Astralabe was born. To appease Fulbert he proposed marriage; Heloise argued against it, but they were married secretly in Paris. When Abelard placed her in the convent at Argenteuil, Fulbert, believing he meant to be rid of her, had men break into his lodging and castrate him, probably in 1117. Abelard became a monk at the royal abbey of Saint-Denis, and Heloise took the veil at Argenteuil.",
+    "He resumed teaching, now mainly theology. In 1121 a council at Soissons condemned his treatise on the unity and trinity of God, and he was made to burn it with his own hand. Back at Saint-Denis he angered the monks by doubting, on the authority of Bede, that their patron was Dionysius the Areopagite, and fled. In about 1122 he built an oratory near Nogent-sur-Seine, where students flocked to him, and dedicated it to the Paraclete, the Holy Spirit. Around 1126 he became abbot of Saint-Gildas-de-Rhuys on the Breton coast, whose monks, he wrote, tried to kill him. When the nuns of Argenteuil were expelled in 1129, he gave the Paraclete to Heloise and her community. In the early 1130s he wrote the Historia Calamitatum, and the letters he and Heloise then exchanged are among the best-known writings of the Middle Ages.",
+    "By the mid-1130s he was teaching again on the Mont Sainte-Geneviève in Paris, where John of Salisbury heard him in 1136. In about 1140 William of Saint-Thierry sent Bernard of Clairvaux a list of errors drawn from his works. At the Council of Sens, now usually dated 1141 (older accounts give 1140), Abelard refused to answer the charges and appealed to Rome, but Pope Innocent II condemned him to silence. Taken in at Cluny by its abbot, Peter the Venerable, he was reconciled with Bernard. He died at the Cluniac priory of Saint-Marcel near Chalon-sur-Saône on 21 April 1142. His body was taken to the Paraclete, where Heloise was later buried beside him; since 1817 their remains have lain in the Père Lachaise cemetery in Paris.",
+    "His philosophy grew from the logic of Aristotle, Porphyry and Boethius. Porphyry had asked whether genera and species exist in reality, and William of Champeaux held that one and the same essence, humanity, exists wholly in each man. Abelard objected that the same thing would then be in Rome and Athens at once and bear contrary properties. Only individuals exist; universality belongs to words, which signify through a general understanding and are applied to many things because of what they are — the ‘status’ of being a man, which is not itself a thing. In logic he distinguished what a sentence says, its ‘dictum’, from the things it is about, and studied when one proposition truly follows from another.",
+    "In ethics he located sin in consent to what one believes to be wrong, not in the desire or the deed, so that the moral quality of an action depends on the intention behind it. The Sic et Non collected contradictory authorities to provoke inquiry, and his successive versions of the Theologia tried to make the Trinity intelligible through analogies, describing the three persons in terms of power, wisdom and goodness. In his commentary on Romans he argued that Christ saves by an example of love that kindles love in us. Bernard attacked him for applying reason to mysteries of faith, and the Council of Sens condemned propositions drawn from his works, including the view that those who crucified Christ in ignorance did not sin.",
+    "Abelard taught a generation of masters. His way of setting authorities against each other anticipated the methods of Gratian’s collection of canon law and Peter Lombard’s Sentences, and Lombard drew on his theology, though after his condemnation later writers seldom cited him by name. His story with Heloise was retold in Alexander Pope’s ‘Eloisa to Abelard’ (1717) and echoed in Rousseau’s Julie, or the New Heloise (1761), and the Enlightenment made him a hero of free inquiry. His theological works were printed from the seventeenth century, but his main logical writings were edited only in the nineteenth and twentieth centuries; since then he has been studied above all as the outstanding logician of the twelfth century."
+  ],
+  "importantWorks": [
+    {
+      "title": "Logica ‘Ingredientibus’",
+      "year": 0,
+      "synopsis": "Commentaries on Porphyry’s Isagoge, Aristotle’s Categories and On Interpretation, and Boethius’ On Topical Differences, named from their opening word. The gloss on Porphyry contains his fullest argument that universals are words, not things."
+    },
+    {
+      "title": "Ethics, or Know Yourself",
+      "year": 1138,
+      "synopsis": "Locates sin in consent to what one believes wrong, not in desires or deeds, so that outward acts are morally indifferent and intention decides their worth. Only the first book, on sin, is complete."
+    },
+    {
+      "title": "Sic et Non",
+      "year": 1122,
+      "synopsis": "‘Yes and No’: a collection of apparently contradictory passages from Scripture and the Church Fathers, arranged under theological questions and left unresolved. Its prologue sets out rules for reconciling authorities and praises doubt as the way to inquiry."
+    },
+    {
+      "title": "Theologia ‘Summi boni’",
+      "year": 1120,
+      "synopsis": "His first treatise on the unity and trinity of God, using analogies and logical distinctions to explain the doctrine to students who wanted reasons. It was condemned and burned at Soissons in 1121; he reworked it as the Theologia Christiana and the Theologia Scholarium."
+    },
+    {
+      "title": "Historia Calamitatum",
+      "year": 1132,
+      "synopsis": "A letter of consolation to a friend recounting his life: his triumphs in the schools, the affair with Heloise, his castration and his condemnation at Soissons. It is the main source for his life and a rare medieval autobiography.",
+      "url": "https://www.gutenberg.org/ebooks/14268",
+      "excerpt": "It so happened that at the outset I devoted myself to analyzing the basis of our faith through illustrations based on human understanding, and I wrote for my students a certain tract on the unity and trinity of God. This I did because they were always seeking for rational and philosophical explanations, asking rather for reasons they could understand than for mere words, saying that it was futile to utter words which the intellect could not possibly follow, that nothing could be believed unless it could first be understood, and that it was absurd for any one to preach to others a thing which neither he himself nor those whom he sought to teach could comprehend."
+    },
+    {
+      "title": "Dialogue between a Philosopher, a Jew and a Christian",
+      "year": 0,
+      "synopsis": "Also called the Collationes. A philosopher who follows natural law alone debates first with a Jew about the Old Law and then with a Christian about the highest good, arguing that reason can reach much of true morality without revelation."
+    },
+    {
+      "title": "Letters of Abelard and Heloise",
+      "year": 0,
+      "synopsis": "The correspondence that followed the Historia Calamitatum, in which Heloise writes of her undiminished love and Abelard urges her towards the religious life, ending in his rule for the nuns of the Paraclete. Its authenticity was once doubted but is now widely accepted."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "ayer",
+  "name": "A. J. Ayer",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1910,
+  "deathYear": 1989,
+  "coreBranch": "Epistemology",
+  "hookQuote": "The traditional disputes of philosophers are, for the most part, as unwarranted as they are unfruitful.",
+  "shortSummary": "An English philosopher whose Language, Truth and Logic (1936), written at twenty-four, brought the logical positivism of the Vienna Circle to English readers. He spent his career refining an empiricism descended from Hume and Russell.",
+  "avatarUrl": "",
+  "networkX": 95.25,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "austin",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "A statement says something about the world only if experience could, at least in principle, count for or against it. This ‘verification principle’ was the test by which Ayer sorted meaningful claims from nonsense.",
+    "Every meaningful statement is either analytic, true or false by the meanings of its words, or empirical, checkable by observation. Anything that is neither is literally senseless, however deep it sounds.",
+    "Metaphysics is therefore not false but meaningless, and so is talk of a transcendent God. For the same reason Ayer held that atheism and agnosticism make no sense either, since both treat ‘God exists’ as a real claim.",
+    "The truths of logic and mathematics are necessary because they are analytic: they record how we have decided to use symbols and say nothing about the world. This let an empiricist accept certainty in mathematics without admitting knowledge of the world independent of experience.",
+    "Moral judgements state no facts. To call an act wrong adds nothing to describing it except an expression of disapproval, so ethical words express feelings and aim to arouse them. This ‘emotivism’ was the most disputed thesis of Language, Truth and Logic.",
+    "Philosophy does not compete with science by describing reality; its task is analysis, clarifying the meaning of statements and the relations between them. Ayer treated it as a branch of logic.",
+    "Statements about physical objects are to be understood in terms of sense experience: in his early work material things are ‘logical constructions’ out of sense-contents. He later replaced this phenomenalism with a view of physical objects as a theory built on what we perceive.",
+    "To know something is for it to be true, for one to be sure of it, and for one to have the right to be sure. This account, from The Problem of Knowledge, framed his long engagement with scepticism."
+  ],
+  "biography": [
+    "Alfred Jules Ayer, known to his friends as Freddie, was born in St John’s Wood, London, on 29 October 1910, the only child of wealthy parents from continental Europe. His father, Jules Louis Cyprien Ayer, was a Swiss Calvinist financier who worked for the Rothschilds; his mother, Reine Citroen, came from the Dutch-Jewish family that founded the Citroën car company. He was sent to boarding school near Eastbourne at seven and in 1923 won a scholarship to Eton. He went on to Christ Church, Oxford, to read classics and philosophy; his tutor was Gilbert Ryle, and he graduated with a first in 1932.",
+    "In 1932 he married Renée Lees. On Ryle’s advice he went to Vienna in 1933 to study with Moritz Schlick and attend the meetings of the Vienna Circle, the group of philosophers and scientists who were developing logical positivism. His German was uncertain, and he told Ryle he had got little out of the meetings, but he came home with the movement’s main doctrines. He lectured at Christ Church and in 1935 was elected to a research fellowship there. Language, Truth and Logic, written when he was twenty-four, appeared in 1936 and caused a scandal, chiefly for dismissing metaphysics and theology as nonsense and for its account of ethics. In the late 1930s he joined the Labour Party.",
+    "When war came he joined the Welsh Guards, with Ryle’s help, and spent most of the war in intelligence work, including a secret service mission in the United States and service with the Special Operations Executive. His first marriage ended in divorce in 1941. After a short time as a fellow of Wadham College, Oxford, he became Grote Professor of the Philosophy of Mind and Logic at University College London in 1946 and built up its philosophy department. That year he published a second edition of Language, Truth and Logic with a new introduction revising his account of verification. In 1949 he debated logical positivism and religious language with the Jesuit Frederick Copleston on the BBC, and he became a familiar voice on radio and later television.",
+    "At the end of the 1950s he returned to Oxford as Wykeham Professor of Logic, a fellow of New College, and held the chair until 1978; he later said he went back partly to counter the influence of J. L. Austin, who had attacked his views on perception. In 1960 he married the American journalist Dee Wells. He was knighted in 1970 and from 1965 to 1970 was president of the British Humanist Association, succeeding Julian Huxley. He gave the Gifford Lectures at St Andrews in 1972–73, published as The Central Questions of Philosophy, and in retirement wrote two volumes of autobiography, Part of My Life (1977) and More of My Life (1984). After his divorce from Dee Wells in 1983 he married Vanessa Lawson, who died in 1985.",
+    "In 1988, while in hospital, he choked and his heart stopped for about four minutes. In an article called ‘What I Saw When I Was Dead’ he described a bright red light and wrote that the episode had slightly weakened his conviction that death would be the end of him, though he remained an atheist. He remarried Dee Wells in 1989 and died in London on 27 June that year.",
+    "Language, Truth and Logic set out, in a short and forceful book, the doctrines Ayer took from the Vienna Circle and from Russell and Wittgenstein, which he presented as the logical outcome of the empiricism of Berkeley and Hume. A statement is meaningful only if it is analytic — true or false by the meanings of its terms, as in logic and mathematics — or verifiable by experience. Metaphysics and theology, which claim to describe a reality beyond experience, fail this test and are literally senseless. Moral judgements are not statements at all but expressions of feeling. What is left for philosophy is analysis, the clarification of the meaning of statements, including statements about material things, which the book treats as constructions out of sense-contents.",
+    "Ayer never found a version of the verification principle that let in science and kept out metaphysics. In 1949 the logician Alonzo Church showed that the formulation in the second edition allowed almost any statement to count as meaningful. Ayer’s later work moved away from strict positivism while keeping its empiricist spirit. The Foundations of Empirical Knowledge (1940) defended talk of sense-data; The Problem of Knowledge (1956) analysed knowledge as true belief one has the right to be sure of and examined sceptical arguments; the essay ‘Freedom and Necessity’ argued that free actions are opposed to constrained ones, not to caused ones; and The Central Questions of Philosophy (1973) treated physical objects as a theory built on the basis of perceived qualities.",
+    "Language, Truth and Logic introduced logical positivism to the English-speaking world and has remained in print; its emotive theory of ethics shaped decades of debate, much of it hostile. Austin’s lectures Sense and Sensibilia were largely an attack on Ayer’s account of perception. Asked by Bryan Magee in a 1978 television interview what the main defects of logical positivism were, Ayer answered that ‘nearly all of it was false’, while maintaining that its general approach had been right. He remains best known as the clearest English voice of twentieth-century empiricism."
+  ],
+  "importantWorks": [
+    {
+      "title": "Language, Truth and Logic",
+      "year": 1936,
+      "synopsis": "A short manifesto for logical positivism. Meaningful statements are either analytic or empirically verifiable, so metaphysics and theology are senseless, necessary truths are tautologies, and moral judgements express feelings rather than state facts. A second edition of 1946 added a new introduction."
+    },
+    {
+      "title": "The Foundations of Empirical Knowledge",
+      "year": 1940,
+      "synopsis": "A study of perception which argues that the argument from illusion gives reason to adopt a language of sense-data, and that statements about material things can be analysed in terms of sense experience. Austin’s Sense and Sensibilia took it as its main target."
+    },
+    {
+      "title": "Philosophical Essays",
+      "year": 1954,
+      "synopsis": "A collection of papers that includes ‘Freedom and Necessity’, a compact defence of the view that free will is compatible with causal determinism, and ‘On the Analysis of Moral Judgements’, which restates his emotivism."
+    },
+    {
+      "title": "The Problem of Knowledge",
+      "year": 1956,
+      "synopsis": "His most influential later book. It analyses knowledge as being sure, with the right to be sure, of what is true, and examines sceptical arguments about perception, memory and other minds, together with the different philosophical responses to them."
+    },
+    {
+      "title": "The Origins of Pragmatism",
+      "year": 1968,
+      "synopsis": "Studies of the American pragmatists Charles Sanders Peirce and William James, setting out their theories of meaning, truth and knowledge and comparing them with his own empiricism."
+    },
+    {
+      "title": "The Central Questions of Philosophy",
+      "year": 1973,
+      "synopsis": "Based on his Gifford Lectures at St Andrews in 1972–73, it surveys the nature of philosophy, perception, the physical world, persons and religion, and presents physical objects as a theory constructed from what is perceived rather than as constructions out of sense-data."
+    }
+  ]
+}

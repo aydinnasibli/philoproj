@@ -1,0 +1,93 @@
+{
+  "slug": "chrysippus",
+  "name": "Chrysippus",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -279,
+  "deathYear": -206,
+  "coreBranch": "Logic",
+  "hookQuote": "But if I knew that it was fated (in the order of things) for me to be sick, I would even move towards it; for the foot also, if it had intelligence, would move to go into the mud.",
+  "shortSummary": "A Greek philosopher from Soli in Cilicia who became the third head of the Stoic school in Athens around 230 BC and made Stoicism a complete system. His logic of propositions, his reconciliation of fate with responsibility and his account of emotions as judgements shaped the school for centuries.",
+  "avatarUrl": "",
+  "networkX": 35.6049,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "carneades",
+      "strength": "strong"
+    },
+    {
+      "thinker": "cicero",
+      "strength": "medium"
+    },
+    {
+      "thinker": "epictetus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "seneca",
+      "strength": "medium"
+    },
+    {
+      "thinker": "sextus-empiricus",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Chrysippus built a logic of whole propositions rather than of terms. Its units are ‘assertibles’, each either true or false, joined by words such as ‘if’, ‘and’ and ‘or’; Aristotle’s syllogistic had nothing comparable, and modern logicians recognise in it an early propositional logic.",
+    "He reduced valid reasoning to five ‘indemonstrable’ argument forms, such as ‘If the first, then the second; but the first; therefore the second’. Sextus Empiricus reports his claim that a hunting dog which sniffs two of three paths and takes the third unsniffed is in effect using the fifth.",
+    "Everything happens by fate, an unbroken chain of causes, yet our actions remain ‘up to us’. A cylinder rolls because it is pushed, but it rolls rather than slides because of its own shape; likewise an impression prompts our assent, but the assent comes from our own character.",
+    "Emotions such as fear, grief and anger are not movements of an irrational part of the soul but false judgements of reason, for example that something bad is present and that it is right to be upset by it. Because they are judgements, they can be corrected, which makes philosophy a kind of therapy.",
+    "The goal of life is to live in agreement with nature, which Chrysippus explained as living according to experience of what happens by nature. Virtue is the only good; health, wealth and even life are ‘indifferent’, though some of them are naturally preferred and rightly selected.",
+    "An animal’s first impulse is not towards pleasure but towards preserving itself, because nature makes each creature attached to its own constitution. Stoic ethics builds on this ‘appropriation’ (oikeiosis): a rational adult comes to value the order of reason above the things first sought.",
+    "The cosmos is a single living being, pervaded by pneuma, a fiery breath identical with God and reason, and governed by providence. Evils are necessary side effects of good design: goods could not exist without their opposites, and a head made of thin bones is, by the same token, easily injured.",
+    "Every assertible is either true or false, including statements about the future, and Chrysippus used this principle in arguing that all things are fated. Faced with the sorites, the puzzle of the heap, he advised falling silent before the doubtful cases rather than giving a false answer."
+  ],
+  "biography": [
+    "Chrysippus was born about 279 BC at Soli in Cilicia, on the south coast of what is now Turkey; one ancient source makes him a native of Tarsus instead. His father was called Apollonius. Almost everything known of his life comes from the short biography in Diogenes Laertius’ Lives of the Eminent Philosophers, written more than four centuries later. It reports that he was a long-distance runner in his youth and that, according to one account, his inheritance was confiscated to the king’s treasury, after which he came to Athens. There he studied with Cleanthes, who had succeeded Zeno of Citium as head of the Stoic school; some said he had heard Zeno himself. He also attended the classes of Arcesilaus and his successor Lacydes in the sceptical Academy, an experience that showed in his habit of setting out the arguments on both sides of a question.",
+    "He was an independent pupil. Diogenes reports him telling Cleanthes that he only needed to be taught the doctrines and would find the proofs for himself, and he departed from his teacher on several points. When Cleanthes died, around 230 BC, Chrysippus became the third head of the Stoa. The school had been under attack from Arcesilaus’ Academy, and Chrysippus answered the sceptics while rebuilding Stoic doctrine into a system. He was famous for industry: he is said to have written some 500 lines a day and more than 705 books. Critics complained that his style was careless and that his books were padded with quotations from the poets. He was so admired in dialectic that people said that if the gods took to logic, they would use Chrysippus’ system.",
+    "He died in the 143rd Olympiad (208–204 BC), aged seventy-three. Diogenes gives two stories of his death: that he drank undiluted wine at a sacrifice and was seized with dizziness, or that he laughed himself to death after telling an old woman to give neat wine to a donkey that had eaten his figs. His nephew Aristocreon set up a statue of him in the Kerameikos. His pupil Zeno of Tarsus succeeded him, followed by Diogenes of Babylon.",
+    "None of his works survives complete. Diogenes Laertius gives a partial catalogue, which breaks off in the ethics. His thought is reconstructed from quotations and reports in later writers, many of them hostile: Plutarch, Galen, Cicero, Sextus Empiricus, Alexander of Aphrodisias and Aulus Gellius, together with a few charred papyri from Herculaneum. The fragments were collected by Hans von Arnim in Stoicorum Veterum Fragmenta (1903–1905), where Chrysippus fills most of the second and third volumes. Because ancient writers often say ‘the Stoics’ where they mean Chrysippus, and the reverse, it is not always possible to tell which doctrines were his own.",
+    "His logic took as its units not terms, as Aristotle’s syllogistic did, but whole ‘assertibles’ (axiomata), the incorporeal contents of sentences, each either true or false. Complex assertibles are built with ‘if’, ‘and’ and ‘or’, and Chrysippus reduced valid inference to five indemonstrable forms, among them ‘If the first, then the second; but the first; therefore the second’. He wrote at length on the Liar paradox, and advised that faced with the sorites, the puzzle of the heap, one should fall silent before the doubtful cases.",
+    "In physics he held that the cosmos is a single living being, shaped by an active principle — God, reason or fate — working through pneuma, a tense, fiery breath that pervades passive matter. Everything happens by fate, an unbroken chain of causes, and even the evils in the world are necessary concomitants of good design. Yet he insisted that our assent remains ‘up to us’: a cylinder rolls because it is pushed, but it rolls, rather than sliding, because of its own shape. In ethics the goal is to live in agreement with nature; virtue is the only good, and other things are ‘indifferent’, though some are naturally preferred. Emotions are false judgements and excessive impulses of a single rational soul, so they can be cured.",
+    "The sceptic Carneades, who studied his books closely, is reported to have said that without Chrysippus he would not have existed, and a later saying held that without Chrysippus there would have been no Stoa. The Stoics Panaetius and Posidonius modified his teaching, Posidonius rejecting his account of the emotions. Cicero, Seneca and Epictetus drew on his doctrines, and Epictetus treated his books as the standard texts of the school, while Plutarch and Galen wrote against him at length. His logic was long dismissed as a muddled variant of Aristotle’s until Jan Łukasiewicz argued in the 1930s that it was a logic of propositions, and Benson Mates’ Stoic Logic (1953) established its place in the history of the subject."
+  ],
+  "importantWorks": [
+    {
+      "title": "Logical Investigations",
+      "year": 0,
+      "synopsis": "A long work on problems in logic and the theory of meaning. Parts of it survive on a carbonised papyrus roll found at Herculaneum, one of the very few remains of Chrysippus’ own text rather than of reports about it."
+    },
+    {
+      "title": "On Passions",
+      "year": 0,
+      "synopsis": "Four books arguing that emotions are false judgements and excessive impulses of a single rational soul; the fourth, ‘therapeutic’ book dealt with their cure. Galen quoted it at length in order to attack it, which is why so much of it is known."
+    },
+    {
+      "title": "On Providence",
+      "year": 0,
+      "synopsis": "A work in at least four books defending the providential order of the world. Aulus Gellius reports its arguments that good could not exist without evil and that some evils are unavoidable by-products of nature’s design."
+    },
+    {
+      "title": "On Fate",
+      "year": 0,
+      "synopsis": "His defence of the view that everything happens through an unbroken chain of causes, while human assent and action remain in our power. His arguments on fate are known through later writers, among them Cicero in his On Fate, Aulus Gellius and Alexander of Aphrodisias."
+    },
+    {
+      "title": "On Ends",
+      "year": 0,
+      "synopsis": "An ethical work on the goal of life. Diogenes Laertius cites its first book for the doctrines that an animal’s first impulse is to preserve itself and that living virtuously means living according to experience of what happens by nature."
+    },
+    {
+      "title": "On the Soul",
+      "year": 0,
+      "synopsis": "A treatise placing the ruling part of the soul in the heart, supported by appeals to common speech, gesture and the poets. Galen preserves long passages from its first book in order to refute them."
+    },
+    {
+      "title": "On the Republic",
+      "year": 0,
+      "synopsis": "Following Zeno’s Republic, a description of a community of the wise. Critics quoted from it his claim that some practices generally thought abhorrent, incest among them, are not wrong by nature, a source of lasting scandal for the school."
+    }
+  ]
+}

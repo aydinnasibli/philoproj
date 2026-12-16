@@ -1,0 +1,72 @@
+{
+  "slug": "quine",
+  "name": "W. V. O. Quine",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1908,
+  "deathYear": 2000,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system.",
+  "shortSummary": "An American logician and philosopher who taught at Harvard for over four decades. He rejected the line between truths of meaning and truths of fact, treated philosophy as continuous with science, and set the terms of later debate about ontology, meaning and translation.",
+  "avatarUrl": "",
+  "networkX": 94.25,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kuhn",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "There is no principled boundary between analytic statements, true by virtue of meaning alone, and synthetic statements, true by virtue of fact. Attempts to define analyticity lead only round a circle of equally unclear notions such as synonymy, definition and necessity.",
+    "‘Our statements about the external world face the tribunal of sense experience not individually but only as a corporate body.’ A failed prediction can be met by revising almost any part of the web of belief; no statement, not even a law of logic, is immune to revision.",
+    "There is no ‘first philosophy’ standing outside science to justify it. Epistemology becomes ‘a chapter of psychology and hence of natural science’, studying how sensory input leads people to their theories of the world.",
+    "‘To be assumed as an entity is, purely and simply, to be reckoned as the value of a variable.’ This criterion tells us what a theory says there is, once it is put into the notation of logic; deciding what there actually is means choosing the best overall theory.",
+    "A linguist translating a wholly unknown language from observed behaviour could produce rival manuals that fit all the evidence yet disagree with each other. Quine concluded that there is no further fact about meaning beyond what speakers’ dispositions to behave settle.",
+    "Even reference is ‘inscrutable’: whether a native word applies to rabbits, to stages of rabbits or to undetached rabbit parts cannot be fixed by behaviour alone. What a theory is about is determinate only relative to a chosen translation or background language.",
+    "Quine distrusted meanings, propositions, properties and necessity because they lack clear conditions of identity — ‘no entity without identity’. He accepted abstract sets only because mathematics, which needs them, is indispensable to natural science.",
+    "He was a working logician as well as a philosopher. His ‘New Foundations’ (1937) proposed an unusual set theory, and his textbooks, among them Methods of Logic, trained generations of students to put ordinary claims into first-order logic."
+  ],
+  "biography": [
+    "Willard Van Orman Quine — ‘Van’ to his friends — was born on 25 June 1908 in Akron, Ohio, the younger son of Cloyd Robert Quine, a businessman, and Harriet Ellis Van Orman. From 1926 to 1930 he studied at Oberlin College, majoring in mathematics with honours reading in mathematical philosophy, and there he came to the logic of Bertrand Russell and of Whitehead and Russell’s Principia Mathematica. He moved to Harvard, where Whitehead was teaching, and took his doctorate in two years. His dissertation, ‘The Logic of Sequences: A Generalization of Principia Mathematica’ (1932), was supervised by Whitehead; a revised version appeared in 1934 as A System of Logistic. At Harvard he also heard C. I. Lewis and the logician Henry Sheffer.",
+    "A Sheldon Travelling Fellowship took him and his first wife, Naomi Clayton, to Europe in 1932–33. In Vienna he attended meetings of the Vienna Circle; in Warsaw he met the logicians Alfred Tarski, Stanisław Leśniewski and Jan Łukasiewicz; in Prague he sought out Rudolf Carnap and read his Logical Syntax of Language in typescript. Carnap’s influence was lasting: Quine later called him his greatest teacher and dedicated Word and Object to him. Back at Harvard he was a Junior Fellow of the new Society of Fellows from 1933 to 1936, working mainly on logic and set theory. In 1934 he lectured there on Carnap’s philosophy, and in ‘Truth by Convention’ (1936) he began to question the idea that logic and mathematics are true by convention.",
+    "He joined the Harvard faculty in 1936 and stayed there for the rest of his career. In ‘New Foundations for Mathematical Logic’ (1937) he proposed a set theory, now known as NF, that avoids the paradoxes by a syntactic restriction on the formulas that may define sets, and in 1940 he published Mathematical Logic. From 1942 to 1945 he served in the United States Navy, chiefly in naval intelligence in Washington, working on messages sent to and from German submarines. He returned to Harvard, became a full professor in 1948 and held the Edgar Pierce chair of philosophy from 1956 until he retired in 1978. His first marriage ended in divorce, and in 1948 he married Marjorie Boynton.",
+    "His best-known papers came in quick succession: ‘On What There Is’ (1948) and ‘Two Dogmas of Empiricism’ (1951), both collected in From a Logical Point of View (1953). Word and Object (1960) set out his account of language and theory in full. His John Dewey Lectures at Columbia in 1968 gave the title essay of Ontological Relativity and Other Essays (1969), which also contains ‘Epistemology Naturalized’. He went on writing after retirement — Theories and Things (1981), an autobiography, The Time of My Life (1985), Pursuit of Truth (1990) and From Stimulus to Science (1995). He received the first Rolf Schock Prize in logic and philosophy in 1993 and the Kyoto Prize in 1996, and died in Boston on 25 December 2000, aged ninety-two.",
+    "‘Two Dogmas’ attacked two assumptions of the logical empiricism of Carnap and the Vienna Circle. The first is that there is a sharp line between analytic truths, which hold by meaning alone, and synthetic truths, which depend on facts; Quine argued that every attempt to explain analyticity relies on notions just as unclear. The second is reductionism, the idea that each meaningful statement can be tested against experience on its own. In its place he put holism: our beliefs form a web that meets experience only at its edges, and when a prediction fails we may adjust any part of it, though we prefer the changes that disturb least. From this came his naturalism. Philosophy has no vantage point outside science; it is continuous with science, and the study of knowledge becomes an empirical study of how creatures like us get from sensory stimulation to theory, like sailors rebuilding their boat at sea, an image he borrowed from Otto Neurath.",
+    "His philosophy of language followed the same line. In Word and Object he imagined a linguist facing an unknown language with nothing to go on but speakers’ behaviour — the famous case of a native who says ‘Gavagai’ as a rabbit runs past. He argued that rival translations could fit all the evidence, so that meaning is indeterminate and even reference is ‘inscrutable’. On ontology, he held that a theory is committed to whatever its bound variables must range over for it to be true. He sought a sparse ontology of physical objects and sets, accepting sets because mathematics is indispensable to science, and he rejected properties, propositions and meanings as entities without clear identity. He was also a lasting critic of modal logic and of talk of necessity.",
+    "Quine’s attack on the analytic–synthetic distinction drew immediate replies, notably H. P. Grice and P. F. Strawson’s ‘In Defense of a Dogma’ (1956), and Saul Kripke’s work on necessity in the 1970s brought back much of what Quine had rejected. Even so, his arguments ended the dominance of logical empiricism in American philosophy and, by treating ontology as part of theory choice, made metaphysics respectable again among analytic philosophers. Thomas Kuhn found his critique of analyticity reassuring for his own thinking about science. His students and younger colleagues at Harvard included Donald Davidson, David Lewis, Gilbert Harman and Daniel Dennett, and his naturalism remains one of the main positions in contemporary philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "Mathematical Logic",
+      "year": 1940,
+      "synopsis": "A rigorous treatment of logic and set theory based on his Harvard teaching, using a system related to his New Foundations. J. Barkley Rosser showed that the first edition’s system was inconsistent; a revised edition of 1951 adopted a correction by Hao Wang."
+    },
+    {
+      "title": "On What There Is",
+      "year": 1948,
+      "synopsis": "An essay on ontology, first published in the Review of Metaphysics. It uses Russell’s theory of descriptions to dissolve the puzzle of non-being and proposes that a theory is committed to the entities its bound variables must range over."
+    },
+    {
+      "title": "Two Dogmas of Empiricism",
+      "year": 1951,
+      "synopsis": "Published in the Philosophical Review and reprinted in From a Logical Point of View (1953). It rejects the analytic–synthetic distinction and the testing of statements one by one, replacing them with a holistic picture in which no belief is immune to revision."
+    },
+    {
+      "title": "Word and Object",
+      "year": 1960,
+      "synopsis": "His fullest statement of his views, dedicated to Carnap. Through the thought experiment of radical translation it argues for the indeterminacy of translation, and it shows how theories can be regimented in the notation of first-order logic to make their ontological commitments clear."
+    },
+    {
+      "title": "Ontological Relativity and Other Essays",
+      "year": 1969,
+      "synopsis": "A collection that includes ‘Ontological Relativity’, from his 1968 John Dewey Lectures, on the inscrutability of reference, and ‘Epistemology Naturalized’, which recasts the theory of knowledge as part of empirical psychology."
+    },
+    {
+      "title": "Pursuit of Truth",
+      "year": 1990,
+      "synopsis": "A short late summary of his philosophy, covering evidence, reference, meaning, intensional notions and truth, and reconsidering some earlier positions in the light of criticism."
+    }
+  ]
+}

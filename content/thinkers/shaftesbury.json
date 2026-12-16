@@ -1,0 +1,89 @@
+{
+  "slug": "shaftesbury",
+  "name": "Anthony Ashley Cooper, 3rd Earl of Shaftesbury",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1671,
+  "deathYear": 1713,
+  "coreBranch": "Ethics",
+  "hookQuote": "The most ingenious way of becoming foolish, is by a System.",
+  "shortSummary": "An English Whig aristocrat, raised under John Locke’s supervision, who argued against Hobbes and Locke that human beings are naturally sociable and have a ‘sense of right and wrong’. His Characteristicks (1711) shaped eighteenth-century moral philosophy and aesthetics in Britain, France and Germany.",
+  "avatarUrl": "",
+  "networkX": 68.0278,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "adam-smith",
+      "strength": "weak"
+    },
+    {
+      "thinker": "diderot",
+      "strength": "strong"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kant",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Human beings are naturally sociable, with ‘natural affections’ for others and for their kind as well as self-interest. Against Hobbes, Shaftesbury held that benevolence belongs to human nature, and that a creature is good when its affections serve the good of the whole of which it is part.",
+    "Virtue requires reflection. Because we can turn our minds on our own affections and actions, we approve some and dislike others; this ‘sense of right and wrong’, later called the moral sense, is as natural to us as affection itself and makes virtue possible for humans alone.",
+    "Moral distinctions are real, not made by will or law. Against Locke and the voluntarist theologians, Shaftesbury argued that right and wrong do not depend on the commands of God or the sanctions of reward and punishment, so a good act done only for reward is not truly virtuous.",
+    "Virtue and self-interest coincide. In the Inquiry he argued that the pleasures of the mind, which depend on kind affections and a good conscience, matter most to happiness, so the virtuous person is the happy one and vice is misery.",
+    "Ridicule and free conversation are tests of truth. Opinions that cannot stand good-humoured raillery are probably false, and ‘all Politeness is owing to Liberty’: minds are polished by open exchange, and forcing belief by authority breeds both hypocrisy and fanaticism.",
+    "Beauty and goodness are one, and both are matters of order and proportion. What we admire in a beautiful thing is the mind and design that formed it, and we perceive beauty as immediately as we see colours, without thought of profit — an early account of disinterested aesthetic contemplation.",
+    "Philosophy is the art of living well, not the building of systems. He wrote in dialogues, letters and essays, and urged readers to practise ‘soliloquy’, a disciplined conversation with oneself on the Stoic model, so as to govern their passions and fancies.",
+    "Religion should rest on the evident order and design of the universe rather than on fear, miracles or zeal. Shaftesbury distinguished false ‘enthusiasm’, which he mocked, from a true enthusiasm for the beauty and goodness of the whole, the source of philosophy and the arts."
+  ],
+  "biography": [
+    "Anthony Ashley Cooper was born at Exeter House in London on 26 February 1671, the eldest son of the future 2nd Earl of Shaftesbury and of Lady Dorothy Manners, daughter of the Earl of Rutland. His father was sickly, and his grandfather, the 1st Earl, founder of the Whig opposition to Charles II, took charge of his upbringing and put John Locke, his physician and adviser, in charge of the boy’s education. Locke had earlier helped arrange his parents’ marriage. The grandfather fled to Holland and died in Amsterdam in January 1683; the boy was then sent to Winchester College, and in the late 1680s he travelled on the Continent, chiefly in France and Italy, where he formed a lifelong interest in painting, sculpture and ancient art.",
+    "As Lord Ashley he sat in the House of Commons for Poole from 1695, a committed Whig, but asthma and poor health made him give up his seat in 1698. He spent the following year in Rotterdam, where he knew Pierre Bayle, Jean Le Clerc and the Quaker merchant Benjamin Furly. In 1698 he published a selection of sermons by the Cambridge Platonist Benjamin Whichcote, with an unsigned preface praising Whichcote’s belief in human goodness as an answer to the egoism of Hobbes. In 1699 John Toland printed an early version of his Inquiry concerning Virtue without his authorisation. On 10 November 1699 he succeeded his father as 3rd Earl and attended the House of Lords regularly until the death of William III in 1702, after which his health and the change of court limited his part in politics.",
+    "Most of his philosophical writing dates from about 1705 to 1710. A Letter concerning Enthusiasm (1708) was a response to the ‘French Prophets’, ecstatic Protestant refugees then preaching in London; it was followed in 1709 by The Moralists and Sensus Communis, and in 1710 by Soliloquy. He married Jane Ewer in August 1709, and their only child, the 4th Earl, was born in 1711. In that year the essays, with a revised Inquiry and new Miscellaneous Reflections, appeared together as Characteristicks of Men, Manners, Opinions, Times. In July 1711 he left England for a warmer climate and settled at Naples, where he planned engravings for a second edition and wrote on the arts. He died there on 15 February 1713, aged forty-one, and was buried at Wimborne St Giles in Dorset. The second edition of Characteristicks appeared in 1714.",
+    "Shaftesbury’s ethics starts from the claim that every creature has a good, fixed by its place in a larger system. A creature is good when its affections are balanced towards the good of its kind; humans have natural affections for others, self-affections, and ‘unnatural’ affections such as cruelty that serve neither. Virtue is more than goodness. Because humans can reflect on their own affections, they approve or condemn them, and this ‘sense of right and wrong’ is natural and cannot be destroyed by opinion, only worn down by contrary habit. He broke with Locke here: in a letter of 1709 to a young protégé, Michael Ainsworth, he complained that Locke, by making moral ideas unnatural and without foundation in the mind, had thrown ‘all order and virtue out of the world’.",
+    "Religion, Shaftesbury argued, cannot be the foundation of morals, since we must already know what is good to call God good; but belief in a wise and good deity who governs the whole strengthens virtue, and fear of hell or hope of reward weakens it. He attacked superstition and zealotry in a light, ironic manner and defended ‘the freedom of wit and humour’: ridicule tests whether a solemn opinion deserves respect, and free conversation polishes manners and understanding. Liberty, he thought, was the condition of good taste, learning and the arts in Britain.",
+    "His thought on beauty is bound up with his ethics. In The Moralists the speaker Theocles leads his friend from the beauty of bodies to that of minds and actions and finally to the mind that orders the universe: what is beautiful is the forming power, not the matter formed. We perceive beauty and moral worth immediately, as we sense colours and sounds, and to enjoy beauty rightly is to delight in it without wanting to possess or use it. Shaftesbury disliked systematic philosophy and chose dialogue, letters and essays; his private notebooks, modelled on Epictetus and Marcus Aurelius and published by Benjamin Rand in 1900 as the Philosophical Regimen, show the Stoic exercises behind his public writing.",
+    "Characteristicks went through many editions in the eighteenth century. Francis Hutcheson presented his Inquiry into the Original of our Ideas of Beauty and Virtue (1725) as a defence of Shaftesbury’s principles, and so began the moral sense school; Hume named ‘my Lord Shaftesbury’ among those who had put the science of man on a new footing. Bernard Mandeville and George Berkeley attacked him, Mandeville for his view of human goodness and Berkeley as a freethinker. Leibniz admired The Moralists. Diderot’s free translation of the Inquiry (1745) was his first philosophical book, and in Germany Lessing, Herder, Wieland and Schiller drew on his ideas of beauty, enthusiasm and the harmonious self. His reputation declined in the twentieth century, but historians of aesthetics now treat him as an early source of the idea of disinterested contemplation."
+  ],
+  "importantWorks": [
+    {
+      "title": "An Inquiry concerning Virtue, or Merit",
+      "year": 1699,
+      "synopsis": "His most systematic work, first printed without his consent by John Toland and revised for Characteristicks. It defines goodness by affections directed to the good of the whole, introduces the reflective ‘sense of right and wrong’, and argues that virtue is independent of religion and is each person’s true interest."
+    },
+    {
+      "title": "A Letter concerning Enthusiasm",
+      "year": 1708,
+      "synopsis": "Written in response to the ‘French Prophets’ in London, it argues that religious fanaticism is best met with good humour and toleration rather than persecution, and that solemnity often hides imposture. It ends by defending a true enthusiasm for the divine order.",
+      "url": "https://en.wikisource.org/wiki/Characteristicks_of_Men,_Manners,_Opinions,_Times/Volume_1/Treatise_1",
+      "excerpt": "Perhaps so: but let us see first whether they are really grave or no: for in the manner we may conceive ’em, they may peradventure be very grave and weighty in our Imagination; but very ridiculous and impertinent in their own nature. Gravity is of the very Essence of Imposture. It does not only make us mistake other things, but is apt perpetually almost to mistake it-self."
+    },
+    {
+      "title": "Sensus Communis: An Essay on the Freedom of Wit and Humour",
+      "year": 1709,
+      "synopsis": "A defence of raillery and free discussion as tests of truth and as the means by which a free society becomes polite and reasonable. Its title points to a common sense of the public good, which Shaftesbury treats as the root of virtue and civic life.",
+      "url": "https://archive.org/details/characteristicks01shafiala"
+    },
+    {
+      "title": "The Moralists, a Philosophical Rhapsody",
+      "year": 1709,
+      "synopsis": "A dialogue in which Theocles leads Philocles from scepticism to a vision of the universe as an ordered, beautiful whole governed by mind. It sets out Shaftesbury’s identification of beauty with goodness and was widely read in Germany."
+    },
+    {
+      "title": "Soliloquy, or Advice to an Author",
+      "year": 1710,
+      "synopsis": "Advice to writers that becomes an account of self-knowledge: by dividing oneself into two parties and conversing inwardly, one learns to govern one’s fancies and passions. It treats the true poet as a ‘second Maker’ and good taste as inseparable from good character.",
+      "url": "https://archive.org/details/characteristicks01shafiala"
+    },
+    {
+      "title": "Characteristicks of Men, Manners, Opinions, Times",
+      "year": 1711,
+      "synopsis": "Three volumes collecting the revised Inquiry and the essays above, with new Miscellaneous Reflections in which the author comments on his own treatises. The second edition of 1714 added engravings designed under his direction, and the collection was much read across Europe in the eighteenth century.",
+      "url": "https://archive.org/details/characteristicks01shafiala"
+    }
+  ]
+}

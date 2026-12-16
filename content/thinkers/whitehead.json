@@ -1,0 +1,96 @@
+{
+  "slug": "whitehead",
+  "name": "Alfred North Whitehead",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1861,
+  "deathYear": 1947,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The safest general characterization of the European philosophical tradition is that it consists of a series of footnotes to Plato.",
+  "shortSummary": "An English mathematician and philosopher who wrote Principia Mathematica with Bertrand Russell and then, as a Harvard professor from the age of sixty-three, built a metaphysics in which the world consists of processes of becoming rather than enduring things — the founding work of process philosophy.",
+  "avatarUrl": "",
+  "networkX": 85.8518,
+  "networkY": 36,
+  "taught": [
+    {
+      "thinker": "quine",
+      "strength": "strong"
+    },
+    {
+      "thinker": "russell",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "carnap",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Reality is made of processes, not of enduring things. The final real things are ‘actual occasions’, brief events of experience, and ‘how an actual entity becomes constitutes what that actual entity is’; stones and people are long series of such occasions.",
+    "Each occasion arises by taking up, or ‘prehending’, the occasions before it and unifying them into something new: ‘the many become one, and are increased by one.’ Creativity and novelty are therefore built into the nature of things rather than exceptions to a fixed order.",
+    "The ‘fallacy of misplaced concreteness’ is the error of taking an abstraction for concrete reality. Whitehead thought the seventeenth-century picture of inert matter simply located in space and time was such an abstraction — useful to physics but mistaken as an account of what nature is.",
+    "He rejected the ‘bifurcation of nature’ into a world of colours and sounds in the mind and an unseen world of particles that causes it. Nature is what we perceive, and its basic units are events; points and instants are abstractions defined from overlapping events.",
+    "With Russell he wrote Principia Mathematica (1910–13), which set out to derive mathematics from a few logical axioms and definitions, using a theory of types to avoid paradox. It became the reference work of modern logic and the system in which Gödel proved his incompleteness theorems.",
+    "God neither creates the world from nothing nor controls it. In the ‘primordial nature’ God orders the possibilities open to each occasion; in the ‘consequent nature’ God takes in what the world achieves — ‘the great companion — the fellow-sufferer who understands’. This became the basis of process theology.",
+    "Speculative philosophy is ‘the endeavour to frame a coherent, logical, necessary system of general ideas’ in which every element of experience can be interpreted. He saw his own system as continuing Plato: his ‘eternal objects’, the pure possibilities realised in events, play the role of the Forms.",
+    "Education should avoid ‘inert ideas’, knowledge received without being used, tested or combined afresh. Learning has a rhythm of romance, precision and generalisation, and he thought schooling should follow these stages rather than pile up information."
+  ],
+  "biography": [
+    "Alfred North Whitehead was born on 15 February 1861 in Ramsgate, on the Isle of Thanet in Kent, the son of Alfred Whitehead, an Anglican clergyman and schoolmaster. He was educated at Sherborne School in Dorset and in 1880 entered Trinity College, Cambridge, with a scholarship in mathematics. He was elected to the Apostles, the university’s select discussion society, graduated in 1884 and was elected a Fellow of Trinity the same year. He taught mathematics at Trinity for the next quarter of a century. In 1890 he married Evelyn Wade; they had two sons, North and Eric, and a daughter, Jessie.",
+    "His first book, A Treatise on Universal Algebra (1898), studied algebraic systems in general, and in 1903 he was elected a Fellow of the Royal Society for his work on algebra, symbolic logic and the foundations of mathematics. In 1890 he met Bertrand Russell, then a new undergraduate whom he taught at Trinity. Early in the 1900s teacher and pupil joined forces on the project of showing that mathematics can be derived from logic. The result was Principia Mathematica, published by Cambridge University Press in three volumes in 1910, 1912 and 1913. A fourth volume, on geometry, was to have been Whitehead’s own work, but it never appeared.",
+    "In 1910 he resigned from Cambridge and moved to London. He taught at University College and in 1914 became professor of applied mathematics at the Imperial College of Science and Technology. He wrote a short popular book, An Introduction to Mathematics (1911), and took an active part in debates on schooling, serving as president of the Mathematical Association. His younger son, Eric, was killed in 1918 while serving as a pilot in the First World War. In these years he turned to the philosophy of natural science, in An Enquiry Concerning the Principles of Natural Knowledge (1919), The Concept of Nature (1920), based on his Tarner Lectures at Trinity in November 1919, and The Principle of Relativity (1922), which proposed a theory of gravitation as an alternative to Einstein’s.",
+    "In 1924, aged sixty-three, he accepted an appointment as professor of philosophy at Harvard University, and his major philosophical books followed: Science and the Modern World (1925), from his Lowell Lectures in Boston, Religion in the Making (1926), Symbolism (1927), Process and Reality (1929), which grew out of his Gifford Lectures at Edinburgh in 1927–28, Adventures of Ideas (1933) and Modes of Thought (1938). Among his Harvard students were W. V. O. Quine, whose doctoral thesis he supervised, and Susanne Langer. He was elected a Fellow of the British Academy in 1931, retired in 1937 and received the Order of Merit in 1945. He died in Cambridge, Massachusetts, on 30 December 1947. His unpublished papers were destroyed after his death, as he had wished, so little manuscript evidence survives; since 2017 scholars have published students’ notes of his Harvard lectures.",
+    "Principia Mathematica tried to show that the whole of arithmetic and analysis follows from a small number of logical axioms and definitions, using a theory of types to block the paradox Russell had found in the theory of classes and others like it. It is so thorough that the proposition from which 1 + 1 = 2 follows comes several hundred pages into the first volume. In his London books Whitehead argued against what he called the ‘bifurcation of nature’ into the coloured, sounding world we perceive and an unperceived world of particles said to cause it. Nature, for him, is what we observe in perception, and its basic constituents are events; points and instants are abstractions, which he defined from overlapping events by a ‘method of extensive abstraction’.",
+    "At Harvard he widened this into a general metaphysics. In Science and the Modern World he traced how the scientific outlook of the seventeenth century, with its picture of bits of matter located at points of space and time, had been mistaken for concrete reality — an instance of the ‘fallacy of misplaced concreteness’. Process and Reality replaces enduring substances with ‘actual occasions’, momentary events of experience, each of which takes up, or ‘prehends’, the occasions before it and unifies them into something new before perishing and becoming material for its successors. Possibilities that can be realised in occasions he called ‘eternal objects’, and God, in his ‘primordial nature’, orders them and offers each occasion its aim, while in his ‘consequent nature’ God receives and preserves what the world achieves.",
+    "The analytic philosophy of his time largely ignored the Harvard metaphysics, and Process and Reality, with its many invented technical terms, has a reputation as one of the hardest books in modern philosophy. His logic had a much wider influence: Principia Mathematica became the standard reference for mathematical logic in the following decades, the starting point for Quine’s and Carnap’s work, and the system whose incompleteness Kurt Gödel proved in 1931. Charles Hartshorne, who had been his assistant at Harvard, and later John B. Cobb developed his ideas into process theology, which pictures God as affected by the world rather than unchanging. Since the late twentieth century his philosophy of nature has drawn renewed interest from philosophers of science and from European thinkers such as Gilles Deleuze and Isabelle Stengers."
+  ],
+  "importantWorks": [
+    {
+      "title": "Principia Mathematica",
+      "year": 1910,
+      "synopsis": "Written with Bertrand Russell and published in three volumes (1910, 1912, 1913), it sets out to derive arithmetic and analysis from a small set of logical axioms and definitions, using a theory of types to avoid paradox. It became the standard reference for mathematical logic for a generation.",
+      "url": "https://www.gutenberg.org/ebooks/78050"
+    },
+    {
+      "title": "An Introduction to Mathematics",
+      "year": 1911,
+      "synopsis": "A short book for general readers explaining what mathematics is about — variables, generality, functions, series and geometry — and why its abstract methods are so powerful in understanding nature."
+    },
+    {
+      "title": "The Concept of Nature",
+      "year": 1920,
+      "synopsis": "His Tarner Lectures of 1919. Against the ‘bifurcation of nature’ into perceived qualities and unperceived causes, it treats nature as what is given in perception and takes events, not material points at instants, as its basic constituents.",
+      "url": "https://www.gutenberg.org/ebooks/18835",
+      "excerpt": "What I am essentially protesting against is the bifurcation of nature into two systems of reality, which, in so far as they are real, are real in different senses. One reality would be the entities such as electrons which are the study of speculative physics. This would be the reality which is there for knowledge; although on this theory it is never known. For what is known is the other sort of reality, which is the byplay of the mind. Thus there would be two natures, one is the conjecture and the other is the dream."
+    },
+    {
+      "title": "Science and the Modern World",
+      "year": 1925,
+      "synopsis": "Lowell Lectures tracing the growth of the scientific outlook from the seventeenth century. It diagnoses the ‘fallacy of misplaced concreteness’ in the picture of nature as bits of matter in motion and sketches an alternative based on organism and events.",
+      "url": "https://www.gutenberg.org/ebooks/68611",
+      "excerpt": "Religion is the vision of something which stands beyond, behind, and within, the passing flux of immediate things; something which is real, and yet waiting to be realised; something which is a remote possibility, and yet the greatest of present facts; something that gives meaning to all that passes, and yet eludes apprehension; something whose possession is the final good, and yet is beyond all reach; something which is the ultimate ideal, and the hopeless quest."
+    },
+    {
+      "title": "Religion in the Making",
+      "year": 1926,
+      "synopsis": "Lectures on the development of religion from ritual and myth to rational religion, and a first statement of the conception of God that Process and Reality developed."
+    },
+    {
+      "title": "Process and Reality",
+      "year": 1929,
+      "synopsis": "Based on his Gifford Lectures at Edinburgh in 1927–28, his systematic metaphysics: the world is a process of ‘actual occasions’ that arise from and feed into one another, with creativity as the ultimate principle and God as both the ground of possibility and the preserver of what is achieved."
+    },
+    {
+      "title": "The Aims of Education and Other Essays",
+      "year": 1929,
+      "synopsis": "Essays and addresses, most from his London years, arguing against ‘inert ideas’ and for teaching that follows the rhythm of romance, precision and generalisation."
+    },
+    {
+      "title": "Adventures of Ideas",
+      "year": 1933,
+      "synopsis": "A more accessible companion to Process and Reality, tracing how ideas such as human freedom and the victory of persuasion over force have shaped Western civilisation, and ending with his account of truth, beauty, adventure and peace."
+    }
+  ]
+}

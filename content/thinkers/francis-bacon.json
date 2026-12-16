@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "diderot",
+      "strength": "strong"
+    },
+    {
       "thinker": "hobbes",
       "strength": "weak"
     },
@@ -31,6 +35,14 @@
     },
     {
       "thinker": "mill",
+      "strength": "medium"
+    },
+    {
+      "thinker": "thomas-reid",
+      "strength": "weak"
+    },
+    {
+      "thinker": "vico",
       "strength": "medium"
     },
     {

@@ -1,0 +1,88 @@
+{
+  "slug": "brentano",
+  "name": "Franz Brentano",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1838,
+  "deathYear": 1917,
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "The true method of philosophy is none other than that of the natural sciences.",
+  "shortSummary": "A German philosopher and former priest who taught at Würzburg and Vienna and reintroduced the medieval idea of intentionality — the directedness of the mind towards objects. His students, among them Husserl and Meinong, carried his ideas into phenomenology and analytic philosophy.",
+  "avatarUrl": "",
+  "networkX": 80.7593,
+  "networkY": 50,
+  "taught": [
+    {
+      "thinker": "husserl",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "heidegger",
+      "strength": "medium"
+    },
+    {
+      "thinker": "moore",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Every mental phenomenon is directed towards an object: in presentation something is presented, in judgement something affirmed or denied, in love something loved. Brentano made this ‘intentional inexistence’, a term from the Scholastics, the mark that separates the mental from the physical.",
+    "All mental acts fall into three basic classes: presentations, judgements, and phenomena of love and hate, which include feelings and acts of will. Every judgement or emotion rests on a presentation, since nothing can be affirmed or loved without first being presented.",
+    "Philosophy should use the method of the natural sciences, starting from experience rather than speculative first principles. His ‘empirical standpoint’ meant describing mental life as it is given while leaving aside the metaphysical question of the soul.",
+    "Each mental act is aware of itself in passing: in hearing a tone, the tone is the primary object and the hearing the secondary one. This inner perception is evident, unlike outer perception, though we cannot observe our own acts attentively while they occur.",
+    "To judge is not to combine ideas but to accept or reject something as existing. Brentano held that every categorical statement can be recast as an existential one — ‘All men are mortal’ says there is no immortal man — a reform of the traditional logic of subject and predicate.",
+    "Moral knowledge rests on emotions experienced as correct, as knowledge of fact rests on evident judgements. ‘We call something good when the love relating to it is right’: values are objective without being derived from commands or from pleasure alone.",
+    "The history of philosophy moves in cycles of four phases: an ascending phase of pure theoretical interest, then decline into practical concerns, scepticism and finally mysticism. Brentano placed Kant and German idealism in the last, degenerate phase.",
+    "In his late ‘reism’ he held that only individual things exist; words such as ‘redness’ or ‘existence’ do not name entities of their own. He likewise came to explain truth through the notion of evident judgement rather than correspondence with facts."
+  ],
+  "biography": [
+    "Franz Clemens Brentano was born on 16 January 1838 at Marienberg am Rhein, near Boppard, into a devout German-Italian Catholic family of literary distinction: his uncle Clemens Brentano and his aunt Bettina von Arnim were leading writers of German Romanticism, and his younger brother Lujo became a well-known economist. He studied philosophy and theology at Munich, Würzburg and Berlin, where he heard the Aristotle scholar Friedrich Adolf Trendelenburg. In 1862 he received his doctorate from the University of Tübingen for a dissertation On the Several Senses of Being in Aristotle.",
+    "He then trained for the priesthood and was ordained in 1864. In 1866 he qualified to teach at the University of Würzburg, defending in public twenty-five theses, the fourth of which declared that the true method of philosophy is that of natural science; his habilitation work, The Psychology of Aristotle, appeared in 1867. At Würzburg he gained his first devoted students, Carl Stumpf and Anton Marty. He grew increasingly troubled by Church doctrine, above all by the dogma of papal infallibility proclaimed at the First Vatican Council in 1870, and in 1873, shortly after his promotion to professor, he withdrew from the priesthood and gave up his chair.",
+    "In 1874 he was appointed professor of philosophy at the University of Vienna, and in the same year published the first volume of Psychology from an Empirical Standpoint. His lectures in Vienna drew a remarkable circle of students, among them Alexius Meinong, Christian von Ehrenfels, Tomáš Masaryk, Kazimierz Twardowski, the young Sigmund Freud and Edmund Husserl, who attended from 1884 to 1886. In 1880 he wished to marry Ida von Lieben, but Austrian law did not allow men who had been ordained priests to marry. He gave up his Austrian citizenship, and with it his professorship, became a citizen of Saxony and married in Leipzig. On his return to Vienna the authorities refused to reinstate him, and for fifteen years he taught as an unsalaried Privatdozent, unable to supervise doctoral theses.",
+    "Ida died in 1894, and in 1895 Brentano left Austria, publishing on his departure My Last Wishes for Austria, which attacked the legal position of former priests, as well as The Four Phases of Philosophy. He settled in Florence, spending summers at Schönbühel on the Danube, and in 1897 married Emilie Ruprecht. He reacted bitterly when former students revised his doctrines, and his isolation grew as his eyesight failed; in his last years he dictated his work. He published Investigations on Sense Psychology in 1907 and, in 1911, On the Classification of Mental Phenomena and two books on Aristotle. When Italy entered the First World War in 1915 he moved to neutral Switzerland, and he died in Zürich on 17 March 1917. His large unpublished Nachlass was later edited by Oskar Kraus and Alfred Kastil, pupils of Marty in Prague.",
+    "The Psychology set out to make psychology a science of mental phenomena, built on experience and leaving aside the metaphysical question of the soul. Its best-known passage holds that every mental phenomenon is characterised by what the medieval Scholastics called the ‘intentional inexistence’ of an object: it is directed towards something, which need not exist. In presentation something is presented, in judgement something is affirmed or denied, in love something is loved. Each mental act also has itself as a secondary object, so that we are aware of our own mental life in inner perception, which alone is self-evident. By these different modes of reference Brentano divided mental phenomena into three classes: presentations, judgements, and phenomena of love and hate, which include both feelings and the will.",
+    "From this psychology he drew reforms in logic and ethics. Judgement, he argued, is not a joining of ideas but the acceptance or rejection of something presented, and every categorical proposition can be rewritten as an existential one: ‘All men are mortal’ means that there is no immortal man. In a lecture to the Vienna Law Society on 23 January 1889, published as The Origin of the Knowledge of Right and Wrong, he drew an analogy between judgement and emotion: as some judgements are evident, so some acts of love and hate are experienced as correct, and the good is what can be loved with a correct love. In his later years he adopted ‘reism’, the view that only individual things exist and that abstract nouns do not name entities, and explained truth through evident judgement rather than correspondence.",
+    "Through his students Brentano shaped much of central European philosophy. Marty and Ehrenfels taught at Prague, Meinong developed his theory of objects at Graz, and Twardowski founded at Lwów the school from which modern Polish logic grew. Husserl took intentionality and the project of descriptive psychology as the starting point of phenomenology, and Heidegger, given a copy of the Aristotle dissertation in 1907, later named it the book that first led him into philosophy. G. E. Moore wrote in the preface to Principia Ethica (1903) that Brentano’s ethical views resembled his own more closely than those of any other writer he knew. In the mid-twentieth century Roderick Chisholm revived ‘Brentano’s thesis’ that intentionality is the mark of the mental, and it remains central to the philosophy of mind."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Several Senses of Being in Aristotle",
+      "year": 1862,
+      "synopsis": "His doctoral dissertation, which sorts Aristotle’s senses of ‘being’ — accidental being, being as truth, potential and actual being, and being according to the categories — and argues that the categories form a systematic whole. A copy given to the young Heidegger in 1907 first turned him to the question of being."
+    },
+    {
+      "title": "The Psychology of Aristotle",
+      "year": 1867,
+      "synopsis": "His habilitation work, a study of Aristotle’s theory of the soul and especially of the active intellect, which he read in a theistic sense. The interpretation led to a long dispute with the historian Eduard Zeller."
+    },
+    {
+      "title": "Psychology from an Empirical Standpoint",
+      "year": 1874,
+      "synopsis": "His main work. It defines psychology as the science of mental phenomena, distinguishes these from physical phenomena by their intentional directedness and their being objects of inner perception, and divides them into presentations, judgements and phenomena of love and hate. Only two of six planned books appeared."
+    },
+    {
+      "title": "The Origin of the Knowledge of Right and Wrong",
+      "year": 1889,
+      "synopsis": "A lecture to the Vienna Law Society, published with extensive notes. Answering the jurist Rudolf von Jhering, it argues for a universally valid moral law knowable by nature, grounded in acts of love and hate experienced as correct, in analogy with evident judgements.",
+      "url": "https://www.gutenberg.org/ebooks/49228",
+      "excerpt": "We have now reached the place where the notions of good and bad, along with the notions of the true and the false which we have been seeking, have their source. We call anything true when the recognition related to it is right. We call something good when the love relating to it is right. That which can be loved with a right love, that which is worthy of love, is good in the widest sense of the term."
+    },
+    {
+      "title": "The Four Phases of Philosophy",
+      "year": 1895,
+      "synopsis": "A short essay arguing that ancient, medieval and modern philosophy each passed through one ascending phase of scientific interest and three phases of decline: practical concern, scepticism and mysticism. It explains his hostility to Kant and German idealism."
+    },
+    {
+      "title": "On the Classification of Mental Phenomena",
+      "year": 1911,
+      "synopsis": "A new edition of chapters from the Psychology, with appendices recording how his views had changed since 1874, including his move towards reism. It was published as the second volume of the Psychology."
+    },
+    {
+      "title": "The True and the Evident",
+      "year": 1930,
+      "synopsis": "A posthumous collection, edited by Oskar Kraus, of lectures, essays and letters from 1889 onwards. It traces his move away from a correspondence theory of truth towards one based on evident judgement, and sets out his late reism."
+    }
+  ]
+}

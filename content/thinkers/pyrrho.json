@@ -1,0 +1,79 @@
+{
+  "slug": "pyrrho",
+  "name": "Pyrrho of Elis",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -360,
+  "deathYear": -270,
+  "coreBranch": "Epistemology",
+  "hookQuote": "It is not easy entirely to strip oneself of human weakness.",
+  "shortSummary": "A Greek philosopher from Elis who travelled to India with Alexander the Great’s army and taught that, since nothing can be firmly decided, we should hold no opinions and so live untroubled. He wrote nothing, but gave his name to Pyrrhonism, the most radical form of ancient scepticism.",
+  "avatarUrl": "",
+  "networkX": 31.6667,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "epicurus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "weak"
+    },
+    {
+      "thinker": "sextus-empiricus",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "According to his pupil Timon, Pyrrho held that things are ‘equally indifferent, and unstable, and indeterminate’. This short report, preserved by Aristocles, is the main evidence for his thought and the starting point of every interpretation of it.",
+    "Because things cannot be decided, our perceptions and opinions neither tell the truth nor lie, so we should trust none of them. We should remain without opinions, inclinations or wavering, saying of each thing that it ‘no more is than is not’.",
+    "The goal is happiness: whoever adopts this attitude will reach first speechlessness (aphasia) and then freedom from disturbance (ataraxia). For Pyrrho, doubt was not an academic exercise but a way of living calmly.",
+    "Scholars disagree whether he claimed that reality itself has no fixed nature or only that we cannot know its nature. The question matters because on the first reading Pyrrho was not a sceptic in the later sense at all, but held a definite view about how things are.",
+    "He denied that anything is honourable or shameful, just or unjust by nature; custom and convention govern human action. Many of the reports of his ‘no more this than that’ concern values, which suggests that his ethics lay at the centre of his outlook.",
+    "His life was itself his teaching: ancient writers remembered his composure in storms and under surgery, and his readiness to do humble work. He also admitted its limits, saying when a dog frightened him that it is hard to strip oneself entirely of human weakness.",
+    "Later sceptics, from Aenesidemus to Sextus Empiricus, took his name for their school and developed a method of opposing arguments of equal strength. Pyrrho became the figurehead of a tradition that went well beyond anything he is known to have taught.",
+    "He met Indian ascetics and Persian Magi on Alexander’s campaign, and ancient writers linked this to his philosophy. Whether Indian thought actually shaped his views is an open question that the scanty evidence cannot settle."
+  ],
+  "biography": [
+    "Pyrrho was born in Elis, in the north-western Peloponnese, around 365–360 BC; according to Diogenes Laertius, who cites Diocles, his father was called Pleistarchus. Almost everything known about his life comes from Book IX of Diogenes’ Lives of Eminent Philosophers, written some five centuries later, which draws on a biography by Antigonus of Carystus and on the writings of Pyrrho’s pupil Timon. Diogenes reports, on the authority of Apollodorus, that Pyrrho began as a painter. He is said to have studied with a certain Bryson, whom Diogenes calls a son of Stilpo of Megara, though the chronology makes this doubtful.",
+    "The best-attested link is with Anaxarchus of Abdera, a follower of Democritus, with whom Pyrrho accompanied Alexander the Great’s campaign in Asia (334–323 BC). In the East, Diogenes says, he met the ‘Gymnosophists’ — the Greek name for the naked ascetics of India — and the Magi, and this led him to a philosophy of ‘agnosticism and suspension of judgement’. Diogenes also tells that Pyrrho withdrew from the world after hearing an Indian rebuke Anaxarchus, saying that he would never teach anyone else to be good while he himself attended on kings at their courts.",
+    "After the campaign Pyrrho returned to Elis and lived simply with his sister Philista, a midwife; he is said to have taken poultry and pigs to market and to have washed a pig himself, untroubled by the indignity. His fellow citizens made him high priest and, in his honour, exempted philosophers from taxation, and in the second century AD the travel writer Pausanias saw a statue of him in the marketplace of Elis. He wrote nothing, except, according to Sextus Empiricus, a poem in honour of Alexander for which he was richly rewarded. Among his admirers was Nausiphanes, later a teacher of Epicurus; Epicurus himself, Diogenes says, admired Pyrrho’s way of life and often asked Nausiphanes about him. His most devoted follower was Timon of Phlius, who spread his teaching in satirical verse and in prose. Pyrrho died, aged about ninety, around 275–270 BC.",
+    "Many stories illustrate his composure, though how far they can be trusted is uncertain. Antigonus claimed that he took no precautions, facing carts, precipices and dogs as they came, and was kept from harm by friends who followed him; Aenesidemus, centuries later, insisted that he never acted carelessly. On a ship in a storm he is said to have pointed to a pig calmly eating and told the frightened passengers that the wise man should be as unperturbed as that, and he reportedly endured surgery and cautery without a frown. Yet when a dog rushed at him and he took fright, he answered his critic that it was not easy to strip oneself entirely of human weakness.",
+    "The most important evidence for his thought is a summary of Timon’s account made by the Peripatetic Aristocles of Messene in the late first century BC and preserved by the Christian writer Eusebius. Whoever wants to be happy, Timon says, must ask three questions: what things are like by nature, how we should be disposed towards them, and what will come of being so disposed. Pyrrho’s answers were that things are ‘equally indifferent, and unstable, and indeterminate’; that our perceptions and opinions therefore neither tell the truth nor lie, so that we should trust none of them but remain without opinions, inclinations or wavering, saying of each thing that it ‘no more is than is not’; and that the result is first speechlessness (aphasia) and then freedom from disturbance (ataraxia). Diogenes adds that Pyrrho denied that anything was honourable or shameful, just or unjust, holding that custom and convention govern human action.",
+    "How to read this is disputed. On one view Pyrrho made a claim about reality itself — things have no fixed natures — from which the unreliability of perception follows; this ‘metaphysical’ reading has been defended by Richard Bett. On another, the claim concerns only our inability to tell how things are, which would make Pyrrho a sceptic in the later sense; the choice turns partly on a disputed reading of one phrase in the Greek. Either way, his calm seems to have rested on a conclusion reached once and for all, not on the continual weighing of arguments practised by later Pyrrhonists. Cicero, notably, knew him only as a severe moralist for whom everything except virtue was indifferent, and never presents him as a sceptic. Some scholars have argued that his contact with Indian ascetics shaped his thought; how far the parallels go is unclear.",
+    "No school followed directly, though Timon kept his memory alive. When Arcesilaus turned Plato’s Academy towards scepticism in the third century BC, the Stoic Ariston of Chios mocked him as ‘Plato in front, Pyrrho behind, Diodorus in the middle’. In the first century BC Aenesidemus, breaking with the Academy, revived Pyrrho’s name for a new sceptical movement, whose arguments Sextus Empiricus later collected; Sextus explains that the school is called Pyrrhonian because Pyrrho seemed to have applied himself to scepticism more thoroughly than anyone before him. After Henri Estienne printed a Latin translation of Sextus’ Outlines in 1562, ‘Pyrrhonism’ became the name for radical doubt in early modern Europe. Montaigne drew on it in his ‘Apology for Raymond Sebond’, Pierre Bayle wrote a celebrated article on Pyrrho in his Historical and Critical Dictionary (1697), and Hume argued that excessive Pyrrhonian doubt cannot survive the demands of action and common life."
+  ],
+  "importantWorks": [
+    {
+      "title": "Python (by Timon of Phlius)",
+      "year": 0,
+      "synopsis": "A prose dialogue by Pyrrho’s pupil Timon, surviving only in fragments, recounting his conversations with Pyrrho. Diogenes Laertius cites it for Timon’s explanation of the formula ‘no more this than that’ as a refusal to determine anything."
+    },
+    {
+      "title": "Silloi (by Timon of Phlius)",
+      "year": 0,
+      "synopsis": "Satirical poems in Homeric hexameters, in three books, mocking the dogmatic philosophers and setting Pyrrho apart as the one man free from empty opinion. They survive in fragments quoted by later writers, chiefly Diogenes Laertius and Sextus Empiricus."
+    },
+    {
+      "title": "On Philosophy (by Aristocles of Messene), in Eusebius’ Preparation for the Gospel",
+      "year": 0,
+      "synopsis": "A history and critique of philosophy by a Peripatetic of the late first century BC, known from passages quoted by Eusebius in Book XIV of his Preparation for the Gospel. Its attack on Pyrrho contains the summary of Timon’s account of Pyrrho’s three questions and answers — the main evidence for his thought."
+    },
+    {
+      "title": "Outlines of Pyrrhonism (by Sextus Empiricus)",
+      "year": 0,
+      "synopsis": "The only complete surviving account of ancient Pyrrhonian scepticism, written centuries after Pyrrho, probably in the late second century AD. It explains why the school bears Pyrrho’s name and sets out the method of opposing arguments of equal strength to reach suspension of judgement and peace of mind.",
+      "excerpt": "Scepticism arose in the beginning from the hope of attaining 12 [Greek: ataraxia]; for men of the greatest talent were perplexed by the contradiction of things, and being at a loss what to believe, began to question what things are true, and what false, hoping to attain [Greek: ataraxia] as a result of the decision. The fundamental principle of the Sceptical system is especially this, namely, to oppose every argument by one of equal weight, for it seems to us that in this way we finally reach the position where we have no dogmas.",
+      "url": "https://www.gutenberg.org/ebooks/17556"
+    },
+    {
+      "title": "Lives of Eminent Philosophers, Book IX (by Diogenes Laertius)",
+      "year": 0,
+      "synopsis": "The fullest ancient life of Pyrrho, compiled several centuries after his death from earlier sources such as Antigonus of Carystus and Timon. It gathers the anecdotes of his life and character and follows them with a long summary of later Pyrrhonist arguments.",
+      "excerpt": "Afterwards he joined Anaxarchus, whom he accompanied on his travels everywhere so that he even forgathered with the Indian Gymnosophists and with the Magi. This led him to adopt a most noble philosophy, to quote Ascanius of Abdera, taking the form of agnosticism and suspension of judgement. He denied that anything was honourable or dishonourable, just or unjust. [ 90 ] And so, universally, he held that there is nothing really existent, but custom and convention govern human action; for no single thing is in itself any more this than that.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    }
+  ]
+}

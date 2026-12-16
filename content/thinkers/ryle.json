@@ -1,0 +1,78 @@
+{
+  "slug": "ryle",
+  "name": "Gilbert Ryle",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1900,
+  "deathYear": 1976,
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "I shall often speak of it, with deliberate abusiveness, as ‘the dogma of the Ghost in the Machine’.",
+  "shortSummary": "An English philosopher who spent his career at Oxford and edited Mind for twenty-four years. In The Concept of Mind (1949) he argued that Descartes’ picture of a ‘ghost in the machine’ rests on a category mistake, and he distinguished knowing how from knowing that.",
+  "avatarUrl": "",
+  "networkX": 90.7407,
+  "networkY": 50,
+  "taught": [
+    {
+      "thinker": "ayer",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [],
+  "keyTakeaways": [
+    "The ‘official doctrine’ inherited from Descartes treats a person as a body inhabited by a private, non-physical mind, which Ryle mocked as ‘the Ghost in the Machine’. He argued that it is false in principle, not in detail, because it misunderstands the logic of the words we use about minds.",
+    "A category mistake is presenting facts of one logical type as if they belonged to another, like the visitor who sees Oxford’s colleges and libraries and then asks where the University is. The mind is not a further thing alongside the body’s doings, any more than the University is a further building.",
+    "Knowing how is not a kind of knowing that. If every intelligent action had first to be guided by an intelligent consideration of rules or propositions, that consideration would itself need guiding, and an endless regress would follow; so intelligence is shown in skilled performance itself.",
+    "Most mental words are dispositional: to call someone vain or say they know French describes how they behave and would behave in various circumstances, as calling glass ‘brittle’ says what it would do if struck. They do not report hidden inner episodes.",
+    "Grammar can mislead: sentences that look alike may have quite different logical forms, and taking the surface form at face value produces philosophical puzzles about strange entities. Philosophy’s task is to expose such ‘systematically misleading expressions’.",
+    "Philosophy maps the ‘logical geography’ of concepts, showing which things can sensibly be said with a concept and which cannot. Many philosophical problems dissolve once concepts of different types are no longer forced into competition.",
+    "We know our own minds in much the same way as we know other people’s, by attending to what we say and do, rather than through a special inner faculty of introspection that gives infallible access to private episodes.",
+    "A ‘thin’ description records only the bare movement, such as a contraction of the eyelid, while a ‘thick’ description says what is being done, such as winking or parodying a wink. The anthropologist Clifford Geertz adopted the distinction as a method for interpreting cultures."
+  ],
+  "biography": [
+    "Gilbert Ryle was born in Brighton, Sussex, on 19 August 1900, one of ten children of a prosperous family; one of his sisters, Mary, was his twin. His father, Reginald John Ryle, was a general practitioner with keen interests in philosophy and astronomy, and Ryle later described himself as an ‘omnivorous reader’ in his father’s library. His grandfather was John Charles Ryle, the first Anglican bishop of Liverpool. He was educated at Brighton College and went up to Queen’s College, Oxford, in 1919 to read classics, but was soon drawn to philosophy and graduated in 1924 with first-class honours in the new school of Philosophy, Politics and Economics.",
+    "In 1924 he was appointed lecturer in philosophy at Christ Church, Oxford, and a year later became a Student (fellow) and tutor there. Unusually for an Oxford philosopher of the time, he read the German and Austrian philosophers of his day: in 1929 he reviewed Heidegger’s Being and Time in the journal Mind, and he wrote and lectured on phenomenology. In 1929 he also met Wittgenstein, with whom he became friends. Among his pupils at Christ Church was A. J. Ayer, whom he advised to read Wittgenstein’s Tractatus and helped to go to Vienna in 1933 to study with Moritz Schlick. In this period he published the papers that set out his conception of philosophy, among them ‘Systematically Misleading Expressions’ (1932) and ‘Categories’ (1938).",
+    "When war broke out in 1939 he volunteered, was commissioned in the Welsh Guards and served in intelligence, ending the war as a major. In 1945 he was elected Waynflete Professor of Metaphysical Philosophy at Oxford, with a fellowship at Magdalen College, and he held the chair until he retired in 1968. He was president of the Aristotelian Society in 1945–46, when his presidential address was ‘Knowing How and Knowing That’, and in 1947 he succeeded G. E. Moore as editor of Mind, a post he held until 1971. He did much to build up graduate teaching in philosophy at Oxford after the war and supervised many students, among them Daniel Dennett. The Concept of Mind appeared in 1949; his Tarner Lectures, given at Cambridge in 1953, were published as Dilemmas in 1954, and Plato’s Progress followed in 1966.",
+    "He never married, and after his retirement he lived with his twin sister Mary in the Oxfordshire village of Islip. His Collected Papers were published in two volumes in 1971. He died on 6 October 1976 at Whitby in Yorkshire, after a day’s walking on the moors. A volume of his late essays on thinking, On Thinking, was published in 1979.",
+    "Ryle held that philosophical problems are not questions about special entities but arise from confusions about the logic of our concepts. In ‘Systematically Misleading Expressions’ he argued that many sentences have a grammatical form that disguises their logical form, so that we are led to think, for example, that statements about universals or about things that do not exist must be about strange objects. Philosophy’s task is to expose these misleading forms and to chart what he later called the ‘logical geography’ of concepts: which statements a concept can sensibly figure in, and which it cannot.",
+    "The Concept of Mind applies this method to what Ryle called the ‘official doctrine’, derived chiefly from Descartes, that a person is a body plus a private, non-physical mind, and that mental words name hidden inner episodes. He called this, ‘with deliberate abusiveness’, the dogma of the Ghost in the Machine, and argued that it rests on a category mistake, like that of a visitor who is shown the colleges, libraries and laboratories of Oxford and then asks where the University is. Words such as ‘intelligent’, ‘vain’ or ‘knows French’ mostly describe how people act and how they would act in various circumstances: they are dispositional, as ‘brittle’ describes what glass would do if struck. Intelligence is shown above all in knowing how, which cannot be reduced to knowing that, since if every intelligent act had to be preceded by an intelligent consideration of propositions, an endless regress would follow.",
+    "Ryle expected the book to be labelled ‘behaviourist’ and accepted that it shared the behaviourists’ rejection of the ghost, but he did not think that the mind was nothing but bodily movement, and he was concerned with the logic of everyday mental concepts rather than with a scientific programme. In later work he turned repeatedly to the nature of thinking, distinguishing ‘thin’ from ‘thick’ descriptions of what a person is doing, and in Dilemmas he examined conflicts between apparently rival theories, such as fatalism and free action or physics and everyday perception, which he argued are not real competitors.",
+    "The Concept of Mind was widely read and, together with the later Wittgenstein, shaped philosophy of mind in the English-speaking world for a generation. Critics objected that it neglected sensations and inner experiences and that dispositions require some underlying state to explain them; U. T. Place and J. J. C. Smart, both of whom had studied at Oxford, accepted much of Ryle’s account while arguing that conscious experiences are brain processes, and functionalism developed partly from these debates. His distinction between knowing how and knowing that remains much discussed, and the anthropologist Clifford Geertz borrowed his notion of ‘thick description’. As editor of Mind and as a teacher he also helped shape a generation of analytic philosophers."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Concept of Mind",
+      "year": 1949,
+      "synopsis": "An attack on the Cartesian ‘dogma of the Ghost in the Machine’ as a category mistake, followed by chapters on knowing how, the will, emotion, self-knowledge, sensation, imagination and the intellect. It argues that mental concepts describe the ways people act and are disposed to act, not hidden inner processes."
+    },
+    {
+      "title": "Systematically Misleading Expressions",
+      "year": 1932,
+      "synopsis": "A paper in the Proceedings of the Aristotelian Society arguing that the grammatical form of many sentences disguises their logical form and so breeds false philosophical theories. It made the detection of such misleading forms the central task of philosophy."
+    },
+    {
+      "title": "Knowing How and Knowing That",
+      "year": 1946,
+      "synopsis": "His presidential address to the Aristotelian Society, arguing that practical knowledge is not reducible to knowledge of propositions, on pain of an infinite regress. Developed in The Concept of Mind, the distinction remains a reference point in epistemology and cognitive science."
+    },
+    {
+      "title": "Dilemmas",
+      "year": 1954,
+      "synopsis": "The Tarner Lectures given at Cambridge in 1953. It examines conflicts between seemingly rival theories, such as fatalism and free action, Zeno’s paradoxes, and the world of science against the everyday world, and argues that they arise from confusing concepts of different types rather than from genuine competition."
+    },
+    {
+      "title": "Plato’s Progress",
+      "year": 1966,
+      "synopsis": "An unorthodox and much-disputed reconstruction of Plato’s career and of the dialogues, giving a central place to the practice of dialectical debate in the Academy. It reflects his long interest in Plato, which also produced his influential paper ‘Plato’s Parmenides’ (1939)."
+    },
+    {
+      "title": "Collected Papers",
+      "year": 1971,
+      "synopsis": "Two volumes, Critical Essays and Collected Essays 1929–1968, gathering his papers on phenomenology, Plato, categories, ordinary language, perception and thinking. They show the development of his method from the early 1930s onwards."
+    },
+    {
+      "title": "On Thinking",
+      "year": 1979,
+      "synopsis": "Late essays, published after his death, on what thinking is when it is not simply the production of results, including his discussion of thin and thick descriptions in ‘The Thinking of Thoughts: What is “Le Penseur” Doing?’."
+    }
+  ]
+}

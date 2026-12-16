@@ -1,0 +1,80 @@
+{
+  "slug": "condorcet",
+  "name": "Marquis de Condorcet",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1743,
+  "deathYear": 1794,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "Either no individual of the human species has any true rights, or all have the same.",
+  "shortSummary": "A French mathematician and philosophe who applied probability to voting and collective decisions, campaigned against slavery and for the political rights of women, and, while hiding from the Terror, wrote the classic Enlightenment statement of the idea of human progress.",
+  "avatarUrl": "",
+  "networkX": 72.8148,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "comte",
+      "strength": "strong"
+    },
+    {
+      "thinker": "mill",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "History shows a continuous, if uneven, advance of human knowledge, and that advance carries moral and social improvement with it. In the Sketch Condorcet argued that ‘the perfectibility of man is absolutely indefinite’, limited only by the life of the planet.",
+    "His hopes for the future came down to three: an end to inequality between nations, the growth of equality within each nation, and the real improvement of human beings themselves. Progress, for him, meant above all the spread of equality and education.",
+    "Probability can be applied to collective decisions. His jury theorem shows that if each voter is more likely right than wrong and votes independently, a majority is more likely right than any one voter, and the chance rises towards certainty as the group grows.",
+    "Majority preferences can go in a circle: a majority may prefer A to B and B to C, and yet prefer C to A, although each voter’s ranking is consistent. This ‘Condorcet paradox’ became a founding problem of modern social choice theory.",
+    "Rights belong to people because they are rational, sentient beings capable of moral ideas, so they cannot depend on sex, colour or religion. On this ground he argued in 1790 that women should have full rights of citizenship.",
+    "Slavery is a crime against natural rights that no economic argument can excuse. In his Reflections on Negro Slavery (1781) he condemned it outright and proposed a plan for gradual emancipation.",
+    "A free people needs public instruction open to all, girls as well as boys, independent of church and government. His 1792 plan set out a system of state schools at several levels and influenced later French educational reform.",
+    "A social science is possible: the methods of mathematics and the natural sciences can be applied to human affairs to make public decisions more rational. This idea passed through the Idéologues to Saint-Simon and Comte."
+  ],
+  "biography": [
+    "Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet, was born on 17 September 1743 at Ribemont in Picardy, into an old noble family that took its title from the town of Condorcet in the Dauphiné. His father, a cavalry officer, died when he was a few weeks old, and his devout mother is said to have dressed him as a girl until he was about eight. He was educated by the Jesuits at Reims and then at the Collège de Navarre in Paris, where his gifts in mathematics drew the notice of Jean le Rond d’Alembert. Against his family’s wish that he become a soldier, he devoted himself to mathematics, publishing an Essay on the Integral Calculus in 1765.",
+    "He was elected to the Académie des sciences in 1769, became its assistant secretary in 1773 and its permanent secretary in 1776, and wrote many of its memorial éloges of scientists. With d’Alembert he visited Voltaire at Ferney in 1770 and became a friend and admirer; he later wrote a Life of Voltaire (1789) and worked on the great Kehl edition of his works. His closest political mentor was the economist Anne-Robert-Jacques Turgot, who on becoming controller-general of finance in 1774 made him inspector of the Mint. Turgot’s fall in 1776 ended Condorcet’s hopes of reform from above, and in 1786 he published a Life of Turgot defending his friend’s free-trade and reforming policies. He was elected to the Académie française in 1782.",
+    "In these years he wrote on a wide range of public questions. In 1781, under the pseudonym ‘Joachim Schwartz’, he published Reflections on Negro Slavery, and he became a leading member of the Society of the Friends of the Blacks, founded in 1788. His Essay on the Application of Analysis to the Probability of Majority Decisions appeared in 1785. In 1786 he married Sophie de Grouchy, a woman of wide learning who later translated Adam Smith’s Theory of Moral Sentiments; their salon at the Hôtel des Monnaies was a meeting place for reformers from France and abroad, and their only child, Eliza, was born in 1790.",
+    "Condorcet welcomed the Revolution in 1789. In July 1790 he published his essay On the Admission of Women to the Rights of Citizenship, and in 1791 he joined Thomas Paine and others in launching a short-lived republican journal. Elected to the Legislative Assembly for Paris in 1791, he served as its president in February 1792, and in April 1792 he presented its committee’s report on public instruction. Elected to the National Convention in September 1792, for the Aisne, he voted that Louis XVI was guilty but opposed the death penalty. In February 1793 he presented a draft constitution, associated with the Girondins, which was set aside after their fall. When he publicly attacked the Jacobin constitution that replaced it, the Convention ordered his arrest on 8 July 1793.",
+    "For about nine months he hid in the Paris house of a widow, Madame Vernet, near the Luxembourg, where he wrote the Sketch for a Historical Picture of the Progress of the Human Mind. Fearing for her safety, he left on 25 March 1794. Two days later he was arrested at Clamart, carrying no valid papers, and taken to the prison at Bourg-la-Reine, then called Bourg-l’Égalité, where he was found dead in his cell, usually dated 29 March 1794. Whether he died of exhaustion and illness or took poison has never been settled, and his body was not recovered.",
+    "Condorcet’s central conviction was that reason, applied with the methods of the natural sciences, could make public life fairer and more rational. His 1785 Essay showed, in what is now called the jury theorem, that a majority of independent voters who are each more likely right than wrong is more reliable than any one of them; it also showed that majority preferences among three or more options can form a cycle, so that there may be no option a majority prefers to every other. He argued that the natural rights of reasoning beings rule out slavery and the exclusion of women from citizenship, and that a free people requires public instruction open to all and independent of political power.",
+    "The Sketch traces human history through nine epochs, from the first hunting peoples to the founding of the French Republic, as the growth of knowledge struggling against priestcraft and tyranny, and in a tenth looks ahead. Condorcet expected an end to inequality between nations and within them, the equality of the sexes, universal education, forms of social insurance and even longer human lives, and he insisted that progress, though it could be slowed, was without any fixed limit.",
+    "The Sketch was published in 1795, and the Convention ordered copies to be distributed; an English translation appeared in London the same year. In 1798 Thomas Malthus wrote his Essay on the Principle of Population largely against the hopes of Godwin and Condorcet. Through the Idéologues and Saint-Simon his idea of a science of society passed to Auguste Comte, who regarded him as his chief predecessor, and John Stuart Mill recalled in his Autobiography the strong impression the Life of Turgot made on him. His mathematical work on voting, long neglected, was revived in the twentieth century by Duncan Black and Kenneth Arrow and is now basic to social choice theory. In 1989 he was honoured with a place in the Panthéon, though his remains had never been found."
+  ],
+  "importantWorks": [
+    {
+      "title": "Sketch for a Historical Picture of the Progress of the Human Mind",
+      "year": 1795,
+      "synopsis": "Written in hiding and published after his death, it presents history as the advance of reason through nine epochs and devotes a tenth to the future: equality between and within nations and the indefinite improvement of humankind. It became the classic statement of the Enlightenment idea of progress.",
+      "url": "https://archive.org/details/outlinesofhistor00cond"
+    },
+    {
+      "title": "Essay on the Application of Analysis to the Probability of Majority Decisions",
+      "year": 1785,
+      "synopsis": "A mathematical study of when the decisions of assemblies and juries can be trusted. It contains the jury theorem and the discovery that majority preferences can be cyclical, both now central to the theory of voting and social choice."
+    },
+    {
+      "title": "On the Admission of Women to the Rights of Citizenship",
+      "year": 1790,
+      "synopsis": "A short essay arguing that rights rest on the capacity to reason and to form moral ideas, which women share with men, so that excluding them from citizenship is an act of tyranny. It answers in turn the usual objections to women’s political equality.",
+      "url": "https://www.gutenberg.org/ebooks/31550",
+      "excerpt": "To show that this exclusion is not an act of tyranny, it must be proved either that the natural rights of women are not absolutely the same as those of men, or that women are not capable of exercising these rights. But the rights of men result simply from the fact that they are rational, sentient beings, susceptible of acquiring ideas of morality, and of reasoning concerning those ideas. Women having, then, the same qualities, have necessarily the same rights."
+    },
+    {
+      "title": "Reflections on Negro Slavery",
+      "year": 1781,
+      "synopsis": "Published under the name ‘Joachim Schwartz’, it condemns slavery as a violation of natural rights that no claim of economic necessity can justify, and proposes a scheme for gradual emancipation."
+    },
+    {
+      "title": "Report on the General Organisation of Public Instruction",
+      "year": 1792,
+      "synopsis": "Presented to the Legislative Assembly in April 1792 and developing his Five Memoirs on Public Instruction of 1791, it proposes a free system of schools at several levels, open to both sexes and independent of political power, to make equality of rights real."
+    },
+    {
+      "title": "Life of Turgot",
+      "year": 1786,
+      "synopsis": "A biography and defence of his friend and mentor, setting out Turgot’s programme of free trade, fiscal reform and reasoned government. John Stuart Mill later recalled in his Autobiography the strong impression it made on him."
+    }
+  ]
+}

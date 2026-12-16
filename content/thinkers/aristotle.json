@@ -14,11 +14,27 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "abelard",
+      "strength": "strong"
+    },
+    {
+      "thinker": "al-ghazali",
+      "strength": "weak"
+    },
+    {
+      "thinker": "anscombe",
+      "strength": "strong"
+    },
+    {
       "thinker": "aquinas",
       "strength": "strong"
     },
     {
       "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
+      "thinker": "austin",
       "strength": "medium"
     },
     {
@@ -34,12 +50,40 @@
       "strength": "strong"
     },
     {
+      "thinker": "bonaventure",
+      "strength": "medium"
+    },
+    {
+      "thinker": "brentano",
+      "strength": "strong"
+    },
+    {
+      "thinker": "christine-de-pizan",
+      "strength": "medium"
+    },
+    {
       "thinker": "cicero",
       "strength": "weak"
     },
     {
+      "thinker": "duns-scotus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "foot",
+      "strength": "strong"
+    },
+    {
       "thinker": "francis-bacon",
       "strength": "weak"
+    },
+    {
+      "thinker": "gadamer",
+      "strength": "strong"
+    },
+    {
+      "thinker": "grotius",
+      "strength": "medium"
     },
     {
       "thinker": "hegel",
@@ -58,8 +102,28 @@
       "strength": "medium"
     },
     {
+      "thinker": "montesquieu",
+      "strength": "medium"
+    },
+    {
       "thinker": "plotinus",
       "strength": "medium"
+    },
+    {
+      "thinker": "porphyry",
+      "strength": "medium"
+    },
+    {
+      "thinker": "proclus",
+      "strength": "medium"
+    },
+    {
+      "thinker": "roger-bacon",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ryle",
+      "strength": "weak"
     },
     {
       "thinker": "william-of-ockham",

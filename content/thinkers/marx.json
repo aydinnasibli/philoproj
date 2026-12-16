@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adorno",
+      "strength": "strong"
+    },
+    {
       "thinker": "arendt",
       "strength": "medium"
     },
@@ -22,8 +26,40 @@
       "strength": "weak"
     },
     {
+      "thinker": "du-bois",
+      "strength": "medium"
+    },
+    {
+      "thinker": "fanon",
+      "strength": "medium"
+    },
+    {
+      "thinker": "foucault",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gramsci",
+      "strength": "strong"
+    },
+    {
+      "thinker": "marcuse",
+      "strength": "strong"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "medium"
+    },
+    {
       "thinker": "sartre",
       "strength": "strong"
+    },
+    {
+      "thinker": "simone-weil",
+      "strength": "medium"
+    },
+    {
+      "thinker": "walter-benjamin",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

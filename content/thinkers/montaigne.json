@@ -18,7 +18,19 @@
       "strength": "medium"
     },
     {
+      "thinker": "diderot",
+      "strength": "medium"
+    },
+    {
+      "thinker": "emerson",
+      "strength": "medium"
+    },
+    {
       "thinker": "francis-bacon",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gassendi",
       "strength": "weak"
     },
     {

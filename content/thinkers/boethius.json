@@ -14,12 +14,24 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "abelard",
+      "strength": "strong"
+    },
+    {
       "thinker": "anselm",
       "strength": "weak"
     },
     {
       "thinker": "aquinas",
       "strength": "medium"
+    },
+    {
+      "thinker": "christine-de-pizan",
+      "strength": "medium"
+    },
+    {
+      "thinker": "eriugena",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

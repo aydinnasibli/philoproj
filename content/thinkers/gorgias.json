@@ -1,0 +1,74 @@
+{
+  "slug": "gorgias",
+  "name": "Gorgias",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -483,
+  "deathYear": -375,
+  "coreBranch": "Philosophy of Language",
+  "hookQuote": "Embellishment to a city is the valor of its citizens; to a person, comeliness; to a soul, wisdom; to a deed, virtue; to discourse, truth.",
+  "shortSummary": "A Sicilian orator and teacher of rhetoric from Leontini who dazzled Athens in 427 BC. His speeches on the power of words and his treatise arguing that nothing exists made him the most philosophically provocative of the sophists and the main target of Plato’s Gorgias.",
+  "avatarUrl": "",
+  "networkX": 20.1778,
+  "networkY": 36,
+  "taught": [
+    {
+      "thinker": "antisthenes",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Speech, Gorgias says in the Encomium of Helen, is a powerful lord that works divine effects with the smallest and least visible body. It acts on the soul as drugs act on the body, so a person persuaded by speech is in a sense compelled, which is why Helen cannot be blamed.",
+    "In On Not-Being he argued that nothing exists; that if anything existed it could not be known; and that if it could be known it could not be communicated. Whatever his purpose, the argument turns the Eleatic methods of Parmenides and Zeno against their own conclusions.",
+    "Words are not the things they signify. What we pass to another person is speech, not the coloured or sounded things themselves, so knowledge cannot simply travel from one mind to another — an early statement of the gap between language and reality.",
+    "Thinking of something does not make it exist: if it did, he argued, a chariot racing over the sea would be real because someone imagined it. The point is aimed at the Parmenidean link between thought and being.",
+    "Most people have to rely on opinion rather than knowledge, and opinion is slippery and unstable. This is what gives persuasion its power, and why Gorgias treated rhetoric as the master art of shaping belief.",
+    "He offered to make people skilled speakers, not to teach virtue, and according to Plato’s Meno he laughed at those who claimed to teach it. Plato’s Gorgias turns this into the question of whether persuasion without knowledge of justice is an art at all.",
+    "Tragedy, he is reported to have said, is a deception in which the deceiver is more just than the one who does not deceive, and the deceived is wiser than the one who is not. Art works by an illusion the audience rightly gives itself to.",
+    "His prose borrowed from poetry: balanced and antithetical clauses, matching lengths and rhyming endings, now called ‘Gorgianic figures’. The style was widely imitated and widely mocked, and shaped Greek artistic prose for generations."
+  ],
+  "biography": [
+    "Gorgias was born about 483 BC at Leontini (Leontinoi), a Greek city in eastern Sicily; his father’s name is given as Charmantides. His brother Herodicus was a physician, and in Plato’s Gorgias he recalls going with him to patients who refused to drink a medicine or submit to surgery and persuading them when the doctor could not. Later writers, among them Satyrus as reported by Diogenes Laertius, say he was a pupil of Empedocles of Acragas, though nothing is known of when or how they met. Sicily was, by ancient tradition, where rhetoric was first taught as a craft.",
+    "Almost nothing is known of his life before 427 BC, when, aged about sixty, he led an embassy from Leontini to Athens to ask for help against Syracuse. Diodorus says the Athenians were struck by the novelty of his style, and Athens sent ships to Sicily that year. He then stayed in mainland Greece, teaching for large fees and speaking in public. Philostratus reports that he was the first to invite an audience to ‘propose a subject’ and speak on it at once. He spoke at the Olympic and Pythian festivals — his Olympic speech urged the Greeks to unite against the barbarians — and he composed a funeral oration for Athens’ war dead. A statue of him was said to stand at Delphi, and the inscribed base of a statue dedicated to him at Olympia by a relative, Eumolpus, has been found.",
+    "His pupils are said to have included Isocrates, Polus of Acragas, Alcidamas, Meno of Thessaly and Antisthenes, who according to Diogenes Laertius studied with him before he turned to Socrates. In Plato’s Meno, Socrates remarks that Gorgias had come to Larissa in Thessaly and made its leading men lovers of wisdom. He spent his last years there and died at Larissa about 375 BC. Ancient sources agree that he lived past a hundred, giving figures from 105 to 109 years, and his dates are reconstructed from these reports. Cicero, in On Old Age, records that when asked why he wished to go on living he answered that he had no reason to blame old age.",
+    "Two speeches survive complete, the Encomium of Helen and the Defence of Palamedes; their authenticity was once doubted but is now generally accepted. His treatise On Not-Being, or On Nature, is lost and known only from two later paraphrases, one in Sextus Empiricus and one in the anonymous On Melissus, Xenophanes and Gorgias. It argues that nothing exists; that if anything existed it could not be known; and that if it could be known it could not be communicated. The first part uses Eleatic reasoning — if anything is, it must be either what is or what is not, and both prove impossible. The second notes that we think of things that do not exist, such as a chariot racing over the sea, so thought is no guide to being. The third holds that speech is not the things it reports, so what passes between speakers is words, not things. Scholars still disagree whether the work is serious philosophy, a parody of the Eleatics or a display of skill.",
+    "The Encomium of Helen asks why Helen went to Troy and argues that she is blameless on every possible cause: the will of the gods, force, persuasion by speech, or love. Speech, it says, is a powerful lord, and its effect on the soul is like that of drugs on the body, able to cure, to frighten or to bewitch. Because most people rely on opinion, which is slippery and insecure, they are exposed to persuasion. Gorgias ends by calling the speech a plaything of his own. The Defence of Palamedes, spoken by the hero accused of treason by Odysseus, builds its case from probability, showing that the alleged crime was neither possible nor worth committing.",
+    "Gorgias presented himself as a teacher of speaking rather than of virtue. In Plato’s Gorgias he defines rhetoric as the producer of persuasion about what is just and unjust, and Socrates replies that, lacking knowledge, it is a mere knack, related to the soul as cookery is to the body. In the Philebus a character recalls hearing him say that the art of persuasion far surpasses all others. Other sayings survive: Aristotle reports his advice to defeat an opponent’s seriousness with laughter and his laughter with seriousness, and Plutarch quotes his remark that in tragedy the deceived is wiser than the undeceived.",
+    "His influence on Greek prose was large. His balanced antitheses and rhyming clauses left marks on Thucydides and on the tragic poet Agathon, whose speech in Plato’s Symposium is a Gorgianic pastiche; Isocrates refined them into a more measured style, and Aristotle criticised his manner as too poetic for prose. Plato’s dialogue made Gorgias the representative of rhetoric in its quarrel with philosophy, and that framing shaped his reputation for over two thousand years. Since the twentieth century, historians of philosophy have read On Not-Being as a serious engagement with Parmenides, and students of rhetoric have treated the Helen as an early theory of how language acts on the mind."
+  ],
+  "importantWorks": [
+    {
+      "title": "Encomium of Helen",
+      "year": 0,
+      "synopsis": "A display speech defending Helen of Troy on every possible account of why she left Sparta. Its claim that speech is a powerful lord acting on the soul like a drug makes it the earliest surviving reflection on the psychology of persuasion.",
+      "url": "https://en.wikisource.org/wiki/The_Encomium_on_Helen,_by_Gorgias_(LaRue_Van_Hook_translation)",
+      "excerpt": "Embellishment to a city is the valor of its citizens; to a person, comeliness; to a soul, wisdom; to a deed, virtue; to discourse, truth. But the opposite to these is lack of embellishment. Now a man, woman, discourse, work, city, deed, if deserving of praise must be honored with praise, but if undeserving must be censured. For it is alike aberration and stultification to censure the commendable and commend the censurable."
+    },
+    {
+      "title": "On Not-Being, or On Nature",
+      "year": 0,
+      "synopsis": "A lost treatise, known from paraphrases in Sextus Empiricus and the pseudo-Aristotelian On Melissus, Xenophanes and Gorgias, arguing that nothing is, that it could not be known, and that it could not be communicated. Whether meant seriously or as a parody of Eleatic argument, it raised lasting questions about being, thought and language."
+    },
+    {
+      "title": "Defence of Palamedes",
+      "year": 0,
+      "synopsis": "A model courtroom speech in which the hero Palamedes answers Odysseus’ charge of treason. It is an early showcase of the argument from probability, reasoning about what an accused person could plausibly have done and why."
+    },
+    {
+      "title": "Funeral Oration",
+      "year": 0,
+      "synopsis": "A speech in honour of Athenians fallen in war, surviving only in a fragment. Its dense antitheses made it a standard example of Gorgias’ style for later critics."
+    },
+    {
+      "title": "Olympic Oration",
+      "year": 0,
+      "synopsis": "A speech given at the Olympic festival, now lost except for brief reports, urging the Greeks to stop fighting one another and unite against the barbarians — a theme Isocrates later took up."
+    }
+  ]
+}

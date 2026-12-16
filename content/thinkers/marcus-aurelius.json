@@ -12,7 +12,12 @@
   "networkX": 42.666668,
   "networkY": 20,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "shaftesbury",
+      "strength": "strong"
+    }
+  ],
   "keyTakeaways": [
     "Only our own judgements are in our power. Outward things do not reach the mind; distress comes from the opinion we form about them, and if the opinion is removed, the complaint goes with it.",
     "Do the work in front of you justly and for the common good. Marcus tells himself to act ‘as a Roman and a man’ and to do each task as if it were his last, free of vanity, passion and self-love.",

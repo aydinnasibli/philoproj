@@ -1,0 +1,83 @@
+{
+  "slug": "isaiah-berlin",
+  "name": "Isaiah Berlin",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1909,
+  "deathYear": 1997,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "Everything is what it is: liberty is liberty, not equality or fairness or justice or culture, or human happiness or a quiet conscience.",
+  "shortSummary": "A Riga-born British philosopher and historian of ideas who distinguished ‘negative’ from ‘positive’ liberty and argued that human values are many and can genuinely conflict. His essays on Russian thinkers and the Enlightenment’s critics made the history of ideas a resource for liberal thought.",
+  "avatarUrl": "",
+  "networkX": 95,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "rawls",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Negative liberty is freedom from interference: ‘the area within which a man can act unobstructed by others’. Berlin held that a liberal society must protect some such area for everyone, and that the question of how far I am governed is distinct from the question of who governs me.",
+    "Positive liberty ‘derives from the wish on the part of the individual to be his own master’. Berlin did not reject it, but warned that it can split the self into a ‘higher’ rational self and a ‘lower’ empirical one, letting rulers coerce people in the name of what their real selves would want.",
+    "Value pluralism: ultimate human values such as liberty, equality, justice, mercy and knowledge are many, and they can conflict with no common measure to settle the matter. Choosing between them often means real loss — a permanent feature of moral and political life, not a failure of reasoning.",
+    "The belief that all true values must fit together in one harmonious whole, and that a final solution to human problems exists, is in Berlin’s view a source of political cruelty. If the goal is perfect, no sacrifice of living people seems too great to reach it.",
+    "Pluralism is not relativism. Berlin held that values are many but not unlimited, and that a shared human horizon lets us understand the ends of other cultures and ages even when we do not pursue them, and to condemn some practices as inhuman.",
+    "Theories that history follows inevitable laws, whether Marxist or other, would, if taken seriously, make praise and blame meaningless. Berlin argued that historians cannot write without moral judgement, and that such theories often serve to evade responsibility for choices.",
+    "The Enlightenment’s critics, such as Vico, Hamann and Herder, saw truths the Enlightenment missed: that cultures differ in ways no single standard can rank, and that people need to belong to a particular community. Berlin studied these enemies of liberalism in order to understand its limits.",
+    "Thinkers can be divided, half in play, into hedgehogs, who relate everything to one central vision, and foxes, who pursue many unconnected ends. Berlin used the image to read Tolstoy as a fox by nature who longed to be a hedgehog."
+  ],
+  "biography": [
+    "Isaiah Berlin was born in Riga, then in the Russian Empire, on 6 June 1909, the only surviving child of Mendel Berlin, a prosperous Jewish timber merchant, and his wife Marie, née Volshonok. In 1915 the family moved to Andreapol, a forestry town in the Pskov region, and in 1916 to Petrograd, where they lived through both revolutions of 1917. Berlin later recalled seeing a policeman dragged away by a mob, a memory he linked with his lifelong horror of violence. After harassment by the Bolsheviks the family returned to Riga with Latvian citizenship in 1920 and emigrated to Britain in 1921.",
+    "He was educated at St Paul’s School in London and at Corpus Christi College, Oxford, where he took first-class degrees in Greats and in Philosophy, Politics and Economics. In 1932 he was appointed a lecturer at New College and soon afterwards became the first Jew elected to a Prize Fellowship at All Souls. As an undergraduate he had turned from the idealism then fading at Oxford to the realism of G. E. Moore and John Cook Wilson; in the 1930s he belonged to the circle of young philosophers around A. J. Ayer and J. L. Austin, but remained sceptical of logical positivism. His first book, a short life of Karl Marx, appeared in 1939.",
+    "During the Second World War he worked for British Information Services in New York (1940–42) and at the British Embassy in Washington (1942–46), where he drafted weekly reports on American politics. In 1945–46 he visited the Soviet Union and met the poets Boris Pasternak and Anna Akhmatova, whom he saw in Leningrad in November 1945 and January 1946. The meetings affected them both deeply; Akhmatova wrote them into her poetry, and they hardened Berlin’s opposition to Communism. By his own account, a wartime conversation with the Harvard logician Henry Sheffer helped convince him that he would make no original contribution to pure philosophy, and after the war he turned to the history of ideas.",
+    "In 1950 he returned to All Souls as a research fellow. In 1956 he married Aline Halban, née de Gunzbourg, and in 1957 he was elected Chichele Professor of Social and Political Theory at Oxford and knighted. His inaugural lecture, ‘Two Concepts of Liberty’, was given in 1958. In 1966 he became the founding President of Wolfson College, Oxford, which he did much to create; he resigned his chair in 1967 and retired from Wolfson in 1975. He was President of the British Academy from 1974 to 1978, was appointed to the Order of Merit in 1971, and received the Jerusalem Prize in 1979. He was also a lifelong Zionist. He died in Oxford on 5 November 1997, aged eighty-eight.",
+    "Berlin wrote mostly essays and lectures rather than treatises, many of them unpublished or scattered until Henry Hardy began collecting them in 1978. ‘Two Concepts of Liberty’ distinguishes negative liberty, the area in which one is left alone by others, from positive liberty, the wish to be one’s own master. Both are genuine values, but Berlin argued that the positive idea had more often been turned into a doctrine of the ‘real’ or rational self, in whose name actual people could be coerced, and so had served tyranny in the twentieth century.",
+    "Behind this lay his value pluralism. The ends people pursue are many, objective and sometimes incompatible, so that no political order can realise them all and choice involves loss. The opposite belief — that all true answers fit together and that a perfect society is possible in principle — seemed to him the root of the ideologies that justified mass killing. His historical work served the same argument. ‘Historical Inevitability’ (1954) attacked theories of history that deny human choice; The Hedgehog and the Fox (1953) read Tolstoy’s view of history; and his studies of Vico, Herder, Hamann and Maistre traced what he called the Counter-Enlightenment and the roots of romanticism and nationalism. His essays on nineteenth-century Russian thinkers, especially Alexander Herzen, presented a liberal tradition that refused to sacrifice present lives to future ideals.",
+    "Berlin’s ideas drew sharp criticism. Leo Strauss argued in 1961 that his pluralism collapsed into relativism; Gerald MacCallum argued in 1967 that there is only one concept of freedom, a relation between agents, obstacles and goals; and Charles Taylor, in ‘What’s Wrong with Negative Liberty’ (1979), defended a version of the positive idea. Whether pluralism supports liberalism, as Berlin believed, or undermines its claim to priority remains a live debate.",
+    "His distinction between the two liberties became a standard starting point in political philosophy, and his pluralism was taken up and reworked by philosophers including Bernard Williams and John Rawls, who cited Berlin’s view that there is no social world without loss. Through his broadcasts, lectures and essays he also did much to make the history of ideas a recognised field in Britain and the United States."
+  ],
+  "importantWorks": [
+    {
+      "title": "Karl Marx: His Life and Environment",
+      "year": 1939,
+      "synopsis": "A short intellectual biography written for the Home University Library, and his first book. It treats Marx critically but with respect, and began Berlin’s lifelong study of determinist theories of history."
+    },
+    {
+      "title": "The Hedgehog and the Fox",
+      "year": 1953,
+      "synopsis": "An essay on Tolstoy’s view of history, expanded from a 1951 article, taking its title from a line of the Greek poet Archilochus. Berlin reads Tolstoy as a fox, alive to the variety of experience, who believed in being a hedgehog with a single vision."
+    },
+    {
+      "title": "Historical Inevitability",
+      "year": 1954,
+      "synopsis": "A lecture delivered in 1953 and published in 1954, arguing against theories that history is governed by impersonal laws. If such theories were true, Berlin argues, moral responsibility and the ordinary language of praise and blame would have no place."
+    },
+    {
+      "title": "Two Concepts of Liberty",
+      "year": 1958,
+      "synopsis": "His Oxford inaugural lecture, distinguishing negative liberty, freedom from interference, from positive liberty, self-mastery. It warns that positive liberty can be turned to justify coercion, and closes with a defence of pluralism; it is among the most discussed essays in modern political philosophy."
+    },
+    {
+      "title": "Four Essays on Liberty",
+      "year": 1969,
+      "synopsis": "A collection of ‘Political Ideas in the Twentieth Century’, ‘Historical Inevitability’, ‘Two Concepts of Liberty’ and ‘John Stuart Mill and the Ends of Life’. Its long introduction answers critics and clarifies his views on determinism and on the two concepts."
+    },
+    {
+      "title": "Vico and Herder",
+      "year": 1976,
+      "synopsis": "Two studies in the history of ideas presenting Vico as a founder of the idea that human cultures must be understood from within, and Herder as a source of cultural pluralism and of the idea of belonging. They are central to his account of the Counter-Enlightenment."
+    },
+    {
+      "title": "Russian Thinkers",
+      "year": 1978,
+      "synopsis": "Essays on nineteenth-century Russian writers and intellectuals, including Herzen, Belinsky, Turgenev and Tolstoy, edited by Henry Hardy and Aileen Kelly. It includes ‘The Hedgehog and the Fox’ and Berlin’s portrait of Herzen as a liberal who refused to sacrifice the present to an abstract future."
+    },
+    {
+      "title": "The Crooked Timber of Humanity",
+      "year": 1990,
+      "synopsis": "Essays on utopianism, the Counter-Enlightenment, romanticism and nationalism, edited by Henry Hardy and titled after a sentence of Kant. Its opening essay, ‘The Pursuit of the Ideal’, is his clearest late statement of value pluralism."
+    }
+  ]
+}

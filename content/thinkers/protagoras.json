@@ -1,0 +1,70 @@
+{
+  "slug": "protagoras",
+  "name": "Protagoras",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -490,
+  "deathYear": -420,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Man is the measure of all things, of the existence of things that are, and of the non-existence of things that are not.",
+  "shortSummary": "A Greek sophist from Abdera, the first to call himself a sophist openly and teach for fees, who declared that ‘man is the measure of all things’. Known mainly through Plato, he stands at the start of Western arguments about relativism, agnosticism and whether virtue can be taught.",
+  "avatarUrl": "",
+  "networkX": 19.2,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aristotle",
+      "strength": "weak"
+    },
+    {
+      "thinker": "democritus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "‘Man is the measure of all things’, the opening of his book Truth, makes human experience the standard of what is and is not. Plato read it to mean that things are for each person as they appear to that person, which made Protagoras the first named relativist in Western philosophy.",
+    "If the same wind feels cold to one person and warm to another, there is on this view no further fact about the wind itself. Plato and Democritus objected that the doctrine refutes itself, since it must also count as true the belief of those who think it false.",
+    "Protagoras still claimed that some people are wiser than others. In Plato’s Theaetetus he says the wise man, like a doctor with drugs, uses words to replace worse appearances with better ones, in individuals and in cities, so relativism about truth need not mean that all advice is equally good.",
+    "He said that on every matter there are two arguments opposed to each other, and he trained pupils to argue both sides. His promise to ‘make the weaker argument the stronger’ was later held against him, and against the sophists as a group, as a licence for cleverness without honesty.",
+    "His book On the Gods began by saying he could not know whether the gods exist or what they are like, because the subject is obscure and human life is short. This is the earliest surviving statement of agnosticism, a claim about the limits of knowledge rather than a denial of the gods.",
+    "He offered to teach ‘good judgement’ in private and public affairs, and openly charged fees for it. In Plato’s Protagoras he argues that civic virtue is shared by all citizens and can be taught, which gives a theoretical basis for democratic participation.",
+    "In the same dialogue he holds that punishment is rightly inflicted not in revenge for a past wrong but to deter and improve for the future. It is one of the earliest arguments for a forward-looking view of punishment.",
+    "He studied the ‘correctness of words’, distinguishing the genders of nouns and kinds of utterance such as question, answer and command. Aristotle reports that he faulted Homer for opening the Iliad with a command to the goddess where a prayer was meant, an early piece of grammatical analysis."
+  ],
+  "biography": [
+    "Protagoras was born in Abdera, a Greek city on the coast of Thrace in northern Greece, probably in the 490s BC. Almost nothing reliable is known about his family or education, and later sources disagree even about his father’s name. Diogenes Laertius repeats a story that he was a porter until Democritus, also from Abdera, noticed his talent and taught him, but Democritus was some thirty years younger and the tale is generally rejected. The best evidence for his age comes from Plato’s Protagoras, in which he says he is old enough to be the father of anyone present, including the sophists Hippias and Prodicus.",
+    "He spent his working life travelling between Greek cities as a paid teacher, and he was the first to call himself a ‘sophist’ openly rather than disguising his trade. In Plato’s Meno he is said to have earned more from his teaching than the sculptor Phidias and ten other sculptors together. In the Protagoras he explains his method of payment: a pupil could pay the fee he asked or swear in a temple to what he thought the teaching was worth and pay that. He visited Athens at least twice and was on close terms with Pericles, and in 444/3 BC he is reported to have drafted the laws for Thurii, the new panhellenic colony founded under Athenian leadership in southern Italy. Plutarch records that Pericles once spent a whole day with him discussing whether, when an athlete was accidentally killed by a javelin, the blame lay with the javelin, the thrower or the organisers of the games.",
+    "Plato’s Protagoras, set in the house of the wealthy Athenian Callias around 433 BC, is the fullest portrait of him. There he promises to teach good judgement in managing one’s household and in speaking and acting in the city. Challenged by Socrates to show that such virtue can be taught, he tells a myth: when the gods made living things, Epimetheus gave all the useful capacities to the animals, so Prometheus stole fire and skill for humans, and Zeus then sent Hermes to give every person a share of respect and justice, without which cities could not survive. How far this ‘Great Speech’ reproduces Protagoras’ own teaching is disputed, though Diogenes lists among his works a book On the Original State of Things.",
+    "According to the Meno he died at nearly seventy, after some forty years of teaching, with his reputation intact, which puts his death at about 420 BC. Later writers, including Cicero and Diogenes Laertius, tell a different story: that he was prosecuted at Athens for impiety because of his book On the Gods, that copies of it were collected and burned in the market place, and that he drowned on a voyage to Sicily. Plato’s silence about any such scandal has led many scholars to doubt these reports. None of his books survives; we have only a few sentences quoted by others, a list of titles in Diogenes, and the accounts of Plato and Aristotle.",
+    "His most famous sentence opened the book called Truth: ‘Man is the measure of all things, of the things that are, that they are, and of the things that are not, that they are not.’ It is unclear whether ‘man’ meant each individual, human beings in general or a community. In the Theaetetus Plato takes the individual reading: things are for each person as they appear to that person, so the wind that feels cold to one is cold for him and the wind that feels warm to another is warm for her. Plato also links the doctrine to a theory of constant change, probably his own construction rather than Protagoras’ view. He then lets Protagoras reply that although no belief is false, some are better than others, and that the wise person, like a doctor, changes worse states into better ones; whatever a city judges to be just is just for it so long as it holds that judgement.",
+    "Other fragments show the same interest in argument and its limits. ‘There are two arguments on every matter, opposed to each other,’ he held, and he wrote two books of Opposing Arguments; Aristotle connects him with the promise to make the weaker argument the stronger. On the gods he said he could not know whether they exist or not or what they are like in form, since ‘many things prevent knowledge, the obscurity of the subject and the shortness of human life’. He studied the correct use of words, and Aristotle reports that he argued against the geometers that a real tangent does not touch a circle at a single point.",
+    "Criticism of Protagoras began early. Democritus and Plato argued that the measure doctrine refutes itself, and in Metaphysics Book IV Aristotle treated it as a denial of the principle of non-contradiction. Aristophanes’ Clouds of 423 BC, with its debate between the Stronger and the Weaker Argument, shows how the sophists’ techniques were mocked at Athens. Sextus Empiricus later discussed him as a near neighbour of the Pyrrhonian sceptics but judged him a dogmatist. In the nineteenth century the historian George Grote defended the sophists against Plato’s hostile portrait, and around 1900 the Oxford pragmatist F. C. S. Schiller took Protagoras as the patron of his ‘humanism’. He remains the starting point for discussions of relativism and of the place of persuasion in democratic life."
+  ],
+  "importantWorks": [
+    {
+      "title": "Truth",
+      "year": 0,
+      "synopsis": "Opened with the sentence ‘Man is the measure of all things’, which Plato examines at length in the Theaetetus. Only that sentence survives; Sextus Empiricus cites it from a work called The Knockdown Arguments, which may be another name for the same book."
+    },
+    {
+      "title": "On the Gods",
+      "year": 0,
+      "synopsis": "Began with the statement that he could not know whether the gods exist or what they are like, because of the obscurity of the subject and the shortness of life. Later sources say it led to his prosecution and the burning of his books, but the story is doubted."
+    },
+    {
+      "title": "Opposing Arguments",
+      "year": 0,
+      "synopsis": "A work in two books listed by Diogenes Laertius, presumably developing his principle that on every question there are two opposed arguments. Some scholars think Truth and On the Gods were parts of it."
+    },
+    {
+      "title": "On the Original State of Things",
+      "year": 0,
+      "synopsis": "Known only from Diogenes Laertius’ list of titles. It has been suggested, without proof, that it contained the account of human origins that Plato gives to Protagoras in the myth of Prometheus and Epimetheus."
+    }
+  ]
+}

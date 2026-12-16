@@ -1,0 +1,85 @@
+{
+  "slug": "giordano-bruno",
+  "name": "Giordano Bruno",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1548,
+  "deathYear": 1600,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Greater perhaps is your fear in pronouncing my sentence than mine in hearing it.",
+  "shortSummary": "An Italian former Dominican friar who wandered Europe teaching a ‘new philosophy’ of an infinite universe with innumerable worlds and a God immanent in nature. Condemned by the Roman Inquisition, he was burned in Rome in 1600 and became a lasting symbol of free thought.",
+  "avatarUrl": "",
+  "networkX": 58.4028,
+  "networkY": 84,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "schelling",
+      "strength": "medium"
+    },
+    {
+      "thinker": "spinoza",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "The universe is infinite and contains innumerable worlds. Bruno argued that an infinite divine cause must produce an infinite effect, so the stars are suns with their own planets, and there is no centre or outer boundary to the cosmos.",
+    "He took Copernicus’s moving Earth as the starting point of a ‘new philosophy’ and pushed it further than any astronomer would: he abolished the crystalline spheres and the old division between a changeable earth and unchangeable heavens.",
+    "God is not outside the world but within it. A universal intellect shapes things from inside as their inner artist and a world-soul animates the whole, so that nature itself is a manifestation of the divine — a view later read as pantheism.",
+    "Matter is not a passive, shapeless receptacle that waits for forms, as the Aristotelians taught, but an active, divine principle that contains all forms within itself and brings them forth.",
+    "Following Nicholas of Cusa, Bruno held that opposites coincide in the infinite, where maximum and minimum become one. Behind the multiplicity of things lies a single unity, and knowing that unity is the goal of philosophy.",
+    "Bodies are built from minimal parts: the monad in metaphysics, the point in geometry and the atom in physics. With this he helped revive ancient atomism, while rejecting Aristotle’s view that matter can be divided without end.",
+    "Everything is in some degree alive and ensouled, since the world-soul is present in all things. Bruno therefore narrowed the gap that the Aristotelian tradition drew between human reason and the souls of animals.",
+    "The ‘heroic frenzy’ is the mind’s love of the infinite. In his reading of the myth of Actaeon, the hunter who seeks the divine is himself transformed by what he pursues — an ethic of intellectual striving rather than of faith or obedience."
+  ],
+  "biography": [
+    "Giordano Bruno was born Filippo Bruno at Nola, a town in Campania about 25 kilometres north-east of Naples, in January or February 1548. His father, Giovanni, was a soldier of modest means; his mother was Fraulissa Savolino. At about fifteen he went to Naples, where he studied with private and public teachers, among them the Augustinian friar Teofilo da Vairano. In 1565 he entered the Dominican convent of San Domenico Maggiore, taking the name Giordano. He was ordained priest in 1572 and completed his theological studies in 1575. That year his provincial investigated him for heretical opinions, probably about the Trinity, and in 1576 he went to Rome, abandoned the Dominican habit and began the life of a wandering scholar.",
+    "He moved through northern Italy, teaching grammar to schoolboys and astronomy to local gentlemen at Noli, and in 1579 reached Geneva, where he corrected proofs for a printer and enrolled at the university. A pamphlet attacking the professor of philosophy Antoine de la Faye led to his arrest and excommunication by the Calvinist church; he apologised and left. From 1579 to 1581 he taught at Toulouse, lecturing on astronomy and on Aristotle’s De anima, and in 1581 he went to Paris, where Henry III, curious about his art of memory, gave him a provisional lectureship. In 1582 he published On the Shadows of Ideas, other works on memory, and a comedy, Il Candelaio.",
+    "In 1583, with letters from the king, he crossed to London and lived in the household of the French ambassador, Michel de Castelnau, until 1585. He lectured at Oxford in 1583, but the lectures were broken off, and George Abbot later claimed that Bruno had lifted passages from Marsilio Ficino. In London he knew Philip Sidney and John Florio, and in 1584 and 1585 he published six dialogues in Italian, among them The Ash Wednesday Supper, Cause, Principle and Unity, On the Infinite Universe and Worlds and The Heroic Frenzies. They contain most of his philosophy.",
+    "Back in Paris in 1585, he provoked a public quarrel in 1586 with a disputation at the Collège de Cambrai against the Aristotelians, and left for Germany. He taught as a private lecturer at Wittenberg from 1586 to 1588, spent some months at Rudolf II’s Prague in 1588, and moved to Helmstedt, where in 1589 the Lutheran church excommunicated him. He is the only known sixteenth-century philosopher to have been excommunicated by the Catholic, Calvinist and Lutheran churches. At Frankfurt in 1591 he published three long Latin poems, modelled on Lucretius, on the minimum, the monad and the immense.",
+    "In 1591 the Venetian patrician Giovanni Mocenigo invited him to Venice to teach the art of memory, and he also spent months teaching in Padua. Mocenigo, dissatisfied, denounced him to the Venetian Inquisition on 22 May 1592. Bruno offered to retract, but Rome demanded his extradition and in early 1593 he was handed over. His trial lasted nearly seven years. Much of the record is lost; the surviving summary shows him questioned on the Trinity, the divinity of Christ, the transmigration of souls and the plurality of worlds, and eight heretical propositions were drawn from his books and depositions; Cardinal Robert Bellarmine was among his judges. He refused to recant. On 20 January 1600 Pope Clement VIII ordered that he be handed to the secular authorities, and on 8 February the sentence was read to him; Caspar Schoppe, who was present, recorded his reply to the judges. On 17 February 1600, with his tongue gagged, he was burned alive in the Campo de’ Fiori in Rome.",
+    "Bruno took Copernicus’s moving Earth as the starting point of what he called his ‘new philosophy’, but went far beyond it. An infinite divine cause, he argued, must produce an infinite effect, so the universe is infinite, without centre or edge, and contains innumerable worlds: the stars are suns, with their own planets. He rejected the crystalline spheres and the Aristotelian distinction between a corruptible earth and incorruptible heavens. Bodies are composed of minimal parts, and he defended a form of atomism alongside a doctrine of monads.",
+    "His metaphysics, set out in Cause, Principle and Unity, makes God immanent in nature. A universal intellect works within things as their inner artist, a world-soul animates everything, and matter is not a passive receptacle but a divine principle containing all forms. Drawing on Nicholas of Cusa, he held that opposites coincide in the infinite, and that all things are ultimately one. His ethics, in The Expulsion of the Triumphant Beast and The Heroic Frenzies, praises active virtue and the mind’s love of the infinite, and treats philosophy rather than revealed religion as the true path to the divine. Throughout he also worked on the art of memory and on Ramon Llull’s combinatorial art.",
+    "His books were placed on the Index. The English freethinker John Toland promoted him around 1700, an English version of The Expulsion of the Triumphant Beast appeared in 1713, and in 1789 Friedrich Heinrich Jacobi appended a summary of Cause, Principle and Unity to his letters on Spinoza, bringing Bruno into the German debate on pantheism; Schelling named a dialogue Bruno in 1802. In nineteenth-century Italy he became a symbol of free thought, and a statue by Ettore Ferrari was raised on the Campo de’ Fiori in 1889. Frances Yates’s Giordano Bruno and the Hermetic Tradition (1964) presented him as a Hermetic magus; most scholars now think this overstated, and also caution that he was not condemned chiefly for his Copernicanism."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Shadows of Ideas",
+      "year": 1582,
+      "synopsis": "A Latin treatise on the art of memory, dedicated to Henry III of France and published in Paris. Human knowledge works with ‘shadows’ of the divine ideas, which a trained memory, using images and Lullian combinatory wheels, can order; it already hints at his later cosmology."
+    },
+    {
+      "title": "The Ash Wednesday Supper",
+      "year": 1584,
+      "synopsis": "An Italian dialogue set at a supper in London, defending the motion of the Earth against Oxford pedants. Bruno argues that Copernicus was right but understood his own discovery only as a mathematician, sketches an infinite universe of many worlds, and holds that Scripture was not written to teach natural philosophy."
+    },
+    {
+      "title": "Cause, Principle and Unity",
+      "year": 1584,
+      "synopsis": "Five dialogues setting out his metaphysics: a universal intellect acts as the inner cause of things, a world-soul is their formal principle, and matter is an active, divine principle. In the infinite universe opposites coincide and all things are one."
+    },
+    {
+      "title": "On the Infinite Universe and Worlds",
+      "year": 1584,
+      "synopsis": "Dialogues arguing that the universe is infinite and contains innumerable worlds, each star a sun. Aristotle’s arguments for a finite, centred cosmos are answered one by one, and an Aristotelian speaker is won over."
+    },
+    {
+      "title": "The Expulsion of the Triumphant Beast",
+      "year": 1584,
+      "synopsis": "A moral allegory dedicated to Philip Sidney in which Jupiter reforms the heavens, driving out the constellations that stand for vices and putting virtues in their place. It praises useful works and civic virtue and attacks the Protestant doctrine that faith alone saves.",
+      "url": "https://archive.org/details/bim_eighteenth-century_spaccio-della-bestia-tri_bruno-giordano_1713"
+    },
+    {
+      "title": "The Heroic Frenzies",
+      "year": 1585,
+      "synopsis": "Sonnets with prose commentary, dedicated to Philip Sidney, on the soul’s love of the divine and the infinite. Its central image is Actaeon, the hunter who seeks the goddess and is changed into the prey of his own thoughts.",
+      "url": "https://www.gutenberg.org/ebooks/19817",
+      "excerpt": "He (the enthusiast) becomes a god by intellectual contact with the divine object, and he has no thought for other than divine things, and shows himself insensible and impassive towards those things which are commonly felt, and about which others are mostly tormented; he fears nothing, and for love of the divine he despises other pleasures and gives no thought to this life."
+    },
+    {
+      "title": "On the Threefold Minimum and Measure",
+      "year": 1591,
+      "synopsis": "The first of the Latin poems with prose commentary published at Frankfurt in 1591. It argues that bodies and magnitudes are made of minima — the atom, the point and the monad — against the Aristotelian view that matter is infinitely divisible."
+    }
+  ]
+}

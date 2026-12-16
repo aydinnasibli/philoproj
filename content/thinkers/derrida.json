@@ -1,0 +1,78 @@
+{
+  "slug": "derrida",
+  "name": "Jacques Derrida",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1930,
+  "deathYear": 2004,
+  "coreBranch": "Philosophy of Language",
+  "hookQuote": "There is nothing outside of the text.",
+  "shortSummary": "A French philosopher born in Algeria who founded deconstruction, a way of reading that shows how the key oppositions of texts — speech and writing, presence and absence — depend on what they exclude. His work reshaped literary theory and later debates on justice and democracy.",
+  "avatarUrl": "",
+  "networkX": 97.75,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Western philosophy, Derrida argued, is governed by a ‘metaphysics of presence’: it treats meaning, truth and being as most real when fully present, as in a speaker’s living voice or a mind’s immediate awareness of itself. Deconstruction traces how that ideal is never actually achieved.",
+    "Philosophers from Plato to Saussure treated writing as a mere copy of speech, a dangerous ‘supplement’. Derrida called this privileging of the voice ‘phonocentrism’ and argued that the features blamed on writing — absence, repetition, dependence on a system of marks — belong to all language.",
+    "He coined ‘différance’, spelt with an a that can be seen but not heard in French, for the double movement by which signs mean through their differences from other signs and through the endless deferral of a final meaning. Meaning is never wholly present in any single sign or moment.",
+    "Deconstruction is neither destruction nor a method applied from outside. Through close and patient reading it shows how a text’s ranked oppositions — speech over writing, nature over culture, inside over outside — are unsettled by the workings of the text itself.",
+    "‘There is nothing outside of the text’ does not deny that the world exists. It means that we never reach a meaning or a reality free of context and interpretation, because every reference is caught up in a network of differences and traces.",
+    "To function as a sign, any mark must be repeatable in new contexts without its author being present, a property he called ‘iterability’. Against J. L. Austin he argued that context can therefore never be fully fixed, which set off a sharp exchange with John Searle in the 1970s.",
+    "In later work he distinguished law, which can be deconstructed, from justice, which cannot: ‘Deconstruction is justice.’ Unconditional hospitality, forgiveness and the gift can never be fully realised, but they keep every existing law and institution open to criticism.",
+    "In Specters of Marx (1993), written after the collapse of the Soviet bloc, he rejected the claim that liberal democracy had simply triumphed and argued that the spirit of Marx’s critique still haunts the present, alongside a ‘democracy to come’ that is never achieved once and for all."
+  ],
+  "biography": [
+    "Jackie Élie Derrida was born on 15 July 1930 in El Biar, a suburb of Algiers, into a Sephardic Jewish family; Algeria was then governed as part of France. In October 1942, under the Vichy regime’s quota on Jewish pupils, he was expelled from the lycée of Ben Aknoun, an experience of exclusion to which he often returned in later writing. He turned to philosophy after the war, and in 1949 moved to Paris to prepare at the Lycée Louis-le-Grand for the entrance examination of the École Normale Supérieure, which he passed on his third attempt in 1952. He later published under the name Jacques.",
+    "At the École Normale he attended lectures by Michel Foucault, came to know Louis Althusser, and wrote a dissertation (1953–54) on the problem of genesis in Husserl’s phenomenology, published only in 1990. He passed the agrégation, the national examination for teachers of philosophy, on his second attempt in 1956, spent 1956–57 at Harvard as a special auditor, and in June 1957 married the psychoanalyst Marguerite Aucouturier in Boston. During the Algerian War he did his military service from 1957 to 1959 as a teacher at a school for soldiers’ children in Algeria. He taught at the Sorbonne from 1960 to 1964 and then, at the invitation of Jean Hyppolite and Althusser, at the École Normale for some twenty years.",
+    "His first book, a translation of Husserl’s ‘Origin of Geometry’ with a long introduction (1962), won the Prix Jean Cavaillès. In October 1966 he gave the paper ‘Structure, Sign and Play in the Discourse of the Human Sciences’ at a conference at Johns Hopkins University in Baltimore, which first made his name in the United States. In 1967 he published three books, Speech and Phenomena, Of Grammatology and Writing and Difference; Dissemination, Margins of Philosophy and the interviews Positions followed in 1972. From the 1970s he taught regularly in America, at Johns Hopkins and at Yale, where he was linked with Paul de Man and the ‘Yale school’ of literary critics, and from 1986 at the University of California, Irvine.",
+    "He was also active in public life. In the mid-1970s he helped lead a campaign to defend the teaching of philosophy in French schools. At the end of 1981, visiting Prague to support dissident intellectuals, he was arrested by the Czechoslovak authorities on a fabricated drug charge and released after protests from the French government. In 1983 he co-founded the Collège international de philosophie in Paris, serving as its first director, and around the same time became a director of studies at the École des Hautes Études en Sciences Sociales. In 1992 a group of philosophers, among them W. V. O. Quine, objected publicly to Cambridge’s plan to give him an honorary degree; the university voted 336 to 204 in favour. Diagnosed with pancreatic cancer in 2002, he died in a Paris hospital on the night of 8–9 October 2004.",
+    "Derrida’s starting point was Husserl. In Speech and Phenomena he argued that phenomenology rests on the ideal of a meaning fully present to consciousness in the ‘living present’ and in the silent voice of inner speech, yet Husserl’s own analyses of time and of signs show that the present is always divided by memory, repetition and the trace of what is absent. Drawing on Heidegger’s call for a ‘destruction’ of the history of ontology, he extended this diagnosis to the whole tradition, which he described as a ‘metaphysics of presence’.",
+    "Of Grammatology reads Saussure, Lévi-Strauss and above all Rousseau to show that writing, condemned since Plato’s Phaedrus as a lifeless ‘supplement’ to speech, displays the structure of all signification. Saussure had held that in language there are only differences; Derrida pressed this to the conclusion that no meaning is ever simply present, and in a lecture of January 1968 named the movement of differing and deferring ‘différance’. His readings — of Plato’s word pharmakon, meaning both ‘remedy’ and ‘poison’, of Hegel and Jean Genet in the twin columns of Glas, of Freud, Mallarmé and Artaud — work slowly inside texts to find where their oppositions give way. Critics accused him of obscurity and relativism; he replied that deconstruction demands the most rigorous reading and does not hold that anything goes.",
+    "From the late 1980s his writing turned more openly to ethics and politics, continuing a long dialogue with Emmanuel Levinas, whose thought he had first examined in ‘Violence and Metaphysics’ (1964). In ‘Force of Law’, a lecture of 1989, he argued that justice, unlike law, cannot be deconstructed. Later books took up friendship, the gift, hospitality, forgiveness, the death penalty and a ‘democracy to come’, and Specters of Marx (1993) defended the spirit of Marxist critique after the fall of communism.",
+    "Derrida became one of the most widely read and most contested philosophers of his time. In the English-speaking world his influence was greatest at first in literature departments, helped by Gayatri Chakravorty Spivak’s 1976 translation of Of Grammatology, and it spread to law, architecture, theology and feminist and postcolonial theory. Many analytic philosophers dismissed his work, as the exchange with Searle and the Cambridge protest showed, and his 1988 essay on the wartime collaborationist journalism of Paul de Man, discovered after de Man’s death, was widely criticised. His readings of Husserl and his arguments about meaning and iterability are now more often taken seriously across philosophical traditions."
+  ],
+  "importantWorks": [
+    {
+      "title": "Edmund Husserl’s Origin of Geometry: An Introduction",
+      "year": 1962,
+      "synopsis": "A translation of a late Husserl manuscript with an introduction longer than the text. Derrida argues that ideal objects such as geometrical truths depend on writing to be handed down, so that tradition and inscription belong to the very constitution of truth."
+    },
+    {
+      "title": "Speech and Phenomena",
+      "year": 1967,
+      "synopsis": "A close reading of Husserl’s theory of signs in the Logical Investigations. Derrida argues that Husserl’s ideal of meaning present to itself in the silent inner voice is undermined by his own account of time, in which every present moment is bound up with traces of the past and future."
+    },
+    {
+      "title": "Of Grammatology",
+      "year": 1967,
+      "synopsis": "His best-known book. It diagnoses the ‘logocentrism’ of Western thought, which treats writing as secondary to speech, and through readings of Saussure, Lévi-Strauss and Rousseau’s Essay on the Origin of Languages develops the ideas of the trace, the supplement and an ‘arche-writing’ at work in all language."
+    },
+    {
+      "title": "Writing and Difference",
+      "year": 1967,
+      "synopsis": "Essays from 1959–66 on Foucault, Levinas, Bataille, Artaud, Freud, Jabès and Lévi-Strauss. It includes ‘Violence and Metaphysics’, his critical study of Levinas, and ‘Structure, Sign and Play’, which questions the idea of a fixed centre in structuralist thought."
+    },
+    {
+      "title": "Dissemination",
+      "year": 1972,
+      "synopsis": "Three long essays, including ‘Plato’s Pharmacy’, which shows how Plato’s condemnation of writing in the Phaedrus turns on the word pharmakon, meaning both ‘remedy’ and ‘poison’, so that the text cannot keep its own opposition stable."
+    },
+    {
+      "title": "Margins of Philosophy",
+      "year": 1972,
+      "synopsis": "Essays on Aristotle, Hegel, Heidegger, Husserl, Saussure and Austin. It contains the 1968 lecture ‘Différance’, ‘The Ends of Man’, ‘White Mythology’ on metaphor in philosophy, and ‘Signature Event Context’, whose critique of Austin started the dispute with Searle."
+    },
+    {
+      "title": "Glas",
+      "year": 1974,
+      "synopsis": "An experimental book printed in two columns, one reading Hegel on the family, religion and the state, the other the novelist Jean Genet. Its form enacts the claim that philosophy and literature cannot be kept apart."
+    },
+    {
+      "title": "Specters of Marx",
+      "year": 1993,
+      "synopsis": "Lectures given at the University of California, Riverside, in 1993, answering claims that history had ended with the victory of liberal democracy. Derrida argues that the inheritance of Marx is unavoidable and calls for a ‘new International’ and a ‘democracy to come’."
+    }
+  ]
+}

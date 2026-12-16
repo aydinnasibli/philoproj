@@ -1,0 +1,90 @@
+{
+  "slug": "meister-eckhart",
+  "name": "Meister Eckhart",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1260,
+  "deathYear": 1328,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The eye with which I see God is the same with which God sees me.",
+  "shortSummary": "A German Dominican friar, twice master of theology at Paris and a preacher in Strasbourg and Cologne, who taught that God gives birth to his Word in the ground of the soul. Tried for heresy at the end of his life, he became one of the most widely read medieval mystics and a recurring presence in later philosophy.",
+  "avatarUrl": "",
+  "networkX": 57.4352,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hegel",
+      "strength": "weak"
+    },
+    {
+      "thinker": "heidegger",
+      "strength": "medium"
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "strength": "strong"
+    },
+    {
+      "thinker": "schopenhauer",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "God gives birth to his Son, the Word, in the ground of the soul, and the point of the Christian life is to let this birth happen. Eckhart treats the incarnation not only as a single past event but as something that can take place now in anyone ready for it.",
+    "The ‘ground’ of the soul, which no created image reaches, is where the soul and God are one: ‘God’s ground is my ground and my ground is God’s ground.’ His boldest sermons try to speak from this place beyond names and concepts.",
+    "The way to union is detachment: letting go of attachment to creatures, to one’s own will and even to images of God. In On Detachment he ranks it above love, because love compels me to love God, while detachment compels God to come to me.",
+    "A good life is lived ‘without a why’, for its own sake rather than for reward. Those who love God for what they get from him, he said, love him as they love a cow, for its milk and cheese; true goodness, like life itself, has no reason beyond itself.",
+    "Eckhart distinguished God as named and known through creatures from the nameless Godhead, a ‘silent desert’ beyond all distinctions. Hence his prayer, in the sermon on the poor in spirit, that God would rid him of ‘God’ — of every idea of God that stands between the soul and God itself.",
+    "Creatures in themselves are ‘pure nothing’: whatever being they have is God’s, lent to them at every moment. This radical dependence underlies both his demand for humility and his most daring claims about union.",
+    "In the Parisian Questions of 1302–03 he argued that God does not understand because he exists but exists because he understands, putting intellect above being. Elsewhere he begins from ‘Existence is God’; how these claims fit together is still debated.",
+    "The active life is not lower than contemplation. In his sermon on Martha and Mary he reversed the usual reading and praised the busy Martha, whose work came from a settled inner maturity, above Mary, who was still learning at Christ’s feet."
+  ],
+  "biography": [
+    "Eckhart was born around 1260 in Thuringia, most probably in or near Tambach, close to Erfurt; the name ‘Eckhart of Hochheim’, by which he is often known, points to another village nearby, and almost nothing is known of his family. ‘Meister’ is not part of his name but the German form of magister, the title he earned as a master of theology at Paris. He entered the Dominican order in his teens at its priory in Erfurt. Where he did his early studies is not recorded, but the clear mark of Albert the Great on his thought suggests that he studied at the Dominican house of studies in Cologne before Albert’s death in 1280.",
+    "By 1293 he was in Paris lecturing on Peter Lombard’s Sentences, the standard textbook of theology. He then returned to Erfurt as prior of the Dominican house and vicar of Thuringia, and between 1294 and 1298 gave the talks to younger friars that survive as the Talks of Instruction. In 1302 he went back to Paris as regent master in theology for the year 1302–03, from which come his Parisian Questions. In 1303 he became provincial of the newly founded Dominican province of Saxonia, responsible for at least forty-seven houses across northern and eastern Germany and the Low Countries, and in 1307 he was also made vicar-general of Bohemia. In 1311, after his election as provincial of Teutonia was not confirmed, the order sent him to Paris for a second regency, an honour previously given only to Thomas Aquinas.",
+    "In 1313 he moved to Strasbourg as vicar of the Master General of the order, with special care for the many Dominican nuns of the region, and he is recorded visiting convents such as Unterlinden and Ötenbach. About 1323 he moved to Cologne, the order’s chief centre of learning in Germany. Most of his German sermons probably belong to the Strasbourg and Cologne years. They were preached in the vernacular to nuns, beguines and lay people, and many reached writing through the notes of those who heard them, so their exact wording is not always certain.",
+    "In Cologne suspicion of his preaching grew. In 1326 Archbishop Henry of Virneburg opened inquisitorial proceedings, and commissioners drew up lists of suspect sentences from his Latin and German works. Eckhart replied in a written defence, protesting against the proceedings and distinguishing error, which belongs to the intellect, from heresy, which belongs to the will: he could err, he said, but he could not be a heretic. Early in 1327 he appealed to the pope, and on 13 February he had a declaration read in the Dominican church at Cologne submitting to correction anything erroneous he might have said. He then travelled to the papal court at Avignon, where a commission of theologians examined the articles.",
+    "He died before 30 April 1328, probably on 28 January, possibly at Avignon. On 27 March 1329 Pope John XXII issued the bull In agro dominico, sent to the archbishop of Cologne, which condemned seventeen articles as heretical and eleven more as suspect, and stated that Eckhart had revoked them before his death in so far as they could be taken in a heretical sense. The condemnation clouded his name, and his writings afterwards circulated partly anonymously or under the names of others.",
+    "Eckhart wrote in two registers. In Latin he planned a vast Work in Three Parts, of which the prologues and biblical commentaries survive; its first proposition is ‘Existence is God’. In the German sermons he treated the same themes for a wider audience, with paradox and striking images. Creatures in themselves are nothing; whatever being they have is God’s. In the Parisian Questions he went further and placed God’s understanding above being. In the ground of the soul, where no created image reaches, God is always giving birth to his Word, and there the soul and God are one. The way to this is detachment: letting go of self-will and of every image, including images of God. Beyond God as known through creatures lies the nameless Godhead, a ‘silent desert’. The person who has reached the ground lives ‘without a why’, doing good for its own sake rather than for reward.",
+    "His followers Henry Suso, who studied at Cologne in the 1320s and defended him in his Little Book of Truth, and Johannes Tauler, who probably heard him in Strasbourg or Cologne, carried his ideas into later German mysticism in more cautious form. Nicholas of Cusa owned and annotated a manuscript of his Latin works and, in his Defence of Learned Ignorance of 1449, defended him while advising that his writings be kept from the unlearned. In the nineteenth century Franz von Baader brought him to Hegel’s attention, and Hegel quoted his saying about the eye in his Lectures on the Philosophy of Religion; Franz Pfeiffer’s edition of the German works in 1857 made him widely read. Schopenhauer found in him an ally of his ethics of self-denial and compared his teaching with Buddhism, and Heidegger took from him the word Gelassenheit, ‘releasement’. In the 1930s Alfred Rosenberg tried to make him a prophet of a Germanic religion, while the critical edition of his German and Latin works, begun in 1936, recovered him as a Dominican scholastic. D. T. Suzuki and others later compared him with Zen Buddhism."
+  ],
+  "importantWorks": [
+    {
+      "title": "German Sermons",
+      "year": 0,
+      "synopsis": "More than a hundred vernacular sermons, preached mainly in Strasbourg and Cologne, on the birth of the Word in the soul, the ground, detachment, the Godhead and living ‘without a why’. Their paradoxes made them both his most influential and his most contested works.",
+      "url": "https://en.wikisource.org/wiki/Sermons_(Meister_Eckhart)"
+    },
+    {
+      "title": "Parisian Questions",
+      "year": 1302,
+      "synopsis": "Disputed questions from his first regency at Paris in 1302–03, including exchanges with the Franciscan Gonsalvus of Spain. The first argues that in God understanding comes before being: God exists because he understands, not the reverse."
+    },
+    {
+      "title": "Work in Three Parts",
+      "year": 0,
+      "synopsis": "His great Latin project (Opus tripartitum), planned as more than a thousand propositions, a set of questions and a series of expositions. What survives — the prologues and commentaries on Genesis, Exodus, Wisdom and the Gospel of John — sets out to explain Scripture through the natural arguments of the philosophers."
+    },
+    {
+      "title": "Talks of Instruction",
+      "year": 1294,
+      "synopsis": "Talks given to younger friars at Erfurt between 1294 and 1298, his earliest surviving German work, on obedience, prayer, self-will and the inner attitude behind outward works. The demand to let go of the self, so that God may enter, is already central."
+    },
+    {
+      "title": "Book of Divine Consolation",
+      "year": 1318,
+      "synopsis": "A treatise on bearing suffering, which roots consolation in the unity of the good person with goodness itself. It is traditionally said to have been written for Queen Agnes of Hungary around 1318, but both the dedication and the date are disputed; passages from it were among those questioned at Cologne."
+    },
+    {
+      "title": "On Detachment",
+      "year": 0,
+      "synopsis": "A short German treatise ranking detachment above love, humility and mercy, because it empties the heart of everything created and so ‘compels’ God to come into it. Its authenticity was once doubted but is now widely accepted."
+    },
+    {
+      "title": "Defence",
+      "year": 1326,
+      "synopsis": "His Latin reply to the lists of suspect articles drawn up at Cologne, explaining the sense in which he meant them and insisting that he could err but could not be a heretic, since heresy is a matter of the will."
+    }
+  ]
+}

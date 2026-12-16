@@ -1,0 +1,78 @@
+{
+  "slug": "anscombe",
+  "name": "G. E. M. Anscombe",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1919,
+  "deathYear": 2001,
+  "coreBranch": "Ethics",
+  "hookQuote": "It is not profitable for us at present to do moral philosophy; that should be laid aside at any rate until we have an adequate philosophy of psychology, in which we are conspicuously lacking.",
+  "shortSummary": "A British philosopher and Catholic, Wittgenstein’s student, friend and translator, whose book Intention founded the modern philosophy of action and whose essay ‘Modern Moral Philosophy’ coined the word ‘consequentialism’ and helped revive virtue ethics.",
+  "avatarUrl": "",
+  "networkX": 96,
+  "networkY": 20,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "foot",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Intentional actions are those to which a certain sense of the question ‘Why?’ applies — the sense in which the answer gives a reason for acting. With this test Intention showed that intention is not an inner event added to behaviour but part of how actions are described and explained.",
+    "One action can fall under many descriptions: a man moving his arm may also be operating a pump, replenishing a house’s water supply and poisoning the people inside. It is intentional under some descriptions and not others, which matters for judging what someone has done.",
+    "We know what we are doing intentionally without observing ourselves. Such ‘practical knowledge’ is, in a phrase from Aquinas, ‘the cause of what it understands’; her contrast between a shopper’s list and a detective’s record of the same purchases became the idea later called ‘direction of fit’.",
+    "The moral ‘ought’ and the notion of moral obligation survive from a law conception of ethics that made sense only with a divine lawgiver. As modern philosophers have dropped the lawgiver, she proposed setting them aside and returning to Aristotle’s concepts of virtue and flourishing.",
+    "She coined ‘consequentialism’ for the view, shared by English moral philosophers from Sidgwick on, that what one should do depends wholly on expected consequences. Such a view can license anything: whoever treats the judicial execution of the innocent as an open question ‘shows a corrupt mind’.",
+    "Some kinds of act are forbidden whatever their results, and choosing to kill the innocent as a means to one’s ends is murder. On this ground she opposed Oxford’s honorary degree for Truman after Hiroshima and Nagasaki, and she defended the distinction between combatants and non-combatants.",
+    "Causation is not necessitation: an effect is derived from its cause, but nothing requires every cause to guarantee its effect or to fall under an exceptionless law. Her lecture ‘Causality and Determination’ challenged assumptions shared by Hume and by determinists.",
+    "In ‘The First Person’ she argued that ‘I’ is not a referring expression at all. If it were, she held, Descartes would be right about what it refers to — a mind distinct from the body; her denial removes that puzzle but remains much disputed."
+  ],
+  "biography": [
+    "Gertrude Elizabeth Margaret Anscombe was born on 18 March 1919 in Limerick, Ireland, where her father, Captain Allen Wells Anscombe, was stationed with the Royal Welch Fusiliers during the Irish War of Independence. Her mother, Gertrude Elizabeth Anscombe (née Thomas), was a classical scholar and a headmistress; when the family returned to England her father taught science at Dulwich College in London. While a pupil at Sydenham High School she decided, in her early teens, to become a Roman Catholic, and she was received into the Church during her first year at Oxford. Her faith shaped her life and much of her philosophy.",
+    "In 1937 she went up to St Hugh’s College, Oxford, to read Literae Humaniores (‘Greats’), and took a first in 1941. In 1938 she met Peter Geach, then at Balliol, when both were receiving instruction from the same Dominican priest; they married in 1941 and had seven children. She did not avoid controversy: in 1939, with Norman Daniel, she published a pamphlet, The Justice of the Present War Examined, questioning on traditional just-war grounds whether Britain’s war could be fought justly. After a further year as a research student at St Hugh’s she took a research fellowship at Newnham College, Cambridge, in 1942, and began attending Wittgenstein’s lectures, which she said freed her from the phenomenalism that had long troubled her.",
+    "She became one of Wittgenstein’s closest friends and most trusted students. In 1946 she returned to Oxford as a research fellow of Somerville College, but kept travelling to Cambridge for his classes; she perfected her German, partly in Vienna, in order to translate his work, and in 1950 he lived for a time in her house in Oxford. When he died in 1951 he named her one of his three literary executors, with Rush Rhees and G. H. von Wright. Her translation of the Philosophical Investigations appeared in 1953, and she went on to edit and translate much of his posthumous writing.",
+    "At Oxford she was a formidable teacher and debater. On 2 February 1948 she read a paper to the Socratic Club attacking the argument in chapter 3 of C. S. Lewis’s Miracles that naturalism refutes itself; Lewis later rewrote the chapter. In 1956 she opposed, unsuccessfully, the university’s award of an honorary degree to Harry S. Truman, whom she called a murderer for ordering the atomic bombing of Hiroshima and Nagasaki, and set out her case in a privately printed pamphlet, Mr Truman’s Degree. Intention followed in 1957, ‘Modern Moral Philosophy’ in 1958 and An Introduction to Wittgenstein’s Tractatus in 1959. She became a teaching fellow of Somerville in 1964 and a Fellow of the British Academy in 1967.",
+    "In 1970 she was elected to the Chair of Philosophy at Cambridge that Wittgenstein had held, and in 1971 published her inaugural lecture, ‘Causality and Determination’. Her Collected Philosophical Papers appeared in three volumes in 1981, and she retired in 1986 but went on writing. She defied convention, keeping her own name, often wearing men’s clothes and smoking cigars, and she was an outspoken opponent of abortion and contraception. Badly injured in a car crash in 1996, she never fully recovered, and she died of kidney failure at Addenbrooke’s Hospital, Cambridge, on 5 January 2001, aged eighty-one. She is buried in the Ascension Parish Burial Ground in Cambridge, near Wittgenstein.",
+    "Intention asks what makes an action intentional. Anscombe’s answer is that intentional actions are those to which the question ‘Why?’ applies in the sense that asks for a reason, and that the same action can be intentional under one description and not under another. We know our own intentional actions without observation, by a ‘practical knowledge’ unlike knowledge of facts we observe: if a shopper’s purchases do not match the list, the mistake lies in what was done, not in the list. The book moved attention from inner acts of will to the descriptions and reasons that make up what a person does.",
+    "‘Modern Moral Philosophy’ argued that ethics should wait for an adequate philosophy of psychology, that the specifically moral ‘ought’ is a relic of a divine-law ethics with no sense left once the lawgiver is dropped, and that English moral philosophers since Sidgwick differ little from one another. She named their common view ‘consequentialism’ and rejected it, holding that some acts, such as killing the innocent, are excluded whatever the consequences. Elsewhere she argued that causation does not require necessity or exceptionless laws, and that ‘I’ is not a referring expression.",
+    "Intention, which draws on Aristotle and Aquinas as well as Wittgenstein, is the founding text of modern philosophy of action, and Donald Davidson and later writers on action and reasons took up its questions. ‘Modern Moral Philosophy’ is widely credited with starting the revival of virtue ethics, pursued by her Somerville colleague Philippa Foot and later by Alasdair MacIntyre and Rosalind Hursthouse. Her translations shaped how English-speaking readers know Wittgenstein, and she is counted among the founders of what is now called analytical Thomism."
+  ],
+  "importantWorks": [
+    {
+      "title": "Intention",
+      "year": 1957,
+      "synopsis": "A short book asking what makes an action intentional. Through the question ‘Why?’, the many descriptions under which one action falls and the idea of practical knowledge, it founded the modern philosophy of action."
+    },
+    {
+      "title": "Modern Moral Philosophy",
+      "year": 1958,
+      "synopsis": "An essay in the journal Philosophy arguing that moral philosophy should be set aside until we have an adequate philosophy of psychology, and that the moral ‘ought’ is a relic of a divine-law ethics. It coined the word ‘consequentialism’ and helped revive virtue ethics."
+    },
+    {
+      "title": "Mr Truman’s Degree",
+      "year": 1956,
+      "synopsis": "A privately printed pamphlet setting out her opposition to Oxford’s honorary degree for Harry S. Truman. Choosing to kill the innocent as a means to an end, she argued, is always murder, and the bombing of Hiroshima and Nagasaki was such a choice."
+    },
+    {
+      "title": "An Introduction to Wittgenstein’s Tractatus",
+      "year": 1959,
+      "synopsis": "A study of Wittgenstein’s first book that reads it in the light of Frege rather than of logical positivism, explaining its picture theory of the proposition and its treatment of negation and truth-functions."
+    },
+    {
+      "title": "War and Murder",
+      "year": 1961,
+      "synopsis": "An essay on nuclear weapons and the ethics of war that defends the distinction between combatants and non-combatants and the principle of double effect. It argues that pacifism, by condemning all war alike, encourages the belief that once war is fought anything is permitted."
+    },
+    {
+      "title": "Causality and Determination",
+      "year": 1971,
+      "synopsis": "Her Cambridge inaugural lecture, arguing that causation is at root the derivation of an effect from its cause and need not involve necessity or exceptionless regularity, against a long tradition running from Hume. It became a classic of the metaphysics of causation."
+    },
+    {
+      "title": "The First Person",
+      "year": 1975,
+      "synopsis": "An essay arguing that ‘I’ is neither a name nor any other kind of referring expression. Treating it as one, she held, leads straight to Descartes’ view that the self is a mind distinct from the body."
+    }
+  ]
+}

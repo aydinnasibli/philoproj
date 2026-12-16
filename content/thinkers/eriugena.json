@@ -1,0 +1,76 @@
+{
+  "slug": "eriugena",
+  "name": "John Scottus Eriugena",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 800,
+  "deathYear": 877,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "True philosophy is true religion, and conversely true religion is true philosophy.",
+  "shortSummary": "An Irish scholar at the court of the Frankish king Charles the Bald, one of very few Latin scholars of his age who knew Greek well. He translated Pseudo-Dionysius into Latin and, in the Periphyseon, built a Christian Neoplatonist system in which all things proceed from God and return to him.",
+  "avatarUrl": "",
+  "networkX": 51.2222,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "meister-eckhart",
+      "strength": "weak"
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "‘Nature’ is his name for all that is and is not, God included, divided four ways: what creates and is not created (God as source), what is created and creates (the primordial causes), what is created and does not create (the world), and what neither creates nor is created (God as end).",
+    "All reality is a single movement of procession and return: things go out from God through the primordial causes into the visible world, and in the end everything returns to its causes and to God. History, sin and redemption are read as stages of this cosmic cycle.",
+    "God is beyond being and every concept, so it is truer to call him ‘nothing’ by excellence than to say he is. Affirmations about God hold only in a ‘more than’ sense — he is more-than-good, more-than-being — an approach Eriugena took from Pseudo-Dionysius.",
+    "Creation is God’s self-manifestation, a ‘theophany’: in making the world God in a sense creates himself in creatures and becomes knowable. God and creature are therefore not two separate things, a claim that later led readers to accuse him of identifying God with the world.",
+    "God does not know what he is, because he is not a ‘what’; and the human mind, made in God’s image, likewise knows that it is but not what it is. Ignorance of the self thus mirrors divine transcendence instead of marking a failure.",
+    "Human nature is the ‘workshop of all things’, uniting the intelligible and the sensible in itself, which is why the return of the whole creation to God passes through humanity and its restoration in Christ.",
+    "Reason has priority over authority: a genuine authority is simply truth found by reason and written down by the Fathers for later readers, and an authority not supported by true reason is weak. Dialectic — dividing, defining, demonstrating and resolving — is the road to truth.",
+    "Against Gottschalk’s ‘double predestination’ he argued that God, being one, good and outside time, cannot predestine anyone to damnation. Evil is a lack of being and has no cause in God; the damned are punished by their own perverse will."
+  ],
+  "biography": [
+    "Almost nothing is known of the early life of the man his contemporaries called Johannes Scottus, ‘John the Irishman’ — in the ninth century Ireland was ‘Scotia’ and its people ‘Scotti’. In one manuscript he signed himself ‘Eriugena’, ‘Irish-born’. He is thought to have been born in Ireland around 800, and he presumably received there the education, including some Greek, that set him apart in Latin Europe. There is no firm evidence that he was a monk or a priest.",
+    "By about 850 he was at the court of Charles the Bald, king of the West Franks, teaching the liberal arts, and he was connected with the churches of Reims, Laon, Soissons and Compiègne. Glosses on Martianus Capella’s Marriage of Philology and Mercury, the standard textbook of the arts, survive from his teaching; one states that ‘no one enters heaven except through philosophy’. Contemporaries recognised his learning even when they disliked his conclusions.",
+    "He first appears in the record in 851, when Archbishop Hincmar of Reims and Bishop Pardulus of Laon asked him to refute Gottschalk of Orbais, a Saxon monk who taught a ‘twin’ predestination, of the elect to salvation and of the wicked to damnation. Eriugena’s On Divine Predestination, in nineteen chapters, went further than his patrons wanted: God, being one and outside time, cannot properly be said to foreknow or predestine at all, evil is nothing and so has no cause in God, and sinners punish themselves. Prudentius of Troyes and Florus of Lyon attacked the book, and councils at Valence in 855 and Langres in 859 condemned its arguments as ‘Irish porridge’. Charles the Bald continued to protect him.",
+    "Around 860 the king asked him to translate the writings of Pseudo-Dionysius the Areopagite, whom everyone then took to be St Paul’s Athenian convert. A Greek manuscript had been sent to Louis the Pious by the Byzantine emperor in 827, and an earlier Latin version by Abbot Hilduin of Saint-Denis had proved hard to understand. Eriugena finished his translation by about 862 and went on to translate Maximus the Confessor’s Ambigua and Questions to Thalassius and Gregory of Nyssa’s On the Making of Man. Anastasius, the papal librarian, marvelled that a ‘barbarian’ from the ends of the earth could understand Greek. The Dionysius translation remained the standard Latin text until the thirteenth century.",
+    "His masterpiece, the Periphyseon (‘On Natures’), also called On the Division of Nature, was written about 862–867 as a dialogue in five books between a teacher and a pupil and dedicated to his ‘brother in Christ’ Wulfad. Later he wrote a commentary on Dionysius’ Celestial Hierarchy, an unfinished commentary on the Gospel of John, a homily on John’s prologue and court poems, some in Greek. He seems to have died around 877, the year Charles the Bald died, but nothing certain is known. The twelfth-century tale that he went to England and was stabbed to death by his pupils with their pens is legend.",
+    "The Periphyseon divides ‘nature’, which covers both what is and what is not, into four: God as creator, the primordial causes or ideas in the divine Word, the created world, and God as the end to which all returns. God is beyond being, a ‘nothing’ by excellence, and can be spoken of only by denials or by ‘more than’ affirmations. Creation is God’s self-manifestation, so that God may be said to create himself in creatures. Human nature, made in God’s image and joining mind and body, is the ‘workshop of all things’; through its restoration in Christ the whole creation returns to God, and hell is not a place but the inner torment of a perverse will. Throughout, Eriugena insists that authority must rest on reason.",
+    "His system had little following in his own century and was largely neglected in the tenth and eleventh. In the twelfth it was revived, partly through a digest, the Clavis physicae of Honorius Augustodunensis, and read in the schools of Chartres and St Victor. It was then linked with the Paris theologians Amalric of Bena and David of Dinant, accused of identifying God with creation, and condemned with them in 1210 and, by Pope Honorius III, in 1225. Meister Eckhart knew his ideas, and Nicholas of Cusa owned and studied a copy of the Periphyseon. The first printed edition appeared in Oxford in 1681, and nineteenth-century historians, especially in Germany, saw in him a forerunner of idealism. Bertrand Russell called him ‘the most astonishing person of the ninth century’."
+  ],
+  "importantWorks": [
+    {
+      "title": "Periphyseon (On the Division of Nature)",
+      "year": 867,
+      "synopsis": "A five-book dialogue between a teacher and a pupil presenting all reality as ‘nature’, divided into four, and tracing the procession of all things from God and their return to him. The most systematic philosophical work in the Latin West between Boethius and Anselm, later condemned for seeming to identify God and creation."
+    },
+    {
+      "title": "On Divine Predestination",
+      "year": 851,
+      "synopsis": "Written against Gottschalk’s doctrine of double predestination at the request of Hincmar of Reims. It argues from God’s unity, goodness and timelessness that God predestines no one to damnation and that evil, being nothing, has no cause in God; it was condemned at Valence in 855 and Langres in 859."
+    },
+    {
+      "title": "Latin translation of the works of Pseudo-Dionysius",
+      "year": 862,
+      "synopsis": "A complete, very literal translation of the Divine Names, Celestial Hierarchy, Ecclesiastical Hierarchy, Mystical Theology and Letters, made at the request of Charles the Bald. It brought Greek negative theology into Latin thought and remained the standard version until the thirteenth century."
+    },
+    {
+      "title": "Homily on the Prologue of the Gospel of John",
+      "year": 0,
+      "synopsis": "A late sermon on ‘In the beginning was the Word’, known from its first words as Vox spiritualis aquilae (‘The spiritual voice of the eagle’). It presents John as the eagle who flies beyond all things into the mystery of God and was widely copied in the Middle Ages, often under Origen’s name."
+    },
+    {
+      "title": "Commentary on the Celestial Hierarchy",
+      "year": 0,
+      "synopsis": "A detailed exposition of Pseudo-Dionysius’ treatise on the angelic orders, written after his translation. It develops his views on the symbolic knowledge of God and the ascent of the mind through the hierarchy of creation."
+    },
+    {
+      "title": "Annotations on Martianus Capella",
+      "year": 0,
+      "synopsis": "Glosses on The Marriage of Philology and Mercury, the late-antique textbook of the seven liberal arts, from his teaching at court. They show his view of the arts as a way to wisdom, summed up in the gloss that no one enters heaven except through philosophy."
+    }
+  ]
+}

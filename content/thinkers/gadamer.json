@@ -1,0 +1,68 @@
+{
+  "slug": "gadamer",
+  "name": "Hans-Georg Gadamer",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1900,
+  "deathYear": 2002,
+  "coreBranch": "Hermeneutics",
+  "hookQuote": "Being that can be understood is language.",
+  "shortSummary": "A German philosopher, student of Heidegger, whose Truth and Method (1960) founded ‘philosophical hermeneutics’: the view that all understanding is historical, shaped by tradition and language, and happens as a kind of dialogue rather than by applying a method.",
+  "avatarUrl": "",
+  "networkX": 90.4691,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Understanding is not a technique applied to texts from outside but the basic way human beings exist, always within history and tradition. Gadamer’s philosophical hermeneutics asks what happens whenever anyone understands anything, not how to secure correct interpretations.",
+    "Prejudices, in the literal sense of pre-judgements, are conditions of understanding rather than obstacles to it. The Enlightenment’s ‘prejudice against prejudice’ hid the fact that we can only understand from inherited expectations, which the text then tests and corrects.",
+    "Understanding is a ‘fusion of horizons’: the interpreter’s horizon, shaped by the present, meets the horizon of a text or another person, and both are enlarged. There is no neutral standpoint outside history from which a text’s meaning could simply be read off.",
+    "Every interpreter stands within the ‘effective history’ of what he interprets, shaped by its after-effects. Becoming aware of this ‘historically effected consciousness’ can never be completed, because no one can make their own historical situation fully transparent to themselves.",
+    "Understanding always involves application, as a judge applies a law to a new case. Gadamer took Aristotle’s practical wisdom as his model: to understand a text is to grasp what it says in one’s own situation, so that ‘we understand in a different way, if we understand at all’.",
+    "Art is an experience of truth, not just an object of taste. Against an ‘aesthetic consciousness’ that cuts the work off from its world, Gadamer described the artwork as a kind of play that draws its spectators in and exists only in being presented.",
+    "Understanding is linguistic and takes the form of conversation, governed by the logic of question and answer. Because the world comes to us in language — ‘Being that can be understood is language’ — Gadamer claimed universality for hermeneutics.",
+    "The truths of art, history and ethics cannot be secured by the methods of natural science. Gadamer warned against an age that treats all knowledge as technique and all judgement as expertise, and defended practical reason exercised in dialogue."
+  ],
+  "biography": [
+    "Hans-Georg Gadamer was born on 11 February 1900 in Marburg, Germany. His father, Johannes Gadamer, was a pharmaceutical chemist, a stern Prussian Protestant who hoped his son would study the natural sciences. In 1902 the family moved to Breslau (now Wrocław in Poland), where his father had been appointed professor, and Gadamer grew up there; his mother died when he was a small child. He began university in Breslau in 1918 and in 1919 moved to Marburg, where his father had taken the chair of pharmaceutical chemistry. His teachers were the neo-Kantians Paul Natorp and Nicolai Hartmann, and in 1922 he took his doctorate under Natorp with a dissertation on pleasure in Plato’s dialogues. In the same year he fell seriously ill with polio.",
+    "In 1923 he went to Freiburg to hear the young Martin Heidegger, whose lectures on Aristotle made a decisive impression on him, and he attended Husserl’s classes there. When Heidegger moved to Marburg later that year Gadamer followed. Partly because Heidegger had expressed doubts about his philosophical abilities, he turned to classical philology under Paul Friedländer and passed the state examination in it in 1927; he also had the encouragement of the theologian Rudolf Bultmann. His habilitation thesis, written under Heidegger and Friedländer and completed in 1929, was published in 1931 as Plato’s Dialectical Ethics. Plato and Aristotle remained the centre of his work for the rest of his life.",
+    "Gadamer’s conduct under National Socialism has been debated. He never joined the Nazi party, but in 1933 he signed the professors’ declaration of loyalty to Hitler and joined the National Socialist Teachers League, and his career advanced: after a temporary post at Kiel in 1934–35 he was made an acting professor at Marburg in 1937, replacing Erich Frank, who had lost his chair under the Nazi civil service law. In 1939 he took up a chair at Leipzig, where he mostly kept to Greek philosophy. Regarded as politically uncompromised after the war, he became rector of the university in 1946, now in the Soviet zone, but in 1947 he left for Frankfurt, and in 1949 he succeeded Karl Jaspers at Heidelberg, where he remained.",
+    "Truth and Method, the book that made his name, appeared in 1960, when he was sixty. He retired in 1968 but stayed active for more than thirty years, teaching often in North America and debating with younger philosophers: with Jürgen Habermas, whose appointment at Heidelberg in 1961 he had supported, from the late 1960s, and with Jacques Derrida at a meeting in Paris in April 1981. His collected works appeared in ten volumes between 1985 and 1995. He died in Heidelberg on 13 March 2002, aged 102.",
+    "Hermeneutics had been the art of interpreting difficult texts, above all scripture and law; Schleiermacher and Dilthey had made it a general theory of understanding and a method for the human sciences. Following Heidegger, Gadamer argued that understanding is not first a method but the way human beings exist. We never begin from nothing: we approach a text with ‘prejudices’, or pre-judgements, inherited from the tradition we live in, and these are what make understanding possible at all. The interpreter projects a meaning, the text resists or confirms it, and the projection is revised — the hermeneutic circle. Understanding succeeds not by escaping one’s own horizon but by a ‘fusion of horizons’ in which the interpreter’s view and the text’s are both enlarged.",
+    "Because the interpreter belongs to the ‘effective history’ of what he interprets, there is no final, correct reading fixed once and for all, and understanding always includes applying the text to one’s own situation, as a judge applies a law or a preacher a scriptural passage. Gadamer drew his model from Aristotle’s account of practical wisdom, and his model of conversation from Plato’s dialogues, where the subject matter, not either speaker, leads. He began Truth and Method with art, arguing against Kant’s legacy that a work of art is a kind of play that claims its spectators and discloses truth, and he ended with language, the medium in which any world can be understood.",
+    "Critics pressed him from two sides. Emilio Betti and E. D. Hirsch held that he made valid interpretation impossible and left meaning at the mercy of the reader. Habermas argued that his respect for tradition and authority neglected the way language and tradition can be distorted by power, and called for a critique of ideology; Gadamer replied that such critique is itself a form of hermeneutic reflection standing within tradition. His encounter with Derrida in 1981, in which Gadamer appealed to the ‘good will’ to understand, is often described as a missed meeting.",
+    "Philosophical hermeneutics became one of the main currents of twentieth-century philosophy. It shaped Paul Ricoeur’s work on interpretation, Richard Rorty’s turn from epistemology to ‘edifying’ conversation in Philosophy and the Mirror of Nature (1979) and Charles Taylor’s accounts of the human sciences, and it has been taken up in theology, literary theory, legal theory and the philosophy of the social sciences. His later essays on Plato, Hegel, Heidegger, poetry and the place of practical reason in a scientific age made him, for many in post-war Germany, a model of the philosophical conversation he described."
+  ],
+  "importantWorks": [
+    {
+      "title": "Truth and Method",
+      "year": 1960,
+      "synopsis": "His main work, subtitled ‘Elements of a Philosophical Hermeneutics’. Moving from the experience of art through understanding in the human sciences to language, it argues that understanding is historical, shaped by prejudice and tradition, and achieved in a fusion of horizons rather than by method."
+    },
+    {
+      "title": "Plato’s Dialectical Ethics",
+      "year": 1931,
+      "synopsis": "His habilitation thesis, a phenomenological reading of Plato’s Philebus. It treats Plato’s dialectic as rooted in shared conversation and links it to the question of the good life, themes that run through all his later work."
+    },
+    {
+      "title": "Hegel’s Dialectic",
+      "year": 1971,
+      "synopsis": "Five studies of Hegel, reading his dialectic against its roots in Greek thought. Gadamer took Hegel as a partner in conversation while rejecting the idea of absolute knowledge as the end of understanding."
+    },
+    {
+      "title": "The Relevance of the Beautiful",
+      "year": 1977,
+      "synopsis": "An essay based on lectures given in Salzburg in 1974, explaining the experience of art, including modern art, through the ideas of play, symbol and festival. It is the most accessible statement of his aesthetics."
+    },
+    {
+      "title": "Philosophical Apprenticeships",
+      "year": 1977,
+      "synopsis": "A memoir of his intellectual life, built largely around portraits of his teachers and colleagues, among them Natorp and Heidegger. It is the main source for his own account of his career, including the Nazi years."
+    },
+    {
+      "title": "The Idea of the Good in Platonic-Aristotelian Philosophy",
+      "year": 1978,
+      "synopsis": "Argues that Aristotle’s criticism of Plato’s Idea of the Good conceals a deeper agreement between them, and that both direct philosophy towards practical life. It sums up a lifetime’s reading of the two Greeks."
+    }
+  ]
+}

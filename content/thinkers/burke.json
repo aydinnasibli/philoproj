@@ -1,0 +1,96 @@
+{
+  "slug": "burke",
+  "name": "Edmund Burke",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1729,
+  "deathYear": 1797,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "A state without the means of some change is without the means of its conservation.",
+  "shortSummary": "An Irish-born writer and Whig member of the British Parliament for nearly thirty years. His treatise on the sublime and the beautiful shaped modern aesthetics, and his Reflections on the Revolution in France (1790) became the classic case for reform through inherited institutions.",
+  "avatarUrl": "",
+  "networkX": 72.4074,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "arendt",
+      "strength": "weak"
+    },
+    {
+      "thinker": "wollstonecraft",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Political judgement must start from circumstances, not from abstract principles applied by deduction. Circumstances, Burke wrote, ‘give in reality to every political principle its distinguishing colour’, so a measure wise in one country or time may be ruinous in another.",
+    "Society is a partnership across generations, ‘between those who are living, those who are dead, and those who are to be born’. The present generation holds its institutions in trust, and has no right to pull them down to suit a theory of its own.",
+    "Reform and revolution differ. ‘A state without the means of some change is without the means of its conservation’, but change should repair a constitution on its existing foundations, as the English did in 1688, not rebuild it from first principles as the French tried to do in 1789.",
+    "Rights are real, but the rights people can actually enjoy are created and secured by civil society and its conventions. Proclaiming abstract ‘rights of man’ that ignore those conditions, Burke argued, would destroy the institutions that protect liberty and end in disorder and despotism.",
+    "Inherited habits, manners and what Burke called ‘prejudice’ carry a practical wisdom no single reasoner can match. Such prejudice makes virtue a settled habit rather than a series of calculations, which is why he thought manners mattered even more than laws.",
+    "The sublime and the beautiful are different feelings with different causes. Whatever suggests pain or danger, felt from a safe distance, produces the sublime, the strongest emotion the mind can feel; the beautiful arises from qualities such as smallness and smoothness that inspire love.",
+    "A member of Parliament is a representative, not a delegate: he owes his constituents ‘his judgment’, not obedience to their instructions. Burke also defended political parties as honourable associations bound by shared principles, when party was widely condemned as faction.",
+    "The same moral law binds rulers everywhere. Burke attacked the abuse of power in America, Ireland and India alike, and his long prosecution of Warren Hastings rested on the claim that Britons in India could not exercise an arbitrary power they would never be allowed at home."
+  ],
+  "biography": [
+    "Edmund Burke was born in Dublin, probably on 12 January 1729, though some scholars have argued for 1730. His father, Richard, was a prosperous attorney and a member of the established Church of Ireland, who may have converted from Catholicism; his mother, Mary Nagle, was a Catholic from County Cork. Edmund was brought up a Protestant, but his mother’s Catholic family, with whom he spent part of his childhood, gave him a lasting sympathy for Ireland’s Catholic majority. From 1741 he boarded at the Quaker school of Abraham Shackleton at Ballitore, County Kildare, and in 1744 he entered Trinity College Dublin, where he founded a debating club and helped run a periodical, The Reformer.",
+    "In 1750 he went to London to study law at the Middle Temple, but he never qualified, and his life in the early 1750s is poorly documented. He turned to writing. In 1756 he published A Vindication of Natural Society, an ironic imitation of Lord Bolingbroke’s style that turned his arguments against religion on society itself, and in 1757 A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful. He married Jane Nugent, the daughter of an Irish Catholic physician, and their son Richard was born in 1758. From 1758 he was the principal editor of the new Annual Register, and he became a member of Samuel Johnson’s Literary Club when it was founded in 1764.",
+    "After some years as secretary to the politician William Gerard Hamilton, whom he followed to Ireland, Burke became private secretary in 1765 to the Marquess of Rockingham, newly the King’s chief minister, and entered the House of Commons that December as member for Wendover. He became the leading writer and orator of the Rockingham Whigs. In Thoughts on the Cause of the Present Discontents (1770) he blamed the troubles of the 1760s on a court faction around George III and defended party as a legitimate form of political association. During the American crisis he urged the government to give up its attempts to tax the colonies, most famously in his speech on conciliation of 22 March 1775.",
+    "From 1774 to 1780 he sat for Bristol, where he told the voters after his election that a representative owes them his judgement, not obedience to their instructions; he withdrew from the poll in 1780 after his support for freer Irish trade and relief for Catholics had cost him support. He then sat for Malton until 1794. He held office only twice, as Paymaster of the Forces for a few months in 1782 and again in 1783, and promoted ‘economical reform’ to cut the Crown’s patronage. His chief cause in the 1780s was India: he led the impeachment of Warren Hastings, former Governor-General of Bengal, whose trial opened in Westminster Hall in February 1788 and ended with Hastings’ acquittal in 1795.",
+    "The French Revolution gave Burke his most famous subject. Provoked by a sermon of November 1789 in which the Dissenting minister Richard Price welcomed events in France, he published Reflections on the Revolution in France on 1 November 1790. It provoked many replies, among them Mary Wollstonecraft’s A Vindication of the Rights of Men (1790) and Thomas Paine’s Rights of Man (1791). In May 1791 he broke publicly with his friend Charles James Fox in the Commons, and in An Appeal from the New to the Old Whigs (1791) he argued that he, not Fox’s followers, was faithful to the Whig principles of 1688. He retired from Parliament in 1794; his son Richard, elected in his place, died that August. In his last years he defended his government pension in A Letter to a Noble Lord (1796) and attacked peace talks with France in Letters on a Regicide Peace (1796). He died at his estate near Beaconsfield, Buckinghamshire, on 9 July 1797.",
+    "Burke wrote no systematic treatise on politics; his ideas must be drawn from speeches, pamphlets and letters written for particular occasions. Their common thread is a distrust of reasoning about politics from abstract principles. Institutions have grown over long periods, and the reasons for them are often not visible to any one person, so ‘prejudice’, inherited habit and established forms contain a wisdom that theorists ignore at their peril. Government is a matter of prudence applied to particular circumstances. Burke did not oppose change: the English constitution survives because it can reform itself, but reform should repair the inheritance rather than replace it. Behind this lay a belief in a moral order not of human making, which bound rulers in Calcutta as much as in London.",
+    "His aesthetic treatise grounded taste in human physiology and the passions. Ideas of pain and danger, which concern self-preservation, give rise to the sublime when we are not actually threatened; ideas connected with society and love give rise to the beautiful. In Germany the Enquiry was read by Lessing and Mendelssohn, and Kant discussed Burke’s account in the Critique of the Power of Judgment (1790).",
+    "Friedrich Gentz translated the Reflections into German in 1793, and Burke soon became a reference point for critics of the Revolution across Europe. Coleridge admired him, and nineteenth-century liberals praised his writings on America, Ireland and India. Burke was a Whig, and ‘conservative’ was not yet a party label in his lifetime, but in the twentieth century he came to be treated as the founder of modern conservatism, and Hannah Arendt revived his critique of the abstract rights of man. Readers still disagree about how far his thought forms a consistent whole."
+  ],
+  "importantWorks": [
+    {
+      "title": "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful",
+      "year": 1757,
+      "synopsis": "Traces the sublime to ideas of pain and danger experienced at a safe distance, and the beautiful to qualities that inspire love, grounding taste in human physiology and the passions. A second edition of 1759 added an introductory discourse on taste.",
+      "url": "https://www.gutenberg.org/ebooks/15043",
+      "excerpt": "Whatever is fitted in any sort to excite the ideas of pain and danger, that is to say, whatever is in any sort terrible, or is conversant about terrible objects, or operates in a manner analogous to terror, is a source of the sublime; that is, it is productive of the strongest emotion which the mind is capable of feeling. I say the strongest emotion, because I am satisfied the ideas of pain are much more powerful than those which enter on the part of pleasure."
+    },
+    {
+      "title": "Thoughts on the Cause of the Present Discontents",
+      "year": 1770,
+      "synopsis": "Blames the political unrest of the 1760s on a court faction that governed through royal influence rather than through ministers with the confidence of Parliament. It contains Burke’s defence of party as a legitimate association of people united by principle.",
+      "url": "https://www.gutenberg.org/ebooks/2173",
+      "excerpt": "Party is a body of men united, for promoting by their joint endeavours the national interest, upon some particular principle in which they are all agreed. For my part, I find it impossible to conceive, that any one believes in his own politics, or thinks them to be of any weight, who refuses to adopt the means of having them reduced into practice. It is the business of the speculative philosopher to mark the proper ends of Government. It is the business of the politician, who is the philosopher in action, to find out proper means towards those ends, and to employ them with effect."
+    },
+    {
+      "title": "Speech to the Electors of Bristol",
+      "year": 1774,
+      "synopsis": "Delivered on 3 November 1774 at the close of the poll that elected him. It sets out the classic case that a member of Parliament represents the whole nation and owes his constituents his own judgement rather than obedience to their instructions.",
+      "url": "https://www.gutenberg.org/ebooks/15198",
+      "excerpt": "Parliament is not a congress of ambassadors from different and hostile interests; which interests each must maintain, as an agent and advocate, against other agents and advocates; but parliament is a deliberative assembly of one nation, with one interest, that of the whole; where, not local purposes, not local prejudices, ought to guide, but the general good, resulting from the general reason of the whole. You choose a member indeed; but when you have chosen him, he is not member of Bristol, but he is a member of parliament."
+    },
+    {
+      "title": "Speech on Conciliation with America",
+      "year": 1775,
+      "synopsis": "Delivered in the Commons on 22 March 1775. Burke argued that the American colonists’ attachment to liberty made coercion futile and urged Parliament to give up taxing them and restore peace on practical rather than legal grounds.",
+      "url": "https://www.gutenberg.org/ebooks/5655",
+      "excerpt": "The proposition is peace. Not peace through the medium of war; not peace to be hunted through the labyrinth of intricate and endless negotiations; not peace to arise out of universal discord, fomented, from principle, in all parts of the empire; not peace to depend on the juridical determination of perplexing questions, or the precise marking the shadowy boundaries of a complex government. It is simple peace; sought in its natural course, and in its ordinary haunts. It is peace sought in the spirit of peace, and laid in principles purely pacific."
+    },
+    {
+      "title": "Reflections on the Revolution in France",
+      "year": 1790,
+      "synopsis": "Written as a letter to a young Frenchman, it contrasts England’s inherited constitution and the Revolution of 1688 with the French attempt to rebuild society on abstract rights, and predicted that the Revolution would end in violence and military rule. His most famous work.",
+      "url": "https://www.gutenberg.org/ebooks/15679",
+      "excerpt": "… the state ought not to be considered as nothing better than a partnership agreement in a trade of pepper and coffee, calico or tobacco, or some other such low concern, to be taken up for a little temporary interest, and to be dissolved by the fancy of the parties. It is to be looked on with other reverence; because it is not a partnership in things subservient only to the gross animal existence of a temporary and perishable nature. It is a partnership in all science; a partnership in all art; a partnership in every virtue, and in all perfection."
+    },
+    {
+      "title": "An Appeal from the New to the Old Whigs",
+      "year": 1791,
+      "synopsis": "Written in the third person after his break with Fox, it argues that the Reflections restated the Whig principles of 1688, and that obligations to society, like those of parents to children, bind us without our consent.",
+      "url": "https://www.gutenberg.org/ebooks/15700",
+      "excerpt": "Dark and inscrutable are the ways by which we come into the world. The instincts which give rise to this mysterious process of nature are not of our making. But out of physical causes, unknown to us, perhaps unknowable, arise moral duties, which, as we are able perfectly to comprehend, we are bound indispensably to perform. Parents may not be consenting to their moral relation; but consenting or not, they are bound to a long train of burdensome duties towards those with whom they have never made a convention of any sort."
+    },
+    {
+      "title": "Letters on a Regicide Peace",
+      "year": 1796,
+      "synopsis": "Public letters opposing peace negotiations with the French Directory, which Burke treated as an armed doctrine bent on overturning the European order. The first two appeared in 1796; the others were published after his death.",
+      "url": "https://www.gutenberg.org/ebooks/15701",
+      "excerpt": "Manners are of more importance than laws. Upon them, in a great measure, the laws depend. The law touches us but here and there, and now and then. Manners are what vex or soothe, corrupt or purify, exalt or debase, barbarize or refine us, by a constant, steady, uniform, insensible operation, like that of the air we breathe in. They give their whole form and color to our lives. According to their quality, they aid morals, they supply them, or they totally destroy them."
+    }
+  ]
+}

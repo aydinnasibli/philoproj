@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adam-smith",
+      "strength": "weak"
+    },
+    {
       "thinker": "fichte",
       "strength": "medium"
     },
@@ -28,6 +32,10 @@
     {
       "thinker": "marx",
       "strength": "weak"
+    },
+    {
+      "thinker": "rawls",
+      "strength": "medium"
     },
     {
       "thinker": "wollstonecraft",

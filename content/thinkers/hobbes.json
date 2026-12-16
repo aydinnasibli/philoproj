@@ -22,6 +22,14 @@
       "strength": "medium"
     },
     {
+      "thinker": "margaret-cavendish",
+      "strength": "medium"
+    },
+    {
+      "thinker": "montesquieu",
+      "strength": "weak"
+    },
+    {
       "thinker": "rousseau",
       "strength": "medium"
     },

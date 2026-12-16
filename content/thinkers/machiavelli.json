@@ -18,12 +18,24 @@
       "strength": "medium"
     },
     {
+      "thinker": "gramsci",
+      "strength": "medium"
+    },
+    {
       "thinker": "hegel",
       "strength": "weak"
     },
     {
       "thinker": "hobbes",
       "strength": "weak"
+    },
+    {
+      "thinker": "isaiah-berlin",
+      "strength": "medium"
+    },
+    {
+      "thinker": "montesquieu",
+      "strength": "medium"
     },
     {
       "thinker": "nietzsche",

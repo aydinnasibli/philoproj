@@ -19,6 +19,10 @@
   ],
   "influenced": [
     {
+      "thinker": "anne-conway",
+      "strength": "weak"
+    },
+    {
       "thinker": "augustine",
       "strength": "medium"
     },
@@ -31,11 +35,43 @@
       "strength": "strong"
     },
     {
+      "thinker": "emerson",
+      "strength": "medium"
+    },
+    {
+      "thinker": "erasmus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gadamer",
+      "strength": "strong"
+    },
+    {
+      "thinker": "levinas",
+      "strength": "medium"
+    },
+    {
       "thinker": "mill",
       "strength": "weak"
     },
     {
+      "thinker": "murdoch",
+      "strength": "strong"
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "strength": "medium"
+    },
+    {
       "thinker": "plotinus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "porphyry",
+      "strength": "strong"
+    },
+    {
+      "thinker": "proclus",
       "strength": "strong"
     },
     {
@@ -43,8 +79,32 @@
       "strength": "medium"
     },
     {
+      "thinker": "schelling",
+      "strength": "medium"
+    },
+    {
       "thinker": "schopenhauer",
       "strength": "medium"
+    },
+    {
+      "thinker": "shaftesbury",
+      "strength": "medium"
+    },
+    {
+      "thinker": "simone-weil",
+      "strength": "strong"
+    },
+    {
+      "thinker": "thomas-more",
+      "strength": "strong"
+    },
+    {
+      "thinker": "vico",
+      "strength": "medium"
+    },
+    {
+      "thinker": "whitehead",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [

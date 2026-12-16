@@ -11,11 +11,28 @@
   "avatarUrl": "/media/portraits/locke-NHzQTwRY9EVY5Blz3l8dA0LnMZIovq.jpg",
   "networkX": 64.666664,
   "networkY": 66,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "shaftesbury",
+      "strength": "medium"
+    }
+  ],
   "influenced": [
     {
       "thinker": "berkeley",
       "strength": "strong"
+    },
+    {
+      "thinker": "burke",
+      "strength": "weak"
+    },
+    {
+      "thinker": "condorcet",
+      "strength": "weak"
+    },
+    {
+      "thinker": "diderot",
+      "strength": "medium"
     },
     {
       "thinker": "hume",
@@ -26,7 +43,19 @@
       "strength": "medium"
     },
     {
+      "thinker": "montesquieu",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rawls",
+      "strength": "medium"
+    },
+    {
       "thinker": "rousseau",
+      "strength": "medium"
+    },
+    {
+      "thinker": "thomas-reid",
       "strength": "medium"
     },
     {

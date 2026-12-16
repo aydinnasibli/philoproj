@@ -1,0 +1,82 @@
+{
+  "slug": "sextus-empiricus",
+  "name": "Sextus Empiricus",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": 160,
+  "deathYear": 210,
+  "coreBranch": "Epistemology",
+  "hookQuote": "The fundamental principle of the Sceptical system is especially this, namely, to oppose every argument by one of equal weight, for it seems to us that in this way we finally reach the position where we have no dogmas.",
+  "shortSummary": "A Greek physician and Pyrrhonist sceptic of the late second or early third century AD whose surviving works are the fullest account of ancient scepticism. Rediscovered in the sixteenth century, his arguments for suspending judgement shaped Montaigne and early modern debates about knowledge.",
+  "avatarUrl": "",
+  "networkX": 43.8889,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "descartes",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gassendi",
+      "strength": "medium"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "montaigne",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Scepticism is an ability, not a doctrine: the skill of setting appearances and thoughts against each other until the opposed claims are equally strong. Faced with that balance, the sceptic suspends judgement rather than assenting to either side.",
+    "The aim is tranquillity, but it is not won by finding the truth. Sextus says it came to the sceptics by chance once they suspended judgement, as the painter Apelles got the foam on a horse’s mouth only when he threw his sponge at the picture.",
+    "The sceptic is neither a Dogmatist, who claims to have found the truth, nor an Academic, who declares it cannot be found, but someone still inquiring. Denying that knowledge is possible would itself be a dogma.",
+    "The Five Modes show that any attempt to justify a claim meets disagreement and then either runs back for ever, stops at an unproved assumption, or goes in a circle. This is still the core of the regress problem in epistemology.",
+    "The Ten Modes collect the ways appearances vary — between animals, people, senses, circumstances, positions and customs — to show that we can say how a thing appears but not how it is by nature.",
+    "A sceptic can act without beliefs about how things really are by following appearances: the guidance of nature, the compulsion of feelings like hunger, the laws and customs of his society and the teaching of crafts. Scholars still debate whether this leaves room for everyday beliefs.",
+    "Sceptical phrases such as ‘no more this than that’ report how things seem rather than assert truths, and they apply to themselves. Like purgatives that expel themselves along with the humours, they cancel themselves along with what they attack.",
+    "Any criterion of truth must itself be judged by a criterion, which leads to a regress or a circle. Sextus pressed this problem, and his attacks on proof, signs and causes, to undermine the Stoics and other Dogmatists across logic, physics and ethics."
+  ],
+  "biography": [
+    "Almost nothing is known about the life of Sextus Empiricus, including when and where he lived. Estimates range from about 100 AD to the first half of the third century; the dates usually given, roughly 160 to 210, are guesses based on the scraps of evidence. He wrote in Greek, and his writings mention many places without telling us securely which of them was his home. Diogenes Laertius, writing probably in the first half of the third century, places him in a succession of Pyrrhonist teachers: he describes Sextus as the author of ten books on scepticism and other works, the pupil of one Herodotus and the teacher of Saturninus, who like Sextus was an Empiric physician.",
+    "The surname ‘Empiricus’ refers to the Empirical school of medicine, one of three rival medical sects alongside the Rationalists and the Methodists. The Empiricists relied on observation and remembered experience and refused to speculate about hidden causes of disease. Sextus speaks of himself as a doctor and refers to medical works of his own, now lost, as well as a lost treatise on the soul. Oddly, in the Outlines of Pyrrhonism he argues that the Methodic school is closer to scepticism than the Empirical, because the Empiricists flatly assert that what is not evident cannot be known — a puzzle scholars have not settled.",
+    "Sextus did not found the school he describes. Pyrrho of Elis, who lived in the fourth and third centuries BC and wrote nothing, became its figurehead. In the first century BC Aenesidemus broke away from Plato’s Academy, revived Pyrrhonism and set out the Ten Modes of argument; a later sceptic named Agrippa added the Five Modes. Sextus gathered this tradition, much of it borrowed, into a systematic form. His surviving works are the Outlines of Pyrrhonism in three books, five books Against the Dogmatists on logic, physics and ethics, and six books Against the Professors on the liberal arts. The last two are usually printed together under the title Against the Mathematicians, and their order of composition relative to the Outlines is disputed.",
+    "Sextus begins by dividing philosophers into three kinds: Dogmatists, such as Aristotle, Epicurus and the Stoics, who claim to have found the truth; Academics, such as Carneades, who assert that it cannot be found; and sceptics, who are still searching. Scepticism, he says, is an ability to set appearances and thoughts against one another in any way at all, so that the opposed claims prove equally strong. The result is first suspension of judgement and then tranquillity. Men of talent had hoped to win peace of mind by deciding what was true; unable to decide, they suspended judgement, and tranquillity followed by chance, as the painter Apelles, failing to paint a horse’s foam, threw his sponge at the picture and so produced the effect he wanted.",
+    "The Modes are the tools for producing this balance. The Ten Modes show that things appear differently to different animals, people, senses and circumstances, and differently according to position, mixture, quantity, frequency and custom, so that we can say how an object appears but not how it is by nature. The Five Modes — disagreement, infinite regress, relativity, hypothesis and circular reasoning — show that any attempt to justify a belief either never ends, stops at an unproved assumption or goes in a circle. With them Sextus attacks the Dogmatists’ criterion of truth, proof and signs, then causes, gods, motion, place and time, and finally the claim that anything is good or bad by nature.",
+    "Against the charge that a sceptic cannot act, Sextus replies that the sceptic does not deny appearances. Without holding beliefs about how things really are, he lives by the ordinary observances: the guidance of nature, the compulsion of feelings such as hunger and thirst, the laws and customs of his society and the teaching of crafts. Sceptical phrases such as ‘no more this than that’ and ‘I determine nothing’ report how things seem to the speaker; like purgative drugs that expel themselves along with the humours, they cancel themselves too. Whether the sceptic gives up all beliefs or only theoretical ones has been much debated by modern scholars.",
+    "Sextus was little read in the Latin Middle Ages, though a medieval Latin translation of the Outlines survives in a few manuscripts. Greek manuscripts reached Italy in the fifteenth century, and Gianfrancesco Pico della Mirandola used Sextus against pagan philosophy in 1520. Henri Estienne’s Latin translation of the Outlines, printed in 1562, and Gentian Hervet’s translation of Against the Mathematicians in 1569 made the works widely available. Montaigne drew heavily on them in his ‘Apology for Raymond Sebond’ and had sceptical maxims inscribed on the beams of his library.",
+    "The historian Richard Popkin argued that this rediscovery set off a sceptical crisis to which early modern philosophy responded: Gassendi adopted a mitigated scepticism, and Descartes tried to defeat sceptical doubt by pushing it to its limit. Pierre Bayle’s article on Pyrrho carried the arguments into the eighteenth century, and Hume, who probably knew Pyrrhonism partly through Bayle, wrote about it at length. In 1802 Hegel praised ancient scepticism above its modern form. The Five Modes still appear in epistemology as the regress problem, sometimes called Agrippa’s trilemma."
+  ],
+  "importantWorks": [
+    {
+      "title": "Outlines of Pyrrhonism",
+      "year": 0,
+      "synopsis": "The fullest surviving account of Pyrrhonian scepticism. Book I explains what scepticism is, its aim of tranquillity, the Ten and Five Modes and how it differs from other schools; Books II and III argue against the Dogmatists’ logic, physics and ethics.",
+      "url": "https://www.gutenberg.org/ebooks/17556",
+      "excerpt": "The [Greek: dynamis] of the Sceptical School is to place the 8 phenomenal in opposition to the intellectual \"in any way whatever,\" and thus through the equilibrium of the reasons and things ([Greek: isostheneia ton logon]) opposed to each other, to reach, first the state of suspension of judgment, [Greek: epoche] and afterwards that of imperturbability, [Greek: ataraxia]. We do not use the word [Greek: dynamis] in any 9 unusual sense, but simply, meaning the force of the system."
+    },
+    {
+      "title": "Against the Logicians",
+      "year": 0,
+      "synopsis": "Two books, part of Against the Dogmatists, examining the criterion of truth, signs and proof, and arguing that no criterion can be established without regress or circularity. They preserve much earlier philosophy, including the opening of Parmenides’ poem and a summary of Gorgias’ On What Is Not."
+    },
+    {
+      "title": "Against the Physicists",
+      "year": 0,
+      "synopsis": "Two books, part of Against the Dogmatists, setting equally strong arguments for and against the existence of gods, causes, bodies, place, motion, time and number, so that judgement on each is suspended."
+    },
+    {
+      "title": "Against the Ethicists",
+      "year": 0,
+      "synopsis": "One book arguing that nothing is good or bad by nature and that there is no art of living, and that the belief that things are naturally good or bad is a source of disturbance that suspension of judgement removes."
+    },
+    {
+      "title": "Against the Professors",
+      "year": 0,
+      "synopsis": "Six books on the liberal arts — grammar, rhetoric, geometry, arithmetic, astrology and music — questioning whether each is a genuine body of knowledge. Usually printed with Against the Dogmatists under the title Against the Mathematicians."
+    }
+  ]
+}

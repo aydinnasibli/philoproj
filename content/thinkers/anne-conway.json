@@ -1,0 +1,53 @@
+{
+  "slug": "anne-conway",
+  "name": "Anne Conway",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1631,
+  "deathYear": 1679,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Body is nothing but fixed and condensed spirit; and spirit is nothing but volatile body or body made subtle.",
+  "shortSummary": "An English philosopher taught by letter by the Cambridge Platonist Henry More, whose one treatise, published after her death, argued that everything created is alive and that body and spirit are a single substance, against Descartes, Hobbes and Spinoza. Leibniz said his views were close to hers.",
+  "avatarUrl": "",
+  "networkX": 63.8518,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "leibniz",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "There is only one kind of created substance. Body and spirit are not two different things, as Descartes held, but the same substance in denser or finer states, so the old problem of how an immaterial mind can move a material body does not arise.",
+    "Everything created is alive and capable of perception. Since God is life and goodness itself, nothing he makes can be wholly dead or inert; what looks like lifeless matter is spirit in a hardened, sluggish condition.",
+    "Reality has three levels: God, unchangeable; creatures, endlessly changeable; and Christ, or ‘middle nature’, which shares in both and through which God acts on the world. This lets her keep God and creatures distinct while explaining how they are connected.",
+    "Against Hobbes and Spinoza she argued that their systems confuse God with his creatures and leave no room for goodness or moral change. Her own monism applies only to created things; God remains a distinct, perfect being.",
+    "Creatures are not fixed in their kinds. Each can rise or sink along the scale of being according to how it lives, so that a horse may in time become a human, which makes moral and physical change the same process seen from two sides.",
+    "Suffering is medicinal, not vindictive: pain and punishment refine creatures and move them back towards goodness. All creatures will eventually be restored, so she rejected the doctrine of eternal damnation.",
+    "Because God is infinitely good and always acts, creation has no limit in number or time, and even the smallest part of a creature contains an infinity of smaller living creatures.",
+    "Her picture of a world made of living, perceiving units with no inert matter closely resembles Leibniz’s monadology, and Leibniz said his views were close to hers; how far she influenced him remains debated."
+  ],
+  "biography": [
+    "Anne Finch was born in London on 14 December 1631, the youngest child of a large family. Her father, Sir Heneage Finch, Speaker of the House of Commons, had died a few days before her birth; her mother, Elizabeth Cradock, was his second wife. She grew up in the family’s house in Kensington, the building now known as Kensington Palace. Nothing is known of how she was educated, but she was clearly well read by the time she began to study philosophy seriously. From her early teens she suffered from severe and recurring headaches, which grew worse with age and shaped the rest of her life.",
+    "Her half-brother John Finch, to whom she was especially close, studied at Christ’s College, Cambridge, under Henry More, one of the Cambridge Platonists. Since women could not attend the university, More agreed around 1650 to teach her by letter, and the few early letters that survive show that he took her through the philosophy of Descartes. Pupil and teacher remained friends for life, and More dedicated An Antidote against Atheism (1653) to her. Their correspondence, with that of her family, is the main source for her life and was published in 1930 as The Conway Letters.",
+    "In 1651 she married Edward Conway, heir to estates at Ragley in Warwickshire and in County Antrim in Ireland; he succeeded as third Viscount Conway in 1655. The family owned one of the finest private libraries of the time, and her husband encouraged her studies. Their only child, Heneage, born in 1658, died of smallpox in 1660. Her illness drew a series of physicians to Ragley Hall, among them the Irish healer Valentine Greatrakes, who tried and failed to cure her in 1666. In 1670 the Flemish physician and philosopher Francis Mercury van Helmont, son of the chemist Jan Baptist van Helmont, came to Ragley; he stayed until her death, nearly a decade later.",
+    "Van Helmont changed the direction of her thought. Through him she studied the Jewish Kabbalah, then being published in Latin by Christian Knorr von Rosenroth, with whom van Helmont worked, and this helped her break decisively with the Cartesianism of her training. Through him she also met Quakers, including George Keith, Robert Barclay and William Penn; George Fox himself came to Ragley. Around 1677 she became a Quaker herself. In these last years, in great pain, she wrote her philosophy in a notebook. She died at Ragley in February 1679, while her husband was in Ireland; van Helmont preserved her body so that he could see it on his return, and she was buried in April in the church at Arrow, near Ragley.",
+    "Her treatise was published anonymously in Amsterdam in 1690, in a Latin translation, under the title Principia philosophiae antiquissimae et recentissimae; the English original is lost. A translator signing himself ‘J. C., Medicinae Professor’ put it back into English in 1692 as The Principles of the Most Ancient and Modern Philosophy. Its argument starts from God, who is infinitely good, wise and just, and works downwards. There are three ‘species’ of being: God; Christ, or ‘middle nature’, through which God acts on the world; and creatures. Because God is life itself and always communicates his goodness, he creates without end, and every creature resembles him in being alive and capable of perception and motion.",
+    "From this she drew conclusions sharply opposed to the leading philosophers of her day. Dead, inert matter cannot exist, since nothing so unlike God could come from him; body and spirit are not two substances, as Descartes and More held, but the same created substance in denser or finer states, and so the problem of how mind and body interact disappears. Against Hobbes and Spinoza, whom she read as confusing God with his creatures, she kept a sharp line between the unchangeable creator and the changeable created world. Creatures can rise or fall along the scale of being; a horse, in her example, may in time become a human. Suffering is medicinal rather than vindictive, and all creatures will eventually be restored to goodness, so there is no eternal damnation.",
+    "The book attracted little notice in England. Leibniz learned of it from van Helmont, who visited him at Hanover in the 1690s, and in a letter of 1697 to Thomas Burnett he wrote that his own philosophical views were close to those of the late Countess of Conway. Both described the world as made of living, perceiving units without inert matter, and Conway’s book uses the term ‘monad’; how far she influenced Leibniz, rather than sharing sources with him, is still debated. After that she was largely forgotten, often appearing only as More’s correspondent. Marjorie Hope Nicolson’s edition of the letters in 1930, Peter Loptson’s edition of the Principles in 1982, the translation by Allison Coudert and Taylor Corse in 1996 and Sarah Hutton’s study of 2004 have since established her as one of the most original metaphysicians of seventeenth-century England."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Principles of the Most Ancient and Modern Philosophy",
+      "year": 1690,
+      "synopsis": "Written in English around 1677 and published after her death in a Latin translation (Amsterdam, 1690), then put back into English in 1692; the original is lost. From God’s attributes it argues that all creatures are living, that body and spirit are one substance, that creatures can change their kind, and that all will finally be restored to goodness.",
+      "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-principles-of-the-mo_conway-anne-finch-visc_1690"
+    },
+    {
+      "title": "The Conway Letters",
+      "year": 1930,
+      "synopsis": "Her correspondence with Henry More and members of her family and circle, edited by Marjorie Hope Nicolson in 1930 and revised by Sarah Hutton in 1992. It records her philosophical training in Cartesianism, her illness, and her later turn to the Kabbalah and Quakerism."
+    }
+  ]
+}

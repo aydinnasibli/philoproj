@@ -1,0 +1,89 @@
+{
+  "slug": "malebranche",
+  "name": "Nicolas Malebranche",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1638,
+  "deathYear": 1715,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "We see all things in God.",
+  "shortSummary": "A French Oratorian priest who joined Descartes’ philosophy to Augustine’s theology. He argued that God is the only true cause in the world and that we see the ideas of all things in God — doctrines that shaped Berkeley, Leibniz and Hume.",
+  "avatarUrl": "",
+  "networkX": 64.6667,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "berkeley",
+      "strength": "strong"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
+      "thinker": "mary-astell",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Malebranche held that ‘we see all things in God’: the ideas through which we know bodies are not modifications of our minds but exist in God, who presents them to us. This explains how finite minds can grasp infinite extension and necessary truths that are the same for everyone.",
+    "Only God is a true cause. A true cause is one whose connection with its effect the mind sees to be necessary, and such a connection exists only between an all-powerful will and what it wills; bodies and minds are merely ‘occasional causes’ on whose occasion God acts.",
+    "Mind and body do not act on each other. When the body is affected, God produces a sensation in the mind, and when we will to move, God moves the limb, according to general laws he has laid down — Malebranche’s answer to the Cartesian problem of interaction.",
+    "God acts by a few simple, general volitions rather than many particular ones. A world with fewer defects would have needed ways less worthy of God, which is why rain falls on the sea as well as on fields and why monsters are born: a theodicy built on the simplicity of God’s ways.",
+    "Grace, too, is distributed by general laws, so God wills that all be saved without saving all. This thesis of the Treatise on Nature and Grace provoked Arnauld and led to the book’s condemnation in 1690.",
+    "We have no clear idea of our own soul and know it only by ‘inner sentiment’. Reversing Descartes, Malebranche held that we know body, through the idea of extension, better than we know mind.",
+    "The senses were given to preserve the body, not to reveal the truth, and error arises when the will assents to them too hastily. The Search after Truth catalogues these sources of error and recommends attention to clear ideas as their remedy.",
+    "Virtue is love of ‘Order’, the relations of perfection among the ideas in God. We ought to esteem and love things in proportion to their perfection, and so to love God above all."
+  ],
+  "biography": [
+    "Nicolas Malebranche was born in Paris on 6 August 1638, a month before the future Louis XIV. He was one of many children of Nicolas Malebranche, a secretary to Louis XIII, and Catherine de Lauzon, whose brother served as a royal viceroy in Canada. A severe malformation of the spine and weak lungs meant that he was taught at home until he was sixteen. He then studied philosophy at the Collège de la Marche and theology at the Sorbonne, and came away with a lasting dislike of the scholastic philosophy built on Aristotle. In 1660 he entered the Oratory, a congregation founded in 1611 by the Augustinian theologian Pierre de Bérulle, where he studied church history, languages and the Bible and read Augustine closely. He was ordained priest on 14 September 1664.",
+    "In 1664 he also came upon Descartes’ Treatise on Man, newly published in French. His early biographer, Father Yves André, reported that reading it gave him such palpitations of the heart that he had to break off at intervals to breathe. He spent the next decade studying Descartes and mathematics, and in 1674–75 published The Search after Truth, which made his name. Simon Foucher attacked it in 1675; Malebranche answered his critics in the Elucidations, added to the third edition in 1678.",
+    "In 1680 he published the Treatise on Nature and Grace over the objections of Antoine Arnauld, the Jansenist theologian and Cartesian philosopher, who thought it denied God’s care for particular persons in the giving of grace. Arnauld replied in On True and False Ideas (1683), attacking Malebranche’s theory of knowledge as well as his theology, and the quarrel ran on for years, filling four volumes of Malebranche’s collected works. Arnauld’s supporters secured the placing of the Treatise on Nature and Grace on the Index of Prohibited Books in 1690; The Search after Truth followed in 1709. Meanwhile Malebranche published the Treatise on Ethics (1684) and the Dialogues on Metaphysics and on Religion (1688), the clearest statement of his system.",
+    "When the Paris Académie des sciences was reorganised in 1699, he was made an honorary member, and in a lecture there he argued, against Descartes, that colours correspond to different frequencies of vibration in light, an account he later revised to take in Newton’s work. In 1708, with the support of the apostolic vicar in China, he published a Dialogue between a Christian Philosopher and a Chinese Philosopher on the existence and nature of God. Leibniz, who had met him in Paris in the 1670s, corresponded with him, and in his last years he debated Spinoza’s identification of God with nature in letters to Dortous de Mairan. The story that an argument with Berkeley, who was in Paris in 1713, hastened his death has no good evidence behind it. He died in Paris on 13 October 1715, six weeks after Louis XIV.",
+    "Malebranche set out to join Descartes’ philosophy to Augustine’s theology. From Descartes he took the division of the world into thinking minds and extended bodies; from Augustine the view that the light by which we know truth is God’s. The ideas by which we know bodies, he argued, cannot be modifications of our own limited minds, for they represent infinite extension and necessary truths common to all. They exist in God, and ‘we see all things in God’: in perception God presents to us the idea of extension, which our sensations of colour, heat and the rest make particular. Our senses were given to preserve the body, not to teach the truth, and most error comes from the will’s haste to assent to them. Our own soul, by contrast, we know only by ‘inner sentiment’, without a clear idea of it.",
+    "His second doctrine is occasionalism. A true cause, he argued, is one in which the mind perceives a necessary connection between cause and effect, and such a connection holds only between the will of an all-powerful God and what he wills. Bodies have no power to move one another, minds and bodies do not act on each other, and even our own volitions do not move our limbs. Created things are only ‘occasional causes’, the occasions on which God acts according to general laws he has laid down. God acts by a few simple, general volitions rather than by many particular ones, and this explains why his world contains monsters, droughts and rain that falls on the sea: a world with fewer defects would have required ways less worthy of God. In the Treatise on Nature and Grace he applied the same reasoning to the distribution of grace, and in the Treatise on Ethics he taught that virtue is the love of ‘Order’, the relations of perfection among the ideas in God.",
+    "In his lifetime Malebranche was read across Europe. Locke wrote an Examination of P. Malebranche’s Opinion of Seeing All Things in God, published in 1706, after Locke’s death, and Voltaire’s Letters on England spoke of Malebranche’s ‘sublime illusions’. In England John Norris took up his ideas and passed them to his correspondent Mary Astell. Berkeley insisted that his own philosophy was opposite to Malebranche’s, but most scholars think it owes him much. Leibniz offered his pre-established harmony partly as an alternative to occasionalism. Hume, in the Treatise of Human Nature, cited Malebranche’s chapter on causation and kept its argument that we perceive no necessary connection between bodies, while dropping the appeal to God. Some historians also trace Rousseau’s ‘general will’ to the debate over God’s general volitions in which Malebranche was central."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Search after Truth",
+      "year": 1674,
+      "synopsis": "His first and largest work, published in 1674–75, examines the errors that arise from the senses, imagination, understanding, inclinations and passions, and proposes a method for avoiding them. It contains his first statements of the vision in God and of occasionalism."
+    },
+    {
+      "title": "Elucidations of the Search after Truth",
+      "year": 1678,
+      "synopsis": "Replies to critics added to the third edition of the Search. They develop his account of ideas, including ‘intelligible extension’, and give his fullest defence of the claim that God alone is a true cause."
+    },
+    {
+      "title": "Treatise on Nature and Grace",
+      "year": 1680,
+      "synopsis": "Argues that God governs both nature and the distribution of grace by simple, general laws, which explains the presence of evil and why not all are saved. It started his long quarrel with Arnauld and was placed on the Index in 1690."
+    },
+    {
+      "title": "Treatise on Ethics",
+      "year": 1684,
+      "synopsis": "His moral philosophy: virtue consists in love of the Order found among the ideas in God, and duties to God, oneself and others follow from it."
+    },
+    {
+      "title": "Dialogues on Metaphysics and on Religion",
+      "year": 1688,
+      "synopsis": "Fourteen conversations between Theodore, who speaks for Malebranche, and the pupil Aristes, later joined by Theotimus. They give the most accessible account of his whole system, from the vision in God and occasionalism to providence and religion.",
+      "url": "https://archive.org/details/dialoguesonmetap00male"
+    },
+    {
+      "title": "Dialogue between a Christian Philosopher and a Chinese Philosopher on the Existence and Nature of God",
+      "year": 1708,
+      "synopsis": "Written with the support of the apostolic vicar in China, it sets his conception of God as infinite being against Chinese philosophical ideas as reported by missionaries."
+    }
+  ]
+}

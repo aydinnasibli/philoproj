@@ -14,6 +14,18 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "diderot",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gassendi",
+      "strength": "medium"
+    },
+    {
+      "thinker": "giordano-bruno",
+      "strength": "strong"
+    },
+    {
       "thinker": "marx",
       "strength": "weak"
     },

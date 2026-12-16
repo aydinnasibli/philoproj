@@ -14,15 +14,43 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adorno",
+      "strength": "medium"
+    },
+    {
       "thinker": "arendt",
       "strength": "strong"
+    },
+    {
+      "thinker": "bergson",
+      "strength": "weak"
+    },
+    {
+      "thinker": "carnap",
+      "strength": "medium"
+    },
+    {
+      "thinker": "comte",
+      "strength": "weak"
+    },
+    {
+      "thinker": "emerson",
+      "strength": "weak"
     },
     {
       "thinker": "fichte",
       "strength": "strong"
     },
     {
+      "thinker": "foucault",
+      "strength": "medium"
+    },
+    {
       "thinker": "frege",
+      "strength": "medium"
+    },
+    {
+      "thinker": "gadamer",
       "strength": "medium"
     },
     {
@@ -38,6 +66,14 @@
       "strength": "medium"
     },
     {
+      "thinker": "isaiah-berlin",
+      "strength": "weak"
+    },
+    {
+      "thinker": "jaspers",
+      "strength": "strong"
+    },
+    {
       "thinker": "kierkegaard",
       "strength": "weak"
     },
@@ -50,8 +86,24 @@
       "strength": "strong"
     },
     {
+      "thinker": "popper",
+      "strength": "strong"
+    },
+    {
+      "thinker": "rawls",
+      "strength": "strong"
+    },
+    {
+      "thinker": "schelling",
+      "strength": "strong"
+    },
+    {
       "thinker": "schopenhauer",
       "strength": "strong"
+    },
+    {
+      "thinker": "walter-benjamin",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

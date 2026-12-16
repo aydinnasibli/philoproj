@@ -14,6 +14,22 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "austin",
+      "strength": "medium"
+    },
+    {
+      "thinker": "ayer",
+      "strength": "weak"
+    },
+    {
+      "thinker": "murdoch",
+      "strength": "weak"
+    },
+    {
+      "thinker": "ryle",
+      "strength": "weak"
+    },
+    {
       "thinker": "wittgenstein",
       "strength": "medium"
     }

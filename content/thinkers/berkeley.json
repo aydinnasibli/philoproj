@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "ayer",
+      "strength": "medium"
+    },
+    {
       "thinker": "hume",
       "strength": "strong"
     },
@@ -28,6 +32,10 @@
     {
       "thinker": "schopenhauer",
       "strength": "weak"
+    },
+    {
+      "thinker": "thomas-reid",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

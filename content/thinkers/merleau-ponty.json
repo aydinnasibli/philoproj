@@ -1,0 +1,92 @@
+{
+  "slug": "merleau-ponty",
+  "name": "Maurice Merleau-Ponty",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1908,
+  "deathYear": 1961,
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "The world is not what I think, but what I live through.",
+  "shortSummary": "A French phenomenologist who argued that perception, not thought, is our basic contact with the world, and that the subject of perception is the living body. A co-founder of Les Temps Modernes and holder of the chair of philosophy at the Collège de France from 1952.",
+  "avatarUrl": "",
+  "networkX": 94.5,
+  "networkY": 36,
+  "taught": [
+    {
+      "thinker": "fanon",
+      "strength": "medium"
+    },
+    {
+      "thinker": "foucault",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "derrida",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Perception is our primary contact with the world, prior to science and reflection. We do not build the world up from raw sensations, as empiricists held, nor construct it by acts of judgement, as intellectualists held; we find ourselves already in a world that is given whole and full of meaning.",
+    "The subject of perception is the lived body, not a mind that owns a body. ‘The body is our general medium for having a world’: it knows how to reach, walk and grasp before any explicit thought, so that consciousness is first a matter of ‘I can’ rather than ‘I think’.",
+    "The phantom limb and the case of Schneider, a brain-injured soldier who could perform practised movements but not abstract ones on command, show that the body is neither a mechanism nor an object of thought. They reveal a ‘motor intentionality’ that physiology and intellectual analysis both miss.",
+    "Habit is knowledge in the body. The typist who finds the keys without thinking, or the blind man whose stick becomes part of his perception, shows the body taking up tools and skills into its own grasp of the world.",
+    "Phenomenology cannot complete its task of bracketing the world and reflecting on it from outside: ‘the most important lesson which the reduction teaches us is the impossibility of a complete reduction’. Reflection always begins within a world and a history it can never fully survey.",
+    "Human freedom is real but situated. Against Sartre’s account of absolute freedom, Merleau-Ponty held that we act within a body, a history and a social world that give our choices their sense, so that meaning is neither simply imposed on us nor freely created.",
+    "Language is a kind of gesture: speaking does not translate ready-made thoughts but completes them. ‘Speaking speech’ creates new meaning out of ‘spoken speech’, the established language, and painting, as in Cézanne, is a similar effort to bring the visible into expression.",
+    "In his late work he described a single ‘flesh’ of the world, neither matter nor mind, in which the one who sees is also visible and the hand that touches can be touched. This ‘chiasm’, or intertwining, was his attempt to move beyond the subject–object starting point of his earlier phenomenology."
+  ],
+  "biography": [
+    "Maurice Jean Jacques Merleau-Ponty was born on 14 March 1908 in Rochefort-sur-Mer, in the Charente-Maritime. His father, a captain in the colonial artillery, died in 1913, and the family moved to Paris, where he stayed close to his mother until her death in 1953. He studied at the lycées Janson-de-Sailly and Louis-le-Grand and from 1926 to 1930 at the École Normale Supérieure, where he befriended Simone de Beauvoir and Claude Lévi-Strauss and first met Jean-Paul Sartre. His teachers included Léon Brunschvicg and Émile Bréhier, who later supervised his doctorate. In February 1929 he heard Edmund Husserl’s lectures at the Sorbonne, and in 1930 he passed the agrégation in philosophy.",
+    "After military service he taught at the lycée in Beauvais (1931–33), spent a year on a research grant studying perception, and taught at Chartres (1934–35). From 1935 to 1940 he was a tutor at the École Normale and attended Alexandre Kojève’s lectures on Hegel. In April 1939 he was the first outside visitor to the new Husserl Archives at Louvain, where he read Husserl’s unpublished manuscripts. During the war he served as an infantry lieutenant, was wounded in June 1940 and received the Croix de guerre; he then taught at the Lycée Carnot in Paris until 1944. In November 1940 he married Suzanne Jolibois, and their daughter Marianne was born in 1941. In 1941 he and Sartre belonged to the short-lived resistance group Socialisme et Liberté.",
+    "The Structure of Behavior, his shorter thesis, completed in 1938, appeared in 1942, and Phenomenology of Perception in 1945; he received his doctorate that July. In October 1945 he, Sartre and Beauvoir launched the review Les Temps Modernes; he wrote many of its political editorials, signed only ‘T.M.’. That autumn he began teaching psychology at the University of Lyon, where the young Frantz Fanon sometimes attended his lectures; from 1947 to 1949 he also taught at the École Normale, where Michel Foucault was among his students. Humanism and Terror (1947) cautiously defended a wait-and-see attitude to Soviet communism. In 1949 he became professor of child psychology and pedagogy at the Sorbonne.",
+    "In 1952, aged forty-four, he was elected to the chair of philosophy at the Collège de France, the youngest person ever to hold it. The Korean War had opened a political rift with Sartre, who was moving closer to the Communist Party as Merleau-Ponty grew more sceptical of it; he resigned as political editor of Les Temps Modernes in December 1952 and left its board in 1953. Adventures of the Dialectic (1955) attacked orthodox Marxism and Sartre’s ‘ultra-Bolshevism’. Signs appeared in 1960 and his last essay, ‘Eye and Mind’, in 1961. He died of a heart attack in Paris on 3 May 1961, aged fifty-three, with Descartes’ Optics open on his desk. Claude Lefort, his former student, edited his unfinished manuscript as The Visible and the Invisible (1964).",
+    "Merleau-Ponty’s early work argues that both ‘empiricism’, which builds perception out of sensations and reflexes, and ‘intellectualism’, which treats it as a judgement of the mind, miss what perception is. The Structure of Behavior uses Gestalt psychology and the neurologist Kurt Goldstein against behaviourist reflex theory. Phenomenology of Perception goes further: perception is our first, pre-reflective opening on to a world already full of meaning, and its subject is the lived body. Through the phantom limb, the habits of the typist and the organist, and the case of Schneider, a soldier whose brain injury left him able to perform practised actions but not to point to his nose on command, he showed a bodily ‘motor intentionality’ that is neither mechanism nor thought.",
+    "From this followed views that set him apart from Sartre. Freedom is always situated in a body, a history and a society; meaning is neither imposed on us from outside nor freely invented. Other people are not inferred from their behaviour but met in a shared world of gestures and expressions. Because reflection starts inside the world it reflects on, he concluded that a complete phenomenological reduction is impossible, and he insisted on the ambiguity of human existence. In ‘Cézanne’s Doubt’ (1945) and later writings on art he treated painting as a way of making visible how the world comes to appearance.",
+    "In the 1950s he turned to language, history and nature, drawing on Ferdinand de Saussure’s linguistics and treating speech as a creative gesture rather than the coding of finished thoughts. His late work, above all the chapter ‘The Intertwining — The Chiasm’ in The Visible and the Invisible, seeks a new ontology. Its central term, ‘flesh’, names an element of being that is neither matter nor mind: the seer is also visible, and one hand touching the other can feel itself touched. How far this marks a break with his earlier phenomenology is still debated.",
+    "In France his reputation was overshadowed in the 1960s by structuralism, though Lévi-Strauss dedicated The Savage Mind (1962) to his memory. Foucault engaged with his work, and Fanon’s Black Skin, White Masks (1952) adapted the idea of the body schema to the experience of racism. In the English-speaking world, after Colin Smith’s translation of Phenomenology of Perception (1962), Hubert Dreyfus drew on his account of embodied skill to criticise artificial intelligence, and his work became a resource for feminist philosophy, as in Iris Marion Young’s ‘Throwing Like a Girl’ (1980), and for research on embodied cognition."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Structure of Behavior",
+      "year": 1942,
+      "synopsis": "His shorter doctoral thesis, completed in 1938. Drawing on Gestalt psychology and neurology, it argues against reflex and behaviourist theories that behaviour must be understood as structured wholes, rising through physical, vital and human orders."
+    },
+    {
+      "title": "Phenomenology of Perception",
+      "year": 1945,
+      "synopsis": "His main work. It argues that perception is our primary, pre-reflective contact with a meaningful world and that its subject is the lived body, using cases from psychology and neurology to criticise both empiricism and intellectualism. Its preface is a classic statement of what phenomenology is."
+    },
+    {
+      "title": "Humanism and Terror",
+      "year": 1947,
+      "synopsis": "Essays on the communist problem, written partly in response to Arthur Koestler’s Darkness at Noon. It asks whether revolutionary violence can be judged by its historical results and recommends a wait-and-see attitude towards Marxism, a position he later abandoned."
+    },
+    {
+      "title": "Sense and Non-Sense",
+      "year": 1948,
+      "synopsis": "A collection of essays on art, philosophy and politics, including ‘Cézanne’s Doubt’, which reads Cézanne’s painting as an attempt to capture the world as it first appears in perception, and studies of Hegel, the novel and Marxism."
+    },
+    {
+      "title": "Adventures of the Dialectic",
+      "year": 1955,
+      "synopsis": "A critique of Marxist philosophies of history, from Max Weber and Georg Lukács to orthodox communism, and a long attack on Sartre’s ‘ultra-Bolshevism’. It marked his break with Sartre and helped popularise the term ‘Western Marxism’."
+    },
+    {
+      "title": "Signs",
+      "year": 1960,
+      "synopsis": "Essays from the 1950s on language, art, politics and philosophy, including ‘Indirect Language and the Voices of Silence’ and ‘The Philosopher and His Shadow’, on Husserl. They show his turn to Saussure and to expression as a creative act."
+    },
+    {
+      "title": "Eye and Mind",
+      "year": 1961,
+      "synopsis": "His last published essay, on painting. Against the detached view of Descartes’ Optics, it argues that the painter sees with and through the body, and that painting reveals how the visible world comes into being for a seer who is part of it."
+    },
+    {
+      "title": "The Visible and the Invisible",
+      "year": 1964,
+      "synopsis": "An unfinished manuscript with working notes, edited after his death by Claude Lefort. It criticises earlier philosophies of reflection and sets out a new ontology of ‘flesh’ and the ‘chiasm’, the intertwining of seer and seen."
+    }
+  ]
+}

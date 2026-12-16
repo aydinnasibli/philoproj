@@ -1,0 +1,96 @@
+{
+  "slug": "montesquieu",
+  "name": "Montesquieu",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1689,
+  "deathYear": 1755,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "Constant experience shows us that every man invested with power is apt to abuse it, and to carry his authority as far as it will go.",
+  "shortSummary": "A French magistrate and man of letters whose Persian Letters satirised French society and whose The Spirit of the Laws (1748) studied how laws suit each people’s government, climate and customs. His case for dividing power so that power checks power shaped modern constitutions.",
+  "avatarUrl": "",
+  "networkX": 68.6388,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "adam-smith",
+      "strength": "medium"
+    },
+    {
+      "thinker": "arendt",
+      "strength": "weak"
+    },
+    {
+      "thinker": "burke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "medium"
+    },
+    {
+      "thinker": "hume",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Laws are ‘the necessary relations arising from the nature of things’. A people’s laws should fit its form of government, climate, soil, way of life, religion, commerce and customs; the sum of these relations is the ‘spirit of the laws’, and studying it replaces the search for one ideal constitution.",
+    "There are three kinds of government, each with a nature (who holds power) and a principle (the passion that makes it work): virtue in a republic, honour in a monarchy, fear in a despotism. When its principle is corrupted, a government decays.",
+    "Anyone who holds power tends to abuse it, so power must be arranged to check power. There is no liberty when the legislative, executive and judicial powers are joined in the same hands — a lesson he drew from the English constitution and passed to the framers of the American one.",
+    "Liberty is not doing whatever one wants but ‘a tranquillity of mind arising from the opinion each person has of his safety’. It therefore depends above all on fair criminal procedure and on punishments moderate and proportioned to the crime.",
+    "Despotism, the rule of one person’s will without fixed laws, is the great political evil. Moderate government is hard to build: it needs powers that balance one another and bodies such as the nobility and the courts that stand between ruler and people.",
+    "Climate and other physical causes shape temperament, but they combine with moral causes — religion, laws, maxims of government, precedents, manners and customs — into a nation’s ‘general spirit’, which a wise legislator works with rather than against.",
+    "Commerce softens manners, cures destructive prejudices and inclines trading nations towards peace. This argument made him an early theorist of how economic life shapes politics and morals.",
+    "In the Persian Letters French religion, manners and absolute monarchy, seen through the eyes of two Persian visitors, look as strange as any foreign custom. Satire becomes a way to show that familiar institutions are neither natural nor beyond criticism."
+  ],
+  "biography": [
+    "Charles-Louis de Secondat was born at the château of La Brède, near Bordeaux, in January 1689; the parish register records his baptism on 18 January, and some sources give his birth as the 19th. According to the register, a beggar of the parish was chosen as his godfather so that he would remember all his life that the poor were his brothers. His father was Jacques de Secondat; La Brède came from his mother, Marie-Françoise de Pesnel, who died in 1696. From 1700 to 1705 he was a pupil of the Oratorians at the Collège de Juilly, near Paris. He then studied law at the University of Bordeaux, took his degree in 1708 and continued his legal studies in Paris.",
+    "After his father’s death in 1713 he returned to manage the family estates, and in 1715 he married Jeanne de Lartigue, a practising Protestant, with whom he had a son and two daughters. In 1716 his uncle died and left him the barony of Montesquieu, whose name he took, and the office of président à mortier in the Parlement of Bordeaux, then chiefly a court of law. For about ten years he presided over its criminal chamber, the Tournelle. In the same year he joined the Academy of Bordeaux, where he read papers on natural science and on the reasons for pursuing it.",
+    "In 1721 he published the Persian Letters anonymously in Holland. Its success made him famous, and he spent more and more time in the salons of Paris. In 1726 he sold his judicial office, and in January 1728 he was received into the Académie française. That spring he set out on three years of travel through Austria, Hungary, Italy, Germany and the Netherlands, reaching England late in 1729 and staying until 1731. In London he was elected a Fellow of the Royal Society, became a Freemason and watched the working of Parliament and party politics. Back at La Brède he published the Considerations on the Causes of the Greatness of the Romans and their Decline (1734); a companion essay on universal monarchy in Europe, printed at the same time, he withdrew before it was sold.",
+    "The Spirit of the Laws, the work of nearly twenty years, appeared anonymously in Geneva in 1748 in two volumes and thirty-one books. It was quickly reprinted and translated, and as quickly attacked, above all by the Jansenist Nouvelles ecclésiastiques, which accused it of irreligion. Montesquieu answered with a Defence of the Spirit of the Laws in 1750, but the book was placed on the Catholic Index of Prohibited Books in 1751. In his last years, his sight failing, he wrote an essay on taste for the Encyclopédie, left unfinished. He died in Paris on 10 February 1755, aged sixty-six, after a short illness with fever.",
+    "The Persian Letters is an epistolary novel: two Persians, Usbek and Rica, travel to Paris in the last years of Louis XIV and write home about what they see. The king of France and the pope appear as magicians who make people believe what they please; churchmen, fashions and learned quarrels are mocked from outside. Meanwhile Usbek’s seraglio in Isfahan falls into disorder, and the book ends with the revolt and suicide of his wife Roxane — a picture of despotism at home. The fable of the Troglodytes, told in several letters, shows a people destroyed by selfishness and saved by justice and virtue.",
+    "The Spirit of the Laws starts from the claim that laws are relations that follow from the nature of things, and that positive laws must be suited to the people who live under them. Montesquieu divides governments into republics (democratic or aristocratic), monarchies and despotisms, and gives each a principle: political virtue, the love of country and of equality, in a republic; honour in a monarchy; fear in a despotism. He defines political liberty as security, or the opinion of one’s security, and in Book XI describes the English constitution as a state whose direct aim is liberty, preserved by separating the legislative, executive and judicial powers so that each checks the others.",
+    "Later books relate laws to climate and soil, to the ‘general spirit’ of a nation, to commerce, money, population and religion, and trace the history of Roman and feudal law in France. He argued that commerce leads to peace, pleaded for religious toleration, condemned slavery as contrary to nature (in Book XV he sets out the arguments for enslaving Africans with bitter irony), and urged moderate, proportioned punishments. His theory of climate, which links hot countries with despotism and servitude, was criticised in his own time and is now seen as his weakest part.",
+    "The book was read across Europe and America. Catherine the Great borrowed heavily from it in her Instruction of 1767, and in The Federalist No. 47 James Madison called Montesquieu the ‘oracle’ always consulted on the separation of powers. Hume, Rousseau, Adam Smith and Burke engaged with him closely; Voltaire and Condorcet wrote critical commentaries. In the nineteenth century Comte and Durkheim treated him as a founder of social science, and Hegel praised his historical view of law. In the twentieth century Hannah Arendt drew on his account of the principles of government in analysing totalitarian rule."
+  ],
+  "importantWorks": [
+    {
+      "title": "Persian Letters",
+      "year": 1721,
+      "synopsis": "An epistolary novel in which two Persian travellers describe France under the last years of Louis XIV. Its satire of the monarchy, the Church and Parisian society, set against a story of despotism in a Persian seraglio, made Montesquieu famous.",
+      "url": "https://archive.org/details/persianletters00montuoft"
+    },
+    {
+      "title": "Considerations on the Causes of the Greatness of the Romans and their Decline",
+      "year": 1734,
+      "synopsis": "A study of Roman history from the founding of the city to the fall of Constantinople, explaining Rome’s rise by civic virtue, love of liberty and military discipline, and its decline by the very size of its conquests. It argues that general causes, not fortune, decide the fate of states.",
+      "url": "https://archive.org/details/cu31924028288722"
+    },
+    {
+      "title": "Reflections on Universal Monarchy in Europe",
+      "year": 1734,
+      "synopsis": "A short essay arguing that conquest can no longer create a lasting empire in Europe, where power now depends on trade and wealth. Printed alongside the Considerations, it was withdrawn by Montesquieu before sale, apparently for fear it would be read as criticism of France."
+    },
+    {
+      "title": "The Spirit of the Laws",
+      "year": 1748,
+      "synopsis": "His masterpiece: a comparative study of laws in relation to forms of government, liberty, climate, customs, commerce and religion. Its typology of republic, monarchy and despotism and its account of the separation of powers shaped constitutional thought in Europe and America.",
+      "url": "https://archive.org/details/spiritoflaws01montuoft"
+    },
+    {
+      "title": "Defence of the Spirit of the Laws",
+      "year": 1750,
+      "synopsis": "His reply to the charges of irreligion and Spinozism brought against The Spirit of the Laws, chiefly by the Jansenist Nouvelles ecclésiastiques. He insists that he wrote as a student of politics, not as a theologian."
+    },
+    {
+      "title": "Essay on Taste",
+      "year": 1757,
+      "synopsis": "An unfinished essay written for the Encyclopédie and published there after his death. It treats the pleasures of the mind — curiosity, order, variety, surprise — as the sources of aesthetic judgement."
+    }
+  ]
+}

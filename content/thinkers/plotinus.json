@@ -11,7 +11,12 @@
   "avatarUrl": "/media/portraits/plotinus-PVUGxrpTdlJeECq4JufuRxRxHwdRvW.jpg",
   "networkX": 45.11111,
   "networkY": 52,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "porphyry",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
     {
       "thinker": "augustine",
@@ -22,8 +27,28 @@
       "strength": "medium"
     },
     {
+      "thinker": "bergson",
+      "strength": "weak"
+    },
+    {
+      "thinker": "camus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "emerson",
+      "strength": "weak"
+    },
+    {
+      "thinker": "giordano-bruno",
+      "strength": "medium"
+    },
+    {
       "thinker": "hypatia",
       "strength": "medium"
+    },
+    {
+      "thinker": "proclus",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [

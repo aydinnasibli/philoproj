@@ -11,8 +11,38 @@
   "avatarUrl": "/media/portraits/wittgenstein-hq2QIRwhYH7Jc8bHZ5XTXDZN1AEGtn.jpg",
   "networkX": 89.111115,
   "networkY": 66,
-  "taught": [],
-  "influenced": [],
+  "taught": [
+    {
+      "thinker": "anscombe",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "ayer",
+      "strength": "medium"
+    },
+    {
+      "thinker": "carnap",
+      "strength": "strong"
+    },
+    {
+      "thinker": "foot",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kuhn",
+      "strength": "weak"
+    },
+    {
+      "thinker": "murdoch",
+      "strength": "medium"
+    },
+    {
+      "thinker": "ryle",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "In most cases the meaning of a word is its use in the language. The later Wittgenstein gave up the idea that words get their meaning by standing for objects, and asked instead how they are actually employed.",
     "Language is not one system but many ‘language-games’ — giving orders, describing, guessing, joking, praying — each bound up with a ‘form of life’. To understand a word is to master a practice, not to attach a label.",

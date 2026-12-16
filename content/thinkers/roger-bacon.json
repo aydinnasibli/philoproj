@@ -1,0 +1,75 @@
+{
+  "slug": "roger-bacon",
+  "name": "Roger Bacon",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1219,
+  "deathYear": 1292,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "For there are two modes of acquiring knowledge, namely, by reasoning and experience.",
+  "shortSummary": "An English Franciscan and master of arts at Paris who, at the request of Pope Clement IV, set out a programme for reforming Christian learning through languages, mathematics, optics and ‘experimental science’. Later legend made him a magician and a lone prophet of modern science.",
+  "avatarUrl": "",
+  "networkX": 56.5185,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Bacon’s Opus maius is a plan for reforming learning so that it serves the Church, the commonwealth and the conversion of unbelievers. All wisdom, he held, is one and contained in Scripture; philosophy, languages and the sciences are needed to unfold it.",
+    "Four obstacles block the way to truth: submission to faulty and unworthy authority, the influence of custom, popular prejudice, and hiding one’s own ignorance behind a show of knowledge. His diagnosis of error is a direct attack on the intellectual habits of his age.",
+    "Reasoning can reach a conclusion but cannot remove doubt; only experience gives certainty. Bacon’s ‘experimental science’ tests the conclusions of other sciences, discovers truths they cannot reach, and opens new practical powers over nature.",
+    "Mathematics, which he called the ‘gate and key’ of the sciences, is needed for every other branch of knowledge. Natural causes act along lines, angles and figures, so geometry is the way to understand them, and astronomy and calendar reform depend on it.",
+    "Every natural agent acts by sending out a likeness or ‘species’ of itself through a medium, in straight lines that can be reflected and refracted. Developed from Robert Grosseteste and the Arabic optics of Alhazen, this theory explained vision, light and causal action in general.",
+    "Latin scholars, Bacon complained, knew neither Greek, Hebrew nor Arabic, and so depended on faulty translations of Aristotle and of the Bible. He urged the study of these languages and wrote grammars of Greek and Hebrew to make it possible.",
+    "Moral philosophy is the end towards which the other sciences lead, since it concerns salvation and the right ordering of human life. In the seventh part of the Opus maius he drew heavily on Aristotle and on Seneca, whose Dialogues he wished to make known to the pope.",
+    "Bacon gave a careful account of how words signify, distinguishing natural signs from signs given by human intention. His work on signs and meaning is now studied as a contribution to medieval semantics."
+  ],
+  "biography": [
+    "Roger Bacon was born in England, probably between 1214 and 1220; the traditional birthplace, Ilchester in Somerset, rests on late evidence. Almost everything known about his life comes from remarks in his own works, above all the Opus tertium of about 1267, and its chronology is disputed. His family was wealthy enough for him to spend heavily on books and instruments, but it suffered in the civil wars of Henry III’s reign. He studied arts at Oxford and in the 1240s was a Master of Arts at the University of Paris, where he was among the first to lecture on Aristotle’s newly available works of natural philosophy and on the Metaphysics.",
+    "In the late 1240s he gave up regular teaching and became an independent scholar, working at Oxford and Paris on languages, optics and what he called experimental science. He admired the writings of Robert Grosseteste, bishop of Lincoln, on light and optics, and knew the Franciscan Adam Marsh; whether he was ever formally taught by Grosseteste is uncertain. By his own account he spent more than two thousand pounds over twenty years on books, instruments, experiments and the teaching of languages. In 1256 or 1257 he joined the Franciscan order. He later described the following decade as a time of enforced absence from scholarly work, as the order restricted friars from circulating their writings without permission.",
+    "Seeking a patron, he approached Cardinal Guy le Gros de Foulques, papal legate to England, who became Pope Clement IV in 1265. On 22 June 1266 the pope wrote asking Bacon to send him his work, secretly and despite any prohibition by his superiors. Bacon had no finished treatise to send. Within about a year he wrote the Opus maius, which he presented as an introductory work, and sent it in 1267 with a shorter Opus minus and a treatise on the multiplication of species; he also wrote an Opus tertium. There is no record of how the pope received them, and Clement died in November 1268.",
+    "In the Compendium of the Study of Philosophy (about 1271), the opening of a planned encyclopaedia of the sciences, he attacked the corruption of the clergy and the ignorance of university theologians. A chronicle of the Franciscan Ministers General written about a century later says that the head of the order, Jerome of Ascoli, condemned his teaching for ‘certain suspected novelties’ and had him confined, at some time between 1277 and 1279; what the novelties were is unknown, and some historians doubt the story. By the early 1280s he was back at Oxford, where he completed an annotated edition of the Secret of Secrets, a work of advice to rulers translated from Arabic. His last dated work, the Compendium of the Study of Theology, was written in 1292, and he probably died that year or soon after; he is said to have been buried in the Franciscan church at Oxford.",
+    "The Opus maius has seven parts: the causes of error, the relation of philosophy to theology, the study of languages, mathematics, optics, experimental science and moral philosophy. Its aim is practical. Bacon argued that all wisdom was given by God, is contained in Scripture and was known to the patriarchs, and that the sciences should be recovered and reformed to serve the Church, govern Christendom, convert unbelievers and defend Christendom against its enemies. The first obstacle to this is error, which comes from unworthy authority, custom, popular opinion and concealed ignorance.",
+    "Mathematics was for Bacon the key to the other sciences, because natural agents act according to geometrical lines and angles. In his theory of the multiplication of species, built on Grosseteste and on the Arabic optics of Alhazen, every agent sends out likenesses of itself in all directions through a medium; light and vision are the clearest case. He applied geometry to geography and astronomy, pointed out the drift of the Julian calendar and urged the pope to reform it, and described the use of a segment of a glass sphere to enlarge letters for weak eyes. His ‘experimental science’ certifies the conclusions of other sciences by experience, as in his study of the rainbow, whose greatest height he measured at about 42 degrees.",
+    "Bacon also insisted that Latin scholars learn Greek, Hebrew and Arabic, since the Latin texts of Aristotle and of the Bible were corrupted by poor translation and copying, and he wrote on grammar and on the nature of signs. He was outspoken against contemporaries, among them Alexander of Hales and a teacher usually identified as Albert the Great, and against teachers of theology who had not studied philosophy. He ended the Opus maius with moral philosophy, the science of salvation and of the right ordering of society, drawing on Aristotle and Seneca.",
+    "His works circulated little in the Middle Ages, though his optics was used by later writers on the subject, and Pierre d’Ailly took his discussion of the size of the Earth and the distance from Spain to India into his Imago mundi (1410), which Christopher Columbus read. A legend of Bacon as a magician grew up, dramatised in Robert Greene’s play Friar Bacon and Friar Bungay (about 1589), with its talking brass head. The Opus maius was first printed by Samuel Jebb in 1733, and nineteenth-century writers hailed Bacon as a lonely forerunner of modern experimental science. Historians now read him as a Franciscan scholar working in the Oxford tradition of Grosseteste, whose idea of experience was broader than modern experiment and whose aims were religious as well as scientific."
+  ],
+  "importantWorks": [
+    {
+      "title": "Opus Majus",
+      "year": 1267,
+      "synopsis": "Written for Pope Clement IV, in seven parts: the causes of error, philosophy and theology, languages, mathematics, optics, experimental science and moral philosophy. It is Bacon’s main statement of how learning should be reformed to serve the Church and Christendom.",
+      "url": "https://archive.org/details/opusmajustransla01baco",
+      "excerpt": "Now there are four chief obstacles in grasping truth, which hinder every man, however learned, and scarcely allow any one to win a clear title to learning, namely, submission to faulty and unworthy authority, influence of custom, popular prejudice, and concealment of our own ignorance accompanied by an ostentatious display of our knowledge. Every man is entangled in these difficulties, every rank is beset."
+    },
+    {
+      "title": "On the Multiplication of Species",
+      "year": 1262,
+      "synopsis": "A treatise, probably written in the early 1260s and sent to the pope with the Opus maius, on how natural agents act by propagating likenesses of themselves through a medium. It is the theoretical basis of Bacon’s optics and his account of physical causation."
+    },
+    {
+      "title": "Opus Minus",
+      "year": 1267,
+      "synopsis": "A shorter work sent to Clement IV to summarise and supplement the Opus maius; it survives only in part. It includes a criticism of the faults of contemporary theological study and material on alchemy."
+    },
+    {
+      "title": "Opus Tertium",
+      "year": 1267,
+      "synopsis": "Written as a further introduction to the Opus maius and Opus minus. It restates his programme of reform and contains most of the autobiographical remarks on which knowledge of his life depends."
+    },
+    {
+      "title": "Letter on the Secret Works of Art and Nature and on the Nullity of Magic",
+      "year": 0,
+      "synopsis": "A short letter, of uncertain date, arguing that art and nature can produce marvels without any help from magic, which he dismisses as fraud. It is known for its imagined machines — ships without rowers, carriages without animals and flying machines — and for a discussion of ways of concealing secrets in writing."
+    },
+    {
+      "title": "Compendium of the Study of Philosophy",
+      "year": 1271,
+      "synopsis": "The opening part of a planned encyclopaedia of the sciences. It denounces the corruption of the Church and the universities and argues again for the study of languages."
+    },
+    {
+      "title": "Compendium of the Study of Theology",
+      "year": 1292,
+      "synopsis": "His last dated work, left unfinished. It returns to the causes of error and contains a developed account of how words and other signs signify."
+    }
+  ]
+}

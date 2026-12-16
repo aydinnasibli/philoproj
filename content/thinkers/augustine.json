@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "abelard",
+      "strength": "medium"
+    },
+    {
       "thinker": "anselm",
       "strength": "strong"
     },
@@ -30,12 +34,52 @@
       "strength": "medium"
     },
     {
+      "thinker": "bonaventure",
+      "strength": "strong"
+    },
+    {
+      "thinker": "camus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "christine-de-pizan",
+      "strength": "medium"
+    },
+    {
       "thinker": "descartes",
       "strength": "weak"
     },
     {
+      "thinker": "duns-scotus",
+      "strength": "medium"
+    },
+    {
+      "thinker": "eriugena",
+      "strength": "strong"
+    },
+    {
+      "thinker": "malebranche",
+      "strength": "strong"
+    },
+    {
+      "thinker": "meister-eckhart",
+      "strength": "strong"
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "strength": "medium"
+    },
+    {
       "thinker": "pascal",
       "strength": "strong"
+    },
+    {
+      "thinker": "roger-bacon",
+      "strength": "medium"
+    },
+    {
+      "thinker": "thomas-more",
+      "strength": "medium"
     },
     {
       "thinker": "william-of-ockham",

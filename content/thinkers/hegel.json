@@ -11,14 +11,43 @@
   "avatarUrl": "/media/portraits/hegel-BuKzrlfDRhVMMhO5KaYouQIoUJsEc0.jpg",
   "networkX": 76.888885,
   "networkY": 70,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "feuerbach",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
+    {
+      "thinker": "adorno",
+      "strength": "strong"
+    },
     {
       "thinker": "de-beauvoir",
       "strength": "medium"
     },
     {
+      "thinker": "derrida",
+      "strength": "medium"
+    },
+    {
       "thinker": "dewey",
+      "strength": "strong"
+    },
+    {
+      "thinker": "du-bois",
+      "strength": "weak"
+    },
+    {
+      "thinker": "fanon",
+      "strength": "medium"
+    },
+    {
+      "thinker": "foucault",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gadamer",
       "strength": "strong"
     },
     {
@@ -30,8 +59,16 @@
       "strength": "strong"
     },
     {
+      "thinker": "marcuse",
+      "strength": "strong"
+    },
+    {
       "thinker": "marx",
       "strength": "strong"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "medium"
     },
     {
       "thinker": "peirce",
@@ -43,6 +80,10 @@
     },
     {
       "thinker": "sartre",
+      "strength": "medium"
+    },
+    {
+      "thinker": "schelling",
       "strength": "medium"
     }
   ],

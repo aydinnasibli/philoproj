@@ -12,7 +12,36 @@
   "networkX": 57.333332,
   "networkY": 58,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "anscombe",
+      "strength": "strong"
+    },
+    {
+      "thinker": "brentano",
+      "strength": "medium"
+    },
+    {
+      "thinker": "duns-scotus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "foot",
+      "strength": "medium"
+    },
+    {
+      "thinker": "giordano-bruno",
+      "strength": "weak"
+    },
+    {
+      "thinker": "grotius",
+      "strength": "weak"
+    },
+    {
+      "thinker": "meister-eckhart",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "Faith and reason cannot truly conflict, because both come from God. An argument that seems to refute the faith must contain a mistake, and philosophy rightly used serves theology rather than threatening it.",
     "God’s existence can be demonstrated from his effects. The ‘five ways’ argue from motion, efficient causation, contingency, degrees of perfection and the order of nature to a first cause that ‘everyone understands to be God’.",

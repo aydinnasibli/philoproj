@@ -1,0 +1,68 @@
+{
+  "slug": "kuhn",
+  "name": "Thomas Kuhn",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1922,
+  "deathYear": 1996,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "The transfer of allegiance from paradigm to paradigm is a conversion experience that cannot be forced.",
+  "shortSummary": "An American physicist turned historian and philosopher of science whose The Structure of Scientific Revolutions (1962) argued that science alternates between long periods of ‘normal’ puzzle-solving under a paradigm and revolutions that replace one paradigm with another.",
+  "avatarUrl": "",
+  "networkX": 97,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Most scientific work is ‘normal science’: solving puzzles within a framework the community takes for granted. Normal science does not aim at novelty or try to test its foundations, and this commitment is what makes detailed, cumulative research possible.",
+    "A paradigm is, at its core, a concrete achievement — a model solution such as Newton’s treatment of planetary motion — that students learn to imitate. In the 1969 Postscript Kuhn separated this sense, ‘exemplars’, from the wider ‘disciplinary matrix’ of shared laws, models and values.",
+    "When anomalies pile up that the paradigm cannot absorb, a field enters crisis, and a revolution may follow in which a new paradigm replaces the old. Science therefore does not grow by steady accumulation alone, as textbooks suggest, but also by ruptures.",
+    "Rival paradigms are ‘incommensurable’: they differ in the problems they count as important, in their standards and in what their key terms mean, so no neutral language or test settles the choice. Kuhn later narrowed this to differences in a theory’s categories, or ‘lexicon’.",
+    "Choice between theories is guided by shared values such as accuracy, consistency, scope, simplicity and fruitfulness, but these do not work as an algorithm, because scientists weigh and apply them differently. Kuhn denied that this made theory choice irrational.",
+    "Observation is shaped by prior training and theory, like a Gestalt switch in perception. After a revolution scientists see the world differently, which Kuhn expressed by saying that they afterwards work ‘in a different world’.",
+    "Science progresses, but not necessarily towards a fixed truth about nature. Kuhn compared its development to Darwinian evolution: later theories solve more puzzles than earlier ones without converging on a final goal.",
+    "The history of science, studied on its own terms rather than as a march towards present knowledge, is evidence for philosophy. This approach, which Kuhn called ‘history for philosophical purposes’, changed how philosophers of science work."
+  ],
+  "biography": [
+    "Thomas Samuel Kuhn was born in Cincinnati, Ohio, on 18 July 1922, the son of Samuel L. Kuhn, an industrial engineer, and Minette Stroock Kuhn; the family was Jewish but not observant. He entered Harvard in 1940, wrote for the student newspaper, the Harvard Crimson, and graduated summa cum laude in physics in 1943. He spent the rest of the Second World War on radar research, first at Harvard’s Radio Research Laboratory under the physicist John Van Vleck and then in Europe. Returning to Harvard, he took a master’s degree in 1946 and a doctorate in 1949, with a thesis in solid-state physics supervised by Van Vleck.",
+    "His direction changed in 1947, when Harvard’s president, James Bryant Conant, asked him to help teach a course for non-scientists built on case histories from the history of science. Preparing material on the origins of seventeenth-century mechanics, Kuhn struggled with Aristotle’s Physics, which seemed full of elementary errors when read with Newtonian assumptions. On a summer day in 1947, as he later recalled, the text suddenly made sense once he read it in its own terms; he took from this the lesson that past science must be understood from inside its own concepts. As a Junior Fellow of Harvard’s Society of Fellows, where W. V. O. Quine was also a member, he turned to the history of science, and he went on to teach general education and history of science at Harvard. His first book, The Copernican Revolution, appeared in 1957.",
+    "In 1956 he moved to the University of California at Berkeley, holding a post in history of science within the philosophy department, and became a full professor in 1961. A year in 1958–59 at the Center for Advanced Study in the Behavioral Sciences at Stanford, among social scientists who disagreed about the basics of their fields, helped him arrive at the notion of a paradigm. The Structure of Scientific Revolutions was published in 1962 as a volume of the International Encyclopedia of Unified Science, a logical empiricist series edited by Otto Neurath and Rudolf Carnap. In its preface Kuhn acknowledged debts to the historians Alexandre Koyré, Émile Meyerson, Hélène Metzger and Anneliese Maier, to Jean Piaget, Gestalt psychology, Quine and Ludwik Fleck.",
+    "In 1964 he left Berkeley for Princeton University, as professor of philosophy and history of science. In July 1965 an International Colloquium in the Philosophy of Science at Bedford College, London, set his work against Karl Popper’s; the papers, with Kuhn’s replies, appeared in 1970 as Criticism and the Growth of Knowledge, edited by Imre Lakatos and Alan Musgrave. Lakatos charged that on Kuhn’s account theory change was a matter of ‘mob psychology’. The second edition of Structure (1970) added a Postscript dated 1969, which answered critics, including Margaret Masterman’s complaint that he had used ‘paradigm’ in many different senses.",
+    "Kuhn continued to work as a historian. Black-Body Theory and the Quantum Discontinuity, 1894–1912 (1978) argued that Max Planck had not introduced a discontinuous quantum in 1900, and that the idea came later, through the work of Einstein and Paul Ehrenfest. In 1979 he moved to the Massachusetts Institute of Technology, where he was appointed Laurance S. Rockefeller Professor of Philosophy in 1983; he received the History of Science Society’s George Sarton Medal in 1982 and became emeritus in 1991. He married Kathryn Muhs, with whom he had three children; the marriage ended in divorce, and he later married Jehane Barton Burns. Diagnosed with cancer of the throat and bronchial tubes in 1994, he died in Cambridge, Massachusetts, on 17 June 1996 with a book on scientific development and concept acquisition still unfinished.",
+    "Structure describes a cycle. A mature science is organised by a paradigm, an achievement that defines legitimate problems and methods for a community of practitioners. Normal science extends and refines the paradigm by solving puzzles, and failures are blamed on the scientist rather than the theory. Persistent anomalies, however, can produce a crisis; a rival paradigm may then win over the community, as Lavoisier’s chemistry and Einstein’s physics did. Because the old and new paradigms are incommensurable, the change cannot be forced by logic and evidence alone, and textbooks later rewrite history so that the revolution looks like a cumulative step.",
+    "Critics took Kuhn to be saying that science is irrational and that truth is relative to a paradigm. He resisted both readings. In ‘Objectivity, Value Judgment, and Theory Choice’ (1973, published 1977) he argued that shared values guide theory choice without fixing it, and in his later work he recast incommensurability as a local failure of translation between theories whose categories divide the world differently. He came to describe his position as a kind of ‘post-Darwinian Kantianism’, in which the categories through which we know the world are real but can change over time.",
+    "Structure became one of the most cited academic books of the twentieth century, and ‘paradigm shift’ passed into ordinary speech. Together with Paul Feyerabend, Lakatos and others, he moved philosophy of science away from the logical analysis of finished theories towards the study of how science develops historically. His work also encouraged the sociology of scientific knowledge, though Kuhn objected to the more radical claims of its ‘strong programme’. His later essays were collected as The Road Since Structure (2000), edited by James Conant and John Haugeland."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Structure of Scientific Revolutions",
+      "year": 1962,
+      "synopsis": "Argues that science develops through periods of normal science under a paradigm, crises brought on by anomalies, and revolutions in which incommensurable paradigms replace one another. The second edition of 1970 added a Postscript distinguishing paradigms as exemplars from the wider disciplinary matrix."
+    },
+    {
+      "title": "The Copernican Revolution",
+      "year": 1957,
+      "synopsis": "A history of planetary astronomy from antiquity to Newton, subtitled Planetary Astronomy in the Development of Western Thought. It treats the move from an Earth-centred to a Sun-centred cosmos as a change in a whole view of the world, not only in astronomy, and anticipates themes of Structure."
+    },
+    {
+      "title": "Logic of Discovery or Psychology of Research?",
+      "year": 1970,
+      "synopsis": "Kuhn’s paper for the 1965 London colloquium, published in Criticism and the Growth of Knowledge. It compares his view with Popper’s, arguing that testing of fundamentals is rare and that normal science, not constant refutation, is what distinguishes science."
+    },
+    {
+      "title": "The Essential Tension",
+      "year": 1977,
+      "synopsis": "A collection of his historical and philosophical essays. The title essay argues that science needs both a firm tradition and openness to innovation, and ‘Objectivity, Value Judgment, and Theory Choice’ explains how shared values guide, without determining, choices between theories."
+    },
+    {
+      "title": "Black-Body Theory and the Quantum Discontinuity, 1894–1912",
+      "year": 1978,
+      "synopsis": "A detailed historical study of the origins of quantum theory. It argues that Planck did not intend a physical discontinuity in his work of 1900, and that the quantum discontinuity entered physics through Einstein and Ehrenfest."
+    },
+    {
+      "title": "The Road Since Structure",
+      "year": 2000,
+      "synopsis": "A posthumous collection of his philosophical essays from 1970 to 1993, with an autobiographical interview, edited by James Conant and John Haugeland. It shows his later account of incommensurability as a matter of differing conceptual categories, or lexicons."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "zeno-of-elea",
+  "name": "Zeno of Elea",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -490,
+  "deathYear": -430,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "If things are a many, they must be both small and great, so small as not to have any magnitude at all, and so great as to be infinite.",
+  "shortSummary": "A Greek philosopher from Elea in southern Italy, pupil of Parmenides, who defended his teacher’s view that reality is one and changeless with paradoxes such as the Achilles and the Arrow. Aristotle called him the inventor of dialectic, and his puzzles about infinity and motion are still discussed.",
+  "avatarUrl": "",
+  "networkX": 19.6889,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aristotle",
+      "strength": "medium"
+    },
+    {
+      "thinker": "bergson",
+      "strength": "weak"
+    },
+    {
+      "thinker": "democritus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "gorgias",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    },
+    {
+      "thinker": "russell",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Zeno defended Parmenides’ claim that what is, is one and unchanging, not by arguing for it directly but by showing that his opponents’ belief in many things and in motion leads to absurdities. In Plato’s Parmenides he presents his book as turning the ridicule back on those who mocked his teacher.",
+    "If there are many things, he argued, they must be both so small as to have no size and so large as to be infinite, and both limited and unlimited in number, since between any two things there will always be others. These arguments expose the puzzles of dividing a magnitude without end.",
+    "In the Dichotomy, a runner can never finish a course, because he must first reach the half-way point, then the half-way point of what remains, and so on without end. Completing infinitely many stages in a finite time seemed impossible.",
+    "In the Achilles, the fastest runner can never overtake the slowest if it has a head start, since he must first reach the point it started from, by which time it has moved on. The argument has the structure of the Dichotomy but makes the endless regress vivid.",
+    "In the Arrow, a flying arrow is at rest, because at every instant it occupies a space exactly equal to itself, and what does so is not moving. The puzzle asks how motion can be made up of motionless moments.",
+    "In the Moving Rows, or Stadium, rows of bodies passing one another in opposite directions are made to show that half a given time equals its double. Its point is still debated; it may be aimed at the idea that space and time consist of smallest indivisible units.",
+    "Aristotle called Zeno the inventor of dialectic: the method of taking an opponent’s premises and deriving contradictory consequences from them. This form of argument by reduction to absurdity became a basic tool of philosophy and mathematics.",
+    "The paradoxes have drawn answers for some 2,400 years, from Aristotle’s distinction between potential and actual infinity to the nineteenth-century mathematics of limits and the continuum. Whether that mathematics dissolves every version of them is still argued over."
+  ],
+  "biography": [
+    "Zeno was born at Elea, later called Velia, a Greek colony on the west coast of southern Italy founded around 540 BC by settlers from Phocaea in Asia Minor. Almost everything known of his life comes from a few late or literary sources. Diogenes Laertius, probably writing in the third century AD, reports from the chronographer Apollodorus that he was the son of Teleutagoras and the adopted son of Parmenides, Elea’s leading philosopher, whose pupil and close associate he was. His dates are uncertain: Plato’s dialogue Parmenides makes him nearly forty when Socrates was very young, which points to a birth around 490 BC, while Apollodorus placed his prime in the 79th Olympiad (464–461 BC).",
+    "In the Parmenides Plato describes Parmenides and Zeno visiting Athens for the festival of the Great Panathenaea and staying with Pythodorus outside the city wall in the Kerameikos. Parmenides is about sixty-five; Zeno is tall and good-looking and said to have been Parmenides’ beloved. Zeno reads from his book, and the young Socrates questions him. Whether the meeting took place is disputed, but other sources also put Zeno in Athens: Plutarch says that Pericles heard him, and the Platonic Alcibiades I, whose authenticity is doubted, says that Pythodorus and Callias each paid him a hundred minas for his teaching.",
+    "In the same dialogue Zeno says that he wrote the book when young, out of love of controversy, to defend Parmenides against those who ridiculed the claim that all is one, and that it was copied and circulated without his consent. Proclus, the fifth-century Neoplatonist, knew a work under Zeno’s name containing forty arguments. Only a few sentences survive word for word, mostly quoted by Simplicius in his sixth-century commentary on Aristotle’s Physics; the arguments about motion are known chiefly from Aristotle’s summaries.",
+    "Zeno was also remembered as a man of action. The geographer Strabo says that Elea was well governed thanks to Parmenides and Zeno. Diogenes Laertius gathers conflicting stories that Zeno plotted against a tyrant, named as Nearchus or Diomedon, and was arrested; under questioning he named the tyrant’s own friends as his accomplices, and then, in different versions, bit the tyrant’s ear, bit off his own tongue and spat it at him, or was pounded to death in a mortar. How much truth these stories contain cannot be known, and the date of his death, conventionally put about 430 BC, is unknown.",
+    "Zeno did not argue directly that reality is one. He took his opponents’ assumption — that there are many things, or that things move — and drew contradictory consequences from it, the procedure that led Aristotle, according to Diogenes Laertius, to call him the inventor of dialectic. Plato says the book’s first argument was that if things are many they must be both like and unlike, which is impossible. The surviving fragments argue that if there are many things, each must have some size, and so parts with size, and those parts further parts without end; things are then both so small as to have no size and so large as to be infinite. Again, many things must be just as many as they are, and so finite in number, yet between any two there will always be others, so they are infinite in number.",
+    "Aristotle reports four arguments against motion in Physics VI. In the Dichotomy a moving body can never reach its goal, because it must first reach the half-way point, then the half-way point of the remainder, and so on without end. In the Achilles the fastest runner can never overtake the slowest, because the pursuer must first reach the point from which the pursued started. In the Arrow a flying arrow is at rest, since at every instant it occupies a space equal to itself. In the Moving Rows, or Stadium, bodies passing one another in opposite directions are made to show that half a time is equal to its double. Zeno also argued that if everything that exists is in a place, the place too must be in a place, and so on without end. Paul Tannery and John Burnet held that his target was a Pythagorean theory of things built from units, but most scholars now think he was turning common assumptions against themselves.",
+    "His influence was immediate. Melissus of Samos carried on the Eleatic case, and Aristotle suggests that Leucippus and Democritus posited indivisible bodies partly to escape arguments from endless division. Gorgias’ On What Is Not is often read as imitating Eleatic reasoning of Zeno’s kind. Plato’s Parmenides sets him at the start of its long dialectical exercise, and Aristotle answered the motion paradoxes in the Physics: distance and time are alike infinitely divisible, and the infinitely many parts of a line exist only potentially until someone divides it. Against the Arrow he denied that time is composed of indivisible ‘nows’.",
+    "Pierre Bayle’s Historical and Critical Dictionary (1697) gave Zeno a long article, and Hegel treated him as the beginner of dialectic. In the nineteenth century the work of Cauchy, Weierstrass and Cantor on limits, convergent series and the continuum showed precisely how infinitely many intervals can add up to a finite length. Bertrand Russell, in The Principles of Mathematics (1903), accepted that the arrow is at rest at each instant but argued that motion is simply being in different places at different times. Henri Bergson drew the opposite lesson: the paradoxes arise from treating motion as a series of positions, when it is undivided. Whether mathematics answers every version, especially the question of how infinitely many acts can be completed, is still debated."
+  ],
+  "importantWorks": [
+    {
+      "title": "Book of Arguments against Plurality and Motion",
+      "year": 0,
+      "synopsis": "Zeno’s only certainly genuine work, untitled and surviving in a handful of fragments and in reports by Plato, Aristotle and Simplicius. It defended Parmenides by deriving contradictions from the assumption that there are many things, and apparently included the arguments against motion, such as the Achilles and the Arrow, that Aristotle summarises.",
+      "url": "https://www.gutenberg.org/ebooks/67097",
+      "excerpt": "If things are a many, they must be just as many as they are, and neither more nor less. Now, if they are as many as they are, they will be finite in number. If things are a many, they will be infinite in number; for there will always be other things between them, and others again between these. And so things are infinite in number."
+    }
+  ]
+}

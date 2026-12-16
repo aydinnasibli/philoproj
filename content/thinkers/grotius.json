@@ -1,0 +1,88 @@
+{
+  "slug": "grotius",
+  "name": "Hugo Grotius",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1583,
+  "deathYear": 1645,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "The Law of Nature is so unalterable, that it cannot be changed even by God himself.",
+  "shortSummary": "A Dutch jurist, humanist scholar and theologian who escaped life imprisonment in a book chest and wrote On the Law of War and Peace (1625). His account of natural law, rights and the just limits of war laid the foundations of modern natural law theory and international law.",
+  "avatarUrl": "",
+  "networkX": 58.8611,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hobbes",
+      "strength": "weak"
+    },
+    {
+      "thinker": "locke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "rousseau",
+      "strength": "weak"
+    },
+    {
+      "thinker": "vico",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Natural law is a dictate of right reason, showing whether an act is morally base or necessary by its agreement or disagreement with rational and social human nature. It binds every people, whatever their religion or laws, and so can govern relations between states.",
+    "Natural law would keep some validity even if one granted, what Grotius called the utmost wickedness, that there is no God. This ‘etiamsi daremus’ passage did not deny God’s authority, but it made the content of morality something reason can work out without revelation.",
+    "Against the ancient sceptic Carneades, who held that justice is either non-existent or folly, Grotius argued that humans naturally desire peaceful, ordered society. The basic duties of justice — to respect others’ property, keep promises and make good damage — follow from that sociability.",
+    "War is not outside law. A war is just only if it pursues a right that has been violated, and Grotius named three just causes: defence, the recovery of what is owed, and punishment. Fear of a neighbour’s growing power is not enough.",
+    "Even in a just war not everything is permitted. Book III of On the Law of War and Peace urges ‘moderation’: sparing women, children, prisoners and others who take no part in fighting, and limiting destruction — an early source of the modern laws of war.",
+    "A right is a ‘moral quality’ belonging to a person, enabling them to have or do something justly. Treating rights as powers held by individuals, which can be transferred by agreement, became central to later theories of property, contract and political authority.",
+    "The sea cannot be owned, because it cannot be occupied or exhausted, so every nation is free to sail it and trade with every other. Written for the Dutch East India Company against Portuguese claims, Mare Liberum began a lasting debate on the law of the sea.",
+    "A people can transfer sovereignty wholly to a ruler, as an individual could sell himself into slavery, and so subjects generally have no right to resist. Rousseau attacked this argument in The Social Contract as deriving right from fact."
+  ],
+  "biography": [
+    "Huig de Groot, Latinised as Hugo Grotius, was born in Delft on 10 April 1583, Easter Sunday, into a prosperous and learned family of the town’s governing class. His father, Jan de Groot, served as burgomaster of Delft and as a curator of the University of Leiden. A precocious Latin poet, Hugo entered Leiden in 1594, aged eleven, and studied there under the classical scholar Joseph Scaliger. In 1598 he accompanied the statesman Johan van Oldenbarnevelt on an embassy to Henry IV of France, who, according to a well-known story, called him ‘the miracle of Holland’; during the visit he took a law degree at the University of Orléans. Back in The Hague he became an advocate in 1599 and in 1601 was appointed historiographer of the States of Holland.",
+    "His clients soon included Oldenbarnevelt, Prince Maurice of Nassau and the Dutch East India Company. In February 1603 the Company’s captain Jacob van Heemskerck seized the Portuguese carrack Santa Catarina in the Strait of Singapore, and Grotius wrote a long defence of the prize, now known as De Jure Praedae (On the Law of Prize and Booty), around 1604–06. It was not published in his lifetime, but its twelfth chapter appeared anonymously as Mare Liberum (The Freedom of the Seas), dated 1609. In 1607 he became advocate-fiscal, the chief public prosecutor, of Holland, in 1608 he married Maria van Reigersberch, and in 1613 he became pensionary of Rotterdam, with a seat in the States of Holland.",
+    "The Dutch Reformed Church was then split between the Remonstrants, followers of Jacobus Arminius, who softened the doctrine of predestination, and their strict Calvinist opponents. Grotius and Oldenbarnevelt supported toleration of the Remonstrants and defended the authority of the States of Holland over church affairs. Maurice took the other side, and on 29 August 1618 Oldenbarnevelt, Grotius and Rombout Hoogerbeets were arrested. The Synod of Dort condemned the Remonstrants; Oldenbarnevelt was beheaded on 13 May 1619, and Grotius was sentenced to life imprisonment in Loevestein castle. Allowed books, he wrote there a Dutch verse treatise on the truth of Christianity and his Introduction to the Jurisprudence of Holland. On 22 March 1621 he escaped hidden in a chest used to carry his books, a plan arranged by Maria, and fled by way of Antwerp to Paris.",
+    "In Paris he received a pension from Louis XIII, to whom he dedicated On the Law of War and Peace, published there in 1625. In 1631 he returned to Holland hoping to be allowed to stay, but the authorities would not pardon him, and in 1632 he left for Hamburg. In 1634 he entered the service of Sweden under the chancellor Axel Oxenstierna, and from 1635 he was Swedish ambassador in Paris. Much of his energy went into biblical commentary and plans to reunite the divided Christian churches. Recalled in 1645, he travelled to Stockholm; on the return voyage in August his ship was wrecked on the Pomeranian coast, and he reached Rostock exhausted and ill. He died there on 28 August 1645 and was buried in the Nieuwe Kerk in Delft.",
+    "On the Law of War and Peace opens with a challenge from the ancient sceptic Carneades, who argued that law is made for advantage and that justice is either non-existent or folly. Grotius replied that humans have a desire for peaceful society ordered by reason, and that natural law grows from this sociability: to abstain from what belongs to others, to return what we hold of theirs, to keep promises, to make good damage done by our fault, and to accept punishment that is deserved. This law would retain some validity, he wrote, even if we granted — what cannot be granted without the utmost wickedness — that there is no God. Natural law is fixed: as God cannot make two and two other than four, he cannot make what is evil in itself not evil. Beside it stand the voluntary laws made by God and by human beings, including the law of nations, which rests on the consent of peoples.",
+    "On this basis Grotius treated war as a legal relation. Where there is no court, force may be used to pursue a right, but only for a just cause — defence, the recovery of property or debts, or punishment — and only within limits. He set out a theory of rights as moral qualities of persons, explained property as arising from an original common ownership through agreement, and discussed contracts, treaties and embassies. In Book III he distinguished what the law of nations merely permits from what justice and humanity require, pleading for restraint towards non-combatants. His politics were cautious: sovereignty could be transferred entirely to a ruler, and resistance was allowed only in extreme cases.",
+    "The book went through many editions. Samuel Pufendorf built his natural law system on it, and Jean Barbeyrac, whose annotated French translation appeared in 1724, presented Grotius as the thinker who had made a modern science of morality possible. Locke recommended him for a gentleman’s education, and Adam Smith called him the first to attempt a system of the principles that should underlie the laws of all nations. Rousseau and Kant criticised him for justifying existing power and for giving war a legal cover. Mare Liberum provoked John Selden’s reply Mare Clausum (1635), and his Truth of the Christian Religion was translated into many languages. Later lawyers called him the father of international law; historians now debate how far he broke with the scholastic natural law tradition of Aquinas and the Spanish theologians and how far he continued it."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Law of War and Peace",
+      "year": 1625,
+      "synopsis": "His major work, in three books. It grounds a natural law binding on all peoples in human sociability and right reason, sets out a theory of rights, property and contract, and asks when war is just and how it may justly be fought.",
+      "url": "https://www.gutenberg.org/ebooks/46564",
+      "excerpt": "Now the Law of Nature is so unalterable, that it cannot be changed even by God himself. For although the power of God is infinite, yet there are some things, to which it does not extend. Because the things so expressed would have no true meaning, but imply a contradiction. Thus two and two must make four, nor is it possible to be otherwise; nor, again, can what is really evil not be evil."
+    },
+    {
+      "title": "The Freedom of the Seas",
+      "year": 1609,
+      "synopsis": "Published anonymously, it argues that the ocean cannot be owned by any nation and that the Portuguese had no right to exclude the Dutch from the East Indies trade. It began a long debate on the law of the sea.",
+      "url": "https://www.gutenberg.org/ebooks/75962",
+      "excerpt": "My intention is to demonstrate briefly and clearly that the Dutch—that is to say, the subjects of the United Netherlands—have the right to sail to the East Indies, as they are now doing, and to engage in trade with the people there. I shall base my argument on the following most specific and unimpeachable axiom of the Law of Nations, called a primary rule or first principle, the spirit of which is self-evident and immutable, to wit: Every nation is free to travel to every other nation, and to trade with it."
+    },
+    {
+      "title": "Commentary on the Law of Prize and Booty",
+      "year": 1604,
+      "synopsis": "Written about 1604–06 to justify the Dutch East India Company’s seizure of the Santa Catarina, it already sets out rules of natural law and a theory of just war. Apart from the chapter issued as Mare Liberum, it was unknown until the manuscript was rediscovered in 1864, and it was first published in 1868."
+    },
+    {
+      "title": "The Truth of the Christian Religion",
+      "year": 1627,
+      "synopsis": "A short defence of Christianity against pagans, Jews and Muslims, resting on arguments any reasonable person could accept rather than on the doctrines dividing the churches. First written in Dutch verse in Loevestein and published in 1622, then in Latin prose, it became his most widely translated book."
+    },
+    {
+      "title": "Introduction to the Jurisprudence of Holland",
+      "year": 1631,
+      "synopsis": "Written in Loevestein, it gave the first systematic account of the law of Holland, combining Roman law with Dutch custom in Dutch prose. It remained an authority on Roman-Dutch law for centuries, including in South Africa."
+    },
+    {
+      "title": "On the Power of Sovereigns concerning Religious Affairs",
+      "year": 1647,
+      "synopsis": "Written in the years of the Remonstrant controversy and published after his death, it argues that the civil sovereign, not the clergy, holds authority over the public affairs of the church, as a means of keeping religious peace."
+    }
+  ]
+}

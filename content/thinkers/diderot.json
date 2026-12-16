@@ -1,0 +1,92 @@
+{
+  "slug": "diderot",
+  "name": "Denis Diderot",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1713,
+  "deathYear": 1784,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "What has never been put in question, has not been proved.",
+  "shortSummary": "A French writer and philosopher, the son of a cutler from Langres, who edited the Encyclopédie, the central collective work of the French Enlightenment. In dialogues mostly published after his death, such as D’Alembert’s Dream and Rameau’s Nephew, he developed a materialist account of life and mind.",
+  "avatarUrl": "",
+  "networkX": 71.1852,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hegel",
+      "strength": "medium"
+    },
+    {
+      "thinker": "marx",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Sensitivity is a general property of matter, so life and thought can arise from matter organised in the right way. This let Diderot explain living and thinking beings without appeal to an immaterial soul or a creator.",
+    "The Encyclopédie was meant to gather the knowledge of its age, including the skills of craftsmen, and to ‘change the common way of thinking’. Its cross-references allowed it to criticise church and state indirectly, under the eyes of the censors.",
+    "Our ideas depend on the bodies and senses we happen to have. In the Letter on the Blind a man born blind forms different ideas of morality and of God, which tells against innate ideas and against proofs of God drawn from the visible beauty of the world.",
+    "Order in nature need not point to a designer. In Saunderson’s invented deathbed speech the world we see is what remains after countless ill-formed combinations of matter perished, and Diderot later suggested that species themselves change over time.",
+    "Doubt is where inquiry begins: ‘What has never been put in question, has not been proved.’ In the same book he defended the passions against moralists who condemned them, arguing that strong passions alone can raise the soul to great things.",
+    "Natural science advances through observation and experiment guided by bold conjecture rather than through abstract mathematics, he argued in Thoughts on the Interpretation of Nature. He looked to chemistry and the study of living things, more than to mechanics, as models for understanding nature.",
+    "Morality should answer to human nature rather than to religious codes. The Supplement to Bougainville’s Voyage sets Tahitian freedom against Christian sexual morals, while Rameau’s Nephew leaves unresolved the conflict between virtue, self-interest and genius.",
+    "No one receives from nature the right to command others, his article ‘Political Authority’ argued; power rests on consent. In late writings for Raynal’s History of the Two Indies he attacked slavery and European colonial rule."
+  ],
+  "biography": [
+    "Denis Diderot was born on 5 October 1713 in Langres, a cathedral town in Champagne, the eldest surviving child of Didier Diderot, a prosperous master cutler, and Angélique Vigneron. He was taught by the Jesuits at the college in Langres and in 1726 received the tonsure with a view to a career in the Church. Around 1728 he went to Paris; the details of his studies are uncertain, but he took a university degree in 1732 and then studied theology at the Sorbonne. He gave up both the Church and an apprenticeship with an attorney, and for about a decade lived precariously as a tutor, hack writer and translator.",
+    "In 1743 he married Antoinette Champion, a poor linen worker, against his father’s wishes; his father had him confined in a monastery, from which he escaped. Of their children only a daughter, Marie-Angélique, born in 1753, survived to adulthood. In 1745 he published a free translation of Shaftesbury’s Inquiry Concerning Virtue or Merit with notes of his own, and he became friends with Jean-Jacques Rousseau and Étienne Bonnot de Condillac. His anonymous Philosophical Thoughts (1746) were ordered to be burned by the Parlement of Paris. After the Letter on the Blind (1749) he was arrested on 24 July 1749 and held at Vincennes until 3 November; Rousseau later said that he conceived the ideas of his first Discourse while walking there to visit him.",
+    "In 1745 the publisher André-François Le Breton had planned a French translation of Ephraim Chambers’ Cyclopaedia; in 1747 Diderot and the mathematician Jean le Rond d’Alembert became its editors, and it grew into a new work, the Encyclopédie, or Reasoned Dictionary of the Sciences, Arts and Trades. The first volume appeared in 1751. Publication was suspended in 1752 and resumed; but after Helvétius’s materialist On the Mind (1758) d’Alembert withdrew, and in 1759 the royal privilege was revoked and Pope Clement XIII condemned the work. Diderot carried on in semi-secrecy. The last ten volumes of text appeared together in 1765, making seventeen in all, and the last of eleven volumes of plates in 1772. In 1764 he discovered that Le Breton had secretly cut passages from the proofs.",
+    "Alongside this labour he wrote Thoughts on the Interpretation of Nature (1753) and two plays, The Natural Son (1757) and The Father of the Family (1758), with essays arguing for a serious ‘bourgeois drama’; his friendship with Rousseau ended in 1757–58. From 1759 he reviewed the Paris Salon exhibitions for Friedrich Melchior Grimm’s Correspondance littéraire, a manuscript newsletter for subscribers at European courts, and began his long correspondence with Sophie Volland. His most original works — The Nun, Rameau’s Nephew, D’Alembert’s Dream, the Supplement to Bougainville’s Voyage, Jacques the Fatalist — he kept in manuscript or circulated privately; they were printed only after his death.",
+    "In 1765 Catherine II of Russia bought his library, leaving it in his use for life and paying him as its librarian. In 1773–74 he travelled to St Petersburg by way of The Hague, spent about five months in conversation with the empress, and wrote for her critical observations on her Instruction (Nakaz) for a new legal code. In his last years he contributed anonymous passages, many attacking slavery and colonial rule, to the abbé Raynal’s History of the Two Indies. He died in Paris on 31 July 1784, five months after Sophie Volland, and was buried in the church of Saint-Roch.",
+    "Diderot moved from the deism of the Philosophical Thoughts to a thoroughgoing materialism. The Letter on the Blind argued that our ideas, even of morality and God, depend on the senses we happen to have, and gave the blind mathematician Nicholas Saunderson an invented deathbed speech in which the apparent order of nature is what remains after countless ill-formed beings perished. In D’Alembert’s Dream he proposed that sensitivity is a general property of matter, so that life and thought arise from matter suitably organised, without soul or creator, and that species change over time. He preferred experiment to abstract mathematics, and meant the Encyclopédie, with its articles on crafts and its subversive cross-references, to ‘change the common way of thinking’.",
+    "His ethics and politics were naturalistic and wary of authority. His article ‘Political Authority’ (1751) denied that nature gives anyone the right to command others; the Supplement to Bougainville’s Voyage set Tahitian sexual morals against European Christian ones; Rameau’s Nephew pits a moralising philosopher against a brilliant parasite who sees society as a pantomime of flattery, without deciding between them. In aesthetics he defined beauty as the perception of relations, and the Paradox of the Actor argued that great actors work through judgement rather than feeling.",
+    "In his lifetime Diderot was known chiefly as editor of the Encyclopédie, which made him, with Voltaire, a leader of the philosophes. His standing as a thinker grew as the manuscripts appeared. Rameau’s Nephew was first printed in Goethe’s German translation in 1805, and Hegel used it in the Phenomenology of Spirit (1807) as the image of a cultured mind divided against itself; the autograph manuscript surfaced only in 1890. Marx named Diderot as his favourite prose writer. Modern scholarship treats him as a philosopher of materialism and the life sciences as well as a writer of unusual range."
+  ],
+  "importantWorks": [
+    {
+      "title": "Encyclopédie",
+      "year": 1751,
+      "synopsis": "The Encyclopédie, or Reasoned Dictionary of the Sciences, Arts and Trades, edited by Diderot (with d’Alembert until 1758) in seventeen volumes of text and eleven of plates, 1751–1772. It gave the trades the same attention as the sciences and became the chief vehicle of the French Enlightenment."
+    },
+    {
+      "title": "Rameau’s Nephew",
+      "year": 1805,
+      "synopsis": "A dialogue, written and revised from about 1761 into the 1770s, between a philosopher and the composer Rameau’s nephew, a gifted parasite who mimics and mocks the society that feeds him. It explores genius, morality and dependence without resolving them, and first appeared in Goethe’s German translation in 1805.",
+      "url": "https://www.gutenberg.org/ebooks/22797",
+      "excerpt": "Now I will not take your uncle Rameau for an instance; he is harsh, he is brutal, he has no humanity, he is a miser, he is a bad father, bad husband, bad uncle; but it has never been settled that he is particularly clever, that he has advanced his art, or that there will be any talk of his works ten years hence."
+    },
+    {
+      "title": "D’Alembert’s Dream",
+      "year": 1830,
+      "synopsis": "Three dialogues written in 1769 in which d’Alembert, Julie de Lespinasse and the physician Théophile de Bordeu discuss how sensitive matter becomes living and thinking, how the self holds together, and how species change. The fullest statement of Diderot’s materialism, printed in 1830."
+    },
+    {
+      "title": "Letter on the Blind",
+      "year": 1749,
+      "synopsis": "Starting from the experience of the blind, it argues that ideas, morality and belief in God depend on the senses, and ends with an invented deathbed speech by the blind mathematician Nicholas Saunderson against the argument from design. It led to Diderot’s imprisonment at Vincennes.",
+      "url": "https://archive.org/details/diderotsearlyphi010275mbp"
+    },
+    {
+      "title": "Philosophical Thoughts",
+      "year": 1746,
+      "synopsis": "Short numbered reflections, partly a reply to Pascal, defending the passions, doubt and natural religion against superstition and atheism alike. Diderot’s first original book, burned by order of the Parlement of Paris.",
+      "url": "https://archive.org/details/diderotsearlyphi010275mbp",
+      "excerpt": "People are for ever declaiming against the passions; they attribute to them all the pains that man endures, and forget that they are also the source of all his pleasures. It is an ingredient in man's constitution which cannot sufficiently be blessed and banned. It is considered as an affront to reason if one ventures to say a word in favour of its rivals; yet it is passions alone, and strong passions, that can elevate the soul to great things. Without them, there is no sublime, either in morality or in achievement; the fine arts return to puerility, and virtue becomes a pettifogging thing."
+    },
+    {
+      "title": "Thoughts on the Interpretation of Nature",
+      "year": 1753,
+      "synopsis": "Aphorisms on scientific method that favour experiment and conjecture over abstract mathematics and look to the study of living things. They contain early hints of his later transformist and materialist views."
+    },
+    {
+      "title": "Supplement to Bougainville’s Voyage",
+      "year": 1796,
+      "synopsis": "A dialogue written in 1772 around Bougainville’s account of Tahiti, in which a Tahitian, Orou, questions a European chaplain’s morals. It contrasts natural and conventional morality and condemns colonial conquest; published after Diderot’s death."
+    },
+    {
+      "title": "Jacques the Fatalist",
+      "year": 1796,
+      "synopsis": "A comic novel, influenced by Sterne’s Tristram Shandy, in which a servant who believes that everything is ‘written up above’ travels with his master while the narrator interrupts and teases the reader. It plays out the problem of determinism and freedom; published in book form in 1796."
+    }
+  ]
+}

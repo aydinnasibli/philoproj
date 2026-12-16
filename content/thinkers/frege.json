@@ -11,15 +11,36 @@
   "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
   "networkX": 84.22222,
   "networkY": 78,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "carnap",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
+    {
+      "thinker": "anscombe",
+      "strength": "medium"
+    },
+    {
+      "thinker": "austin",
+      "strength": "weak"
+    },
     {
       "thinker": "husserl",
       "strength": "weak"
     },
     {
+      "thinker": "quine",
+      "strength": "weak"
+    },
+    {
       "thinker": "russell",
       "strength": "strong"
+    },
+    {
+      "thinker": "whitehead",
+      "strength": "weak"
     },
     {
       "thinker": "wittgenstein",

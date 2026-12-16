@@ -1,0 +1,60 @@
+{
+  "slug": "anaximenes",
+  "name": "Anaximenes",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -586,
+  "deathYear": -526,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Just as our soul, being air, holds us together, so do breath and air encompass the whole world.",
+  "shortSummary": "The third of the early philosophers of Miletus, an associate of Anaximander, who held that everything is made of air. He explained how air becomes fire, water, earth and stone by thinning and thickening — the first known account of a single mechanism of natural change.",
+  "avatarUrl": "",
+  "networkX": 9.6667,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "anaxagoras",
+      "strength": "medium"
+    },
+    {
+      "thinker": "democritus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "heraclitus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "xenophanes",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Everything is made of one underlying stuff, air, which is infinite and always in motion. Unlike Anaximander’s indefinite ‘boundless’, air is a definite substance, and that is what allowed Anaximenes to say how other things come from it.",
+    "Air changes by rarefaction and condensation: thinned, it becomes fire; thickened, it becomes wind, cloud, water, earth and stone. Differences of kind are explained by differences in degree of density, the first known theory of a single process behind all material change.",
+    "He supported the theory from experience: breath through relaxed lips feels warm, through pressed lips cold, so heat goes with rarity and cold with density. He is the first thinker known to have backed a theory of change with an observation anyone can repeat.",
+    "The world is like a living body. As the soul, which is air, holds a person together, so breath and air surround the cosmos, linking the life of the individual to the order of the whole.",
+    "The earth is flat and rides on the air beneath it, staying in place because its broad surface covers the air like a lid. Anaxagoras, Leucippus and Democritus kept this explanation of the earth’s stability.",
+    "The sun, moon and stars are fiery bodies formed from moisture rising from the earth. They do not pass under the earth but turn around it like a felt cap around the head, and the sun is hidden at night behind the earth’s higher parts.",
+    "Weather and earthquakes have natural causes: lightning is wind bursting from clouds, the rainbow is sunlight falling on dense cloud, and earthquakes happen when the earth cracks as it dries. These explanations replace the actions of gods with the workings of air.",
+    "Air itself is divine, and the gods come from air rather than air from the gods. Anaximenes did not deny the gods but placed them within nature, as products of the one stuff."
+  ],
+  "biography": [
+    "Anaximenes, son of Eurystratus, was a citizen of Miletus, the Greek trading city on the coast of Ionia in Asia Minor that had already produced Thales and Anaximander. Almost nothing is known of his life. Theophrastus, Aristotle’s pupil and successor, described him as an ‘associate’ of Anaximander, and later writers turned this into a relation of master and pupil; Diogenes Laertius adds that some made him a pupil of Parmenides, which the dates rule out. Even the dates are uncertain. They go back to the Hellenistic chronicler Apollodorus, whose figures reached Diogenes in a garbled form: he has Anaximenes born in the 63rd Olympiad (528–525 BC) and dying around the capture of Sardis (about 546 BC), which cannot be right as it stands. Scholars usually reverse the two, placing his prime around the fall of Sardis and his death around 528 BC.",
+    "He lived through a change of masters in Ionia. Miletus had dealt with the kings of Lydia for generations; when Cyrus of Persia took Sardis and overthrew Croesus, the Ionian cities passed under Persian rule, though Herodotus reports that Miletus alone obtained the terms it had held under Lydia. Nothing is recorded of any public career, travels or family of Anaximenes, or of how he died. Diogenes Laertius preserves two letters from Anaximenes to Pythagoras, but they are later forgeries.",
+    "What is known is that he wrote a book, which Diogenes says was in ‘simple and unaffected Ionic’, one of the earliest works of Greek prose. It is lost. Theophrastus read it and wrote a separate study of Anaximenes, and our knowledge comes from later writers who drew on him: Simplicius, Hippolytus and Aetius, together with remarks in Aristotle, Plutarch and Cicero. At most one sentence of the book survives, and even that may be partly reworded.",
+    "Like Anaximander, Anaximenes held that the world comes from a single underlying stuff that is infinite and always in motion. But where Anaximander’s ‘boundless’ had no definite character, Anaximenes said it was air. In its most even state air is invisible; it becomes perceptible through heat and cold, moisture and motion. According to Theophrastus’ summary, preserved by Simplicius, air differs in its substance by rarity and density: thinned, it becomes fire; thickened, it becomes wind, then cloud, then water, then earth, then stones, and everything else comes from these. The process runs both ways, so that stone could in principle be thinned back into fire.",
+    "This was the first known attempt to explain how one stuff becomes another by a single process, and it accounts for differences of kind by differences of degree. Anaximenes also argued from ordinary experience. Plutarch reports that he linked heat with rarity and cold with density, pointing out that breath blown through relaxed lips feels warm while breath forced through pressed lips feels cold. He seems to have used the felting of wool, in which fibres are pressed into a new and denser material, as a model of condensation. The surviving sentence, quoted by Aetius, compares the cosmos to a living body: as our soul, being air, holds us together, so breath and air surround the whole world. Some scholars doubt that its wording is his.",
+    "He applied the theory to the whole cosmos. The earth, formed by the felting of air, is flat and rides on the air beneath it; Aristotle reports that Anaximenes, Anaxagoras and Democritus all explained its stability by its flatness, which lets it cover the air below like a lid. The heavenly bodies arose from moisture rising from the earth, which thinned into fire; they too are flat and ride on air. They do not pass under the earth but turn around it, as a felt cap turns around the head, and the sun disappears at night behind the higher parts of the earth. He gave natural explanations of lightning, thunder, hail, the rainbow and earthquakes, which he thought happen when the earth cracks as it dries after being soaked. Air was also divine: Cicero says he made air a god, and Augustine wrote that Anaximenes did not deny the gods but thought they were made from air, not air by them.",
+    "Aristotle grouped Anaximenes with Diogenes of Apollonia as thinkers who made air the first principle, prior to water. Diogenes, in the late fifth century BC, built an explicitly monistic system on air and on its rarefaction and condensation, and the Hippocratic treatise On Breaths made air central to a theory of disease. Anaxagoras kept the flat earth riding on air, and an ancient tradition made him Anaximenes’ pupil, although the chronology makes this unlikely; Leucippus and Democritus kept the flat earth too. The idea of a cycle of transformations among the elements was taken up by Heraclitus and is echoed in Plato’s Timaeus, while Parmenides rejected the change that it presupposed.",
+    "Modern historians once treated Anaximenes as a step back from Anaximander’s abstract ‘boundless’ to a single familiar substance. Many now see the choice of air as the price of a real explanation: because air is definite, its thinning and thickening provide a mechanism of change that can be tied to observation. The picture of Thales, Anaximander and Anaximenes as a ‘Milesian school’ is itself an ancient construction, but the similarities between their views make it convenient to treat them together."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Nature (lost)",
+      "year": 0,
+      "synopsis": "A book in plain Ionic prose, among the earliest Greek prose writings, setting out the theory that all things come from air by thinning and thickening, with a cosmology and explanations of natural phenomena. It is lost; ‘On Nature’ is a later conventional title, and its contents are known through Theophrastus’ reports and at most one surviving sentence."
+    }
+  ]
+}

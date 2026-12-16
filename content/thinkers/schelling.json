@@ -1,0 +1,97 @@
+{
+  "slug": "schelling",
+  "name": "Friedrich Wilhelm Joseph Schelling",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1775,
+  "deathYear": 1854,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Nature should be Mind made visible, Mind the invisible Nature.",
+  "shortSummary": "A German philosopher, Hegel’s friend and later rival, who treated nature as a living, self-organising counterpart of mind and set art at the summit of philosophy. His later work on freedom, evil and the brute fact of existence anticipated themes of existentialism.",
+  "avatarUrl": "",
+  "networkX": 77.2963,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "heidegger",
+      "strength": "medium"
+    },
+    {
+      "thinker": "jaspers",
+      "strength": "weak"
+    },
+    {
+      "thinker": "kierkegaard",
+      "strength": "medium"
+    },
+    {
+      "thinker": "schopenhauer",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Nature is not dead matter on which the mind imposes its laws but a productive activity that organises itself and finally gives rise to mind. Nature is visible spirit and spirit invisible nature — Schelling’s answer to Fichte, who had treated nature as the mere ‘not-I’.",
+    "Magnetism, electricity, chemical change and life show a play of opposed forces, or polarities, rising through stages to the living organism. His philosophy of nature read these as one continuous development; it inspired Romantic scientists but was later dismissed as speculation.",
+    "Transcendental philosophy and philosophy of nature are two complementary routes to one truth: the first derives nature from the self, the second the self from nature. The System of Transcendental Idealism retells the history of self-consciousness from sensation to art.",
+    "In the work of art, conscious and unconscious activity, freedom and necessity, come together, so art shows objectively what philosophy can only point to. Schelling called art the ‘organon’ of philosophy, a claim that put aesthetics at the centre of German Romantic thought.",
+    "In his philosophy of identity the Absolute is neither subject nor object but the point where they are indifferent; every finite thing is both real and ideal, differing only in which side predominates. Hegel’s jibe about a ‘night in which all cows are black’ was widely read as aimed at this view.",
+    "Human freedom is a real capacity for good and for evil. To explain it Schelling distinguished in God between the dark ground of existence and existence itself, and treated evil not as a mere lack but as self-will raising itself above the whole to which it belongs.",
+    "Reason can tell us what a thing is but not that it is. A ‘negative’ philosophy of pure reason, which he took Hegel’s to be, never reaches actual existence; a ‘positive’ philosophy must start from existence as a given fact. This critique fed directly into Kierkegaard and later existentialism.",
+    "Myths are neither allegories nor inventions of poets and priests but a necessary process through which human consciousness passed, and they mean what they say. His philosophy of mythology made myth a serious subject for philosophy and the history of religion."
+  ],
+  "biography": [
+    "Friedrich Wilhelm Joseph Schelling was born on 27 January 1775 in Leonberg, in the Duchy of Württemberg, the son of Joseph Friedrich Schelling, a Lutheran pastor and scholar of oriental languages, and Gottliebin Marie Cleß. A precocious boy, he entered the Protestant seminary at Tübingen, the Stift, in 1790 at fifteen, well below the usual age. There he studied theology and philosophy until 1795 and became a close friend of Hegel and the poet Friedrich Hölderlin, both five years older; together they read Kant and Spinoza and followed the French Revolution with enthusiasm.",
+    "His first writings, Of the I as Principle of Philosophy (1795) and the Philosophical Letters on Dogmatism and Criticism (1795), developed Fichte’s philosophy of the self and weighed Spinoza against Kant. From 1796 to 1798 he worked in Leipzig as a private tutor and studied mathematics, medicine and natural science. Out of this came Ideas for a Philosophy of Nature (1797) and On the World Soul (1798), which won the attention of Goethe, with whose backing he became a professor at Jena in 1798, aged twenty-three. Jena was then the centre of German philosophy and of early Romanticism, and Schelling joined the circle of August Wilhelm and Friedrich Schlegel, Novalis and Ludwig Tieck. When Fichte left Jena in 1799 after being accused of atheism, Schelling became its leading philosopher.",
+    "He fell in love with Caroline Schlegel, August Wilhelm’s wife, who divorced her husband and married Schelling in 1803. Hegel had come to Jena in 1801, and the two friends edited the Critical Journal of Philosophy together in 1802 and 1803. In 1803 Schelling moved to a professorship at Würzburg, and in 1806 to Munich as a member of the Bavarian Academy of Sciences. His speech On the Relation of the Plastic Arts to Nature, given on 12 October 1807, brought him the post of general secretary of the new Academy of Fine Arts. That year Hegel’s Phenomenology of Spirit appeared, and its preface was taken as an attack on Schelling’s Absolute; the friendship never recovered.",
+    "In 1809 he published the Philosophical Investigations into the Essence of Human Freedom, the last major work he published himself. Caroline died in September of that year; in 1812 he married Pauline Gotter. For years he worked on The Ages of the World, a history of God and the world from before creation; versions were printed in 1811 and 1813 but withdrawn, and the work was never finished. He taught at Erlangen from 1820 to 1827 and then at the new university in Munich, where his lectures began to criticise Hegel openly.",
+    "In 1841, ten years after Hegel’s death, King Frederick William IV of Prussia brought Schelling to Berlin, hoping he would counter the influence of Hegel’s followers. His lectures on the philosophy of revelation drew an audience that included Søren Kierkegaard, Friedrich Engels, Mikhail Bakunin and Jacob Burckhardt. Kierkegaard was at first delighted to hear Schelling speak of actuality but was soon disappointed. In 1843 the theologian H. E. G. Paulus published a version of the lectures without permission; Schelling sued and lost, and soon stopped lecturing. He died at Bad Ragaz in Switzerland on 20 August 1854, aged seventy-nine. His son Karl Friedrich August Schelling published his collected works, including much unpublished material, between 1856 and 1861.",
+    "Schelling’s thought changed so often that he has been called the Proteus of German Idealism, but certain questions run through it. Against Fichte he argued that nature cannot be a mere obstacle posited by the self: it is a self-organising productivity, unconscious intelligence striving through polar forces towards life and mind. Transcendental philosophy, which derives nature from the self, and philosophy of nature, which derives the self from nature, are two sides of one system, and the System of Transcendental Idealism ends with art, where conscious and unconscious activity meet. From 1801 he grounded both in an Absolute that is the identity, or indifference, of subject and object.",
+    "The essay on freedom opened a new phase. Human freedom is a real capacity for good and evil, and to make sense of it he distinguished in God between the ground of existence, a dark and wilful striving, and God’s existence as love and understanding. Evil arises when self-will, which in God is held in unity with the whole, raises itself above it. In his late philosophy he distinguished ‘negative’ philosophy, which works out by pure reason what things are, from ‘positive’ philosophy, which starts from the fact that anything exists at all — a fact reason cannot derive. He developed the positive philosophy in long lecture courses on mythology and revelation, treating the history of religions as a real process in human consciousness.",
+    "Overshadowed in his lifetime by Hegel, Schelling nonetheless shaped the Romantic idea of nature and art; Samuel Taylor Coleridge drew so heavily on him in his Biographia Literaria (1817) that he was later accused of plagiarism. His later philosophy reached Kierkegaard and, through him, existentialism. In the twentieth century Paul Tillich wrote his two dissertations on Schelling, Heidegger devoted a lecture course in 1936 to the essay on freedom, and Karl Jaspers published a book on him in 1955. Since the 1950s scholars have increasingly read the late Schelling as a critic of Hegel’s claim that reason can comprehend all of reality."
+  ],
+  "importantWorks": [
+    {
+      "title": "Philosophical Letters on Dogmatism and Criticism",
+      "year": 1795,
+      "synopsis": "Letters setting Spinoza’s ‘dogmatism’, in which the self is lost in an absolute object, against the ‘criticism’ of Kant and Fichte, which starts from the free self. Schelling argues that theoretical reason cannot decide between them; the choice is finally a practical one."
+    },
+    {
+      "title": "Ideas for a Philosophy of Nature",
+      "year": 1797,
+      "synopsis": "His first major work on nature, rejecting both the view that nature is a mere product of the mind and the view that it is a thing in itself beyond the mind. Its introduction proposes that nature and mind are at bottom one; a revised edition appeared in 1803."
+    },
+    {
+      "title": "System of Transcendental Idealism",
+      "year": 1800,
+      "synopsis": "A systematic history of self-consciousness, from sensation through theoretical and practical reason to history, presented as the counterpart of his philosophy of nature. It ends with art, in which conscious and unconscious activity are united, as the culmination of philosophy."
+    },
+    {
+      "title": "Presentation of My System of Philosophy",
+      "year": 1801,
+      "synopsis": "The founding text of his philosophy of identity, set out in numbered propositions on the model of Spinoza’s Ethics. Reason is the absolute identity of subject and object, and all finite things differ only in the degree to which the real or the ideal predominates in them."
+    },
+    {
+      "title": "On the Relation of the Plastic Arts to Nature",
+      "year": 1807,
+      "synopsis": "A speech to the Bavarian Academy of Sciences in Munich arguing that art should imitate not the surface of nature but its living, creative force. It earned him the post of general secretary of the Academy of Fine Arts.",
+      "url": "https://www.gutenberg.org/ebooks/12888",
+      "excerpt": "Plastic Art, according to the most ancient expression, is silent Poetry. The inventor of this definition no doubt meant thereby that the former, like the latter, is to express spiritual thoughts—conceptions whose source is the soul; only not by speech, but, like silent Nature, by shape, by form, by corporeal, independent works."
+    },
+    {
+      "title": "Philosophical Investigations into the Essence of Human Freedom",
+      "year": 1809,
+      "synopsis": "His most studied work: human freedom is a real capacity for good and evil, explained through a distinction in God between the dark ground of existence and existence itself. Evil is not a mere lack but self-will raised above the whole."
+    },
+    {
+      "title": "The Ages of the World",
+      "year": 1811,
+      "synopsis": "An unfinished attempt to narrate the life of God and the world as past, present and future, beginning with the conflict of forces before creation. Versions were printed in 1811 and 1813 but withdrawn; a later draft appeared after his death."
+    },
+    {
+      "title": "Philosophy of Revelation",
+      "year": 1841,
+      "synopsis": "The Berlin lecture course in which he set out his ‘positive’ philosophy, which starts from the fact of existence rather than from concepts, and interpreted Christianity as a real history. It was published after his death in his collected works."
+    }
+  ]
+}

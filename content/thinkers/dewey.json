@@ -12,7 +12,12 @@
   "networkX": 85.8518,
   "networkY": 58,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "quine",
+      "strength": "weak"
+    }
+  ],
   "keyTakeaways": [
     "Thinking is a form of action. Inquiry begins when a situation is doubtful or blocked and ends when it has been turned into a settled one; ideas are hypotheses, plans for action, whose worth is shown by what happens when they are acted on. Dewey called this view ‘instrumentalism’.",
     "Knowing is not the passive viewing of a fixed reality, the ‘spectator theory’ Dewey rejected, but an activity that changes its objects, as an experiment does. Dropping that picture dissolves the old dualisms of mind and body, theory and practice, fact and value.",

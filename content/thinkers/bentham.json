@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "foucault",
+      "strength": "medium"
+    },
+    {
       "thinker": "mill",
       "strength": "strong"
     }

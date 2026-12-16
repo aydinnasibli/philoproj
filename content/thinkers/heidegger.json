@@ -15,9 +15,33 @@
     {
       "thinker": "arendt",
       "strength": "strong"
+    },
+    {
+      "thinker": "gadamer",
+      "strength": "strong"
+    },
+    {
+      "thinker": "levinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "marcuse",
+      "strength": "strong"
     }
   ],
   "influenced": [
+    {
+      "thinker": "derrida",
+      "strength": "strong"
+    },
+    {
+      "thinker": "foucault",
+      "strength": "medium"
+    },
+    {
+      "thinker": "merleau-ponty",
+      "strength": "medium"
+    },
     {
       "thinker": "sartre",
       "strength": "strong"

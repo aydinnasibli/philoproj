@@ -1,0 +1,93 @@
+{
+  "slug": "carneades",
+  "name": "Carneades",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -214,
+  "deathYear": -129,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Without Chrysippus where should I have been?",
+  "shortSummary": "A Greek philosopher from Cyrene who led Plato’s Academy in its sceptical phase and argued that no impression guarantees its own truth, so we must act on what is persuasive. He wrote nothing; his arguments survive through his pupil Clitomachus, Cicero and Sextus Empiricus.",
+  "avatarUrl": "",
+  "networkX": 35.8765,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "augustine",
+      "strength": "weak"
+    },
+    {
+      "thinker": "cicero",
+      "strength": "strong"
+    },
+    {
+      "thinker": "sextus-empiricus",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Against the Stoics, Carneades argued that no sense impression carries a mark guaranteeing its truth, since for any true impression there could be a false one exactly like it. Without such a criterion, nothing can be known with certainty.",
+    "Life and inquiry do not need certainty: we can be guided by impressions that are ‘persuasive’ (pithanon), which Cicero rendered as probabile. This reply to the charge that scepticism makes action impossible lies behind the later philosophical idea of probability.",
+    "Persuasiveness comes in grades: an impression may be merely persuasive, persuasive and consistent with the impressions around it, or persuasive and thoroughly tested. The more that hangs on a decision, the more testing it calls for — an early form of fallibilism.",
+    "It was disputed even among his pupils whether he thought the wise person should hold opinions. Clitomachus said he never discovered what Carneades approved; Metrodorus and Philo held that he allowed fallible opinion, which made him the source of a ‘mitigated’ scepticism.",
+    "He argued on both sides of a question to show that neither side had proved its case. His two speeches in Rome, one for justice and one against it, became the classic example of the method; the second argued that laws serve advantage and that justice is folly.",
+    "His ‘division’ of ethical theories mapped every possible view of the highest good from three objects of natural impulse: pleasure, freedom from pain and the natural advantages such as health. It was a tool for showing that the evidence did not point only to the Stoic view.",
+    "Free action does not require the Epicureans’ uncaused swerve of atoms, he argued against Chrysippus, because the voluntary motion of the mind has its cause in its own nature. Rejecting fate does not mean accepting events without causes.",
+    "He attacked Stoic theology and divination, arguing for example that a god conceived as a living, sensing being would be capable of suffering and so of perishing. These arguments survive mainly in Cicero’s dialogues on the gods."
+  ],
+  "biography": [
+    "Carneades was born in 214 or 213 BC in Cyrene, a Greek city on the coast of North Africa, in what is now Libya. Diogenes Laertius gives his father’s name as Epicomus, or, according to another source, Philocomus; almost nothing else is known of his early life. He went to Athens and studied in the Academy, the school founded by Plato, which since Arcesilaus in the previous century had made sceptical argument its central activity. His teacher there was Hegesinus of Pergamum, whom he later succeeded as head of the school. He also learned dialectic, or logic, from the Stoic Diogenes of Babylon, a pupil of Chrysippus.",
+    "He studied the Stoics, above all Chrysippus, with great care, and built his reputation on attacking them. Diogenes Laertius reports that he would often say ‘Without Chrysippus where should I have been?’, a play on a line about Chrysippus himself, that without him there would have been no Stoa. The same source says he was so absorbed in study that he let his hair and nails grow long, and that rhetoricians would dismiss their classes to go and hear him lecture.",
+    "By 155 BC he was head of the Academy. In that year Athens sent him to Rome with the Stoic Diogenes of Babylon and the Peripatetic Critolaus, the heads of the other two leading schools, to petition the Senate over a fine imposed on the city for a raid on the town of Oropus. According to tradition, while in Rome he spoke in praise of justice on one day and on the next refuted everything he had said. Cato the Elder, alarmed at the effect of the philosophers on young Romans, urged the Senate to settle their business and send them home. The story of the two speeches comes from much later sources, and some scholars doubt that they took place at all.",
+    "Like Socrates and Arcesilaus, Carneades wrote nothing; he taught by argument and conversation. His pupils included Charmadas, Metrodorus of Stratonicea and, most importantly, Clitomachus, a Carthaginian originally named Hasdrubal, whose many books recording his master’s arguments were a main source for Cicero. Carneades died in 129 or 128 BC, aged eighty-five according to Diogenes Laertius, though Cicero says ninety. Diogenes also preserves stories that he feared death. Clitomachus became head of the Academy in 127/6 BC.",
+    "His central target was the Stoic theory of knowledge. The Stoics held that some sense impressions are ‘cognitive’: they arise from what is real, represent it exactly, and could not come from anything else, so they guarantee their own truth and can serve as the criterion of truth. Carneades argued that for any true impression there could be a false one exactly like it — as with twins, identical eggs, dreams and madness — so that no impression carries a mark that guarantees its truth. If the wise person never assents to what might be false, the wise person must suspend judgement on everything.",
+    "The Stoics replied that suspending judgement made action and inquiry impossible. Carneades answered that we can be guided by impressions that are ‘persuasive’ (in Greek pithanon, which Cicero translated as probabile), without certainty. According to Sextus Empiricus he distinguished three grades: the persuasive impression; the persuasive impression that is not contradicted by others accompanying it; and the persuasive impression that has also been thoroughly tested. A coil of rope in a dark room may look like a snake, and the more that is at stake, the more checking is called for. Whether Carneades himself thought the wise person would hold opinions in this way was disputed even by his pupils: Clitomachus said he had never been able to discover what Carneades really approved, while Metrodorus and later Philo of Larissa held that he allowed the wise person to hold opinions, knowing they might be wrong.",
+    "He applied the same method in other fields. In ethics he classified every possible view of the highest good, a scheme Cicero calls the ‘Carneadean division’, partly to show that the Stoic view was not the only one the evidence supported. In the speech against justice he argued that laws are made for advantage and vary between peoples, and that justice is either non-existent or folly, illustrating it with cases such as two shipwrecked men and a plank that can hold only one. Against Chrysippus’ doctrine of fate he argued that free action does not need the Epicureans’ uncaused swerve of atoms, because the voluntary motion of the mind has its cause in its own nature. He also attacked Stoic theology and divination, arguing, for instance, that a god conceived as a living, sensing being would be capable of suffering and so perishable.",
+    "Carneades’ arguments set the agenda of the Academy until its end under Philo of Larissa in the early first century BC; Philo’s pupil Antiochus of Ascalon broke with the school’s scepticism altogether. Cicero, who heard Philo in Rome in 88 BC and counted himself an Academic, gave the fullest surviving account of Carneades’ views, and his rendering of pithanon as probabile lies behind the philosophical use of ‘probable’. Sextus Empiricus, around AD 200, preserved the account of the persuasive impression while separating the Academics from his own Pyrrhonism. Augustine wrote Against the Academics in 386 to refute the scepticism he had once found attractive, and Hume later recommended a ‘mitigated scepticism or academical philosophy’. Modern scholars see Carneades’ graded, testable belief as an early form of fallibilism."
+  ],
+  "importantWorks": [
+    {
+      "title": "Cicero, Academica",
+      "year": -45,
+      "synopsis": "Not by Carneades, who wrote nothing: Cicero’s dialogue on the debate between the Stoics and the sceptical Academy, and the fullest source for Carneades’ arguments against certain knowledge and for the persuasive impression. Only parts of its two versions survive.",
+      "url": "https://www.gutenberg.org/ebooks/29247"
+    },
+    {
+      "title": "Sextus Empiricus, Against the Logicians",
+      "year": 0,
+      "synopsis": "Written by the Pyrrhonist Sextus around AD 200, it reports Carneades’ case against every criterion of truth and gives the clearest account of his three grades of persuasive impression, including the example of the rope mistaken for a snake."
+    },
+    {
+      "title": "Cicero, On the Republic, Book III",
+      "year": -51,
+      "synopsis": "In this partly lost dialogue the speaker Philus argues against justice, probably drawing on Carneades’ Roman speech; the Christian writer Lactantius preserves a summary of Carneades’ argument that laws rest on advantage and that justice is folly.",
+      "url": "https://www.gutenberg.org/ebooks/14988",
+      "excerpt": "This was the sum of the argument of Carneades: that men had established laws among themselves from considerations of advantage, varying them according to their different customs, and altering them often so as to adapt them to the times; but that there was no such thing as natural law; that all men and all other animals are led to their own advantage by the guidance of nature; that there is no such thing as justice, or, if there be, that it is extreme folly, since a man would injure himself while consulting the interests of others."
+    },
+    {
+      "title": "Cicero, On Ends",
+      "year": -45,
+      "synopsis": "Cicero’s dialogue on the highest good. Its fifth book sets out the ‘Carneadean division’ of all possible views of the end of life, and other passages record the positions Carneades defended against the Stoics.",
+      "url": "https://www.gutenberg.org/ebooks/29247"
+    },
+    {
+      "title": "Cicero, On the Nature of the Gods",
+      "year": -45,
+      "synopsis": "A dialogue in which the Academic Cotta criticises Epicurean and Stoic theology, drawing on Carneades’ arguments, among them chains of small steps designed to show that the Stoic conception of the gods cannot be held consistently.",
+      "url": "https://www.gutenberg.org/ebooks/14988"
+    },
+    {
+      "title": "Cicero, On Fate",
+      "year": -44,
+      "synopsis": "A partly surviving treatise on fate and free action that reports Carneades’ argument against Chrysippus that free will needs no uncaused swerve, since voluntary motion of the mind has its cause in its own nature."
+    },
+    {
+      "title": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IV",
+      "year": 0,
+      "synopsis": "Book IV of this third-century AD collection of philosophers’ lives contains a short life of Carneades, the source for his parentage, his habits of study, his sayings and the date and age of his death.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IV",
+      "excerpt": "He studied carefully the writings of the Stoics and particularly those of Chrysippus, and by combating these successfully he became so famous that he would often say: Without Chrysippus where should I have been? The man’s industry was unparalleled, although in physics he was not so strong as in ethics. Hence he would let his hair and nails grow long from intense devotion to study. Such was his predominance in philosophy that even the rhetoricians would dismiss their classes and repair to him to hear him lecture."
+    }
+  ]
+}

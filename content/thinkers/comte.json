@@ -1,0 +1,83 @@
+{
+  "slug": "comte",
+  "name": "Auguste Comte",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1798,
+  "deathYear": 1857,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "Love, then, is our principle; Order our basis; and Progress our end.",
+  "shortSummary": "A French philosopher and the founder of positivism, who held that every branch of knowledge passes from theological through metaphysical to scientific thinking. He ranked the sciences in a hierarchy crowned by a science of society he named ‘sociology’, and later founded a Religion of Humanity.",
+  "avatarUrl": "",
+  "networkX": 77.9074,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "brentano",
+      "strength": "weak"
+    },
+    {
+      "thinker": "mill",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "The law of three stages: each branch of knowledge, and the human mind as a whole, passes from a theological stage, which explains events by the wills of gods, through a metaphysical stage, which explains them by abstract forces and essences, to a positive stage, which looks only for laws.",
+    "Positive knowledge gives up the search for first causes and hidden essences and seeks instead the constant relations of succession and resemblance among observed phenomena. Its point is practical: knowing laws lets us foresee events, and foresight lets us act.",
+    "The sciences form a hierarchy — mathematics, astronomy, physics, chemistry, biology and sociology — ordered by decreasing generality and increasing complexity. Each depends on those before it, which explains the order in which they became positive.",
+    "Each science has its own methods and cannot be reduced to the one below it: biology is more than chemistry, and the study of society is more than biology. Comte was a unifier of method, not a reductionist.",
+    "Comte named and outlined a science of society, which he called ‘sociology’. Social statics studies the conditions of order and the interdependence of a society’s parts; social dynamics studies the laws of its development, above all the progress of the human mind.",
+    "He held that the Revolution’s doctrines of rights and popular sovereignty could destroy the old order but not build a new one. A stable society needed shared scientific beliefs, taught by a spiritual power separate from political rulers, so that order and progress could be reconciled.",
+    "In his later work he founded a Religion of Humanity, with Humanity, past, present and future, as its object of worship, a priesthood, sacraments and a calendar of great men. Its moral rule was ‘live for others’, and he coined the word ‘altruism’ for the feeling it cultivated.",
+    "Comte held that introspection cannot be a science, because the mind cannot observe itself in the act of thinking. The study of the mind belonged partly to biology and partly to sociology, a view that shaped later debates about the method of psychology."
+  ],
+  "biography": [
+    "Isidore Auguste Marie François Xavier Comte was born at Montpellier in the south of France in January 1798, into a Catholic and royalist family; his father was a tax official. A brilliant pupil at the town’s lycée, he gave up the Catholic faith and adopted republican views while still a boy. In 1814 he was admitted to the École Polytechnique in Paris, fourth on the list, and there received a thorough training in mathematics and the physical sciences. In 1816 the restored Bourbon government closed the school and dismissed its students, and Comte stayed in Paris, living by private lessons in mathematics.",
+    "In August 1817 he became secretary to Henri de Saint-Simon, the social reformer, who was writing on the coming of an industrial society. From him Comte took the contrast between ‘critical’ and ‘organic’ periods of history and the idea that a new society needs a new spiritual power. In 1822 he wrote the essay he later called his ‘fundamental opuscule’, the Plan of the Scientific Work Necessary for Reorganising Society, which already contains the law of three stages. A dispute over how it should be credited when Saint-Simon reissued it ended their partnership in April 1824. In 1825 Comte married Caroline Massin. In April 1826 he began a private course of lectures on positive philosophy in his apartment, attended by scientists including Alexander von Humboldt, but after the third lecture he suffered a mental breakdown and was treated in the clinic of the psychiatrist Esquirol. In 1827 he tried to drown himself in the Seine. He resumed the course in 1829.",
+    "The lectures became the six-volume Course of Positive Philosophy (1830–1842). Meanwhile he earned a modest living as a tutor (répétiteur) in analysis and mechanics and an admissions examiner at the École Polytechnique, and from 1831 gave a free course of popular astronomy for Paris workers. His marriage broke down in 1842. In the preface to the last volume of the Course he attacked the scientific establishment, and in 1844 he lost his post as examiner. John Stuart Mill, who had corresponded with him since 1841, arranged gifts from English admirers; when these ceased, a subscription organised by his disciple Émile Littré supported him for the rest of his life.",
+    "In 1844 he met Clotilde de Vaux, a young woman separated from her husband, with whom he fell intensely but platonically in love. Her death from tuberculosis in April 1846 marked the start of what he called his ‘second career’, devoted to making positivism a religion. In 1848 he founded the Positivist Society and published the General View of Positivism, followed by the System of Positive Polity (1851–1854) and the Catechism of Positive Religion (1852). His approval of Louis-Napoléon’s coup of December 1851 and his religious turn drove away Littré and other followers. He died in Paris on 5 September 1857, probably of stomach cancer, and is buried in Père-Lachaise cemetery.",
+    "Comte’s philosophy starts from the law of three stages. In the theological stage people explain events by the wills of supernatural beings; in the metaphysical stage by abstractions such as essences and occult forces; in the positive stage they give up the search for ultimate causes and look for the laws that link observed phenomena. Each science reached this last stage in turn, in the order of his hierarchy: mathematics, astronomy, physics, chemistry and biology. Each depends on those before it, but each keeps its own methods and cannot be reduced to them.",
+    "The study of society was the last science to be made positive, and Comte set out to found it, naming it ‘sociology’ in the fourth volume of the Course. Social statics studies the interdependence of a society’s institutions and beliefs; social dynamics studies the laws of its development. Since society rests on shared ideas, he held that the disorder following the French Revolution would end only when scientific beliefs replaced the decayed theological ones, and when a spiritual power of scientists and philosophers, separate from the government, taught them.",
+    "In the later works feeling takes priority over intellect. Humanity, the ‘Great Being’ made up of the dead, the living and those still to be born, becomes the object of a cult with its own priesthood, sacraments and a calendar in which the months are named after Moses, Homer, Aristotle, Descartes and other benefactors of mankind. Its moral rule was to ‘live for others’. Women, as the guardians of feeling, were to be honoured but kept to the home, a view Mill rejected.",
+    "Harriet Martineau’s condensed translation of the Course (1853) made Comte widely read in Britain. Mill’s Auguste Comte and Positivism (1865) praised the Course and rejected the later system; English positivists such as Richard Congreve, Frederic Harrison and J. H. Bridges kept the Religion of Humanity alive, and George Eliot was close to their circle. In Brazil positivists helped found the republic of 1889, whose flag carries Comte’s motto ‘Order and Progress’. Émile Durkheim built academic sociology partly on his foundations, and the logical positivists of the Vienna Circle took over his name, though their doctrine owed more to other sources."
+  ],
+  "importantWorks": [
+    {
+      "title": "Plan of the Scientific Work Necessary for Reorganising Society",
+      "year": 1822,
+      "synopsis": "An early essay, written while Comte was Saint-Simon’s secretary, arguing that the crisis of European society could be resolved only by a science of politics based on observation. It already states the law of three stages, and Comte regarded it as the seed of all his later work."
+    },
+    {
+      "title": "Course of Positive Philosophy",
+      "year": 1830,
+      "synopsis": "Six volumes, published from 1830 to 1842, that set out the law of three stages and survey the sciences in order from mathematics to biology before founding sociology in the last three volumes. Harriet Martineau’s freely condensed English version appeared in 1853.",
+      "url": "https://archive.org/details/positivephilosop01comt",
+      "excerpt": "From the study of the development of human intelligence, in all directions, and through all times, the discovery arises of a great fundamental law, to which it is necessarily subject, and which has a solid foundation of proof, both in the facts of our organization and in our historical experience. The law is this:—that each of our leading conceptions,—each branch of our knowledge,—passes successively through three different theoretical conditions: the Theological, or fictitious; the Metaphysical, or abstract; and the Scientific, or positive."
+    },
+    {
+      "title": "Discourse on the Positive Spirit",
+      "year": 1844,
+      "synopsis": "Written as the preface to his Philosophical Treatise on Popular Astronomy, a short and accessible account of what the positive spirit is — the search for laws rather than causes, in the service of foresight — and of its social and moral uses."
+    },
+    {
+      "title": "A General View of Positivism",
+      "year": 1848,
+      "synopsis": "A summary of the whole positive system, later the preliminary discourse to the System of Positive Polity. It presents positivism as a philosophy and a politics together and looks to philosophers, workers and women as its allies.",
+      "url": "https://www.gutenberg.org/ebooks/53799",
+      "excerpt": "Positivism consists essentially of a Philosophy and a Polity. These can never be dissevered; the former being the basis, and the latter the end of one comprehensive system, in which our intellectual faculties and our social sympathies are brought into close correlation with each other."
+    },
+    {
+      "title": "System of Positive Polity",
+      "year": 1851,
+      "synopsis": "Four volumes, published from 1851 to 1854 and subtitled a treatise of sociology instituting the Religion of Humanity. It subordinates intellect to feeling and sets out the doctrine, worship and social organisation of the positivist religion."
+    },
+    {
+      "title": "Catechism of Positive Religion",
+      "year": 1852,
+      "synopsis": "A short exposition of the Religion of Humanity, written as a dialogue between a priest of Humanity and a woman. Richard Congreve’s English translation appeared in 1858.",
+      "url": "https://archive.org/details/catechismofposit00comt",
+      "excerpt": "In the name of the Past and of the Future, the servants of Humanity — both its philosophical and its practical servants — come forward to claim as their due the general direction of this world. Their object is to constitute at length a real Providence in all departments, — moral, intellectual, and material. Consequently they exclude once for all from political supremacy all the different servants of God — Catholic, Protestant, or Deist — as being at once behind-hand and a cause of disturbance."
+    }
+  ]
+}

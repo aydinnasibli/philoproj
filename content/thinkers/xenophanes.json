@@ -1,0 +1,86 @@
+{
+  "slug": "xenophanes",
+  "name": "Xenophanes",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -570,
+  "deathYear": -478,
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "The gods have not revealed all things to men from the beginning, but by seeking they find in time what is better.",
+  "shortSummary": "A Greek poet from Colophon who spent nearly seventy years wandering the Greek world. He attacked the human-shaped gods of Homer and Hesiod, described one god unlike mortals, explained nature without myth, and was among the first to ask how far human beings can know the truth.",
+  "avatarUrl": "",
+  "networkX": 12.1111,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "empedocles",
+      "strength": "weak"
+    },
+    {
+      "thinker": "heraclitus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "parmenides",
+      "strength": "medium"
+    },
+    {
+      "thinker": "popper",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "People make gods in their own image: mortals think the gods are born and have clothes, voices and bodies like theirs, Ethiopians picture them black and snub-nosed, Thracians blue-eyed and red-haired. If oxen and horses could draw, he said, their gods would look like oxen and horses.",
+    "Homer and Hesiod credited the gods with theft, adultery and deceit, everything that is shameful among humans. Xenophanes rejected these stories on moral grounds, assuming that whatever is divine must be good, a demand Plato later made of the poets.",
+    "In place of the Olympians he described ‘one god, the greatest among gods and men, neither in form like unto mortals nor in thought’. This god sees, thinks and hears as a whole, moves all things by thought alone, and stays in one place without moving.",
+    "No one has ever known, or will know, the plain truth about the gods and the things he speaks of; even someone who hit on the whole truth would not know it, since ‘all may have their fancy’. It is one of the earliest Greek reflections on the difference between true belief and knowledge.",
+    "Knowledge is not handed down by the gods but gained slowly: ‘by seeking they find in time what is better’. The fragment presents inquiry as a gradual human achievement rather than a gift of revelation.",
+    "He explained things that were thought to be divine as natural events. The rainbow, which the poets called the goddess Iris, is ‘by nature a cloud’; the sun and stars form from burning clouds; the sea is the source of clouds, winds and rivers, and all things that grow are earth and water.",
+    "Shells found inland and impressions of fish in stone led him, according to Hippolytus, to conclude that the land had once been covered by the sea. It is one of the earliest arguments from fossils, and he based on it a theory of alternating periods of flood and drought.",
+    "Wisdom matters more to a city than athletic glory: an Olympic champion, however honoured, does not make the city better governed. His poems also mocked Pythagoras’ belief in reincarnation and noted that if god had not made honey, people would think figs far sweeter."
+  ],
+  "biography": [
+    "Xenophanes was born in Colophon, a prosperous Greek city in Ionia on the coast of Asia Minor, probably around 570 BC. Diogenes Laertius, writing some seven centuries later, gives his father’s name as Dexius, or according to others Orthomenes, and dates his prime to the sixtieth Olympiad (540–537 BC). One of his poems criticises the Colophonians for learning useless luxuries from the neighbouring Lydians and parading through the market-place in purple robes. Nothing reliable is known of his education; a few late sources name teachers for him, but none can be trusted.",
+    "His own verses supply the firmest facts. In one fragment he says that sixty-seven years have ‘tossed my careworn soul up and down the land of Hellas’, and that he was twenty-five when they began; he was therefore still composing at ninety-two. His departure from Colophon is usually linked with the Persian conquest of Ionia under Harpagus the Mede in 546/545 BC, which fits a birth around 570, and another fragment imagines guests by a winter fire asking one another how old they were ‘when the Mede came’. Diogenes says he lived at Zancle and Catana in Sicily and joined the colony at Elea in southern Italy, founded around 540 BC. Later writers add that he buried his sons with his own hands and was sold into slavery and freed, but these stories cannot be checked. He died some time after about 478 BC; where is not known.",
+    "Xenophanes was a poet who recited his own work in the manner of a travelling rhapsode. He wrote in hexameters, elegiacs and iambics, and ancient writers called many of his poems silloi, ‘squints’ or satires. Diogenes credits him with poems on the founding of Colophon and on the settlement of Elea, both lost. Three late sources mention a poem On Nature, but modern scholars doubt that it was a separate work. What survives is about forty-five fragments quoted by later authors, from a twenty-four-line elegy on how to conduct a drinking party to single words, together with ancient reports of his views.",
+    "His best-known lines attack the religion of the poets. Homer and Hesiod, he complained, had given the gods ‘all things that are a shame and a disgrace among mortals’. Worse, people imagine gods as born, clothed and shaped like themselves: Ethiopians make their gods black and snub-nosed, Thracians give theirs blue eyes and red hair, and if oxen, horses or lions could paint, they would draw gods like oxen, horses and lions. Against this he set ‘one god, the greatest among gods and men’, unlike mortals in body and in thought, who sees, thinks and hears as a whole, moves all things by the thought of his mind, and remains always in the same place. Whether this makes him a monotheist, a pantheist who identified god with the world, as Aristotle suggests, or a reformer of traditional piety, is still argued over.",
+    "The same habit of mind appears in his account of nature, which builds on the Milesians Thales, Anaximander and Anaximenes. All things that come into being and grow are earth and water; the sea is the source of clouds, winds and rivers; the sun, moon and stars are formed from clouds; and the rainbow, called by the poets the goddess Iris, is just a coloured cloud. Hippolytus reports that he cited shells found inland and in the hills, and impressions of fish in the quarries of Syracuse, as evidence that land and sea had once been mixed, and that he held the world to pass through alternating ages of flood and drought.",
+    "Xenophanes also reflected on the limits of human knowledge. ‘There never was nor will be a man who has certain knowledge about the gods and about all the things I speak of,’ he wrote; even if someone said the complete truth, he would not know it, for opinion is allotted to all. He offered his own views only as resembling the truth, yet held that people improve their understanding over time by inquiry. His social verses argue that the city gains more from wisdom than from boxers and sprinters, and that drinkers should praise the gods with decent stories rather than tales of Titans and Giants.",
+    "His standing was disputed from the start. Heraclitus named him, with Hesiod, Pythagoras and Hecataeus, as proof that much learning does not teach understanding. Plato’s Sophist speaks of an ‘Eleatic tribe’ that began with Xenophanes and even earlier, and Aristotle, in Metaphysics Book A, calls him the first to assert that all is one, reports that Parmenides was said to have been his pupil, and sets him aside, with Melissus, as a little too unsophisticated to be considered. These remarks made him, for later writers, the founder of the Eleatic school, a view most modern scholars reject; the teacher–pupil link with Parmenides rests on report alone.",
+    "Timon of Phlius, a follower of Pyrrho, wrote satires on the philosophers in which Xenophanes is the speaker who answers his questions about them, and Sextus Empiricus quoted his lines on knowledge while discussing whether he was a sceptic. In 1697 Pierre Bayle cited him in his Historical and Critical Dictionary in the debate over the problem of evil. In the twentieth century Karl Popper presented Xenophanes’ remarks on conjecture and inquiry as an early statement of the view that all human knowledge is fallible and grows by criticism."
+  ],
+  "importantWorks": [
+    {
+      "title": "Satires (Silloi)",
+      "year": 0,
+      "synopsis": "Satirical poems, mostly in hexameters, attacking Homer and Hesiod for portraying the gods as thieves, adulterers and deceivers, and showing that people everywhere picture gods in their own likeness. Which surviving fragments belong to these poems is partly a matter of later editors’ judgement.",
+      "url": "https://www.gutenberg.org/ebooks/67097",
+      "excerpt": "Yes, and if oxen and horses or lions had hands, and could paint with their hands, and produce works of art as men do, horses would paint the forms of the gods like horses, and oxen like oxen, and make their bodies in the image of their several kinds."
+    },
+    {
+      "title": "On Nature",
+      "year": 0,
+      "synopsis": "A didactic poem credited to him by three late sources, to which modern editors assign the fragments on the one god, on earth and water, clouds and the rainbow, and on the limits of knowledge. Whether it was really a single work is doubtful.",
+      "url": "https://www.gutenberg.org/ebooks/67097",
+      "excerpt": "There never was nor will be a man who has certain knowledge about the gods and about all the things I speak of. Even if he should chance to say the complete truth, yet he himself knows not that it is so. But all may have their fancy."
+    },
+    {
+      "title": "Elegies",
+      "year": 0,
+      "synopsis": "Poems in elegiac couplets for the drinking party and the city: rules for pious and moderate conduct at a symposium, an argument that the city gains more from wisdom than from athletic victors, a mocking story about Pythagoras and reincarnation, and his own account of sixty-seven years of wandering.",
+      "url": "https://www.gutenberg.org/ebooks/67097",
+      "excerpt": "Far better is our art than the strength of men and of horses! These are but thoughtless judgments, nor is it fitting to set strength before our art. Even if there arise a mighty boxer among a people, or one great in the pentathlon or at wrestling, or one excelling in swiftness of foot—and that stands in honour before all tasks of men at the games—the city would be none the better governed for that."
+    },
+    {
+      "title": "The Founding of Colophon",
+      "year": 0,
+      "synopsis": "A lost poem on the history of his native city, known only from a mention by Diogenes Laertius."
+    },
+    {
+      "title": "The Colonisation of Elea",
+      "year": 0,
+      "synopsis": "A lost poem on the settlement of Elea in southern Italy, the city later associated with Parmenides and Zeno; Diogenes Laertius gives the two foundation poems together two thousand lines."
+    }
+  ]
+}

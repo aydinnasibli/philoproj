@@ -1,0 +1,99 @@
+{
+  "slug": "porphyry",
+  "name": "Porphyry",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 234,
+  "deathYear": 305,
+  "coreBranch": "Logic",
+  "hookQuote": "Plotinus, the philosopher our contemporary, seemed ashamed of being in the body.",
+  "shortSummary": "A Neoplatonist philosopher from Tyre, the pupil and editor of Plotinus, whose Isagoge, an introduction to Aristotle’s logic, was the standard logic textbook for a thousand years and posed the medieval problem of universals. He also argued for vegetarianism and attacked Christianity.",
+  "avatarUrl": "",
+  "networkX": 46.3333,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "abelard",
+      "strength": "strong"
+    },
+    {
+      "thinker": "augustine",
+      "strength": "strong"
+    },
+    {
+      "thinker": "boethius",
+      "strength": "medium"
+    },
+    {
+      "thinker": "proclus",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The Isagoge explains five terms — genus, species, difference, property and accident — needed to define and classify anything. Through Boethius’ Latin translation it was Europe’s first textbook of logic for about a thousand years, shaping how definition and classification were taught.",
+    "At the start of the Isagoge Porphyry raises but declines to answer three questions: whether genera and species exist or are only thoughts, whether they are bodily or incorporeal, and whether they exist apart from sensible things. They set the terms of the medieval debate over universals.",
+    "He read Aristotle’s Categories as an account of words insofar as they signify things, not as a rival metaphysics. This let Platonists treat Aristotle’s logic as compatible with Plato, so that Aristotle’s logical works became the first stage of the Neoplatonist curriculum.",
+    "His edition of Plotinus, arranged in six groups of nine treatises, fixed the form in which the Enneads have been read ever since. His Life of Plotinus, written as its preface, is the source of almost everything known about Plotinus and his circle.",
+    "The soul returns to its source through a graded series of virtues: civic virtues moderate the passions, purifying virtues detach the soul from the body, and contemplative virtues turn it towards Intellect. Later Neoplatonists built on this scale, set out in his Sententiae.",
+    "In On Abstinence he argues that a philosopher should not eat meat, both because a light diet frees the soul from the body and because animals have reason and so are owed justice. It is the fullest ancient case for vegetarianism to survive.",
+    "Against the Christians criticised the Bible with historical and philological arguments, notably that the prophecies of Daniel were written after the events they foretell. Christian emperors ordered it destroyed, and it survives only in fragments quoted by its opponents.",
+    "He held that philosophy, not ritual, purifies the intellect, and his doubts about theurgy provoked Iamblichus’ reply in On the Mysteries. Augustine engaged his arguments at length, above all in Book 10 of The City of God."
+  ],
+  "biography": [
+    "Porphyry was born, probably in 234, at Tyre in Phoenicia, in what is now Lebanon. His Semitic name was Malchos, ‘king’, which he rendered in Greek as Basileus. The fourth-century biographer Eunapius says that his teacher Longinus renamed him Porphyrios, ‘clad in purple’, the colour of kings, but the name is attested at Tyre and he may have borne it from birth. In a passage quoted by Eusebius he recalls meeting the Christian scholar Origen while still quite young, probably at Caesarea in the late 240s, though which Origen he meant is debated. He then studied in Athens with Cassius Longinus, a Platonist and the most respected literary critic of the day.",
+    "In 263, aged about thirty, he came to Rome and joined the circle of Plotinus, then fifty-nine. At first he resisted: he wrote a treatise arguing that the objects of thought exist outside the divine Intellect, the main point dividing the schools of Longinus and Plotinus. Plotinus’ senior pupil Amelius answered him, and after an exchange of writings Porphyry recanted and read his retraction to the class. He became one of Plotinus’ closest pupils. His Life of Plotinus records that he spent three days questioning his teacher about how the soul is present in the body, and that Plotinus entrusted him with the arrangement and correction of his writings.",
+    "In 268 Porphyry fell into a deep melancholy and thought of taking his own life. Plotinus, he says, saw this, told him the impulse came not from reason but from a melancholic illness, and urged him to go away. He went to Sicily, and was still there when Plotinus died in 270. The stay seems to have been long and productive: the ancient commentators say he wrote the Isagoge there, and Eusebius suggests the same of Against the Christians. Stays in Carthage and in Tyre are also attested, and he later returned to Rome. There is no evidence that he formally succeeded Plotinus as head of a school. Iamblichus, later the leading Neoplatonist in Syria, may have studied with him.",
+    "Late in life he married Marcella, the widow of a friend and mother of seven children, explaining that he chose her for her love of philosophy. After ten months he left her on a journey he describes as undertaken for ‘the need of the Hellenes’, and wrote to her the Letter to Marcella, an exhortation to the philosophical life. Around 301 he published his edition of Plotinus’ fifty-four treatises, arranged in six groups of nine — the Enneads — with the Life as a preface. He probably died around 305; neither the date nor the place is certain. Only a small part of his large output survives.",
+    "His most lasting work was in logic. The Isagoge, a short introduction to Aristotle’s Categories written for a Roman pupil named Chrysaorius, explains five terms — genus, species, difference, property and accident — needed for definition and division. In it he sets aside, as too deep for a beginner, the questions whether genera and species really exist or are mere thoughts, whether they are bodily or incorporeal, and whether they exist apart from sensible things. In his commentaries he read the Categories as dealing with words insofar as they signify things. This let a Platonist accept Aristotle’s logic without his metaphysics, against Plotinus’ own criticism of the categories, and Porphyry’s view prevailed: Aristotle’s logical works became the first stage of the Neoplatonist curriculum.",
+    "In metaphysics and ethics he followed Plotinus. His Sententiae, short propositions leading towards the intelligible world, set out a graded scale of virtues by which the soul is freed from the body and returns to Intellect. On Abstinence, four books addressed to his friend Firmus Castricius, argues that a philosopher should not eat meat and that animals, having reason, are owed justice. He questioned the value of ritual: his Letter to Anebo raised doubts about theurgy that Iamblichus answered in On the Mysteries, and Augustine reports that Porphyry held that theurgy could cleanse only the lower soul, not the intellect. His Against the Christians, in fifteen books according to ancient reports, attacked the Gospels and the Book of Daniel, arguing that its prophecies were written after the events, in the reign of Antiochus IV Epiphanes.",
+    "Christian emperors ordered Against the Christians destroyed, Constantine first and Theodosius II in 448, and it survives only in fragments quoted by its opponents. Yet Augustine, who engaged him at length in The City of God, called him the most learned of the philosophers, and Porphyry’s writings shaped Latin Neoplatonism. Boethius translated the Isagoge into Latin and wrote two commentaries on it, and in that form it opened the study of logic in the medieval schools; the problem of universals argued over by Abelard and his successors starts from its questions. Translated into Syriac, Armenian and Arabic, it held the same place in the East. The ‘Porphyrian tree’, a diagram dividing substance down to the individual, is a later illustration of his text. Pierre Hadot’s attribution to him of an anonymous commentary on Plato’s Parmenides, if correct, shows him departing significantly from Plotinus’ metaphysics."
+  ],
+  "importantWorks": [
+    {
+      "title": "Isagoge (Introduction)",
+      "year": 270,
+      "synopsis": "A short introduction to Aristotle’s Categories, written in Sicily for his pupil Chrysaorius, explaining genus, species, difference, property and accident. Its opening questions about the existence of genera and species became the medieval problem of universals, and it was the standard first book of logic for a thousand years.",
+      "url": "https://en.wikisource.org/wiki/Organon_(Owen)/The_Introduction_of_Porphyry",
+      "excerpt": "For instance, I shall omit to speak about genera and species, as to whether they subsist (in the nature of things) or in mere conceptions only; whether also if subsistent, they are bodies or incorporeal, and whether they are separate from, or in, sensibles, [ 3 ] and subsist about these, [ 4 ] * * Kant. Sir W. Hamilton, Ed. Review, No. 115, and Reid's works; also Cat."
+    },
+    {
+      "title": "Life of Plotinus",
+      "year": 301,
+      "synopsis": "A memoir of his teacher written as the preface to his edition of Plotinus’ treatises, the Enneads, which it explains and dates. It is the main source for Plotinus’ life, teaching and circle, and for Porphyry’s own early life.",
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Porphyry's_Life_of_Plotinus",
+      "excerpt": "Plotinus, the philosopher our contemporary, seemed ashamed of being in the body. So deeply-rooted was this feeling that he could never be induced to tell of his ancestry, his parentage or his birthplace. He showed, too, an unconquerable reluctance to sit to a painter or a sculptor, and when Amelius persisted in urging him to allow of a portrait being made he asked him, “Is it not enough to carry about this image in which nature has enclosed us? Do you really think I must also consent to leave, as a desirable spectacle to posterity, an image of the image?”"
+    },
+    {
+      "title": "Sententiae (Starting-points Leading to the Intelligibles)",
+      "year": 0,
+      "synopsis": "A collection of short propositions summarising Plotinus’ metaphysics of soul, intellect and the incorporeal, including a graded scale of virtues by which the soul rises from the body to Intellect.",
+      "url": "https://www.gutenberg.org/ebooks/77014"
+    },
+    {
+      "title": "On Abstinence from Animal Food",
+      "year": 0,
+      "synopsis": "Four books urging his friend Firmus Castricius, who had gone back to eating meat, to return to a fleshless diet. Porphyry answers Stoic, Peripatetic and Epicurean objections, criticises animal sacrifice, and argues that animals have reason and are owed justice.",
+      "url": "https://www.gutenberg.org/ebooks/77014",
+      "excerpt": "Hearing from some of our acquaintance, O Firmus, that you, having rejected a fleshless diet, have again returned to animal food, at first I did not credit the report, when I considered your temperance, and the reverence which you have been taught to pay to those ancient and pious men from whom we have received the precepts of philosophy."
+    },
+    {
+      "title": "Against the Christians",
+      "year": 0,
+      "synopsis": "A critique of Christianity in fifteen books, according to ancient reports, attacking the consistency of the Gospels and arguing that the Book of Daniel was written after the events it claims to prophesy. Ordered destroyed by Christian emperors, it survives only in fragments quoted by its opponents.",
+      "url": "https://www.gutenberg.org/ebooks/37696"
+    },
+    {
+      "title": "On the Cave of the Nymphs",
+      "year": 0,
+      "synopsis": "An allegorical reading of the cave on Ithaca described in Book 13 of Homer’s Odyssey, interpreted as an image of the cosmos through which souls descend into birth and ascend again. A key example of Neoplatonist allegorical interpretation of poetry.",
+      "url": "https://www.gutenberg.org/ebooks/77014"
+    },
+    {
+      "title": "Letter to Marcella",
+      "year": 0,
+      "synopsis": "A letter written late in life to his wife while he was away, urging her to persevere in the philosophical life. God is honoured by virtue and a purified mind rather than by sacrifices, and the wise man is the true priest.",
+      "url": "https://archive.org/details/cu31924029006141"
+    }
+  ]
+}

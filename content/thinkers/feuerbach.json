@@ -1,0 +1,81 @@
+{
+  "slug": "feuerbach",
+  "name": "Ludwig Feuerbach",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1804,
+  "deathYear": 1872,
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "Religion is the dream of the human mind.",
+  "shortSummary": "A German philosopher and former student of Hegel who argued in The Essence of Christianity (1841) that God is a projection of human nature and that theology is really anthropology. His humanist materialism was a decisive step between Hegel and Marx.",
+  "avatarUrl": "",
+  "networkX": 78.3148,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "marx",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "God is human nature projected outwards and worshipped as another being. The attributes believers ascribe to God — reason, love, goodness — belong to the human species, freed in imagination from individual limits; hence Feuerbach’s claim that the true sense of theology is anthropology.",
+    "What separates human beings from animals is consciousness of the species: a person can make humanity’s essential nature an object of thought. This makes science possible, and it explains religion, humanity’s consciousness of its own infinite nature mistaken for knowledge of something else.",
+    "Religion alienates people from their own powers: the more is attributed to God, the poorer human beings appear to themselves. Feuerbach’s idea of alienation, taken up and transformed by Marx, became one of the central concepts of nineteenth-century social thought.",
+    "His critique is meant to restore, not merely to deny. By translating religious language into plain speech he hoped to give back to humanity the love, goodness and hopes it had placed in heaven, and he called atheism in this sense ‘the secret of religion itself’.",
+    "Hegel’s speculative philosophy is theology in rational form: its absolute spirit is human thinking detached from real thinkers. Philosophy must therefore invert subject and predicate, treating thought as an activity of human beings rather than human beings as moments of thought.",
+    "A new philosophy should start from the finite, sensuous and embodied, not from pure thought. Reality is first given through the senses, and the human being is essentially social, existing in the relation of ‘I’ and ‘thou’ — an idea that later shaped Martin Buber’s philosophy of dialogue.",
+    "In his later works religion springs from the feeling of dependence on nature and from human wishes: the gods embody what people long for but cannot secure. This psychological account of belief anticipated later projection theories of religion, Freud’s among them.",
+    "His first book, Thoughts on Death and Immortality (1830), argued that the individual is a passing part of an infinite whole and that the wish for personal immortality is a form of egoism. Its publication ended his hopes of an academic career."
+  ],
+  "biography": [
+    "Ludwig Andreas Feuerbach was born at Landshut in Bavaria on 28 July 1804, the fourth son of Paul Johann Anselm von Feuerbach, one of the leading German jurists of his day, whose Bavarian penal code of 1813 became a model for the reform of criminal law. His brother Karl Wilhelm became a mathematician, and the painter Anselm Feuerbach was his nephew. Devout as a boy, he attended the Gymnasium at Ansbach and in 1823 entered the theology faculty at Heidelberg. His father hoped he would follow the rationalist theologian H. E. G. Paulus, but he was won over instead by Karl Daub, a speculative theologian of the Hegelian school.",
+    "In the spring of 1824 he moved to Berlin, nominally to hear the theologians Schleiermacher and Neander but really to hear Hegel. Hegel’s lectures that summer on logic and metaphysics and on the philosophy of religion were, he later wrote, the turning point of his life. In 1825, against his father’s wishes, he transferred to the philosophy faculty, and over two years he heard all of Hegel’s lecture courses except those on aesthetics. Lack of money forced him in 1826 to move to Erlangen, where he also studied anatomy, botany and physiology. He defended his Latin dissertation, De ratione, una, universali, infinita, there in 1828, sent a copy to Hegel with a letter, and began lecturing at Erlangen as an unsalaried Privatdozent.",
+    "In 1830 he published anonymously Thoughts on Death and Immortality, which denied personal immortality and mocked popular piety. The book was confiscated, his authorship became known, and he never obtained a university post. He turned to the history of philosophy, publishing a History of Modern Philosophy from Bacon to Spinoza (1833) and studies of Leibniz (1837) and Pierre Bayle (1838). In 1837 he married Bertha Löw, part-heir to a porcelain factory at Bruckberg, near Ansbach. For more than twenty years he lived there as an independent scholar, supported by the factory, a small family pension and his royalties.",
+    "His break with Hegel became public in 1839 with ‘Towards a Critique of Hegel’s Philosophy’, published in Arnold Ruge’s Hallische Jahrbücher, the journal of the Young Hegelians. The Essence of Christianity (1841) made him famous; a revised edition followed in 1843, as did the Provisional Theses for the Reformation of Philosophy and the Principles of the Philosophy of the Future, both printed in Switzerland to avoid German censorship. In 1843 he declined Karl Marx’s invitation to write for the Deutsch-Französische Jahrbücher, and in 1844 Max Stirner attacked his ‘Man’ as merely a new god. In The Essence of Religion (1846) he moved towards grounding religion in nature.",
+    "He watched the events of 1848 in Frankfurt with hope that turned to disappointment. At the invitation of Heidelberg students, and refused the use of university rooms, he gave public lectures on religion in the town hall from December 1848 to March 1849; the novelist Gottfried Keller was among his hearers, and the lectures appeared in 1851. The Bruckberg factory went bankrupt in 1859, and in 1860 the family moved to Rechenberg, then on the outskirts of Nuremberg, where he lived in straitened circumstances and failing health, helped by friends and donations. After reading the first volume of Marx’s Capital he joined the Social Democratic Workers’ Party in 1870. He died at Rechenberg on 13 September 1872 and was buried in Nuremberg.",
+    "The Essence of Christianity begins from what distinguishes human beings from animals: consciousness of the species, the ability to make one’s own essential nature an object of thought. Religion, the consciousness of the infinite, is really the consciousness of the infinity of human nature, which the believer does not recognise as his own and worships as a separate being. Every divine attribute is a human attribute freed from individual limits. In religion people thus alienate their own powers: what is given to God is taken from man. Feuerbach presented his work not as destruction but as translation, restoring the true, human content of religion, and he called this kind of atheism ‘the secret of religion itself’.",
+    "He applied the same method to Hegel. Speculative philosophy, he argued, is theology turned into reason: Hegel’s absolute spirit is human thought abstracted from the thinker and set up as an independent subject, and the remedy is to invert subject and predicate. Philosophy should begin not from pure thought but from the finite, sensuous and real — the embodied human being, who exists in community, as ‘I’ and ‘thou’, and in nature. His later writings traced religion to the feeling of dependence on nature and to human wishes. His 1850 review of the physiologist Jacob Moleschott contains the pun ‘Der Mensch ist, was er isst’ (‘man is what he eats’), often taken as a slogan of crude materialism.",
+    "Engels later recalled that on the appearance of The Essence of Christianity he and his friends all became ‘Feuerbachians’ at once. Marx built his early theory of alienation on Feuerbach, then turned against him in the Theses on Feuerbach (1845), which charge him with treating human nature abstractly and ignoring practical, social activity; Engels published them in 1888. George Eliot, as Marian Evans, translated The Essence of Christianity in 1854, and Richard Wagner dedicated The Artwork of the Future to him. Interest revived in the twentieth century with the publication of Marx’s early manuscripts, and the theologian Karl Barth and the philosopher Martin Buber both took up his challenge."
+  ],
+  "importantWorks": [
+    {
+      "title": "Thoughts on Death and Immortality",
+      "year": 1830,
+      "synopsis": "Published anonymously at Nuremberg. It treats the individual as a passing moment of an infinite consciousness and the belief in personal immortality as an expression of egoism; confiscated, it closed his path to a university career."
+    },
+    {
+      "title": "Towards a Critique of Hegel’s Philosophy",
+      "year": 1839,
+      "synopsis": "An essay in the Hallische Jahrbücher that marked his public break with Hegel. It argues that Hegel’s system, for all its claim to begin without presuppositions, remains an abstraction from sensuous, finite reality."
+    },
+    {
+      "title": "The Essence of Christianity",
+      "year": 1841,
+      "synopsis": "His main work. Part I interprets Christian doctrines as expressions of human nature projected onto God; Part II exposes the contradictions that arise when theology takes them literally. It shaped the Young Hegelians, Marx and Engels, and later critics of religion.",
+      "url": "https://www.gutenberg.org/ebooks/47025",
+      "excerpt": "Religion, at least the Christian, is the relation of man to himself, or more correctly to his own nature (i.e., his subjective nature); but a relation to it, viewed as a nature apart from his own. The divine being is nothing else than the human being, or, rather, the human nature purified, freed from the limits of the individual man, made objective — i.e., contemplated and revered as another, a distinct being. All the attributes of the divine nature are, therefore, attributes of the human nature."
+    },
+    {
+      "title": "Provisional Theses for the Reformation of Philosophy",
+      "year": 1843,
+      "synopsis": "A set of aphoristic theses, printed in Switzerland in Ruge’s Anekdota. Speculative philosophy is disguised theology and Hegel’s system its last rational support; the method of critique is to turn the predicate into the subject."
+    },
+    {
+      "title": "Principles of the Philosophy of the Future",
+      "year": 1843,
+      "synopsis": "A sequence of numbered sections tracing modern philosophy from theology to Hegel and calling for a new philosophy grounded in the senses, in the real human being and in the community of ‘I’ and ‘thou’."
+    },
+    {
+      "title": "The Essence of Religion",
+      "year": 1846,
+      "synopsis": "A short work revising his theory of religion: the being on which human beings feel themselves dependent, and which religion worships, is in the first place nature rather than the human essence.",
+      "url": "https://archive.org/details/essenceofreligio00feue"
+    },
+    {
+      "title": "Lectures on the Essence of Religion",
+      "year": 1851,
+      "synopsis": "Thirty lectures given in Heidelberg town hall in 1848–49, his fullest statement of the later view that religion arises from dependence on nature and from human wishes, and that its study should turn people from the hereafter to this world."
+    }
+  ]
+}

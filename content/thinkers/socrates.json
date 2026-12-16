@@ -17,6 +17,10 @@
       "strength": "strong"
     },
     {
+      "thinker": "aristippus",
+      "strength": "strong"
+    },
+    {
       "thinker": "plato",
       "strength": "strong"
     }
@@ -24,6 +28,10 @@
   "influenced": [
     {
       "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
+      "thinker": "chrysippus",
       "strength": "medium"
     },
     {
@@ -41,6 +49,10 @@
     {
       "thinker": "montaigne",
       "strength": "strong"
+    },
+    {
+      "thinker": "popper",
+      "strength": "medium"
     },
     {
       "thinker": "zeno-of-citium",

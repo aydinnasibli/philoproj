@@ -11,8 +11,17 @@
   "avatarUrl": "",
   "networkX": 81.3704,
   "networkY": 52,
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "du-bois",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
+    {
+      "thinker": "bergson",
+      "strength": "weak"
+    },
     {
       "thinker": "dewey",
       "strength": "strong"
@@ -23,6 +32,10 @@
     },
     {
       "thinker": "russell",
+      "strength": "medium"
+    },
+    {
+      "thinker": "whitehead",
       "strength": "medium"
     },
     {

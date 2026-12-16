@@ -16,6 +16,14 @@
     {
       "thinker": "aquinas",
       "strength": "strong"
+    },
+    {
+      "thinker": "duns-scotus",
+      "strength": "weak"
+    },
+    {
+      "thinker": "roger-bacon",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

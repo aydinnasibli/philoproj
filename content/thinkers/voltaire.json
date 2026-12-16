@@ -14,6 +14,18 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "condorcet",
+      "strength": "medium"
+    },
+    {
+      "thinker": "diderot",
+      "strength": "medium"
+    },
+    {
+      "thinker": "du-chatelet",
+      "strength": "medium"
+    },
+    {
       "thinker": "nietzsche",
       "strength": "weak"
     },

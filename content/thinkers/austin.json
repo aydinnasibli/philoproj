@@ -1,0 +1,77 @@
+{
+  "slug": "austin",
+  "name": "J. L. Austin",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1911,
+  "deathYear": 1960,
+  "coreBranch": "Philosophy of Language",
+  "hookQuote": "Certainly ordinary language has no claim to be the last word, if there is such a thing.",
+  "shortSummary": "An Oxford philosopher and the leading figure of ordinary language philosophy, who showed that in saying something we are often doing something — promising, warning, marrying — and so founded the theory of speech acts. His close studies of everyday words also reshaped debates about perception, knowledge and action.",
+  "avatarUrl": "",
+  "networkX": 95.5,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "derrida",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Some utterances do not describe anything but perform an action: ‘I do’ in a marriage ceremony, ‘I name this ship’, ‘I bet you sixpence’. Such ‘performatives’ are not true or false but happy or unhappy, depending on whether the right conventions, persons and circumstances are in place.",
+    "Every utterance involves three acts: the locutionary act of saying something with a certain sense and reference, the illocutionary act done in saying it (warning, ordering, promising) and the perlocutionary act done by saying it (alarming, persuading). This became the framework of speech-act theory.",
+    "Austin found that performatives and ‘constative’ statements could not be sharply separated: stating is also an act that can go wrong like promising. Truth and falsity become one way of assessing utterances, and the object of study is ‘the total speech act in the total speech situation’.",
+    "Ordinary language records the distinctions that generations of speakers have found worth drawing, so attention to what we would say when is the right place to begin in philosophy. It ‘is not the last word’, he wrote, ‘Only remember, it is the first word’.",
+    "The words we use to excuse ourselves — ‘by mistake’, ‘by accident’, ‘inadvertently’, ‘on purpose’ — mark fine distinctions within the notion of doing something. Studying them, as in ‘A Plea for Excuses’, throws more light on action and responsibility than general theories of the will.",
+    "In Sense and Sensibilia he attacked the theory that what we directly perceive are always ‘sense-data’, arguing that the argument from illusion misdescribes cases such as the stick that looks bent in water and flattens the varied uses of words like ‘real’ and ‘looks’.",
+    "To say ‘I know’ is not to report an especially strong mental state but, like saying ‘I promise’, to give others one’s word and authority. Austin called the assumption that every indicative sentence must describe something the ‘descriptive fallacy’.",
+    "A statement is true, he argued in ‘Truth’ (1950), when the situation it refers to by conventions of reference is of the type its words describe by conventions of meaning. This revived correspondence theory led to a celebrated exchange with P. F. Strawson."
+  ],
+  "biography": [
+    "John Langshaw Austin was born in Lancaster on 26 March 1911, the second son of Geoffrey Langshaw Austin, an architect, and Mary Austin (née Bowes-Wilson). When he was about ten the family moved to Scotland, where his father became secretary of St Leonards School in St Andrews. In 1924 he won a classics scholarship to Shrewsbury School, and in 1929 he went to Balliol College, Oxford, to read classics. He took a First in Literae Humaniores in 1933 and was elected that year to a Fellowship at All Souls College; in 1935 he became fellow and tutor in philosophy at Magdalen College. His early interests were Aristotle, Plato, Leibniz and Kant, and among more recent philosophers he was shaped above all by G. E. Moore and the Oxford realists John Cook Wilson and H. A. Prichard.",
+    "In the late 1930s he was a leading voice in an informal discussion group that met in Isaiah Berlin’s rooms at All Souls, whose members included A. J. Ayer and Stuart Hampshire. He joined the army in July 1940 and in 1941 married Jean Coutts, a former pupil; they had four children. In the Intelligence Corps he rose to head a large team of analysts preparing for the invasion of Normandy, and it was later said of him that ‘he more than anybody was responsible for the life-saving accuracy of the D-Day intelligence’. He left the army in September 1945 as a lieutenant colonel and was made an OBE, and received the French Croix de Guerre and the American Legion of Merit.",
+    "Back in Oxford he published ‘Other Minds’ (1946), a symposium paper on knowledge, and from 1947 gave the lectures on perception later called Sense and Sensibilia. In 1950 he published an English translation of Frege’s Foundations of Arithmetic and debated the nature of truth with P. F. Strawson. In 1952 he became White’s Professor of Moral Philosophy, with a fellowship at Corpus Christi College, and a delegate of Oxford University Press. He published little, and his influence came mainly through teaching and his ‘Saturday mornings’, weekly term-time meetings at which younger philosophers worked through particular words and texts, among them Aristotle’s Nicomachean Ethics, Frege’s Foundations and Wittgenstein’s Philosophical Investigations.",
+    "In 1955 he gave the William James Lectures at Harvard, on the subject that became How to Do Things with Words. In 1956 he delivered ‘A Plea for Excuses’ as President of the Aristotelian Society and ‘Ifs and Cans’ to the British Academy, and in 1958 he taught at the University of California, Berkeley. He died in Oxford on 8 February 1960, aged forty-eight, of cancer. His main books were put together after his death by his colleagues: Philosophical Papers (1961), edited by J. O. Urmson and G. J. Warnock, and, in 1962, Sense and Sensibilia, reconstructed by Warnock from lecture notes, and How to Do Things with Words, edited by Urmson. Because these are editions of lectures, their exact wording is not always Austin’s own.",
+    "Austin distrusted large philosophical theories built on a few overworked words. His method was to collect, patiently and in detail, the expressions we actually use in an area — excuses, for example, with the help of the dictionary and of law reports — and to ask what we would say in which circumstances. Ordinary language, he held, embodies the distinctions that many generations have found worth drawing; it is not the last word, ‘Only remember, it is the first word’. He thought philosophy might in time give rise to a new science of language, as it had given rise to other sciences.",
+    "His best-known contribution began from ‘performatives’, utterances such as ‘I promise’ or ‘I name this ship’ that do something rather than report it and that can misfire or be abused rather than be false. In How to Do Things with Words he found that statements, too, are acts open to the same failures, abandoned the sharp division between performative and constative, and distinguished instead the locutionary, illocutionary and perlocutionary acts in any utterance. The same attention to usage drove his attack on sense-data in Sense and Sensibilia, aimed chiefly at Ayer’s The Foundations of Empirical Knowledge, his account of ‘I know’ as giving one’s word, and his argument in ‘Ifs and Cans’, against Moore, that ‘could have done otherwise’ is not a disguised conditional.",
+    "Austin inspired strong loyalty and strong hostility, and ordinary language philosophy fell out of favour in the 1960s. His theory of speech acts lasted: it was systematised by his former student John Searle in Speech Acts (1969), developed in linguistic pragmatics, and taken up by H. L. A. Hart in the philosophy of law and by Stanley Cavell, who heard the Harvard lectures. In ‘Signature Event Context’, first given as a lecture in 1971, Derrida criticised Austin’s exclusion of ‘non-serious’ utterances, such as those of an actor on stage, leading to a sharp exchange with Searle; the idea of performativity later passed, partly through Derrida, into Judith Butler’s work and into literary theory."
+  ],
+  "importantWorks": [
+    {
+      "title": "How to Do Things with Words",
+      "year": 1962,
+      "synopsis": "The William James Lectures given at Harvard in 1955, edited from Austin’s notes by J. O. Urmson. Starting from performative utterances and the ways they can go wrong, it arrives at the distinction of locutionary, illocutionary and perlocutionary acts and founds the theory of speech acts."
+    },
+    {
+      "title": "Sense and Sensibilia",
+      "year": 1962,
+      "synopsis": "Lectures on perception given at Oxford and Berkeley from 1947 to 1958, reconstructed by G. J. Warnock. A close critique of sense-datum theories, especially Ayer’s, arguing that the argument from illusion rests on careless uses of words such as ‘looks’, ‘seems’ and ‘real’."
+    },
+    {
+      "title": "A Plea for Excuses",
+      "year": 1956,
+      "synopsis": "His presidential address to the Aristotelian Society. It argues that the language of excuses is a rich field for understanding action and responsibility, and gives the fullest statement of his method of examining ordinary language."
+    },
+    {
+      "title": "Other Minds",
+      "year": 1946,
+      "synopsis": "A symposium paper on how we can know facts about other people and about the world. It contrasts the challenges proper to claims of knowledge and of belief and compares saying ‘I know’ with saying ‘I promise’, an early form of his ideas about performatives."
+    },
+    {
+      "title": "Truth",
+      "year": 1950,
+      "synopsis": "A symposium paper defending a version of the correspondence theory of truth in terms of conventions linking statements to situations. It drew a famous reply from P. F. Strawson."
+    },
+    {
+      "title": "Ifs and Cans",
+      "year": 1956,
+      "synopsis": "A lecture to the British Academy arguing against Moore that ‘I could have done otherwise’ does not mean ‘I would have done otherwise if I had chosen’. It is a key text in debates about free will and ability."
+    },
+    {
+      "title": "Philosophical Papers",
+      "year": 1961,
+      "synopsis": "His collected papers, edited after his death by J. O. Urmson and G. J. Warnock, including ‘Other Minds’, ‘Truth’, ‘A Plea for Excuses’, ‘Ifs and Cans’ and ‘Performative Utterances’."
+    }
+  ]
+}

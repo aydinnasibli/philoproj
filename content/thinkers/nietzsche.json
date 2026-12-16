@@ -14,7 +14,27 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adorno",
+      "strength": "medium"
+    },
+    {
+      "thinker": "camus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "derrida",
+      "strength": "medium"
+    },
+    {
+      "thinker": "foucault",
+      "strength": "strong"
+    },
+    {
       "thinker": "heidegger",
+      "strength": "strong"
+    },
+    {
+      "thinker": "jaspers",
       "strength": "strong"
     },
     {

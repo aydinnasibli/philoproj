@@ -14,6 +14,22 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "brentano",
+      "strength": "medium"
+    },
+    {
+      "thinker": "harriet-taylor-mill",
+      "strength": "strong"
+    },
+    {
+      "thinker": "isaiah-berlin",
+      "strength": "strong"
+    },
+    {
+      "thinker": "rawls",
+      "strength": "weak"
+    },
+    {
       "thinker": "russell",
       "strength": "medium"
     },

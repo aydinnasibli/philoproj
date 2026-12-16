@@ -14,8 +14,20 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adorno",
+      "strength": "weak"
+    },
+    {
+      "thinker": "camus",
+      "strength": "medium"
+    },
+    {
       "thinker": "heidegger",
       "strength": "medium"
+    },
+    {
+      "thinker": "jaspers",
+      "strength": "strong"
     },
     {
       "thinker": "sartre",

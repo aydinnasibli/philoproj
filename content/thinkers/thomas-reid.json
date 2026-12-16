@@ -1,0 +1,75 @@
+{
+  "slug": "thomas-reid",
+  "name": "Thomas Reid",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1710,
+  "deathYear": 1796,
+  "coreBranch": "Epistemology",
+  "hookQuote": "I despise philosophy, and renounce its guidance; let my soul dwell with common sense.",
+  "shortSummary": "A Scottish minister and professor at Aberdeen and Glasgow who answered Hume’s scepticism by rejecting the ‘theory of ideas’ behind it. He held that we perceive the world directly and that certain first principles of common sense are the foundation of all reasoning.",
+  "avatarUrl": "",
+  "networkX": 69.3518,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "moore",
+      "strength": "weak"
+    },
+    {
+      "thinker": "peirce",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Reid traced the scepticism of Berkeley and Hume to one shared assumption, the ‘theory of ideas’: that the mind never perceives things themselves but only ideas or impressions in the mind. Since nothing supports this hypothesis, he argued, its sceptical conclusions need not be accepted.",
+    "Perception is direct. A sensation is not a picture of an external object but a natural sign that, by the constitution of our nature, immediately brings with it a conception of the object and a belief in its present existence, without any inference.",
+    "All reasoning rests on first principles that cannot be proved but are believed by everyone and presupposed in ordinary life and language: that what we clearly remember happened, that other people have minds, that nature is uniform. Reid called these principles of common sense.",
+    "The sceptic who trusts reason but doubts perception has no grounds for the distinction. Both faculties come from the same source, Reid wrote, and if one is presumed reliable the other has an equal claim to trust.",
+    "We are naturally disposed to speak the truth and to believe what others tell us, and much of what we know rests on testimony. Reid’s treatment of these two principles is now a starting point for the modern study of the epistemology of testimony.",
+    "Against Locke, Reid argued that personal identity cannot consist in memory. A general recalls taking a standard as a young officer, who recalled being flogged as a boy, but the general has forgotten the flogging; on Locke’s theory he both is and is not the same person as the boy.",
+    "Freedom is a power over the determinations of one’s own will, and only an agent who has such power is a cause in the strict sense. Reid defended this agent-causal view of liberty against the necessitarianism of Anthony Collins, Joseph Priestley and others.",
+    "Moral judgement is the work of a real faculty, conscience or the moral sense, which perceives first principles of morals as self-evident truths. Reid rejected Hume’s view that moral distinctions are feelings rather than judgements that can be true or false."
+  ],
+  "biography": [
+    "Thomas Reid was born on 26 April 1710 at Strachan, Kincardineshire, in north-east Scotland, where his father, Lewis Reid, was minister of the parish. His mother, Margaret Gregory, came from a family of mathematicians and physicians; her brother David Gregory was Savilian Professor of Astronomy at Oxford and a friend of Newton. Reid entered Marischal College, Aberdeen, at about the age of twelve and graduated in 1726. His regent there was George Turnbull, who wanted to apply Newton’s method to moral philosophy. Reid went on to study divinity, was licensed to preach in 1731 and was librarian of Marischal College from 1733 to 1736.",
+    "In 1737 King’s College, Aberdeen, presented him to the parish of New Machar, near Aberdeen, and in 1740 he married his cousin Elizabeth Reid. During these years he read Hume’s Treatise of Human Nature (1739–40), which convinced him that the ‘ideal system’ he had accepted from Berkeley led to universal scepticism. His first publication, An Essay on Quantity (1748), in the Philosophical Transactions of the Royal Society, criticised Francis Hutcheson’s attempt to measure virtue mathematically. In 1751 he was elected a regent at King’s College, where, as regents did, he took his students through mathematics, natural philosophy, logic and moral philosophy. In 1758 he and his cousin John Gregory founded the Aberdeen Philosophical Society, known as the ‘Wise Club’, whose members included George Campbell, Alexander Gerard and James Beattie; Reid first read much of his first book to its meetings.",
+    "That book, An Inquiry into the Human Mind on the Principles of Common Sense, appeared in 1764. The year before, the minister Hugh Blair had shown part of the manuscript to Hume, who wrote to Reid courteously about it. In 1764 Reid succeeded Adam Smith as Professor of Moral Philosophy at the University of Glasgow, where he lectured on the mind, ethics and politics; Dugald Stewart, later his biographer and the leading exponent of his philosophy, was one of his students. His Brief Account of Aristotle’s Logic was printed in 1774 in Lord Kames’s Sketches of the History of Man. In 1780 he gave up teaching to prepare his lectures for publication, leaving the class to an assistant.",
+    "The result was two large books written in his seventies, Essays on the Intellectual Powers of Man (1785) and Essays on the Active Powers of Man (1788). His wife died in 1792. He died in Glasgow on 7 October 1796, aged eighty-six.",
+    "Reid’s philosophy begins with a diagnosis. Descartes, Malebranche, Locke, Berkeley and Hume had all assumed that the immediate objects of thought are ideas in the mind, and that we know external things, if at all, only through them. Berkeley drew from this the conclusion that there is no matter, and Hume that there is no mind either, only a succession of impressions and ideas. Reid concluded that the fault lay in the premise, which he called a philosophical hypothesis with no evidence behind it.",
+    "In its place he offered a careful study of each of the senses. Sensations, he argued, resemble nothing outside the mind; they are natural signs which, by a law of our constitution, ‘suggest’ the conception of an external quality and an immediate belief in its existence. Perception is therefore direct, not an inference from ideas. The Inquiry also contains his ‘geometry of visibles’, an account of how figures appear to the eye that anticipates features of non-Euclidean geometry. The same faculties that the sceptic distrusts give rise to the first principles on which all reasoning depends, which Reid called the principles of common sense: we can no more prove them than we can live without believing them.",
+    "The later Essays extend this approach to memory, conception, abstraction, judgement, reasoning and taste, and then to action and morals. Reid criticised Locke’s memory theory of personal identity and Hume’s account of causation as mere regular succession. He argued that the idea of causal power comes from our awareness of our own active power, and that a free agent is one who has power over the determinations of his own will. In ethics he held that conscience perceives self-evident moral principles, much as the senses perceive external objects.",
+    "Reid’s philosophy dominated Scottish universities for decades through Stewart and later Sir William Hamilton, who edited his Works in 1846. It was taught widely in American colleges, and in France Pierre-Paul Royer-Collard and Victor Cousin made it central to French academic philosophy. Kant, in the Prolegomena (1783), dismissed Reid, Beattie and others as having missed Hume’s point, and Joseph Priestley attacked the Scottish appeal to common sense. Peirce later called his own position ‘critical common-sensism’, and in the late twentieth century Reid’s work on perception, testimony and agency drew renewed attention from philosophers such as Keith Lehrer, William Alston and Nicholas Wolterstorff."
+  ],
+  "importantWorks": [
+    {
+      "title": "An Inquiry into the Human Mind on the Principles of Common Sense",
+      "year": 1764,
+      "synopsis": "A study of the five senses that rejects the theory of ideas and argues that sensations are natural signs which give us immediate conception of, and belief in, external things. It is Reid’s direct answer to Hume’s Treatise.",
+      "url": "https://en.wikisource.org/wiki/An_Inquiry_into_the_Human_Mind",
+      "excerpt": "This belief, sir, is none of my manufacture; it came from the mint of Nature; it bears her image and superscription; and, if it is not right, the fault is not mine: I even took it upon trust, and without suspicion. Reason, says the skeptic, is the only judge of truth, and you ought to throw off every opinion and every belief that is not grounded on reason. Why, sir, should I believe the faculty of reason more than that of perception? they came both out of the same shop, and were made by the same artist; and if he puts one piece of false ware into my hands, what should hinder him from putting another?"
+    },
+    {
+      "title": "Essays on the Intellectual Powers of Man",
+      "year": 1785,
+      "synopsis": "Eight essays on perception, memory, conception, abstraction, judgement, reasoning and taste, developed from his Glasgow lectures. They include his list of the first principles of common sense and his objection to Locke’s account of personal identity, which shows that the memory theory makes a man both the same person as his younger self and not the same.",
+      "url": "https://archive.org/details/essaysonintellec00reiduoft"
+    },
+    {
+      "title": "Essays on the Active Powers of Man",
+      "year": 1788,
+      "synopsis": "Essays on will, motives, moral liberty and the principles of morals. Reid argues that a free agent has power over the determinations of his own will, answers the arguments for necessity of Anthony Collins, Joseph Priestley and others, and defends conscience as a faculty that perceives moral truths."
+    },
+    {
+      "title": "A Brief Account of Aristotle’s Logic",
+      "year": 1774,
+      "synopsis": "A short history and critique of Aristotle’s logic, written for Lord Kames’s Sketches of the History of Man. Reid argued that the syllogism was of little use in advancing knowledge."
+    },
+    {
+      "title": "An Essay on Quantity",
+      "year": 1748,
+      "synopsis": "Reid’s first publication, in the Philosophical Transactions of the Royal Society. Prompted by Francis Hutcheson’s use of mathematical ratios to measure virtue and merit, it argues that only things capable of real measurement are proper subjects of mathematics."
+    }
+  ]
+}

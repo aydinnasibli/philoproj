@@ -1,0 +1,73 @@
+{
+  "slug": "popper",
+  "name": "Karl Popper",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1902,
+  "deathYear": 1994,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "One can sum up all this by saying that the criterion of the scientific status of a theory is its falsifiability, or refutability, or testability.",
+  "shortSummary": "An Austrian-born British philosopher who argued that scientific theories can never be proved, only tested and refuted, and that knowledge grows by bold conjecture and criticism. In The Open Society and Its Enemies he turned the same critical outlook on politics, against Plato, Hegel and Marx.",
+  "avatarUrl": "",
+  "networkX": 91.0123,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "A theory is scientific only if it is falsifiable: it must forbid some possible observations, so that experience could show it false. Popper meant this as a line between science and non-science, not a test of meaning, and contrasted Einstein’s risky predictions with theories that fitted every case.",
+    "No number of observations can prove a universal law, but one genuine counter-instance can refute it. Popper took this asymmetry as his answer to Hume’s problem of induction: science does not need induction, because it proceeds by deducing consequences from theories and testing them.",
+    "Knowledge grows by conjectures and refutations — bold guesses followed by serious attempts to show they are wrong. Every theory stays provisional; one that survives severe tests is ‘corroborated’, not proved or made probable, and the most informative theories are those that say most and so risk most.",
+    "There is no pure observation for science to start from, because observation is always guided by problems and expectations. Even the basic statements that test theories are accepted by decision and can be questioned later, so science rests not on bedrock but, in his image, on piles driven into a swamp.",
+    "Popper rejected historicism, the belief that history follows laws that allow its course to be predicted. The future depends on the growth of knowledge, which cannot be foreseen, so utopian planning should give way to ‘piecemeal social engineering’, tested and corrected by its results.",
+    "He replaced Plato’s question ‘Who should rule?’ with the question of how to arrange institutions so that bad rulers do as little harm as possible. Democracy matters because the ruled can dismiss governments without bloodshed; an open society leaves its customs and policies open to criticism.",
+    "‘Unlimited tolerance must lead to the disappearance of tolerance.’ In this paradox, from a note to The Open Society, Popper argued that a tolerant society may suppress movements that reject argument for violence, while meeting intolerant ideas with argument as long as that is possible.",
+    "In later work he distinguished three ‘worlds’: physical things, mental states, and the objective contents of thought, such as theories, problems and arguments. This third world is made by human beings but has a life of its own, which is why he spoke of ‘epistemology without a knowing subject’."
+  ],
+  "biography": [
+    "Karl Raimund Popper was born in Vienna on 28 July 1902. His parents were of Jewish origin but had been baptised as Lutherans. His father, Simon, was a lawyer with a large library and an interest in philosophy and social questions; his mother, Jenny, née Schiff, came from a musical family. He left school at sixteen, in 1918, and attended lectures at the University of Vienna before formally enrolling. In the spring of 1919 he briefly thought of himself as a communist, but in June of that year he saw young socialists shot dead during a demonstration in the Hörlgasse, and he later said this turned him against Marxism and its claim that history demanded such sacrifices.",
+    "That same year shaped his philosophy of science. He worked as a volunteer in Alfred Adler’s child-guidance clinics and noticed that Adler’s psychology, like Freud’s and like Marxism as its followers defended it, could explain any case whatever. Einstein’s theory of gravitation, by contrast, predicted a bending of starlight that the eclipse observations of 1919 might have refuted. He trained as a cabinetmaker, obtained a primary-school teaching diploma in 1925, and in 1928 took his doctorate under the psychologist Karl Bühler with a thesis on method in the psychology of thinking; Moritz Schlick was the second examiner. In 1929 he qualified to teach mathematics and physics in secondary schools, and in 1930 he married Josefine Anna Henninger, known as Hennie.",
+    "While teaching he wrote a long work on the two fundamental problems of the theory of knowledge, induction and demarcation, which appeared only in 1979. A shortened version, Logik der Forschung, was published by Julius Springer in a series edited by Schlick and Philipp Frank; it appeared at the end of 1934, dated 1935. Popper knew members of the Vienna Circle and argued with them, but was never a member — Otto Neurath called him its ‘official opposition’. Fearing the rise of Nazism, in 1937 he became a lecturer in philosophy at Canterbury University College in Christchurch, New Zealand, where he stayed throughout the Second World War.",
+    "The German annexation of Austria in March 1938 led him to turn to social and political philosophy, which he later called his war effort. In Christchurch he wrote The Poverty of Historicism, published as articles in Economica in 1944–45, and The Open Society and Its Enemies, which appeared in London in 1945 after the art historian Ernst Gombrich helped him find a publisher. Friedrich Hayek secured him a readership at the London School of Economics, and he arrived in England at the start of 1946. That October, at the Moral Sciences Club in Cambridge, his paper led to a famously heated exchange with Wittgenstein. In 1949 he became professor of logic and scientific method in the University of London.",
+    "He stayed at the LSE until he retired in 1969, living from 1950 in Penn, Buckinghamshire. His students and colleagues there included Imre Lakatos, Joseph Agassi and John Watkins, and Paul Feyerabend studied with him in 1952–53. In 1961 he debated Theodor Adorno at Tübingen, opening the so-called positivist dispute in German sociology, and in 1965 he faced Thomas Kuhn at a colloquium in London. He was knighted in 1965, elected a Fellow of the Royal Society in 1976 and made a Companion of Honour in 1982. Hennie died in 1985, and he moved to Kenley, on the southern edge of London, where he died on 17 September 1994, aged ninety-two. He was buried in Vienna.",
+    "Popper’s philosophy of science starts from two problems. Hume had shown that no number of observed cases can justify a universal law; Popper accepted this and denied that science needs such justification. Its method is to propose bold hypotheses and try to refute them by deducing testable consequences. A theory that survives severe tests is corroborated, though never shown to be true. The same idea gives his criterion of demarcation: theories are scientific when they are falsifiable. Critics replied that a theory is never tested alone, so a failed prediction can always be blamed on an auxiliary assumption; Popper answered that this is a methodological question, and that scientists should refuse such evasions.",
+    "He saw critical rationalism — the readiness to put every view up for criticism — as the link between his science and his politics. The Open Society and Its Enemies attacks Plato, Hegel and Marx as prophets of closed, tribal or historically determined societies and defends democracy as a set of institutions for removing rulers and correcting mistakes. In later work, collected in Objective Knowledge (1972), he described knowledge as growing by something like natural selection among theories, defended a propensity interpretation of probability, and argued, with the neurophysiologist John Eccles, that the mind interacts with the brain.",
+    "Popper’s influence reached well beyond professional philosophy. Scientists such as Peter Medawar took falsifiability as a description of their work, politicians including Helmut Schmidt admired his political writings, and George Soros, a former LSE student, named his Open Society Foundations after the book. Among philosophers his ideas were sharply contested: Kuhn and Lakatos argued that real science does not abandon theories at the first refutation, Feyerabend rejected the idea of a single scientific method, and in 1974 David Miller and Pavel Tichý showed that his formal definition of verisimilitude, or closeness to truth, could not work. Yet the view that scientific knowledge is fallible and advances by criticism owes much to him."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Logic of Scientific Discovery",
+      "year": 1934,
+      "synopsis": "Published in German as Logik der Forschung and in an expanded English version in 1959. It rejects induction and verification, proposes falsifiability as the mark of empirical science, and analyses testability, corroboration and probability."
+    },
+    {
+      "title": "The Open Society and Its Enemies",
+      "year": 1945,
+      "synopsis": "Two volumes, ‘The Spell of Plato’ and ‘The High Tide of Prophecy: Hegel, Marx, and the Aftermath’, written in New Zealand during the war. It traces totalitarian thinking to these philosophers and defends an open society in which institutions can be criticised and governments removed without violence."
+    },
+    {
+      "title": "The Poverty of Historicism",
+      "year": 1957,
+      "synopsis": "First published as articles in Economica in 1944–45. It argues that there can be no scientific prediction of the course of history, because that course depends on the growth of knowledge, and it defends piecemeal reform against utopian planning."
+    },
+    {
+      "title": "Conjectures and Refutations",
+      "year": 1963,
+      "synopsis": "Essays and lectures subtitled ‘The Growth of Scientific Knowledge’, including his account of how he arrived at the falsifiability criterion. It presents knowledge as growing by bold guesses and criticism and introduces his idea of verisimilitude."
+    },
+    {
+      "title": "Objective Knowledge: An Evolutionary Approach",
+      "year": 1972,
+      "synopsis": "Essays setting out his solution to the problem of induction, his evolutionary view of knowledge and his theory of three worlds, including ‘Epistemology Without a Knowing Subject’ and ‘Of Clouds and Clocks’."
+    },
+    {
+      "title": "Unended Quest",
+      "year": 1976,
+      "synopsis": "His intellectual autobiography, first written for the 1974 Library of Living Philosophers volume on his work. It is the main source for his early life in Vienna and for his own account of how his ideas developed."
+    },
+    {
+      "title": "The Self and Its Brain",
+      "year": 1977,
+      "synopsis": "Written with the neurophysiologist John Eccles. Popper uses his theory of three worlds to defend the view that mind and brain are distinct and interact, against materialist theories of mind."
+    }
+  ]
+}

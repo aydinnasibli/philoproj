@@ -1,0 +1,87 @@
+{
+  "slug": "carnap",
+  "name": "Rudolf Carnap",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1891,
+  "deathYear": 1970,
+  "coreBranch": "Philosophy of Science",
+  "hookQuote": "In logic, there are no morals.",
+  "shortSummary": "A German-born logician and leading member of the Vienna Circle who later taught in Chicago and Los Angeles. He tried to turn philosophy into the logical analysis of the language of science, rejected metaphysics as meaningless, and built formal theories of meaning, confirmation and probability.",
+  "avatarUrl": "",
+  "networkX": 89.3827,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "ayer",
+      "strength": "medium"
+    },
+    {
+      "thinker": "quine",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Philosophy should become the logic of science: the clarification of the concepts, sentences and theories of the sciences by logical analysis. Questions that cannot be put in this form are not deep problems but confusions produced by misusing language.",
+    "Metaphysical sentences, such as Heidegger’s ‘the Nothing itself nothings’, are neither checkable by experience nor true by logic, so they say nothing. They may express an attitude to life, but that is better done in art; Carnap compared metaphysicians to musicians without musical ability.",
+    "By the ‘principle of tolerance’ there is no single correct logic. Everyone may build a language with whatever rules they like, provided they state the rules clearly; the choice between languages is a practical question of usefulness, not a question of truth.",
+    "Logic and mathematics are analytic: true by the rules of the language in which they are stated and empty of factual content. This let him explain how they can be known with certainty without Kant’s synthetic a priori truths, while keeping a strict empiricism about the world.",
+    "Questions asked inside a linguistic framework, such as ‘is there a prime number above a hundred?’, have answers; ‘external’ questions about whether numbers or physical objects ‘really exist’ are not theoretical questions but proposals about which framework to adopt.",
+    "In The Logical Structure of the World (1928) he tried to rebuild the concepts of science from a single basic relation between moments of experience, to show that scientific knowledge is objective because its structure can be communicated whatever its private content.",
+    "Scientific statements cannot be conclusively verified; instead they are more or less confirmed by evidence. From 1936 he replaced verifiability with testability and confirmability as the mark of meaningful statements, and later tried to measure degrees of confirmation by a logic of induction.",
+    "Much of philosophy is ‘explication’: replacing a vague everyday or pre-scientific concept with an exact one that serves the same purposes better. His own work on probability, analyticity and meaning was meant as explications of this kind."
+  ],
+  "biography": [
+    "Paul Rudolf Carnap was born on 18 May 1891 in Ronsdorf, now part of Wuppertal, in the industrial Rhineland. His mother, a former schoolteacher and the daughter of the educator Friedrich Wilhelm Dörpfeld, taught him at home until secondary school. After his father died in 1898 the family moved to Barmen, and in 1908 to Jena. From 1910 to 1914 he studied philosophy, physics and mathematics at Jena, with a semester at Freiburg. There he took every course offered by the mathematician Gottlob Frege, whose logic later became the basis of his philosophy, and studied Kant’s Critique of Pure Reason with the neo-Kantian Bruno Bauch. He was also a leader in the German Youth Movement, which taught him that social forms could be freely chosen rather than taken from tradition.",
+    "Although he opposed the war on moral grounds, he spent most of 1914–17 at the front, was wounded and received the Iron Cross, and then worked at a radio research facility in Berlin, where he studied Einstein’s theory of relativity. His dissertation, Der Raum (Space), written under Bauch in a Kantian style and published in 1922, distinguished formal, intuitive and physical space. In early 1922 he read Bertrand Russell’s Our Knowledge of the External World, which showed him how logic might construct the concepts of science from experience. Through Hans Reichenbach he met Moritz Schlick, and in 1926 he moved to Vienna as a Privatdozent.",
+    "He quickly became a central figure in the Vienna Circle, Schlick’s weekly discussion group. His Logical Structure of the World appeared in 1928, and in 1929 he wrote, with Otto Neurath and Hans Hahn, the Circle’s manifesto, The Scientific Conception of the World. From 1930 he edited the journal Erkenntnis with Reichenbach, and in 1932 he published there his attack on Heidegger. Late in 1931 he became professor at the German University in Prague, where he wrote The Logical Syntax of Language (1934). In 1933 the young American W. V. Quine visited him and read the book in manuscript, the start of a long friendship and disagreement. That year he married Ina Stöger.",
+    "His socialist and pacifist views put him at risk, and with help from Quine and Charles Morris he emigrated to the United States in 1935. He taught at the University of Chicago from 1936 to 1952, spent 1940–41 at Harvard, and became an American citizen in 1941. With Neurath and Morris he edited the International Encyclopedia of Unified Science. After two years at the Institute for Advanced Study in Princeton he declined a post at Berkeley because it required a loyalty oath, and in 1954 joined the University of California at Los Angeles, the year after Reichenbach’s death. Ina Carnap took her own life in 1964. He was still working on inductive logic when he died at Santa Monica on 14 September 1970.",
+    "The Logical Structure of the World — the Aufbau, as it is usually called — tried to show how the concepts of science could be defined, step by step, from a single relation between moments of experience, the remembered similarity of one to another. Science is objective, Carnap argued, because it describes the structure of experience, which can be shared, rather than its private content. With the Vienna Circle he held that a sentence has meaning only if experience could bear on its truth or if it is true by logic alone; metaphysical sentences fail both tests. In Testability and Meaning (1936–37) he accepted that general laws can never be conclusively verified and replaced verification with degrees of confirmation.",
+    "In The Logical Syntax of Language he treated logic as the study of formal rules for languages and proposed the principle of tolerance: there is no single true logic, only languages more or less useful for given purposes. After meeting Tarski he added semantics, the theory of truth and reference, in Introduction to Semantics (1942) and Meaning and Necessity (1947), which analysed meaning in terms of ‘extension’ and ‘intension’ and helped found modern modal logic. In Empiricism, Semantics, and Ontology (1950) he argued that questions about whether abstract entities exist are either trivial questions inside a framework or practical decisions about which framework to use.",
+    "From the 1940s much of his effort went into inductive logic. In Logical Foundations of Probability (1950) he distinguished probability as relative frequency from probability as the degree to which evidence logically supports a hypothesis, and tried to define the second exactly. He described this kind of work as ‘explication’: replacing a vague concept with a precise one fit for science. In later papers, and in Philosophical Foundations of Physics (1966), he worked on how theoretical terms such as ‘electron’ get their meaning from observation.",
+    "Carnap was for decades the most systematic voice of logical empiricism. Quine’s Two Dogmas of Empiricism (1951), which attacked the distinction between analytic and synthetic truths, was largely an argument with him, and the later decline of logical positivism was often laid at his door. Yet his methods shaped formal semantics, modal logic and theories of confirmation, and Thomas Kuhn’s The Structure of Scientific Revolutions first appeared in 1962 in the Encyclopedia he co-edited. Since the 1980s scholars such as Michael Friedman have recovered the Kantian roots of his thought, and his view of frameworks is again debated by philosophers who ask whether questions of ontology are real."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Logical Structure of the World",
+      "year": 1928,
+      "synopsis": "Der logische Aufbau der Welt, his habilitation thesis. It attempts a ‘rational reconstruction’ of the concepts of science from a single relation between elementary experiences, to show that knowledge is objective because its structure can be shared."
+    },
+    {
+      "title": "Pseudoproblems in Philosophy",
+      "year": 1928,
+      "synopsis": "A short book arguing that the dispute between realism and idealism about the external world has no factual content, since no experience could decide it; such disputes are pseudo-problems."
+    },
+    {
+      "title": "The Elimination of Metaphysics through Logical Analysis of Language",
+      "year": 1932,
+      "synopsis": "An essay in Erkenntnis that sets out the Vienna Circle’s case against metaphysics, taking sentences from Heidegger’s What Is Metaphysics? as examples of word strings that look meaningful but violate logical syntax and cannot be tested."
+    },
+    {
+      "title": "The Logical Syntax of Language",
+      "year": 1934,
+      "synopsis": "Treats logic and mathematics as formal rules of language, constructs two model languages, and states the principle of tolerance: there is no one correct logic, and philosophy is the syntax of the language of science. Translated into English in 1937."
+    },
+    {
+      "title": "Testability and Meaning",
+      "year": 1936,
+      "synopsis": "A long paper, published in two parts in 1936–37, that gives up conclusive verification in favour of confirmation and shows how ‘reduction sentences’ can introduce dispositional terms such as ‘soluble’ into a scientific language."
+    },
+    {
+      "title": "Meaning and Necessity",
+      "year": 1947,
+      "synopsis": "Develops a semantic method that distinguishes the extension of an expression from its intension and uses ‘state-descriptions’ to define logical truth and necessity, an important step towards modern modal logic."
+    },
+    {
+      "title": "Logical Foundations of Probability",
+      "year": 1950,
+      "synopsis": "Distinguishes probability as frequency from probability as degree of confirmation and tries to build an exact inductive logic for the second. Its first chapter sets out his account of ‘explication’ as a philosophical method."
+    },
+    {
+      "title": "Empiricism, Semantics, and Ontology",
+      "year": 1950,
+      "synopsis": "Argues that accepting a framework of entities, such as numbers or propositions, is a practical choice, and separates questions asked within a framework from ‘external’ questions about reality that have no cognitive content."
+    }
+  ]
+}

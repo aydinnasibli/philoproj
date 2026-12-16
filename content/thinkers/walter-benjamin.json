@@ -1,0 +1,90 @@
+{
+  "slug": "walter-benjamin",
+  "name": "Walter Benjamin",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1892,
+  "deathYear": 1940,
+  "coreBranch": "Aesthetics",
+  "hookQuote": "There is no document of civilization which is not at the same time a document of barbarism.",
+  "shortSummary": "A German-Jewish critic and philosopher who joined Marxism to a theological idea of redemption, writing on translation, allegory, Paris, photography and film, and the meaning of history. He died in 1940 at Portbou, fleeing the Nazis, and became one of the most widely read thinkers of the century.",
+  "avatarUrl": "",
+  "networkX": 89.9259,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "adorno",
+      "strength": "strong"
+    },
+    {
+      "thinker": "arendt",
+      "strength": "medium"
+    },
+    {
+      "thinker": "derrida",
+      "strength": "medium"
+    },
+    {
+      "thinker": "marcuse",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Technical reproduction — printing, photography, film — strips the work of art of its ‘aura’, the authority it drew from being unique and tied to one place and tradition. Benjamin saw in this loss both danger and promise: art freed from ritual could become political and be received by the masses.",
+    "Fascism, he argued, turns politics into spectacle, giving the masses a chance to express themselves rather than their rights, and ends in war. ‘Communism responds by politicizing art’ — the closing line of the essay on the work of art, which set the terms for much later debate on art and mass media.",
+    "History is not steady progress. Benjamin’s ‘angel of history’, drawn from Paul Klee’s picture Angelus Novus, sees the past as one catastrophe piling wreckage upon wreckage while a storm drives him into the future: ‘This storm is what we call progress.’",
+    "The historian must ‘brush history against the grain’, telling it from the side of the defeated rather than the victors, whose cultural treasures owe their existence to the anonymous toil of others. Hence culture and barbarism are bound together in the same documents.",
+    "The past is not a fixed sequence but can be seized ‘as it flashes up at a moment of danger’. Each present generation has ‘a weak Messianic power’ to redeem the hopes of the dead, an idea in which Benjamin fused historical materialism with Jewish messianism.",
+    "In the German baroque mourning play he found allegory, not the classical symbol, to be the true form of a world experienced as transient and broken. ‘Allegories are, in the realm of thoughts, what ruins are in the realm of things’; the theory recast the study of literature and of modernity.",
+    "A translation does not exist to pass on information to readers who do not know the original; it is part of the original’s ‘afterlife’. By setting languages against each other it points towards a ‘pure language’ that no single tongue contains.",
+    "In ‘Critique of Violence’ he argued that law is founded and preserved by violence, and set against this ‘mythic’ violence a ‘divine’ violence that destroys law instead of making it. The essay has been central to later debates on law, sovereignty and the state of exception."
+  ],
+  "biography": [
+    "Walter Bendix Schoenflies Benjamin was born in Berlin on 15 July 1892, the eldest of three children of a prosperous, assimilated Jewish family. His father, Emil, was a banker who became a dealer in art and antiques; his mother was Pauline, née Schoenflies. After a long illness he was sent at thirteen to a progressive boarding school at Haubinda in Thuringia, where the educational reformer Gustav Wyneken became his mentor. Back in Berlin he took his school-leaving examination in 1912 and studied philosophy at Freiburg, where he attended the lectures of the neo-Kantian Heinrich Rickert, and at Berlin, while active in the student wing of Wyneken’s youth movement. In August 1914 his close friend, the poet Fritz Heinle, killed himself in protest at the war, and when Wyneken publicly supported the war Benjamin broke with him.",
+    "In 1915 he met Gershom Scholem, later the historian of Jewish mysticism, who became his lifelong friend and correspondent. He studied in Munich, married Dora Sophie Pollak, née Kellner, in 1917, and that year moved to Switzerland, avoiding military service; their son Stefan was born in 1918. In 1919 the University of Bern awarded him a doctorate summa cum laude for ‘The Concept of Art Criticism in German Romanticism’. Back in Berlin he wrote ‘Critique of Violence’ (1921), bought Paul Klee’s watercolour Angelus Novus and published translations of Baudelaire’s ‘Tableaux parisiens’ (1923) with ‘The Task of the Translator’ as their preface. His long essay on Goethe’s Elective Affinities appeared in 1924–25.",
+    "He hoped for a university career, and wrote The Origin of German Tragic Drama as a habilitation thesis, much of it on Capri in 1924. There he met the Latvian Bolshevik theatre director Asja Lacis and read Georg Lukács’ History and Class Consciousness, which drew him towards Marxism. In 1925, expecting the thesis to be rejected, he withdrew it from the University of Frankfurt. Shut out of academic life, he lived as a freelance critic, writing for newspapers and journals and for radio, and translating Proust with Franz Hessel. In the winter of 1926–27 he visited Lacis in Moscow, and in 1927 he began the study of nineteenth-century Paris that became the Arcades Project. One-Way Street and the Origin both appeared in 1928; in 1929 Lacis introduced him to Bertolt Brecht, who became a close friend. He and Dora divorced in 1930.",
+    "In March 1933, soon after Hitler came to power, Benjamin left Germany for good. He lived mostly in Paris with long stays on Ibiza and with Brecht in exile in Denmark. From the mid-1930s his main income was a stipend from the Institute for Social Research, now in New York, whose members Max Horkheimer and Theodor Adorno published his work in their journal. ‘The Work of Art in the Age of Mechanical Reproduction’ appeared there in French in 1936, and ‘On Some Motifs in Baudelaire’ in 1939. Deprived of German citizenship in 1939, he was interned as an enemy alien in a camp near Nevers that autumn and released after some weeks through the efforts of friends. In early 1940 he wrote the theses ‘On the Concept of History’.",
+    "When the German army approached Paris in June 1940 he fled south, first to Lourdes and then to Marseilles, where he received an American visa arranged by the Institute but no French exit permit. With a small group of refugees, guided by Lisa Fittko, he crossed the Pyrenees on foot and reached Portbou in Spain on 25 September. Told that they would be sent back to France, he took an overdose of morphine that night; his death was registered on 26 September 1940. Some have doubted that he died by his own hand, but suicide remains the accepted account. He was buried at Portbou.",
+    "Benjamin wrote no system, and much of his best work is in essays, fragments and aphorisms. His early writings join a theory of language, which he understood in quasi-theological terms as more than a means of communication, with a philosophy of art criticism drawn from the German Romantics. The Origin of German Tragic Drama treats the seventeenth-century mourning play as the expression of a world seen as fallen and transient, whose proper form is allegory; its preface sets out a theory of ideas as constellations.",
+    "From the mid-1920s he turned to historical materialism, without giving up the theological motifs of his youth. The essay on the work of art argues that reproduction destroys the aura of the unique artwork and that film, received collectively, might serve emancipation; fascism, by contrast, aestheticises politics. The Arcades Project reads the glass-roofed shopping arcades, the flâneur, fashion and the commodity as ‘dialectical images’ of capitalist modernity. The theses on history, written in the shadow of the Nazi–Soviet pact, reject the faith in progress shared by liberals and orthodox Marxists and look instead to moments of interruption in which the past can be redeemed.",
+    "During his life Benjamin was known to a small circle. Hannah Arendt, who had known him in Paris, carried a copy of the theses on history to New York, where the Institute published them in 1942. Theodor and Gretel Adorno edited a two-volume selection of his writings in 1955, and Arendt’s English selection Illuminations (1968) made him widely read in the English-speaking world. The Arcades Project, whose manuscripts Georges Bataille had hidden in the Bibliothèque nationale, was published in 1982. His work has shaped critical theory, literary, translation and media studies, and ‘Critique of Violence’ has been read closely by Jacques Derrida and Giorgio Agamben."
+  ],
+  "importantWorks": [
+    {
+      "title": "Critique of Violence",
+      "year": 1921,
+      "synopsis": "An essay on the relation between law and violence: law is founded and preserved by violence, which Benjamin calls ‘mythic’, and he sets against it a ‘divine’ violence that destroys law. Drawing on Georges Sorel’s idea of the general strike, it remains a key text for debates on sovereignty and the state."
+    },
+    {
+      "title": "The Task of the Translator",
+      "year": 1923,
+      "synopsis": "The preface to his German version of Baudelaire’s ‘Tableaux parisiens’. Translation is not the passing on of content but part of the afterlife of a work, and by bringing languages into relation it points towards a ‘pure language’ beyond any one of them."
+    },
+    {
+      "title": "The Origin of German Tragic Drama",
+      "year": 1928,
+      "synopsis": "A study of the seventeenth-century German Trauerspiel, or mourning play, withdrawn as a habilitation thesis in 1925. It rehabilitates allegory against the symbol as the form of a world felt to be fallen and transient, and opens with a difficult prologue on truth and ideas."
+    },
+    {
+      "title": "One-Way Street",
+      "year": 1928,
+      "synopsis": "A book of short prose pieces, aphorisms and city images, laid out like the signs and shop-fronts of a street and dedicated to Asja Lacis. It marks his turn from academic criticism to experimental writing about everyday modern life."
+    },
+    {
+      "title": "The Work of Art in the Age of Mechanical Reproduction",
+      "year": 1936,
+      "synopsis": "Written in 1935 and first published in French. Photography and film destroy the ‘aura’ of the unique artwork and change how art is perceived; this can serve mass politics, and the essay contrasts fascism’s aestheticising of politics with communism’s politicising of art."
+    },
+    {
+      "title": "Theses on the Philosophy of History",
+      "year": 1940,
+      "synopsis": "Also known as ‘On the Concept of History’, his last completed work, published in 1942. Through the image of the angel of history it attacks the idea of progress and calls for a history written from the side of the oppressed, in which the present can redeem the past."
+    },
+    {
+      "title": "The Arcades Project",
+      "year": 1982,
+      "synopsis": "The unfinished work of his last thirteen years, a mass of quotations and notes on nineteenth-century Paris — the arcades, Baudelaire, the flâneur, fashion and the commodity — meant to show the origins of capitalist modernity through ‘dialectical images’. It was published in German in 1982."
+    }
+  ]
+}

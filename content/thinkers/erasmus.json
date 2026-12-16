@@ -1,0 +1,94 @@
+{
+  "slug": "erasmus",
+  "name": "Desiderius Erasmus",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1469,
+  "deathYear": 1536,
+  "coreBranch": "Ethics",
+  "hookQuote": "I wish that even the lowliest women read the Gospels and the Pauline Epistles.",
+  "shortSummary": "A Dutch humanist and priest, the most widely read author of his day, who published the first Greek New Testament, mocked the follies of Church and world in The Praise of Folly, and argued for an inward, peaceable Christianity. He sought reform without schism and broke publicly with Luther in 1524.",
+  "avatarUrl": "",
+  "networkX": 58.0463,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "grotius",
+      "strength": "weak"
+    },
+    {
+      "thinker": "thomas-more",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Christianity is above all a way of life modelled on Christ and learned from the Gospels, not a system of scholastic doctrines or a round of ceremonies. Erasmus called this the ‘philosophy of Christ’ and held that it was open to anyone who read Scripture with a sincere heart.",
+    "Reform begins with a return to the sources: the Greek New Testament and the early Fathers, read with the tools of humanist philology. His 1516 Greek New Testament, with a new Latin translation and notes correcting the Vulgate, made textual scholarship a matter of theology.",
+    "Scripture should be in every language and in everyone’s hands. In the Paraclesis, the preface to his New Testament, he hoped the farmer would sing its words at the plough and the weaver hum them at the loom — a programme the Protestant translators carried out.",
+    "True piety is inward. Fasts, relics, pilgrimages and monastic vows are worthless without charity and a changed heart; ‘monasticism is not piety’, he wrote in the Enchiridion. His satire of superstition was meant to purify the Church, not to leave it.",
+    "Irony can teach what argument cannot. In The Praise of Folly, Folly praises herself, exposes the vanity of theologians, monks, princes and popes, and ends by praising the ‘folly’ of the Christian, whom the world thinks mad — turning St Paul’s paradox into comedy.",
+    "War is contrary to nature, reason and the teaching of Christ, and is the great scandal of Christendom. In the adage ‘War is sweet to those who have not tried it’ and in The Complaint of Peace he urged rulers to settle disputes by arbitration rather than arms.",
+    "A ruler exists for the good of his people and must be educated in virtue, or he becomes a tyrant. The Education of a Christian Prince (1516), written for the future Charles V, sets out this ideal in the same years in which Machiavelli was writing The Prince.",
+    "Some questions in Scripture are obscure and are better left to the judgement of the Church than turned into confident dogma. Defending a role for free will against Luther in 1524, he professed his dislike of assertions; Luther replied that ‘the Holy Spirit is no Sceptic’."
+  ],
+  "biography": [
+    "Erasmus was born in Rotterdam on 27 or 28 October, probably in 1469, though 1466 and 1467 have also been proposed and he himself was vague about the year. He was the illegitimate son of Gerard, a priest, and Margaret, a physician’s daughter. He was schooled at Deventer, where he first met humanist learning. After his parents died of plague in about 1483, his guardians sent him to a school of the Brethren of the Common Life at ’s-Hertogenbosch and then persuaded him to enter the house of the Augustinian Canons Regular at Steyn, near Gouda, in about 1487. There he read widely in the Latin classics, and in 1492 he was ordained priest.",
+    "In about 1493 he became Latin secretary to Henry of Bergen, bishop of Cambrai, who in 1495 let him study theology in Paris. He lodged at first in the Collège de Montaigu, whose harsh regime and scholastic teaching he later mocked, and lived by tutoring. One pupil, William Blount, Lord Mountjoy, took him to England in 1499, where he met Thomas More and John Colet, whose lectures on St Paul turned him towards Scripture. He then set himself to master Greek. In 1500 he published in Paris a collection of some 800 classical proverbs, the Adagiorum Collectanea, and in 1503 the Enchiridion, a handbook of lay piety. In 1504, near Louvain, he found a manuscript of Lorenzo Valla’s notes on the New Testament, which he published the next year.",
+    "From 1506 to 1509 he was in Italy. He took a doctorate in theology at Turin in 1506 and in 1507–08 worked in Venice with the printer Aldus Manutius on a much enlarged collection of proverbs, the Adagiorum Chiliades. When Henry VIII came to the throne in 1509 his English friends urged him to return. Riding north over the Alps, he conceived The Praise of Folly, which he wrote in More’s house in London and published in 1511; its Greek title, Moriae Encomium, puns on More’s name. From 1511 to 1514 he taught Greek at Cambridge.",
+    "In 1514 he went to Basel to work with the printer Johann Froben, who in 1516 published his Novum Instrumentum, the first printed Greek New Testament to be published, with his own Latin translation and notes. That year he was made an honorary councillor to the young Prince Charles, the future Emperor Charles V, for whom he wrote The Education of a Christian Prince; The Complaint of Peace followed in 1517. In 1517 Pope Leo X released him from his monastic obligations. He lived at Louvain from 1517 to 1521, where he helped found the Collegium Trilingue for the study of Latin, Greek and Hebrew. His Colloquies, first printed without his consent in 1518, grew into one of his most popular and most attacked books.",
+    "Luther’s protest of 1517 seemed to many a continuation of Erasmus’ own call for reform, and critics said that Erasmus had laid the egg that Luther hatched. He shared some of Luther’s criticisms but disliked his violence and would not break with Rome. Under attack from the Louvain theologians, he moved to Basel in 1521. Pressed to declare himself, he published On Free Will in 1524; Luther answered with The Bondage of the Will in 1525, and Erasmus replied in Hyperaspistes (1526–27). When Basel adopted the Reformation in 1529 he moved to Catholic Freiburg im Breisgau. He returned to Basel in 1535 and died there on the night of 11–12 July 1536.",
+    "Erasmus was not a systematic philosopher; his thought is spread across satires, dialogues, prefaces, letters and editions. Its centre is the ‘philosophy of Christ’: Christianity as a way of life learned from the Gospels, a matter of inner conversion and charity more than of ceremonies, relics or the subtle questions of scholastic theology. To recover it he called for a return to the sources — the Greek New Testament and the early Fathers, read with humanist philology — and for Scripture in every language. In his notes he argued, for example, that the Greek word the Vulgate rendered ‘do penance’ meant rather a change of mind, a reading with plain consequences for the sacrament of penance.",
+    "His ethics and politics follow from this. People are formed above all by education, which should begin early and be humane; rulers exist for their people and must be trained in virtue; and war, contrary to nature and to Christ, is the great evil of Christendom. The Praise of Folly puts these themes in comic form, ending with the ‘folly’ of the Christian, whom the world thinks mad. Against Luther he defended a role for free will working with grace, but his deeper point was that obscure questions are better left to the Church’s judgement than turned into confident assertions.",
+    "Both camps came to distrust him. The Paris theology faculty censured the Colloquies in 1526, and in 1559 Pope Paul IV’s Index of Prohibited Books banned all his works. Yet his Greek text, in its later editions, underlay Luther’s German New Testament of 1522, Tyndale’s English one, and the ‘Textus Receptus’ behind Protestant Bibles until the nineteenth century. His ideal of a learned, tolerant and peaceable Christianity was taken up by Dutch thinkers such as Grotius, and ‘Erasmian’ came to name a temper of moderation and scholarly reform."
+  ],
+  "importantWorks": [
+    {
+      "title": "Adages",
+      "year": 1500,
+      "synopsis": "A collection of classical proverbs with commentary, about 800 in the first edition (Paris, 1500) and more than 4,000 by 1536. Some entries grew into essays in their own right, such as ‘War is sweet to those who have not tried it’, a sustained attack on war, and ‘The Sileni of Alcibiades’."
+    },
+    {
+      "title": "Handbook of the Christian Soldier (Enchiridion)",
+      "year": 1503,
+      "synopsis": "A handbook of lay piety arguing that true religion lies in inward devotion and the imitation of Christ rather than outward observance. Reissued in 1518 with a new prefatory letter, it became one of the most widely read devotional books of the century.",
+      "url": "https://archive.org/details/bookcalledinlati00erasuoft"
+    },
+    {
+      "title": "The Praise of Folly",
+      "year": 1511,
+      "synopsis": "Folly delivers a mock oration in her own honour, showing that human life runs on illusion and self-love, satirising theologians, monks, princes and popes, and ending with the Christian’s holy ‘folly’. Written in More’s house, it became his most read book.",
+      "url": "https://www.gutenberg.org/ebooks/9371",
+      "excerpt": "Nor am I yet so foolish as to require statues or painted images, which do often obstruct my worship, since among the stupid and gross multitude those figures are worshiped for the saints themselves. And so it would fare with me, as it does with them that are turned out of doors by their substitutes. No, I have statues enough, and as many as there are men, everyone bearing my lively resemblance in his face, how unwilling so ever he be to the contrary."
+    },
+    {
+      "title": "Novum Instrumentum (Greek New Testament)",
+      "year": 1516,
+      "synopsis": "The first printed Greek New Testament to be published, with Erasmus’ new Latin translation, annotations correcting the Vulgate, and the Paraclesis, his plea for Scripture in every language. Revised in four later editions (1519–35), it underlies the ‘Textus Receptus’ of later Protestant Bibles."
+    },
+    {
+      "title": "The Education of a Christian Prince",
+      "year": 1516,
+      "synopsis": "Written for the future Charles V: a prince must be schooled in virtue and Christian philosophy, rule for the good of his people rather than his own, tax lightly and avoid war. It is often read as the opposite of Machiavelli’s Prince, written a few years earlier."
+    },
+    {
+      "title": "The Complaint of Peace",
+      "year": 1517,
+      "synopsis": "Peace herself speaks, lamenting that she is driven out everywhere, above all by Christians. War is shown to be contrary to nature, reason and the Gospel, and princes are urged to settle their quarrels by arbitration.",
+      "url": "https://en.wikisource.org/wiki/The_Complaint_of_Peace",
+      "excerpt": "What is meant by denominating the whole body of christian people, the church, but that it should admonish them that they are united, and ought therefore to be unanimous? Now, what possible agreement can there be between camps and a church? A church implies union and association; camps, disunion and discord. If you say you belong to the church, what can you have to do with the operations of war? If you say you do not belong to the church what have you to do with Christ?"
+    },
+    {
+      "title": "Colloquies",
+      "year": 1518,
+      "synopsis": "Dialogues that began as Latin exercises for schoolboys and grew into lively satire on pilgrimages, relics, monks, marriage and war. In ‘The Godly Feast’ a speaker is moved by Socrates’ death to exclaim ‘Saint Socrates, pray for us’.",
+      "url": "https://www.gutenberg.org/ebooks/14031",
+      "excerpt": "Indeed, it was a wonderful Elevation of Mind in a Man, that knew not Christ, nor the holy Scriptures: And therefore, I can scarce forbear, when I read such Things of such Men, but cry out, Sancte Socrates, ora pro nobis; Saint Socrates, pray for us."
+    },
+    {
+      "title": "On Free Will",
+      "year": 1524,
+      "synopsis": "Erasmus’ public break with Luther. Weighing biblical texts on both sides, he argues that the human will plays some part in salvation in cooperation with grace, and that obscure questions call for modesty; Luther replied with The Bondage of the Will (1525)."
+    }
+  ]
+}

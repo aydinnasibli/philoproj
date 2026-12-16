@@ -14,6 +14,10 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "anne-conway",
+      "strength": "medium"
+    },
+    {
       "thinker": "berkeley",
       "strength": "medium"
     },
@@ -26,8 +30,24 @@
       "strength": "strong"
     },
     {
+      "thinker": "levinas",
+      "strength": "weak"
+    },
+    {
       "thinker": "locke",
       "strength": "medium"
+    },
+    {
+      "thinker": "malebranche",
+      "strength": "strong"
+    },
+    {
+      "thinker": "margaret-cavendish",
+      "strength": "medium"
+    },
+    {
+      "thinker": "mary-astell",
+      "strength": "strong"
     },
     {
       "thinker": "pascal",
@@ -38,8 +58,16 @@
       "strength": "medium"
     },
     {
+      "thinker": "simone-weil",
+      "strength": "medium"
+    },
+    {
       "thinker": "spinoza",
       "strength": "strong"
+    },
+    {
+      "thinker": "vico",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

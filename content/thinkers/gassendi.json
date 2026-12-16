@@ -1,0 +1,83 @@
+{
+  "slug": "gassendi",
+  "name": "Pierre Gassendi",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1592,
+  "deathYear": 1655,
+  "coreBranch": "Epistemology",
+  "hookQuote": "You could have made the same inference from any one of your other actions, since it is known by the natural light that whatever acts exists.",
+  "shortSummary": "A French priest, astronomer and philosopher who revived the atomism of Epicurus in a form acceptable to Christians and argued that all knowledge comes from the senses. He was Descartes’ most persistent empiricist critic and a central figure in the new mechanical science.",
+  "avatarUrl": "",
+  "networkX": 59.4722,
+  "networkY": 50,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "locke",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Gassendi revived Epicurus’ theory that the world is made of indivisible atoms moving in empty space, but revised it for Christians: God created the atoms, set them in motion and governs them by providence. This made atomism a respectable basis for the mechanical science of the seventeenth century.",
+    "All knowledge begins in the senses. Ideas of things never perceived, such as God or infinity, are built by enlarging, reducing and combining ideas drawn from experience, so there are no innate ideas and no knowledge of essences that bypasses perception.",
+    "He sought a middle way between dogmatism and scepticism. We cannot know the inner natures of things with certainty, but from how things appear we can reason to hidden causes — sweat on the skin shows there are invisible pores — and reach probable knowledge good enough for science.",
+    "Against Descartes he argued that ‘I think, therefore I am’ is no special discovery, since existence could be inferred from any action; that calling the mind ‘a thinking thing’ says nothing about what it is; and that an unextended mind could not move an extended body.",
+    "His first book attacked the Aristotelian philosophy of the schools for resting on authority and for claiming knowledge of universals and essences that no one perceives. Only particulars are perceived, so a science built on hidden forms has no secure footing.",
+    "Space and time, he held, are neither substances nor qualities but real, independent dimensions in which bodies exist and change. Through his English followers this view reached the natural philosophers of Newton’s generation.",
+    "He joined argument to observation: in 1631 he watched Mercury cross the face of the sun as Kepler had predicted, and in 1640 he showed that a stone dropped from the mast of a moving ship lands at the foot of the mast, as Galileo’s account of motion required.",
+    "In ethics he defended Epicurus against his reputation as a teacher of debauchery. The goal of life is pleasure understood as tranquillity of mind and freedom of the body from pain, which he held could be reconciled with Christian virtue."
+  ],
+  "biography": [
+    "Pierre Gassend — Latinised as Petrus Gassendus, from which the name Gassendi comes — was born on 22 January 1592 at Champtercier, a village near Digne in Haute-Provence, to Antoine Gassend and Françoise Fabry, a family of commoners. At the collège in Digne he showed a gift for languages and mathematics, and in 1609 he went to the university of Aix-en-Provence to study philosophy under the Carmelite Philibert Fesaye. In 1612 he returned to teach at Digne, in 1614 he took a doctorate in theology at Avignon, and on 1 August 1617 he was ordained priest. The same year he became professor of philosophy at Aix. He held church posts at Digne all his life, and they gave him an income and the freedom to study.",
+    "At Aix he taught the Aristotelian course expected of him while following the discoveries of Galileo and Kepler with growing dissatisfaction. His lectures became the Paradoxical Exercises against the Aristotelians, whose first book appeared at Grenoble in 1624, after he had lost his chair when the college passed to the Jesuits. At Aix he won the friendship of Nicolas-Claude Fabri de Peiresc, a magistrate, antiquary and patron of learning. In 1628–9 he travelled in Flanders and the Netherlands, his only journey outside France, and met the Dutch atomist Isaac Beeckman. In Paris he joined the circle of Marin Mersenne, at whose urging he wrote against the mystical philosophy of the English physician Robert Fludd (1630). From the late 1620s he was also at work on the life and teaching of Epicurus.",
+    "He kept astronomical records for decades. On 7 November 1631, in Paris, he observed the transit of Mercury across the sun that Kepler had predicted, projecting the sun’s image through a telescope onto paper; it was the first observed transit of a planet, and he published his account in 1632. In 1634 he became provost of the cathedral chapter at Digne, a post he kept until his death. In 1640, at Marseille, he had stones dropped from the mast of a moving galley and showed that they fell at the foot of the mast, as Galileo’s principle of motion predicted; he published the result in 1642. Peiresc’s death in 1637 grieved him deeply, and his Life of Peiresc (1641) was translated into English in 1657.",
+    "In 1641, at Mersenne’s request, he wrote the Fifth Objections to Descartes’ Meditations, addressing Descartes as ‘O Mind’; Descartes replied, with some contempt, addressing him as ‘O Flesh’. Gassendi answered with a longer Metaphysical Disquisition (Amsterdam, 1644). In Paris in the 1640s he was a friend of Thomas Hobbes. In 1645 he became professor of mathematics at the Collège Royal, but from 1648 a lung complaint stopped his lecturing and he spent several years in Provence. He published On the Life and Character of Epicurus in 1647 and in 1649 his annotated Latin translation of the tenth book of Diogenes Laertius. Back in Paris, he lived with his patron Henri-Louis Habert de Montmor, and he died in Montmor’s house on 24 October 1655. He was buried in the church of Saint-Nicolas-des-Champs.",
+    "Gassendi’s theory of knowledge starts from the senses. Nothing is in the intellect that was not first in the senses; ideas of things beyond experience, including God and infinity, are made by enlarging, diminishing and combining ideas of things perceived. He drew on the ancient sceptics, especially Sextus Empiricus, to argue that we cannot know the essences of things, but he rejected total doubt. Appearances are evident to us, and from them we can reason, through what the sceptics called indicative signs, to causes we cannot see. The knowledge that results is probable rather than certain, and Richard Popkin called the position a ‘constructive scepticism’ suited to experimental science.",
+    "His physics is a Christianised Epicurean atomism. Bodies are composed of indivisible atoms, differing in size and shape and having weight, understood as an inner tendency to move; between them is void. But the atoms are not eternal: God created them in a finite number and gave them their motion, and the world is governed by providence, not chance. The rational human soul is immaterial and immortal, and human beings have free will. Space and time are neither substances nor accidents but real dimensions in which bodies exist and endure. In ethics he followed Epicurus in taking the end of life to be pleasure, meaning tranquillity of mind and the body’s freedom from pain, and he argued that this ideal was compatible with Christian virtue.",
+    "The Syntagma philosophicum, the summation of his system, appeared after his death in the six-volume Opera omnia published at Lyon in 1658. His pupil François Bernier spread his ideas through an Abrégé de la philosophie de Gassendi in the 1670s, and in England Walter Charleton’s Physiologia Epicuro-Gassendo-Charltoniana (1654) carried his atomism to Robert Boyle and the young Isaac Newton. For decades ‘Gassendists’ and Cartesians were the two main parties of the new philosophy in France. A later story that Molière and Cyrano de Bergerac attended his private lessons is doubtful.",
+    "How much Locke owed him has long been debated: Locke knew Bernier during his stay in France in the late 1670s, and his empiricism resembles Gassendi’s at many points, but direct borrowing is hard to prove. Long remembered chiefly as Descartes’ critic, Gassendi has been studied again since the mid-twentieth century as a founder of modern empiricism and of the mechanical philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "Paradoxical Exercises against the Aristotelians",
+      "year": 1624,
+      "synopsis": "Exercitationes paradoxicae adversus Aristoteleos, drawn from his lectures at Aix. The first book attacks the schools’ blind deference to Aristotle; a fragment of the second, on Aristotle’s logic, appeared only in 1659, and the remaining books planned were never written."
+    },
+    {
+      "title": "Mercury Seen in the Sun",
+      "year": 1632,
+      "synopsis": "Mercurius in sole visus, his report of the transit of Mercury of 7 November 1631, the first observation of a planet passing across the sun. It confirmed Kepler’s prediction and the value of his tables."
+    },
+    {
+      "title": "Life of Peiresc",
+      "year": 1641,
+      "synopsis": "A biography of his friend and patron Nicolas-Claude Fabri de Peiresc that also portrays the learned world of the early seventeenth century. It was translated into English by William Rand in 1657 as The Mirrour of True Nobility and Gentility."
+    },
+    {
+      "title": "Fifth Objections to Descartes’ Meditations",
+      "year": 1641,
+      "synopsis": "An empiricist critique of the Meditations: the cogito proves nothing special, a ‘thinking thing’ is not shown to be immaterial, an unextended mind could not move a body, and the idea of God may be formed from sense experience. Gassendi expanded it, with Descartes’ replies and his own rejoinders, as the Metaphysical Disquisition (1644)."
+    },
+    {
+      "title": "On Motion Impressed by a Moving Mover",
+      "year": 1642,
+      "synopsis": "De motu impresso a motore translato reports his experiments at Marseille with weights dropped from the mast of a moving ship. It defended Galileo’s view that a body shares the motion of its carrier and moved towards a principle of inertia."
+    },
+    {
+      "title": "On the Life and Character of Epicurus",
+      "year": 1647,
+      "synopsis": "De vita et moribus Epicuri, a defence of Epicurus’ life and character against the charges of impiety and debauchery attached to his name since antiquity. It prepared the way for a Christian reception of his philosophy."
+    },
+    {
+      "title": "Remarks on the Tenth Book of Diogenes Laertius",
+      "year": 1649,
+      "synopsis": "Animadversiones in decimum librum Diogenis Laertii: the Greek text of Diogenes’ life of Epicurus with a Latin translation and an extensive commentary, followed by a systematic summary of Epicurean philosophy as Gassendi revised it."
+    },
+    {
+      "title": "Syntagma Philosophicum",
+      "year": 1658,
+      "synopsis": "The Syntagma philosophicum, published posthumously in his collected works, sets out his whole system — logic, physics and ethics — as a Christianised Epicureanism built on the senses and on atoms and void. It was the main source of his later influence."
+    }
+  ]
+}

@@ -19,8 +19,24 @@
   ],
   "influenced": [
     {
+      "thinker": "ayer",
+      "strength": "strong"
+    },
+    {
+      "thinker": "carnap",
+      "strength": "strong"
+    },
+    {
       "thinker": "moore",
       "strength": "weak"
+    },
+    {
+      "thinker": "quine",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ryle",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

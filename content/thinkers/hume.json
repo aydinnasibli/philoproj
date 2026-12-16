@@ -14,7 +14,19 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "adam-smith",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ayer",
+      "strength": "strong"
+    },
+    {
       "thinker": "bentham",
+      "strength": "medium"
+    },
+    {
+      "thinker": "comte",
       "strength": "medium"
     },
     {
@@ -24,6 +36,14 @@
     {
       "thinker": "mill",
       "strength": "medium"
+    },
+    {
+      "thinker": "popper",
+      "strength": "strong"
+    },
+    {
+      "thinker": "rawls",
+      "strength": "weak"
     },
     {
       "thinker": "russell",

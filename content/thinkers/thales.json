@@ -19,6 +19,10 @@
   ],
   "influenced": [
     {
+      "thinker": "anaximenes",
+      "strength": "medium"
+    },
+    {
       "thinker": "pythagoras",
       "strength": "weak"
     }

@@ -1,0 +1,95 @@
+{
+  "slug": "adam-smith",
+  "name": "Adam Smith",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1723,
+  "deathYear": 1790,
+  "coreBranch": "Ethics",
+  "hookQuote": "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest.",
+  "shortSummary": "A Scottish moral philosopher and Glasgow professor whose Theory of Moral Sentiments (1759) explained moral judgement through sympathy and an imagined impartial spectator, and whose Wealth of Nations (1776) founded modern political economy.",
+  "avatarUrl": "",
+  "networkX": 71.5926,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "bentham",
+      "strength": "medium"
+    },
+    {
+      "thinker": "burke",
+      "strength": "weak"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "medium"
+    },
+    {
+      "thinker": "marx",
+      "strength": "strong"
+    },
+    {
+      "thinker": "mill",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Moral judgement begins with sympathy, by which Smith means any fellow-feeling, not only pity. Since we cannot feel what others feel, we imagine ourselves in their situation, and we approve of their feelings when, having done so, we find that we share them.",
+    "We judge our own conduct by imagining how an impartial spectator — informed about our situation but with no stake in it — would see it. Conscience, the ‘man within the breast’, is this spectator internalised: formed in society, yet able to stand against what others actually think of us.",
+    "Justice, the virtue of not injuring others, rests on our sympathy with the resentment of those who are harmed. It may be enforced, and society cannot survive without it; beneficence cannot be forced, and adorns society rather than holding it up.",
+    "A nation’s wealth is the annual produce of its land and labour, not its stock of gold and silver. It grows chiefly through the division of labour, which raises productivity enormously and is limited only by the extent of the market.",
+    "In commercial society we get what we need by appealing to others’ self-interest, and people seeking their own gain are often ‘led by an invisible hand’ to benefit society. The phrase appears once in the Wealth of Nations and describes unintended consequences, not infallible markets.",
+    "The monopolies, tariffs and bounties that merchants won from governments — the ‘mercantile system’ — enrich the few at consumers’ expense. In their place Smith proposed ‘natural liberty’, with the state keeping three duties: defence, justice, and necessary public works and institutions.",
+    "Smith distrusted merchants’ influence on law and worried about labourers: the repetitive work produced by the division of labour could make a worker ‘as stupid and ignorant as it is possible for a human creature to become’, so he urged publicly supported schools for the common people.",
+    "Societies pass through four stages — hunting, pasturage, agriculture and commerce — each with its own forms of property and government. The growth of commerce, he argued, broke the power of feudal lords and brought order, good government and personal liberty."
+  ],
+  "biography": [
+    "Adam Smith was born in Kirkcaldy, a small port in Fife, and baptised there on 5 June 1723 (Old Style); his date of birth is not recorded. His father, also Adam Smith, a lawyer and comptroller of customs, died months before he was born. His mother, Margaret Douglas, came from a landed family at Strathendry, and Smith lived with her for most of his life; he never married. After the burgh school of Kirkcaldy he went in 1737, aged fourteen, to the University of Glasgow, where he studied under Francis Hutcheson, whom he remembered fifty years later as ‘the never to be forgotten Dr Hutcheson’.",
+    "From 1740 to 1746 he held a Snell Exhibition at Balliol College, Oxford. He read widely but thought little of the university, whose professors, he later wrote, had ‘given up altogether even the pretence of teaching’. From 1748, supported by Henry Home, Lord Kames, he gave public lectures in Edinburgh on rhetoric and later on law, and about this time he met David Hume, who became his closest friend. In 1751 he was elected professor of logic at Glasgow, and in 1752 he moved to the chair of moral philosophy once held by Hutcheson. The Theory of Moral Sentiments (1759) made his reputation.",
+    "In 1764 he resigned to become travelling tutor to the young Henry Scott, 3rd Duke of Buccleuch, for £300 a year and a pension of the same for life. They spent about eighteen months in Toulouse, where Smith told Hume he had begun writing a book to pass the time, visited Geneva, where he met Voltaire, and moved on to Paris, where he came to know François Quesnay, Turgot and the other physiocrats. The tour ended in October 1766, when the duke’s younger brother died in Paris.",
+    "Smith worked on his book in Kirkcaldy from 1767 and in London from 1773; An Inquiry into the Nature and Causes of the Wealth of Nations appeared on 9 March 1776. Hume died that August, and Smith’s published letter describing him as ‘approaching as nearly to the idea of a perfectly wise and virtuous man, as perhaps the nature of human frailty will permit’ brought Smith, as he later complained, much abuse. In 1778 he became a commissioner of customs in Edinburgh, living at Panmure House with his mother until her death in 1784. He was elected rector of Glasgow University in 1787, and added a new part on virtue to the sixth edition of the Theory of Moral Sentiments in 1790. Shortly before his death he had his friends Joseph Black and James Hutton burn sixteen volumes of his manuscripts. He died in Edinburgh on 17 July 1790; his surviving essays appeared in 1795.",
+    "The Theory of Moral Sentiments asks how people come to judge conduct, their own and others’. Because we take pleasure in the agreement of feelings that sympathy brings, we learn to lower our passions to a pitch that others can go along with, and over time to see ourselves as others see us, judging our conduct by the verdict of an imagined impartial spectator. Justice, which rests on sympathy with the resentment of the injured, may be enforced and is indispensable to society; beneficence must be left free.",
+    "The Wealth of Nations defines a nation’s wealth as the annual produce of its land and labour. It grows mainly through the division of labour, which Smith illustrates with a pin factory where ten workers make upwards of 48,000 pins a day. Much of the book attacks the ‘mercantile system’ — the monopolies, tariffs, bounties and colonial restrictions that merchants obtained from governments at consumers’ expense. In its place Smith proposed a ‘system of natural liberty’, in which the state provides defence, justice and the public works and institutions, including schools, that private profit will not supply.",
+    "Student notes of his Glasgow lectures, found in 1895 and 1958, show that the Wealth of Nations grew out of a larger history of law and government, organised around four stages of society: hunting, pasturage, agriculture and commerce. Smith never finished the promised work on the principles of law and government; it may have been among the papers burned. Nineteenth-century German scholars posed ‘das Adam Smith Problem’, the charge that the sympathy of the first book contradicts the self-interest of the second. Most scholars now reject it: Smith revised both books until his death, sympathy in his sense is not benevolence, and the Theory of Moral Sentiments counts prudence as a virtue.",
+    "The Wealth of Nations became the founding text of classical political economy, developed by Thomas Malthus, David Ricardo and Jean-Baptiste Say; John Stuart Mill modelled his Principles of Political Economy (1848) on it. Hegel drew on Smith for his account of civil society, and Marx criticised his account of labour and value at length. The Theory of Moral Sentiments was admired in its day — Kant is said to have preferred it among the Scottish moral theories, and Sophie de Grouchy translated it into French in 1798 — but was later overshadowed. Since the Glasgow Edition of his works, begun in 1976, philosophers have returned to it, and historians have questioned the image of Smith as a simple champion of laissez-faire."
+  ],
+  "importantWorks": [
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776,
+      "synopsis": "Argues that a nation’s wealth is the annual produce of its labour, increased by the division of labour and by capital freely employed, and attacks the mercantile system of monopolies and trade restrictions. It became the founding text of classical political economy.",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "excerpt": "By preferring the support of domestic to that of foreign industry, he intends only his own security; and by directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention. Nor is it always the worse for the society that it was no part of it. By pursuing his own interest he frequently promotes that of the society more effectually than when he really intends to promote it."
+    },
+    {
+      "title": "The Theory of Moral Sentiments",
+      "year": 1759,
+      "synopsis": "Explains moral judgement through sympathy, the imaginative sharing of another’s feelings, and through the impartial spectator by whose imagined verdict we judge ourselves. Smith revised it throughout his life, adding a new part on virtue to the sixth edition of 1790.",
+      "url": "https://www.gutenberg.org/ebooks/67363",
+      "excerpt": "How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it, except the pleasure of seeing it. Of this kind is pity or compassion, the emotion which we feel for the misery of others, when we either see it, or are made to conceive it in a very lively manner."
+    },
+    {
+      "title": "Lectures on Jurisprudence",
+      "year": 1763,
+      "synopsis": "Student notes of his Glasgow lectures on justice, government, ‘police’, revenue and arms, one set published by Edwin Cannan in 1896 and a second found in 1958. They trace law and government through four stages of society and contain early drafts of the Wealth of Nations.",
+      "url": "https://archive.org/details/lecturesonjustic00smituoft"
+    },
+    {
+      "title": "Essays on Philosophical Subjects",
+      "year": 1795,
+      "synopsis": "Essays saved from the burning of his papers and published by Joseph Black and James Hutton. The longest, a history of astronomy, argues that philosophy arises from wonder and seeks to soothe the imagination by connecting disjointed appearances.",
+      "url": "https://archive.org/details/essaysonphiloso00stewgoog"
+    },
+    {
+      "title": "Considerations Concerning the First Formation of Languages",
+      "year": 1761,
+      "synopsis": "A conjectural history of how language could have developed, from names for particular objects to general terms and grammatical forms. First published in 1761, it was reprinted with the third edition of the Theory of Moral Sentiments in 1767."
+    },
+    {
+      "title": "Lectures on Rhetoric and Belles Lettres",
+      "year": 1763,
+      "synopsis": "Student notes of his Glasgow lectures on style and composition, found in 1958 and published in 1963. Smith treats language as the communication of thought and sentiment and favours a plain, clear style."
+    }
+  ]
+}

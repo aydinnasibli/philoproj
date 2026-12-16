@@ -14,11 +14,27 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "abelard",
+      "strength": "weak"
+    },
+    {
       "thinker": "augustine",
       "strength": "strong"
     },
     {
       "thinker": "boethius",
+      "strength": "weak"
+    },
+    {
+      "thinker": "burke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "erasmus",
+      "strength": "medium"
+    },
+    {
+      "thinker": "grotius",
       "strength": "weak"
     },
     {
@@ -36,6 +52,10 @@
     {
       "thinker": "montaigne",
       "strength": "medium"
+    },
+    {
+      "thinker": "montesquieu",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

@@ -1,0 +1,98 @@
+{
+  "slug": "proclus",
+  "name": "Proclus",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 412,
+  "deathYear": 485,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "All multitude participates in a certain respect of the one.",
+  "shortSummary": "A Greek philosopher who led the Platonic school at Athens for almost fifty years and gave Neoplatonism its most complete and systematic form. Through Pseudo-Dionysius, the Liber de causis and his Elements of Theology his ideas passed into medieval and Renaissance thought.",
+  "avatarUrl": "",
+  "networkX": 50.4074,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "medium"
+    },
+    {
+      "thinker": "eriugena",
+      "strength": "weak"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "weak"
+    },
+    {
+      "thinker": "meister-eckhart",
+      "strength": "weak"
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Every plurality presupposes a unity in which it shares, so the first principle of all things must be the One itself, beyond being, thought and speech. It can be approached only by negations, by saying what it is not.",
+    "Every effect remains in its cause, proceeds from it and turns back towards it. This triad of remaining, procession and reversion is the basic movement of Proclus’ universe and explains how things can be distinct from their source yet still bound to it.",
+    "Reality is a continuous hierarchy without gaps: each order begins from a single monad that produces a multitude like itself, and unlike levels are always joined by intermediate ones. Everything is in everything, but in each in the manner proper to it.",
+    "Immediately after the One come the henads, or divine unities, which Proclus identified with the gods of Greek religion; each is shared in by a level of being. The doctrine, probably worked out with his teacher Syrianus, gave traditional polytheism a strict metaphysical place.",
+    "Plato’s dialogues are a single revealed theology. Proclus read the hypotheses in the second part of the Parmenides as a map of the orders of reality, from the One down to bodies, and built his Platonic Theology on this reading.",
+    "Evil has no principle or cause of its own. It is a ‘parasitic existence’, a by-product of particular things falling short of their good; even matter is not evil, against Plotinus’ view. This account was taken over almost word for word by Pseudo-Dionysius.",
+    "Against Plotinus, Proclus held that the human soul descends entirely into the body, keeping no part above in the intelligible world. Reason alone cannot bring it back, so he ranked theurgy, ritual co-operation with the gods, above merely human wisdom.",
+    "Mathematical objects stand between the intelligible and the sensible: the soul projects them from its own innate concepts onto the screen of the imagination. Geometry is therefore a stage in the soul’s ascent, and his Euclid commentary preserves much of what we know of early Greek geometry."
+  ],
+  "biography": [
+    "Proclus was born in Constantinople in 412 — in February, according to the horoscope recorded by his biographer — into a wealthy family from Lycia, in south-west Asia Minor. His parents were Patricius, a lawyer, and Marcella. Soon after his birth they returned to their home town of Xanthus, where he had his first schooling. Almost everything known about his life comes from Proclus, or On Happiness, a eulogy written soon after his death by his pupil and successor Marinus of Neapolis, with further remarks in Damascius’ Life of Isidore. Both are admiring works by members of his school.",
+    "He went to Alexandria to study rhetoric, intending to follow his father into the law, and was taught there by the sophist Leonas and the grammarian Orion. On a visit to Constantinople, Marinus says, he had a vision of the goddess Athena urging him to philosophy. Back in Alexandria he studied Aristotle with Olympiodorus the Elder, learning the logical works by heart, and mathematics with Heron. In 430 or 431, aged about eighteen, he moved to Athens, drawn by its Platonic school. With its aged head, Plutarch of Athens, he read Plato’s Phaedo and Aristotle’s On the Soul. After Plutarch’s death in 432 he studied with Syrianus, who took him through Aristotle and then the dialogues of Plato and introduced him to the Orphic poems and the Chaldaean Oracles. They worked together for about six years. Proclus never criticises Syrianus, and their ideas are often impossible to separate.",
+    "When Syrianus died in 437 Proclus succeeded him as head of the school — hence his title Diadochos, ‘Successor’ of Plato — and held the post for almost fifty years. Marinus says he had finished his commentary on the Timaeus by the age of twenty-seven. His days began with a prayer to the sun at dawn, repeated at noon and sunset, and were filled with lectures, seminars and writing, about seven hundred lines a day. He never married. He was a devout practitioner of pagan cult and theurgy, but in a Christian empire this had to be kept private, and at one point political trouble forced him to spend about a year in Lydia. His pupils included Marinus, who succeeded him, and Ammonius son of Hermias, who became head of the school at Alexandria. He died in Athens on 17 April 485, aged seventy-three, and was buried beside Syrianus near Mount Lycabettus.",
+    "Proclus set out to present Plato’s philosophy, which he believed agreed with Pythagoras, the Orphic poems and the Chaldaean Oracles, as a single demonstrated system. The Elements of Theology does this in 211 propositions, each proved from earlier ones in the manner of Euclid. Every multitude shares in unity, so the first principle is the One, beyond being and knowable only by negation. Every effect remains in its cause, proceeds from it and reverts to it, and reality unfolds without gaps: each order begins from a monad that produces a multitude like itself. After the One come the henads, which Proclus identified with the gods; then Being, Life and Intellect; then soul, nature and body.",
+    "His commentaries read Plato’s dialogues as theology. The commentary on the Parmenides treats the hypotheses of the dialogue’s second part as an account of the orders of reality, and the Platonic Theology, probably his last work, builds the whole hierarchy of gods on that reading. Departing from Plotinus, he held that the human soul descends entirely into the body, and so needs the help of theurgy as well as reason to return. In On the Existence of Evils he argued that evil has no cause of its own but only a parasitic existence. His commentary on Euclid treats mathematics as a bridge between the sensible and the intelligible, and preserves a history of early Greek geometry. His eighteen arguments for the eternity of the world were attacked by the Christian John Philoponus in 529.",
+    "Proclus’ school continued under Marinus, Isidore and Damascius until Justinian’s measures against pagan teachers in 529. By then his thought had already entered Christianity: the writings ascribed to Dionysius the Areopagite, St Paul’s Athenian convert, but composed around 500, borrow heavily from him, as Hugo Koch and Josef Stiglmayr showed independently in 1895. Their authority carried Proclean ideas to Eriugena, Aquinas and the medieval mystics. In ninth-century Baghdad an Arabic adaptation of parts of the Elements became the work known in Latin as the Liber de causis, translated by Gerard of Cremona in the twelfth century and long believed to be Aristotle’s.",
+    "In 1268 William of Moerbeke translated the Elements of Theology into Latin, and Aquinas, commenting on the Liber de causis a few years later, recognised it as its source. Moerbeke also translated the Parmenides commentary and the three short treatises on providence, fate and evil, parts of which survive only in his Latin. In the fourteenth century Berthold of Moosburg wrote a vast commentary on the Elements, and in the fifteenth Nicholas of Cusa read and annotated Proclus closely. In Byzantium Michael Psellus studied him and Nicholas of Methone wrote a refutation of the Elements. Hegel discussed him at length in his Lectures on the History of Philosophy. Thomas Taylor translated much of Proclus into English from the late eighteenth century, and E. R. Dodds’ edition of the Elements in 1933 opened the modern scholarly study of his work."
+  ],
+  "importantWorks": [
+    {
+      "title": "Elements of Theology",
+      "year": 0,
+      "synopsis": "A systematic metaphysics in 211 propositions, each demonstrated from earlier ones in Euclid’s manner, running from the One through the henads, Being, Life and Intellect to soul. It is the most compact statement of Neoplatonism and, through the Liber de causis and Moerbeke’s Latin translation, the most influential.",
+      "url": "https://www.gutenberg.org/ebooks/78800",
+      "excerpt": "All multitude participates in a certain respect of the one. For if it in no respect participates of the one, neither will the whole be one whole, nor each of the many of which the multitude consists; but there will also be a certain multitude arising from each of these, and this will be the case to infinity. Each of these infinites, likewise, will again be infinite multitude."
+    },
+    {
+      "title": "Platonic Theology",
+      "year": 0,
+      "synopsis": "Probably his last work, in six books: an attempt to derive the complete hierarchy of the gods from Plato’s dialogues, above all from the Parmenides, so that Platonism appears as one coherent theology. It is unfinished, ending before the gods of the visible cosmos.",
+      "url": "https://www.gutenberg.org/ebooks/77393",
+      "excerpt": "And in short every where the simple unmingled subsistence of each thing precedes those things which through remission are mingled with the privations of themselves. The one therefore is by itself exempt from all multitude; and that which is one, and at the same time not one, is not the first one, but is suspended from that which is primarily one; through the principle, indeed, participating of the one, but through the diminution arising from multitude, now manifestly exhibiting in itself the cause of separation."
+    },
+    {
+      "title": "Commentary on Plato’s Timaeus",
+      "year": 439,
+      "synopsis": "An early work, finished by the age of twenty-seven according to Marinus, which surviving incomplete still fills five books. It reads the dialogue as an account of the whole of nature as the work of the gods and preserves the views of many earlier Platonists, from Atticus and Numenius to Porphyry and Iamblichus."
+    },
+    {
+      "title": "Commentary on Plato’s Parmenides",
+      "year": 0,
+      "synopsis": "Reads the dialogue not as a logical exercise but as theology, with the hypotheses of its second part describing successive orders of reality. The Greek breaks off during the first hypothesis; the end survives only in Moerbeke’s Latin translation."
+    },
+    {
+      "title": "Commentary on the First Book of Euclid’s Elements",
+      "year": 0,
+      "synopsis": "A philosophical prologue on the nature of mathematics, which places it between the intelligible and the sensible, followed by a commentary on Euclid’s definitions, postulates and propositions. Its survey of earlier geometers is a principal source for the history of Greek mathematics.",
+      "url": "https://www.gutenberg.org/ebooks/74253"
+    },
+    {
+      "title": "Commentary on Plato’s Republic",
+      "year": 0,
+      "synopsis": "Less a running commentary than a collection of essays on problems in the dialogue, including a defence of Homer against Plato’s criticisms that reads the poems as symbolic theology."
+    },
+    {
+      "title": "On Providence, Fate and What Depends on Us",
+      "year": 0,
+      "synopsis": "One of three short treatises, with Ten Problems Concerning Providence and On the Existence of Evils, that survive mainly in Moerbeke’s Latin. It distinguishes providence, which belongs to the gods, from fate, which governs bodies, and argues that the rational soul remains free."
+    }
+  ]
+}
