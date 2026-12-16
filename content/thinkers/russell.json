@@ -7,7 +7,7 @@
   "deathYear": 1970,
   "coreBranch": "Logic",
   "hookQuote": "The good life is one inspired by love and guided by knowledge.",
-  "shortSummary": "Bertrand Russell helped found analytic philosophy and modern logic, wrote with rare clarity about everything from mathematics to marriage, and spent his long life campaigning for peace.",
+  "shortSummary": "A founder of analytic philosophy, Russell found the paradox that wrecked Frege’s logic, tried with Whitehead to derive mathematics from logic, and showed how analysing logical form can dissolve old puzzles. He also wrote for a wide public and campaigned against war for most of his long life.",
   "avatarUrl": "/media/portraits/russell-HeQuuD1Y9C9CgcRRLnWiI3YsbOekm3.jpg",
   "networkX": 86.666664,
   "networkY": 44,
@@ -19,54 +19,80 @@
   ],
   "influenced": [],
   "keyTakeaways": [
-    "Philosophy should be clear, and should use logic to analyse what we say.",
-    "Many puzzles dissolve once we find the true logical form of a sentence.",
-    "Much of mathematics can be derived from logic.",
-    "Hold beliefs in proportion to the evidence for them.",
-    "Philosophy is valuable for its questions, which enlarge the mind, more than for its answers."
+    "The grammar of a sentence can hide its logical form, and many philosophical puzzles come from mistaking one for the other. Finding the true form by analysis became the central method of analytic philosophy.",
+    "The theory of descriptions: ‘the present King of France is bald’ says that there is exactly one King of France and that he is bald. Since there is none, the sentence is false — not about a shadowy non-existent king.",
+    "Logicism: all pure mathematics can be derived from a small number of logical concepts and principles. Principia Mathematica, written with Whitehead, tried to carry this out in full.",
+    "Russell’s paradox — the class of all classes that are not members of themselves both is and is not a member of itself — showed that not every condition defines a class. His answer, the theory of types, sorts entities into levels to block such self-reference.",
+    "Knowledge by acquaintance, direct awareness of sense-data and universals, differs from knowledge by description, which reaches things only through true statements about them. Every proposition we can understand must be made up of things we are acquainted with.",
+    "Logical atomism: the world consists of simple facts that are independent of one another, and complex facts and ordinary objects are logical constructions out of them. An ideal logical language would show this structure plainly.",
+    "Neutral monism: mind and matter are both built out of a more basic stuff that is neither mental nor physical. In The Analysis of Mind he took over this view from William James and the American new realists.",
+    "Philosophy is valuable less for definite answers than for its questions, which enlarge our sense of what is possible and loosen dogmatic certainty. He wanted beliefs held in proportion to the evidence, in politics and religion as in science."
   ],
   "biography": [
-    "Bertrand Arthur William Russell was born on 18 May 1872 at Trellech in Wales into one of Britain's great aristocratic families; his grandfather, Lord John Russell, had twice been prime minister. Orphaned by the age of four, he was raised by his grandmother at Pembroke Lodge in Richmond Park, educated at home, and found joy in mathematics when his brother taught him Euclid at eleven.",
-    "At Trinity College, Cambridge, he studied mathematics and philosophy and, with G. E. Moore, rebelled against the idealism then dominant in British philosophy. In 1901 he discovered the paradox that bears his name, which wrecked Frege's foundations of arithmetic. His theory of descriptions (‘On Denoting’, 1905) showed how analysing the logical form of sentences can dissolve philosophical puzzles, and became a model for analytic philosophy. With Alfred North Whitehead he spent a decade on Principia Mathematica (1910–13), an attempt to derive mathematics from logic.",
-    "In 1911 a young Austrian engineer, Ludwig Wittgenstein, arrived in Cambridge to study with him; Russell soon recognised his genius. During the First World War Russell's pacifism cost him his Trinity lectureship, and in 1918 he served six months in prison for an article against the war, writing Introduction to Mathematical Philosophy in his cell.",
-    "For the rest of his life he lived largely by writing and lecturing, producing popular books on philosophy, science, education, religion, marriage and politics — among them The Problems of Philosophy (1912), Why I Am Not a Christian (1927) and A History of Western Philosophy (1945), whose success finally gave him financial security. He married four times and ran an experimental school with his second wife, Dora. In 1940 a New York court blocked his appointment at City College because of his views on sexual morality.",
-    "He received the Order of Merit in 1949 and the Nobel Prize in Literature in 1950. After Hiroshima he became a leader of the campaign against nuclear weapons: the Russell–Einstein Manifesto (1955) led to the Pugwash conferences, and at eighty-nine he was jailed again, for a week, after a sit-down protest. He died at Penrhyndeudraeth in Wales on 2 February 1970, aged ninety-seven."
+    "Bertrand Arthur William Russell was born on 18 May 1872 at Ravenscroft, near Trellech in Monmouthshire, into one of Britain’s great Whig families; his grandfather, Lord John Russell, had twice been prime minister. His mother and sister died in 1874 and his father, Viscount Amberley, in 1876. His grandparents overturned his father’s will to take custody of him and his elder brother, Frank, and after his grandfather’s death in 1878 he was brought up by his grandmother at Pembroke Lodge in Richmond Park, taught at home by tutors. In his autobiography he recalled the delight of beginning Euclid with his brother at the age of eleven.",
+    "He entered Trinity College, Cambridge, in 1890, where he came to know Alfred North Whitehead, took a first in mathematics in 1893 and finished the Moral Sciences Tripos in 1894. That year he married Alys Pearsall Smith, an American Quaker. Elected a fellow of Trinity in 1895, he published books on German Social Democracy (1896), the foundations of geometry (1897) and Leibniz (1900). With G. E. Moore he broke away, around 1898, from the idealism that then dominated British philosophy. At a congress in Paris in 1900 he met the Italian logician Giuseppe Peano, whose notation gave him the tool he needed.",
+    "In 1901, working on The Principles of Mathematics (1903), he found the paradox that bears his name: the class of all classes that are not members of themselves is a member of itself if and only if it is not. In June 1902 he wrote to Frege, whose system it undermined. His answer was the theory of types. In ‘On Denoting’ (1905) he set out the theory of descriptions, and with Whitehead he spent a decade on Principia Mathematica (1910–13), three volumes that set out to derive mathematics from logic. In 1911 Ludwig Wittgenstein came to Cambridge to study with him; Russell soon recognised his ability, and each came to influence the other.",
+    "His popular The Problems of Philosophy (1912) and the Lowell Lectures of 1914, Our Knowledge of the External World, presented philosophy as logical analysis applied to knowledge. During the First World War his opposition to conscription led in 1916 to a fine of £100 and dismissal from his Trinity lectureship. In 1918 he was sentenced to six months in Brixton prison for an article against the war, and wrote his Introduction to Mathematical Philosophy there. That year he also gave the lectures on logical atomism.",
+    "The core of his philosophy is analysis. Ordinary grammar hides logical form: ‘the present King of France is bald’ looks like a sentence about an object, but it says that there is exactly one King of France and that whoever he is, he is bald — and so it is simply false. Knowledge, he argued, rests on acquaintance with sense-data and universals; everything else is known by description. Physical objects and even minds are logical constructions from simpler data, and in The Analysis of Mind (1921) he adopted neutral monism, the view that mind and matter are built from a stuff that is neither.",
+    "In 1920 he visited Soviet Russia, where he met Lenin and came away hostile to Bolshevism, and he then lectured in China. He married Dora Black in 1921, and in 1927 they founded Beacon Hill, an experimental school. He became the third Earl Russell in 1931 on his brother’s death, and married Patricia Spence in 1936. In 1940 his appointment at the City College of New York was revoked after a court found him morally unfit to teach, because of his writings on sex and marriage. He returned to Trinity in 1944.",
+    "A History of Western Philosophy (1945) became one of his best-selling books. He received the Order of Merit in 1949 and the Nobel Prize in Literature in 1950, and married Edith Finch in 1952. After the atomic bombings he campaigned against nuclear weapons: he and Albert Einstein issued the Russell–Einstein Manifesto in 1955, he became the first president of the Campaign for Nuclear Disarmament in 1958, and in 1961, aged eighty-nine, he was imprisoned for a week in connection with anti-nuclear protests. He died at Penrhyndeudraeth in Wales on 2 February 1970, aged ninety-seven.",
+    "With Frege and Moore he is counted a founder of analytic philosophy. His logic shaped twentieth-century work on the foundations of mathematics; his theory of descriptions was called a paradigm of philosophy by Frank Ramsey; and his ideas were taken up by Wittgenstein, Carnap and the Vienna Circle, Quine and Ayer, and criticised by P. F. Strawson. His essays on religion, education, marriage and politics, among them Why I Am Not a Christian (1927), reached far beyond academic philosophy."
   ],
   "importantWorks": [
     {
+      "title": "The Principles of Mathematics",
+      "year": 1903,
+      "synopsis": "His first statement of logicism: all pure mathematics deals with concepts definable from a few logical ones, and its propositions follow from a few logical principles. It also discusses his paradox and contains an appendix on the doctrines of Frege.",
+      "excerpt": "The present work has two main objects. One of these, the proof that all pure mathematics deals exclusively with concepts definable in terms of a very small number of fundamental logical concepts, and that all its propositions are deducible from a very small number of fundamental logical principles, is undertaken in Parts II.—VII. of this Volume, and will be established by strict symbolic reasoning in Volume ii. The demonstration of this thesis has, if I am not mistaken, all the certainty and precision of which mathematical demonstrations are capable.",
+      "url": "https://archive.org/details/principlesofmath01russ"
+    },
+    {
       "title": "On Denoting",
       "year": 1905,
-      "synopsis": "The theory of descriptions: how to talk about ‘the present King of France’ without supposing there is one. A paradigm of analysis."
+      "synopsis": "The theory of descriptions: phrases such as ‘the present King of France’ are not names but parts of claims about what exists, so we can talk about what does not exist without supposing it has some kind of being. Ramsey called it a paradigm of philosophy.",
+      "excerpt": "By the law of the excluded middle, either 'A is B' or 'A is not B' must be true. Hence either 'the present King of France is bald' or 'the present King of France is not bald' must be true. Yet if we enumerated the things that are bald, and then the things that are not bald, we should not find the present King of France in either list. Hegelians, who love a synthesis, will probably conclude that he wears a wig.",
+      "url": "https://en.wikisource.org/wiki/On_Denoting"
     },
     {
       "title": "Principia Mathematica",
       "year": 1910,
-      "synopsis": "Written with Alfred North Whitehead: three volumes deriving mathematics from logic. It takes hundreds of pages to prove that 1 + 1 = 2."
+      "synopsis": "Written with Alfred North Whitehead and published in three volumes (1910–13): an attempt to derive mathematics from logic in a formal notation, using the theory of types to avoid the paradoxes. The proposition from which 1 + 1 = 2 follows appears more than three hundred pages into the first volume.",
+      "excerpt": "From the combination of these two studies two results emerge, namely (1) that what were formerly taken, tacitly or explicitly, as axioms, are either unnecessary or demonstrable; (2) that the same methods by which supposed axioms are demonstrated will give valuable results in regions, such as infinite number, which had formerly been regarded as inaccessible to human knowledge. Hence the scope of mathematics is enlarged both by the addition of new subjects and by a backward extension into provinces hitherto abandoned to philosophy.",
+      "url": "https://www.gutenberg.org/ebooks/78050"
     },
     {
       "title": "The Problems of Philosophy",
       "year": 1912,
-      "synopsis": "A short, clear introduction: appearance and reality, knowledge by acquaintance and by description, and the value of philosophy.",
-      "excerpt": "Philosophy is to be studied, not for the sake of any definite answers to its questions, since no definite answers can, as a rule, be known to be true, but rather for the sake of the questions themselves; because these questions enlarge our conception of what is possible, enrich our intellectual imagination and diminish the dogmatic assurance which closes the mind against speculation.",
+      "synopsis": "A short introduction for general readers: appearance and reality, the existence of matter, knowledge by acquaintance and by description, induction, universals, and the value of philosophy.",
+      "excerpt": "Philosophy is to be studied, not for the sake of any definite answers to its questions, since no definite answers can, as a rule, be known to be true, but rather for the sake of the questions themselves; because these questions enlarge our conception of what is possible, enrich our intellectual imagination and diminish the dogmatic assurance which closes the mind against speculation; but above all because, through the greatness of the universe which philosophy contemplates, the mind also is rendered great, and becomes capable of that union with the universe which constitutes its highest good.",
       "url": "https://www.gutenberg.org/ebooks/5827",
       "text": "problems-of-philosophy"
     },
     {
+      "title": "Our Knowledge of the External World",
+      "year": 1914,
+      "synopsis": "The Lowell Lectures given in Boston in 1914: philosophy as logical analysis, with physical objects constructed from sense-data and the problems of infinity and continuity solved by the new logic.",
+      "excerpt": "The topics we discussed in our first lecture, and the topics we shall discuss later, all reduce themselves, in so far as they are genuinely philosophical, to problems of logic. This is not due to any accident, but to the fact that every philosophical problem, when it is subjected to the necessary analysis and purification, is found either to be not really philosophical at all, or else to be, in the sense in which we are using the word, logical. But as the word \"logic\" is never used in the same sense by two different philosophers, some explanation of what I mean by the word is indispensable at the outset.",
+      "url": "https://www.gutenberg.org/ebooks/37090"
+    },
+    {
       "title": "Mysticism and Logic",
       "year": 1918,
-      "synopsis": "Essays on science, logic and the good life, including ‘A Free Man's Worship’ and ‘On the Notion of Cause’.",
+      "synopsis": "Essays on science, logic and the good life, including ‘A Free Man’s Worship’, ‘On the Notion of Cause’ and ‘Knowledge by Acquaintance and Knowledge by Description’.",
+      "excerpt": "Metaphysics, or the attempt to conceive the world as a whole by means of thought, has been developed, from the first, by the union and conflict of two very different human impulses, the one urging men towards mysticism, the other urging them towards science. Some men have achieved greatness through one of these impulses alone, others through the other alone: in Hume, for example, the scientific impulse reigns quite unchecked, while in Blake a strong hostility to science co-exists with profound mystic insight.",
       "url": "https://www.gutenberg.org/ebooks/25447"
     },
     {
       "title": "The Analysis of Mind",
       "year": 1921,
-      "synopsis": "Mind and matter are both built from a neutral stuff — Russell's turn to ‘neutral monism’.",
+      "synopsis": "Lectures arguing that mind and matter are both built from a neutral stuff, neither mental nor physical, and analysing belief, memory and desire in terms close to behaviourism.",
+      "excerpt": "The stuff of which the world of our experience is composed is, in my belief, neither mind nor matter, but something more primitive than either. Both mind and matter seem to be composite, and the stuff of which they are compounded lies in a sense between the two, in a sense above them both, like a common ancestor.",
       "url": "https://www.gutenberg.org/ebooks/2529"
     },
     {
       "title": "A History of Western Philosophy",
       "year": 1945,
-      "synopsis": "A lively, opinionated survey from the Pre-Socratics to his own day, which became a bestseller."
+      "synopsis": "A lively and opinionated survey from the Presocratics to his own day, setting each philosopher in his social and political circumstances. It became one of his best-selling books."
     }
   ]
 }

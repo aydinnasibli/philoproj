@@ -7,7 +7,7 @@
   "deathYear": 1925,
   "coreBranch": "Logic",
   "hookQuote": "Never ask for the meaning of a word in isolation, but only in the context of a proposition.",
-  "shortSummary": "Frege invented modern logic and set out to prove that arithmetic is pure logic. His distinction between sense and reference founded the philosophy of language.",
+  "shortSummary": "A mathematician at Jena who was little read in his lifetime, Frege created modern logic, tried to show that arithmetic is a branch of logic, and drew the distinction between sense and reference. His work became the starting point of analytic philosophy.",
   "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
   "networkX": 84.22222,
   "networkY": 78,
@@ -23,44 +23,57 @@
     }
   ],
   "keyTakeaways": [
-    "Logic can be made fully precise, with quantifiers, variables and formal proof.",
-    "Arithmetic may be nothing but logic — the programme called logicism.",
-    "Never ask for the meaning of a word in isolation, only in the context of a sentence.",
-    "Expressions have a sense (a way of presenting) as well as a reference (what they pick out).",
-    "Meanings are objective, not private images in someone's mind."
+    "He created modern logic. The Begriffsschrift introduced quantifiers and variables, which can express ‘everyone loves someone’ and other forms of multiple generality that Aristotle’s syllogistic could not handle, together with a fully formal system of proof.",
+    "He analysed sentences into function and argument instead of subject and predicate. A concept is a function that maps objects to truth-values, which is why ‘Socrates is mortal’ and ‘Socrates loves Plato’ can be treated by the same rules.",
+    "Logicism: arithmetic is logic plus definitions. Its truths are analytic, resting neither on Kant’s pure intuition nor, as Mill held, on experience — though Frege agreed with Kant that geometry is synthetic.",
+    "A statement of number says something about a concept. ‘Jupiter has four moons’ assigns the number four to the concept ‘moon of Jupiter’; numbers themselves are objects, which he tried to define in purely logical terms.",
+    "The context principle: never ask for the meaning of a word in isolation, only in the context of a sentence. It turned philosophy’s attention from ideas in the mind to the sentences in which words do their work.",
+    "Expressions have a sense as well as a reference. ‘The morning star’ and ‘the evening star’ both refer to Venus but present it in different ways, which is why ‘the morning star is the evening star’ can be a discovery and not a triviality.",
+    "Logic is about truth, not about how people happen to think. Thoughts — what sentences express — are objective and can be shared by many minds, unlike private ideas; this attack on psychologism set the course of analytic philosophy.",
+    "His system failed in a way that taught a lesson. Russell showed in 1902 that his Basic Law V, which lets every concept define a class, leads to contradiction, and the search for a consistent replacement shaped type theory and modern set theory."
   ],
   "biography": [
-    "Friedrich Ludwig Gottlob Frege was born on 8 November 1848 in Wismar, on the Baltic coast of Germany, where his father ran a girls' school. He studied mathematics, physics, chemistry and philosophy at Jena and Göttingen, took his doctorate in 1873, and returned to Jena, where he taught mathematics for more than forty years.",
-    "In 1879 he published the Begriffsschrift (‘concept-script’), a short book that created modern logic. It introduced quantifiers (‘for all’, ‘there is’), variables and functions, and a fully formal system of proof — the greatest advance in logic since Aristotle. Hardly anyone understood it at the time, partly because of its unusual two-dimensional notation.",
-    "Frege's aim was logicism: to show that arithmetic is a branch of logic, so that numbers are logical objects and arithmetical truths can be proved from logical laws alone. The Foundations of Arithmetic (1884) argued for this in clear, witty prose, demolishing the views that numbers are mental images or physical things. The Basic Laws of Arithmetic (1893, 1903) set out to carry out the proofs in his formal system.",
-    "In 1902, as the second volume was in press, Bertrand Russell wrote to tell him that one of his basic laws led to a contradiction — the paradox of the class of all classes that are not members of themselves. Frege replied at once that it had shaken the foundation on which he meant to build arithmetic, added a hurried appendix, and never fully recovered his programme.",
-    "His essays of the 1890s, above all ‘On Sense and Reference’ (1892), shaped the philosophy of language: ‘the morning star’ and ‘the evening star’ refer to the same planet, Venus, but present it differently, which is why ‘the morning star is the evening star’ can tell us something. He retired in 1918 and died at Bad Kleinen on 26 July 1925, little known outside a small circle; a diary from his last years also reveals nationalist and antisemitic views. Through Russell, Wittgenstein and Carnap, his work became the starting point of analytic philosophy."
+    "Friedrich Ludwig Gottlob Frege was born on 8 November 1848 in Wismar, a Baltic port in the Grand Duchy of Mecklenburg-Schwerin. His father, Alexander, was headmaster of a secondary school for girls; his mother, Auguste (née Bialloblotzky), brought him up in the Lutheran faith. He attended the Gymnasium in Wismar and left it in 1869.",
+    "He entered the University of Jena in 1869 and in 1871 moved to Göttingen, where he studied mathematics and physics and heard Hermann Lotze lecture on the philosophy of religion. He took his doctorate in mathematics there in 1873, under Ernst Schering, with a dissertation on the geometrical representation of imaginary forms in the plane. In 1874, with the support of the physicist Ernst Abbe, who became his mentor, he began teaching at Jena as an unsalaried lecturer. He stayed there for the rest of his career, as extraordinary professor from 1879 and later as honorary ordinary professor. He married Margarete Lieseberg; their children died young, and he later adopted a son, Alfred.",
+    "Frege wanted to know whether the truths of arithmetic can be proved by logic alone or rest on experience. Ordinary language was too loose to show that a chain of inferences had no gaps, so in the Begriffsschrift (1879) he devised a ‘concept-script’, a formal language for pure thought modelled on the language of arithmetic. It replaced the old analysis of sentences into subject and predicate with function and argument, introduced the quantifier to express generality, and set out axioms and rules of inference — the first system of what is now called predicate logic. Reviewers, among them Ernst Schröder, found its two-dimensional notation awkward and largely missed its point.",
+    "The Foundations of Arithmetic (1884) argued in plain prose for logicism, the view that arithmetic is a branch of logic and its truths analytic. Frege dismantled the theories that numbers are physical things, mental images or the products of intuition, and argued that a statement of number says something about a concept: ‘Jupiter has four moons’ assigns the number four to the concept ‘moon of Jupiter’. Numbers, he held, are nevertheless objects, defined by one-to-one correspondence. The book also states the context principle — that a word has meaning only in the context of a sentence. It was little noticed at the time.",
+    "In a series of papers in the early 1890s — ‘Function and Concept’ (1891), ‘On Sense and Reference’ and ‘On Concept and Object’ (both 1892) — he worked out the philosophy behind his logic. A concept is a function whose values are truth-values; it is ‘unsaturated’, unlike an object. Every expression has a reference, the thing it stands for, and a sense, the way that thing is presented: ‘the morning star’ and ‘the evening star’ both refer to Venus but differ in sense. The sense of a sentence is a thought, and its reference is its truth-value.",
+    "The Basic Laws of Arithmetic was to carry out the proofs in full. The first volume (1893) was coldly reviewed, and he published the second (1903) at his own expense. On 16 June 1902, while it was in press, Bertrand Russell wrote to him that Basic Law V, which lets every concept determine a class, leads to a contradiction: the class of all classes that are not members of themselves both is and is not a member of itself. Frege replied within days that the discovery had shaken the basis on which he meant to build arithmetic, and added an appendix with a repair that later proved unworkable.",
+    "Russell’s Principles of Mathematics (1903) included an appendix on Frege’s doctrines and made him better known, and the work of Russell and Whitehead in Principia Mathematica owes a large debt to the Basic Laws. Rudolf Carnap attended his lectures from 1910 to 1913. In late 1911 the young Ludwig Wittgenstein visited him in Jena; Frege, Wittgenstein said, ‘wiped the floor’ with him, and advised him to study with Russell in Cambridge. His last papers, among them ‘The Thought’ (1918), argued that thoughts belong to a ‘third realm’, neither physical things nor ideas in someone’s mind.",
+    "After retiring from Jena he moved to Bad Kleinen, near Wismar, where he died on 26 July 1925. A diary from a few months of 1924 shows sympathy for fascism and antisemitism. He left his unpublished papers to Alfred, who passed them to the logician Heinrich Scholz in Münster; most were destroyed in an air raid on 25 March 1945, though copies of some survive. Through Russell, Wittgenstein and Carnap, and later Michael Dummett, his logic and his philosophy of language became the starting point of analytic philosophy."
   ],
   "importantWorks": [
     {
       "title": "Begriffsschrift",
       "year": 1879,
-      "synopsis": "A ‘concept-script’ for pure thought: the first system of modern logic, with quantifiers, variables and formal proof."
+      "synopsis": "A ‘concept-script’, a formal language for pure thought modelled on that of arithmetic. With its quantifiers, variables and fully formal rules of proof, this short book founded modern logic, though its two-dimensional notation kept readers away."
     },
     {
       "title": "The Foundations of Arithmetic",
       "year": 1884,
-      "synopsis": "What is a number? A brilliant demolition of earlier answers, and the case that arithmetic rests on logic alone."
+      "synopsis": "An inquiry into the concept of number. Frege dismantles the accounts of Mill, Kant and the psychologists, argues that a statement of number is about a concept, and makes the case in plain prose that arithmetic rests on logic alone. It also states the context principle."
+    },
+    {
+      "title": "Function and Concept",
+      "year": 1891,
+      "synopsis": "A lecture that extends the mathematical idea of a function to logic: concepts are functions whose values are the True and the False. It introduces the distinction between sense and reference in brief."
     },
     {
       "title": "On Sense and Reference",
       "year": 1892,
-      "synopsis": "Why ‘the morning star is the evening star’ is informative: expressions have a sense as well as a reference. A founding essay of the philosophy of language."
+      "synopsis": "Why ‘the morning star is the evening star’ is informative while ‘the morning star is the morning star’ is not: expressions have a sense, a mode of presentation, as well as a reference. A founding essay of the philosophy of language."
     },
     {
       "title": "Basic Laws of Arithmetic",
       "year": 1893,
-      "synopsis": "The attempt to derive arithmetic formally from logic — undone in 1902 by Russell's paradox."
+      "synopsis": "The attempt to derive arithmetic step by step from logic in his concept-script, in two volumes (1893, 1903). Russell’s paradox of 1902 showed that its Basic Law V was inconsistent. The link is to a partial English translation, beginning with the preface, by Johann Stachelroth and Philip Jourdain, published in The Monist from 1915.",
+      "excerpt": "It cannot be expected that we should prove everything, because that is impossible; but we can demand that all propositions used without proof should be expressly mentioned as such, so that we can see distinctly upon what the whole construction is founded. We should, then, strive to diminish the number of these fundamental laws as much as possible by proving everything that can be proved. Furthermore I demand—and that is where I go beyond Euclid—that all the methods of inference used must be specified in advance. Otherwise it is impossible to satisfy the first demand.",
+      "url": "https://archive.org/details/sim_monist_1915-10_25_4"
     },
     {
       "title": "The Thought",
       "year": 1918,
-      "synopsis": "Thoughts — what sentences express — belong to a ‘third realm’, neither physical things nor private ideas."
+      "synopsis": "The first of his Logical Investigations: thoughts, the senses of sentences, are neither things in the outer world nor ideas in a mind, but belong to a ‘third realm’ and are true or false independently of anyone thinking them."
     }
   ]
 }
