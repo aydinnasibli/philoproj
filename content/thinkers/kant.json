@@ -1,0 +1,77 @@
+{
+  "slug": "kant",
+  "name": "Immanuel Kant",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1724,
+  "deathYear": 1804,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Two things fill the mind with ever new and increasing admiration and awe: the starry heavens above me and the moral law within me.",
+  "shortSummary": "Kant asked what we can know, what we ought to do and what we may hope. His answers — that the mind shapes experience, and that morality comes from reason itself — transformed philosophy.",
+  "avatarUrl": "/media/portraits/kant-pZTVp2iJ3A7zPvcTmigi1MIAXZbTAL.jpg",
+  "networkX": 72,
+  "networkY": 84,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "frege",
+      "strength": "medium"
+    },
+    {
+      "thinker": "hegel",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "The mind does not copy reality; it shapes experience through space, time and concepts.",
+    "We can know things as they appear to us, but not as they are in themselves.",
+    "Act only on the rule you could will to become a universal law.",
+    "Treat humanity always as an end, never merely as a means.",
+    "Enlightenment is having the courage to use your own understanding."
+  ],
+  "biography": [
+    "Immanuel Kant was born on 22 April 1724 in Königsberg in East Prussia (now Kaliningrad, Russia), the fourth of nine children of a harness-maker. His parents were devout Pietists, and the Pietist school he attended left him with a lasting respect for moral seriousness, if not for its religious drill.",
+    "He studied at the University of Königsberg, worked for some years as a private tutor, and in 1755 began lecturing there as an unsalaried teacher on everything from logic and metaphysics to physical geography. His early writings were largely scientific: in the Universal Natural History (1755) he proposed that the solar system formed from a rotating cloud of matter. In 1770, at forty-six, he finally became professor of logic and metaphysics. He hardly ever left Königsberg, and his daily walk was said to be so regular that neighbours could set their clocks by it.",
+    "Reading Hume woke him, he said, from his ‘dogmatic slumber’. After a decade of near silence he published the Critique of Pure Reason (1781), proposing a ‘Copernican revolution’: instead of our knowledge conforming to objects, objects as we experience them conform to the structure of our minds. Space and time are forms of our intuition, and concepts such as cause and effect are rules by which the understanding orders experience. We can know things as they appear, not things as they are in themselves — and reason overreaches when it tries to prove God, the soul or freedom.",
+    "In the Groundwork (1785) and the Critique of Practical Reason (1788) he grounded morality in reason alone. The moral law is a categorical imperative: act only on a principle you could will to become a universal law, and treat humanity, in yourself and in others, always as an end and never merely as a means. Morality presupposes freedom, and gives us grounds to hope for God and immortality. The Critique of the Power of Judgement (1790) completed the system with an account of beauty and of purpose in nature.",
+    "In the essay What Is Enlightenment? (1784) he gave the age its motto — ‘Dare to know!’ — and in Toward Perpetual Peace (1795) he sketched a federation of free republics. He died in Königsberg on 12 February 1804; his last words are reported as ‘Es ist gut’, ‘It is good’. Nearly every later movement, from German idealism to analytic philosophy, begins as a response to him."
+  ],
+  "importantWorks": [
+    {
+      "title": "Critique of Pure Reason",
+      "year": 1781,
+      "synopsis": "What can reason know without experience? The mind's forms and categories make knowledge possible — and set limits it cannot cross.",
+      "excerpt": "Without the sensuous faculty no object would be given to us, and without the understanding no object would be thought. Thoughts without content are void; intuitions without conceptions, blind.",
+      "url": "https://www.gutenberg.org/ebooks/4280",
+      "text": "critique-of-pure-reason"
+    },
+    {
+      "title": "What Is Enlightenment?",
+      "year": 1784,
+      "synopsis": "A short essay: enlightenment is humanity's emergence from self-incurred immaturity. Its motto: ‘Dare to know!’"
+    },
+    {
+      "title": "Groundwork of the Metaphysics of Morals",
+      "year": 1785,
+      "synopsis": "The shortest route into his ethics: the good will, duty, and the categorical imperative in its famous formulations.",
+      "url": "https://www.gutenberg.org/ebooks/5682"
+    },
+    {
+      "title": "Critique of Practical Reason",
+      "year": 1788,
+      "synopsis": "Pure reason can move us to act: the moral law, freedom, and the hope for God and immortality.",
+      "url": "https://www.gutenberg.org/ebooks/5683"
+    },
+    {
+      "title": "Critique of the Power of Judgement",
+      "year": 1790,
+      "synopsis": "The third Critique: the beautiful and the sublime, and how we judge nature as if it had purposes."
+    },
+    {
+      "title": "Toward Perpetual Peace",
+      "year": 1795,
+      "synopsis": "A philosophical sketch, written as a mock treaty, for ending war through a federation of free republics.",
+      "url": "https://www.gutenberg.org/ebooks/50922"
+    }
+  ]
+}

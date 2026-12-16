@@ -1,0 +1,43 @@
+{
+  "slug": "anaximander",
+  "name": "Anaximander",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -610,
+  "deathYear": -546,
+  "coreBranch": "Cosmology",
+  "hookQuote": "Whence things have their origin, there they must also pass away according to necessity.",
+  "shortSummary": "A student of Thales, Anaximander argued that everything comes from the apeiron — ‘the boundless’ — and drew one of the first maps of the known world.",
+  "avatarUrl": "/media/portraits/anaximander-aKw5l42l9rKGf7nPetz1AtViV8pYKm.jpg",
+  "networkX": 8.444445,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "pythagoras",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "The origin of things need not be any familiar element: it may be ‘the boundless’.",
+    "Opposites pay ‘penalty’ to one another — nature keeps a lawful balance over time.",
+    "The earth needs no support: it rests at the centre because nothing pushes it one way rather than another.",
+    "The world can be mapped and modelled, not only told in myth.",
+    "Living things, humans included, may have developed from earlier forms."
+  ],
+  "biography": [
+    "Anaximander was a younger fellow citizen of Thales in Miletus; later writers call him Thales' pupil and successor. He is the first Greek known to have written a book in prose about nature. It is lost, but the chronicler Apollodorus, who seems to have seen it, says Anaximander was sixty-four years old in 547/546 BC.",
+    "He disagreed with his teacher about the basic stuff of the world. Water could not be the origin of everything, he reasoned, because the elements are opposites — hot and cold, wet and dry — and if any one of them were unlimited it would long ago have destroyed the rest. The source must be something with no fixed character of its own: the apeiron, ‘the boundless’ or ‘the indefinite’, eternal and ageless, from which all the heavens and worlds arise.",
+    "One sentence of his book survives, quoted by Simplicius from Aristotle's pupil Theophrastus: things pass away into that from which they came, ‘according to necessity; for they pay penalty and retribution to each other for their injustice according to the ordering of time’. It is the oldest surviving sentence of Western philosophy, and it pictures nature as a law-governed balance in which no opposite is allowed to dominate for ever.",
+    "His picture of the cosmos was startlingly bold. The earth is a short, drum-shaped cylinder floating freely at the centre of everything, held up by nothing: it stays where it is because it is equally far from all things and has no reason to move in one direction rather than another. The sun, moon and stars are rings of fire wrapped in mist, seen through openings. He is said to have made the first Greek map of the inhabited world and to have set up a gnomon, a shadow-casting sundial, at Sparta.",
+    "He also speculated that the first living creatures arose in moisture, and that human beings must once have developed from another kind of animal, since a human infant is too helpless to have survived on its own. With Thales and Anaximenes he forms the Milesian school, the first chapter in the history of Greek philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Nature (fragment)",
+      "year": -547,
+      "synopsis": "The first Greek prose book about nature. One sentence survives: things pay penalty to one another for their injustice ‘according to the ordering of time’.",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    }
+  ]
+}

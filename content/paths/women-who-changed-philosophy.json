@@ -1,0 +1,41 @@
+{
+  "slug": "women-who-changed-philosophy",
+  "title": "Women Who Changed Philosophy",
+  "status": "published",
+  "description": "A mathematician of late antiquity, a pioneer of women's rights and an existentialist: three women who changed philosophy, each against the odds of her time.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 25,
+  "tags": [
+    "Women in philosophy",
+    "Ethics"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "hypatia",
+      "title": "The teacher of Alexandria",
+      "description": "Mathematics, Platonism and a violent death in 415."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "wollstonecraft",
+      "title": "Virtue has no sex",
+      "description": "Why women's ‘inferiority’ is the product of education."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "de-beauvoir",
+      "title": "Becoming a woman",
+      "description": "How woman was made man's ‘Other’."
+    },
+    {
+      "type": "reading",
+      "title": "Why so few names?",
+      "description": "On the women history left out.",
+      "content": [
+        "Women have done philosophy since antiquity — Pythagorean women, Hipparchia the Cynic, Héloïse, Anne Conway, Princess Elisabeth of Bohemia, who pressed Descartes on how mind and body interact — but they were usually barred from the schools and universities where philosophy was taught, and their work was often lost or credited to men.",
+        "Wollstonecraft and Beauvoir both argued that this exclusion was not an accident of talent but a product of education and custom. Recovering forgotten women philosophers is now an active field of research."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "eleatic-school",
+  "title": "The Eleatic School",
+  "status": "published",
+  "eraRange": "c. 500 – 400 BC",
+  "startYear": -500,
+  "tagline": "Being is one and unchanging",
+  "networkX": 2.5,
+  "networkY": 48,
+  "members": [
+    {
+      "thinker": "parmenides",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "platonism"
+  ],
+  "coreIdeas": [
+    "Reason, not the senses, decides what is real.",
+    "Nothing comes from nothing, and what is cannot cease to be.",
+    "Being is one, whole and unchanging.",
+    "Looked at closely, motion and plurality lead to paradox."
+  ],
+  "description": [
+    "The Eleatic school takes its name from Elea, a Greek colony in southern Italy and home of Parmenides and his pupil Zeno; Melissus of Samos was its third great figure. Some ancient writers also counted the poet Xenophanes, who mocked gods made in human likeness, as a forerunner.",
+    "Parmenides argued that what is cannot come from what is not, nor pass away into it, so being must be one, whole, unchanging and eternal — and the changing, many-sided world of the senses an illusion. Zeno defended him with paradoxes meant to show that motion and plurality lead to absurdity: swift Achilles can never overtake the tortoise, and a flying arrow is at rest at every instant.",
+    "The Eleatics forced every later Greek thinker to explain how change and multiplicity are possible without anything coming from nothing. Empedocles and Anaxagoras answered with mixtures of unchanging elements, Democritus with atoms and void, and Plato with eternal Forms behind the changing world."
+  ]
+}

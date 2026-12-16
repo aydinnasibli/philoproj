@@ -1,0 +1,55 @@
+{
+  "slug": "stoicism-for-everyday-life",
+  "title": "Stoicism for Everyday Life",
+  "status": "published",
+  "description": "Four Stoics — a merchant, a statesman, a former slave and an emperor — on staying calm, doing your duty and facing loss. Ends with a Stoic day you can try.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 35,
+  "tags": [
+    "Stoicism",
+    "Ethics",
+    "Practice"
+  ],
+  "steps": [
+    {
+      "type": "school",
+      "school": "stoicism",
+      "title": "What Stoicism is",
+      "description": "The school of the Painted Porch, in one page."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "zeno-of-citium",
+      "title": "The founder",
+      "description": "A shipwrecked merchant finds philosophy in a bookshop."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "seneca",
+      "title": "Time and anger",
+      "description": "Seneca on the shortness of life and the madness of rage."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "epictetus",
+      "title": "What is up to you",
+      "description": "A former slave teaches the dichotomy of control."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "marcus-aurelius",
+      "title": "Notes to himself",
+      "description": "An emperor reminds himself how to live, every morning."
+    },
+    {
+      "type": "reading",
+      "title": "A Stoic day",
+      "description": "Three exercises the Stoics themselves practised.",
+      "content": [
+        "In the morning, rehearse the day. Marcus Aurelius told himself that he would meet with ungrateful, rude and dishonest people — and that they act from ignorance of what is good, so he need not be harmed or angered by them.",
+        "During the day, sort what happens. Epictetus asks of every worry: is this up to me? Your judgements, choices and efforts are; other people's opinions, the weather and the outcome are not. Put your energy only into the first.",
+        "At night, review. Seneca describes examining each day before sleep: what bad habit did I resist today, where did I go wrong, how can I do better? The point is not guilt but practice — philosophy as daily training."
+      ]
+    }
+  ]
+}

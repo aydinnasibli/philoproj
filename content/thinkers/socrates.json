@@ -1,0 +1,66 @@
+{
+  "slug": "socrates",
+  "name": "Socrates",
+  "status": "published",
+  "era": "classical-greece",
+  "birthYear": -470,
+  "deathYear": -399,
+  "coreBranch": "Ethics",
+  "hookQuote": "The unexamined life is not worth living.",
+  "shortSummary": "Socrates wrote nothing, yet changed philosophy for ever: by questioning his fellow Athenians about justice, courage and the good life, he showed how little they — and he — really knew.",
+  "avatarUrl": "/media/portraits/socrates-DNzaZhKqvlUjP16kEXbShuUvJRvH1k.jpg",
+  "networkX": 20.666666,
+  "networkY": 52,
+  "taught": [
+    {
+      "thinker": "antisthenes",
+      "strength": "strong"
+    },
+    {
+      "thinker": "plato",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "zeno-of-citium",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The unexamined life is not worth living.",
+    "Wisdom begins with knowing what you do not know.",
+    "Virtue is a kind of knowledge; no one does wrong willingly.",
+    "It is better to suffer injustice than to commit it.",
+    "The care of your soul matters more than wealth, fame or even survival."
+  ],
+  "biography": [
+    "Socrates was born in Athens around 470 BC, the son of Sophroniscus, a stonemason, and Phaenarete, a midwife. He served as a hoplite in the Peloponnesian War, at Potidaea, Delium and Amphipolis, where his endurance and courage were remembered. He married Xanthippe and had three sons. He lived in poverty, went barefoot in all weathers, and spent his days in the marketplace and gymnasia of Athens, talking with anyone who would talk with him.",
+    "He wrote nothing. We know him through others: the dialogues of his student Plato, the memoirs of the soldier Xenophon, a caricature in Aristophanes' comedy The Clouds, and remarks by Aristotle. Because Plato's Socrates often voices Plato's own theories, separating the historical man from the literary character — ‘the Socratic problem’ — is still debated.",
+    "What is clear is his method. Socrates asked people who claimed to know — a general about courage, a priest about piety — to define what they knew, then drew a contradiction out of their own answers. This questioning, the elenchus, left many angry and some humbled. When his friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates, the oracle said no. Socrates concluded that he was wiser only in this: he did not think he knew what he did not know.",
+    "His concerns were ethical. Virtue, he argued, is a kind of knowledge, so no one does wrong willingly; it is better to suffer injustice than to commit it; and the care of one's soul matters more than money, reputation or life itself.",
+    "In 399 BC, in a city still raw from defeat by Sparta and the rule of the Thirty Tyrants — two of whom, Critias and Charmides, had been in his circle — he was tried for impiety and for corrupting the young. In the defence Plato recorded as the Apology, he refused to promise to stop philosophising. A jury of 501 citizens condemned him; he declined his friends' plan of escape and drank hemlock in prison, talking calmly to the end. Almost every later school of Greek philosophy — Platonists, Cynics, Stoics — claimed him as its model."
+  ],
+  "importantWorks": [
+    {
+      "title": "Euthyphro (by Plato)",
+      "year": -399,
+      "synopsis": "On his way to be charged, Socrates asks a confident priest what piety is — and every definition the priest offers falls apart.",
+      "url": "https://www.gutenberg.org/ebooks/1642"
+    },
+    {
+      "title": "Apology (by Plato)",
+      "year": -399,
+      "synopsis": "Socrates' defence at his trial in 399 BC: the oracle, his mission of questioning, and his refusal to stop philosophising even to save his life.",
+      "excerpt": "I am better off than he is,—for he knows nothing, and thinks that he knows; I neither know nor think that I know.",
+      "url": "https://www.gutenberg.org/ebooks/1656",
+      "text": "apology"
+    },
+    {
+      "title": "Crito (by Plato)",
+      "year": -399,
+      "synopsis": "In prison, an old friend begs Socrates to escape. Socrates argues that he must not answer injustice with injustice by breaking the laws of Athens.",
+      "url": "https://www.gutenberg.org/ebooks/1657"
+    }
+  ]
+}

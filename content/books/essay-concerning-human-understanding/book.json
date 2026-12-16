@@ -1,0 +1,295 @@
+{
+  "slug": "essay-concerning-human-understanding",
+  "thinker": "locke",
+  "title": "An Essay Concerning Human Understanding",
+  "translator": "",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10615",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "The Epistle to the Reader"
+    },
+    {
+      "part": "Book I. Neither Principles nor Ideas Are Innate",
+      "title": "Chapter I. Introduction"
+    },
+    {
+      "part": "Book I. Neither Principles nor Ideas Are Innate",
+      "title": "Chapter II. No Innate Speculative Principles"
+    },
+    {
+      "part": "Book I. Neither Principles nor Ideas Are Innate",
+      "title": "Chapter III. No Innate Practical Principles"
+    },
+    {
+      "part": "Book I. Neither Principles nor Ideas Are Innate",
+      "title": "Chapter IV. Other Considerations Concerning Innate Principles, Both Speculative and Practical"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter I. Of Ideas in General, and Their Original"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter II. Of Simple Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter III. Of Simple Ideas of Sense"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter IV. Idea of Solidity"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter V. Of Simple Ideas of Divers Senses"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter VI. Of Simple Ideas of Reflection"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter VII. Of Simple Ideas of Both Sensation and Reflection"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter VIII. Some Further Considerations Concerning Our Simple Ideas of Sensation"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter IX. Of Perception"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter X. Of Retention"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XI. Of Discerning, and Other Operations of the Mind"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XII. Of Complex Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XIII. Complex Ideas of Simple Modes:—And First, of the Simple Modes of Idea of Space"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XIV. Idea of Duration and Its Simple Modes"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XV. Ideas of Duration and Expansion, Considered Together"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XVI. Idea of Number"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XVII. Of Infinity"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XVIII. Other Simple Modes"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XIX. Of the Modes of Thinking"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XX. Of Modes of Pleasure and Pain"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXI. Of Power (1 of 2)"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXI. Of Power (2 of 2)"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXII. Of Mixed Modes"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXIII. Of Our Complex Ideas of Substances"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXIV. Of Collective Ideas of Substances"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXV. Of Relation"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXVI. Of Cause and Effect, and Other Relations"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXVII. Of Identity and Diversity"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXVIII. Of Other Relations"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXIX. Of Clear and Obscure, Distinct and Confused Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXX. Of Real and Fantastical Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXXI. Of Adequate and Inadequate Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXXII. Of True and False Ideas"
+    },
+    {
+      "part": "Book II. Of Ideas",
+      "title": "Chapter XXXIII. Of the Association of Ideas"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter I. Of Words or Language in General"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter II. Of the Signification of Words"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter III. Of General Terms"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter IV. Of the Names of Simple Ideas"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter V. Of the Names of Mixed Modes and Relations"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter VI. Of the Names of Substances (1 of 2)"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter VI. Of the Names of Substances (2 of 2)"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter VII. Of Particles"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter VIII. Of Abstract and Concrete Terms"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter IX. Of the Imperfection of Words"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter X. Of the Abuse of Words"
+    },
+    {
+      "part": "Book III. Of Words",
+      "title": "Chapter XI. Of the Remedies of the Foregoing Imperfections and Abuses of Words"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter I. Of Knowledge in General"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter II. Of the Degrees of Our Knowledge"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter III. Of the Extent of Human Knowledge"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter IV. Of the Reality of Knowledge"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter V. Of Truth in General"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter VI. Of Universal Propositions: Their Truth and Certainty"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter VII. Of Maxims"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter VIII. Of Trifling Propositions"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter IX. Of Our Threefold Knowledge of Existence"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter X. Of Our Knowledge of the Existence of a God"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XI. Of Our Knowledge of the Existence of Other Things"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XII. Of the Improvement of Our Knowledge"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XIII. Some Further Considerations Concerning Our Knowledge"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XIV. Of Judgment"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XV. Of Probability"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XVI. Of the Degrees of Assent"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XVII. Of Reason"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XVIII. Of Faith and Reason, and Their Distinct Provinces"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XX. Of Wrong Assent, or Error"
+    },
+    {
+      "part": "Book IV. Of Knowledge and Probability",
+      "title": "Chapter XXI. Of the Division of the Sciences"
+    }
+  ]
+}

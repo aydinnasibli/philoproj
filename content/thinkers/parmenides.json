@@ -1,0 +1,47 @@
+{
+  "slug": "parmenides",
+  "name": "Parmenides",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -515,
+  "deathYear": -450,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "For it is the same thing that can be thought and that can be.",
+  "shortSummary": "In a philosophical poem, Parmenides of Elea argued that what is cannot come to be, change or pass away — so the changing world of the senses cannot be the truth.",
+  "avatarUrl": "",
+  "networkX": 15.777778,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "anaxagoras",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plato",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Reason, not the senses, is the judge of what is real.",
+    "Nothing can come from nothing, and what is cannot simply cease to be.",
+    "What can be thought and what can be are the same.",
+    "Change and plurality may be appearances rather than reality.",
+    "A careful argument can overturn what everyone takes for granted."
+  ],
+  "biography": [
+    "Parmenides came from Elea, a Greek colony on the western coast of southern Italy, and is said to have given his city its laws. Plato's dialogue Parmenides describes him visiting Athens at about sixty-five, with his pupil Zeno, and talking with a very young Socrates — which, if the meeting is historical, puts his birth around 515 BC.",
+    "He set out his philosophy in a poem in hexameter verse, of which about 150 lines survive. A young man is carried by a chariot through the gates of Night and Day to a goddess, who promises to teach him two things: ‘the unshaken heart of well-rounded truth’, and the opinions of mortals, in which there is no true belief.",
+    "The Way of Truth is a chain of reasoning — perhaps the first sustained argument in Western philosophy. There are only two roads of inquiry: that it is, and that it is not. The second cannot be travelled, because what is not can be neither known nor spoken of. From this the goddess derives, step by step, that what is cannot have come into being (from what?) or perish, cannot be divided, cannot move, and lacks nothing — it is ‘like the bulk of a well-rounded sphere’.",
+    "The conclusion is that change, plurality and motion — everything the senses report — cannot be real. Yet the second part of the poem, the Way of Opinion, goes on to give a full cosmology built from light and night, perhaps to show the best account that mistaken mortals could offer.",
+    "Parmenides changed the course of philosophy. His pupil Zeno devised the famous paradoxes of motion in his defence; Empedocles, Anaxagoras and the atomists tried to explain change without letting anything come from nothing; and Plato, who called him ‘venerable and awesome’, built his unchanging Forms partly in answer to him. The question he raised — what does it mean for something to be? — is the beginning of metaphysics."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Nature",
+      "year": -475,
+      "synopsis": "A poem in which a goddess reveals the Way of Truth — what is cannot come to be, change or perish — and the deceptive Way of Opinion. About 150 lines survive.",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    }
+  ]
+}

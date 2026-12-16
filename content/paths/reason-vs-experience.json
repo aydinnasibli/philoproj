@@ -1,0 +1,59 @@
+{
+  "slug": "reason-vs-experience",
+  "title": "Reason vs Experience",
+  "status": "published",
+  "description": "Where does knowledge come from — pure thought or the senses? Follow the great debate of the 17th and 18th centuries to Kant's surprising answer.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "tags": [
+    "Epistemology",
+    "Early Modern"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "descartes",
+      "title": "Doubt everything",
+      "description": "Descartes looks for one thing that cannot be doubted."
+    },
+    {
+      "type": "school",
+      "school": "rationalism",
+      "title": "The rationalist programme",
+      "description": "What Descartes, Spinoza and Leibniz had in common."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "locke",
+      "title": "The blank slate",
+      "description": "Locke answers: everything comes from experience."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "hume",
+      "title": "The sceptical turn",
+      "description": "Hume pushes empiricism until causation itself wobbles."
+    },
+    {
+      "type": "school",
+      "school": "empiricism",
+      "title": "The empiricist case",
+      "description": "What Locke and Hume shared, and where it led."
+    },
+    {
+      "type": "reading",
+      "title": "Kant's way out",
+      "description": "How one philosopher tried to end the debate.",
+      "content": [
+        "Kant agreed with the empiricists that all knowledge begins with experience — but not that it all comes from experience. The mind, he argued, brings its own forms: space, time and concepts such as cause and effect.",
+        "That is why we can be certain that every event has a cause (the mind guarantees it), yet can never know what things are like in themselves, apart from how they appear to us. Reason and experience each need the other: ‘thoughts without content are void; intuitions without conceptions, blind’."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "kant",
+      "title": "The synthesis",
+      "description": "Read Kant's own entry."
+    }
+  ]
+}

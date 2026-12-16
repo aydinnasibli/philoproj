@@ -1,0 +1,54 @@
+{
+  "slug": "freedom-and-existence",
+  "title": "Freedom and Existence",
+  "status": "published",
+  "description": "From Kierkegaard's anxiety to Beauvoir's Second Sex: what it means to be free, to choose, and to make a life without a given meaning.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 40,
+  "tags": [
+    "Existentialism",
+    "Ethics",
+    "Modern"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "kierkegaard",
+      "title": "The single individual",
+      "description": "Truth must be lived, and anxiety is the dizziness of freedom."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "nietzsche",
+      "title": "After God",
+      "description": "If God is dead, who will create our values?"
+    },
+    {
+      "type": "philosopher",
+      "thinker": "sartre",
+      "title": "Condemned to be free",
+      "description": "Existence precedes essence."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "de-beauvoir",
+      "title": "Freedom in a situation",
+      "description": "Why freedom must include the freedom of others — and of women."
+    },
+    {
+      "type": "reading",
+      "title": "Bad faith",
+      "description": "Sartre's waiter, and the ways we hide from our freedom.",
+      "content": [
+        "Sartre describes a café waiter whose movements are a little too precise, a little too eager: he is playing at being a waiter, as if that were all he could be. This is bad faith — pretending that our role, our past or our nature decides for us, so that we need not take responsibility for our choices.",
+        "For Sartre and Beauvoir, the honest alternative is to recognise that we are always free to take up our situation in a new way — and that our choices, made in the presence of others, help shape what everyone is free to become."
+      ]
+    },
+    {
+      "type": "school",
+      "school": "existentialism",
+      "title": "The movement",
+      "description": "How existentialism became a philosophy — and a fashion."
+    }
+  ]
+}

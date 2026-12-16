@@ -1,0 +1,48 @@
+{
+  "slug": "aquinas",
+  "name": "Thomas Aquinas",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1225,
+  "deathYear": 1274,
+  "coreBranch": "Theology",
+  "hookQuote": "Grace does not destroy nature but perfects it.",
+  "shortSummary": "Thomas Aquinas joined Aristotle's philosophy to Christian theology in a vast, orderly synthesis, arguing that reason and faith are two roads to one truth.",
+  "avatarUrl": "/media/portraits/aquinas-sVaXbYfrGcUmu4hygaYurG1xUgXHDC.jpg",
+  "networkX": 57.333332,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Faith and reason are two roads to one truth; they cannot truly conflict.",
+    "God's existence can be shown by reason — the ‘five ways’.",
+    "The soul is the form of the body; a human being is one unified whole.",
+    "Natural law is reason's grasp of what fulfils human nature.",
+    "Grace does not destroy nature but perfects it."
+  ],
+  "biography": [
+    "Thomas was born around 1225 at Roccasecca, his family's castle between Rome and Naples; his father was Landulf of Aquino, a minor noble. At five he was placed as an oblate at the great Benedictine abbey of Monte Cassino, his family hoping he would one day be its abbot. He studied at the University of Naples, where he met both the newly translated works of Aristotle and the new Dominican order of friars.",
+    "In 1244 he joined the Dominicans, to his family's fury: his brothers seized him on the road and held him at home for about a year to change his mind. He did not change it. He went on to study at Paris and Cologne under Albert the Great, whose students nicknamed the large, silent Thomas ‘the dumb ox’; Albert is said to have replied that the bellowing of this ox would one day be heard throughout the world.",
+    "He taught as a master of theology at Paris (1256–59 and 1268–72) and in Italy, and wrote at astonishing speed, sometimes dictating to several secretaries at once. His works fill dozens of volumes: commentaries on Aristotle and Scripture, disputed questions, the Summa contra Gentiles, and the unfinished Summa Theologiae, built as a long chain of questions, objections and replies.",
+    "Aquinas held that reason and faith cannot truly conflict, since both come from God. Reason can prove that God exists — his ‘five ways’ argue from motion, causation, contingency, degrees of perfection and the order of nature — while truths such as the Trinity are known only by revelation. Following Aristotle he held the soul to be the form of the body, and he set out a theory of natural law: morality is reason's grasp of what fulfils human nature.",
+    "On 6 December 1273, after an experience during Mass, he stopped writing, telling his secretary that everything he had written seemed like straw compared with what he had seen. He died on 7 March 1274 at the abbey of Fossanova, on his way to the Council of Lyon. Some of his positions were caught up in the Paris condemnations of 1277, but he was canonised in 1323, named a Doctor of the Church in 1567, and in 1879 Pope Leo XIII made his thought the foundation of Catholic philosophical teaching."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Being and Essence",
+      "year": 1256,
+      "synopsis": "A short early treatise distinguishing what a thing is (its essence) from the fact that it is (its existence) — identical only in God."
+    },
+    {
+      "title": "Summa contra Gentiles",
+      "year": 1264,
+      "synopsis": "A defence of Christian belief that argues from reason, for readers who do not accept Scripture: God, creation, providence and salvation."
+    },
+    {
+      "title": "Summa Theologiae",
+      "year": 1273,
+      "synopsis": "His unfinished masterpiece: a systematic theology in thousands of articles, including the five ways and the treatise on law.",
+      "url": "https://www.newadvent.org/summa/"
+    }
+  ]
+}

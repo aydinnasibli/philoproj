@@ -1,0 +1,41 @@
+{
+  "slug": "stoicism",
+  "title": "Stoicism",
+  "status": "published",
+  "eraRange": "c. 300 BC – AD 200",
+  "startYear": -300,
+  "tagline": "Reason & equanimity",
+  "networkX": 34.333332,
+  "networkY": 28,
+  "members": [
+    {
+      "thinker": "zeno-of-citium",
+      "key": true
+    },
+    {
+      "thinker": "seneca",
+      "key": true
+    },
+    {
+      "thinker": "epictetus",
+      "key": true
+    },
+    {
+      "thinker": "marcus-aurelius",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Live in agreement with nature, which is governed by reason.",
+    "Virtue is the only good; external things are ‘indifferent’.",
+    "Distinguish what is up to you from what is not.",
+    "Destructive emotions come from false judgements, and can be corrected.",
+    "All human beings are citizens of one world-city."
+  ],
+  "description": [
+    "Stoicism was founded in Athens around 300 BC by Zeno of Citium, who taught in the Stoa Poikilē, the Painted Porch, from which the school took its name. His successors Cleanthes and Chrysippus built it into a complete system of logic, physics and ethics, and it became the most influential philosophy of the Hellenistic and Roman worlds.",
+    "The Stoics saw the cosmos as one living whole governed by logos, divine reason. Human beings share in that reason, so the good life is life in agreement with nature. Virtue — wisdom, justice, courage and self-control — is the only good; health, wealth and reputation are ‘indifferent’. Emotions such as fear and anger come from false judgements about good and bad, and the wise person, judging rightly, is free of them.",
+    "In Rome, Stoicism became a practical philosophy for statesmen, slaves and emperors alike. Its best-known voices — Seneca, Epictetus and Marcus Aurelius — wrote about facing loss, adversity and death with calm. Revived in the Renaissance by Justus Lipsius, it shaped early modern ethics and natural law, and today it inspires cognitive behavioural therapy and a large popular following."
+  ]
+}

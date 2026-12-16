@@ -1,0 +1,72 @@
+{
+  "slug": "russell",
+  "name": "Bertrand Russell",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1872,
+  "deathYear": 1970,
+  "coreBranch": "Logic",
+  "hookQuote": "The good life is one inspired by love and guided by knowledge.",
+  "shortSummary": "Bertrand Russell helped found analytic philosophy and modern logic, wrote with rare clarity about everything from mathematics to marriage, and spent his long life campaigning for peace.",
+  "avatarUrl": "/media/portraits/russell-HeQuuD1Y9C9CgcRRLnWiI3YsbOekm3.jpg",
+  "networkX": 86.666664,
+  "networkY": 44,
+  "taught": [
+    {
+      "thinker": "wittgenstein",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [],
+  "keyTakeaways": [
+    "Philosophy should be clear, and should use logic to analyse what we say.",
+    "Many puzzles dissolve once we find the true logical form of a sentence.",
+    "Much of mathematics can be derived from logic.",
+    "Hold beliefs in proportion to the evidence for them.",
+    "Philosophy is valuable for its questions, which enlarge the mind, more than for its answers."
+  ],
+  "biography": [
+    "Bertrand Arthur William Russell was born on 18 May 1872 at Trellech in Wales into one of Britain's great aristocratic families; his grandfather, Lord John Russell, had twice been prime minister. Orphaned by the age of four, he was raised by his grandmother at Pembroke Lodge in Richmond Park, educated at home, and found joy in mathematics when his brother taught him Euclid at eleven.",
+    "At Trinity College, Cambridge, he studied mathematics and philosophy and, with G. E. Moore, rebelled against the idealism then dominant in British philosophy. In 1901 he discovered the paradox that bears his name, which wrecked Frege's foundations of arithmetic. His theory of descriptions (‘On Denoting’, 1905) showed how analysing the logical form of sentences can dissolve philosophical puzzles, and became a model for analytic philosophy. With Alfred North Whitehead he spent a decade on Principia Mathematica (1910–13), an attempt to derive mathematics from logic.",
+    "In 1911 a young Austrian engineer, Ludwig Wittgenstein, arrived in Cambridge to study with him; Russell soon recognised his genius. During the First World War Russell's pacifism cost him his Trinity lectureship, and in 1918 he served six months in prison for an article against the war, writing Introduction to Mathematical Philosophy in his cell.",
+    "For the rest of his life he lived largely by writing and lecturing, producing popular books on philosophy, science, education, religion, marriage and politics — among them The Problems of Philosophy (1912), Why I Am Not a Christian (1927) and A History of Western Philosophy (1945), whose success finally gave him financial security. He married four times and ran an experimental school with his second wife, Dora. In 1940 a New York court blocked his appointment at City College because of his views on sexual morality.",
+    "He received the Order of Merit in 1949 and the Nobel Prize in Literature in 1950. After Hiroshima he became a leader of the campaign against nuclear weapons: the Russell–Einstein Manifesto (1955) led to the Pugwash conferences, and at eighty-nine he was jailed again, for a week, after a sit-down protest. He died at Penrhyndeudraeth in Wales on 2 February 1970, aged ninety-seven."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Denoting",
+      "year": 1905,
+      "synopsis": "The theory of descriptions: how to talk about ‘the present King of France’ without supposing there is one. A paradigm of analysis."
+    },
+    {
+      "title": "Principia Mathematica",
+      "year": 1910,
+      "synopsis": "Written with Alfred North Whitehead: three volumes deriving mathematics from logic. It takes hundreds of pages to prove that 1 + 1 = 2."
+    },
+    {
+      "title": "The Problems of Philosophy",
+      "year": 1912,
+      "synopsis": "A short, clear introduction: appearance and reality, knowledge by acquaintance and by description, and the value of philosophy.",
+      "excerpt": "Philosophy is to be studied, not for the sake of any definite answers to its questions, since no definite answers can, as a rule, be known to be true, but rather for the sake of the questions themselves; because these questions enlarge our conception of what is possible, enrich our intellectual imagination and diminish the dogmatic assurance which closes the mind against speculation.",
+      "url": "https://www.gutenberg.org/ebooks/5827",
+      "text": "problems-of-philosophy"
+    },
+    {
+      "title": "Mysticism and Logic",
+      "year": 1918,
+      "synopsis": "Essays on science, logic and the good life, including ‘A Free Man's Worship’ and ‘On the Notion of Cause’.",
+      "url": "https://www.gutenberg.org/ebooks/25447"
+    },
+    {
+      "title": "The Analysis of Mind",
+      "year": 1921,
+      "synopsis": "Mind and matter are both built from a neutral stuff — Russell's turn to ‘neutral monism’.",
+      "url": "https://www.gutenberg.org/ebooks/2529"
+    },
+    {
+      "title": "A History of Western Philosophy",
+      "year": 1945,
+      "synopsis": "A lively, opinionated survey from the Pre-Socratics to his own day, which became a bestseller."
+    }
+  ]
+}

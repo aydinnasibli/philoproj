@@ -1,0 +1,35 @@
+{
+  "slug": "scholasticism",
+  "title": "Scholasticism",
+  "status": "published",
+  "eraRange": "c. 1050 – 1500",
+  "startYear": 1050,
+  "tagline": "Faith seeking understanding",
+  "networkX": 50,
+  "networkY": 34,
+  "members": [
+    {
+      "thinker": "anselm",
+      "key": true
+    },
+    {
+      "thinker": "aquinas",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "rationalism"
+  ],
+  "coreIdeas": [
+    "Faith seeks understanding: reason explores what faith believes.",
+    "Faith and reason, rightly used, cannot contradict each other.",
+    "Truth is reached by weighing the arguments on both sides of a question.",
+    "Aristotle's logic and philosophy are tools for theology.",
+    "God's existence can be shown by rational argument."
+  ],
+  "description": [
+    "Scholasticism was the method of learning in the schools and universities of medieval Europe, from the eleventh century to the Renaissance. Anselm of Canterbury is often called its father because of his motto, ‘faith seeking understanding’: the aim was not to replace faith with reason, but to understand by reason what faith believes.",
+    "Scholastic teaching was built on close reading of authoritative texts — the Bible, the Church Fathers and, above all, Aristotle, recovered in Latin translation in the twelfth and thirteenth centuries together with the commentaries of Avicenna and Averroes. Its signature form was the disputed question: a question is posed, the arguments on each side are set out, the master gives his answer, and then replies to every objection.",
+    "The universities of Paris and Oxford were its great centres. Thomas Aquinas, Bonaventure, John Duns Scotus and William of Ockham debated God, universals, the soul and natural law with a precision that shaped Western logic and law. Renaissance humanists mocked its technical Latin and Descartes rejected its methods, yet much early modern philosophy was built on scholastic foundations."
+  ]
+}

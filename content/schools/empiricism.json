@@ -1,0 +1,36 @@
+{
+  "slug": "empiricism",
+  "title": "Empiricism",
+  "status": "published",
+  "eraRange": "c. 1689 – 1776",
+  "startYear": 1689,
+  "tagline": "Knowledge from experience",
+  "networkX": 65.666664,
+  "networkY": 46,
+  "members": [
+    {
+      "thinker": "locke",
+      "key": true
+    },
+    {
+      "thinker": "hume",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "analytic-philosophy",
+    "critical-philosophy"
+  ],
+  "coreIdeas": [
+    "All knowledge comes from experience.",
+    "The mind begins as a blank slate; there are no innate ideas.",
+    "Ideas are copies of sense impressions.",
+    "Causation is observed regularity, not perceived necessity.",
+    "Claims that go beyond any possible experience should be doubted."
+  ],
+  "description": [
+    "Empiricism is the view that all knowledge comes from experience. Its classic form is the British empiricism of John Locke, George Berkeley and David Hume, who answered the rationalists by arguing that the mind has no innate ideas: it starts, in Locke's image, as white paper on which experience writes.",
+    "Locke traced every idea to sensation or reflection and distinguished the qualities really in objects from those that exist only in our perception. Berkeley went further, arguing that to exist is to be perceived. Hume pressed the method to its limit: if every idea comes from an impression, we have no experience of a necessary connection between cause and effect, nor of a lasting self — only habits of expectation and bundles of perceptions.",
+    "Hume's scepticism woke Kant from his ‘dogmatic slumber’, and the empiricist tradition continued through John Stuart Mill, the logical positivists and much of twentieth-century analytic philosophy. Its insistence that claims must answer to experience is also the philosophical root of the experimental sciences."
+  ]
+}

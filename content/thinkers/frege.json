@@ -1,0 +1,66 @@
+{
+  "slug": "frege",
+  "name": "Gottlob Frege",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1848,
+  "deathYear": 1925,
+  "coreBranch": "Logic",
+  "hookQuote": "Never ask for the meaning of a word in isolation, but only in the context of a proposition.",
+  "shortSummary": "Frege invented modern logic and set out to prove that arithmetic is pure logic. His distinction between sense and reference founded the philosophy of language.",
+  "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
+  "networkX": 84.22222,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "russell",
+      "strength": "strong"
+    },
+    {
+      "thinker": "wittgenstein",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Logic can be made fully precise, with quantifiers, variables and formal proof.",
+    "Arithmetic may be nothing but logic — the programme called logicism.",
+    "Never ask for the meaning of a word in isolation, only in the context of a sentence.",
+    "Expressions have a sense (a way of presenting) as well as a reference (what they pick out).",
+    "Meanings are objective, not private images in someone's mind."
+  ],
+  "biography": [
+    "Friedrich Ludwig Gottlob Frege was born on 8 November 1848 in Wismar, on the Baltic coast of Germany, where his father ran a girls' school. He studied mathematics, physics, chemistry and philosophy at Jena and Göttingen, took his doctorate in 1873, and returned to Jena, where he taught mathematics for more than forty years.",
+    "In 1879 he published the Begriffsschrift (‘concept-script’), a short book that created modern logic. It introduced quantifiers (‘for all’, ‘there is’), variables and functions, and a fully formal system of proof — the greatest advance in logic since Aristotle. Hardly anyone understood it at the time, partly because of its unusual two-dimensional notation.",
+    "Frege's aim was logicism: to show that arithmetic is a branch of logic, so that numbers are logical objects and arithmetical truths can be proved from logical laws alone. The Foundations of Arithmetic (1884) argued for this in clear, witty prose, demolishing the views that numbers are mental images or physical things. The Basic Laws of Arithmetic (1893, 1903) set out to carry out the proofs in his formal system.",
+    "In 1902, as the second volume was in press, Bertrand Russell wrote to tell him that one of his basic laws led to a contradiction — the paradox of the class of all classes that are not members of themselves. Frege replied at once that it had shaken the foundation on which he meant to build arithmetic, added a hurried appendix, and never fully recovered his programme.",
+    "His essays of the 1890s, above all ‘On Sense and Reference’ (1892), shaped the philosophy of language: ‘the morning star’ and ‘the evening star’ refer to the same planet, Venus, but present it differently, which is why ‘the morning star is the evening star’ can tell us something. He retired in 1918 and died at Bad Kleinen on 26 July 1925, little known outside a small circle; a diary from his last years also reveals nationalist and antisemitic views. Through Russell, Wittgenstein and Carnap, his work became the starting point of analytic philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "Begriffsschrift",
+      "year": 1879,
+      "synopsis": "A ‘concept-script’ for pure thought: the first system of modern logic, with quantifiers, variables and formal proof."
+    },
+    {
+      "title": "The Foundations of Arithmetic",
+      "year": 1884,
+      "synopsis": "What is a number? A brilliant demolition of earlier answers, and the case that arithmetic rests on logic alone."
+    },
+    {
+      "title": "On Sense and Reference",
+      "year": 1892,
+      "synopsis": "Why ‘the morning star is the evening star’ is informative: expressions have a sense as well as a reference. A founding essay of the philosophy of language."
+    },
+    {
+      "title": "Basic Laws of Arithmetic",
+      "year": 1893,
+      "synopsis": "The attempt to derive arithmetic formally from logic — undone in 1902 by Russell's paradox."
+    },
+    {
+      "title": "The Thought",
+      "year": 1918,
+      "synopsis": "Thoughts — what sentences express — belong to a ‘third realm’, neither physical things nor private ideas."
+    }
+  ]
+}

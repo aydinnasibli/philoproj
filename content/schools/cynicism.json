@@ -1,0 +1,35 @@
+{
+  "slug": "cynicism",
+  "title": "Cynicism",
+  "status": "published",
+  "eraRange": "c. 400 BC – AD 400",
+  "startYear": -400,
+  "tagline": "Virtue through simple living",
+  "networkX": 20,
+  "networkY": 84,
+  "members": [
+    {
+      "thinker": "antisthenes",
+      "key": true
+    },
+    {
+      "thinker": "diogenes",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "stoicism"
+  ],
+  "coreIdeas": [
+    "Virtue is the only good, and it is enough for happiness.",
+    "Live according to nature, not according to convention.",
+    "Freedom comes from needing as little as possible.",
+    "Expose false values through frank speech and example.",
+    "Be a citizen of the world, not of one city."
+  ],
+  "description": [
+    "Cynicism was less a school with a doctrine than a way of life. Ancient tradition named as its founders Antisthenes, a companion of Socrates, and Diogenes of Sinope, who gave the movement its name: kynikos means ‘dog-like’, after Diogenes' shameless life in public.",
+    "The Cynics held that virtue is the only good and is enough for happiness, and that it consists in living according to nature. Wealth, power, reputation and social convention were obstacles to freedom, so they lived with almost nothing — a cloak, a staff, a wallet — and attacked the false values of their society with mockery and outrageous behaviour. They called themselves citizens of the world.",
+    "Diogenes' pupil Crates and his wife Hipparchia, who shared the Cynic life with him, carried the movement on. Crates taught Zeno of Citium, and Stoic ethics grew from Cynic roots. Wandering Cynic preachers were still a familiar sight in the cities of the Roman Empire centuries later."
+  ]
+}

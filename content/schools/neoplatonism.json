@@ -1,0 +1,35 @@
+{
+  "slug": "neoplatonism",
+  "title": "Neoplatonism",
+  "status": "published",
+  "eraRange": "c. AD 245 – 529",
+  "startYear": 245,
+  "tagline": "The One & emanation",
+  "networkX": 42.166668,
+  "networkY": 56,
+  "members": [
+    {
+      "thinker": "plotinus",
+      "key": true
+    },
+    {
+      "thinker": "hypatia",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "scholasticism"
+  ],
+  "coreIdeas": [
+    "All reality flows from the One, beyond being and thought.",
+    "Being has levels: the One, Intellect, Soul, and matter.",
+    "Evil is a lack — distance from the source — not a power of its own.",
+    "The soul can return to the One through virtue and contemplation.",
+    "Beauty in the world leads the soul upward to its source."
+  ],
+  "description": [
+    "Neoplatonism is the name modern scholars give to the last great school of ancient Greek philosophy, founded by Plotinus, who taught in Rome from 244 until his death in 270. Its followers thought of themselves simply as Platonists, reading Plato in the light of Aristotle, the Pythagoreans and their own religious experience.",
+    "At its centre is the One, the perfectly simple source of everything, beyond being and thought. From it flow, in descending levels, Intellect, which contains the Forms, and Soul, which gives life to the material world. The human soul, fallen into the body, can turn inward and rise back through these levels to union with the One.",
+    "Plotinus' student Porphyry edited his works; later Neoplatonists such as Iamblichus and Proclus added ritual and elaborate hierarchies of being, while Hypatia taught a mathematical Platonism in Alexandria. The school in Athens was closed in 529, but Neoplatonism lived on inside Christian, Jewish and Islamic thought — in Augustine, Pseudo-Dionysius, Avicenna and medieval mysticism — and was revived by Marsilio Ficino in Renaissance Florence."
+  ]
+}

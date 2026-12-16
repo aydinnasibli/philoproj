@@ -1,0 +1,66 @@
+{
+  "slug": "kierkegaard",
+  "name": "Søren Kierkegaard",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1813,
+  "deathYear": 1855,
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "Life can only be understood backwards; but it must be lived forwards.",
+  "shortSummary": "Kierkegaard insisted that truth must be lived, not only thought. The single individual, facing anxiety and choice before God, became the starting point of existentialism.",
+  "avatarUrl": "/media/portraits/kierkegaard-Q0FVrcfVrJCOU7PFu9VynunwzMZglL.jpg",
+  "networkX": 79.333336,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "sartre",
+      "strength": "strong"
+    },
+    {
+      "thinker": "wittgenstein",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Truth must be lived: ‘subjectivity is truth’.",
+    "Each person stands alone before the decisions that matter most.",
+    "Life has stages — aesthetic, ethical, religious — and moving between them takes a leap.",
+    "Anxiety is the dizziness of freedom.",
+    "Faith goes beyond reason, and cannot be reduced to ethics or proof."
+  ],
+  "biography": [
+    "Søren Aabye Kierkegaard was born in Copenhagen on 5 May 1813, the youngest of seven children of Michael Pedersen Kierkegaard, a wealthy and melancholy wool merchant who, as a hungry shepherd boy, had once cursed God — a memory that weighed on the family. Five of Søren's siblings and his mother died before he was twenty-one, and his father came to believe the family lay under a curse.",
+    "He studied theology at the University of Copenhagen, slowly, while living as a witty, well-dressed man about town, and in 1841 completed a dissertation On the Concept of Irony, with Continual Reference to Socrates. In 1840 he became engaged to Regine Olsen, then broke off the engagement a year later, convinced he could not share his inner life with her or make her happy. The break haunted him and his writing.",
+    "In a burst of creativity between 1843 and 1846 he published a series of books under pseudonyms — Either/Or, Fear and Trembling, Repetition, The Concept of Anxiety, Philosophical Fragments, Concluding Unscientific Postscript — each written from a different point of view, so that readers would have to choose for themselves instead of adopting an author's doctrine. Alongside them he published religious discourses under his own name.",
+    "Against Hegel's system, which he thought left no room for an actual existing person, Kierkegaard argued that ‘subjectivity is truth’: what matters is not objective knowledge but how one relates to it. Life can be lived in different spheres — the aesthetic, devoted to pleasure and interest; the ethical, of duty and commitment; and the religious, which may demand a leap of faith beyond reason, like Abraham's readiness to sacrifice Isaac. Anxiety is ‘the dizziness of freedom’, and despair is the ‘sickness unto death’ of a self that will not be itself.",
+    "In 1846 he was mocked mercilessly by the satirical paper The Corsair, and in his last years he launched a ferocious attack on the Danish state church for turning Christianity into comfortable conformity. He collapsed in the street in October 1855 and died on 11 November, aged forty-two. Little read outside Denmark for decades, he was rediscovered in the twentieth century by theologians such as Karl Barth and by Heidegger, Jaspers, Sartre and Camus."
+  ],
+  "importantWorks": [
+    {
+      "title": "Either/Or",
+      "year": 1843,
+      "synopsis": "Two lives set side by side — an aesthete's papers, including ‘The Seducer's Diary’, and a judge's letters on the ethical life — and the reader must choose."
+    },
+    {
+      "title": "Fear and Trembling",
+      "year": 1843,
+      "synopsis": "Abraham's willingness to sacrifice Isaac as the paradox of faith: can there be a ‘teleological suspension of the ethical’?"
+    },
+    {
+      "title": "The Concept of Anxiety",
+      "year": 1844,
+      "synopsis": "Anxiety as the dizziness of freedom, explored through the story of the Fall and the psychology of sin."
+    },
+    {
+      "title": "Concluding Unscientific Postscript",
+      "year": 1846,
+      "synopsis": "His main attack on Hegelian system-building: truth is subjectivity, and becoming a Christian is a task for a lifetime."
+    },
+    {
+      "title": "The Sickness unto Death",
+      "year": 1849,
+      "synopsis": "Despair in all its forms, as the failure of the self to be itself before God — and faith as its cure."
+    }
+  ]
+}

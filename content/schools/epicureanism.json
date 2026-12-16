@@ -1,0 +1,29 @@
+{
+  "slug": "epicureanism",
+  "title": "Epicureanism",
+  "status": "published",
+  "eraRange": "c. 306 BC – AD 200",
+  "startYear": -306,
+  "tagline": "Pleasure as peace",
+  "networkX": 26.5,
+  "networkY": 72,
+  "members": [
+    {
+      "thinker": "epicurus",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Pleasure — understood as freedom from pain and anxiety — is the goal of life.",
+    "Limit your desires to what is natural and necessary.",
+    "Death is nothing to us: when it comes, we are not.",
+    "Everything is atoms and void; the gods do not interfere.",
+    "Friendship is the greatest of the goods that wisdom provides."
+  ],
+  "description": [
+    "Epicureanism was founded by Epicurus, who around 306 BC bought a house and garden in Athens and gathered a community of friends there, women and slaves among them. The school was known simply as the Garden, and its members learned their founder's maxims by heart.",
+    "Its aim was ataraxia, peace of mind. Pleasure is the natural good, but the greatest pleasure is the absence of pain and anxiety, reached by limiting desires to what is natural and necessary, enjoying the company of friends, and keeping clear of the turmoil of politics. Its physics, taken from Democritus, explains everything as atoms moving in the void, so that no one need fear the gods or death.",
+    "The school spread across the Hellenistic and Roman worlds. The poet Lucretius set out its teachings in On the Nature of Things, and in the second century AD Diogenes of Oenoanda had them carved on a huge stone wall for passers-by to read. Attacked by Stoics and Christians alike as godless and hedonistic, it faded in late antiquity, but its rediscovery in the Renaissance helped revive atomism and influenced thinkers from Gassendi to Thomas Jefferson, who called himself an Epicurean."
+  ]
+}

@@ -96,8 +96,8 @@ export const philosophers = pgTable(
 );
 
 /**
- * A public-domain book stored in full so it can be read in the app, imported by `npm run texts:import`
- * (see db/texts). A work on the thinker page points at it by `slug`; the reader lives at
+ * A public-domain book stored in full so it can be read in the app, written from content/books/ by
+ * `npm run content:push`. A work on the thinker page points at it by `slug`; the reader lives at
  * /philosophers/<thinker>/read/<slug>.
  */
 export const texts = pgTable(

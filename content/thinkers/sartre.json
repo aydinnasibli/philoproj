@@ -1,0 +1,67 @@
+{
+  "slug": "sartre",
+  "name": "Jean-Paul Sartre",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1905,
+  "deathYear": 1980,
+  "coreBranch": "Ontology",
+  "hookQuote": "Man is condemned to be free.",
+  "shortSummary": "Sartre argued that ‘existence precedes essence’: there is no human nature given in advance, so we are condemned to be free and responsible for what we make of ourselves.",
+  "avatarUrl": "",
+  "networkX": 91.55556,
+  "networkY": 20,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "de-beauvoir",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Existence precedes essence: we first exist, then define ourselves through our acts.",
+    "We are condemned to be free, and responsible for everything we choose.",
+    "Bad faith is pretending that we are not free.",
+    "In choosing for ourselves, we choose an image of what a human being should be.",
+    "The gaze of others shapes how we see ourselves."
+  ],
+  "biography": [
+    "Jean-Paul Sartre was born in Paris on 21 June 1905. His father, a naval officer, died when he was fifteen months old, and he grew up in the home of his maternal grandfather, Charles Schweitzer, a language teacher whose library made him a reader and writer from childhood — a story he told in his autobiography, Words (1964).",
+    "He studied at the École Normale Supérieure, where in 1929 he met Simone de Beauvoir. That year they came first and second in the national examination in philosophy, the agrégation, and began a lifelong partnership, never married and never exclusive. In 1933–34 he studied Husserl's phenomenology in Berlin. His novel Nausea (1938) made his name: its hero is overwhelmed by the sheer, unjustified existence of things.",
+    "Called up in 1939, he was captured in 1940 and spent nine months in a German prisoner-of-war camp. Back in occupied Paris he published his major philosophical work, Being and Nothingness (1943), and plays such as The Flies and No Exit (‘Hell is — other people!’). Consciousness, he argued, is a ‘nothingness’ that can always step back from what it is; human beings have no fixed essence and are ‘condemned to be free’. Pretending otherwise — that we are only our role, our past or our nature — is ‘bad faith’.",
+    "His 1945 lecture Existentialism Is a Humanism made existentialism a fashion. With Beauvoir and Merleau-Ponty he founded the review Les Temps modernes. Increasingly committed to the left, he worked alongside the Communist Party for some years, broke with it over the Soviet invasion of Hungary in 1956, and opposed France's war in Algeria — his flat was bombed twice. In the Critique of Dialectical Reason (1960) he tried to unite existentialism and Marxism.",
+    "In 1964 he was awarded the Nobel Prize in Literature and refused it, saying a writer should not let himself be turned into an institution. He joined the protests of May 1968, and was nearly blind in his last years. He died in Paris on 15 April 1980; tens of thousands of people followed his coffin through the streets."
+  ],
+  "importantWorks": [
+    {
+      "title": "Nausea",
+      "year": 1938,
+      "synopsis": "A novel in diary form: a historian in a provincial town is sickened by the raw, meaningless existence of things."
+    },
+    {
+      "title": "Being and Nothingness",
+      "year": 1943,
+      "synopsis": "His phenomenological ontology: consciousness as nothingness, radical freedom, bad faith, and the look of the other."
+    },
+    {
+      "title": "No Exit",
+      "year": 1944,
+      "synopsis": "A one-act play: three dead strangers locked in a room discover that ‘hell is — other people’."
+    },
+    {
+      "title": "Existentialism Is a Humanism",
+      "year": 1946,
+      "synopsis": "A popular lecture defending existentialism: existence precedes essence, and in choosing ourselves we choose for all."
+    },
+    {
+      "title": "Critique of Dialectical Reason",
+      "year": 1960,
+      "synopsis": "A vast attempt to ground Marxism in individual freedom and to explain how groups form and harden."
+    },
+    {
+      "title": "Words",
+      "year": 1964,
+      "synopsis": "His autobiography of childhood among his grandfather's books — the year he refused the Nobel Prize."
+    }
+  ]
+}

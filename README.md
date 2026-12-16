@@ -38,7 +38,7 @@ Pull them from Vercel: `vercel env pull .env.local --environment=production`
 2. Clerk Dashboard → **Users** → your user → *Metadata* → **Public**: `{"role": "admin"}`.
 3. Sign in and open `/admin`. Other admins can then be added from `/admin/users`.
 
-Content (thinkers, schools, eras, learning paths) is created in `/admin`. Thinkers, schools and paths are only shown on the site once their status is **Published**.
+Content (thinkers, schools, eras, learning paths) lives in `content/`, one JSON file per item (see [content/README.md](content/README.md)), and is copied into the database with `npm run content:push`. It can also be edited in `/admin`; run `npm run content:pull` afterwards to bring those edits back into the files. Thinkers, schools and paths are only shown on the site once their status is **Published**.
 
 ## Commands
 
@@ -51,9 +51,9 @@ npm run db:generate  # create a SQL migration after editing db/schema.ts
 npm run db:migrate   # apply pending migrations to DATABASE_URL
 npm run db:studio    # browse the database
 
-npm run db:seed -- --yes                     # REPLACE all content with mock data (+ public-domain portraits)
-npm run db:seed -- --yes --user you@mail.com # …and add notes, dialogues, progress for that Clerk user
-npm run db:seed:clear -- --yes               # wipe all content (do this before launch if you seeded production)
+npm run content:push                         # show how content/ differs from the database
+npm run content:push -- --yes                # write content/ into the database
+npm run content:pull                         # write the database (e.g. /admin edits) back into content/
 ```
 
 Schema changes: edit `db/schema.ts` → `npm run db:generate` → review the SQL in `db/migrations/` → `npm run db:migrate` → commit the migration together with the code.

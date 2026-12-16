@@ -1,0 +1,69 @@
+{
+  "slug": "augustine",
+  "name": "Augustine of Hippo",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 354,
+  "deathYear": 430,
+  "coreBranch": "Theology",
+  "hookQuote": "Our heart is restless until it rests in you.",
+  "shortSummary": "Augustine of Hippo told the story of his restless search for truth in the Confessions and joined Christian faith to Platonist philosophy, shaping Western thought for a thousand years.",
+  "avatarUrl": "/media/portraits/augustine-xgkPiVJxCYZgEkSB2egtn2frgB4qig.jpg",
+  "networkX": 47.555557,
+  "networkY": 84,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "anselm",
+      "strength": "strong"
+    },
+    {
+      "thinker": "aquinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "descartes",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Our heart is restless until it rests in God.",
+    "Evil is not a thing in itself but the absence or corruption of good.",
+    "Faith seeks understanding: believe, so that you may understand.",
+    "Time lives in the mind, as memory, attention and expectation.",
+    "Two loves build two cities: love of self, and love of God."
+  ],
+  "biography": [
+    "Aurelius Augustinus was born on 13 November 354 at Thagaste in Roman North Africa (now Souk Ahras in Algeria), to a pagan father, Patricius, and a devout Christian mother, Monica. A gifted student, he studied rhetoric at Carthage, lived with a woman whose name he never recorded, with whom he had a son, Adeodatus, and for nine years followed the Manichaeans, who taught that the world is a battleground between equal powers of good and evil.",
+    "Reading Cicero's Hortensius at nineteen set him on fire for wisdom. He taught rhetoric at Carthage and Rome, and in 384 won the prestigious chair of rhetoric at Milan. There he heard the sermons of Bishop Ambrose and read ‘the books of the Platonists’ — Plotinus and Porphyry in Latin translation — which taught him to think of God as immaterial and of evil as an absence of good rather than a substance.",
+    "In the summer of 386, weeping in a garden in Milan, he heard a child's voice chanting ‘take up and read’, opened Paul's letters, and resolved to change his life. Ambrose baptised him at Easter 387. Monica died soon after at Ostia, following a shared moment of contemplation he describes in the Confessions. Back in Africa he founded a religious community, was ordained priest at Hippo Regius in 391, and became its bishop a few years later.",
+    "For the next thirty-five years he preached, ran a busy church and wrote — more than five million of his words survive. The Confessions, written around 397–400, is the first great autobiography in Western literature and a deep reflection on memory, time and the will. In controversies with the Donatists and the Pelagians he worked out doctrines of the Church, original sin, grace and predestination that dominated Western theology.",
+    "When the Visigoths sacked Rome in 410 and pagans blamed the Christians, he began The City of God, contrasting the earthly city, built on love of self, with the heavenly city, built on love of God. He died on 28 August 430 while the Vandals besieged Hippo. His thought shaped medieval philosophy, the Reformers Luther and Calvin, and Descartes, whose ‘I think, therefore I am’ echoes Augustine's ‘if I am mistaken, I exist’."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Free Choice of the Will",
+      "year": 395,
+      "synopsis": "A dialogue on the origin of evil: sin comes not from God but from the will freely turning away from the higher good."
+    },
+    {
+      "title": "Confessions",
+      "year": 400,
+      "synopsis": "Thirteen books addressed to God: his restless youth, his conversion in a Milan garden, and meditations on memory and time.",
+      "excerpt": "Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+      "url": "https://www.gutenberg.org/ebooks/3296",
+      "text": "confessions"
+    },
+    {
+      "title": "On the Trinity",
+      "year": 417,
+      "synopsis": "Fifteen books searching for images of the Trinity in the human mind — above all memory, understanding and will."
+    },
+    {
+      "title": "The City of God",
+      "year": 426,
+      "synopsis": "Begun after the sack of Rome in 410: a history of two cities, the earthly and the heavenly, built on two kinds of love.",
+      "url": "https://www.gutenberg.org/ebooks/45304"
+    }
+  ]
+}

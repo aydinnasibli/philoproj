@@ -1,0 +1,64 @@
+{
+  "slug": "spinoza",
+  "name": "Baruch Spinoza",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1632,
+  "deathYear": 1677,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "All things excellent are as difficult as they are rare.",
+  "shortSummary": "Expelled from his Jewish community at twenty-three, Spinoza argued that God and Nature are one substance, and that freedom comes from understanding the necessity of all things.",
+  "avatarUrl": "/media/portraits/spinoza-p34p0pp48zh6P5FoawJxFnwwM92DnK.jpg",
+  "networkX": 62.22222,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hegel",
+      "strength": "strong"
+    },
+    {
+      "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "There is one substance — God, or Nature — and everything is part of it.",
+    "Mind and body are one and the same thing, seen under two attributes.",
+    "Everything follows by necessity; nature has no hidden purposes.",
+    "Freedom is understanding the causes that move us, not escaping them.",
+    "A free state lets people think what they like and say what they think."
+  ],
+  "biography": [
+    "Baruch (later Benedictus) de Spinoza was born on 24 November 1632 in Amsterdam, into a family of Portuguese Jews whose ancestors had fled the Inquisition. He studied at the community's school and helped run the family's trading business after his father's death.",
+    "On 27 July 1656 the Amsterdam synagogue placed him under a herem, a ban of exceptional severity, for ‘abominable heresies’ and ‘monstrous deeds’ that it never specified. He was twenty-three. He left the community, Latinised his name, and earned his living grinding lenses for microscopes and telescopes, a craft in which he was admired; the glass dust may have worsened the lung disease that killed him.",
+    "He lived quietly in Rijnsburg, Voorburg and The Hague, corresponding with scientists and philosophers, among them Henry Oldenburg of the Royal Society; Leibniz visited him in 1676. In 1673 he declined a professorship at Heidelberg to protect his freedom to think. His Theological-Political Treatise (1670), published anonymously, argued that the Bible should be read historically, like any other book, and that the state should permit freedom of thought and speech. It was banned and denounced as a book forged in hell.",
+    "His masterpiece, the Ethics, is written in the manner of Euclid's geometry, with definitions, axioms and propositions, and was published only after his death. There is one substance, he argues — God, or Nature (Deus sive Natura) — infinite and necessary; minds and bodies are its modes, expressed under the attributes of thought and extension. Everything follows from God's nature by necessity: there is no free will in the usual sense, and no purpose in nature.",
+    "Yet the Ethics is a book about freedom and happiness. We are in bondage to our passions so long as we do not understand their causes; by understanding them, and seeing things ‘under the aspect of eternity’, we gain active joy and the ‘intellectual love of God’. Spinoza died in The Hague on 21 February 1677, aged forty-four. Long condemned as an atheist, he was rediscovered by Lessing, Goethe and Hegel, who said that to be a philosopher one must first be a Spinozist; Einstein said he believed in Spinoza's God."
+  ],
+  "importantWorks": [
+    {
+      "title": "Principles of Cartesian Philosophy",
+      "year": 1663,
+      "synopsis": "The only book published under his own name in his lifetime: Descartes' Principles set out in geometrical order."
+    },
+    {
+      "title": "Theological-Political Treatise",
+      "year": 1670,
+      "synopsis": "Read the Bible as a historical document, and let the state protect freedom of thought — a founding text of secular liberalism.",
+      "url": "https://www.gutenberg.org/ebooks/989"
+    },
+    {
+      "title": "Ethics",
+      "year": 1677,
+      "synopsis": "God, mind and emotion set out like geometry, leading from one infinite substance to human freedom and the intellectual love of God.",
+      "excerpt": "If the way which I have pointed out as leading to this result seems exceedingly hard, it may nevertheless be discovered. Needs must it be hard, since it is so seldom found. How would it be possible, if salvation were ready to our hand, and could without great labour be found, that it should be by almost all men neglected? But all things excellent are as difficult as they are rare.",
+      "url": "https://www.gutenberg.org/ebooks/3800",
+      "text": "ethics"
+    }
+  ]
+}

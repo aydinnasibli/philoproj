@@ -1,0 +1,72 @@
+{
+  "slug": "aristotle",
+  "name": "Aristotle",
+  "status": "published",
+  "era": "classical-greece",
+  "birthYear": -384,
+  "deathYear": -322,
+  "coreBranch": "Logic",
+  "hookQuote": "Man is by nature a political animal.",
+  "shortSummary": "Plato's greatest student, Aristotle studied almost everything — logic, biology, physics, ethics, politics, poetry — and brought philosophy back from the Forms to the things of this world.",
+  "avatarUrl": "/media/portraits/aristotle-dOvb4YgSmEBAStrmAAwjqSQvkyOH9v.jpg",
+  "networkX": 30.444445,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "strong"
+    },
+    {
+      "thinker": "averroes",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Forms are not in a separate realm; they are the organisation within things.",
+    "To explain anything, ask its four causes: matter, form, maker and purpose.",
+    "Happiness is flourishing — living and acting well over a whole life.",
+    "Virtue is a habit, a mean between too much and too little, learned by practice.",
+    "Humans are political animals; the good life is lived with others."
+  ],
+  "biography": [
+    "Aristotle was born in 384 BC at Stagira, a small town in northern Greece. His father, Nicomachus, was physician to King Amyntas III of Macedon, the grandfather of Alexander the Great. At seventeen he went to Athens to study at Plato's Academy, and stayed twenty years, until Plato's death in 348/347 BC.",
+    "He then left Athens, living at Assos in Asia Minor and on the island of Lesbos, where he made extensive studies of marine life. In 343 BC Philip II of Macedon invited him to tutor his thirteen-year-old son, Alexander. In 335 BC he returned to Athens and founded his own school, the Lyceum, whose members were called Peripatetics after the covered walk where they met. When Alexander died in 323 BC, anti-Macedonian feeling brought a charge of impiety against him; he left the city, saying he would not let Athens sin twice against philosophy, and died the next year at Chalcis.",
+    "The works that survive — perhaps a third of what he wrote — are mostly lecture notes and treatises rather than polished dialogues. They range over logic, physics, astronomy, biology, psychology, metaphysics, ethics, politics, rhetoric and poetry. He founded formal logic with his theory of the syllogism, and his biology, built on observation and dissection, was not surpassed for nearly two thousand years.",
+    "Against Plato, Aristotle held that forms do not exist apart from things: the form of a horse is in each horse, the organisation that makes it what it is. To understand anything we must know its four causes — what it is made of, its form, what brought it about, and what it is for. Nature does nothing in vain. At the summit of reality is the unmoved mover, pure thought thinking itself, which moves the heavens as an object of love.",
+    "In ethics, the human good is eudaimonia, flourishing: activity of the soul in accordance with virtue over a complete life. Virtues are habits, a mean between extremes — courage lies between rashness and cowardice — and are learned by practice. Because ‘man is by nature a political animal’, the good life is lived in a community. Recovered by the Islamic world and then by medieval Europe, Aristotle became simply ‘the Philosopher’ for Averroes and Aquinas, and his ethics of virtue has been revived in our own time."
+  ],
+  "importantWorks": [
+    {
+      "title": "Categories",
+      "year": -350,
+      "synopsis": "Ten basic kinds of thing that can be said to be — substance, quantity, quality, relation and the rest — the starting point of his logic and metaphysics.",
+      "url": "https://www.gutenberg.org/ebooks/2412"
+    },
+    {
+      "title": "Politics",
+      "year": -350,
+      "synopsis": "The city as a natural community: the household, citizenship, and a comparison of constitutions in search of the best one.",
+      "url": "https://www.gutenberg.org/ebooks/6762"
+    },
+    {
+      "title": "Metaphysics",
+      "year": -340,
+      "synopsis": "The study of being as being: substance, form and matter, potentiality and actuality, and the unmoved mover."
+    },
+    {
+      "title": "Nicomachean Ethics",
+      "year": -340,
+      "synopsis": "Happiness as flourishing, virtue as a mean between extremes, the nature of friendship, and the life of contemplation.",
+      "excerpt": "…for as it is not one swallow or one fine day that makes a spring, so it is not one day or a short time that makes a man blessed and happy.",
+      "url": "https://www.gutenberg.org/ebooks/8438",
+      "text": "nicomachean-ethics"
+    },
+    {
+      "title": "Poetics",
+      "year": -335,
+      "synopsis": "The first theory of literature: tragedy as the imitation of an action that arouses pity and fear and brings about their catharsis.",
+      "url": "https://www.gutenberg.org/ebooks/1974"
+    }
+  ]
+}

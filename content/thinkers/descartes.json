@@ -1,0 +1,74 @@
+{
+  "slug": "descartes",
+  "name": "René Descartes",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1596,
+  "deathYear": 1650,
+  "coreBranch": "Epistemology",
+  "hookQuote": "I think, therefore I am.",
+  "shortSummary": "Descartes doubted everything he could, found one certainty — ‘I think, therefore I am’ — and rebuilt knowledge on it, launching modern philosophy and coordinate geometry.",
+  "avatarUrl": "/media/portraits/descartes-3YMhDTC8jwcq3TAd7zT2wc1Xq4D0Rd.jpg",
+  "networkX": 59.77778,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "leibniz",
+      "strength": "strong"
+    },
+    {
+      "thinker": "locke",
+      "strength": "medium"
+    },
+    {
+      "thinker": "spinoza",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Doubt everything that can be doubted, to find what cannot be.",
+    "I think, therefore I am: the thinking self is the first certainty.",
+    "Accept as true only what you perceive clearly and distinctly.",
+    "Mind and body are distinct substances — one thinks, the other is extended.",
+    "Nature can be described with mathematics, like a great machine."
+  ],
+  "biography": [
+    "René Descartes was born on 31 March 1596 at La Haye in Touraine, a town now named Descartes after him. His mother died when he was a year old. He studied at the Jesuit college of La Flèche, where he loved mathematics for the certainty of its reasoning, and then took a law degree at Poitiers.",
+    "Wanting to read ‘the great book of the world’, he joined the army of Maurice of Nassau in the Netherlands in 1618 and there met the scientist Isaac Beeckman, who rekindled his interest in mathematics and physics. On the night of 10 November 1619, alone in a stove-heated room in Germany, he had three dreams that convinced him his mission was to found a unified science on reason.",
+    "From 1628 he lived in the Dutch Republic, changing address often to guard his privacy. He withheld his treatise on physics, The World, after hearing of Galileo's condemnation in 1633. In 1637 he published the Discourse on the Method with three essays — on optics, meteorology and geometry; the Geometry introduced the coordinates that unite algebra and geometry. The Meditations on First Philosophy (1641) appeared with objections from Hobbes, Gassendi, Arnauld and others, and his replies.",
+    "His method was radical doubt: reject anything open to the slightest doubt — the senses, which sometimes deceive; even mathematics, since an evil demon might be deceiving him. One thing survives: while he doubts, he is thinking, and so he exists. From this ‘I think, therefore I am’ he argued to a God who is no deceiver, and so to the reliability of clear and distinct ideas. Mind, a thinking thing, is wholly distinct from body, an extended thing — a dualism that left later philosophy the ‘mind–body problem’.",
+    "He corresponded with Princess Elisabeth of Bohemia, whose sharp questions about how mind and body interact led to his Passions of the Soul (1649). That year Queen Christina of Sweden invited him to Stockholm to teach her philosophy at five in the morning. In the hard winter he fell ill with pneumonia and died on 11 February 1650. His rationalism, mechanical physics and mathematics shaped Spinoza, Leibniz, Locke and the whole of modern thought."
+  ],
+  "importantWorks": [
+    {
+      "title": "Discourse on the Method",
+      "year": 1637,
+      "synopsis": "His intellectual autobiography and four rules of method, leading to ‘I think, therefore I am’ — written in French for any reader with good sense.",
+      "excerpt": "But immediately upon this I observed that, whilst I thus wished to think that all was false, it was absolutely necessary that I, who thus thought, should be somewhat; and as I observed that this truth, I think, therefore I am (COGITO ERGO SUM), was so certain and of such evidence that no ground of doubt, however extravagant, could be alleged by the sceptics capable of shaking it, I concluded that I might, without scruple, accept it as the first principle of the philosophy of which I was in search.",
+      "url": "https://www.gutenberg.org/ebooks/59",
+      "text": "discourse-on-the-method"
+    },
+    {
+      "title": "Geometry",
+      "year": 1637,
+      "synopsis": "An essay published with the Discourse that introduced coordinate geometry, uniting algebra and geometry."
+    },
+    {
+      "title": "Meditations on First Philosophy",
+      "year": 1641,
+      "synopsis": "Six days of meditation: radical doubt, the certainty of the thinking self, proofs of God, and the real distinction of mind and body.",
+      "url": "https://www.gutenberg.org/ebooks/70091"
+    },
+    {
+      "title": "Principles of Philosophy",
+      "year": 1644,
+      "synopsis": "His whole system as a textbook, from the first certainty of the self to a mechanical physics of matter in motion."
+    },
+    {
+      "title": "The Passions of the Soul",
+      "year": 1649,
+      "synopsis": "Written after his letters with Princess Elisabeth: how the emotions arise from the union of mind and body, and how reason can govern them."
+    }
+  ]
+}

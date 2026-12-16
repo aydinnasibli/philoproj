@@ -1,0 +1,55 @@
+{
+  "slug": "heraclitus",
+  "name": "Heraclitus",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -535,
+  "deathYear": -475,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+  "shortSummary": "Heraclitus of Ephesus taught that everything is in flux, held together by a hidden logos — an order in which opposites are united and strife is the father of all.",
+  "avatarUrl": "",
+  "networkX": 13.333333,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hegel",
+      "strength": "strong"
+    },
+    {
+      "thinker": "nietzsche",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plato",
+      "strength": "medium"
+    },
+    {
+      "thinker": "zeno-of-citium",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Everything flows: the world is a process, not a collection of fixed things.",
+    "A hidden logos — an order common to all — governs every change.",
+    "Opposites belong together, and their tension holds things in being.",
+    "Strife is creative as well as destructive: ‘war is the father of all’.",
+    "Most people sleepwalk through life; wisdom means attending to what is common to all."
+  ],
+  "biography": [
+    "Heraclitus belonged to an aristocratic family of Ephesus, an Ionian city not far from Miletus, and was at the height of his powers around 500 BC. Ancient tradition says he handed a hereditary royal office to his brother and kept apart from the city's politics, which he despised.",
+    "He wrote a single book, later deposited in the temple of Artemis at Ephesus. About a hundred short fragments survive, quoted by later writers. They are compressed, paradoxical sayings — ‘the way up and the way down are one and the same’, ‘the sea is the purest and the foulest water’ — which earned him the nickname ‘the Obscure’. He was famously scornful of others: much learning, he said, does not teach understanding, or it would have taught Hesiod and Pythagoras.",
+    "At the centre of his thought is the logos, the account or law according to which all things happen. It is common to all, he said, yet most people live as though they had a private understanding of their own. The world is an ever-living fire, kindling in measures and going out in measures; all things are exchanged for fire, and fire for all things, as goods are exchanged for gold.",
+    "Change is not a defect of the world but its very structure. Opposites are bound together — day and night, war and peace, life and death — and their tension, like that of a bow or a lyre, keeps things in being. ‘War is the father of all’, and justice is strife. The river makes the point: it remains the same river only because new waters keep flowing in.",
+    "Plato took Heraclitus to mean that everything in the world of the senses is in constant flux, and concluded that true knowledge must be of unchanging Forms. The Stoics adopted his fire and his logos as the basis of their physics. In the nineteenth century Hegel declared that there was no proposition of Heraclitus that he had not taken into his own Logic, and Nietzsche admired him above all the early Greeks."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Nature (fragments)",
+      "year": -500,
+      "synopsis": "About a hundred riddling sayings survive from his one book: on the logos, on fire, on the unity of opposites, and on the river that is never the same.",
+      "url": "https://en.wikisource.org/wiki/Fragments_of_Heraclitus_(annotated)"
+    }
+  ]
+}

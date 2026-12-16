@@ -1,0 +1,30 @@
+# Content
+
+All of the site's data lives here: eras, thinkers, schools and learning paths as one JSON file per item, named by its slug, and the books read in the app as one folder per book. It is written here and copied into the database, which the site reads. Two commands keep the two in step:
+
+| Command | Direction | What it does |
+| --- | --- | --- |
+| `npm run content:pull` | database → files | Writes every era, thinker, school and path in the database to its file, and removes files of items no longer there. Run it after editing in /admin, then review with `git diff`. Books are never pulled. |
+| `npm run content:push` | files → database | Checks every file, then shows what differs from the database. Nothing is written until you add `--yes`. |
+
+`content:push -- --yes` writes all changes matched by slug, so ids stay the same and readers' views and path progress are kept: eras, thinkers, schools and paths in one transaction, then each changed book in its own. Items that are in the database but have no file are reported and left alone; add `--prune` to delete them (a deleted thinker takes their books with them).
+
+The site caches content for weeks. An /admin save clears that cache; a push cannot, so pushed changes show on a deployed site after its next deploy.
+
+## Files
+
+- `eras/<slug>.json`
+- `thinkers/<slug>.json` — `era` is an era slug. `taught` lists thinkers this one taught directly; `influenced` lists thinkers they influenced without teaching them. Write each link once, on the earlier thinker. `biography` is a list of paragraphs.
+- `schools/<slug>.json` — `members` in display order (`key` marks a key thinker); `ledTo` lists schools this one influenced or gave rise to.
+- `paths/<slug>.json` — `steps` in order: a thinker, a school, or a reading with `content` as a list of paragraphs. A step keeps its saved progress while it stays at the same position.
+- `books/<slug>/book.json` — a book read in the app at /philosophers/<thinker>/read/<slug>. `chapters` lists each chapter's `title` and `part` (a group in the contents, `""` for none) in reading order; `startChapter` is where the author's own text begins, after a translator's introduction. The text of chapter 1 is in `001.txt`, chapter 2 in `002.txt`, and so on, one file per entry of `chapters`.
+
+Chapter text is split into blocks by a blank line. A block starting `## ` is a heading inside the chapter, lines starting `> ` are verse or a quotation (line breaks kept), `| ` lines are a table kept in its columns, `^ ` is a translator's note, and anything else is a paragraph, with `_italics_`. Word counts are worked out on push.
+
+Years are whole numbers, negative for BC. A work's `year` is `0` when unknown. A work's `url` is a free copy elsewhere; `text` is the slug of one of the thinker's books in `books/`, read in the app. `avatarUrl` points at a portrait uploaded through /admin. `status` is `draft` or `published`; drafts never show on the site.
+
+The shapes and limits are in `db/content/format.ts`; they match the admin forms.
+
+## Sources
+
+Biographies, summaries and takeaways are written for this site. Quotations are attributed in the thinker's works or ancient reports; excerpts are copied word for word from the public-domain translations in the reader. The books' text comes from Project Gutenberg, without its header and licence; each book's `sourceUrl` names the ebook it came from. Links point to Project Gutenberg, Wikisource and other free copies, each checked to open the right work.

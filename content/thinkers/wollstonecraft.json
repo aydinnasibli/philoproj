@@ -1,0 +1,60 @@
+{
+  "slug": "wollstonecraft",
+  "name": "Mary Wollstonecraft",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1759,
+  "deathYear": 1797,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "I do not wish them to have power over men; but over themselves.",
+  "shortSummary": "Mary Wollstonecraft argued that women are not naturally inferior to men but are made to seem so by their education — a founding work of feminist philosophy.",
+  "avatarUrl": "/media/portraits/wollstonecraft-ae8mMAIFPNqevEmJrTRPukV54mEypm.jpg",
+  "networkX": 74.44444,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "de-beauvoir",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Women are rational beings, equal to men in their capacity for reason and virtue.",
+    "Women's apparent inferiority is the product of education and custom, not nature.",
+    "Virtue has no sex: the same standards of reason and morality apply to all.",
+    "Independence — of mind and of income — is the basis of dignity.",
+    "The rights of man are hollow if they leave out half of humanity."
+  ],
+  "biography": [
+    "Mary Wollstonecraft was born in Spitalfields, London, on 27 April 1759. Her father squandered the family's money and was violent when drunk; as a girl she sometimes lay outside her mother's door at night to protect her. She had little formal schooling and largely educated herself.",
+    "She earned her living in the few ways open to women: as a lady's companion, running a school at Newington Green with her sisters and her friend Fanny Blood, and as a governess in Ireland. Her first book, Thoughts on the Education of Daughters (1787), drew on that experience. In London the radical publisher Joseph Johnson took her on as a reviewer and translator, and she resolved to be ‘the first of a new genus’ — a woman who lived by her pen.",
+    "When Edmund Burke attacked the French Revolution, she answered within weeks with A Vindication of the Rights of Men (1790), one of the first replies. Two years later came A Vindication of the Rights of Woman. Women, she argued, are rational creatures like men, but are trained to be pleasing, dependent and frivolous; their apparent inferiority is the product of a false system of education. Give them the same education and the same virtues of reason and independence, and they would be better companions, mothers and citizens. Virtue has no sex.",
+    "In 1792 she went to Paris to witness the Revolution, lived through the Terror, and had a daughter, Fanny, with the American adventurer Gilbert Imlay, who abandoned her. After two attempts on her own life she rebuilt it, travelling through Scandinavia on Imlay's business and writing a much-admired travel book, Letters Written in Sweden, Norway, and Denmark (1796).",
+    "Back in London she fell in love with the philosopher William Godwin, and they married in March 1797. On 30 August she gave birth to a daughter, Mary — later Mary Shelley, the author of Frankenstein — and died of puerperal fever on 10 September, aged thirty-eight. Godwin's frank memoir of her life caused a scandal that overshadowed her ideas for a century, until the women's movement reclaimed her as a founder."
+  ],
+  "importantWorks": [
+    {
+      "title": "Thoughts on the Education of Daughters",
+      "year": 1787,
+      "synopsis": "Her first book: girls should be educated to think for themselves rather than to please, drawn from her years as a teacher."
+    },
+    {
+      "title": "A Vindication of the Rights of Men",
+      "year": 1790,
+      "synopsis": "One of the first replies to Edmund Burke's attack on the French Revolution, defending reason and equal rights against tradition and privilege."
+    },
+    {
+      "title": "A Vindication of the Rights of Woman",
+      "year": 1792,
+      "synopsis": "Women are rational beings degraded by an education that trains them to please; give them the same education as men, and society will gain.",
+      "excerpt": "“Educate women like men,” says Rousseau, “and the more they resemble our sex the less power will they have over us.” This is the very point I aim at. I do not wish them to have power over men; but over themselves.",
+      "url": "https://www.gutenberg.org/ebooks/3420",
+      "text": "vindication-of-the-rights-of-woman"
+    },
+    {
+      "title": "Letters Written in Sweden, Norway, and Denmark",
+      "year": 1796,
+      "synopsis": "A travel book in letters, mixing landscape, social observation and private sorrow; it made Godwin fall in love with her."
+    }
+  ]
+}

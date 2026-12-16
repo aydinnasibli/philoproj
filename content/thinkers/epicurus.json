@@ -1,0 +1,49 @@
+{
+  "slug": "epicurus",
+  "name": "Epicurus",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -341,
+  "deathYear": -270,
+  "coreBranch": "Ethics",
+  "hookQuote": "Death is nothing to us.",
+  "shortSummary": "Epicurus taught that the goal of life is pleasure — understood as freedom from pain and fear — and that friendship, simple living and a clear view of nature are the way to it.",
+  "avatarUrl": "/media/portraits/epicurus-MYLTVHLOwAeb2vecF3mcsRwmjUnkr6.jpg",
+  "networkX": 32.88889,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "The goal of life is pleasure, understood as peace of mind and freedom from pain.",
+    "Many desires are empty: satisfy the natural and necessary ones, and let the rest go.",
+    "Death is nothing to us — where death is, we are not.",
+    "The gods do not punish or interfere; there is nothing to fear from them.",
+    "Friendship is the greatest good that wisdom provides."
+  ],
+  "biography": [
+    "Epicurus was born in 341 BC on the island of Samos, to Athenian settler parents. He said he turned to philosophy at fourteen, when his teacher could not explain where the Chaos of Hesiod's poem had come from. He studied with Nausiphanes, a follower of the atomist Democritus, and taught at Mytilene and Lampsacus before moving to Athens around 306 BC.",
+    "There he bought a house with a garden and founded a community known simply as the Garden. Unusually for the time, it welcomed women and slaves. Its members lived plainly, on bread and water with a little cheese for a feast, and cultivated friendship, which Epicurus called the greatest of all the things wisdom provides for a blessed life.",
+    "His ethics begins with pleasure, the natural good that every creature pursues. But the pleasure he meant is not luxury: it is ataraxia, an untroubled mind, and aponia, a body free of pain. Some desires are natural and necessary, like food and shelter; some natural but unnecessary, like rich food; and some empty, like fame and power. Happiness comes from satisfying the first and letting go of the last. Prudence is the greatest virtue, because it teaches which pleasures to choose.",
+    "To free people from fear, Epicurus adopted Democritus' physics: everything, the soul included, is atoms moving in the void. The gods exist, but they live in blissful indifference and neither reward nor punish. Death is simply the scattering of our atoms — where death is, we are not — so ‘death is nothing to us’. To leave room for free will, he added the ‘swerve’, a tiny unpredictable deviation in the motion of atoms.",
+    "He wrote around three hundred works, but only three letters and two collections of sayings survive, mostly through Diogenes Laertius. Dying of a painful illness in 270 BC, he wrote to a friend that the joy of remembering their conversations outweighed his suffering. Epicureanism flourished for centuries; the Roman poet Lucretius set it out in his poem On the Nature of Things, whose rediscovery in 1417 helped revive atomism in early modern science."
+  ],
+  "importantWorks": [
+    {
+      "title": "Letter to Menoeceus",
+      "year": 0,
+      "synopsis": "A short summary of his ethics: the gods are not to be feared, death is nothing to us, and pleasure rightly understood is the beginning and end of the blessed life.",
+      "url": "https://en.wikisource.org/wiki/Letter_to_Menoeceus"
+    },
+    {
+      "title": "Principal Doctrines",
+      "year": 0,
+      "synopsis": "Forty short maxims his followers learned by heart, from ‘death is nothing to us’ to friendship and justice as a pact neither to harm nor be harmed.",
+      "url": "https://en.wikisource.org/wiki/Principal_Doctrines"
+    },
+    {
+      "title": "On Nature",
+      "year": 0,
+      "synopsis": "His major work in thirty-seven books, lost except for charred fragments found in a villa at Herculaneum buried by Vesuvius in AD 79."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "aristotelianism",
+  "title": "Aristotelianism",
+  "status": "published",
+  "eraRange": "c. 335 BC onward",
+  "startYear": -335,
+  "tagline": "Logic, nature & virtue",
+  "networkX": 18.666666,
+  "networkY": 46,
+  "members": [
+    {
+      "thinker": "aristotle",
+      "key": true
+    },
+    {
+      "thinker": "averroes",
+      "key": true
+    },
+    {
+      "thinker": "aquinas",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "scholasticism"
+  ],
+  "coreIdeas": [
+    "Forms exist in things, as the organisation that makes them what they are.",
+    "Explain anything by its four causes: material, formal, efficient and final.",
+    "Logic is the instrument of all knowledge.",
+    "Happiness is flourishing through virtue, the mean between extremes.",
+    "Knowledge starts from the senses and from observation."
+  ],
+  "description": [
+    "Aristotelianism began at the Lyceum, the school Aristotle founded in Athens in 335 BC. His followers, the Peripatetics, carried on his research in logic, natural science and ethics; his successor Theophrastus wrote the first systematic studies of plants.",
+    "Its hallmarks are respect for observation and the conviction that forms exist in things, not apart from them. Everything has a nature and an end, and to explain a thing is to know its four causes. Formal logic, built on the syllogism, supplies the tools of demonstration, and ethics aims at flourishing through the virtues.",
+    "After centuries in which Aristotle's technical works were little read, Greek commentators such as Alexander of Aphrodisias revived them, and they were translated into Arabic. Al-Farabi, Avicenna and Averroes made Aristotle the basis of philosophy in the Islamic world, and through Latin translations in the twelfth and thirteenth centuries he became ‘the Philosopher’ of medieval Europe. Thomas Aquinas built Christian theology on his foundations, and Aristotelian science dominated the universities until the scientific revolution."
+  ]
+}

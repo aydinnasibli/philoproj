@@ -1,0 +1,84 @@
+{
+  "slug": "plato",
+  "name": "Plato",
+  "status": "published",
+  "era": "classical-greece",
+  "birthYear": -428,
+  "deathYear": -348,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The beginning is the most important part of any work.",
+  "shortSummary": "Plato turned Socrates' questions into a philosophy of everything. His dialogues on justice, love, knowledge and the soul point to a realm of eternal Forms, and his Academy taught for nine centuries.",
+  "avatarUrl": "/media/portraits/plato-jPfDduG6ZZne0McEMXuZvT2ITxF22Q.png",
+  "networkX": 25.555555,
+  "networkY": 36,
+  "taught": [
+    {
+      "thinker": "aristotle",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "augustine",
+      "strength": "medium"
+    },
+    {
+      "thinker": "plotinus",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "The visible world is a changing copy of eternal, unchanging Forms.",
+    "Learning is recollection: the soul knew the truth before it was born.",
+    "Justice is each part of the soul — reason, spirit and appetite — doing its own work, with reason in charge.",
+    "Education turns the whole soul from shadows toward the light.",
+    "Love, rightly directed, climbs from beautiful bodies to Beauty itself."
+  ],
+  "biography": [
+    "Plato was born in Athens in 428 or 427 BC into one of the city's most distinguished families; his relatives included Critias and Charmides, later among the Thirty Tyrants. As a young man he seemed headed for politics, but he fell under the spell of Socrates, and his teacher's execution in 399 BC turned him away from public life. In the Seventh Letter, if it is genuine, he says he concluded that cities would never be well governed until philosophers ruled or rulers became philosophers.",
+    "After Socrates' death he travelled, probably to Megara and to southern Italy, where he came to know the Pythagorean Archytas. Three times he sailed to Syracuse in Sicily, hoping to educate its rulers Dionysius I and II, and each venture ended in disappointment or danger. Around 387 BC he founded the Academy in a grove outside Athens, a school of research and teaching where Aristotle studied for twenty years. In one form or another it lasted until the emperor Justinian closed the pagan schools in AD 529.",
+    "Plato wrote dialogues, not treatises, and all of his known works seem to have survived — some thirty-five dialogues. In the early ones Socrates questions people about virtues such as courage and piety; in the great middle dialogues — Phaedo, Symposium, Republic, Phaedrus — Plato develops his own philosophy; in later works such as the Theaetetus, Sophist and Timaeus he criticises and refines it.",
+    "At the heart of that philosophy is the theory of Forms. The things we see are changing, imperfect copies; true knowledge is of unchanging realities — the Beautiful itself, the Just itself, and above all the Good — grasped by reason alone. The soul is immortal and knew the Forms before birth, so learning is recollection. In the Republic's allegory of the cave, ordinary people are prisoners watching shadows on a wall, and philosophy is the painful turn toward the light.",
+    "The Republic also designs a just city ruled by philosopher-kings, in which justice in the city mirrors justice in the soul. Plato's influence is so great that Alfred North Whitehead called the European philosophical tradition ‘a series of footnotes to Plato’. Through Plotinus and Augustine his ideas shaped Christian theology, and his questions — what is knowledge, what is justice, what is real — remain at the centre of philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "Meno",
+      "year": -385,
+      "synopsis": "Can virtue be taught? Socrates leads an enslaved boy to solve a geometry problem, to show that learning is recollection.",
+      "url": "https://www.gutenberg.org/ebooks/1643"
+    },
+    {
+      "title": "Symposium",
+      "year": -385,
+      "synopsis": "Guests at a dinner party take turns praising love, ending with Socrates on the soul's ascent from beautiful bodies to Beauty itself.",
+      "url": "https://www.gutenberg.org/ebooks/1600"
+    },
+    {
+      "title": "Phaedo",
+      "year": -380,
+      "synopsis": "Socrates' last day in prison: arguments for the immortality of the soul, ending with his calm death by hemlock.",
+      "url": "https://www.gutenberg.org/ebooks/1658"
+    },
+    {
+      "title": "Republic",
+      "year": -375,
+      "synopsis": "A dialogue on justice that designs an ideal city ruled by philosopher-kings and contains the allegory of the cave.",
+      "excerpt": "And now, I said, let me show in a figure how far our nature is enlightened or unenlightened:—Behold! human beings living in a underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them, being prevented by the chains from turning round their heads.",
+      "url": "https://www.gutenberg.org/ebooks/1497",
+      "text": "republic"
+    },
+    {
+      "title": "Phaedrus",
+      "year": -370,
+      "synopsis": "On love and madness, the soul pictured as a charioteer driving two winged horses, and the difference between true rhetoric and mere persuasion.",
+      "url": "https://www.gutenberg.org/ebooks/1636"
+    },
+    {
+      "title": "Timaeus",
+      "year": -360,
+      "synopsis": "A divine craftsman shapes the cosmos after the eternal Forms — Plato's mathematical account of how the world came to be.",
+      "url": "https://www.gutenberg.org/ebooks/1572"
+    }
+  ]
+}

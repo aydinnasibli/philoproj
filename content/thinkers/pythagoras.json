@@ -1,0 +1,40 @@
+{
+  "slug": "pythagoras",
+  "name": "Pythagoras",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -570,
+  "deathYear": -495,
+  "coreBranch": "Mathematics",
+  "hookQuote": "All things are number.",
+  "shortSummary": "Pythagoras founded a community at Croton that joined mathematics, music and a strict way of life, teaching that number is the key to the cosmos and that the soul is reborn.",
+  "avatarUrl": "/media/portraits/pythagoras-7543SiSWs0AKsmIS8CEe8mpOP8mLqZ.jpg",
+  "networkX": 10.888889,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "parmenides",
+      "strength": "weak"
+    },
+    {
+      "thinker": "plato",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Number and proportion reveal the hidden order of the world.",
+    "Musical harmony rests on simple ratios — perhaps the first law of nature stated in mathematics.",
+    "The soul is immortal and passes through many lives.",
+    "Philosophy is a way of life, lived with others under shared rules.",
+    "Study, music and discipline purify the soul."
+  ],
+  "biography": [
+    "Pythagoras was born on the island of Samos, off the coast of Ionia, and is said to have travelled widely, perhaps as far as Egypt. Around 530 BC he left Samos, possibly to escape the tyrant Polycrates, and settled at Croton in southern Italy, where he founded a community of followers bound by shared rules and by secrecy.",
+    "The Pythagoreans lived as a brotherhood. They held property in common, kept rules about food and dress, practised silence and daily self-examination, and studied together. Their teaching centred on the soul, which they held to be immortal and to pass after death into other bodies, human or animal. The poet Xenophanes mocked Pythagoras for telling a man to stop beating a puppy because he recognised the voice of a dead friend in its cries.",
+    "The movement also gained political power in Croton and other Greek cities of Italy, which provoked a violent reaction: Pythagorean meeting houses were attacked, and Pythagoras is said to have withdrawn to Metapontum, where he died.",
+    "Pythagoras wrote nothing, and his followers credited their own discoveries to the master, so his ideas are hard to separate from later Pythagoreanism. The theorem about right-angled triangles that bears his name was known in Babylon long before him. What is well attested is the school's discovery that musical harmonies match simple ratios of whole numbers — 2:1 for the octave, 3:2 for the fifth, 4:3 for the fourth. From this grew the conviction, reported by Aristotle, that the principles of number are the principles of all things, and that the heavens themselves move in harmony.",
+    "Through later Pythagoreans such as Philolaus and Archytas, these ideas reached Plato, whose dialogues — above all the Timaeus — are full of mathematical cosmology and of the immortal, reincarnated soul. The conviction that nature is written in the language of mathematics, taken up again by Kepler and Galileo, has Pythagorean roots."
+  ],
+  "importantWorks": []
+}

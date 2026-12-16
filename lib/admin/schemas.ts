@@ -72,7 +72,7 @@ export const philosopherInput = z.object({
         excerpt: text(5000),
         /** Where a free copy can be read elsewhere. */
         url: httpUrl,
-        /** The slug of an imported text (db/texts) to read in the app; empty for none. */
+        /** The slug of a book (content/books/) to read in the app; empty for none. */
         text: z.string().max(120).regex(/^([a-z0-9]+(-[a-z0-9]+)*)?$/, "Choose a text from the list"),
       }),
     )

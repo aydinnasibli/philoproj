@@ -1,0 +1,48 @@
+{
+  "slug": "logic-and-language",
+  "title": "Logic and Language",
+  "status": "published",
+  "description": "Three thinkers who turned philosophy toward logic and language — and founded the analytic tradition — between 1879 and 1953.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 35,
+  "tags": [
+    "Logic",
+    "Language",
+    "Modern"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "frege",
+      "title": "A new logic",
+      "description": "Frege invents modern logic and the distinction of sense and reference."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "russell",
+      "title": "Analysis",
+      "description": "Russell's paradox, his theory of descriptions, and Principia Mathematica."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "wittgenstein",
+      "title": "Two philosophies",
+      "description": "From the picture theory to meaning as use."
+    },
+    {
+      "type": "reading",
+      "title": "From picture to use",
+      "description": "Why Wittgenstein turned against his own first book.",
+      "content": [
+        "In the Tractatus, Wittgenstein held that a sentence has meaning by picturing a possible fact, and that language has one underlying logical form. Ethics and the meaning of life lie outside what can be said.",
+        "Later he came to think this was a myth. Words are tools used in countless ‘language-games’ — giving orders, telling jokes, praying, describing — and the meaning of a word is, in most cases, its use. Philosophical confusion comes from pulling words out of the practices that give them life."
+      ]
+    },
+    {
+      "type": "school",
+      "school": "analytic-philosophy",
+      "title": "The analytic tradition",
+      "description": "What these three thinkers started."
+    }
+  ]
+}

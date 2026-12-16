@@ -1,0 +1,71 @@
+{
+  "slug": "hegel",
+  "name": "Georg Wilhelm Friedrich Hegel",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1770,
+  "deathYear": 1831,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The owl of Minerva spreads its wings only with the falling of the dusk.",
+  "shortSummary": "Hegel saw reality as Spirit coming to know itself through history, in a dialectic where every position gives rise to its opposite and is taken up into something richer.",
+  "avatarUrl": "/media/portraits/hegel-BuKzrlfDRhVMMhO5KaYouQIoUJsEc0.jpg",
+  "networkX": 76.888885,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "de-beauvoir",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kierkegaard",
+      "strength": "strong"
+    },
+    {
+      "thinker": "sartre",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The true is the whole: things must be understood in their relations and development.",
+    "Thought moves dialectically — contradictions drive it on to richer positions.",
+    "Self-consciousness needs recognition from another self.",
+    "History is the progress of the consciousness of freedom.",
+    "Philosophy understands an age only as it ends: the owl of Minerva flies at dusk."
+  ],
+  "biography": [
+    "Georg Wilhelm Friedrich Hegel was born in Stuttgart on 27 August 1770, the son of a civil servant. At the Protestant seminary in Tübingen he shared rooms with the future philosopher Schelling and the poet Friedrich Hölderlin; the three friends celebrated the French Revolution and dreamed of a renewal of German culture.",
+    "He worked as a private tutor in Bern and Frankfurt, and in 1801 joined Schelling at the University of Jena. He finished the Phenomenology of Spirit there in October 1806, as Napoleon defeated the Prussians outside the town; he wrote to a friend that he had seen ‘the Emperor — this world-soul — riding out of the city’. With the university closed, he edited a newspaper in Bamberg, then spent eight years as headmaster of a grammar school in Nuremberg, where he wrote the Science of Logic.",
+    "After two years as professor at Heidelberg, he was called in 1818 to the chair of philosophy in Berlin, the most prestigious in Germany. His lectures on the philosophy of history, art, religion and the history of philosophy drew large audiences, and were published from students' notes after his death. He died in Berlin on 14 November 1831, probably of cholera.",
+    "Hegel's philosophy is a system of the whole. Reality is Spirit (Geist) — reason working itself out in nature, in human minds and in history — and ‘the true is the whole’. Thought moves dialectically: any partial position, pressed to its limits, produces contradictions that drive it into a richer one, which preserves what was true in what came before. The Phenomenology traces this path of consciousness, including the famous struggle of master and slave, in which self-consciousness discovers that it needs recognition from another.",
+    "History, he said, is ‘the progress of the consciousness of freedom’, and the modern state is where freedom becomes real. After his death his followers split into conservative ‘Right Hegelians’ and radical ‘Young Hegelians’, among them Feuerbach and Marx. Kierkegaard defined himself against him, and his ideas shaped existentialism, Marxism and modern theories of recognition and history."
+  ],
+  "importantWorks": [
+    {
+      "title": "Phenomenology of Spirit",
+      "year": 1807,
+      "synopsis": "Consciousness climbs from sense-certainty to absolute knowing, passing through the master–slave dialectic, the unhappy consciousness and the Terror."
+    },
+    {
+      "title": "Science of Logic",
+      "year": 1812,
+      "synopsis": "The categories of thought developed dialectically from the emptiest — being, nothing, becoming — to the absolute idea."
+    },
+    {
+      "title": "Encyclopaedia of the Philosophical Sciences",
+      "year": 1817,
+      "synopsis": "His whole system in outline, as a textbook for his lectures: logic, philosophy of nature, philosophy of spirit."
+    },
+    {
+      "title": "Elements of the Philosophy of Right",
+      "year": 1820,
+      "synopsis": "Freedom made real in law, morality and ethical life — family, civil society and the state. Its preface ends with the owl of Minerva."
+    },
+    {
+      "title": "Lectures on the History of Philosophy",
+      "year": 1833,
+      "synopsis": "Published from lecture notes after his death: the history of philosophy as one developing argument, from Thales to his own day.",
+      "url": "https://www.gutenberg.org/ebooks/51635"
+    }
+  ]
+}

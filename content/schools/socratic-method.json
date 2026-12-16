@@ -1,0 +1,41 @@
+{
+  "slug": "socratic-method",
+  "title": "The Socratic Method",
+  "status": "published",
+  "eraRange": "c. 430 – 360 BC",
+  "startYear": -430,
+  "tagline": "Dialectic & examination",
+  "networkX": 3,
+  "networkY": 34,
+  "members": [
+    {
+      "thinker": "socrates",
+      "key": true
+    },
+    {
+      "thinker": "antisthenes",
+      "key": false
+    },
+    {
+      "thinker": "plato",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "cynicism",
+    "platonism",
+    "stoicism"
+  ],
+  "coreIdeas": [
+    "Begin by admitting what you do not know.",
+    "Test a belief by asking for definitions and drawing out their consequences.",
+    "Truth is sought together, through question and answer.",
+    "The unexamined life is not worth living.",
+    "Virtue is knowledge, so examining beliefs improves character."
+  ],
+  "description": [
+    "The Socratic method — the elenchus, or ‘cross-examination’ — is the way of doing philosophy that Socrates practised in the streets of Athens in the late fifth century BC. He asked people who were sure they knew something, such as what courage or justice is, to define it; then, through a series of questions, he drew a contradiction out of their own answers.",
+    "The aim was not to win but to expose false confidence and begin a shared search for the truth. Socrates claimed no wisdom of his own beyond knowing that he did not know, and compared himself to a midwife who helps others give birth to ideas. The method assumes that the answers worth having can be found through reasoned conversation.",
+    "After his death in 399 BC his companions carried his legacy in different directions: Plato in the dialogues and the Academy, Antisthenes and the Cynics in a life of hard simplicity, Aristippus in a philosophy of pleasure. Teaching by Socratic questioning is still used in classrooms and law schools today."
+  ]
+}

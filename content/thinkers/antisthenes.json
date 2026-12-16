@@ -1,0 +1,47 @@
+{
+  "slug": "antisthenes",
+  "name": "Antisthenes",
+  "status": "published",
+  "era": "classical-greece",
+  "birthYear": -446,
+  "deathYear": -366,
+  "coreBranch": "Ethics",
+  "hookQuote": "Virtue is sufficient for happiness.",
+  "shortSummary": "A devoted companion of Socrates, Antisthenes taught that virtue alone is enough for happiness and that it shows in hard, simple living — the root from which the Cynics and Stoics grew.",
+  "avatarUrl": "",
+  "networkX": 23.11111,
+  "networkY": 84,
+  "taught": [
+    {
+      "thinker": "diogenes",
+      "strength": "medium"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "zeno-of-citium",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Virtue is enough for happiness; nothing else is needed.",
+    "Virtue can be taught, and once learned it cannot be lost.",
+    "Hard effort is a good that trains the soul.",
+    "Wealth, pleasure and reputation distract from living well.",
+    "Philosophy shows in how you live, not only in what you know."
+  ],
+  "biography": [
+    "Antisthenes was born in Athens around 446 BC to an Athenian father and a Thracian mother, so he was not a full citizen. He first studied rhetoric with the famous sophist Gorgias and taught it himself, but then turned to Socrates, walking some five miles from the port of Piraeus each day to hear him. Plato's Phaedo names him among the friends present at Socrates' death.",
+    "After Socrates died, Antisthenes taught at the Cynosarges, a gymnasium outside the city walls meant for those who were not of pure Athenian birth. He took from Socrates not a theory of the world but an example: self-control, endurance, and indifference to wealth and opinion. Virtue, he argued, can be taught, and once acquired cannot be lost; it is sufficient for happiness, needing nothing beyond ‘the strength of a Socrates’.",
+    "He held effort and hardship to be good, scorned pleasure — ‘I would rather go mad than feel pleasure,’ he reportedly said — and wore the doubled cloak, staff and wallet that became the Cynic uniform. He was sharp-tongued: told that many people praised him, he asked, ‘Why, what wrong have I done?’",
+    "He was a prolific writer — Diogenes Laertius lists about sixty titles on ethics, language, logic and Homer — but only two short speeches survive, Ajax and Odysseus. In logic he argued that each thing can be described only by its own proper account, which led him to doubt that contradiction or false statement is possible, a view Aristotle thought naive.",
+    "Ancient writers made him the founder of Cynicism through his pupil Diogenes of Sinope, though modern scholars doubt that the two ever met. Through the Cynic Crates his ethics passed to Zeno of Citium, and so to the Stoics."
+  ],
+  "importantWorks": [
+    {
+      "title": "Ajax and Odysseus",
+      "year": 0,
+      "synopsis": "Two short speeches, his only surviving writings, in which the heroes argue over who deserves the dead Achilles' armour: brute courage or resourceful intelligence."
+    }
+  ]
+}

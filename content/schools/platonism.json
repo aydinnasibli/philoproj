@@ -1,0 +1,36 @@
+{
+  "slug": "platonism",
+  "title": "Platonism",
+  "status": "published",
+  "eraRange": "c. 387 BC – AD 529",
+  "startYear": -387,
+  "tagline": "The realm of Forms",
+  "networkX": 10.833333,
+  "networkY": 60,
+  "members": [
+    {
+      "thinker": "plato",
+      "key": true
+    },
+    {
+      "thinker": "augustine",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "aristotelianism",
+    "neoplatonism"
+  ],
+  "coreIdeas": [
+    "Reality has two levels: changing things we see, and eternal Forms we know by reason.",
+    "The Good is the highest Form, the source of truth and value.",
+    "The soul is immortal, and learning is recollection.",
+    "Justice is harmony — in the soul and in the city.",
+    "Philosophy turns the soul from shadows toward the light."
+  ],
+  "description": [
+    "Platonism is the philosophy of Plato and of the long tradition that followed him. It began with the Academy, the school Plato founded outside Athens around 387 BC, which lasted in one form or another until AD 529, when the emperor Justinian closed the pagan schools.",
+    "Its central doctrine is that the world we see is not the whole of reality. Behind changing, imperfect things stand eternal Forms — Beauty, Justice, the Good — that only reason can grasp. The soul is immortal and akin to the Forms, and philosophy is the turning of the soul from appearances to what truly is.",
+    "The Academy itself changed over time: under Arcesilaus and Carneades it became sceptical, doubting that anything could be known for certain. From the first century BC the ‘Middle Platonists’ returned to doctrine, and in the third century AD Plotinus founded Neoplatonism. Through Augustine, Platonism entered the foundations of Christian theology, and it has been revived again and again — in Renaissance Florence, and in modern mathematics, where many hold that numbers are real abstract objects."
+  ]
+}

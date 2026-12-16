@@ -1,0 +1,36 @@
+{
+  "slug": "diogenes",
+  "name": "Diogenes of Sinope",
+  "status": "published",
+  "era": "classical-greece",
+  "birthYear": -412,
+  "deathYear": -323,
+  "coreBranch": "Ethics",
+  "hookQuote": "I am a citizen of the world.",
+  "shortSummary": "Diogenes of Sinope lived in a storage jar in Athens and made his life a provocation: by owning almost nothing, he set out to show how little anyone needs to be free and happy.",
+  "avatarUrl": "/media/portraits/diogenes-rK5evJBLZNBc5LtzgIsnRWLaAMKkbE.jpg",
+  "networkX": 28,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "zeno-of-citium",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Live according to nature, not according to convention.",
+    "Freedom is needing as little as possible.",
+    "Nothing natural is shameful.",
+    "‘Deface the currency’: strike out the false values that custom stamps on life.",
+    "Your homeland is the world — be a citizen of the cosmos."
+  ],
+  "biography": [
+    "Diogenes was born in Sinope, a Greek city on the southern shore of the Black Sea, where his father, Hicesias, was in charge of the mint. Father and son were caught ‘defacing the currency’ — debasing the city's coins — and Diogenes went into exile. Coins found at Sinope bearing the name of a magistrate Hicesias, some of them defaced, lend the story support. He later made ‘deface the currency’ his motto: strike out the false values that custom stamps on life.",
+    "In Athens he is said to have attached himself to Antisthenes, Socrates' austere companion, though whether the two actually met is uncertain. He took the Socratic idea that virtue is enough for happiness and lived it to the extreme. He slept in a large clay storage jar in the marketplace, owned only a cloak, a staff and a wallet, and threw away his cup when he saw a child drinking from cupped hands.",
+    "His aim was self-sufficiency and freedom: to live according to nature rather than convention, needing nothing that fortune could take away. He ate and slept in public to show that nothing natural is shameful, and he mocked the pretensions of the powerful. People called him ‘the dog’ (kyōn) for his shamelessness — the origin of the word Cynic — and he accepted the name.",
+    "Dozens of anecdotes, most collected centuries later by Diogenes Laertius, show his wit. He walked through the agora in daylight with a lamp, ‘looking for a human being’. When Plato defined a human as a featherless biped, Diogenes plucked a chicken and announced, ‘Here is Plato's human.’ When Alexander the Great stood over him and offered him whatever he wished, he replied, ‘Stand out of my sunlight.’ Asked where he came from, he said, ‘I am a citizen of the world’ — kosmopolitēs, the first recorded use of the word.",
+    "In later life he is said to have been captured by pirates and sold as a slave at Corinth, where he became tutor to his buyer's sons; he died there in 323 BC. His own writings, including a Republic, are lost. Through his pupil Crates, who taught Zeno of Citium, his ideas flowed into Stoicism."
+  ],
+  "importantWorks": []
+}

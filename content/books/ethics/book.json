@@ -1,0 +1,47 @@
+{
+  "slug": "ethics",
+  "thinker": "spinoza",
+  "title": "Ethics",
+  "translator": "R. H. M. Elwes",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3800",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Part I. Concerning God (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part I. Concerning God (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part II. On the Nature and Origin of the Mind (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part II. On the Nature and Origin of the Mind (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part III. On the Origin and Nature of the Emotions (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part III. On the Origin and Nature of the Emotions (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part IV. Of Human Bondage, or the Strength of the Emotions (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part IV. Of Human Bondage, or the Strength of the Emotions (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part V. Of the Power of the Understanding, or of Human Freedom"
+    }
+  ]
+}

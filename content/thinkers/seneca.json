@@ -1,0 +1,61 @@
+{
+  "slug": "seneca",
+  "name": "Seneca",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -4,
+  "deathYear": 65,
+  "coreBranch": "Ethics",
+  "hookQuote": "We suffer more often in imagination than in reality.",
+  "shortSummary": "Statesman, playwright and Stoic, Seneca advised the emperor Nero and wrote letters and essays that still teach how to face anger, grief, time and death.",
+  "avatarUrl": "",
+  "networkX": 37.77778,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "marcus-aurelius",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "We suffer more often in imagination than in reality.",
+    "Life is long enough if you know how to use it; time is our one true possession.",
+    "Anger is a brief madness, better prevented than indulged.",
+    "Rehearse hardship now, so that fortune cannot frighten you later.",
+    "Take the truth wherever you find it, even from a rival school."
+  ],
+  "biography": [
+    "Lucius Annaeus Seneca was born around 4 BC at Corduba (Córdoba) in Spain, the son of a wealthy writer on rhetoric, Seneca the Elder. Brought to Rome as a child, he studied rhetoric and philosophy, including Stoicism under Attalus, and suffered from poor health all his life.",
+    "He became a celebrated orator and senator, but in AD 41 the emperor Claudius exiled him to Corsica on a charge of adultery with the emperor's niece. Eight years later the empress Agrippina recalled him to tutor her son, Nero. When Nero became emperor in 54, Seneca and the praetorian prefect Burrus guided the government for several years, a period later remembered as good rule. He also became one of the richest men in Rome — a contradiction with his praise of simple living that critics pointed out even then.",
+    "As Nero grew more violent — he had his own mother killed in 59 — Seneca's position became impossible. He withdrew from public life in 62 and spent his last years writing. In 65 he was accused of joining the Pisonian conspiracy against Nero and ordered to take his own life, which he did with a composure that the historian Tacitus describes in detail.",
+    "His philosophy is practical. He wrote essays on anger, mercy, peace of mind, the happy life and the shortness of life; consolations for the grieving; and 124 letters to his friend Lucilius on how to live. His Latin is vivid and quotable, and he borrowed freely from Epicurus whenever he found him right. Time, he insisted, is the only thing truly ours, and we squander it; we must learn to live while we can, and to die well.",
+    "He also wrote tragedies — Medea, Phaedra, Thyestes — that shaped Renaissance drama, and a study of natural phenomena. Early Christians admired him so much that a forged correspondence between Seneca and St Paul circulated for centuries. Montaigne drew on him constantly, and his letters remain among the most widely read works of ancient philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Anger",
+      "year": 45,
+      "synopsis": "Anger is a brief madness: how it arises, why it is never useful, and how to prevent and cure it.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "title": "On the Shortness of Life",
+      "year": 49,
+      "synopsis": "Life is not short; we make it short by wasting it. Only those who give their time to wisdom truly live.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "title": "On Mercy",
+      "year": 56,
+      "synopsis": "Addressed to the young emperor Nero: a ruler's greatest strength is clemency, not cruelty.",
+      "url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "title": "Letters to Lucilius",
+      "year": 65,
+      "synopsis": "124 letters to a younger friend on the practice of philosophy — friendship, reading, slavery, fear, death, and how to live each day.",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    }
+  ]
+}

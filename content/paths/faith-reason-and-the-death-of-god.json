@@ -1,0 +1,59 @@
+{
+  "slug": "faith-reason-and-the-death-of-god",
+  "title": "Faith, Reason and the Death of God",
+  "status": "published",
+  "description": "From Augustine's restless heart to Nietzsche's announcement that God is dead: fifteen centuries of arguing about faith and reason.",
+  "difficulty": "advanced",
+  "estimatedMinutes": 55,
+  "tags": [
+    "Religion",
+    "Ethics"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "augustine",
+      "title": "Faith meets Plato",
+      "description": "Augustine brings Greek philosophy into Christian thought."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "anselm",
+      "title": "Faith seeking understanding",
+      "description": "Anselm tries to prove God's existence by reason alone."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "aquinas",
+      "title": "The great synthesis",
+      "description": "Aquinas shows how Aristotle and theology fit together."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "hegel",
+      "title": "Reason as Spirit",
+      "description": "Hegel folds religion into the story of reason itself."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "kierkegaard",
+      "title": "The leap of faith",
+      "description": "Kierkegaard insists that faith cannot be reduced to reason."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "nietzsche",
+      "title": "God is dead",
+      "description": "Nietzsche asks what happens to morality without God."
+    },
+    {
+      "type": "reading",
+      "title": "What ‘God is dead’ means",
+      "description": "A short guide to a famous, often misread line.",
+      "content": [
+        "When Nietzsche's madman cries ‘God is dead … and we have killed him’, he is not making a scientific claim. He means that belief in God no longer anchors European culture — and that most people have not yet faced what follows.",
+        "If the old source of values is gone, Nietzsche asks, who will create new ones? The question opened the way for existentialism."
+      ]
+    }
+  ]
+}

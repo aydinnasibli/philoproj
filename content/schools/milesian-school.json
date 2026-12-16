@@ -1,0 +1,35 @@
+{
+  "slug": "milesian-school",
+  "title": "The Milesian School",
+  "status": "published",
+  "eraRange": "c. 585 – 494 BC",
+  "startYear": -585,
+  "tagline": "Nature explained by nature",
+  "networkX": 1,
+  "networkY": 22,
+  "members": [
+    {
+      "thinker": "thales",
+      "key": true
+    },
+    {
+      "thinker": "anaximander",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "eleatic-school",
+    "pythagoreanism"
+  ],
+  "coreIdeas": [
+    "The world has a single underlying principle, an archē.",
+    "Natural events have natural causes, not divine whims.",
+    "The cosmos is ordered, and reason can understand it.",
+    "A theory is offered to be criticised and improved."
+  ],
+  "description": [
+    "The Milesian school is the name given to the first Greek philosophers, who lived in Miletus, a rich trading city on the coast of Ionia, in the sixth century BC: Thales, his pupil Anaximander, and Anaximenes. Aristotle counted them the first ‘natural philosophers’.",
+    "What unites them is a question and a method. Each asked what single underlying stuff, or archē, the whole world comes from — water for Thales, the boundless for Anaximander, air for Anaximenes — and each answered with natural processes such as condensation and rarefaction, not with the deeds of gods.",
+    "Their answers did not last, but their way of asking did. By offering explanations that others could examine and dispute, the Milesians began the tradition of rational inquiry into nature from which both Greek philosophy and science descend. The school ended when the Persians sacked Miletus in 494 BC."
+  ]
+}

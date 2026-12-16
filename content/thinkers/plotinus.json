@@ -1,0 +1,52 @@
+{
+  "slug": "plotinus",
+  "name": "Plotinus",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 204,
+  "deathYear": 270,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Never cease chiselling your statue.",
+  "shortSummary": "Plotinus reworked Plato into a vision of all reality flowing from a single source, the One, and taught that the soul can return to it through contemplation. He founded Neoplatonism.",
+  "avatarUrl": "/media/portraits/plotinus-PVUGxrpTdlJeECq4JufuRxRxHwdRvW.jpg",
+  "networkX": 45.11111,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "augustine",
+      "strength": "strong"
+    },
+    {
+      "thinker": "hypatia",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "All reality flows from one source, the One, which is beyond being and thought.",
+    "Reality has levels: the One, Intellect, Soul, and finally matter.",
+    "The soul has never wholly left its divine source, and can return to it.",
+    "Beauty in the world is a trace of a higher Beauty that draws us upward.",
+    "Philosophy is an inward ascent — ‘never cease chiselling your statue’."
+  ],
+  "biography": [
+    "Almost everything known about Plotinus comes from the Life written by his student Porphyry. He was born around 204 or 205, probably at Lycopolis in Egypt, though he never spoke of his family or birthplace; Porphyry says he seemed ashamed of being in a body. At twenty-seven he turned to philosophy in Alexandria, and after trying several teachers found the one he was seeking in Ammonius Saccas, with whom he studied for eleven years.",
+    "Hoping to learn the wisdom of Persia and India, he joined the emperor Gordian III's campaign against Persia in 243; when Gordian was killed, Plotinus escaped with difficulty to Antioch. In 244 or 245 he settled in Rome, where he taught for twenty-five years. His circle included senators, physicians and women, and the emperor Gallienus and his wife were among his admirers; he even asked them to refound a ruined city in Campania as Platonopolis, to be governed by Plato's laws.",
+    "He began to write only at about fifty. After his death Porphyry arranged his fifty-four treatises into six groups of nine, the Enneads (from the Greek for ‘nine’). At the source of everything is the One, perfectly simple, beyond being and thought. From it, as light from the sun, comes Intellect, which holds the Forms; from Intellect comes Soul, which gives life to the visible cosmos; and at the farthest remove lies matter.",
+    "The human soul has descended into the body but never entirely left its source. By turning inward through virtue, philosophy and contemplation, it can rise back through Intellect to union with the One. Porphyry reports that his teacher reached that union four times during the six years they spent together.",
+    "Plotinus died in Campania in 270. The movement he began, later called Neoplatonism, was the last great school of pagan philosophy. Through Augustine, Pseudo-Dionysius and Islamic philosophers it passed into medieval theology, and it inspired Renaissance thinkers and artists from Marsilio Ficino to Michelangelo."
+  ],
+  "importantWorks": [
+    {
+      "title": "On Beauty",
+      "year": 253,
+      "synopsis": "His first treatise (Ennead I.6): beauty is not mere symmetry but the presence of form, and the purified soul can come to see Beauty itself."
+    },
+    {
+      "title": "Enneads",
+      "year": 270,
+      "synopsis": "His fifty-four treatises, arranged by Porphyry in six sets of nine: on beauty, the soul, Intellect, and the One from which all things flow.",
+      "url": "https://www.gutenberg.org/ebooks/42930"
+    }
+  ]
+}

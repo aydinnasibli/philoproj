@@ -1,0 +1,40 @@
+{
+  "slug": "marcus-aurelius",
+  "name": "Marcus Aurelius",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": 121,
+  "deathYear": 180,
+  "coreBranch": "Ethics",
+  "hookQuote": "Waste no more time arguing about what a good man should be. Be one.",
+  "shortSummary": "Roman emperor through years of war and plague, Marcus Aurelius wrote private notes to himself on duty, mortality and calm — the Meditations, the most widely read book of Stoic philosophy.",
+  "avatarUrl": "",
+  "networkX": 42.666668,
+  "networkY": 20,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Waste no time arguing about what a good person should be — be one.",
+    "You have power over your own judgements, not over outside events.",
+    "Everything changes; to accept change is to accept nature.",
+    "People who do wrong act from ignorance; meet them with patience.",
+    "Do each task as if it were the last act of your life."
+  ],
+  "biography": [
+    "Marcus Annius Verus was born in Rome on 26 April 121 into a wealthy family of Spanish origin. The emperor Hadrian took notice of the serious boy and arranged for him to be adopted by Antoninus Pius, Hadrian's chosen successor. He was educated by the best teachers of the day, among them the orator Fronto and the Stoic Junius Rusticus, who lent him notes of Epictetus' lectures.",
+    "He became emperor in 161, at first sharing power with his adoptive brother Lucius Verus. His reign was a time of almost constant crisis: war with Parthia in the east; the Antonine Plague, brought back by returning soldiers, which killed millions; and long campaigns against the Marcomanni and other peoples along the Danube. He spent much of his last decade in army camps on the frontier.",
+    "There, in Greek, he wrote the notes we call the Meditations — he probably called them simply ‘to himself’. They were never meant for publication. In short entries he reminds himself to do his duty, to bear with difficult people, to accept what nature brings, and to remember how brief life is: Alexander the Great and his mule-driver, he notes, were levelled alike by death.",
+    "The Meditations are Stoicism put into practice. The universe is one rational whole; each of us is part of it and owes service to the common good. What happens is not in our power, but our judgements are, and we can always choose to act justly. Change is nature's way, and to resent it is to quarrel with the universe.",
+    "Later ages remembered him as the nearest thing to Plato's philosopher-king, though his reign also saw persecutions of Christians and ended with the accession of his son Commodus, whose rule was disastrous. Marcus died on campaign in 180, probably at Vindobona (Vienna) or Sirmium. His private notebook survived by chance and has become one of the most widely read works of philosophy ever written."
+  ],
+  "importantWorks": [
+    {
+      "title": "Meditations",
+      "year": 180,
+      "synopsis": "Private notes written in Greek in army camps: reminders on duty, death, change, and calm acceptance of what lies outside our control.",
+      "excerpt": "Betimes in the morning say to thyself, This day I shalt have to do with an idle curious man, with an unthankful man, a railer, a crafty, false, or an envious man; an unsociable uncharitable man. All these ill qualities have happened unto them, through ignorance of that which is truly good and truly bad.",
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "text": "meditations"
+    }
+  ]
+}

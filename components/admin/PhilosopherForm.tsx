@@ -75,7 +75,7 @@ export default function PhilosopherForm({
   initial: PhilosopherInput;
   eras: Option[];
   philosophers: Option[];
-  /** Books imported for this thinker's reader, to attach to a work. */
+  /** The books in this thinker's reader, to attach to a work. */
   texts: { slug: string; title: string }[];
 }) {
   const [form, setForm] = useState<FormState>(() => toState(initial));
@@ -203,7 +203,7 @@ export default function PhilosopherForm({
 
       <Section
         title="Works"
-        description="Each work can carry a short excerpt, a link to a free copy elsewhere, and a full text to read in the app (imported with npm run texts:import)."
+        description="Each work can carry a short excerpt, a link to a free copy elsewhere, and a full text to read in the app (added as files in content/books/)."
       >
         {form.importantWorks.map((work, i) => {
           const update = (patch: Partial<Work>) =>
@@ -242,7 +242,7 @@ export default function PhilosopherForm({
                       </option>
                     ))}
                     {work.text && !texts.some((t) => t.slug === work.text) && (
-                      <option value={work.text}>{work.text} (not imported)</option>
+                      <option value={work.text}>{work.text} (missing)</option>
                     )}
                   </Select>
                 </Field>

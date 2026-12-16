@@ -1,0 +1,57 @@
+{
+  "slug": "anselm",
+  "name": "Anselm of Canterbury",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1033,
+  "deathYear": 1109,
+  "coreBranch": "Theology",
+  "hookQuote": "I do not seek to understand that I may believe, but I believe in order to understand.",
+  "shortSummary": "Archbishop of Canterbury and the ‘father of scholasticism’, Anselm set out to show by reason alone what faith believes — including his famous ontological argument for God's existence.",
+  "avatarUrl": "",
+  "networkX": 52.444443,
+  "networkY": 70,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "descartes",
+      "strength": "medium"
+    },
+    {
+      "thinker": "leibniz",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Faith seeks understanding: believe in order to understand.",
+    "God is ‘that than which nothing greater can be thought’.",
+    "If God can be thought of at all, God must exist — the ontological argument.",
+    "Reason alone can reach truths that faith also teaches.",
+    "Sin is an infinite debt that only one who is both God and man can repay."
+  ],
+  "biography": [
+    "Anselm was born in 1033 at Aosta, in the Alps of northern Italy, into a noble family. After quarrelling with his father he left home in his twenties and crossed into France, drawn by the fame of Lanfranc, prior of the Benedictine abbey of Bec in Normandy. He became a monk there in 1060, succeeded Lanfranc as prior in 1063, and was elected abbot in 1078.",
+    "At Bec, at the request of his fellow monks, he wrote the Monologion (1076), which tries to prove the existence and nature of God ‘by reason alone’, without appealing to Scripture. Dissatisfied with its long chain of arguments, he searched for a single argument that would need nothing but itself. It came to him, his biographer Eadmer says, one night during the night office, and he set it out in the Proslogion.",
+    "The argument starts from a definition: God is ‘that than which nothing greater can be thought’. Even the fool who says in his heart that there is no God understands these words, so this being exists at least in his understanding. But a being that existed in reality as well would be greater; so if it existed only in the mind, something greater could be thought — a contradiction. Therefore God exists in reality. A monk named Gaunilo objected at once that the same reasoning would prove the existence of a perfect island, and Anselm replied. The debate has never ended; Kant later named it the ‘ontological argument’.",
+    "In 1093 Anselm reluctantly became Archbishop of Canterbury. His years there were dominated by conflict with the kings William II and Henry I over the rights of the Church, and he was twice exiled. In exile he finished Why God Became Man (1098), which explains the incarnation as satisfaction for the infinite debt of human sin — a theory of atonement that became central to Western theology.",
+    "He died at Canterbury on 21 April 1109 and was later canonised; in 1720 he was named a Doctor of the Church. His motto, ‘faith seeking understanding’, describes the programme of medieval scholasticism: not to replace faith with reason, but to understand by reason what one already believes."
+  ],
+  "importantWorks": [
+    {
+      "title": "Monologion",
+      "year": 1076,
+      "synopsis": "A ‘soliloquy’ that reasons, without appeal to Scripture, from the goods we know to a supreme Good that is God."
+    },
+    {
+      "title": "Proslogion",
+      "year": 1078,
+      "synopsis": "A prayerful meditation containing the ontological argument: God is that than which nothing greater can be thought, and so must exist.",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+    },
+    {
+      "title": "Why God Became Man",
+      "year": 1098,
+      "synopsis": "A dialogue explaining the incarnation: human sin is a debt so great that only one who is both God and man could repay it."
+    }
+  ]
+}

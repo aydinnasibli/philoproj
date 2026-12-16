@@ -1,0 +1,32 @@
+{
+  "slug": "german-idealism",
+  "title": "German Idealism",
+  "status": "published",
+  "eraRange": "c. 1790 – 1831",
+  "startYear": 1790,
+  "tagline": "Spirit & dialectic",
+  "networkX": 81.333336,
+  "networkY": 28,
+  "members": [
+    {
+      "thinker": "hegel",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "analytic-philosophy",
+    "existentialism"
+  ],
+  "coreIdeas": [
+    "Reality is ultimately rational — the expression of mind, or Spirit.",
+    "A thing in itself beyond all knowing is an incoherent idea.",
+    "Thought develops dialectically, through contradiction and resolution.",
+    "History is the growth of freedom and self-consciousness.",
+    "Philosophy must be a complete system."
+  ],
+  "description": [
+    "German idealism was the movement that grew out of Kant's philosophy in the decades around 1800, centred at first on the University of Jena. Its leading figures — Johann Gottlieb Fichte, Friedrich Schelling and Georg Wilhelm Friedrich Hegel — accepted Kant's insight that the mind shapes experience, but rejected his unknowable ‘thing in itself’.",
+    "If reality as we know it is structured by reason, they argued, then reality itself must be rational through and through. Fichte began from the free activity of the self, Schelling from the identity of nature and spirit, and Hegel from Spirit coming to know itself through a dialectical process in nature, history, art, religion and philosophy.",
+    "German idealism was closely tied to Romanticism and to the hopes raised by the French Revolution. After Hegel's death it split into rival camps, and its successors defined themselves for or against it: Marx turned Hegel's dialectic to material history, Kierkegaard defended the single individual against the system, and in Britain a late idealism provoked the revolt of Russell and Moore that began analytic philosophy."
+  ]
+}

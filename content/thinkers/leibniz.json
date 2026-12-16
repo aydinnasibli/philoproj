@@ -1,0 +1,62 @@
+{
+  "slug": "leibniz",
+  "name": "Gottfried Wilhelm Leibniz",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1646,
+  "deathYear": 1716,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Nothing takes place without sufficient reason.",
+  "shortSummary": "A universal genius, Leibniz invented the calculus independently of Newton and pictured the world as made of monads in a harmony pre-established by God — the best of all possible worlds.",
+  "avatarUrl": "/media/portraits/leibniz-LJOX4wK1BRHQ05ljSBwHuu1immYLt4.jpg",
+  "networkX": 67.111115,
+  "networkY": 20,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "frege",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kant",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Nothing happens without a sufficient reason why it is so and not otherwise.",
+    "The world is made of monads — simple substances, each mirroring the universe.",
+    "Mind and body agree through a harmony pre-established by God.",
+    "Of all possible worlds, God created the best.",
+    "Reasoning could become exact as calculation: ‘Let us calculate!’"
+  ],
+  "biography": [
+    "Gottfried Wilhelm Leibniz was born in Leipzig on 1 July 1646, the son of a professor of moral philosophy who died when he was six. He taught himself Latin from his father's library, entered the University of Leipzig at fourteen, and took a doctorate in law at Altdorf at twenty, turning down the professorship offered him there.",
+    "He spent his life in the service of princes — first the Elector of Mainz, then, from 1676, the dukes of Brunswick-Lüneburg at Hanover — as lawyer, diplomat, librarian, engineer and court historian. A diplomatic mission to Paris (1672–76) brought him into contact with the leading scientists of Europe, and there he developed the differential and integral calculus, independently of Newton and with the notation still used today. A bitter dispute over priority poisoned his last years.",
+    "His interests had no limit. He built a calculating machine that could multiply, studied binary arithmetic, worked on mining engineering and on reuniting the Catholic and Protestant churches, dreamed of a universal logical language, and founded the Berlin Academy of Sciences. He published only one full-length philosophical book, the Theodicy (1710); most of his philosophy lies in letters, essays and short summaries such as the Monadology (1714).",
+    "Reality, he argued, consists of monads: simple, unextended, soul-like substances, each mirroring the whole universe from its own point of view. Monads do not act on one another — they ‘have no windows’ — yet their states correspond, because God established a pre-established harmony at creation. Two great principles govern all reasoning: the principle of contradiction, and the principle of sufficient reason — nothing happens without a reason why it is so and not otherwise.",
+    "Since God is perfectly wise and good, he chose to create the best of all possible worlds — a claim Voltaire mocked in Candide. Leibniz died in Hanover on 14 November 1716, out of favour at court; only his secretary followed his coffin. His logic anticipated modern symbolic logic and computing, and his rationalism, systematised by Christian Wolff, formed the philosophy in which Kant was trained."
+  ],
+  "importantWorks": [
+    {
+      "title": "Discourse on Metaphysics",
+      "year": 1686,
+      "synopsis": "The first full sketch of his system: each substance contains its whole history, and God has chosen the most perfect world."
+    },
+    {
+      "title": "New Essays on Human Understanding",
+      "year": 1704,
+      "synopsis": "A dialogue answering Locke chapter by chapter: the mind is not blank paper but a block of veined marble, with ideas and truths innate in it."
+    },
+    {
+      "title": "Theodicy",
+      "year": 1710,
+      "synopsis": "The only book he published in his lifetime: how a good God can permit evil, and why this is the best of all possible worlds.",
+      "url": "https://www.gutenberg.org/ebooks/17147"
+    },
+    {
+      "title": "Monadology",
+      "year": 1714,
+      "synopsis": "Ninety short paragraphs summing up his metaphysics: monads, pre-established harmony, sufficient reason and the best possible world."
+    }
+  ]
+}

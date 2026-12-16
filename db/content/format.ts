@@ -1,0 +1,207 @@
+import { z } from "zod";
+
+/*
+ * The shape of the content files in content/ (one JSON file per era, thinker, school and path, named
+ * by its slug, and one folder per book). Items point at each other by slug. Long text is a list of
+ * paragraphs; in the database the paragraphs are joined by a blank line.
+ *
+ * Limits match the admin forms (lib/admin/schemas.ts), so anything valid here can be saved there.
+ */
+
+const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "lowercase letters, numbers and single dashes").max(120);
+const year = z.number().int().min(-5000).max(3000).nullable();
+const status = z.enum(["draft", "published"]);
+const strength = z.enum(["strong", "medium", "weak"]);
+const position = z.number().min(0).max(100);
+const paragraphs = (max: number) =>
+  z
+    .array(z.string().trim().min(1))
+    .refine((p) => p.join("\n\n").length <= max, `must be at most ${max} characters`);
+
+export const eraFile = z.strictObject({
+  slug,
+  title: z.string().trim().min(1).max(200),
+  startYear: year,
+  endYear: year,
+  description: z.string().max(5000),
+});
+
+const link = z.strictObject({ thinker: slug, strength });
+
+export const workFile = z.strictObject({
+  title: z.string().trim().min(1).max(300),
+  /** Negative = BC; 0 when unknown. */
+  year: z.number().int().min(-5000).max(3000),
+  synopsis: z.string().max(5000),
+  /** A short passage from the work, shown with it. */
+  excerpt: z.string().max(5000).optional(),
+  /** Where a free copy can be read elsewhere. */
+  url: z.string().regex(/^https?:\/\/\S+$/i).max(1000).optional(),
+  /** The slug of one of this thinker's books in content/books/, read in the app. */
+  text: slug.optional(),
+});
+
+export const thinkerFile = z.strictObject({
+  slug,
+  name: z.string().trim().min(1).max(200),
+  status,
+  era: slug.nullable(),
+  /** Negative = BC. */
+  birthYear: year,
+  deathYear: year,
+  coreBranch: z.string().max(100),
+  hookQuote: z.string().max(500),
+  shortSummary: z.string().max(2000),
+  /** /media/portraits/… (uploaded in /admin), or "" for initials. */
+  avatarUrl: z.string().regex(/^(\/media\/portraits\/[A-Za-z0-9._-]+)?$/),
+  networkX: position,
+  networkY: position,
+  /** Thinkers this one taught directly. */
+  taught: z.array(link),
+  /** Thinkers this one influenced without teaching them. */
+  influenced: z.array(link),
+  keyTakeaways: z.array(z.string().trim().min(1).max(500)).max(30),
+  biography: paragraphs(50_000),
+  importantWorks: z.array(workFile).max(50),
+});
+
+export const schoolFile = z.strictObject({
+  slug,
+  title: z.string().trim().min(1).max(200),
+  status,
+  /** Display label, e.g. "c. 470–399 BC". */
+  eraRange: z.string().max(100),
+  /** Negative = BC. Used for ordering. */
+  startYear: year,
+  tagline: z.string().max(200),
+  networkX: position.nullable(),
+  networkY: position.nullable(),
+  /** In order; `key` marks a key thinker. */
+  members: z.array(z.strictObject({ thinker: slug, key: z.boolean() })),
+  /** Schools this one influenced or gave rise to. */
+  ledTo: z.array(slug),
+  coreIdeas: z.array(z.string().trim().min(1).max(500)).max(30),
+  description: paragraphs(20_000),
+});
+
+const stepBase = { title: z.string().trim().min(1).max(300), description: z.string().max(5000) };
+
+export const stepFile = z.discriminatedUnion("type", [
+  z.strictObject({ type: z.literal("philosopher"), thinker: slug, ...stepBase }),
+  z.strictObject({ type: z.literal("school"), school: slug, ...stepBase }),
+  z.strictObject({ type: z.literal("reading"), ...stepBase, content: paragraphs(50_000) }),
+]);
+
+export const pathFile = z.strictObject({
+  slug,
+  title: z.string().trim().min(1).max(300),
+  status,
+  description: z.string().trim().min(1).max(5000),
+  difficulty: z.enum(["beginner", "intermediate", "advanced"]),
+  estimatedMinutes: z.number().int().min(0).max(10_000),
+  tags: z.array(z.string().trim().min(1).max(50)).max(20),
+  steps: z.array(stepFile).max(100),
+});
+
+/**
+ * content/books/<slug>/book.json. The chapters' text is in 001.txt, 002.txt… next to it, one file per
+ * entry of `chapters`, in reading order, in the reader's markup (see text_chapters in db/schema.ts).
+ */
+export const bookFile = z.strictObject({
+  slug,
+  /** The thinker whose book it is; the reader lives at /philosophers/<thinker>/read/<slug>. */
+  thinker: slug,
+  title: z.string().trim().min(1).max(300),
+  /** Empty when the book was written in English. */
+  translator: z.string().max(200),
+  /** Where the text was taken from, for the credit line. */
+  sourceName: z.string().max(200),
+  sourceUrl: z.union([z.literal(""), z.string().regex(/^https?:\/\/\S+$/i).max(1000)]),
+  /** The chapter (1-based) where the author's own text starts, after a translator's introduction. */
+  startChapter: z.number().int().min(1),
+  /** In reading order. `part` groups chapters in the contents ("First Part"); empty for none. */
+  chapters: z.array(z.strictObject({ part: z.string().max(300), title: z.string().trim().min(1).max(300) })).min(1),
+});
+
+export type BookFile = z.infer<typeof bookFile>;
+/** A book with its chapters' text, in the order of `chapters`. */
+export type Book = BookFile & { bodies: string[] };
+
+/** Words in a chapter, as the reader counts them. */
+export const countWords = (s: string) => (s.match(/[A-Za-zÀ-ÿ0-9’']+/g) ?? []).length;
+
+/** The name of a chapter's text file: 001.txt for the first. */
+export const chapterFile = (position: number) => `${String(position).padStart(3, "0")}.txt`;
+
+export type EraFile = z.infer<typeof eraFile>;
+export type ThinkerFile = z.infer<typeof thinkerFile>;
+export type WorkFile = z.infer<typeof workFile>;
+export type SchoolFile = z.infer<typeof schoolFile>;
+export type StepFile = z.infer<typeof stepFile>;
+export type PathFile = z.infer<typeof pathFile>;
+
+export type Content = {
+  eras: EraFile[];
+  thinkers: ThinkerFile[];
+  schools: SchoolFile[];
+  paths: PathFile[];
+};
+
+export const KINDS = ["eras", "thinkers", "schools", "paths"] as const;
+export type Kind = (typeof KINDS)[number];
+
+export const SCHEMAS = { eras: eraFile, thinkers: thinkerFile, schools: schoolFile, paths: pathFile } as const;
+
+/* ── Text helpers ──────────────────────────────────────────────────────── */
+
+export function toParagraphs(text: string): string[] {
+  return text
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+}
+
+export function fromParagraphs(paragraphs: string[]): string {
+  return paragraphs.join("\n\n");
+}
+
+/**
+ * Puts an item in its canonical form: lists whose order means nothing are sorted, and optional work
+ * fields that are empty are left out. Files are written in this form and compared in it, so a pull
+ * followed by a push changes nothing.
+ */
+export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Content[K][number] {
+  if (kind === "thinkers") {
+    const p = item as ThinkerFile;
+    const byThinker = (a: { thinker: string }, b: { thinker: string }) => a.thinker.localeCompare(b.thinker);
+    return {
+      ...p,
+      taught: [...p.taught].sort(byThinker),
+      influenced: [...p.influenced].sort(byThinker),
+      importantWorks: p.importantWorks.map((w) => ({
+        title: w.title,
+        year: w.year,
+        synopsis: w.synopsis,
+        ...(w.excerpt ? { excerpt: w.excerpt } : {}),
+        ...(w.url ? { url: w.url } : {}),
+        ...(w.text ? { text: w.text } : {}),
+      })),
+    } satisfies ThinkerFile as Content[K][number];
+  }
+  if (kind === "schools") {
+    const s = item as SchoolFile;
+    return { ...s, ledTo: [...s.ledTo].sort() } satisfies SchoolFile as Content[K][number];
+  }
+  return item;
+}
+
+/** Key order of the written files: short fields first, long text last. */
+export function serialize(kind: Kind, item: Content[Kind][number]): string {
+  const schema = SCHEMAS[kind];
+  const ordered = Object.fromEntries(
+    Object.keys(schema.shape)
+      .filter((k) => k in item)
+      .map((k) => [k, (item as Record<string, unknown>)[k]]),
+  );
+  return JSON.stringify(canonical(kind, ordered as Content[Kind][number]), null, 2) + "\n";
+}

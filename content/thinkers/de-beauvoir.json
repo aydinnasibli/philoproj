@@ -1,0 +1,67 @@
+{
+  "slug": "de-beauvoir",
+  "name": "Simone de Beauvoir",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1908,
+  "deathYear": 1986,
+  "coreBranch": "Ethics",
+  "hookQuote": "One is not born, but rather becomes, a woman.",
+  "shortSummary": "Simone de Beauvoir showed that ‘woman’ is not a fact of nature but a situation made by society, and built an ethics of freedom that must include the freedom of others.",
+  "avatarUrl": "",
+  "networkX": 94,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "sartre",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "One is not born, but rather becomes, a woman.",
+    "Society has made woman the ‘Other’, defined in relation to man.",
+    "We are free, but always within a situation — human existence is ambiguous.",
+    "To will yourself free is also to will others free.",
+    "Oppression must be named and resisted, not accepted as nature."
+  ],
+  "biography": [
+    "Simone de Beauvoir was born in Paris on 9 January 1908 into a bourgeois Catholic family whose fortunes declined after the First World War. Her father told her she had ‘a man's brain’ and that, without a dowry, she would have to work. She lost her religious faith as a teenager and studied mathematics, literature and philosophy at the Sorbonne.",
+    "In 1929, at twenty-one, she came second in the national agrégation in philosophy, behind Jean-Paul Sartre, and was among the youngest people ever to pass it. Their partnership lasted until his death, intellectual as much as personal; they never married or lived together, and each had other lovers. She taught philosophy in lycées in Marseille, Rouen and Paris until 1943.",
+    "Her first novel, She Came to Stay (1943), explored the problem of other minds through a love triangle. The Ethics of Ambiguity (1947) argued that human beings are both free and bound by their situation, and that to will oneself free is to will others free; oppression denies freedom, and ethics must fight it. She co-founded the review Les Temps modernes and travelled widely, writing about the United States and China.",
+    "The Second Sex (1949) changed how the world thinks about women. ‘One is not born, but rather becomes, a woman’: woman has been made the ‘Other’ to man, defined always in relation to him, through biology as interpreted by culture, history, myth, upbringing and marriage. The Vatican put it on its Index of Forbidden Books; it became a founding text of second-wave feminism.",
+    "Her novel The Mandarins won the Prix Goncourt in 1954, and her volumes of memoirs, beginning with Memoirs of a Dutiful Daughter (1958), are classics of the form. In later life she wrote about ageing in Old Age (1970), campaigned for abortion rights — signing the Manifesto of the 343 in 1971 — and wrote about Sartre's final years in Adieux. She died in Paris on 14 April 1986 and is buried beside him in Montparnasse cemetery."
+  ],
+  "importantWorks": [
+    {
+      "title": "She Came to Stay",
+      "year": 1943,
+      "synopsis": "Her first novel: a couple's ‘trio’ with a young woman becomes a study of jealousy and of other minds."
+    },
+    {
+      "title": "The Ethics of Ambiguity",
+      "year": 1947,
+      "synopsis": "An existentialist ethics: we are free yet situated, and willing our own freedom means willing the freedom of others."
+    },
+    {
+      "title": "The Second Sex",
+      "year": 1949,
+      "synopsis": "How woman was made man's ‘Other’ — through biology, history, myth and lived experience — and how she might become free."
+    },
+    {
+      "title": "The Mandarins",
+      "year": 1954,
+      "synopsis": "A Goncourt-winning novel of Paris intellectuals after the Liberation, torn between commitment and private life."
+    },
+    {
+      "title": "Memoirs of a Dutiful Daughter",
+      "year": 1958,
+      "synopsis": "The first volume of her autobiography: a Catholic girlhood, lost faith, and the road to Sartre and philosophy."
+    },
+    {
+      "title": "Old Age",
+      "year": 1970,
+      "synopsis": "Ageing as a social situation, not only a biological fact — and how societies cast the old aside."
+    }
+  ]
+}

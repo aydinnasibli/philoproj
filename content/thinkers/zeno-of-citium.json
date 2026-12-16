@@ -1,0 +1,46 @@
+{
+  "slug": "zeno-of-citium",
+  "name": "Zeno of Citium",
+  "status": "published",
+  "era": "hellenistic-roman",
+  "birthYear": -334,
+  "deathYear": -262,
+  "coreBranch": "Ethics",
+  "hookQuote": "Happiness is a good flow of life.",
+  "shortSummary": "Zeno, a merchant shipwrecked into philosophy, founded Stoicism in a painted porch in Athens: live in agreement with nature, for virtue is the only good.",
+  "avatarUrl": "",
+  "networkX": 35.333332,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "epictetus",
+      "strength": "strong"
+    },
+    {
+      "thinker": "seneca",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Live in agreement with nature, which is ordered by reason.",
+    "Virtue is the only good; everything else is ‘indifferent’.",
+    "Passions such as fear and greed are mistaken judgements, and can be corrected.",
+    "Happiness is ‘a good flow of life’.",
+    "All rational beings belong to one community."
+  ],
+  "biography": [
+    "Zeno was born around 334 BC at Citium in Cyprus, a city with a large Phoenician population. According to Diogenes Laertius he was a merchant, trading in purple dye, when at about thirty he was shipwrecked near Athens. Sitting in a bookshop, he read Xenophon's memoir of Socrates and asked where men like that could be found. The bookseller pointed to the Cynic Crates, who happened to be passing, and said: ‘Follow him.’",
+    "He studied for years with Crates and then with other teachers, including Stilpo of Megara and Polemo, head of Plato's Academy. Around 300 BC he began teaching in the Stoa Poikilē, the ‘Painted Porch’ on the Athenian agora, and his followers were named Stoics after it.",
+    "Zeno divided philosophy into logic, physics and ethics, comparing it to a field in which logic is the fence, physics the soil and ethics the fruit. The cosmos, he taught, is a single living whole ordered by logos, divine reason, which he identified with a creative fire — an idea from Heraclitus. Human reason is a fragment of that reason, so living well means living in agreement with nature.",
+    "In ethics he kept the Cynic core — virtue is the only good and is enough for happiness — while dropping its shock tactics. Health, wealth and reputation are ‘indifferents’: some are preferable to others, but none can make a life good or bad. Passions such as fear and greed are errors of judgement, and the wise person is free of them. Happiness, he said, is ‘a good flow of life’.",
+    "His Republic, now lost, imagined a community of the wise without temples, law courts or money. Athens honoured him with a golden crown and a public tomb for his self-control and his good influence on the young. He died around 262 BC. His successors Cleanthes and Chrysippus built Stoicism into a complete system, and through Seneca, Epictetus and Marcus Aurelius it became the leading philosophy of the Roman world."
+  ],
+  "importantWorks": [
+    {
+      "title": "Republic",
+      "year": 0,
+      "synopsis": "His first and most notorious book, now lost: a community of the wise with no temples, law courts or money, held together by friendship."
+    }
+  ]
+}

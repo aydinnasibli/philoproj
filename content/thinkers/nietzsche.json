@@ -1,0 +1,77 @@
+{
+  "slug": "nietzsche",
+  "name": "Friedrich Nietzsche",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1844,
+  "deathYear": 1900,
+  "coreBranch": "Ethics",
+  "hookQuote": "God is dead. God remains dead. And we have killed him.",
+  "shortSummary": "Nietzsche announced the ‘death of God’ and asked what could give life meaning afterwards, calling for a revaluation of all values and a life that affirms itself, suffering and all.",
+  "avatarUrl": "/media/portraits/nietzsche-1OVA5NplHmlgmEr4Vikw9GhSdKjmo5.jpg",
+  "networkX": 81.77778,
+  "networkY": 58,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "sartre",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "God is dead: the old foundations of meaning and morality have collapsed.",
+    "Morality has a history; our values were made, and can be revalued.",
+    "Life is will to power — the drive to grow, overcome and create.",
+    "Become who you are: create your own values instead of inheriting them.",
+    "Affirm your life so fully that you would will to live it again, eternally."
+  ],
+  "biography": [
+    "Friedrich Wilhelm Nietzsche was born on 15 October 1844 at Röcken in Prussian Saxony, the son of a Lutheran pastor who died when Friedrich was four. Raised in a household of women in Naumburg, he won a place at the elite boarding school Schulpforta and studied classical philology at Bonn and Leipzig, where he discovered Schopenhauer's philosophy and met Richard Wagner.",
+    "In 1869, aged twenty-four and before he had finished his doctorate, he became professor of classical philology at the University of Basel. He grew close to Wagner, then living near Lucerne, and served briefly as a medical orderly in the Franco-Prussian War, where he fell seriously ill. His first book, The Birth of Tragedy (1872), argued that Greek tragedy arose from the union of Apollonian order and Dionysian frenzy, and dismayed his fellow scholars. He later broke with Wagner, repelled by his nationalism, his antisemitism and his turn to Christianity.",
+    "Plagued by migraines, failing eyesight and stomach illness, he resigned from Basel in 1879 and spent the next decade moving between boarding houses in Switzerland, Italy and the south of France — Sils-Maria, Genoa, Nice, Turin — living on a small pension and writing at extraordinary speed: The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, On the Genealogy of Morality, Twilight of the Idols, The Antichrist, Ecce Homo.",
+    "His central question is what follows the ‘death of God’. Once belief in the Christian God has collapsed, the values that rested on it lose their foundation, and Europe faces nihilism. He traced Christian morality to a ‘slave revolt’ of the weak, driven by resentment, against the values of the strong. In its place he imagined a revaluation of all values: the will to power as the basic drive of life; the Übermensch, who creates his own values; and eternal recurrence — could you will to live your life again, endlessly? — as the test of affirming life.",
+    "In January 1889 he collapsed in Turin and never recovered his sanity. He lived eleven more years in the care of his mother and then his sister Elisabeth, who controlled his manuscripts and bent his work toward the German nationalism and antisemitism he had despised. He died in Weimar on 25 August 1900. His influence on twentieth-century thought — on existentialism, Freud, Heidegger, Foucault and modern literature — is immense."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Birth of Tragedy",
+      "year": 1872,
+      "synopsis": "Greek tragedy was born from the meeting of Apollonian order and Dionysian frenzy — and died with Socrates' rationalism.",
+      "url": "https://www.gutenberg.org/ebooks/51356"
+    },
+    {
+      "title": "The Gay Science",
+      "year": 1882,
+      "synopsis": "Aphorisms on knowledge, art and life, in which a madman announces that God is dead and the thought of eternal recurrence first appears.",
+      "url": "https://www.gutenberg.org/ebooks/52881"
+    },
+    {
+      "title": "Thus Spoke Zarathustra",
+      "year": 1883,
+      "synopsis": "A prophet comes down from the mountains to teach the Übermensch and eternal recurrence, in a book written like scripture.",
+      "excerpt": "I TEACH YOU THE SUPERMAN. Man is something that is to be surpassed. What have ye done to surpass man?",
+      "url": "https://www.gutenberg.org/ebooks/1998",
+      "text": "thus-spake-zarathustra"
+    },
+    {
+      "title": "Beyond Good and Evil",
+      "year": 1886,
+      "synopsis": "The prejudices of philosophers, the will to power, and master and slave morality — his ‘prelude to a philosophy of the future’.",
+      "excerpt": "He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.",
+      "url": "https://www.gutenberg.org/ebooks/4363",
+      "text": "beyond-good-and-evil"
+    },
+    {
+      "title": "On the Genealogy of Morality",
+      "year": 1887,
+      "synopsis": "Three essays on where our values came from: good and evil, guilt and bad conscience, and the ascetic ideal.",
+      "url": "https://www.gutenberg.org/ebooks/52319"
+    },
+    {
+      "title": "Twilight of the Idols",
+      "year": 1888,
+      "synopsis": "‘How to philosophise with a hammer’: a fast, fierce summary of his late thought, from Socrates to the ‘errors’ of morality.",
+      "url": "https://www.gutenberg.org/ebooks/52263"
+    }
+  ]
+}

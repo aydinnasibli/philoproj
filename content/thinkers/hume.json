@@ -1,0 +1,66 @@
+{
+  "slug": "hume",
+  "name": "David Hume",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1711,
+  "deathYear": 1776,
+  "coreBranch": "Epistemology",
+  "hookQuote": "Reason is, and ought only to be the slave of the passions.",
+  "shortSummary": "Hume, the great Scottish sceptic, argued that our beliefs about cause and effect rest on habit, not reason — and that reason is the slave of the passions.",
+  "avatarUrl": "/media/portraits/hume-obQaZPSjN0gdEmRWUSaULrf4il55t3.jpg",
+  "networkX": 69.55556,
+  "networkY": 52,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kant",
+      "strength": "strong"
+    },
+    {
+      "thinker": "russell",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "All our ideas are copies of sense impressions.",
+    "We never see causes — only one thing regularly following another; the rest is habit.",
+    "Reason is, and ought only to be, the slave of the passions.",
+    "You cannot derive an ‘ought’ from an ‘is’.",
+    "The self is a bundle of perceptions, not a fixed thing behind them."
+  ],
+  "biography": [
+    "David Hume was born in Edinburgh on 7 May 1711 (26 April by the old calendar), the younger son of a small landowner of Ninewells in the Scottish Borders. He entered Edinburgh University as a boy and was meant for the law, but found an ‘insurmountable aversion to everything but the pursuits of philosophy and general learning’. After a breakdown brought on by overwork, he went to France and, at La Flèche, wrote A Treatise of Human Nature.",
+    "Published in 1739–40, when he was twenty-eight, the Treatise ‘fell dead-born from the press’, as he put it. He recast its ideas in shorter, more elegant books — An Enquiry Concerning Human Understanding (1748) and An Enquiry Concerning the Principles of Morals (1751) — and found fame with his Essays and his six-volume History of England. His reputation for irreligion cost him professorships at Edinburgh and Glasgow.",
+    "Hume set out to build a science of human nature on experience. All ideas are copies of impressions. When we judge that one event causes another, we observe only constant conjunction — this is always followed by that — never a necessary connection. Our expectation that the future will resemble the past is a habit of the mind, not a conclusion of reason. Even the self, looked for in experience, turns out to be ‘a bundle or collection of different perceptions’.",
+    "In ethics, reason alone cannot move us to act: ‘reason is, and ought only to be the slave of the passions’. Moral distinctions come from sentiment — our feelings of approval and disapproval, rooted in sympathy — and no ‘ought’ follows from an ‘is’ alone. His essay on miracles and the posthumous Dialogues Concerning Natural Religion took apart the standard arguments for religion.",
+    "He served at the British embassy in Paris (1763–65), where the salons adored ‘le bon David’, and briefly sheltered Rousseau, who soon turned on him. Dying of a bowel disease in 1776, he met death with a cheerful calm that astonished James Boswell; Adam Smith wrote that Hume came as near to perfect wisdom and virtue as human frailty allows. Kant said that Hume had woken him from his ‘dogmatic slumber’."
+  ],
+  "importantWorks": [
+    {
+      "title": "A Treatise of Human Nature",
+      "year": 1739,
+      "synopsis": "His youthful masterpiece: a science of the mind built on experience — causation as habit, the self as a bundle of perceptions, morals from sentiment.",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "title": "An Enquiry Concerning Human Understanding",
+      "year": 1748,
+      "synopsis": "The Treatise's theory of knowledge, rewritten for a wider public: the problem of induction, necessary connection, and the essay on miracles.",
+      "excerpt": "When we run over libraries, persuaded of these principles, what havoc must we make? If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion.",
+      "url": "https://www.gutenberg.org/ebooks/9662",
+      "text": "enquiry-concerning-human-understanding"
+    },
+    {
+      "title": "An Enquiry Concerning the Principles of Morals",
+      "year": 1751,
+      "synopsis": "Morality rests on sentiment and on the usefulness and agreeableness of qualities to ourselves and others. Hume thought it his best book."
+    },
+    {
+      "title": "Dialogues Concerning Natural Religion",
+      "year": 1779,
+      "synopsis": "Published after his death: three characters debate whether the order of the world proves a designer — and the case for design comes off badly.",
+      "url": "https://www.gutenberg.org/ebooks/4583"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "wittgenstein",
+  "name": "Ludwig Wittgenstein",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1889,
+  "deathYear": 1951,
+  "coreBranch": "Philosophy of Language",
+  "hookQuote": "The limits of my language mean the limits of my world.",
+  "shortSummary": "Wittgenstein made two philosophies: the Tractatus, which mapped the limits of language, and the Investigations, which rejected it and showed that meaning lies in use.",
+  "avatarUrl": "/media/portraits/wittgenstein-hq2QIRwhYH7Jc8bHZ5XTXDZN1AEGtn.jpg",
+  "networkX": 89.111115,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "The limits of my language mean the limits of my world.",
+    "A meaningful sentence pictures a possible fact; what cannot be said can only be shown.",
+    "The meaning of a word is, in most cases, its use in the language.",
+    "Language is many ‘language-games’, woven into forms of life.",
+    "Philosophy is a therapy for confusions that arise when language goes on holiday."
+  ],
+  "biography": [
+    "Ludwig Josef Johann Wittgenstein was born in Vienna on 26 April 1889, the youngest of eight children of Karl Wittgenstein, a steel magnate and one of the richest men in Europe. The family home was a centre of Viennese culture, visited by Brahms and Mahler; three of Ludwig's four brothers took their own lives. He trained as an engineer in Berlin and Manchester, where work on propellers led him to mathematics, then to its foundations, and finally to Frege, who advised him to study with Russell.",
+    "He arrived at Cambridge in 1911 and quickly impressed Russell. When war broke out in 1914 he volunteered for the Austro-Hungarian army, serving on the Eastern and Italian fronts and winning decorations for bravery while filling notebooks with philosophy. He finished the Tractatus Logico-Philosophicus in 1918 and was taken prisoner in Italy days before the war ended; the book was published in 1921–22 with an introduction by Russell.",
+    "The Tractatus argues, in numbered propositions, that the world is the totality of facts, that meaningful sentences are logical pictures of possible facts, and that what cannot be pictured — ethics, aesthetics, the meaning of life — cannot be said, only shown. It ends: ‘Whereof one cannot speak, thereof one must be silent.’ Believing he had solved the problems of philosophy, Wittgenstein gave away his inheritance, became a primary-school teacher in rural Austria, worked as a monastery gardener, and designed a house in Vienna for his sister.",
+    "Doubts brought him back to Cambridge in 1929; he was awarded a doctorate for the Tractatus and became professor in 1939. His later thinking overturned the earlier. Language is not one system that pictures the world but a family of ‘language-games’ woven into ‘forms of life’, and the meaning of a word is, in most cases, its use. Philosophical problems arise ‘when language goes on holiday’, and the task of philosophy is ‘to shew the fly the way out of the fly-bottle’.",
+    "During the Second World War he worked as a porter at Guy's Hospital in London and as a laboratory assistant in Newcastle. He resigned his chair in 1947 and died of cancer in Cambridge on 29 April 1951, saying, ‘Tell them I've had a wonderful life.’ The Philosophical Investigations appeared two years later. Both his early and his late philosophy transformed analytic philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "Tractatus Logico-Philosophicus",
+      "year": 1921,
+      "synopsis": "Numbered propositions on logic, language and the world: sentences picture facts, and what cannot be said must be passed over in silence.",
+      "url": "https://www.gutenberg.org/ebooks/5740"
+    },
+    {
+      "title": "Philosophical Investigations",
+      "year": 1953,
+      "synopsis": "Published after his death: meaning as use, language-games, following a rule, and the private-language argument."
+    },
+    {
+      "title": "The Blue and Brown Books",
+      "year": 1958,
+      "synopsis": "Notes dictated to his Cambridge students in 1933–35: the first sketches of his later philosophy."
+    },
+    {
+      "title": "On Certainty",
+      "year": 1969,
+      "synopsis": "Notes from his last eighteen months: some certainties are not known but form the bedrock on which all doubting rests."
+    }
+  ]
+}

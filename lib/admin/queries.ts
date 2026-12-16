@@ -122,7 +122,7 @@ export async function getPhilosopherForEdit(id: string): Promise<PhilosopherInpu
   };
 }
 
-/** The books imported for a thinker's reader (npm run texts:import), to attach to their works. */
+/** The books in a thinker's reader (added as files in content/books/), to attach to their works. */
 export async function getTextOptions(philosopherId: string): Promise<{ slug: string; title: string }[]> {
   return db
     .select({ slug: t.texts.slug, title: t.texts.title })

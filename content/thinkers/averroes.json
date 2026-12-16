@@ -1,0 +1,53 @@
+{
+  "slug": "averroes",
+  "name": "Averroes (Ibn Rushd)",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 1126,
+  "deathYear": 1198,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Truth does not contradict truth.",
+  "shortSummary": "Ibn Rushd of Córdoba — Averroes to Latin readers — wrote the great commentaries on Aristotle and argued that philosophy and revealed religion, rightly understood, cannot conflict.",
+  "avatarUrl": "",
+  "networkX": 54.88889,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "aquinas",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Truth does not contradict truth: sound reasoning and true revelation agree.",
+    "When reason requires it, Scripture's outward meaning may be read allegorically.",
+    "Religious law itself commands those able to do so to study nature by reason.",
+    "Natural causes are real; to deny them is to destroy knowledge.",
+    "Aristotle is the surest guide to what human reason can know."
+  ],
+  "biography": [
+    "Abū al-Walīd Muḥammad ibn Aḥmad ibn Rushd was born in 1126 in Córdoba, in Muslim al-Andalus, into a family of distinguished jurists; his grandfather had been the city's chief judge. He studied law, theology, medicine and philosophy, and became an authority on Maliki jurisprudence.",
+    "Around 1169 his friend the philosopher Ibn Tufayl presented him to the Almohad caliph Abu Yaqub Yusuf, who complained that Aristotle's works were obscure and wished someone would explain them. Ibn Rushd took on the task. While serving as judge in Seville and Córdoba and as physician to the caliph, he produced a vast series of commentaries — short, middle and long — on nearly all of Aristotle's works, as well as a major medical encyclopedia.",
+    "In the Decisive Treatise he argued, as a jurist, that the Qur'an commands those capable of it to study the world through demonstrative reasoning, and that where such reasoning conflicts with the apparent sense of Scripture, the text should be interpreted — for truth does not contradict truth. In The Incoherence of the Incoherence he answered al-Ghazali's famous attack on the philosophers point by point, defending natural causation and the eternity of the world.",
+    "Around 1195 he fell from favour: his books were burned and he was banished to Lucena, perhaps to placate conservative scholars at a time of war. He was soon restored, and died in Marrakesh in 1198.",
+    "His influence faded in the Islamic world, but in Latin translation his commentaries transformed European thought. For the scholastics he was simply ‘the Commentator’, as Aristotle was ‘the Philosopher’. A group of ‘Latin Averroists’ at Paris, including Siger of Brabant, defended doctrines such as a single intellect shared by all humans, which Aquinas attacked and the Bishop of Paris condemned in 1270 and 1277. Raphael painted him into The School of Athens."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Decisive Treatise",
+      "year": 1180,
+      "synopsis": "A legal ruling on philosophy: religious law commands the study of nature by reason, and true reasoning cannot contradict revelation.",
+      "url": "https://www.gutenberg.org/ebooks/65708"
+    },
+    {
+      "title": "The Incoherence of the Incoherence",
+      "year": 1180,
+      "synopsis": "A point-by-point reply to al-Ghazali's Incoherence of the Philosophers, defending causality, the eternity of the world and the philosophers' God."
+    },
+    {
+      "title": "Long Commentary on Aristotle's Metaphysics",
+      "year": 1190,
+      "synopsis": "A line-by-line commentary on Aristotle's Metaphysics, one of the works that made him ‘the Commentator’ for Latin Europe."
+    }
+  ]
+}

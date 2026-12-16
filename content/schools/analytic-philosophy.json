@@ -1,0 +1,37 @@
+{
+  "slug": "analytic-philosophy",
+  "title": "Analytic Philosophy",
+  "status": "published",
+  "eraRange": "1879 onward",
+  "startYear": 1879,
+  "tagline": "Logic & language",
+  "networkX": 97,
+  "networkY": 34,
+  "members": [
+    {
+      "thinker": "frege",
+      "key": true
+    },
+    {
+      "thinker": "russell",
+      "key": true
+    },
+    {
+      "thinker": "wittgenstein",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Clarity first: analyse the meaning and logical form of statements.",
+    "Modern logic is philosophy's essential tool.",
+    "Many philosophical problems arise from misunderstandings of language.",
+    "Philosophy should work closely with mathematics and the sciences.",
+    "Arguments should be precise enough to be checked."
+  ],
+  "description": [
+    "Analytic philosophy is the tradition that has dominated philosophy in the English-speaking world since the early twentieth century. Its roots lie in Frege's new logic of 1879 and in the revolt of Bertrand Russell and G. E. Moore against British idealism around 1900. Wittgenstein's Tractatus and the Vienna Circle of logical positivists carried it forward.",
+    "Its central method is analysis: clarifying the meaning and logical form of statements so that philosophical problems can be solved — or dissolved. Russell's theory of descriptions became the model. The ‘linguistic turn’ made language the focus of philosophy, first through ideal logical languages and later, following the later Wittgenstein and J. L. Austin, through the study of ordinary language in use.",
+    "Today ‘analytic’ describes a style more than a doctrine: an emphasis on clarity, precise argument and engagement with logic and the sciences. It covers every field of philosophy, from metaphysics and ethics to the philosophy of mind and language, and is often contrasted with the ‘continental’ tradition of phenomenology and existentialism."
+  ]
+}

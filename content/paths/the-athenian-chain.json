@@ -1,0 +1,47 @@
+{
+  "slug": "the-athenian-chain",
+  "title": "The Athenian Chain",
+  "status": "published",
+  "description": "Follow philosophy from teacher to student: Socrates, his student Plato, and Plato's student Aristotle — three generations that shaped everything after them.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 25,
+  "tags": [
+    "Ancient Greece",
+    "Ethics"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "socrates",
+      "title": "Start with questions",
+      "description": "Meet the man who wrote nothing and questioned everyone."
+    },
+    {
+      "type": "reading",
+      "title": "Why the trial mattered",
+      "description": "Two minutes on the event that turned a street philosopher into a symbol.",
+      "content": [
+        "In 399 BC an Athenian jury found Socrates guilty of impiety and corrupting the young. He could have proposed exile; instead he suggested, half-seriously, that the city reward him with free meals for life.",
+        "His calm death convinced his followers that philosophy was worth living — and dying — for. Plato spent the rest of his life writing dialogues that kept Socrates' questions alive."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "plato",
+      "title": "From questions to Forms",
+      "description": "Plato turns Socrates' questions into a theory of reality."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "aristotle",
+      "title": "Back to the world",
+      "description": "Aristotle brings philosophy down from the Forms to the things around us."
+    },
+    {
+      "type": "school",
+      "school": "aristotelianism",
+      "title": "Where the chain led",
+      "description": "See how Aristotle's thought lived on for two thousand years."
+    }
+  ]
+}

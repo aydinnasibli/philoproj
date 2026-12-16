@@ -1,0 +1,31 @@
+{
+  "slug": "critical-philosophy",
+  "title": "Critical Philosophy",
+  "status": "published",
+  "eraRange": "1781 – 1804",
+  "startYear": 1781,
+  "tagline": "The limits of reason",
+  "networkX": 73.5,
+  "networkY": 72,
+  "members": [
+    {
+      "thinker": "kant",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "german-idealism"
+  ],
+  "coreIdeas": [
+    "Examine reason's powers and limits before trusting its conclusions.",
+    "Experience is shaped by forms of the mind: space, time and the categories.",
+    "We know things as they appear, not as they are in themselves.",
+    "Morality rests on reason's own law, the categorical imperative.",
+    "Enlightenment means daring to use your own understanding."
+  ],
+  "description": [
+    "Critical philosophy is Kant's name for his own project, set out in his three Critiques — of Pure Reason (1781), of Practical Reason (1788) and of the Power of Judgement (1790). Before reason is used to answer questions about God, the soul and the world, it must be criticised — examined — to discover what it can and cannot know.",
+    "Kant's answer combined rationalism and empiricism. All knowledge begins with experience, but not all of it arises from experience: the mind supplies the forms of space and time and categories such as cause, which make experience possible. We can therefore have certain knowledge of the world as it appears to us, but never of things as they are in themselves. Morality, likewise, rests on reason's own law, the categorical imperative.",
+    "The critical philosophy set the terms of debate for two centuries. The German idealists Fichte, Schelling and Hegel tried to complete it by abolishing the unknowable thing in itself; the neo-Kantians returned to it in the late nineteenth century; and its questions about the conditions of knowledge run through both analytic and continental philosophy."
+  ]
+}

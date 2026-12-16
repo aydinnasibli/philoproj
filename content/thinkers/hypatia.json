@@ -1,0 +1,42 @@
+{
+  "slug": "hypatia",
+  "name": "Hypatia",
+  "status": "published",
+  "era": "late-antiquity",
+  "birthYear": 360,
+  "deathYear": 415,
+  "coreBranch": "Mathematics",
+  "hookQuote": "",
+  "shortSummary": "Hypatia of Alexandria was the most renowned mathematician and Platonist teacher of her day, until a Christian mob murdered her in 415. None of her own words survive.",
+  "avatarUrl": "",
+  "networkX": 50,
+  "networkY": 36,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Mathematics and philosophy are two roads to the same understanding.",
+    "Following Plotinus, the soul rises toward the One through reason and virtue.",
+    "Wisdom can be taught to anyone who seeks it, pagan or Christian.",
+    "Careful editing and commentary keep the knowledge of the past alive.",
+    "Learning brings public influence, and with it political danger."
+  ],
+  "biography": [
+    "Hypatia was the daughter of Theon, a mathematician and astronomer who taught in Alexandria and produced editions of Euclid's Elements and of Ptolemy's astronomical works. Her birth date is unknown; modern estimates range from about 350 to 370. She was educated by her father and came to surpass him.",
+    "She led a school of philosophy in Alexandria in the Platonist tradition of Plotinus, lecturing on Plato, Aristotle and mathematics to students from across the eastern Mediterranean, pagan and Christian alike. One of them, Synesius of Cyrene, later a bishop, wrote her letters that survive; he calls her ‘mother, sister, teacher, benefactor’ and asks her help in making an astrolabe and a hydroscope.",
+    "Ancient sources say she wrote commentaries on Diophantus' Arithmetica and on Apollonius' Conics, and Theon's commentary on Ptolemy's Almagest notes that its text was revised by ‘the philosopher Hypatia, my daughter’. None of her writings survive under her own name, though scholars believe parts of the surviving texts preserve her work.",
+    "She was famous for her learning and her self-command, and for her public standing: magistrates consulted her, and she moved freely among the city's leading men. That influence drew her into a bitter feud between Orestes, the Roman prefect of Egypt, and Cyril, the bishop of Alexandria, and rumour spread that she was preventing their reconciliation.",
+    "In March 415 a Christian mob led by a man named Peter seized her from her carriage, dragged her into a church and killed her. The church historian Socrates Scholasticus, himself a Christian, condemned the murder as a disgrace. Since the Enlightenment she has become a symbol of reason against fanaticism and of women in science — though many popular stories and quotations attributed to her are later inventions."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on Diophantus' Arithmetica",
+      "year": 0,
+      "synopsis": "Listed among her works by the Byzantine encyclopedia, the Suda. Lost — though parts of the surviving Greek books of the Arithmetica may carry her notes."
+    },
+    {
+      "title": "Revision of Ptolemy's Almagest",
+      "year": 0,
+      "synopsis": "Her father's commentary on the third book of Ptolemy's astronomy says its text was revised by ‘the philosopher Hypatia, my daughter’."
+    }
+  ]
+}

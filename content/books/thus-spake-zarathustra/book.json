@@ -1,0 +1,347 @@
+{
+  "slug": "thus-spake-zarathustra",
+  "thinker": "nietzsche",
+  "title": "Thus Spake Zarathustra",
+  "translator": "Thomas Common",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1998",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction by Mrs Forster-Nietzsche"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "Zarathustra’s Prologue"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "I. The Three Metamorphoses"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "II. The Academic Chairs of Virtue"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "III. Backworldsmen"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "IV. The Despisers of the Body"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "V. Joys and Passions"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "VI. The Pale Criminal"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "VII. Reading and Writing"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "VIII. The Tree on the Hill"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "IX. The Preachers of Death"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "X. War and Warriors"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XI. The New Idol"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XII. The Flies in the Market-place"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XIII. Chastity"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XIV. The Friend"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XV. The Thousand and One Goals"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XVI. Neighbour-love"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XVII. The Way of the Creating One"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XVIII. Old and Young Women"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XIX. The Bite of the Adder"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XX. Child and Marriage"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XXI. Voluntary Death"
+    },
+    {
+      "part": "First Part. Zarathustra’s Discourses",
+      "title": "XXII. The Bestowing Virtue"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXIII. The Child with the Mirror"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXIV. In the Happy Isles"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXV. The Pitiful"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXVI. The Priests"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXVII. The Virtuous"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXVIII. The Rabble"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXIX. The Tarantulas"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXX. The Famous Wise Ones"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXI. The Night-song"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXII. The Dance-song"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXIII. The Grave-song"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXIV. Self-surpassing"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXV. The Sublime Ones"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXVI. The Land of Culture"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXVII. Immaculate Perception"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXVIII. Scholars"
+    },
+    {
+      "part": "Second Part",
+      "title": "XXXIX. Poets"
+    },
+    {
+      "part": "Second Part",
+      "title": "XL. Great Events"
+    },
+    {
+      "part": "Second Part",
+      "title": "XLI. The Soothsayer"
+    },
+    {
+      "part": "Second Part",
+      "title": "XLII. Redemption"
+    },
+    {
+      "part": "Second Part",
+      "title": "XLIII. Manly Prudence"
+    },
+    {
+      "part": "Second Part",
+      "title": "XLIV. The Stillest Hour"
+    },
+    {
+      "part": "Third Part",
+      "title": "XLV. The Wanderer"
+    },
+    {
+      "part": "Third Part",
+      "title": "XLVI. The Vision and the Enigma"
+    },
+    {
+      "part": "Third Part",
+      "title": "XLVII. Involuntary Bliss"
+    },
+    {
+      "part": "Third Part",
+      "title": "XLVIII. Before Sunrise"
+    },
+    {
+      "part": "Third Part",
+      "title": "XLIX. The Bedwarfing Virtue"
+    },
+    {
+      "part": "Third Part",
+      "title": "L. On the Olive-mount"
+    },
+    {
+      "part": "Third Part",
+      "title": "LI. On Passing-by"
+    },
+    {
+      "part": "Third Part",
+      "title": "LII. The Apostates"
+    },
+    {
+      "part": "Third Part",
+      "title": "LIII. The Return Home"
+    },
+    {
+      "part": "Third Part",
+      "title": "LIV. The Three Evil Things"
+    },
+    {
+      "part": "Third Part",
+      "title": "LV. The Spirit of Gravity"
+    },
+    {
+      "part": "Third Part",
+      "title": "LVI. Old and New Tables"
+    },
+    {
+      "part": "Third Part",
+      "title": "LVII. The Convalescent"
+    },
+    {
+      "part": "Third Part",
+      "title": "LVIII. The Great Longing"
+    },
+    {
+      "part": "Third Part",
+      "title": "LIX. The Second Dance-song"
+    },
+    {
+      "part": "Third Part",
+      "title": "LX. The Seven Seals"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXI. The Honey Sacrifice"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXII. The Cry of Distress"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXIII. Talk with the Kings"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXIV. The Leech"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXV. The Magician"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXVI. Out of Service"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXVII. The Ugliest Man"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXVIII. The Voluntary Beggar"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXIX. The Shadow"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXX. Noontide"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXI. The Greeting"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXII. The Supper"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXIII. The Higher Man"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXIV. The Song of Melancholy"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXV. Science"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXVI. Among Daughters of the Desert"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXVII. The Awakening"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXVIII. The Ass-festival"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXIX. The Drunken Song"
+    },
+    {
+      "part": "Fourth and Last Part",
+      "title": "LXXX. The Sign"
+    },
+    {
+      "part": "",
+      "title": "Appendix: Notes by Anthony M. Ludovici (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Appendix: Notes by Anthony M. Ludovici (2 of 2)"
+    }
+  ]
+}

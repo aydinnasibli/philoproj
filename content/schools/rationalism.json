@@ -1,0 +1,39 @@
+{
+  "slug": "rationalism",
+  "title": "Rationalism",
+  "status": "published",
+  "eraRange": "c. 1637 – 1716",
+  "startYear": 1637,
+  "tagline": "Reason before experience",
+  "networkX": 57.833332,
+  "networkY": 60,
+  "members": [
+    {
+      "thinker": "descartes",
+      "key": true
+    },
+    {
+      "thinker": "spinoza",
+      "key": true
+    },
+    {
+      "thinker": "leibniz",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "critical-philosophy"
+  ],
+  "coreIdeas": [
+    "Reason, not the senses, is the chief source of knowledge.",
+    "Some ideas and truths are innate, known independently of experience.",
+    "Mathematics is the model of certain knowledge.",
+    "Reality has a rational structure that thought can grasp.",
+    "Nothing exists or happens without a reason."
+  ],
+  "description": [
+    "Rationalism is the name given to the philosophy of Descartes, Spinoza and Leibniz, the great system-builders of the seventeenth century. Inspired by the certainty of mathematics, they held that reason, not the senses, is the chief source of knowledge, and that the structure of reality can be grasped by thought.",
+    "The rationalists believed in innate ideas — concepts such as God, substance and cause that the mind does not take from experience — and in truths that can be known a priori. Descartes rebuilt knowledge on the certainty of ‘I think, therefore I am’; Spinoza set out his Ethics like Euclid's geometry; Leibniz grounded everything in the principles of contradiction and sufficient reason.",
+    "Their systems differed sharply: for Descartes there are two kinds of substance, mind and matter; for Spinoza only one, God or Nature; for Leibniz infinitely many monads. Their opponents, the empiricists, argued that all knowledge comes from experience. Kant's Critique of Pure Reason set out to settle the dispute between the two camps."
+  ]
+}

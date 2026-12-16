@@ -1,0 +1,59 @@
+{
+  "slug": "the-first-philosophers",
+  "title": "The First Philosophers",
+  "status": "published",
+  "description": "How a handful of Greeks in the sixth and fifth centuries BC stopped explaining the world by myth and started asking what it is made of — and whether change is even possible.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 35,
+  "tags": [
+    "Ancient Greece",
+    "Metaphysics"
+  ],
+  "steps": [
+    {
+      "type": "reading",
+      "title": "From myth to reason",
+      "description": "What changed in Miletus around 600 BC.",
+      "content": [
+        "Before philosophy, the Greeks explained thunder, earthquakes and the seasons through the gods of Homer and Hesiod. Around 600 BC, in the trading city of Miletus, a few thinkers began to ask a different kind of question: what is everything made of, and by what natural process does it change?",
+        "Their answers — water, the boundless, number, fire — now sound strange. What lasted was the method: explanations offered openly, for others to test, criticise and improve."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "thales",
+      "title": "Everything is water",
+      "description": "The first philosopher and his single principle."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "anaximander",
+      "title": "The boundless",
+      "description": "Thales' pupil goes beyond any familiar element."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "pythagoras",
+      "title": "All is number",
+      "description": "Mathematics, music and the immortal soul."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "heraclitus",
+      "title": "Everything flows",
+      "description": "Change and the hidden logos."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "parmenides",
+      "title": "Nothing changes",
+      "description": "A poem that argues change is impossible."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "anaxagoras",
+      "title": "Mind sets things in order",
+      "description": "Philosophy arrives in Athens."
+    }
+  ]
+}

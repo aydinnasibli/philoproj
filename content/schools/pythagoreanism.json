@@ -1,0 +1,30 @@
+{
+  "slug": "pythagoreanism",
+  "title": "Pythagoreanism",
+  "status": "published",
+  "eraRange": "c. 530 – 350 BC",
+  "startYear": -530,
+  "tagline": "Number, harmony & the soul",
+  "networkX": 2,
+  "networkY": 74,
+  "members": [
+    {
+      "thinker": "pythagoras",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "platonism"
+  ],
+  "coreIdeas": [
+    "Number and proportion are the principles of all things.",
+    "Musical harmony reveals the mathematical order of the cosmos.",
+    "The soul is immortal and is reborn in other bodies.",
+    "Philosophy is a disciplined way of life shared with others."
+  ],
+  "description": [
+    "Pythagoreanism began with the community Pythagoras founded at Croton in southern Italy around 530 BC — a brotherhood that was at once a school, a religious order and, for a time, a political party. Members shared their property, followed rules about diet and conduct, and kept the master's teachings secret.",
+    "Two strands ran through it. One was religious: the soul is immortal, passes through many bodies, and must be purified by a disciplined life. The other was mathematical: the discovery that musical harmonies correspond to simple ratios of whole numbers led to the conviction that number is the key to the order of the cosmos. Later Pythagoreans such as Philolaus and Archytas developed these ideas in astronomy, music and geometry.",
+    "The communities were violently broken up in the fifth century BC, but Pythagorean ideas passed to Plato, whose Timaeus builds the world from mathematical forms, and revived under the Roman Empire as Neopythagoreanism. Kepler's search for the harmony of the planets carried the same dream into modern science."
+  ]
+}

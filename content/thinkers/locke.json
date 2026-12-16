@@ -1,0 +1,65 @@
+{
+  "slug": "locke",
+  "name": "John Locke",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1632,
+  "deathYear": 1704,
+  "coreBranch": "Epistemology",
+  "hookQuote": "No man's knowledge here can go beyond his experience.",
+  "shortSummary": "Locke argued that all our ideas come from experience and that government rests on the consent of the governed — founding British empiricism and modern liberalism.",
+  "avatarUrl": "/media/portraits/locke-NHzQTwRY9EVY5Blz3l8dA0LnMZIovq.jpg",
+  "networkX": 64.666664,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "hume",
+      "strength": "strong"
+    },
+    {
+      "thinker": "wollstonecraft",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The mind begins as blank paper; all our ideas come from experience.",
+    "Some qualities are in things (shape, motion); others are effects in us (colour, taste).",
+    "A person stays the same person through continuity of consciousness and memory.",
+    "Government rests on the consent of the governed and exists to protect natural rights.",
+    "The state should tolerate differences of religious belief."
+  ],
+  "biography": [
+    "John Locke was born on 29 August 1632 at Wrington in Somerset, the son of a country lawyer who fought for Parliament in the Civil War. He was educated at Westminster School and Christ Church, Oxford, where he found the scholastic curriculum tedious and turned instead to Descartes, experimental science and medicine, working with the chemist Robert Boyle.",
+    "In 1667 he joined the household of Anthony Ashley Cooper, later Earl of Shaftesbury, as physician and adviser, and supervised an operation that saved his patron's life. Through Shaftesbury he was drawn into politics and the campaign to exclude the Catholic heir, James, from the throne. When Shaftesbury fell and fled abroad, Locke came under suspicion too, and in 1683 he went into exile in the Netherlands.",
+    "He came home in 1689, after the Glorious Revolution had brought William and Mary to the throne, and within a year published the works that made him famous: An Essay Concerning Human Understanding, the Two Treatises of Government (anonymously) and A Letter Concerning Toleration.",
+    "The Essay rejects innate ideas. At birth the mind is ‘white paper, void of all characters’, and all our ideas come from experience — from sensation of the world outside and reflection on the workings of our own minds. Locke distinguished primary qualities, such as shape and motion, which are really in objects, from secondary qualities, such as colour and taste, which are powers in objects to produce sensations in us. He also gave an influential account of personal identity as continuity of consciousness.",
+    "In the Second Treatise, people in a state of nature have natural rights to life, liberty and property, and set up governments by consent to protect them; a government that violates those rights may rightly be resisted. These ideas shaped the American Declaration of Independence. Locke spent his last years at Oates in Essex, in the home of his friend the philosopher Damaris Masham, and died there on 28 October 1704."
+  ],
+  "importantWorks": [
+    {
+      "title": "A Letter Concerning Toleration",
+      "year": 1689,
+      "synopsis": "The state's business is civil goods, not souls: governments should tolerate differences of religion that pose no threat to public order."
+    },
+    {
+      "title": "An Essay Concerning Human Understanding",
+      "year": 1689,
+      "synopsis": "Against innate ideas: everything in the mind comes from sensation and reflection — the founding work of British empiricism.",
+      "excerpt": "Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished? Whence comes it by that vast store which the busy and boundless fancy of man has painted on it with an almost endless variety? Whence has it all the MATERIALS of reason and knowledge? To this I answer, in one word, from EXPERIENCE.",
+      "url": "https://www.gutenberg.org/ebooks/10615",
+      "text": "essay-concerning-human-understanding"
+    },
+    {
+      "title": "Two Treatises of Government",
+      "year": 1689,
+      "synopsis": "Natural rights to life, liberty and property, government by consent, and the right to resist a ruler who betrays that trust.",
+      "url": "https://www.gutenberg.org/ebooks/7370"
+    },
+    {
+      "title": "Some Thoughts Concerning Education",
+      "year": 1693,
+      "synopsis": "Practical advice on raising a child: form good habits early, teach through curiosity, and build character before learning."
+    }
+  ]
+}

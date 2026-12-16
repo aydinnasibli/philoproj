@@ -1,0 +1,41 @@
+{
+  "slug": "thales",
+  "name": "Thales of Miletus",
+  "status": "published",
+  "era": "pre-socratic",
+  "birthYear": -624,
+  "deathYear": -546,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "All things are full of gods.",
+  "shortSummary": "Often called the first philosopher, Thales of Miletus explained the world through a natural principle — water — rather than through stories about the gods.",
+  "avatarUrl": "",
+  "networkX": 6,
+  "networkY": 30,
+  "taught": [
+    {
+      "thinker": "anaximander",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "pythagoras",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Look for natural causes, not mythical ones, to explain how the world works.",
+    "Behind the variety of things there may be one underlying principle — for Thales, water.",
+    "The world itself is alive with power: ‘all things are full of gods’.",
+    "Knowledge can be practical: geometry measures pyramids, astronomy predicts eclipses.",
+    "A theory offered for others to criticise is the start of a tradition of inquiry."
+  ],
+  "biography": [
+    "Thales lived in Miletus, a wealthy Greek trading city on the coast of Ionia, in what is now western Turkey. Miletus traded with Egypt, Phoenicia and Babylon, and Thales seems to have learned from all of them: ancient writers say he travelled to Egypt, brought geometry back to Greece, and measured the height of the pyramids from the length of their shadows.",
+    "Herodotus reports that he foretold an eclipse of the sun that halted a battle between the Lydians and the Medes, an event usually dated to 28 May 585 BC. Other stories show him as a practical man. Aristotle tells how, mocked for his poverty, Thales foresaw a large olive harvest, hired every olive press around Miletus and Chios in advance, and made a fortune — to show that philosophers could be rich if they cared to be. Plato tells the opposite tale, of Thales falling into a well while gazing at the stars.",
+    "He left no writings, and much of what is told about him is legend. Our main source is Aristotle, who named him the founder of natural philosophy because he held that water is the origin of all things and that the earth floats on water like a log. Aristotle guessed that Thales reached this view by noticing that all living things are nourished by moisture and that seeds are moist.",
+    "Aristotle also reports that Thales said ‘all things are full of gods’, and that the magnet has a soul because it moves iron. These sayings suggest that he saw nature itself as alive and active, rather than pushed about from outside by the Olympian gods.",
+    "What mattered most was less his answer than his kind of question. By looking for a single natural principle behind all change, and offering it for others to argue with, Thales began the inquiry that his fellow Milesians Anaximander and Anaximenes carried on — the inquiry that became Greek philosophy and science. Later Greeks counted him first among the Seven Sages."
+  ],
+  "importantWorks": []
+}
