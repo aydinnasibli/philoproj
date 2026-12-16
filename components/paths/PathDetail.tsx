@@ -79,18 +79,6 @@ export default function PathDetail({
             ))}
           </div>
         )}
-        {/* The path drawn across the home map. Phones show a list there instead of the map, so it is left out. */}
-        <Link
-          href={`/?path=${encodeURIComponent(path.slug)}`}
-          className="hidden md:inline-flex items-center gap-2.5 mt-6 h-11 px-[18px] rounded-xs border border-zinc-950/15 dark:border-stone-100/15 font-sans text-sm text-zinc-900 dark:text-stone-100 no-underline whitespace-nowrap transition-colors duration-200 hover:border-zinc-950/28 hover:bg-stone-50 dark:hover:border-stone-100/30 dark:hover:bg-stone-800"
-        >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
-            <path d="M2 12h20" />
-          </svg>
-          View on the map
-        </Link>
       </div>
 
       {/* Progress bar */}

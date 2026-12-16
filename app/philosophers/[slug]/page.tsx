@@ -334,7 +334,7 @@ export default async function PhilosopherPage({ params }: Props) {
                 Add a note
               </Link>
               <ShareButton slug={p.slug} name={p.name} className="btn ghost" />
-              <Link className="btn ghost" href={`/?focus=${encodeURIComponent(p.slug)}`}>
+              <Link className="btn ghost" href={`/network?thinker=${encodeURIComponent(p.slug)}`}>
                 <Globe size={16} strokeWidth={1.6} aria-hidden="true" />
                 See on the map
               </Link>

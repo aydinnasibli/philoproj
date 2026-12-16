@@ -1,0 +1,354 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { lastName } from "@/lib/thinker-names";
+
+/* The home page: one great face made of every philosopher's portrait. Each tile is a portrait, picked
+ * for how light or dark it is and washed with the colour of that spot on the face. A lens under the
+ * pointer swells the tiles so their faces can be seen. Every few seconds the tiles turn over and set
+ * themselves into the next face. Drawn on one canvas. */
+
+export type MosaicThinker = { slug: string; name: string; avatarUrl: string; hookQuote: string };
+
+/** The faces the mosaic draws, with the head-and-shoulders part of each portrait
+ *  (left, top and width as shares of the picture; the height is 1.25 × the width). */
+const FACES: { slug: string; box: [number, number, number] }[] = [
+  { slug: "kant", box: [0.12, 0.02, 0.72] },
+  { slug: "socrates", box: [0.12, 0, 0.8] },
+  { slug: "de-beauvoir", box: [0.12, 0.04, 0.8] },
+  { slug: "nietzsche", box: [0.14, 0.04, 0.72] },
+  { slug: "plato", box: [0.08, 0, 0.86] },
+  { slug: "hume", box: [0.16, 0, 0.7] },
+];
+
+const TW = 40, TH = 50; // a tile in the atlas
+const HOLD_MS = 9000; // how long each face stays
+const SPREAD = "((min-width: 760px) and (min-aspect-ratio: 7/5))"; // keep in step with @custom-variant spread
+const img = (url: string, w: number) => `/_next/image?url=${encodeURIComponent(url)}&w=${w}&q=75`;
+const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
+
+type Cell = { tile: number; col: string; delay: number };
+
+function loadImage(src: string): Promise<HTMLImageElement | null> {
+  return new Promise((resolve) => {
+    const im = new Image();
+    im.decoding = "async";
+    im.onload = () => resolve(im);
+    im.onerror = () => resolve(null);
+    im.src = src;
+  });
+}
+
+export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) {
+  const router = useRouter();
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const tipRef = useRef<HTMLDivElement>(null);
+  const headRef = useRef<HTMLDivElement>(null);
+  const footRef = useRef<HTMLDivElement>(null);
+  const pickRef = useRef<(i: number) => void>(() => {});
+  const faces = FACES.flatMap((f) => {
+    const t = thinkers.find((x) => x.slug === f.slug);
+    return t ? [{ ...f, t }] : [];
+  });
+  const [fi, setFi] = useState(0);
+  const face = faces[fi] ?? faces[0];
+  const tiles = thinkers.filter((t) => t.avatarUrl);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    const tip = tipRef.current;
+    if (!canvas || !tip || !faces.length || !tiles.length) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let alive = true;
+
+    // ── The atlas: every portrait as a small tile, with its average brightness ──
+    const atlas = document.createElement("canvas");
+    atlas.width = TW * 10;
+    atlas.height = TH * Math.ceil(tiles.length / 10);
+    const actx = atlas.getContext("2d", { willReadFrequently: true });
+    const lum: number[] = tiles.map(() => 128);
+    let order: number[] = [];
+    let ready = false;
+
+    let W = 0, H = 0, dpr = 1, cols = 0, rows = 0, cell = 10, ox = 0, oy = 0;
+    let cur: Cell[] | null = null, prev: Cell[] | null = null, t0 = 0, index = 0;
+    let mx = -1e4, my = -1e4, lensK = 0, raf = 0, timer = 0;
+    const targets = new Map<string, Promise<HTMLImageElement | null>>();
+
+    const size = () => {
+      const r = canvas.getBoundingClientRect();
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      W = r.width;
+      H = r.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      // Same rule as the `spread` variant in globals.css, so text and face agree.
+      const narrow = !window.matchMedia(SPREAD).matches;
+      if (narrow) {
+        const faceH = H * 0.62;
+        cell = Math.max(7, Math.round(faceH / 52));
+        cols = Math.floor(Math.min(faceH * 0.78, W) / cell);
+        rows = Math.floor(faceH / (cell * 1.25));
+        ox = (W - cols * cell) / 2;
+        oy = H * 0.2;
+      } else {
+        // Fit the face in the room right of the text column.
+        const textRight = Math.max(
+          headRef.current?.getBoundingClientRect().right ?? 0,
+          footRef.current?.getBoundingClientRect().right ?? 0,
+        ) - r.left + 24;
+        const room = W - textRight - W * 0.04;
+        const faceW = Math.min(H * 0.96 * 0.78, room);
+        const faceH = faceW / 0.78;
+        cell = Math.max(7, Math.round(faceH / 76));
+        cols = Math.floor(faceW / cell);
+        rows = Math.floor(faceH / (cell * 1.25));
+        const gw = cols * cell;
+        ox = Math.max(textRight, Math.min(W - gw - W * 0.04, W * 0.62 - gw / 2));
+        oy = (H - rows * cell * 1.25) / 2;
+      }
+    };
+
+    // ── A face becomes a grid of cells; each takes the portrait closest to its brightness ──
+    const grid = async (k: number): Promise<Cell[] | null> => {
+      const f = faces[k];
+      if (!targets.has(f.slug)) targets.set(f.slug, loadImage(img(f.t.avatarUrl, 640)));
+      const im = await targets.get(f.slug)!;
+      if (!im || !cols || !rows) return null;
+      const g = document.createElement("canvas");
+      g.width = cols;
+      g.height = rows;
+      const gctx = g.getContext("2d", { willReadFrequently: true });
+      if (!gctx) return null;
+      const [bl, bt, bw] = f.box;
+      const sw = im.naturalWidth * bw;
+      const sh = Math.min(sw * 1.25, im.naturalHeight * (1 - bt));
+      gctx.drawImage(im, im.naturalWidth * bl, im.naturalHeight * bt, sw, sh, 0, 0, cols, rows);
+      const d = gctx.getImageData(0, 0, cols, rows).data;
+      const out: Cell[] = [];
+      const cx = cols / 2, cy = rows * 0.4;
+      for (let j = 0; j < cols * rows; j++) {
+        const r = d[j * 4], gg = d[j * 4 + 1], b = d[j * 4 + 2];
+        const L = 0.3 * r + 0.59 * gg + 0.11 * b;
+        let lo = 0, hi = order.length - 1;
+        while (lo < hi) {
+          const m = (lo + hi) >> 1;
+          if (lum[order[m]] < L) lo = m + 1; else hi = m;
+        }
+        const pickAt = clamp(lo + Math.floor(Math.random() * 7) - 3, 0, order.length - 1);
+        const x = j % cols, y = Math.floor(j / cols);
+        out.push({ tile: order[pickAt], col: `rgb(${r},${gg},${b})`, delay: Math.hypot(x - cx, (y - cy) * 1.1) * 22 + Math.random() * 160 });
+      }
+      return out;
+    };
+
+    const pick = async (k: number) => {
+      index = (k + faces.length) % faces.length;
+      setFi(index);
+      window.clearTimeout(timer);
+      if (!ready) return;
+      size();
+      const g = await grid(index);
+      if (!alive || !g) return;
+      prev = cur;
+      cur = g;
+      t0 = performance.now();
+      if (!reduce) timer = window.setTimeout(() => pick(index + 1), HOLD_MS);
+    };
+    pickRef.current = (k: number) => void pick(k);
+
+    Promise.all(
+      tiles.map(async (t, i) => {
+        const im = await loadImage(img(t.avatarUrl, 96));
+        if (!im || !actx) return;
+        const x = (i % 10) * TW, y = Math.floor(i / 10) * TH;
+        // Cover the tile, keeping the top of the picture (where the face usually is).
+        const s = Math.max(TW / im.naturalWidth, TH / im.naturalHeight);
+        const w = TW / s, h = TH / s;
+        actx.drawImage(im, (im.naturalWidth - w) / 2, (im.naturalHeight - h) * 0.15, w, h, x, y, TW, TH);
+        const data = actx.getImageData(x, y, TW, TH).data;
+        let sum = 0;
+        for (let p = 0; p < data.length; p += 4) sum += 0.3 * data[p] + 0.59 * data[p + 1] + 0.11 * data[p + 2];
+        lum[i] = sum / (data.length / 4);
+      }),
+    ).then(() => {
+      if (!alive) return;
+      order = tiles.map((_, i) => i).sort((a, b) => lum[a] - lum[b]);
+      ready = true;
+      void pick(index);
+    });
+
+    // ── Drawing ──
+    const drawTile = (c: Cell, x: number, y: number, w: number, h: number) => {
+      const i = c.tile;
+      ctx.globalAlpha = 1;
+      ctx.drawImage(atlas, (i % 10) * TW, Math.floor(i / 10) * TH, TW, TH, x, y, w, h);
+      ctx.globalAlpha = 0.6;
+      ctx.fillStyle = c.col;
+      ctx.fillRect(x, y, w, h);
+    };
+    const frame = (now: number) => {
+      raf = requestAnimationFrame(frame);
+      if (!cur) return;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      const ch = cell * 1.25, el = now - t0;
+      const R = Math.max(110, cell * 9);
+      lensK += ((mx > -1e3 ? 1 : 0) - lensK) * 0.12;
+      const near: [number, number][] = [];
+      for (let k = 0; k < cur.length; k++) {
+        const x = ox + (k % cols) * cell, y = oy + Math.floor(k / cols) * ch;
+        const d = Math.hypot(x + cell / 2 - mx, y + ch / 2 - my);
+        if (lensK > 0.02 && d < R) { near.push([k, d]); continue; }
+        // Turning over: the old tile folds away, the new one opens.
+        const p = reduce || !prev ? 1 : clamp((el - cur[k].delay) / 420, 0, 1);
+        if (p < 0.5 && prev && prev[k]) {
+          const s = 1 - p * 2;
+          drawTile(prev[k], x, y + (ch * (1 - s)) / 2, cell - 1, ch * s - 1);
+        } else {
+          const s = prev ? (p - 0.5) * 2 : 1;
+          drawTile(cur[k], x, y + (ch * (1 - s)) / 2, cell - 1, ch * s - 1);
+        }
+      }
+      // The lens: tiles under the pointer swell, nearest on top.
+      near.sort((a, b) => b[1] - a[1]);
+      for (const [k, d] of near) {
+        const x = ox + (k % cols) * cell + cell / 2, y = oy + Math.floor(k / cols) * ch + ch / 2;
+        const q = 1 - d / R, m = 1 + lensK * 2.6 * q * q;
+        const px = mx + (x - mx) * (1 + lensK * 0.9 * q), py = my + (y - my) * (1 + lensK * 0.9 * q);
+        const w = (cell - 1) * m, h = (ch - 1) * m;
+        drawTile(cur[k], px - w / 2, py - h / 2, w, h);
+        if (q > 0.6) {
+          ctx.globalAlpha = 0.5 * lensK;
+          ctx.strokeStyle = "#100d0b";
+          ctx.strokeRect(px - w / 2, py - h / 2, w, h);
+        }
+      }
+      ctx.globalAlpha = 1;
+    };
+    raf = requestAnimationFrame(frame);
+
+    // ── Pointer: the lens, the name under it, and a click to meet them ──
+    const tileAt = (x: number, y: number) => {
+      const c = Math.floor((x - ox) / cell), r = Math.floor((y - oy) / (cell * 1.25));
+      if (!cur || c < 0 || r < 0 || c >= cols || r >= rows) return -1;
+      return cur[r * cols + c]?.tile ?? -1;
+    };
+    const onMove = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" && e.buttons === 0) return;
+      const b = canvas.getBoundingClientRect();
+      mx = e.clientX - b.left;
+      my = e.clientY - b.top;
+      const i = tileAt(mx, my);
+      if (i >= 0) {
+        tip.textContent = tiles[i].name;
+        tip.style.left = `${mx}px`;
+        tip.style.top = `${my - (e.pointerType === "mouse" ? 20 : 70)}px`;
+        tip.style.opacity = "1";
+        canvas.style.cursor = "pointer";
+      } else {
+        tip.style.opacity = "0";
+        canvas.style.cursor = "default";
+      }
+    };
+    const onLeave = () => {
+      mx = my = -1e4;
+      tip.style.opacity = "0";
+    };
+    const onDown = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") onMove(e);
+    };
+    const onUp = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") onLeave();
+    };
+    const onClick = (e: MouseEvent) => {
+      const b = canvas.getBoundingClientRect();
+      const i = tileAt(e.clientX - b.left, e.clientY - b.top);
+      if (i >= 0 && (e as PointerEvent).pointerType !== "touch") router.push(`/philosophers/${tiles[i].slug}`);
+    };
+    const onResize = () => { if (ready) void pick(index); };
+    canvas.addEventListener("pointermove", onMove);
+    canvas.addEventListener("pointerleave", onLeave);
+    canvas.addEventListener("pointerdown", onDown);
+    canvas.addEventListener("pointerup", onUp);
+    canvas.addEventListener("pointercancel", onUp);
+    canvas.addEventListener("click", onClick);
+    const ro = new ResizeObserver(onResize);
+    ro.observe(canvas);
+
+    return () => {
+      alive = false;
+      cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
+      ro.disconnect();
+      canvas.removeEventListener("pointermove", onMove);
+      canvas.removeEventListener("pointerleave", onLeave);
+      canvas.removeEventListener("pointerdown", onDown);
+      canvas.removeEventListener("pointerup", onUp);
+      canvas.removeEventListener("pointercancel", onUp);
+      canvas.removeEventListener("click", onClick);
+    };
+    // The thinkers come from the server once; the engine is set up once per page.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  if (!face) return null;
+  const call = lastName(face.t);
+
+  return (
+    <div className="relative h-page overflow-hidden bg-[#100d0b] text-[#f2ede4]">
+      <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full touch-none" />
+
+      <div ref={headRef} className="pointer-events-none absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto top-[clamp(1.25rem,7vh,5rem)] spread:w-[min(34rem,40vw)]">
+        <h1 className="m-0 font-serif font-medium text-[clamp(2.3rem,5.4vw,5.8rem)] leading-[0.95] tracking-[-0.03em]">
+          Every face here is made of all the others
+        </h1>
+        <p className="not-spread:hidden mt-5 mb-0 max-w-[30ch] font-serif text-[clamp(1.1rem,1.35vw,1.35rem)] leading-[1.45] text-[#b9b0a2]">
+          This is {call}, set with the portraits of {tiles.length} philosophers. Move over the face to look closer.
+        </p>
+      </div>
+
+      <div ref={footRef} className="absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto bottom-[clamp(1.25rem,7vh,4rem)] spread:w-[min(30rem,40vw)]">
+        <p className="m-0 font-serif italic font-medium text-[clamp(2rem,3.2vw,3.2rem)] leading-none" aria-live="polite">
+          {face.t.name}
+        </p>
+        {face.t.hookQuote && (
+          <p className="not-spread:hidden mt-3 mb-0 max-w-[32ch] font-serif italic text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.4] text-[#cfc6b8]">
+            &ldquo;{face.t.hookQuote}&rdquo;
+          </p>
+        )}
+        <Link
+          href={`/philosophers/${face.t.slug}`}
+          className="mt-5 inline-flex items-center min-h-[46px] px-[1.4rem] rounded-full bg-[#f2ede4] text-[#15110e] font-sans text-sm no-underline transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#e9d9b4]"
+        >
+          Read about {call}
+        </Link>
+        <div className="mt-5 flex gap-1.5" role="group" aria-label="Choose a face">
+          {faces.map((f, i) => (
+            <button
+              key={f.slug}
+              type="button"
+              aria-label={f.t.name}
+              aria-pressed={i === fi}
+              onClick={() => pickRef.current(i)}
+              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-stone-800 p-0 cursor-pointer transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e9d9b4] ${i === fi ? "opacity-100 border-[#f2ede4]" : "opacity-55 border-transparent hover:opacity-85"}`}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={img(f.t.avatarUrl, 96)} alt="" className="size-full object-cover" />
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div
+        ref={tipRef}
+        aria-hidden="true"
+        className="pointer-events-none absolute -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-full border border-[#f2ede4]/20 bg-[#0c0a08]/90 px-3 py-1.5 font-serif italic text-[15px] opacity-0 transition-opacity duration-150"
+      />
+    </div>
+  );
+}

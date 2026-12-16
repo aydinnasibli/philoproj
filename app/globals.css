@@ -2,6 +2,8 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 @custom-variant touch (@media (pointer: coarse));
+/* Home mosaic: room for the text column beside the face */
+@custom-variant spread (@media ((min-width: 760px) and (min-aspect-ratio: 7/5)));
 
 /* ── Font tokens (needed for custom Google Fonts to work as Tailwind classes) ── */
 @theme {
