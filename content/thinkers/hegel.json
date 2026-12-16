@@ -6,8 +6,8 @@
   "birthYear": 1770,
   "deathYear": 1831,
   "coreBranch": "Metaphysics",
-  "hookQuote": "The owl of Minerva spreads its wings only with the falling of the dusk.",
-  "shortSummary": "Hegel saw reality as Spirit coming to know itself through history, in a dialectic where every position gives rise to its opposite and is taken up into something richer.",
+  "hookQuote": "The owl of Minerva takes its flight only when the shades of night are gathering.",
+  "shortSummary": "The German idealist who tried to grasp all of reality — nature, mind, society, art, religion and history — as one whole, developing through contradiction. His dialectic, his account of recognition and his philosophy of history shaped Marxism, existentialism and modern political thought.",
   "avatarUrl": "/media/portraits/hegel-BuKzrlfDRhVMMhO5KaYouQIoUJsEc0.jpg",
   "networkX": 76.888885,
   "networkY": 70,
@@ -22,50 +22,80 @@
       "strength": "strong"
     },
     {
+      "thinker": "russell",
+      "strength": "weak"
+    },
+    {
       "thinker": "sartre",
       "strength": "medium"
     }
   ],
   "keyTakeaways": [
-    "The true is the whole: things must be understood in their relations and development.",
-    "Thought moves dialectically — contradictions drive it on to richer positions.",
-    "Self-consciousness needs recognition from another self.",
-    "History is the progress of the consciousness of freedom.",
-    "Philosophy understands an age only as it ends: the owl of Minerva flies at dusk."
+    "‘The truth is the whole.’ Nothing — a thing, a concept, a society — is understood in isolation, but only through its relations and its development; even the Absolute is ‘essentially a result’, fully itself only at the end of a process.",
+    "Thought moves dialectically. A one-sided concept, thought through, passes into its opposite, and the contradiction is resolved in a richer concept that both cancels and preserves what came before (Aufhebung).",
+    "Reality must be grasped ‘not as Substance but as Subject as well’. Against Spinoza’s fixed substance and Kant’s unknowable things in themselves, the world is spirit coming to know itself through its own activity.",
+    "Self-consciousness depends on recognition by another. In the Phenomenology’s story of master and servant, the master wins only the recognition of someone he does not recognise, while the servant, through work, comes to a truer sense of himself.",
+    "History is ‘the progress of the consciousness of Freedom’. The ancient East knew that one is free, the Greeks and Romans that some are free, the modern world that all are free; history is the work of making that principle real in institutions.",
+    "Freedom is made real in ethical life. Abstract rights and private conscience are not enough on their own; people are concretely free in institutions — family, civil society and the state — in which they recognise their own will.",
+    "Philosophy is ‘its time apprehended in thoughts’. It cannot tell the world what it ought to be, and understands a form of life only once it has matured: the owl of Minerva flies at dusk.",
+    "Art, religion and philosophy are three forms of absolute spirit, presenting the same truth in sensuous image, in religious representation and in concepts. For the modern world, art in its highest vocation is therefore ‘a thing of the past’."
   ],
   "biography": [
-    "Georg Wilhelm Friedrich Hegel was born in Stuttgart on 27 August 1770, the son of a civil servant. At the Protestant seminary in Tübingen he shared rooms with the future philosopher Schelling and the poet Friedrich Hölderlin; the three friends celebrated the French Revolution and dreamed of a renewal of German culture.",
-    "He worked as a private tutor in Bern and Frankfurt, and in 1801 joined Schelling at the University of Jena. He finished the Phenomenology of Spirit there in October 1806, as Napoleon defeated the Prussians outside the town; he wrote to a friend that he had seen ‘the Emperor — this world-soul — riding out of the city’. With the university closed, he edited a newspaper in Bamberg, then spent eight years as headmaster of a grammar school in Nuremberg, where he wrote the Science of Logic.",
-    "After two years as professor at Heidelberg, he was called in 1818 to the chair of philosophy in Berlin, the most prestigious in Germany. His lectures on the philosophy of history, art, religion and the history of philosophy drew large audiences, and were published from students' notes after his death. He died in Berlin on 14 November 1831, probably of cholera.",
-    "Hegel's philosophy is a system of the whole. Reality is Spirit (Geist) — reason working itself out in nature, in human minds and in history — and ‘the true is the whole’. Thought moves dialectically: any partial position, pressed to its limits, produces contradictions that drive it into a richer one, which preserves what was true in what came before. The Phenomenology traces this path of consciousness, including the famous struggle of master and slave, in which self-consciousness discovers that it needs recognition from another.",
-    "History, he said, is ‘the progress of the consciousness of freedom’, and the modern state is where freedom becomes real. After his death his followers split into conservative ‘Right Hegelians’ and radical ‘Young Hegelians’, among them Feuerbach and Marx. Kierkegaard defined himself against him, and his ideas shaped existentialism, Marxism and modern theories of recognition and history."
+    "Georg Wilhelm Friedrich Hegel was born on 27 August 1770 in Stuttgart, capital of the Duchy of Württemberg, the son of Georg Ludwig Hegel, a secretary in the duke’s revenue office. His mother died when he was thirteen. At the Stuttgart gymnasium he read the classics and the writers of the German Enlightenment. In October 1788 he entered the Protestant seminary at Tübingen, where he studied philosophy and then theology until 1793 and became close friends with the poet Friedrich Hölderlin and the younger philosopher Friedrich Schelling. The three welcomed the French Revolution.",
+    "After graduating he worked as a family tutor, in Bern from 1793 to 1796 and, through Hölderlin, in Frankfurt from 1797, writing unpublished essays on religion and society. His father died in 1799, and in January 1801 he joined Schelling at the University of Jena as an unsalaried lecturer, published The Difference between Fichte’s and Schelling’s System of Philosophy (1801), and edited the Critical Journal of Philosophy with him in 1802–03, which left him long regarded as Schelling’s follower. He became an extraordinary professor in 1805.",
+    "He finished the Phenomenology of Spirit in October 1806, as Napoleon’s army defeated the Prussians outside Jena on the 14th; the day before, he wrote to his friend Niethammer that he had seen the Emperor, ‘this world-soul’, riding through the town. The book appeared in 1807. Schelling took a barb in its preface as aimed at him, and their friendship ended. In February 1807 his landlady, Christiana Burkhardt, bore him a son, Ludwig. With the university in disarray he edited a newspaper in Bamberg, and from late 1808 to 1816 was headmaster of a gymnasium in Nuremberg, where he also taught philosophy. In 1811 he married Marie von Tucher, the daughter of a Nuremberg senator; they had two sons who survived. In Nuremberg he published the Science of Logic (1812–16).",
+    "In 1816 he became professor at Heidelberg, where he published the Encyclopaedia of the Philosophical Sciences (1817), an outline of his whole system for his students. In 1818 he took the chair of philosophy at Berlin, vacant since Fichte’s death in 1814 and the most prestigious in Germany. There he published the Elements of the Philosophy of Right (1820) and lectured on the philosophy of history, art, religion and the history of philosophy to large audiences. He was rector of the university in 1829–30. He died in Berlin on 14 November 1831, officially of cholera, though possibly of another stomach illness, and was buried next to Fichte. His lectures were published after his death from his own notes and his students’ transcripts.",
+    "Hegel began from the problems left by Kant, Fichte and Schelling. Everything, he wrote, depends on grasping the truth ‘not as Substance but as Subject as well’: reality is not a fixed thing behind appearances but spirit (Geist) coming to know itself through its own activity, and ‘the truth is the whole’, reached only at the end of a development. Thought moves dialectically: a one-sided position, thought through, turns into its opposite, and the conflict is resolved in a richer position that both cancels and preserves the earlier ones. The Phenomenology traces this path of consciousness from simple sense-certainty to ‘absolute knowing’, through famous episodes such as the struggle of master and servant, the ‘unhappy consciousness’ and the Terror of the French Revolution.",
+    "The Science of Logic develops the basic categories of thought from the emptiest: pure being, thought without any determination, proves indistinguishable from nothing, and the truth of both is becoming. The Encyclopaedia sets this logic before a philosophy of nature and a philosophy of spirit, which runs from the individual mind through law, morality and social life to art, religion and philosophy. The Philosophy of Right argues that freedom becomes concrete in ‘ethical life’ — family, civil society and the state — and its preface holds that ‘what is rational is real; and what is real is rational’. The lectures on history present world history as ‘the progress of the consciousness of Freedom’.",
+    "After his death his followers split into a conservative right and a radical left; from the left, Ludwig Feuerbach and Karl Marx turned his dialectic into a materialist critique of religion and society. In 1841 the Prussian government brought Schelling to Berlin, reputedly to counter Hegel’s influence, and Kierkegaard, who heard those lectures, made his own work a protest against Hegel’s system. Hegelian idealism faded in Germany after 1848 but revived in Britain with T. H. Green and F. H. Bradley, against whom Bertrand Russell and G. E. Moore founded analytic philosophy. In France, Alexandre Kojève’s lectures of the 1930s shaped Jean Hyppolite, Sartre and Lacan, and Hegel influenced the Frankfurt School. Since the 1970s he has again been read closely, in analytic as well as continental philosophy."
   ],
   "importantWorks": [
     {
       "title": "Phenomenology of Spirit",
       "year": 1807,
-      "synopsis": "Consciousness climbs from sense-certainty to absolute knowing, passing through the master–slave dialectic, the unhappy consciousness and the Terror."
+      "synopsis": "The path of consciousness from simple sense-certainty to ‘absolute knowing’, in which each form of experience breaks down and gives rise to the next. It contains the master–servant dialectic, the ‘unhappy consciousness’ and a reading of the French Revolution and the Terror.",
+      "excerpt": "The truth is the whole. The whole, however, is merely the essential nature reaching its completeness through the process of its own development. Of the Absolute it must be said that it is essentially a result, that only at the end is it what it is in very truth; and just in that consists its nature, which is to be actual, subject, or self-becoming, self-development.",
+      "url": "https://archive.org/details/cu31924097557171"
     },
     {
       "title": "Science of Logic",
       "year": 1812,
-      "synopsis": "The categories of thought developed dialectically from the emptiest — being, nothing, becoming — to the absolute idea."
+      "synopsis": "Published in three parts in 1812–16, it develops the categories of thought from pure being, nothing and becoming through essence to the concept and the absolute idea. Hegel meant it as the foundation of his whole system: a logic that is also a metaphysics."
     },
     {
       "title": "Encyclopaedia of the Philosophical Sciences",
       "year": 1817,
-      "synopsis": "His whole system in outline, as a textbook for his lectures: logic, philosophy of nature, philosophy of spirit."
+      "synopsis": "The whole system in numbered paragraphs, written as a textbook for his lectures and revised in 1827 and 1830: logic, philosophy of nature and philosophy of spirit. The link is William Wallace’s translation of its first part, the ‘Lesser Logic’.",
+      "excerpt": "It is of the highest importance to ascertain and understand rightly the nature of Dialectic. Wherever there is movement, wherever there is life, wherever anything is carried into effect in the actual world, there Dialectic is at work. It is also the soul of all knowledge which is truly scientific.",
+      "url": "https://www.gutenberg.org/ebooks/55108"
     },
     {
       "title": "Elements of the Philosophy of Right",
       "year": 1820,
-      "synopsis": "Freedom made real in law, morality and ethical life — family, civil society and the state. Its preface ends with the owl of Minerva."
+      "synopsis": "Freedom made real in abstract right, morality and ethical life — family, civil society and the state. Published in 1820 with the date 1821, its preface contains the sayings on the rational and the real and the owl of Minerva.",
+      "excerpt": "To apprehend what is is the task of philosophy, because what is is reason. As for the individual, every one is a son of his time; so philosophy also is its time apprehended in thoughts. It is just as foolish to fancy that any philosophy can transcend its present world, as that an individual could leap out of his time or jump over Rhodes. If a theory transgresses its time, and builds up a world as it ought to be, it has an existence merely in the unstable element of opinion, which gives room to every wandering fancy.",
+      "url": "https://archive.org/details/cu31924014578979"
     },
     {
       "title": "Lectures on the History of Philosophy",
       "year": 1833,
-      "synopsis": "Published from lecture notes after his death: the history of philosophy as one developing argument, from Thales to his own day.",
+      "synopsis": "Edited by his pupil Karl Ludwig Michelet from Hegel’s notes and students’ transcripts and first published in 1833. It treats the history of philosophy as one developing argument, from Thales to Hegel’s own day, in which each system takes up what came before.",
+      "excerpt": "This is the function of our own and of every age: to grasp the knowledge which is already existing, to make it our own, and in so doing to develop it still further and to raise it to a higher level. In thus appropriating it to ourselves we make it into something different from what it was before. On the presupposition of an already existing intellectual world which is transformed in our appropriation of it, depends the fact that Philosophy can only arise in connection with previous Philosophy, from which of necessity it has arisen. The course of history does not show us the Becoming of things foreign to us, but the Becoming of ourselves and of our own knowledge.",
       "url": "https://www.gutenberg.org/ebooks/51635"
+    },
+    {
+      "title": "Lectures on Aesthetics",
+      "year": 1835,
+      "synopsis": "Compiled by his pupil Heinrich Gustav Hotho from Hegel’s notes and students’ transcripts of the Berlin lectures, and first published in 1835. Art is the sensuous presentation of truth, traced through symbolic, classical and romantic art and through the individual arts from architecture to poetry.",
+      "excerpt": "In all these respects art is and remains for us, on the side, of its highest possibilities, a thing of the past. Herein it has further lost its genuine truth and life, and is rather transported to our world of ideas than is able to maintain its former necessity and its superior place in reality. What is now stimulated in us by works of art is, in addition to the fact of immediate enjoyment, our judgment.",
+      "url": "https://www.gutenberg.org/ebooks/55334"
+    },
+    {
+      "title": "Lectures on the Philosophy of History",
+      "year": 1837,
+      "synopsis": "Edited by Eduard Gans from the Berlin lectures and published in 1837. World history is read as the progress of the consciousness of freedom, moving from the ancient East through Greece and Rome to the Christian and modern world.",
+      "excerpt": "The History of the world is none other than the progress of the consciousness of Freedom; a progress whose development according to the necessity of its nature, it is our business to investigate. The general statement given above, of the various grades in the consciousness of Freedom—and which we applied in the first instance to the fact that the Eastern nations knew only that one is free; the Greek and Roman world only that some are free; while we know that all men absolutely (man as man) are free—supplies us with the natural division of Universal History, and suggests the mode of its discussion.",
+      "url": "https://archive.org/details/philohistor00hegeuoft"
     }
   ]
 }

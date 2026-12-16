@@ -6,8 +6,8 @@
   "birthYear": 1813,
   "deathYear": 1855,
   "coreBranch": "Philosophy of Religion",
-  "hookQuote": "Life can only be understood backwards; but it must be lived forwards.",
-  "shortSummary": "Kierkegaard insisted that truth must be lived, not only thought. The single individual, facing anxiety and choice before God, became the starting point of existentialism.",
+  "hookQuote": "Let others complain that the times are wicked. I complain that they are paltry; for they are without passion.",
+  "shortSummary": "A Danish philosopher and religious writer who argued, often through pseudonyms, that the truths that matter most must be lived rather than merely known. His accounts of choice, anxiety, despair and faith made him a forerunner of existentialism.",
   "avatarUrl": "/media/portraits/kierkegaard-Q0FVrcfVrJCOU7PFu9VynunwzMZglL.jpg",
   "networkX": 79.333336,
   "networkY": 30,
@@ -23,44 +23,71 @@
     }
   ],
   "keyTakeaways": [
-    "Truth must be lived: ‘subjectivity is truth’.",
-    "Each person stands alone before the decisions that matter most.",
-    "Life has stages — aesthetic, ethical, religious — and moving between them takes a leap.",
-    "Anxiety is the dizziness of freedom.",
-    "Faith goes beyond reason, and cannot be reduced to ethics or proof."
+    "The truths that matter for how to live must be appropriated, not just known. ‘Subjectivity is truth’ means that in ethics and religion how a person relates to a truth — with passion, inwardness and commitment — counts for more than detached objective knowledge.",
+    "A self is not a given substance but a task. It is a synthesis of finite and infinite, possibility and necessity, that must relate itself to itself; on Kierkegaard’s Christian view it can do so without despair only by resting in the God who made it.",
+    "There are rival spheres of existence — the aesthetic, the ethical and the religious — each with its own idea of what makes life worth living. Passing from one to another is not automatic; it takes a choice and a change in what a person cares about.",
+    "The aesthetic life of the spectator ends in boredom and despair. The aesthete of Either/Or lives for ‘the interesting’ and avoids commitment, while Judge William answers that a lasting self is formed by real choice and by commitments such as marriage.",
+    "Faith is not the conclusion of an argument. In Fear and Trembling Abraham’s readiness to sacrifice Isaac cannot be explained in ethical terms: faith gives everything up in ‘infinite resignation’ and then, ‘by virtue of the absurd’, receives the finite world back.",
+    "Anxiety is ‘the dizziness of freedom’. The Concept of Anxiety treats it not as an illness but as the awareness of one’s own possibilities, the state from which both sin and genuine choice arise.",
+    "Despair is ‘the sickness unto death’: the failure to be oneself. One may lose oneself in endless possibilities or in fatalistic necessity; possibility, says Anti-Climacus, is like oxygen — no one can breathe pure oxygen, but no one can breathe without it.",
+    "Christendom is not Christianity. A culture in which everyone is a Christian by birth, and a public opinion that levels every individual into the crowd, empty faith of the inward decision it requires — the charge behind his final attack on the Danish church."
   ],
   "biography": [
-    "Søren Aabye Kierkegaard was born in Copenhagen on 5 May 1813, the youngest of seven children of Michael Pedersen Kierkegaard, a wealthy and melancholy wool merchant who, as a hungry shepherd boy, had once cursed God — a memory that weighed on the family. Five of Søren's siblings and his mother died before he was twenty-one, and his father came to believe the family lay under a curse.",
-    "He studied theology at the University of Copenhagen, slowly, while living as a witty, well-dressed man about town, and in 1841 completed a dissertation On the Concept of Irony, with Continual Reference to Socrates. In 1840 he became engaged to Regine Olsen, then broke off the engagement a year later, convinced he could not share his inner life with her or make her happy. The break haunted him and his writing.",
-    "In a burst of creativity between 1843 and 1846 he published a series of books under pseudonyms — Either/Or, Fear and Trembling, Repetition, The Concept of Anxiety, Philosophical Fragments, Concluding Unscientific Postscript — each written from a different point of view, so that readers would have to choose for themselves instead of adopting an author's doctrine. Alongside them he published religious discourses under his own name.",
-    "Against Hegel's system, which he thought left no room for an actual existing person, Kierkegaard argued that ‘subjectivity is truth’: what matters is not objective knowledge but how one relates to it. Life can be lived in different spheres — the aesthetic, devoted to pleasure and interest; the ethical, of duty and commitment; and the religious, which may demand a leap of faith beyond reason, like Abraham's readiness to sacrifice Isaac. Anxiety is ‘the dizziness of freedom’, and despair is the ‘sickness unto death’ of a self that will not be itself.",
-    "In 1846 he was mocked mercilessly by the satirical paper The Corsair, and in his last years he launched a ferocious attack on the Danish state church for turning Christianity into comfortable conformity. He collapsed in the street in October 1855 and died on 11 November, aged forty-two. Little read outside Denmark for decades, he was rediscovered in the twentieth century by theologians such as Karl Barth and by Heidegger, Jaspers, Sartre and Camus."
+    "Søren Aabye Kierkegaard was born in Copenhagen on 5 May 1813, the youngest of the seven children of Michael Pedersen Kierkegaard and his second wife, Ane Sørensdatter Lund, a former servant in the household. His father had grown up poor on the Jutland heath, where as a cold and hungry shepherd boy he once cursed God. Sent to Copenhagen as a boy to work for an uncle in the cloth trade, he became wealthy, retired early and devoted himself to religion and reading. He was devout and melancholy and believed that he had brought a curse on his family; of his seven children only Peter Christian and Søren lived beyond the age of thirty-three.",
+    "He studied theology at the University of Copenhagen, slowly at first, enjoying the life of a dandy and running up debts that his father paid. After his father’s death in 1838 he finished his degree. In 1840 he became engaged to the eighteen-year-old Regine Olsen, but soon decided that he could not marry her; returning her ring, he wrote that he could not make a girl happy. He broke the engagement for good in 1841 and left for Berlin, where he heard Schelling lecture. The same year he took the Magister degree with a dissertation On the Concept of Irony with Continual Reference to Socrates. He completed the pastoral seminary but was never ordained.",
+    "Between 1843 and 1846 he published a rapid series of books under pseudonyms, each embodying a view of life: Either/Or (1843), edited by ‘Victor Eremita’; Fear and Trembling and Repetition (1843); Philosophical Fragments and The Concept of Anxiety (1844); Stages on Life’s Way (1845); and Concluding Unscientific Postscript (1846). Alongside them he published religious discourses under his own name, offered, he said, with the right hand while the pseudonymous works were held out with the left. The method was deliberate. Ethical and religious truth, he held, cannot be handed over like information; readers must come to it themselves, so he wrote ‘indirectly’, through characters, and asked that the pseudonyms’ words not be quoted as his own.",
+    "In 1845–46 he provoked the satirical paper The Corsair, which answered with a series of attacks that mocked even his appearance. He gave up the daily walks through Copenhagen that he called his ‘people baths’ and the idea of becoming a pastor, and began a second authorship of explicitly Christian works: Works of Love (1847), Christian Discourses (1848), and, under the pseudonym ‘Anti-Climacus’, The Sickness unto Death (1849) and Practice in Christianity (1850). In The Point of View for My Work as an Author, written in 1848 and published after his death, he claimed that he had been a religious author from first to last.",
+    "Kierkegaard wrote against philosophical system-building, above all the Hegelianism that had come to dominate Copenhagen by the end of the 1830s, which he thought forgot the existing individual who must decide how to live. Recent scholars stress that his target was often the Danish Hegelians, such as J. L. Heiberg and H. L. Martensen, more than Hegel himself. In the Postscript the pseudonym Johannes Climacus argues that ‘subjectivity is truth’: in matters of existence what counts is how one relates to the truth, and since reflection can always go on, a decision requires a leap. Life can be lived in different spheres: the aesthetic, a spectator’s pursuit of the interesting; the ethical, of commitment and duty; and the religious, which in its Christian form rests on the ‘absolute paradox’ of God become man, an event that reason cannot reach.",
+    "Fear and Trembling, by ‘Johannes de silentio’, asks whether Abraham’s readiness to sacrifice Isaac can be justified by a ‘teleological suspension of the ethical’, and describes a ‘knight of faith’ who looks like an ordinary citizen. The Concept of Anxiety calls anxiety ‘the dizziness of freedom’, the state in which a person faces their own possibilities. The Sickness unto Death describes the self as a synthesis of opposites that must relate itself to itself, and despair as the failure to be oneself, cured only by faith. Works of Love sets love of the neighbour, which includes everyone, against preferential love of friends and lovers, and A Literary Review (1846) criticises ‘the present age’, in which the press and an abstract ‘public’ level all individuals.",
+    "After the death of Bishop J. P. Mynster in January 1854, Martensen, his successor, called him ‘a witness to the truth’. Kierkegaard replied with an open attack on the Danish state church for confusing comfortable ‘Christendom’ with the Christianity of the New Testament, in newspaper articles and in his own broadsheet, The Moment, of which ten issues appeared in 1855. In the autumn of 1855 he collapsed in the street and was taken to hospital, where he died on 11 November 1855, aged forty-two, possibly of tuberculosis of the spine. He told his friend Emil Boesen, a pastor, that he still believed in Christ.",
+    "Little read outside Scandinavia in the nineteenth century, he was translated into German in the early twentieth century and into Japanese before English. Heidegger, Jaspers, Marcel, Sartre and Lévinas drew on him, and he came to be called the ‘father of existentialism’, though his own thought was Christian throughout. Wittgenstein described him as by far the most profound thinker of the nineteenth century. He also influenced theologians inside and outside his own Lutheran tradition, writers from Ibsen and Kafka to Auden, and psychotherapists such as Ludwig Binswanger and R. D. Laing."
   ],
   "importantWorks": [
     {
       "title": "Either/Or",
       "year": 1843,
-      "synopsis": "Two lives set side by side — an aesthete's papers, including ‘The Seducer's Diary’, and a judge's letters on the ethical life — and the reader must choose."
+      "synopsis": "Two views of life side by side: the papers of a young aesthete, ending with ‘The Seducer’s Diary’, and the letters of Judge William on the ethical life of choice and marriage. The reader is left to choose. The link is L. M. Hollander’s 1923 selection, which includes some of its aphorisms.",
+      "excerpt": "What is a poet? An unhappy man who conceals profound anguish in his heart, but whose lips are so fashioned that when sighs and groans pass over them they sound like beautiful music. His fate resembles that of the unhappy men who were slowly roasted by a gentle fire in the tyrant Phalaris' bull—their shrieks could not reach his ear to terrify him, to him they sounded like sweet music.",
+      "url": "https://www.gutenberg.org/ebooks/60333"
     },
     {
       "title": "Fear and Trembling",
       "year": 1843,
-      "synopsis": "Abraham's willingness to sacrifice Isaac as the paradox of faith: can there be a ‘teleological suspension of the ethical’?"
+      "synopsis": "A meditation on Abraham’s readiness to sacrifice Isaac, asking whether faith can require a ‘teleological suspension of the ethical’ and contrasting the knight of faith with the tragic hero. The link is Hollander’s 1923 selection, which translates the chapters before its three ‘Problems’.",
+      "excerpt": "There was he who was great through his strength, and he who was great through his wisdom, and he who was great through his hopes, and he who was great through his love; but Abraham was greater than all of these—great through the strength whose power is weakness, great through the wisdom whose secret is folly, great through the hope whose expression is madness, great through the love which is hatred of one's self.",
+      "url": "https://www.gutenberg.org/ebooks/60333"
+    },
+    {
+      "title": "Philosophical Fragments",
+      "year": 1844,
+      "synopsis": "Johannes Climacus sets the Socratic view, in which truth is recollected from within, against a teacher who is God become man. That ‘absolute paradox’ cannot be reached by reason or proved by history, only met in faith."
     },
     {
       "title": "The Concept of Anxiety",
       "year": 1844,
-      "synopsis": "Anxiety as the dizziness of freedom, explored through the story of the Fall and the psychology of sin."
+      "synopsis": "Ostensibly a study of original sin, it treats anxiety as the awareness of freedom — ‘the dizziness of freedom’ — and as the state that precedes sin. It was published under the pseudonym Vigilius Haufniensis, ‘the watchman of Copenhagen’."
     },
     {
       "title": "Concluding Unscientific Postscript",
       "year": 1846,
-      "synopsis": "His main attack on Hegelian system-building: truth is subjectivity, and becoming a Christian is a task for a lifetime."
+      "synopsis": "Climacus’ long sequel to the Fragments and his main attack on speculative system-building. It argues that ‘subjectivity is truth’ and distinguishes a general religiousness of inwardness from Christianity, which rests on the paradox of the God-man."
+    },
+    {
+      "title": "Works of Love",
+      "year": 1847,
+      "synopsis": "Signed reflections on the command to love one’s neighbour as oneself. Neighbour-love, which excludes no one and has God as its ‘middle term’, is set against preferential love of friends and lovers."
     },
     {
       "title": "The Sickness unto Death",
       "year": 1849,
-      "synopsis": "Despair in all its forms, as the failure of the self to be itself before God — and faith as its cure."
+      "synopsis": "Anti-Climacus describes the self as a relation that relates itself to itself, and despair in all its forms as the failure to be that self. Faith, resting in the God who established the self, is the cure."
+    },
+    {
+      "title": "Practice in Christianity",
+      "year": 1850,
+      "synopsis": "Anti-Climacus calls readers to become ‘contemporary’ with Christ in his lowliness, facing the possibility of offence, rather than admiring him through eighteen centuries of success. Its implied charge against the established church led toward his final attack. The link is Hollander’s 1923 selection, where it appears as ‘Preparation for a Christian Life’.",
+      "excerpt": "Pause is given by the fact that he who invites is, and insists on being, the definite historic person he was 1800 years ago, and that he as this definite person, and living under the conditions then obtaining, spoke these words of invitation.—He is not, and does not wish to be, one about whom one may simply know something from history (i.e. world history, history proper, as against Sacred History); for from history one cannot \"learn\" anything about him, the simple reason being that nothing can be \"known\" about him.",
+      "url": "https://www.gutenberg.org/ebooks/60333"
     }
   ]
 }

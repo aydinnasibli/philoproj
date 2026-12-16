@@ -7,7 +7,7 @@
   "deathYear": 1797,
   "coreBranch": "Political Philosophy",
   "hookQuote": "I do not wish them to have power over men; but over themselves.",
-  "shortSummary": "Mary Wollstonecraft argued that women are not naturally inferior to men but are made to seem so by their education — a founding work of feminist philosophy.",
+  "shortSummary": "An English writer of the 1790s who answered Burke on the French Revolution and argued, in A Vindication of the Rights of Woman (1792), that women are rational beings made to seem inferior by their education. She is read as a founder of modern feminism.",
   "avatarUrl": "/media/portraits/wollstonecraft-ae8mMAIFPNqevEmJrTRPukV54mEypm.jpg",
   "networkX": 74.44444,
   "networkY": 36,
@@ -15,46 +15,78 @@
   "influenced": [
     {
       "thinker": "de-beauvoir",
-      "strength": "medium"
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "Women are rational beings, equal to men in their capacity for reason and virtue.",
-    "Women's apparent inferiority is the product of education and custom, not nature.",
-    "Virtue has no sex: the same standards of reason and morality apply to all.",
-    "Independence — of mind and of income — is the basis of dignity.",
-    "The rights of man are hollow if they leave out half of humanity."
+    "Women are rational beings, and virtue has one standard for both sexes. If women have reason and immortal souls, then understanding, self-command and independence are their virtues too, not a separate set of ‘feminine’ charms.",
+    "Women’s apparent inferiority is made, not born. An education aimed at pleasing men trains girls in weakness, vanity and dependence, and their weakness is then cited as proof of their nature.",
+    "The aim of education is self-government. ‘I do not wish them to have power over men; but over themselves’: girls should be taught to think, to exercise mind and body, and to govern their passions by reason.",
+    "Rights and duties go together. No one can be expected to perform duties whose rights are denied, so women kept ignorant and dependent cannot be the good mothers and citizens society asks them to be.",
+    "Freedom means independence from arbitrary power. Whether the master is a king, a lord or a husband, living at another’s mercy corrupts both sides; for this reason recent scholars place her in the republican tradition.",
+    "Inherited institutions deserve respect only if they survive the scrutiny of reason. Against Burke she argued that custom and the ‘demon of property’ had long shielded injustice, and that rights rest on reason and God’s justice, not on precedent.",
+    "Marriage should be a friendship between equals. Marriages of convenience, and an upbringing that makes girls into playthings, turn marriage into a property relation and the family into a school of corruption.",
+    "Reason and feeling must work together. In her later writings, above all the letters from Scandinavia, she gave the passions and the imagination a larger and more sympathetic place than in her polemics."
   ],
   "biography": [
-    "Mary Wollstonecraft was born in Spitalfields, London, on 27 April 1759. Her father squandered the family's money and was violent when drunk; as a girl she sometimes lay outside her mother's door at night to protect her. She had little formal schooling and largely educated herself.",
-    "She earned her living in the few ways open to women: as a lady's companion, running a school at Newington Green with her sisters and her friend Fanny Blood, and as a governess in Ireland. Her first book, Thoughts on the Education of Daughters (1787), drew on that experience. In London the radical publisher Joseph Johnson took her on as a reviewer and translator, and she resolved to be ‘the first of a new genus’ — a woman who lived by her pen.",
-    "When Edmund Burke attacked the French Revolution, she answered within weeks with A Vindication of the Rights of Men (1790), one of the first replies. Two years later came A Vindication of the Rights of Woman. Women, she argued, are rational creatures like men, but are trained to be pleasing, dependent and frivolous; their apparent inferiority is the product of a false system of education. Give them the same education and the same virtues of reason and independence, and they would be better companions, mothers and citizens. Virtue has no sex.",
-    "In 1792 she went to Paris to witness the Revolution, lived through the Terror, and had a daughter, Fanny, with the American adventurer Gilbert Imlay, who abandoned her. After two attempts on her own life she rebuilt it, travelling through Scandinavia on Imlay's business and writing a much-admired travel book, Letters Written in Sweden, Norway, and Denmark (1796).",
-    "Back in London she fell in love with the philosopher William Godwin, and they married in March 1797. On 30 August she gave birth to a daughter, Mary — later Mary Shelley, the author of Frankenstein — and died of puerperal fever on 10 September, aged thirty-eight. Godwin's frank memoir of her life caused a scandal that overshadowed her ideas for a century, until the women's movement reclaimed her as a founder."
+    "Mary Wollstonecraft was born on 27 April 1759 in Spitalfields, London, the second of seven children. Her grandfather had prospered as a master weaver, but her father, Edward John Wollstonecraft, wasted his inheritance trying to set himself up as a gentleman farmer, and the family moved repeatedly — to Epping, to Beverley in Yorkshire and elsewhere — as its fortunes fell. He was violent at home; William Godwin later recorded that she would lie whole nights on the landing outside her parents’ room to protect her mother. Unlike her elder brother, she had little formal schooling and read widely on her own.",
+    "She earned her living in the few ways open to a woman without money. In 1778 she became a lady’s companion at Bath; after her mother’s death in 1782 she lived with the family of her closest friend, Fanny Blood. In 1784 she helped her sister Eliza leave her husband, and with Eliza, Fanny and later her sister Everina she opened a school, first in Islington and then at Newington Green. There she met the Dissenting minister Richard Price, whose circle brought her to the radical publisher Joseph Johnson. In late 1785 she sailed to Lisbon to be with Fanny in childbirth; mother and child died soon after. The school failed, and for about a year in 1786–87 she was governess to the daughters of Lord Kingsborough in Ireland.",
+    "Johnson published her first book, Thoughts on the Education of Daughters (1787), and when she returned to London in 1787 he gave her work as a reader, translator and reviewer. She published a novel, Mary: A Fiction (1788), and moral tales for children, Original Stories from Real Life (1788), translated books from French, German and Dutch, and wrote more than two hundred reviews for Johnson’s Analytical Review, founded in 1788. In November 1789 Price preached a sermon welcoming the French Revolution, and Edmund Burke attacked him in his Reflections on the Revolution in France (1790). Her answer, A Vindication of the Rights of Men, appeared anonymously at the end of November 1790, almost certainly the first of the many replies; the second edition, a few weeks later, carried her name and made her known as a political writer.",
+    "A Vindication of the Rights of Woman followed in 1792; Godwin says it was written in six weeks. She dedicated it to Talleyrand, whose plan for French public education would have kept girls to schooling at home. Its argument starts from reason. If women are rational creatures with immortal souls, virtue must have the same standard for both sexes. Yet girls are trained to please — to value beauty, sensibility and dependence — and the weakness this produces is then called their nature; her chief target is Rousseau’s portrait of the ideal wife, Sophie, in Emile. Educated alongside boys, women would become better companions, mothers and citizens. She proposed schools in which the sexes learn together, work by which women could support themselves, women physicians and midwives, and even women’s representation in government, and she held that rights and duties go together: no one can be expected to do the duties of a citizen whose rights are denied.",
+    "In December 1792 she went to Paris to see the Revolution for herself. There she met the American writer and merchant Gilbert Imlay, and as British subjects came under suspicion during the Terror she passed as his wife, though they never married. Their daughter Fanny was born at Le Havre in May 1794. That year she published An Historical and Moral View of the Origin and Progress of the French Revolution, which treated the Revolution as the outcome of the progress of knowledge rather than of a few men’s intrigues. Back in London in April 1795 she found Imlay involved with another woman, and in May she tried to kill herself. A week or so later she sailed to Scandinavia with her infant daughter to pursue a business matter for him; the journey produced Letters Written during a Short Residence in Sweden, Norway, and Denmark (1796). On her return, in October 1795, she threw herself from Putney Bridge into the Thames and was pulled out unconscious. She broke with Imlay for good in March 1796.",
+    "In 1796 she renewed her acquaintance with Godwin, whom she had first met at a dinner in November 1791, and they became lovers that summer. They married at St Pancras church in March 1797. On 30 August she gave birth to a daughter, Mary, the future Mary Shelley, author of Frankenstein. An infection followed the birth, and she died on 10 September 1797, aged thirty-eight. In 1798 Godwin published her unfinished novel, Maria, or The Wrongs of Woman, with her other papers, and his own Memoirs of the Author of a Vindication of the Rights of Woman.",
+    "Godwin’s Memoirs told openly of her affair with Imlay, her illegitimate child and her attempts at suicide, and for most of the nineteenth century her name stood for scandal more than argument; in Britain John Stuart Mill’s The Subjection of Women (1869) overshadowed her. She was nonetheless translated and read, especially in America and continental Europe, and her arguments were taken up by William Thompson and Anna Wheeler in Britain and by Flora Tristan in France. Simone de Beauvoir named her in The Second Sex among the isolated women who resisted male oppression before modern feminism. From the 1960s she was claimed as the first English feminist; scholars now also read her as an Enlightenment moral and political thinker who held that freedom means independence from arbitrary power, in marriage as in the state."
   ],
   "importantWorks": [
     {
       "title": "Thoughts on the Education of Daughters",
       "year": 1787,
-      "synopsis": "Her first book: girls should be educated to think for themselves rather than to please, drawn from her years as a teacher."
+      "synopsis": "Her first book, a series of short essays drawn from her years as a teacher, on moral discipline, manners, reading, marriage and the hard lot of educated women without money. It sets out themes she developed in the Vindications.",
+      "excerpt": "Above all, try to teach them to combine their ideas. It is of more use than can be conceived, for a child to learn to compare things that are similar in some respects, and different in others. I wish them to be taught to think—thinking, indeed, is a severe exercise, and exercise of either mind or body will not at first be entered on, but with a view to pleasure. Not that I would have them make long reflections; for when they do not arise from experience, they are mostly absurd.",
+      "url": "https://www.gutenberg.org/ebooks/67466"
+    },
+    {
+      "title": "Mary: A Fiction",
+      "year": 1788,
+      "synopsis": "Her first novel, drawing on her voyage to Lisbon in 1785. Its preface announces a heroine unlike Richardson’s or Rousseau’s: a woman with ‘thinking powers’ whose mind is her own.",
+      "excerpt": "In an artless tale, without episodes, the mind of a woman, who has thinking powers is displayed. The female organs have been thought too weak for this arduous employment; and experience seems to justify the assertion. Without arguing physically about possibilities—in a fiction, such a being may be allowed to exist; whose grandeur is derived from the operations of its own faculties, not subjugated to opinion; but drawn by the individual from the original source.",
+      "url": "https://www.gutenberg.org/ebooks/16357"
     },
     {
       "title": "A Vindication of the Rights of Men",
       "year": 1790,
-      "synopsis": "One of the first replies to Edmund Burke's attack on the French Revolution, defending reason and equal rights against tradition and privilege."
+      "synopsis": "An open letter to Edmund Burke, almost certainly the first published reply to his Reflections on the Revolution in France. It defends Richard Price and argues that only institutions that survive the scrutiny of reason deserve obedience.",
+      "excerpt": "The birthright of man, to give you, Sir, a short definition of this disputed right, is such a degree of liberty, civil and religious, as is compatible with the liberty of every other individual with whom he is united in a social compact, and the continued existence of that compact. Liberty, in this simple, unsophisticated sense, I acknowledge, is a fair idea that has never yet received a form in the various governments that have been established on our beauteous globe; the demon of property has ever been at hand to encroach on the sacred rights of men, and to fence round with awful pomp laws that war with justice.",
+      "url": "https://www.gutenberg.org/ebooks/62757"
     },
     {
       "title": "A Vindication of the Rights of Woman",
       "year": 1792,
-      "synopsis": "Women are rational beings degraded by an education that trains them to please; give them the same education as men, and society will gain.",
-      "excerpt": "“Educate women like men,” says Rousseau, “and the more they resemble our sex the less power will they have over us.” This is the very point I aim at. I do not wish them to have power over men; but over themselves.",
+      "synopsis": "Women are rational beings degraded by an education that trains them to please. Educated like men and allowed to support themselves, they would become better companions, mothers and citizens — the founding argument of modern feminism.",
+      "excerpt": "Dismissing then those pretty feminine phrases, which the men condescendingly use to soften our slavish dependence, and despising that weak elegancy of mind, exquisite sensibility, and sweet docility of manners, supposed to be the sexual characteristics of the weaker vessel, I wish to show that elegance is inferior to virtue, that the first object of laudable ambition is to obtain a character as a human being, regardless of the distinction of sex; and that secondary views should be brought to this simple touchstone.",
       "url": "https://www.gutenberg.org/ebooks/3420",
       "text": "vindication-of-the-rights-of-woman"
     },
     {
-      "title": "Letters Written in Sweden, Norway, and Denmark",
+      "title": "An Historical and Moral View of the French Revolution",
+      "year": 1794,
+      "synopsis": "Written mostly at Neuilly, near Paris, in 1793, this first and only volume of a planned longer history follows events to October 1789. It argues that the Revolution grew from the progress of knowledge, while condemning its violence and the corrupt manners of the old regime.",
+      "excerpt": "By thus attending to circumstances, we shall be able to discern clearly that the revolution was neither produced by the abilities or intrigues of a few individuals; nor was the effect of sudden and short-lived enthusiasm; but the natural consequence of intellectual improvement, gradually proceeding to perfection in the advancement of communities, from a state of barbarism to that of polished society, till now arrived at the point when sincerity of principles seems to be hastening the overthrow of the tremendous empire of superstition and hypocrisy, erected upon the ruins of gothic brutality and ignorance.",
+      "url": "https://www.gutenberg.org/ebooks/68724"
+    },
+    {
+      "title": "Letters Written during a Short Residence in Sweden, Norway, and Denmark",
       "year": 1796,
-      "synopsis": "A travel book in letters, mixing landscape, social observation and private sorrow; it made Godwin fall in love with her."
+      "synopsis": "Twenty-five letters from her journey of 1795, mixing landscape, social observation and private grief. It left a mark on travel writing and on the Romantic movement, and gives feeling and imagination a larger part than her earlier polemics.",
+      "excerpt": "You know that, as a female, I am particularly attached to her; I feel more than a mother's fondness and anxiety when I reflect on the dependent and oppressed state of her sex. I dread lest she should be forced to sacrifice her heart to her principles, or principles to her heart. With trembling hand I shall cultivate sensibility and cherish delicacy of sentiment, lest, whilst I lend fresh blushes to the rose, I sharpen the thorns that will wound the breast I would fain guard; I dread to unfold her mind, lest it should render her unfit for the world she is to inhabit. Hapless woman! what a fate is thine!",
+      "url": "https://www.gutenberg.org/ebooks/3529"
+    },
+    {
+      "title": "Maria, or The Wrongs of Woman",
+      "year": 1798,
+      "synopsis": "An unfinished novel, published by Godwin after her death, about a woman confined to an asylum by her husband. It shows marriage law and custom as a form of imprisonment for women of every class.",
+      "excerpt": "The wrongs of woman, like the wrongs of the oppressed part of mankind, may be deemed necessary by their oppressors: but surely there are a few, who will dare to advance before the improvement of the age, and grant that my sketches are not the abortion of a distempered fancy, or the strong delineations of a wounded heart. In writing this novel, I have rather endeavoured to pourtray passions than manners. In many instances I could have made the incidents more dramatic, would I have sacrificed my main object, the desire of exhibiting the misery and oppression, peculiar to women, that arise out of the partial laws and customs of society.",
+      "url": "https://www.gutenberg.org/ebooks/134"
     }
   ]
 }
