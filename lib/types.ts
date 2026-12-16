@@ -84,6 +84,15 @@ export type ThinkerWork = {
 };
 
 /** A book in the in-app reader, with its contents (no chapter text). */
+/** A book on the home page's shelf: what the cover shows and where the reader opens it. */
+export type LibraryBook = {
+  slug: string;
+  title: string;
+  year: number;
+  wordCount: number;
+  thinker: { name: string; slug: string; avatarUrl: string };
+};
+
 export type ReaderText = {
   slug: string;
   title: string;

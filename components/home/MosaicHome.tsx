@@ -224,7 +224,7 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
         drawTile(cur[k], px - w / 2, py - h / 2, w, h);
         if (q > 0.6) {
           ctx.globalAlpha = 0.5 * lensK;
-          ctx.strokeStyle = "#100d0b";
+          ctx.strokeStyle = document.documentElement.classList.contains("dark") ? "#0c0a09" : "#fafaf9";
           ctx.strokeRect(px - w / 2, py - h / 2, w, h);
         }
       }
@@ -300,14 +300,14 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
   const call = lastName(face.t);
 
   return (
-    <div className="relative h-page overflow-hidden bg-[#100d0b] text-[#f2ede4]">
+    <section aria-label="Made of each other" className="relative h-page overflow-hidden bg-[#fafaf9] text-zinc-950 dark:bg-[#0c0a09] dark:text-stone-100">
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full touch-none" />
 
       <div ref={headRef} className="pointer-events-none absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto top-[clamp(1.25rem,7vh,5rem)] spread:w-[min(34rem,40vw)]">
         <h1 className="m-0 font-serif font-medium text-[clamp(2.3rem,5.4vw,5.8rem)] leading-[0.95] tracking-[-0.03em]">
           Every face here is made of all the others
         </h1>
-        <p className="not-spread:hidden mt-5 mb-0 max-w-[30ch] font-serif text-[clamp(1.1rem,1.35vw,1.35rem)] leading-[1.45] text-[#b9b0a2]">
+        <p className="not-spread:hidden mt-5 mb-0 max-w-[30ch] font-serif text-[clamp(1.1rem,1.35vw,1.35rem)] leading-[1.45] text-zinc-600 dark:text-stone-400">
           This is {call}, set with the portraits of {tiles.length} philosophers. Move over the face to look closer.
         </p>
       </div>
@@ -317,13 +317,13 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
           {face.t.name}
         </p>
         {face.t.hookQuote && (
-          <p className="not-spread:hidden mt-3 mb-0 max-w-[32ch] font-serif italic text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.4] text-[#cfc6b8]">
+          <p className="not-spread:hidden mt-3 mb-0 max-w-[32ch] font-serif italic text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.4] text-zinc-700 dark:text-stone-300">
             &ldquo;{face.t.hookQuote}&rdquo;
           </p>
         )}
         <Link
           href={`/philosophers/${face.t.slug}`}
-          className="mt-5 inline-flex items-center min-h-[46px] px-[1.4rem] rounded-full bg-[#f2ede4] text-[#15110e] font-sans text-sm no-underline transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#e9d9b4]"
+          className="mt-5 inline-flex items-center min-h-[46px] px-[1.4rem] rounded-full bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950 font-sans text-sm no-underline transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:bg-zinc-800 dark:hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
         >
           Read about {call}
         </Link>
@@ -335,7 +335,7 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
               aria-label={f.t.name}
               aria-pressed={i === fi}
               onClick={() => pickRef.current(i)}
-              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-stone-800 p-0 cursor-pointer transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e9d9b4] ${i === fi ? "opacity-100 border-[#f2ede4]" : "opacity-55 border-transparent hover:opacity-85"}`}
+              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-stone-200 dark:bg-stone-800 p-0 cursor-pointer transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100 ${i === fi ? "opacity-100 border-zinc-950 dark:border-stone-100" : "opacity-60 border-transparent hover:opacity-90"}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img(f.t.avatarUrl, 96)} alt="" className="size-full object-cover" />
@@ -347,8 +347,8 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
       <div
         ref={tipRef}
         aria-hidden="true"
-        className="pointer-events-none absolute -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-full border border-[#f2ede4]/20 bg-[#0c0a08]/90 px-3 py-1.5 font-serif italic text-[15px] opacity-0 transition-opacity duration-150"
+        className="pointer-events-none absolute -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-full bg-zinc-950/90 text-stone-50 dark:bg-stone-100/95 dark:text-zinc-950 px-3 py-1.5 font-serif italic text-[15px] opacity-0 transition-opacity duration-150"
       />
-    </div>
+    </section>
   );
 }

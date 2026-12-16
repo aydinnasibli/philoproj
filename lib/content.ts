@@ -11,6 +11,7 @@ import type {
   LearningPathFull,
   LearningPathListItem,
   LearningPathStep,
+  LibraryBook,
   LineageNode,
   PhilosopherListItem,
   ReaderChapter,
@@ -433,6 +434,37 @@ export async function getReaderText(slug: string, textSlug: string): Promise<Rea
     year: row.works.find((w) => w.text === row.text.slug)?.year ?? 0,
     chapters,
   };
+}
+
+/** Every book in the reader with its thinker, oldest first: the home page's shelf. */
+export async function getLibrary(): Promise<LibraryBook[]> {
+  "use cache";
+  cacheLife("weeks");
+  cacheTag(CONTENT_TAGS.philosophers);
+  const rows = await db
+    .select({
+      slug: t.texts.slug,
+      title: t.texts.title,
+      wordCount: t.texts.wordCount,
+      name: t.philosophers.name,
+      thinkerSlug: t.philosophers.slug,
+      avatarUrl: t.philosophers.avatarUrl,
+      birthYear: t.philosophers.birthYear,
+      works: t.philosophers.importantWorks,
+    })
+    .from(t.texts)
+    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)));
+  // Oldest first: by the year written, or the author's birth when that is not known.
+  const when = (r: (typeof rows)[number]) => r.works.find((w) => w.text === r.slug)?.year || (r.birthYear ?? 0);
+  return rows
+    .sort((a, b) => when(a) - when(b))
+    .map((r) => ({
+      slug: r.slug,
+      title: r.title,
+      year: r.works.find((w) => w.text === r.slug)?.year ?? 0,
+      wordCount: r.wordCount,
+      thinker: { name: r.name, slug: r.thinkerSlug, avatarUrl: r.avatarUrl },
+    }));
 }
 
 /** One chapter's text. */
