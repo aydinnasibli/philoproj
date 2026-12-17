@@ -11,7 +11,7 @@ const noop = () => () => {};
 const yes = () => true;
 const no = () => false;
 
-// Each glyph draws its own page: the spiral, a line of descent, a portico, a portrait medallion,
+// Each glyph draws its own page: a house with an open door, the spiral, a line of descent, a portico, a portrait medallion,
 // a dotted route, a quill, two voices.
 function Glyph({ children, size = 22 }: { children: ReactNode; size?: number }) {
   return (
@@ -20,6 +20,11 @@ function Glyph({ children, size = 22 }: { children: ReactNode; size?: number }) 
     </svg>
   );
 }
+const HomeGlyph = () => (
+  <Glyph>
+    <path d="M3.5 10.5 12 3.8l8.5 6.7" /><path d="M5.5 9v11h13V9" /><path d="M10 20v-5.5h4V20" />
+  </Glyph>
+);
 const NetworkGlyph = () => (
   <Glyph>
     <path d="M12.8 12.4 12.8 12.8 12.7 13.2 12.5 13.6 12.0 13.9 11.5 14.1 10.8 14.1 10.1 13.9 9.5 13.4 8.9 12.7 8.6 11.9 8.5 10.9 8.7 9.9 9.2 8.9 10.1 8.0 11.1 7.4 12.4 7.1 13.8 7.2 15.2 7.6 16.4 8.5 17.5 9.7 18.1 11.2 18.4 12.9 18.1 14.7 17.4 16.4 16.2 17.9 14.5 19.0 12.6 19.7 10.5 19.8 8.3 19.3 6.3 18.3 4.7 16.7 3.4 14.6 2.8 12.2 2.8 9.7 3.6 7.2 5.0 5.0" />
@@ -71,6 +76,7 @@ const MoonIcon = () => <Glyph size={16}><path d="M20.5 13.5A8.5 8.5 0 1 1 10.5 3
 const UserIcon = () => <Glyph size={17}><path d="M19 21v-1.5a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4V21" /><circle cx="12" cy="8" r="3.8" /></Glyph>;
 
 const NAV_ITEMS = [
+  { href: "/", label: "Home", hint: "Where the manuscript opens", Icon: HomeGlyph },
   { href: "/network", label: "Network", hint: "Every thinker on one spiral", Icon: NetworkGlyph },
   { href: "/lineage", label: "Lineage", hint: "How schools grew from each other", Icon: LineageGlyph },
   { href: "/schools", label: "Schools", hint: "The great traditions", Icon: SchoolsGlyph },
@@ -80,7 +86,7 @@ const NAV_ITEMS = [
   { href: "/dialogue", label: "Dialogue", hint: "Talk with a philosopher", Icon: DialogueGlyph },
 ] as const;
 // The reader's own pages sit apart from the ones that explore the canon.
-const OWN_FROM = 5;
+const OWN_FROM = 6;
 
 const focusRing = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400";
 const circle = `touch-target size-[38px] rounded-full grid place-items-center border border-zinc-950/14 dark:border-stone-100/14 text-zinc-600 dark:text-stone-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 hover:border-zinc-950/30 dark:hover:text-stone-100 dark:hover:border-stone-100/30 ${focusRing}`;
@@ -193,7 +199,8 @@ export default function NavigationSidebar() {
           <Seal />
         </Link>
 
-        <div ref={containerRef} className="relative mt-[30px] flex flex-col items-center w-full shrink-0">
+        {/* The pages spread down the rail's height (no further apart than on a ~1150px-tall screen). */}
+        <div ref={containerRef} className="relative mt-5 flex-1 max-h-[880px] flex flex-col items-center justify-evenly w-full">
           {pos && (
             <>
               <div
@@ -213,11 +220,11 @@ export default function NavigationSidebar() {
             const isActive = i === activeIndex;
             return (
               <div key={href} className="contents">
-                {i === OWN_FROM && <span aria-hidden="true" className="w-[26px] h-px my-3 bg-zinc-950/15 dark:bg-stone-100/15" />}
+                {i === OWN_FROM && <span aria-hidden="true" className="w-[26px] h-px my-1.5 shrink-0 bg-zinc-950/15 dark:bg-stone-100/15" />}
                 <Link
                   href={href}
                   aria-current={isActive ? "page" : undefined}
-                  className={`no-underline relative w-[72px] h-[62px] flex flex-col items-center justify-center gap-[3px] rounded-[10px] transition-colors duration-200 ${focusRing} ${
+                  className={`no-underline relative shrink-0 w-[72px] h-[62px] flex flex-col items-center justify-center gap-[3px] rounded-[10px] transition-colors duration-200 ${focusRing} ${
                     isActive ? "text-zinc-950 dark:text-stone-100" : "text-zinc-600 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100"
                   }`}
                 >
@@ -258,8 +265,8 @@ export default function NavigationSidebar() {
   );
 }
 
-const MOBILE_PRIMARY = NAV_ITEMS.slice(0, 4);
-const MOBILE_OVERFLOW = NAV_ITEMS.slice(4);
+const MOBILE_PRIMARY = NAV_ITEMS.slice(0, 5);
+const MOBILE_OVERFLOW = NAV_ITEMS.slice(5);
 
 function MobileBottomNav({ segment }: { segment: string | null }) {
   const pathname = usePathname();
@@ -291,7 +298,7 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
   }, [moreOpen]);
 
   const item = (active: boolean) =>
-    `no-underline relative w-[66px] h-14 flex flex-col items-center justify-center gap-0.5 rounded-[10px] cursor-pointer bg-transparent border-none ${focusRing} ${
+    `no-underline relative w-[58px] h-14 flex flex-col items-center justify-center gap-0.5 rounded-[10px] cursor-pointer bg-transparent border-none ${focusRing} ${
       active ? "text-zinc-950 dark:text-stone-100" : "text-zinc-600 dark:text-stone-400"
     }`;
   const label = (active: boolean) => `font-sans text-[11.5px] leading-[1.2] ${active ? "font-semibold" : "font-medium"}`;

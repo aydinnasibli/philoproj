@@ -215,13 +215,13 @@ Monochrome on all main surfaces. Confident, not passive. Primary uses Cinzel for
 
 "Engraved" rail: fixed 80px, monochrome, every icon drawn for its own page (`components/layout/NavigationSidebar.tsx`).
 
-- **Icons:** custom 24-unit glyphs, stroke 1.35, 22px: a spiral (Network), a line of descent (Lineage), a portico (Schools), a portrait medallion (Thinkers), a dotted route (Paths), a quill (My Notes), two speech bubbles (Dialogue). No stock icon set.
-- **Order:** the five pages that explore the canon, a 26px hairline, then the reader's own pages (My Notes, Dialogue). Items sit together under the seal, not spread over the window height.
+- **Icons:** custom 24-unit glyphs, stroke 1.35, 22px: a house with an open door (Home), a spiral (Network), a line of descent (Lineage), a portico (Schools), a portrait medallion (Thinkers), a dotted route (Paths), a quill (My Notes), two speech bubbles (Dialogue). No stock icon set.
+- **Order:** Home and the five pages that explore the canon, a 26px hairline, then the reader's own pages (My Notes, Dialogue). The items spread evenly down the rail between the seal and the foot circles, never further apart than they are on a ~1150px-tall window.
 - **Labels:** always shown, sans 11.5px, `text-zinc-600 dark:text-stone-400`; hover and active go to full ink, active label semibold.
 - **Active marker:** a 38x34 box `bg-zinc-900/[.075] dark:bg-stone-100/9` (9px radius) behind the icon and a 2px ink bar on the rail's left edge. Both slide to the new page (0.35s, ease-out-expo), not on first paint.
 - **Brand:** a 44px seal with an italic Garamond "M" in a double ring, linking home.
 - **Theme and account:** 38px hairline circles at the foot of the rail.
-- **Phones:** top bar with a small seal, "The Living Manuscript" in Cinzel and the two circles; bottom bar with Network, Lineage, Schools, Thinkers and More, the same glyphs and a sliding pill marker. More opens a bottom sheet listing Paths, My Notes and Dialogue, each with a one-line description. The bars' heights are the `--mobile-header-h` and `--mobile-nav-h` tokens in `app/globals.css`.
+- **Phones:** top bar with a small seal, "The Living Manuscript" in Cinzel and the two circles; bottom bar with Home, Network, Lineage, Schools, Thinkers and More, the same glyphs and a sliding pill marker. More opens a bottom sheet listing Paths, My Notes and Dialogue, each with a one-line description. The bars' heights are the `--mobile-header-h` and `--mobile-nav-h` tokens in `app/globals.css`.
 
 ### Philosopher Panel (Signature Component)
 
