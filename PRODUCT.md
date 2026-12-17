@@ -10,7 +10,7 @@ Curious generalists browsing in discovery mode. They are not researching a speci
 
 ## Product Purpose
 
-The Living Manuscript is an interactive map of Western philosophical thought that traces the lineage, ideas, and connections between history's greatest thinkers. It is a tool for wandering with structure: five surfaces (Network graph, Lineage timeline, Schools, Thinkers archive, My Notes) that reward following threads rather than searching for answers. Success is a user who came to look up one philosopher and left having followed three unexpected connections.
+The Living Manuscript is an interactive map of the world’s philosophical thought that traces the lineage, ideas, and connections between history's greatest thinkers. It is a tool for wandering with structure: five surfaces (Network graph, Lineage timeline, Schools, Thinkers archive, My Notes) that reward following threads rather than searching for answers. Success is a user who came to look up one philosopher and left having followed three unexpected connections.
 
 ## Brand Personality
 

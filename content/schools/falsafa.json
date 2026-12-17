@@ -9,6 +9,10 @@
   "networkY": null,
   "members": [
     {
+      "thinker": "al-farabi",
+      "key": true
+    },
+    {
       "thinker": "avicenna",
       "key": true
     },

@@ -7,7 +7,7 @@ export default function DirectoryListHeader({ count }: { count: number }) {
         </h1>
         <div className="h-px bg-[#11151A]/10 dark:bg-stone-100/10 mt-6" />
         <p className="font-serif text-[0.9375rem] leading-[1.8] text-slate-500 dark:text-stone-400 mt-5 max-w-[55ch] m-0">
-          Every mind that shaped the Western philosophical tradition, from the pre-Socratics to the twentieth century.
+          Every mind that shaped the world’s philosophical traditions, from the pre-Socratics and Confucius to the twentieth century.
         </p>
       </div>
 

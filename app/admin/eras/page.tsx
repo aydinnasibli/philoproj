@@ -17,7 +17,7 @@ export default async function AdminEras() {
       {rows.length === 0 ? (
         <EmptyState>No eras yet.</EmptyState>
       ) : (
-        <Table head={["Title", "Years", "Thinkers"]}>
+        <Table head={["Title", "Tradition", "Years", "Thinkers"]}>
           {rows.map((e) => (
             <tr key={e.id}>
               <td className={tdClass}>
@@ -25,6 +25,7 @@ export default async function AdminEras() {
                   {e.title}
                 </Link>
               </td>
+              <td className={tdClass}>{e.tradition}</td>
               <td className={tdClass}>
                 {formatYear(e.startYear)} – {formatYear(e.endYear)}
               </td>

@@ -1,0 +1,52 @@
+{
+  "slug": "laozi",
+  "name": "Laozi",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -571,
+  "deathYear": -471,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "The Tao that can be trodden is not the enduring and unchanging Tao.",
+  "shortSummary": "Laozi, the ‘Old Master’, is the traditional author of the Daodejing, the short classic at the root of Daoism. Whether he ever lived is uncertain, but the book’s teaching — follow the nameless Way, act without forcing, and govern by doing less — has shaped Chinese thought for more than two thousand years.",
+  "avatarUrl": "",
+  "networkX": 10.8125,
+  "networkY": 64,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "heidegger",
+      "strength": "weak"
+    },
+    {
+      "thinker": "zhuangzi",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The dao, or ‘Way’, is the source and pattern of all things, but it cannot be captured in words. The book opens by warning that a dao that can be spoken of is not the constant dao, so everything it says about the Way points towards it rather than defining it.",
+    "De, usually translated ‘virtue’ or ‘power’, is what each thing receives from the dao: its own capacity to be and act as it naturally does. A sage’s de shows not in display but in a quiet influence on others.",
+    "Wu wei, ‘non-action’, does not mean doing nothing. It means acting without forcing, striving or grasping after one’s own ends, so that things can follow their own course; the book says that the dao does nothing, and yet nothing is left undone.",
+    "Opposites depend on one another: knowing the beautiful makes ugliness thinkable, and difficult and easy, long and short, define each other. Because things turn into their opposites, the wise person holds back rather than pushing to an extreme.",
+    "The soft and weak overcome the hard and strong. Water, which yields to everything and settles in the low places that people dislike, yet wears away rock, is the book’s favourite image for the Way and for the sage.",
+    "The best ruler governs by doing less. By curbing his own desires, prizing nothing rare and making few demands, he lets the people return to a simple life in which they barely notice that they are ruled.",
+    "Ziran, ‘so of itself’ or naturalness, is the standard the dao follows. People do best when they drop artificial goals, learned cleverness and rigid moral codes, which the book treats as signs that the Way has been lost.",
+    "Laozi may never have existed. The Daodejing seems to be an anthology of sayings that grew during the fifth and fourth centuries BC and reached something like its present form by the middle of the third, gathered under the name of a legendary sage."
+  ],
+  "biography": [
+    "Almost everything told about Laozi comes from a short biography written around 100 BC by the Han historian Sima Qian, some four centuries after Laozi is supposed to have lived. According to it, Laozi — the name simply means ‘Old Master’ — came from the southern state of Chu; his family name was Li, his personal name Er, and he was also called Dan. He kept the archives at the court of the Zhou kings, and Confucius came to ask him about ritual and went away comparing him to a dragon. Seeing the Zhou dynasty decline, Laozi left for the west. At the border pass the keeper, Yin Xi, begged him to write down his teaching first, and he produced a book in two parts, of some five thousand characters, on the dao and the de. Then he departed, and no one knew where he went.",
+    "Sima Qian himself was unsure of his material. He names two other men who might have been Laozi — Lao Laizi, a man of Chu in Confucius’ time who wrote a book on Daoist practice, and a later court historian called Dan — and reports that Laozi was said to have lived more than 160, or even 200, years. The meeting with Confucius is told in several older texts, sometimes to show Daoist wisdom outranking Confucian learning. The dates given here, which put Laozi’s birth a generation before Confucius was born in 551 BC, are a later convention, not a record; many modern scholars doubt that there was ever a single historical Laozi, and the name may have been attached to a growing body of sayings.",
+    "That body of sayings is the Daodejing, ‘the classic of the Way and its virtue’: about five thousand Chinese characters in 81 short chapters, much of it rhymed verse. Its sayings were probably written down from the later fifth century BC, gathered into collections in the fourth and settled into a fairly stable form by the middle of the third, so most scholars treat it as an anthology shaped by editors rather than the work of one hand. Archaeology has made this story concrete. Bamboo slips buried around 300 BC in a tomb at Guodian, in Hubei, and found in 1993 contain about two thousand characters of the text, in a different order. Two silk manuscripts from a tomb at Mawangdui, sealed in 168 BC, place the part on de before the part on dao. The standard text is the one transmitted with the commentary of the young scholar Wang Bi (AD 226–249).",
+    "The book begins by saying that the Way cannot be named. The dao is the formless source from which heaven, earth and all things come, and the order they follow; de is the power each thing receives from it. Its central practical idea is wu wei, ‘non-action’: not idleness but action without forcing or self-seeking, like water, which benefits everything without contending and wins by yielding. The highest standard is ziran, being ‘so of itself’. Much of the book is addressed to rulers. It warns that laws, prized goods and clever schemes breed the very disorder they aim to prevent, and that the Confucian virtues of benevolence and righteousness came into vogue only once the great Way had been abandoned. The ideal sage-king empties himself of ambition, keeps the people’s lives simple, and governs so lightly that they think things happened of themselves.",
+    "In China the book was read in many ways. The Zhuangzi, which mentions a Lao Dan among its characters, and the legalist Han Feizi, which contains chapters explaining the Laozi, show it in circulation by the third century BC. The ‘Huang-Lao’ teaching, joining Laozi to the legendary Yellow Emperor, was favoured at the early Han court, and Han historians grouped Laozi and Zhuangzi as the ‘Daoist’ school. In the third century AD Wang Bi made the book central to ‘learning of the profound’ (xuanxue), reading the dao as non-being, the ground of all that is. Meanwhile Laozi became a god. By the 160s AD a Han emperor was offering him sacrifices; the Way of the Celestial Masters, the first organised Daoist religion, treated him as a divine teacher and the Daodejing as scripture; and the Tang emperors, whose family name was Li, claimed him as their ancestor. A rival legend that he had gone west to India and become the Buddha set off centuries of Buddhist–Daoist polemic.",
+    "The Daodejing became one of the most translated books in the world. James Legge’s English version appeared in the Sacred Books of the East in 1891, and dozens of translations followed in the twentieth century, alongside new ones based on the Mawangdui and Guodian finds. Karl Jaspers counted Laozi among the great philosophers of humanity, and in 1946 Martin Heidegger worked with the Chinese scholar Paul Shih-yi Hsiao on a German translation of several chapters and later wrote about the dao as ‘way’. Its teaching of restraint, naturalness and the strength of the yielding has made it a lasting source for religious practice, political thought, ecology and self-help alike, and the question of who, if anyone, wrote it remains open."
+  ],
+  "importantWorks": [
+    {
+      "title": "Daodejing (Tao Te Ching)",
+      "year": 0,
+      "synopsis": "A book of about five thousand characters in 81 short chapters, compiled from sayings that grew during the fifth to third centuries BC; the oldest surviving copies were buried around 300 BC. It describes the nameless dao and its de, and teaches non-action, naturalness and government by restraint.",
+      "excerpt": "The highest excellence is like (that of) water. The excellence of water appears in its benefiting all things, and in its occupying, without striving (to the contrary), the low place which all men dislike. Hence (its way) is near to (that of) the Tao.",
+      "url": "https://www.gutenberg.org/ebooks/216"
+    }
+  ]
+}

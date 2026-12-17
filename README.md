@@ -1,6 +1,6 @@
 # The Living Manuscript
 
-An interactive map of Western philosophy: thinkers, schools, lineages and the connections between them.
+An interactive map of the world’s philosophy: thinkers, schools, lineages and the connections between them.
 
 ## Stack
 

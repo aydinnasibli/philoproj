@@ -1,0 +1,73 @@
+{
+  "slug": "al-farabi",
+  "name": "Al-Farabi",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 870,
+  "deathYear": 950,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "The society in which there is a co-operation to acquire felicity is the excellent society.",
+  "shortSummary": "A philosopher of tenth-century Baghdad, called the ‘Second Teacher’ after Aristotle, who gave Arabic philosophy its systematic form. He made logic the path to truth, set Greek metaphysics in a cosmos of intellects, and described a ‘virtuous city’ led by a philosopher-prophet, in which religion teaches through symbols what philosophy proves.",
+  "avatarUrl": "",
+  "networkX": 51.3806,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "al-ghazali",
+      "strength": "medium"
+    },
+    {
+      "thinker": "averroes",
+      "strength": "medium"
+    },
+    {
+      "thinker": "avicenna",
+      "strength": "strong"
+    },
+    {
+      "thinker": "maimonides",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Logic is the tool that leads the mind to truth and guards it against error. Al-Farabi ranked kinds of argument by their certainty: demonstration, the method of philosophy; dialectic, used by theologians; and rhetoric and poetry, which scripture uses to persuade ordinary people.",
+    "Metaphysics, as Aristotle meant it, is not mainly theology. It studies what all beings have in common, such as being and unity, and treats God only as the first cause of what exists.",
+    "From the First Cause there proceeds a hierarchy of intellects, each linked to a heavenly sphere. The last, the Active Intellect, gives human minds the first principles of thought and so makes knowledge possible.",
+    "Human happiness lies in perfecting the intellect until it becomes like the separate intellects. In his surviving works the soul that achieves this enjoys a purely intellectual afterlife; there is no place for the resurrection of the body.",
+    "No one can reach perfection alone. The virtuous city is one whose members cooperate to attain true happiness, ordered like a healthy body and like the cosmos, each part in its rank; cities that aim only at survival, wealth, pleasure or honour fall short of it.",
+    "The ideal ruler is a philosopher who also has the prophet’s power to turn truths into vivid images and persuasive laws. If no single person unites all the necessary qualities, several who have them between them should rule together.",
+    "Religion, as he defines it, is a set of opinions and actions laid down by a community’s first ruler. A sound religion presents in symbols, for the many, what philosophy knows by demonstration, so philosophy comes first in rank.",
+    "In his music theory the ear, not arithmetic alone, settles some questions: he observed, for instance, that a semitone is not exactly half a tone."
+  ],
+  "biography": [
+    "Abu Nasr al-Farabi, known to Latin readers as Alpharabius, is the founder of systematic philosophy in Arabic. Very little that is reliable is known of his life. He was probably born in about 870 at a place called Farab or Faryab, usually identified with Farab on the Syr Darya, in present-day Kazakhstan, or with Faryab in present-day Afghanistan. His ethnic origin has long been disputed: he was often said to be a Turk, but recent research points to a Persian family. In his youth he moved to Iraq and settled in Baghdad, the capital of the Abbasid caliphate.",
+    "Baghdad was then the centre of a movement that had put most of Aristotle, Galen and the late Greek commentators into Arabic, often through Syriac, and logic was taught there chiefly by Christian scholars. Al-Farabi reported that he studied with one of them, Yuhanna ibn Haylan, reading Aristotle’s logic as far as the end of the Posterior Analytics, in a line of teaching that he traced back to the Greek school of Alexandria. He spent most of his career in Baghdad. In 943 he moved to Syria, living at Aleppo and Damascus, perhaps visited Egypt, and died at Damascus in December 950 or January 951. Later tradition called him the ‘Second Teacher’ (al-muʿallim al-thani), second only to Aristotle, the ‘First Teacher’.",
+    "Much of his huge output explains Aristotle’s logic, which Arabic philosophers took to include the Rhetoric and the Poetics. His Enumeration of the Sciences surveys all branches of knowledge; the Book of Letters examines language and the origin of philosophical terms; a short treatise on the aims of Aristotle’s Metaphysics argues that metaphysics studies being as such rather than God alone. The Attainment of Happiness opens a trilogy with accounts of the philosophy of Plato and of Aristotle, and The Opinions of the People of the Virtuous City and The Political Regime, among his last works, join his cosmology to his politics. His Great Book of Music is the most important medieval treatise on music in the Islamic world. The order of his writings is unclear, some are lost, and scholars now doubt that The Harmonisation of the Opinions of Plato and Aristotle, long thought his, is authentic.",
+    "Al-Farabi treated philosophy as a single science, with logic as its tool. Demonstration yields certainty and belongs to philosophers; theologians use dialectic, and religious texts use rhetoric and poetic images suited to ordinary people. Reality proceeds from a First Cause through a series of intellects linked to the heavenly spheres; the last of them, the Active Intellect, gives human beings the first principles of knowledge. Happiness is the perfection of the human intellect, which can become like the separate intellects and, in his surviving works, survive the body in a purely intellectual afterlife. Yet three Andalusian philosophers, Ibn Bajja, Ibn Tufayl and Averroes, reported that his lost commentary on Aristotle’s Ethics dismissed such survival, and the soul’s union with the Active Intellect, as tall tales; this is one reason some scholars think he wrote differently for different readers.",
+    "People need one another to reach this perfection, so the study of society is the summit of practical philosophy. The virtuous city (al-madina al-fadila) is one whose members cooperate to attain true happiness; it is ordered like a healthy body and like the cosmos, and a perfect society may be as large as a nation or the whole inhabited world. Its first ruler unites philosopher, prophet, lawgiver and imam: he knows the truth by demonstration and can also express it in images and laws that the many can follow. If no single person has all these gifts, several should rule together. Religion is the set of opinions and actions that such a ruler prescribes, a likeness of philosophy for those who cannot follow proofs. Against the virtuous city he set cities that pursue mere necessities, wealth, pleasure or honour, or that have lost or mistaken the truth.",
+    "Avicenna wrote that he understood Aristotle’s Metaphysics only after reading al-Farabi’s little treatise on its aims, and built his own system on al-Farabi’s cosmology and theory of the intellect. In al-Andalus, Ibn Bajja, Ibn Tufayl and Averroes developed his ideas on happiness and society, and Maimonides advised his translator to study al-Farabi’s logic above that of any other writer. Al-Ghazali named al-Farabi and Avicenna as the most reliable transmitters of Aristotle among Muslims before attacking their teachings. Two Latin versions of the Enumeration of the Sciences, made in twelfth-century Toledo, shaped scholastic ways of classifying knowledge. In the twentieth century Leo Strauss and his students read al-Farabi as a master of cautious, esoteric writing, a view still debated, and new editions and translations have made him one of the most studied philosophers of the Islamic world."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Opinions of the People of the Virtuous City (Mabadiʾ araʾ ahl al-madina al-fadila)",
+      "year": 0,
+      "synopsis": "Probably one of his last works. It moves from the First Cause, the intellects and the heavens down to the human soul, then describes the virtuous city, its philosopher-prophet ruler, and the cities that fall short of it through ignorance, wickedness or error. Richard Walzer’s 1985 edition and translation is titled On the Perfect State."
+    },
+    {
+      "title": "The Political Regime (al-Siyasa al-madaniyya)",
+      "year": 0,
+      "synopsis": "Also known as The Principles of Beings. Like the Virtuous City, it begins with the principles of existence, from the First Cause down to the human soul and intellect, then treats the rule of the excellent city and sets out the kinds of deficient city, among them the ‘necessary’ city, which cooperates only for bodily needs."
+    },
+    {
+      "title": "The Attainment of Happiness (Tahsil al-saʿada)",
+      "year": 0,
+      "synopsis": "The first part of a trilogy with The Philosophy of Plato and The Philosophy of Aristotle. It explains which sciences lead to happiness and in what order, and argues that philosopher, supreme ruler, lawgiver and imam are at bottom one idea, with religion as an imitation of philosophy."
+    },
+    {
+      "title": "The Enumeration of the Sciences (Ihsaʾ al-ʿulum)",
+      "year": 0,
+      "synopsis": "A survey of the sciences in Aristotle’s order: language, logic, the mathematical sciences (including music, optics and astronomy), physics, metaphysics, and finally political science together with Islamic law and theology. Translated twice into Latin in the twelfth century, it influenced how scholastics classified knowledge."
+    }
+  ]
+}

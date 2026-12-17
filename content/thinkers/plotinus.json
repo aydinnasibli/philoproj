@@ -19,6 +19,10 @@
   ],
   "influenced": [
     {
+      "thinker": "al-farabi",
+      "strength": "medium"
+    },
+    {
       "thinker": "augustine",
       "strength": "strong"
     },

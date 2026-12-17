@@ -139,12 +139,13 @@ export async function listEras() {
       id: t.eras.id,
       title: t.eras.title,
       slug: t.eras.slug,
+      tradition: t.eras.tradition,
       startYear: t.eras.startYear,
       endYear: t.eras.endYear,
       philosopherCount: sql<number>`(select count(*)::int from ${t.philosophers} where ${t.philosophers}.era_id = ${t.eras}.id)`,
     })
     .from(t.eras)
-    .orderBy(sql`${t.eras.startYear} asc nulls last`, asc(t.eras.title));
+    .orderBy(asc(t.eras.tradition), sql`${t.eras.startYear} asc nulls last`, asc(t.eras.title));
 }
 
 export async function getEraForEdit(id: string): Promise<EraInput | null> {
@@ -154,6 +155,7 @@ export async function getEraForEdit(id: string): Promise<EraInput | null> {
     id: e.id,
     title: e.title,
     slug: e.slug,
+    tradition: e.tradition,
     startYear: e.startYear,
     endYear: e.endYear,
     description: e.description,

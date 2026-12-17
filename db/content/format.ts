@@ -21,6 +21,8 @@ const paragraphs = (max: number) =>
 export const eraFile = z.strictObject({
   slug,
   title: z.string().trim().min(1).max(200),
+  /** Eras of one tradition follow each other in time; eras of different traditions overlap. */
+  tradition: z.string().trim().min(1).max(100),
   startYear: year,
   endYear: year,
   description: z.string().max(5000),

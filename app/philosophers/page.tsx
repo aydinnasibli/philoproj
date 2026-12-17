@@ -6,7 +6,7 @@ import { safeJsonLd } from "@/lib/json-ld";
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Philosophers";
 const DESCRIPTION =
-  "Every thinker in the Western philosophical tradition, era by era — from Thales to Wittgenstein.";
+  "Every thinker in the world’s philosophical traditions, era by era — from Thales and Confucius to Wittgenstein.";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
@@ -52,7 +52,7 @@ export default async function PhilosophersPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Western Philosophers Directory",
+    name: "Philosophers Directory",
     description: DESCRIPTION,
     url: `${BASE}/philosophers`,
     itemListElement: philosophers.map((p, i) => ({

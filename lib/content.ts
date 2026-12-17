@@ -20,6 +20,7 @@ import type {
   SchoolWithPhilosophers,
   ThinkerIndexItem,
 } from "@/lib/types";
+import { MAIN_TRADITION } from "@/lib/types";
 
 /*
  * Public, read-only content queries. Everything here:
@@ -593,22 +594,39 @@ export async function getSchoolsWithPhilosophers(): Promise<SchoolWithPhilosophe
   return loadSchools();
 }
 
-/** All eras in time order — the bands and labels on the Lineage time ruler. */
+/**
+ * All eras, tradition by tradition: the main tradition (MAIN_TRADITION) first, then the others by
+ * their earliest era, each in time order. Eras within a tradition follow each other; across traditions
+ * they overlap.
+ */
 export async function getEras(): Promise<EraBand[]> {
   "use cache";
   cacheLife("weeks");
   cacheTag(CONTENT_TAGS.eras);
   const rows = await db
-    .select({ id: t.eras.id, title: t.eras.title, slug: t.eras.slug, startYear: t.eras.startYear, endYear: t.eras.endYear })
+    .select({
+      id: t.eras.id,
+      title: t.eras.title,
+      slug: t.eras.slug,
+      tradition: t.eras.tradition,
+      startYear: t.eras.startYear,
+      endYear: t.eras.endYear,
+    })
     .from(t.eras)
-    .orderBy(asc(t.eras.startYear), asc(t.eras.title));
-  return rows.map((e) => ({
-    _id: e.id,
-    title: e.title,
-    slug: e.slug,
-    startYear: e.startYear ?? undefined,
-    endYear: e.endYear ?? undefined,
-  }));
+    .orderBy(sql`${t.eras.startYear} asc nulls last`, asc(t.eras.title));
+  const rank = new Map<string, number>([[MAIN_TRADITION, 0]]);
+  for (const e of rows) if (!rank.has(e.tradition)) rank.set(e.tradition, rank.size);
+  return rows
+    .map((e, i) => ({ e, i }))
+    .sort((a, b) => rank.get(a.e.tradition)! - rank.get(b.e.tradition)! || a.i - b.i)
+    .map(({ e }) => ({
+      _id: e.id,
+      title: e.title,
+      slug: e.slug,
+      tradition: e.tradition,
+      startYear: e.startYear ?? undefined,
+      endYear: e.endYear ?? undefined,
+    }));
 }
 
 export async function getSchoolBySlug(slug: string): Promise<SchoolWithPhilosophers | null> {

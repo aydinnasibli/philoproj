@@ -1,0 +1,65 @@
+{
+  "slug": "confucius",
+  "name": "Confucius",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -551,
+  "deathYear": -479,
+  "coreBranch": "Ethics",
+  "hookQuote": "What you do not want done to yourself, do not do to others.",
+  "shortSummary": "A teacher and minor official in the small Chinese state of Lu, Confucius taught that a good society grows from cultivated persons: humane, respectful of ritual and devoted to learning and family. His sayings, collected by later disciples in the Analects, became the core of East Asian education and government for two thousand years.",
+  "avatarUrl": "",
+  "networkX": 12.7746,
+  "networkY": 22,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "leibniz",
+      "strength": "medium"
+    },
+    {
+      "thinker": "mencius",
+      "strength": "strong"
+    },
+    {
+      "thinker": "voltaire",
+      "strength": "medium"
+    },
+    {
+      "thinker": "zhu-xi",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Ren, usually translated ‘humaneness’ or ‘benevolence’, is the highest of the virtues: the quality of being fully humane towards others. Asked what it is, Confucius answered ‘to love all men’, yet he seldom granted that anyone had achieved it.",
+    "Li, ritual propriety, covers everything from sacrifices to the ancestors to the way one greets a guest. Practised with real reverence rather than by rote, ritual trains the feelings and holds relationships in good order; to ‘subdue one’s self and return to propriety’ is, he said, the way to humaneness.",
+    "The junzi was originally a ‘lord’s son’, a man of noble birth. Confucius made it mean a person of noble character, someone anyone could become through learning and self-cultivation, and set him against the ‘small man’ whose mind runs on gain.",
+    "A ruler should govern by virtue (de) and example rather than by laws and punishments. People driven by punishment learn only to avoid it and feel no shame; people led by virtue and ritual acquire a sense of shame and become good.",
+    "The family is the root of morality. Filial piety (xiao), the care and respect owed to parents in life and in mourning, is where a person first learns the humaneness that should then reach outward to everyone else.",
+    "Asked for one word to guide a whole life, Confucius chose shu, reciprocity, and explained it as ‘What you do not want done to yourself, do not do to others’. It is often compared with the Golden Rule, stated in negative form.",
+    "The ‘rectification of names’ (zhengming) asks that words match realities: the ruler should act as a ruler, the father as a father. When names are not correct, Confucius said, speech goes astray, affairs fail and the people do not know how to act.",
+    "Confucius called himself ‘a transmitter and not a maker’, devoted to the learning of the ancients, but he insisted that study be joined with reflection. He kept his attention on this life, asking a disciple how he could serve the spirits of the dead while he was not yet able to serve the living."
+  ],
+  "biography": [
+    "‘Confucius’ is the Latin form, coined by Jesuit missionaries in China, of Kong Fuzi, ‘Master Kong’; in Chinese he is usually called Kongzi. His personal name was Kong Qiu and his courtesy name Zhongni. By tradition he was born in 551 BC near Qufu in the small state of Lu, in present-day Shandong, and died there in 479 BC. Nearly everything known about his life comes from texts written decades or centuries later, chiefly the Analects and the biography by the Han historian Sima Qian (c. 100 BC), and many of the stories were told to teach a lesson rather than to record facts. His father, Shuliang He, an elderly officer of noble descent, died when he was about three, and his mother, Yan Zhengzai, raised him in poverty. He belonged to the shi, a class of educated retainers who lived by serving the great families. Mencius records that as a young man he kept the accounts of a granary and looked after pastures.",
+    "He lived late in the Zhou dynasty, when the Zhou kings had lost real power, the states that had once been their fiefs were fighting among themselves, and even in Lu the duke was overshadowed by three ministerial clans. Confucius looked back to the founders of the Zhou, above all the Duke of Zhou, as the model of an order kept by ritual and virtue. He became known as an expert in the old rites, and around 500 BC he held office in Lu, probably as director of corrections (sikou), though the sources disagree about his posts. In about 497 BC he left with a group of disciples and spent some thirteen years travelling among the states of Wei, Song, Chen, Cai and Chu, looking for a ruler who would put his ideas into practice. None did. He returned to Lu in 484 BC and spent his last years teaching. His son Kong Li and his favourite disciple, Yan Hui, both died before him.",
+    "Confucius was above all a teacher, and one of the first in China to offer education to anyone who would come; he said he had never refused instruction to a student who brought even a bundle of dried meat as a fee. Tradition credits him with three thousand pupils, seventy-two of whom mastered the arts he taught; among the best known are Zilu, Zigong and Zengzi. He wrote nothing that certainly survives. The Analects (Lunyu, ‘collected sayings’), twenty books of short sayings and exchanges with disciples, was compiled after his death by his followers and their own students. Scholars disagree about how long this took: some think the text reached its present form only in the Han dynasty, and the oldest manuscript copies date from the first century BC. Tradition also made him the editor of the Five Classics, including the Book of Odes and the Book of Documents, and the author of the Spring and Autumn Annals, a chronicle of Lu; modern scholars doubt most of this.",
+    "At the centre of his teaching is ren, humaneness, the virtue of a person fully attuned to others. It is expressed and trained through li, ritual propriety, the whole body of ceremonies and manners that give shape to social life. His ideal was the junzi, a word that had meant a nobleman by birth and that he turned into a nobleman by character, open to anyone willing to learn. Morality begins at home with xiao, filial piety, and extends outward; it is summed up in shu, reciprocity: not doing to others what one would not want done to oneself. In politics he held that a ruler who governs by virtue (de) is like the pole star, around which all the other stars turn, and that rule by laws and punishments produces people who avoid penalties without any sense of shame. Society also needs the ‘rectification of names’, so that a ruler, a minister, a father or a son actually lives up to the title.",
+    "After his death his followers split into several groups. Mencius in the fourth century BC and Xunzi in the third developed his teaching in opposite directions, arguing over whether human nature is good or bad. Under the Han dynasty, when Emperor Wu in 136 BC appointed official scholars for the Five Classics, Confucian learning became the training of officials, and Confucius became the object of a state cult with temples across the empire. After centuries in which Buddhism and Daoism drew the keenest minds, the Neo-Confucians of the Song dynasty revived his teaching, and Zhu Xi made the Analects one of the Four Books on which the civil service examinations were based from 1313 to 1905. Confucian ideas shaped government and family life in Korea, Japan and Vietnam as well as in China.",
+    "Jesuit missionaries, beginning with Matteo Ricci in the late sixteenth century, presented Confucius to Europe as a sage of natural reason, and their Latin translation of three of the Four Books, Confucius Sinarum Philosophus (‘Confucius, Philosopher of the Chinese’), appeared in Paris in 1687. Leibniz praised Chinese practical philosophy, Christian Wolff lectured on it in 1721 and was driven from his chair at Halle partly as a result, and Voltaire held Confucius up as a moral teacher who needed no revelation; Hegel, by contrast, found in him only practical moral advice and no speculative philosophy. In China itself the May Fourth movement of 1919 blamed Confucian tradition for the country’s weakness, and Mao’s government campaigned against him in the 1970s, but he has since been honoured again. Today philosophers read the Analects alongside Aristotle in debates on virtue, ritual and the moral importance of roles and relationships."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Analects (Lunyu)",
+      "year": 0,
+      "synopsis": "Twenty books of short sayings, conversations and anecdotes about Confucius and his disciples, compiled by his followers over one or more generations after his death; how much goes back to him is still debated. It sets out his teaching on humaneness, ritual, learning, the family and government by virtue, and was the most widely studied book in East Asia for two millennia.",
+      "excerpt": "The Master said, ‘If the people be led by laws, and uniformity sought to be given them by punishments, they will try to avoid the punishment, but have no sense of shame. If they be led by virtue, and uniformity sought to be given them by the rules of propriety, they will have the sense of shame, and moreover will become good.’",
+      "url": "https://www.gutenberg.org/ebooks/4094"
+    },
+    {
+      "title": "The Spring and Autumn Annals (Chunqiu)",
+      "year": 0,
+      "synopsis": "A terse chronicle of the state of Lu from 722 to 481 BC. From Mencius onward, tradition held that Confucius compiled it and passed judgement on rulers through his choice of words, and later commentaries, above all the Zuo zhuan, were read as unfolding that hidden meaning. Most modern scholars doubt that he was its author."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "buddha",
+  "name": "Gautama Buddha",
+  "status": "published",
+  "era": "ancient-india",
+  "birthYear": -480,
+  "deathYear": -400,
+  "coreBranch": "Ethics",
+  "hookQuote": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+  "shortSummary": "Siddhartha Gautama, called the Buddha, ‘the awakened one’, was a wandering teacher in northern India in the fifth century BC. He taught that suffering comes from craving and can be ended, that there is no permanent self, and that a middle way of ethics, meditation and insight leads to nirvana. The tradition he founded spread across Asia and then the world.",
+  "avatarUrl": "",
+  "networkX": 20.2906,
+  "networkY": 86,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "nagarjuna",
+      "strength": "strong"
+    },
+    {
+      "thinker": "schopenhauer",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "The Four Noble Truths sum up the teaching: life is marked by dukkha, suffering or unsatisfactoriness; dukkha arises from craving; it can cease; and there is a path that leads to its cessation. Later teachers compared them to a doctor’s diagnosis, cause, prognosis and cure.",
+    "Between a life of sensual indulgence and one of harsh self-mortification lies a middle way. Having tried both, the Buddha taught an Eightfold Path: right view, intention, speech, action, livelihood, effort, mindfulness and concentration.",
+    "There is no permanent self (anattā). A person is a changing process of five ‘aggregates’ — body, feeling, perception, mental formations and consciousness — and since each is impermanent and beyond our full control, none of them can rightly be called ‘mine’ or ‘my self’.",
+    "Everything that exists arises in dependence on conditions and ceases when they cease. This principle of dependent origination explains suffering and rebirth without appealing to an unchanging soul or a creator god.",
+    "Karma means intentional action. What we deliberately do, say and think shapes our future experience and future lives, so ethics begins in the mind; the Dhammapada opens by saying that all we are is the result of what we have thought.",
+    "Nirvana, literally ‘blowing out’, is the extinguishing of greed, hatred and delusion, and with them the end of the cycle of rebirth. It can be reached in this life; what becomes of an awakened person after death the Buddha declined to say.",
+    "Some questions are not worth answering. Asked whether the world is eternal or whether the awakened exist after death, the Buddha set the questions aside, comparing the questioner to a man shot with an arrow who refuses treatment until he knows who shot it.",
+    "The Buddha wrote nothing. His discourses were memorised and recited for centuries before being written down, so how much of the surviving teaching goes back to him in person is a matter of scholarly judgement."
+  ],
+  "biography": [
+    "Siddhartha Gautama belonged to the Shakya clan, whose chief town, Kapilavastu, lay in the Himalayan foothills near today’s border between India and Nepal; tradition places his birth in the grove of Lumbini. Later legend made his father, Shuddhodana, a great king and Siddhartha a prince kept from all sight of suffering, but the Shakyas were probably governed by an assembly of leading families, and the story of the sheltered prince is a teaching tale. His dates are uncertain. Western scholars long placed him at about 560 to 480 BC, but since the 1980s most historians have moved his death about a century later, to around 400 BC, and the dates used here follow that view. Tradition agrees that he lived to be eighty.",
+    "At twenty-nine, the traditional story goes, he left his wife Yashodhara and infant son Rahula to become a wandering seeker. He learned meditation from two teachers, Alara Kalama and Uddaka Ramaputta, but judged that their states of deep absorption did not end suffering. He then practised severe fasting until he nearly died, and gave that up too. Sitting in meditation under a tree at what is now Bodh Gaya, he attained awakening (bodhi) and became the Buddha, ‘the awakened one’. He gave his first teaching to five former companions in the deer park at Sarnath near Varanasi, and spent the next forty-five years travelling the Ganges plain, teaching all classes of people and organising an order of monks and, later, nuns. He died at Kushinagar; his last words, as the tradition records them, were that all conditioned things pass away and that his followers should strive on with diligence.",
+    "His world was one of growing cities and kingdoms, in which Brahmin priests performed Vedic sacrifices and the Upanishads taught that the inner self (ātman) is one with ultimate reality. Alongside them were śramaṇas, wandering ascetics such as the Jains, who sought release from the cycle of rebirth by their own efforts. The Buddha was one of these, and he defined his teaching against both camps. Nothing he said was written down in his lifetime. His discourses were memorised, recited and gradually expanded; the Pali Canon of the Theravada school was probably first committed to writing in Sri Lanka in the first century BC, and parallel collections survive in Chinese translation. What they share is our best evidence for the early teaching, but scholars disagree on how much can be traced to the Buddha himself.",
+    "The early texts present the teaching as a cure rather than a theory. The Four Noble Truths say that life is marked by dukkha, suffering or unsatisfactoriness, because nothing we cling to lasts; that dukkha arises from craving (taṇhā) for pleasure, for existence and for non-existence; that it ceases when craving ceases, in nirvana; and that the way there is the Eightfold Path of ethical conduct, meditation and wisdom. Everything arises through dependent origination, in dependence on conditions. Against the Upanishads, the Buddha taught anattā, ‘non-self’: examine the five aggregates that make up a person, and none of them is permanent or wholly under our control, so none can be a lasting self. Karma, intentional action, still shapes future lives, but what is reborn is a stream of conditioned processes, not a soul.",
+    "The Buddha was famously practical. He refused to answer speculative questions, such as whether the world is eternal or whether an awakened person exists after death, saying that they do not lead to peace; he compared his teaching to a raft, to be used for crossing the river and then left behind. He told followers to test what they were taught against their own experience. Ethics comes first: the lay precepts forbid killing, stealing, sexual misconduct, false speech and intoxication, and meditation cultivates loving-kindness and compassion towards all beings, as well as insight into impermanence.",
+    "After his death, councils of monks gathered and recited the teaching, and in the third century BC the emperor Ashoka, ruler of most of India, promoted it and sent missions abroad. Schools multiplied. The Theravada tradition took root in Sri Lanka and South-East Asia, while the Mahayana, from around the start of the Common Era, produced new scriptures and philosophers such as Nagarjuna, and carried Buddhism to China, Korea, Japan and Tibet; in India itself it had largely died out by the thirteenth century. Europeans learned about it in the nineteenth century: Arthur Schopenhauer saw in it the religion closest to his own philosophy, and Nietzsche called it a religion for a weary civilisation. Today the Buddha’s analysis of craving and his denial of a lasting self are discussed by philosophers of mind and ethics — Derek Parfit noted that his own view of personal identity echoed the Buddha’s — and meditation practices drawn from the tradition are widely taught."
+  ],
+  "importantWorks": [
+    {
+      "title": "Setting in Motion the Wheel of the Dhamma (Dhammacakkappavattana Sutta)",
+      "year": 0,
+      "synopsis": "Remembered as the Buddha’s first sermon, given to five ascetics in the deer park near Varanasi, it survives in the oral collections later written down as the Pali Canon. It rejects both indulgence and self-mortification for a middle way and sets out the Four Noble Truths and the Eightfold Path.",
+      "excerpt": "Now this, O Bhikkhus, is the noble truth concerning suffering. Birth is attended with pain, decay is painful, disease is painful, death is painful. Union with the unpleasant is painful, painful is separation from the pleasant; and any craving that is unsatisfied, that too is painful. In brief, the five aggregates which spring from attachment (the conditions of individuality and their cause) are painful.",
+      "url": "https://archive.org/details/buddhistsuttas00daviuoft"
+    },
+    {
+      "title": "Discourse on the Characteristic of Not-Self (Anattalakkhaṇa Sutta)",
+      "year": 0,
+      "synopsis": "Traditionally the second discourse, given to the same five ascetics, and preserved in the Pali Canon. Taking each of the five aggregates in turn, the Buddha shows that what is impermanent and painful cannot be regarded as ‘mine’ or ‘my self’; hearing it, the five are said to have become fully awakened.",
+      "excerpt": "Therefore, O Bhikkhus, whatever body has been, will be, and is now, belonging or not belonging to sentient beings, gross or subtle, inferior or superior, distant or near, all that body is not mine, is not me, is not my self: thus it should be considered by right knowledge according to the truth.",
+      "url": "https://archive.org/details/sacredbookseast13mulluoft"
+    },
+    {
+      "title": "Dhammapada",
+      "year": 0,
+      "synopsis": "An anthology of 423 verses in 26 chapters, preserved in the Pali Canon and among the best-loved Buddhist texts. It is a collection of sayings attributed to the Buddha rather than a record of one discourse, on the mind, anger, craving, the wise and the foolish, and the path to freedom.",
+      "excerpt": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts. If a man speaks or acts with an evil thought, pain follows him, as the wheel follows the foot of the ox that draws the carriage.",
+      "url": "https://www.gutenberg.org/ebooks/2017"
+    }
+  ]
+}

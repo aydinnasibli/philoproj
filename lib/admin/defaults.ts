@@ -25,7 +25,7 @@ export const EMPTY_PHILOSOPHER: PhilosopherInput = {
   influenced: [],
 };
 
-export const EMPTY_ERA: EraInput = { id: null, title: "", slug: "", startYear: null, endYear: null, description: "" };
+export const EMPTY_ERA: EraInput = { id: null, title: "", slug: "", tradition: "Western", startYear: null, endYear: null, description: "" };
 
 export const EMPTY_SCHOOL: SchoolInput = {
   id: null,

@@ -1,0 +1,30 @@
+{
+  "slug": "neo-confucianism",
+  "title": "Neo-Confucianism",
+  "status": "published",
+  "eraRange": "c. 1050 – 1905",
+  "startYear": 1050,
+  "tagline": "Principle, vital energy & sagehood",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "zhu-xi",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Everything is made of qi, vital energy, ordered by li, principle.",
+    "Principle is one, its manifestations many; its totality is the Supreme Ultimate.",
+    "Human nature is principle and therefore good; murky qi obscures it.",
+    "Investigate things and study the classics to understand principle.",
+    "Cultivate reverent attention, so that knowledge becomes conduct.",
+    "Sagehood can be learned: anyone may become a sage."
+  ],
+  "description": [
+    "Neo-Confucianism is a Western name for the revival of Confucian philosophy that began in China under the Song dynasty; in Chinese it is called daoxue, ‘learning of the Way’, or lixue, ‘learning of principle’. The Tang writers Han Yu and Li Ao had already attacked Buddhism and called for a return to the Confucian Way. In the eleventh century Zhou Dunyi, Zhang Zai and the brothers Cheng Hao and Cheng Yi answered the metaphysics of Buddhism and Daoism with a Confucian account of the cosmos and the mind, drawing above all on the Book of Changes and the Mencius while borrowing questions and some ideas from their rivals.",
+    "Zhu Xi (1130–1200) joined their ideas into one system. All things are made of qi, vital energy, and ordered by li, principle; human nature is principle and so wholly good, while the clearer or murkier qi each person receives accounts for differences of character. The way to sagehood is to investigate the principle in things, chiefly through the classics, while keeping a reverent, attentive mind. His rival Lu Jiuyuan held instead that the mind itself is principle, and in the Ming dynasty Wang Yangming developed that view into a ‘learning of the mind’ that stressed innate moral knowledge and the unity of knowing and acting.",
+    "From 1313 Zhu Xi’s commentaries were the basis of China’s civil service examinations, and Neo-Confucianism became the state’s official learning. It was the state doctrine of Korea’s Joseon dynasty, where scholars such as Yi Hwang (Toegye) and Yi I (Yulgok) debated its finer points, was favoured by the Tokugawa shogunate in Japan, and shaped Vietnam. Qing scholars of ‘evidential learning’ criticised its speculation as tainted by Buddhism, and its authority ended with the examinations in 1905, but twentieth-century New Confucians took up its questions again."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "madhyamaka",
+  "title": "Madhyamaka",
+  "status": "published",
+  "eraRange": "c. AD 150 – today",
+  "startYear": 150,
+  "tagline": "The middle way of emptiness",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "nagarjuna",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "All things are empty of svabhāva, an intrinsic, independent nature.",
+    "Emptiness is dependent origination, and that is the middle way.",
+    "There are two truths, conventional and ultimate.",
+    "Emptiness itself is empty: not a view to cling to.",
+    "Refute every position without asserting one of your own.",
+    "There is no difference between samsara and nirvana."
+  ],
+  "description": [
+    "Madhyamaka, the ‘Middle Way’ school, was founded by the Indian monk Nagarjuna in the second or third century AD and became, with Yogacara, one of the two great philosophical schools of Mahayana Buddhism. Its name recalls the Buddha’s middle way, here understood as the path between saying that things exist absolutely and saying that they do not exist at all.",
+    "Its central claim is that all things are empty (śūnya) of svabhāva, an intrinsic nature by which they would exist independently. Because things arise in dependence on causes, parts and concepts, they lack such a nature, and emptiness is therefore the same as dependent origination, not nothingness. Ordinary life belongs to conventional truth; its emptiness is the ultimate truth, which can be taught only through the conventional. Its thinkers argue mainly by reductio, showing that every way of stating a rival view collapses, and they insist that emptiness itself is empty, a cure for clinging to views rather than a new doctrine.",
+    "Nagarjuna’s disciple Aryadeva and the commentators Buddhapalita, Bhaviveka and Candrakirti developed the school in India; Tibetan scholars later named Bhaviveka’s approach Svatantrika, for its use of independent arguments, and Candrakirti’s Prasangika, for its drawing out of unwelcome consequences. Shantarakshita brought Madhyamaka to Tibet in the eighth century, where it became the summit of philosophical study. In China, Kumarajiva’s translations laid the basis for the ‘Three Treatise’ school and influenced Chan (Zen). Modern scholars have compared it with Kant, Wittgenstein and anti-foundationalist metaphysics."
+  ]
+}

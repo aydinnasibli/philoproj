@@ -320,7 +320,7 @@ export default function MosaicHome({
           Every face here is made of all the others
         </h1>
         <p className="not-spread:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
-          A map of Western philosophy: who taught whom, and what they argued about. This is {call}, set with the
+          A map of the world’s philosophy: who taught whom, and what they argued about. This is {call}, set with the
           portraits of {tiles.length} philosophers. Move over the face to look closer.
         </p>
         <dl className="not-spread:hidden mt-[clamp(1.25rem,3vh,2rem)] mb-0 flex gap-[clamp(24px,2.6vw,44px)]">

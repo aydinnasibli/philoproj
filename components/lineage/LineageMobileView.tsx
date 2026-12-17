@@ -31,7 +31,7 @@ export default function LineageMobileView({ schools }: Props) {
       {/* Page header */}
       <div className="pt-7 pb-6 text-center px-6">
         <div className="font-cinzel text-[0.6rem] tracking-widest uppercase text-slate-500 dark:text-stone-400 mb-2">
-          Western Philosophy
+          World Philosophy
         </div>
         <h1 className="font-serif text-[1.6rem] font-medium text-zinc-950 dark:text-stone-100 tracking-[-0.02em] leading-snug">
           The Living Lineage

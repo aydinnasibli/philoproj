@@ -24,7 +24,7 @@ const heroIsOpenOnServer = () => true;
 const STEPS = [
   {
     title: "Welcome to The Living Manuscript",
-    body: "A living map of Western philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+    body: "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
     icon: (
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
         <circle cx="12" cy="12" r="10" />

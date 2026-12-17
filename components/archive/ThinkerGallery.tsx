@@ -384,7 +384,7 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
             Thinkers
           </h1>
           <p className="m-0 font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.55] text-zinc-700 dark:text-stone-300 max-w-[52ch]">
-            Every mind that shaped the Western philosophical tradition, from the pre-Socratics to the twentieth century. Open any portrait to read their entry.
+            Every mind that shaped the world’s philosophical traditions, from the pre-Socratics and Confucius to the twentieth century. Open any portrait to read their entry.
           </p>
         </div>
         <dl className="flex gap-[clamp(28px,3vw,48px)] m-0 pb-1">

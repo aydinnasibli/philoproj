@@ -1,6 +1,6 @@
 ---
 name: The Living Manuscript
-description: An interactive map of Western philosophical thought, tracing lineage, ideas, and connections between history's greatest thinkers.
+description: An interactive map of the world’s philosophical thought, tracing lineage, ideas, and connections between history's greatest thinkers.
 colors:
   vellum: "#fafaf9"
   warm-canvas: "#f5f5f4"

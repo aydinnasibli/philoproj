@@ -8,8 +8,8 @@ import {
   getSchoolsWithPhilosophers,
 } from "@/lib/content";
 import MosaicHome from "@/components/home/MosaicHome";
-import TodayThinker from "@/components/home/TodayThinker";
-import EraSkyline, { type SkylineEra } from "@/components/home/EraSkyline";
+import TodayThinker, { type TodayLink } from "@/components/home/TodayThinker";
+import EraStrata, { type EraStrataItem } from "@/components/home/EraStrata";
 import PathList, { type HomePath } from "@/components/home/PathList";
 import Bookshelf from "@/components/home/Bookshelf";
 import SchoolIndex from "@/components/home/SchoolIndex";
@@ -19,7 +19,7 @@ import { safeJsonLd } from "@/lib/json-ld";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const DESCRIPTION =
-  "A living map of Western philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.";
+  "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.";
 
 export const metadata: Metadata = {
   title: { absolute: "The Living Manuscript" },
@@ -86,7 +86,29 @@ export default async function HomePage() {
     .filter((n) => n.avatarUrl)
     .map((n) => ({ slug: n.slug, name: n.name, avatarUrl: n.avatarUrl, hookQuote: n.hookQuote }));
 
-  // Today's thinker: someone with a portrait and a quote to show.
+  const byId = new Map(nodes.map((n) => [n._id, n]));
+  const RANK = { strong: 0, medium: 1, weak: 2 } as const;
+  type Raw = { id: string; strength: keyof typeof RANK; kind: TodayLink["kind"] };
+  const toLinks = (raw: Raw[]): TodayLink[] => {
+    const seen = new Set<string>();
+    return raw
+      .flatMap((l) => {
+        const n = byId.get(l.id);
+        return n ? [{ n, l }] : [];
+      })
+      .sort((a, b) => RANK[a.l.strength] - RANK[b.l.strength] || a.n.birthYear - b.n.birthYear)
+      .flatMap(({ n, l }) => {
+        if (seen.has(n.slug)) return [];
+        seen.add(n.slug);
+        return [{ slug: n.slug, name: n.name, avatarUrl: n.avatarUrl, kind: l.kind }];
+      });
+  };
+  // Whom each thinker influenced: the reverse of everyone else's "influenced by".
+  const influenced = new Map<string, Raw[]>();
+  for (const n of nodes)
+    for (const l of n.influences) influenced.set(l.id, [...(influenced.get(l.id) ?? []), { id: n._id, strength: l.strength, kind: "influenced" }]);
+
+  // Today's thinker: someone with a portrait and a quote to show, with who shaped them and whom they shaped.
   const today = nodes
     .filter((n) => n.avatarUrl && n.hookQuote.trim())
     .map((n) => ({
@@ -99,19 +121,29 @@ export default async function HomePage() {
       deathYear: n.deathYear,
       eraTitle: n.eraTitle,
       coreBranch: n.coreBranch,
+      learnedFrom: toLinks([
+        ...n.mentors.map((l) => ({ ...l, kind: "taught" as const })),
+        ...n.influences.map((l) => ({ ...l, kind: "influenced" as const })),
+      ]),
+      passedOn: toLinks([...n.students.map((l) => ({ ...l, kind: "taught" as const })), ...(influenced.get(n._id) ?? [])]),
     }));
 
-  // The skyline: every thinker in their era, oldest first.
+  // The layers: every era, its thinkers oldest first, and what it was about.
   const byBirth = [...nodes].sort((a, b) => a.birthYear - b.birthYear);
-  const skyline: SkylineEra[] = eras
-    .map((e) => ({
+  const strata: EraStrataItem[] = eras.flatMap((e) => {
+    if (e.startYear === undefined || e.endYear === undefined) return [];
+    const members = byBirth.filter((n) => n.eraSlug === e.slug);
+    return [{
       slug: e.slug,
       title: e.title,
-      startYear: e.startYear,
-      endYear: e.endYear,
-      thinkers: byBirth.filter((n) => n.eraSlug === e.slug).map(face),
-    }))
-    .filter((e) => e.thinkers.length > 0);
+      short: e.title.replace(/^The\s+/, "").replace(/\s+Philosophy$/, "").replace(/\s*&\s*Roman$/, ""),
+      tradition: e.tradition,
+      start: e.startYear,
+      end: e.endYear,
+      description: members[0]?.eraDescription ?? "",
+      thinkers: members.map(face),
+    }];
+  });
   const first = byBirth[0];
 
   const schoolItems = schools.map((s) => ({
@@ -119,6 +151,9 @@ export default async function HomePage() {
     title: s.title,
     eraRange: s.eraRange,
     tagline: s.tagline ?? "",
+    startYear: s.startYear ?? 0,
+    coreIdeas: s.coreIdeas.slice(0, 3),
+    ledTo: s.influencedTo.map((l) => l.slug),
     members: s.philosophers.map(face),
   }));
 
@@ -137,17 +172,15 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }} />
       <MosaicHome thinkers={thinkers} stats={stats} />
 
-      <TodayThinker thinkers={today} />
-
       <HomeSection
         id="eras"
         numeral="I"
         kicker="The eras"
-        title="Twenty-six centuries, one conversation"
+        title="Twenty-six centuries, in layers"
         lede={
           <>
-            All {nodes.length} thinkers{first ? <>, from {first.name}</> : null} to the twentieth century, set out by the age
-            they lived in. Each face opens their page.
+            Each era is a sheet laid on the one before, at the height of its date, so the gaps between them are real
+            time. All {nodes.length} thinkers{first ? <>, from {first.name},</> : null} stand on their era.
           </>
         }
         links={[
@@ -156,16 +189,18 @@ export default async function HomePage() {
           { href: "/philosophers", label: `All ${nodes.length} thinkers` },
         ]}
       >
-        <EraSkyline eras={skyline} />
+        <EraStrata eras={strata} />
       </HomeSection>
+
+      <TodayThinker thinkers={today} numeral="II" />
 
       {paths.length > 0 && (
         <HomeSection
           id="paths"
-          numeral="II"
+          numeral="III"
           kicker="Guided study"
           title="Start with a path"
-          lede="Guided routes through a question or a tradition, a few thinkers at a time, with short readings between them."
+          lede="Guided routes through a question or a tradition, a few thinkers at a time. Each line runs in the order you read them."
           links={[{ href: "/paths", label: "All paths" }]}
         >
           <PathList paths={paths} />
@@ -175,7 +210,7 @@ export default async function HomePage() {
       {books.length > 0 && (
         <HomeSection
           id="library"
-          numeral="III"
+          numeral="IV"
           kicker="The library"
           title="Read the books themselves"
           lede={
@@ -192,10 +227,10 @@ export default async function HomePage() {
       {schoolItems.length > 0 && (
         <HomeSection
           id="schools"
-          numeral="IV"
+          numeral="V"
           kicker="Schools"
           title="Schools of thought"
-          lede={<>{schoolItems.length} movements, from {schoolItems[0].title.replace(/^The /, "the ")} to {schoolItems.at(-1)!.title}.</>}
+          lede={<>{schoolItems.length} movements, set out by descent: each school sits one row below the latest school it grew out of, so a line of teaching reads straight down the page.</>}
           links={[{ href: "/schools", label: "All schools" }]}
         >
           <SchoolIndex schools={schoolItems} />
@@ -204,7 +239,7 @@ export default async function HomePage() {
 
       <HomeSection
         id="ask"
-        numeral="V"
+        numeral="VI"
         kicker="Dialogue"
         title="Ask them yourself"
         lede="Choose a thinker and put a question to them. An AI answers in their voice, drawing on what they wrote."

@@ -1,0 +1,40 @@
+{
+  "slug": "confucianism",
+  "title": "Confucianism",
+  "status": "published",
+  "eraRange": "c. 500 BC – today",
+  "startYear": -500,
+  "tagline": "Humaneness, ritual & self-cultivation",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "confucius",
+      "key": true
+    },
+    {
+      "thinker": "mencius",
+      "key": true
+    },
+    {
+      "thinker": "zhu-xi",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "neo-confucianism"
+  ],
+  "coreIdeas": [
+    "Humaneness (ren) is the highest virtue, and it is first learned in the family.",
+    "Ritual (li) trains the feelings and keeps relationships in good order.",
+    "Anyone can become a junzi, a person of noble character, through learning.",
+    "Rulers should govern by virtue and example rather than by punishment.",
+    "Society is a web of roles, ruler and subject, parent and child, each with its duties.",
+    "Learning and self-cultivation are a lifelong task."
+  ],
+  "description": [
+    "Confucianism takes its Western name from Confucius (551–479 BC), a teacher in the state of Lu who saw himself as handing on the ways of the early Zhou kings; in Chinese it is usually called the teaching of the ru, the scholars learned in ritual and the classics. In the Warring States period his followers competed with Mohists, Daoists and Legalists for the ear of rulers, and argued among themselves: Mencius held that human nature is good, Xunzi that it is bad and must be reshaped by ritual and study.",
+    "Confucians teach that a good society grows from good persons. Humaneness, learned first through love and respect within the family, is extended outward through ritual propriety, the forms that give shape to every relationship. Anyone can become a junzi, a person of noble character, by study and self-cultivation, and rulers should lead by virtue and example rather than by laws and punishments. The classics, from the Book of Odes to the Analects, are the record of the sages and the material of that cultivation.",
+    "Under the Han dynasty Confucian learning became the training of officials, and Confucius the object of a state cult. After a long period in which Buddhism and Daoism drew the most original thinkers, the Neo-Confucians of the Song revived and transformed the tradition, and their version governed China’s examinations until 1905 and shaped Korea, Japan and Vietnam. Jesuit reports made Confucius a hero of the European Enlightenment. Attacked in twentieth-century China as the root of backwardness, Confucianism has since been revived by New Confucian philosophers and is read today in debates on virtue, ritual and the ethics of relationships."
+  ]
+}

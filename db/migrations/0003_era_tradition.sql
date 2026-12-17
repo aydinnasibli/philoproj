@@ -1,0 +1,1 @@
+ALTER TABLE "eras" ADD COLUMN "tradition" text DEFAULT 'Western' NOT NULL;

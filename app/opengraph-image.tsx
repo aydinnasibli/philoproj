@@ -86,7 +86,7 @@ export default function Image() {
             lineHeight: 1.6,
           }}
         >
-          A living map of Western philosophical thought — trace the lineage,
+          A living map of the world’s philosophical thought — trace the lineage,
           ideas, and connections of history&apos;s greatest thinkers.
         </div>
 

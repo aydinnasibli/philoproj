@@ -39,6 +39,7 @@ export const eraInput = z.object({
   id: id.nullable(),
   title: required("Title", 200),
   slug,
+  tradition: required("Tradition", 100),
   startYear: year,
   endYear: year,
   description: text(5000),

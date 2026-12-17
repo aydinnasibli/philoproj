@@ -59,6 +59,8 @@ export const eras = pgTable("eras", {
   id: uuid().primaryKey().defaultRandom(),
   title: text().notNull(),
   slug: text().notNull().unique(),
+  /** The tradition whose timeline the era belongs to ("Western", "Chinese", "Indian"…). Eras of one tradition follow each other; eras of different traditions overlap. */
+  tradition: text().notNull().default("Western"),
   startYear: integer(),
   endYear: integer(),
   description: text().notNull().default(""),

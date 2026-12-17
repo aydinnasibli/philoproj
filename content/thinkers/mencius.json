@@ -1,0 +1,48 @@
+{
+  "slug": "mencius",
+  "name": "Mencius",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -372,
+  "deathYear": -289,
+  "coreBranch": "Ethics",
+  "hookQuote": "The tendency of man’s nature to good is like the tendency of water to flow downwards.",
+  "shortSummary": "A Confucian teacher of the Warring States period who travelled between courts urging kings to rule by benevolence, Mencius argued that human nature is good: everyone is born with ‘sprouts’ of compassion, shame, deference and moral judgement that can grow into virtue. Revered as the ‘Second Sage’, he shaped Confucianism second only to Confucius himself.",
+  "avatarUrl": "",
+  "networkX": 31.0556,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "zhu-xi",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Human nature is good. People tend towards goodness as water tends to flow downhill; when they do wrong it is because their nature has been forced or neglected, as water can be splashed or dammed uphill, not because evil is part of what they are.",
+    "Anyone who suddenly saw a child about to fall into a well would feel alarm and distress, not to win the parents’ favour or the neighbours’ praise but at once and without calculation. For Mencius this shows that compassion belongs to human nature itself.",
+    "Everyone has four ‘sprouts’ (duan): compassion, the sprout of humaneness (ren); shame, the sprout of righteousness (yi); deference, the sprout of ritual propriety (li); and the sense of right and wrong, the sprout of wisdom (zhi). We have them as we have four limbs, and they grow into virtues only if cultivated.",
+    "Ox Mountain was once covered with trees, but woodcutters and grazing cattle left it bare, and people think bareness is its nature. In the same way a person whose good feelings are cut down day after day may look as if they had never had any.",
+    "Virtue grows by extension. A king who could not bear to see an ox led to sacrifice already has the compassion he needs; he must extend to his suffering people the feeling he showed the animal.",
+    "Government exists for the people. ‘The people are the most important element in a nation’, Mencius said, and the ruler the least; a king must first secure his people’s livelihood, since those without a steady living will not keep a steady heart.",
+    "A ruler who destroys humaneness and righteousness forfeits his title. When the tyrant Zhou of Shang was overthrown, Mencius said, that was the punishment of ‘a mere fellow’, not the murder of a sovereign, and Heaven’s mandate shows itself in whether the people accept a ruler.",
+    "He fought on two fronts against rival schools: the followers of Yang Zhu, who taught that each should care only for himself, and those of Mozi, who taught equal care for all and so, Mencius argued, denied the special love owed to one’s own father."
+  ],
+  "biography": [
+    "Mencius is the Latin form, coined by Jesuit missionaries, of Mengzi, ‘Master Meng’; his name was Meng Ke. He was born in Zou, a small state next to Confucius’s home state of Lu, in present-day Shandong, about a century after Confucius died. The traditional dates of c. 372–289 BC are only approximate, and his early life is known mostly from later legend. His father is said to have died when he was young, and a collection of exemplary stories from the first century BC tells how his mother moved house three times, from beside a graveyard and then a market to beside a school, until the boy imitated the right things. The historian Sima Qian reports that he studied under disciples of Zisi, Confucius’s grandson; the link is traditional and cannot be checked.",
+    "He lived in the Warring States period, when seven great states fought for supremacy and their rulers sought advisers who could make them rich and strong. It was also the age of the ‘Hundred Schools’, when Mohists, followers of Yang Zhu, strategists and others competed for patronage. Mencius travelled from court to court with a train of disciples, and in the 320s and 310s BC he had audiences with King Hui of Liang (Wei), King Xuan of Qi and Duke Wen of the small state of Teng. In Qi he held an honorary high office, and he was caught up in the debate over Qi’s invasion of Yan in 314 BC; his exact role is disputed. When the king ignored his advice he left Qi, and he seems to have spent his last years teaching.",
+    "The book that bears his name, the Mencius (Mengzi), records his conversations with rulers, disciples and opponents. It was compiled by his disciples, perhaps with his own help; scholars differ on how soon after his death. In the second century AD the scholar Zhao Qi edited it as seven books of two parts each and wrote the commentary through which it was read for a thousand years; he set aside four further chapters as spurious, and these are lost. Unlike the brief sayings of the Analects, the Mencius contains sustained arguments, analogies and debates, and it is livelier and more personal than any earlier Confucian text.",
+    "His central claim, defended against the philosopher Gaozi, is that human nature is good. Gaozi compared human nature to willow wood that can be carved into cups, or to water that flows east or west wherever a channel is opened; Mencius answered that water may go east or west but always flows downward, and so does the human tendency to good. His proof is the sudden alarm anyone feels on seeing a child about to fall into a well. All people have four ‘sprouts’, the feelings of compassion, shame, deference and approval or disapproval, which grow into the virtues of humaneness (ren), righteousness (yi), ritual propriety (li) and wisdom (zhi). Like young plants they need tending: the mind must reflect and the sprouts be extended, neither neglected nor forced, like the farmer of Song in one of his stories who pulled at his seedlings to help them grow and killed them. Steady practice of righteousness nourishes what he called a ‘flood-like qi’, a vital energy that fills a person with moral courage.",
+    "The same view of human nature shapes his politics. A true king rules by benevolence, not force: he lightens taxes and punishments, makes sure his people have enough land to live on, and educates them once they are fed. He proposed the ‘well-field’ system, in which eight families farm their own plots around a ninth that they work together for the state. ‘The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest’, he told his listeners. Quoting the Book of Documents, he said that ‘Heaven sees according as my people see’, and he held that a tyrant who has abandoned humaneness and righteousness is no longer a king, so that overthrowing him is not rebellion.",
+    "Mencius had rivals within his own tradition: a generation later Xunzi argued that human nature is bad and that goodness is the product of deliberate effort. For centuries Mencius was one Confucian voice among several, until the Tang writer Han Yu (768–824) named him the purest follower of Confucius. The Neo-Confucians of the Song dynasty made him the ‘Second Sage’, and Zhu Xi placed his book among the Four Books, which formed the core of the civil service examinations from 1313 until 1905. Wang Yangming built his teaching on Mencius’s ‘innate knowledge of the good’, and in Korea scholars argued for generations over how the four sprouts relate to the other emotions. James Legge’s English translation of 1861 made him widely available in the West. Today philosophers read his account of moral sprouts alongside Aristotle on habituation and Hume on sympathy, and his insistence that rulers answer to the people still draws attention."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Mencius (Mengzi)",
+      "year": 0,
+      "synopsis": "Conversations of Mencius with kings, disciples and opponents, compiled by his disciples and arranged in seven books by Zhao Qi in the second century AD. It contains his arguments that human nature is good, the parables of the child at the well and of Ox Mountain, and his programme of benevolent government; Zhu Xi made it one of the Four Books.",
+      "excerpt": "The feeling of commiseration is the principle of benevolence. The feeling of shame and dislike is the principle of righteousness. The feeling of modesty and complaisance is the principle of propriety. The feeling of approving and disapproving is the principle of knowledge. Men have these four principles just as they have their four limbs. When men, having these four principles, yet say of themselves that they cannot develop them, they play the thief with themselves, and he who says of his prince that he cannot develop them, plays the thief with his prince.",
+      "url": "https://archive.org/details/fourbooksconfuci00leggiala"
+    }
+  ]
+}

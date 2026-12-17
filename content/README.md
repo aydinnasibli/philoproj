@@ -13,7 +13,7 @@ The site caches content for weeks. An /admin save clears that cache; a push cann
 
 ## Files
 
-- `eras/<slug>.json`
+- `eras/<slug>.json` — `tradition` names the timeline the era belongs to (`Western`, `Chinese`, `Indian`…). Eras of one tradition follow each other; eras of different traditions overlap. The Lineage ruler shows only the `Western` eras.
 - `thinkers/<slug>.json` — `era` is an era slug. `taught` lists thinkers this one taught directly; `influenced` lists thinkers they influenced without teaching them. Write each link once, on the earlier thinker. `biography` is a list of paragraphs.
 - `schools/<slug>.json` — `members` in display order (`key` marks a key thinker); `ledTo` lists schools this one influenced or gave rise to.
 - `paths/<slug>.json` — `steps` in order: a thinker, a school, or a reading with `content` as a list of paragraphs. A step keeps its saved progress while it stays at the same position.

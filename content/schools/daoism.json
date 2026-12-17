@@ -1,0 +1,36 @@
+{
+  "slug": "daoism",
+  "title": "Daoism",
+  "status": "published",
+  "eraRange": "c. 400 BC – today",
+  "startYear": -400,
+  "tagline": "Follow the nameless Way",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "laozi",
+      "key": true
+    },
+    {
+      "thinker": "zhuangzi",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "neo-confucianism"
+  ],
+  "coreIdeas": [
+    "The dao, the Way, is the nameless source and pattern of all things.",
+    "Act without forcing: wu wei, ‘non-action’ that leaves nothing undone.",
+    "Follow ziran, what is ‘so of itself’: naturalness and simplicity.",
+    "The soft and yielding overcome the hard and strong.",
+    "Every judgement of right and wrong depends on a point of view.",
+    "Life and death are phases in the endless transformation of things."
+  ],
+  "description": [
+    "Daoism takes its name from the dao, the ‘Way’: the nameless source and pattern of all things, which no words can capture. Its two founding classics are the Daodejing, traditionally ascribed to Laozi and compiled from sayings that grew during the fifth to third centuries BC, and the Zhuangzi, named after the fourth-century thinker Zhuang Zhou. Neither author called himself a Daoist; the label was given by Han historians in the second and first centuries BC, who grouped these and other texts as one of the schools of early Chinese thought.",
+    "The Daoists set themselves against the effort, rules and ambition of their age. The Daodejing teaches wu wei, action without forcing, and ziran, naturalness, and advises rulers to govern by doing less, treating the Confucian virtues as signs that the Way has been lost. The Zhuangzi adds a playful scepticism: every ‘right’ and ‘wrong’ depends on a standpoint, skill comes from following the grain of things, and death is one more transformation, to be met with calm.",
+    "Later centuries carried these ideas in many directions. ‘Huang-Lao’ teaching guided the early Han court; in the third and fourth centuries AD Wang Bi and Guo Xiang made the two classics central to ‘learning of the profound’; and from the second century AD religious Daoism, beginning with the Celestial Masters, worshipped Laozi as a god and developed rituals and practices for long life that continue today. Daoist ideas shaped the Chan (Zen) form of Buddhism, the cosmology of the Neo-Confucians, and Chinese poetry and painting, and the Daodejing is now one of the most translated books in the world."
+  ]
+}

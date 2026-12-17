@@ -1,0 +1,38 @@
+{
+  "slug": "buddhism",
+  "title": "Buddhism",
+  "status": "published",
+  "eraRange": "c. 450 BC – today",
+  "startYear": -450,
+  "tagline": "Awakening from suffering",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "buddha",
+      "key": true
+    },
+    {
+      "thinker": "nagarjuna",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "advaita-vedanta",
+    "madhyamaka",
+    "neo-confucianism"
+  ],
+  "coreIdeas": [
+    "Life is marked by dukkha, suffering, and craving is its cause.",
+    "Suffering can end in nirvana, reached by the Eightfold Path.",
+    "There is no permanent self, only a stream of changing aggregates.",
+    "All things arise in dependence on conditions.",
+    "Intentional action, karma, shapes future experience and rebirth.",
+    "Follow a middle way between indulgence and self-mortification."
+  ],
+  "description": [
+    "Buddhism began with Siddhartha Gautama, the Buddha or ‘awakened one’, who taught in the Ganges plain of northern India in the fifth century BC. He gathered an order of monks and nuns and lay followers, and after his death his discourses were memorised and recited for centuries before being written down, the Pali Canon probably in Sri Lanka in the first century BC.",
+    "At its core are the Four Noble Truths: life is marked by dukkha, suffering or unsatisfactoriness; dukkha arises from craving; it can cease, in nirvana; and the Eightfold Path of ethics, meditation and wisdom leads there. Everything arises through dependent origination, in dependence on conditions, and nothing is a permanent self: a person is a changing stream of bodily and mental processes. Karma, intentional action, shapes future lives until craving is extinguished.",
+    "The emperor Ashoka promoted the teaching in the third century BC, and it divided into many schools. Theravada took root in Sri Lanka and South-East Asia; the Mahayana, from around the start of the Common Era, produced new scriptures and the philosophies of Madhyamaka and Yogacara, and spread to China, Korea, Japan and Tibet. In India, Buddhist and Brahmanical thinkers argued with one another for centuries, and in China the Neo-Confucians both attacked Buddhism and absorbed its questions. Since the nineteenth century it has drawn Western philosophers from Schopenhauer to Parfit, and its meditation practices are now taught worldwide."
+  ]
+}

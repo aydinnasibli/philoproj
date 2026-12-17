@@ -21,21 +21,56 @@ function eraYears(e: SkylineEra): string {
   return `${e.startYear} – ${e.endYear}`;
 }
 
-/* Every thinker's face, era by era, oldest first. On wide screens each era is a column as wide as the
- * square root of its size, so the columns rise as the record fills up toward the present. On smaller
- * screens the eras stack, each as one strip of faces that scrolls sideways. */
-export default function EraSkyline({ eras }: { eras: SkylineEra[] }) {
+export type SkylineTradition = { tradition: string; eras: SkylineEra[] };
+
+const GAP = "clamp(0.75rem,1.4vw,1.75rem)";
+const columnUnits = (e: SkylineEra) => Math.max(2, Math.ceil(Math.sqrt(e.thinkers.length)));
+
+/* Every thinker's face, era by era, oldest first, one skyline per tradition. On wide screens each era
+ * is a column as wide as the square root of its size, so the columns rise as the record fills up toward
+ * the present. The first tradition's skyline fills the width; the others keep its scale, so a face is
+ * the same size in every row. On smaller screens the eras stack, each as one strip of faces that
+ * scrolls sideways. */
+export default function EraSkyline({ traditions }: { traditions: SkylineTradition[] }) {
+  const [main] = traditions;
+  if (!main) return null;
+  const units = main.eras.reduce((n, e) => n + columnUnits(e), 0);
+  const labelled = traditions.length > 1;
   return (
-    <ol className={`${panel} m-0 list-none flex flex-col gap-10 p-[clamp(1.25rem,2.4vw,2.5rem)] xl:flex-row xl:items-stretch xl:gap-[clamp(0.75rem,1.4vw,1.75rem)]`}>
+    <div className="flex flex-col gap-[clamp(1.5rem,3vw,2.5rem)]">
+      {traditions.map((t, ti) => (
+        <section key={t.tradition} aria-label={labelled ? `${t.tradition} tradition` : undefined}>
+          {labelled && (
+            <h3 className="m-0 mb-3 font-sans text-[10.5px] font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400">
+              {t.tradition} tradition
+            </h3>
+          )}
+          <Skyline
+            eras={t.eras}
+            scaled={ti > 0}
+            style={{ "--units": units, "--gaps": `calc(${main.eras.length - 1} * ${GAP})` } as CSSProperties}
+          />
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function Skyline({ eras, scaled, style }: { eras: SkylineEra[]; scaled: boolean; style: CSSProperties }) {
+  return (
+    <ol
+      style={style}
+      className={`${panel} m-0 list-none flex flex-col gap-10 p-[clamp(1.25rem,2.4vw,2.5rem)] xl:flex-row xl:items-stretch xl:gap-[clamp(0.75rem,1.4vw,1.75rem)]`}
+    >
       {eras.map((e, ei) => {
         // A name opens rightward in a strip; in the skyline, names over the first and last eras open inward.
         const tipSide =
           ei === 0 ? "left-0" : ei === eras.length - 1 ? "left-0 xl:left-auto xl:right-0" : "left-0 xl:left-1/2 xl:-translate-x-1/2";
-        const k = Math.max(2, Math.ceil(Math.sqrt(e.thinkers.length)));
+        const k = columnUnits(e);
         return (
           <li
             key={e.slug}
-            className="min-w-0 flex flex-col xl:justify-end xl:[flex:var(--k)_1_0%]"
+            className={`min-w-0 flex flex-col xl:justify-end ${scaled ? "xl:[flex:0_0_calc((100%_-_var(--gaps))_*_var(--k)_/_var(--units))]" : "xl:[flex:var(--k)_1_0%]"}`}
             style={{ "--k": k } as CSSProperties}
           >
             <ul

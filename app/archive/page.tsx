@@ -4,7 +4,7 @@ import DirectoryList from "@/components/archive/DirectoryList";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const DESCRIPTION =
-  "A complete alphabetical directory of Western philosophical thinkers — from Thales to Wittgenstein.";
+  "A complete alphabetical directory of philosophical thinkers — from Thales and Confucius to Wittgenstein.";
 
 export const metadata: Metadata = {
   title: "Archive",

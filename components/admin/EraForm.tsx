@@ -49,6 +49,10 @@ export default function EraForm({ initial }: { initial: EraInput }) {
               }}
             />
           </Field>
+          <Field label="Tradition" htmlFor="tradition" hint="Western, Chinese, Indian… Eras of one tradition follow each other in time.">
+            <TextInput id="tradition" required value={form.tradition} onChange={(e) => setForm((f) => ({ ...f, tradition: e.target.value }))} />
+          </Field>
+          <div aria-hidden="true" className="hidden sm:block" />
           <Field label="Start year" htmlFor="start" hint="Use a minus sign for BC, e.g. -600">
             <TextInput id="start" inputMode="numeric" value={form.startYear} onChange={(e) => setForm((f) => ({ ...f, startYear: e.target.value }))} />
           </Field>

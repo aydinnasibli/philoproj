@@ -1,6 +1,7 @@
 {
   "slug": "medieval",
   "title": "The Middle Ages",
+  "tradition": "Western",
   "startYear": 600,
   "endYear": 1450,
   "description": "Islamic, Jewish and Christian scholars recover Aristotle and build vast systems reconciling reason with revelation."

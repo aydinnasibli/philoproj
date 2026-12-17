@@ -46,14 +46,14 @@ export const metadata: Metadata = {
     default: "The Living Manuscript",
   },
   description:
-    "A living map of Western philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+    "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
   keywords: ["philosophy", "philosophers", "history of philosophy", "network", "lineage"],
   openGraph: {
     type: "website",
     siteName: "The Living Manuscript",
     title: "The Living Manuscript",
     description:
-      "A living map of Western philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+      "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
     url: siteUrl,
     locale: "en_US",
   },
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The Living Manuscript",
     description:
-      "A living map of Western philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+      "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
   },
 };
 

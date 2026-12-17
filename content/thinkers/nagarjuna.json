@@ -1,0 +1,57 @@
+{
+  "slug": "nagarjuna",
+  "name": "Nagarjuna",
+  "status": "published",
+  "era": "ancient-india",
+  "birthYear": 150,
+  "deathYear": 250,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "There is no difference at all between Nirvana and Samsara.",
+  "shortSummary": "Nagarjuna was an Indian Buddhist monk of the second or third century AD and the founder of the Madhyamaka, or ‘Middle Way’, school. In tightly argued verses he held that nothing has a fixed, independent nature — all things are ‘empty’ — and that seeing this, rather than adopting any theory, is the path to freedom.",
+  "avatarUrl": "",
+  "networkX": 43.5755,
+  "networkY": 30,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "shankara",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "All things are empty (śūnya) of svabhāva, an intrinsic nature that would let them exist by themselves, independently of causes, parts and the minds that conceive them. Emptiness does not mean that nothing exists; it means that nothing exists in that independent way.",
+    "Emptiness and dependent origination are the same fact seen from two sides. Because things arise in dependence on conditions, they lack intrinsic nature; and only because they lack it can they arise, change and cease at all. Nagarjuna calls this the middle way.",
+    "There are two truths: the conventional truth of everyday language and practice, and the ultimate truth that things are empty. The ultimate cannot be taught without relying on the conventional, and seeing emptiness does not abolish ordinary life.",
+    "Emptiness is not a theory to cling to. Nagarjuna calls it the relinquishing of all views and says that those who turn emptiness itself into a view are beyond help; emptiness, too, is empty.",
+    "He claims to defend no thesis of his own. Answering critics who say his arguments refute themselves, he replies that if he put forward a proposition he would be open to their objections, but since he puts forward none, he is not at fault.",
+    "His usual method is reductio. He takes a view about causation, motion, time or the self and shows that each way of holding it — that a thing is so, is not so, is both or is neither — leads to absurdity. This fourfold analysis is called the catuṣkoṭi, or tetralemma.",
+    "Nirvana is not a separate realm beyond the world. Nagarjuna writes that there is not the slightest difference between samsara, the cycle of rebirth, and nirvana: liberation is the same world seen without grasping at intrinsic natures.",
+    "The point of the arguments is freedom, not scepticism for its own sake. Grasping at fixed natures, above all at a fixed self, feeds craving; seeing that they are empty removes the ground of suffering, which is why Nagarjuna presents his critique as the Buddha’s path."
+  ],
+  "biography": [
+    "Very little can be said for certain about Nagarjuna’s life. He was a Buddhist monk who lived some time between about AD 150 and 250, probably mainly in southern India, in the Andhra country ruled by the Satavahana dynasty; two of the works ascribed to him are letters of advice to a king, usually taken to be a Satavahana ruler. Tibetan sources say he studied and taught at the monastery of Nalanda in the north. Legends gathered around him early. His name, ‘noble serpent’, was explained by the story that he went down to the realm of the nagas, serpent spirits, and brought back the Perfection of Wisdom scriptures they had guarded since the Buddha’s day; other stories make him live for six centuries, practise alchemy and die by offering his own head. Several later writers bore the same name, and their works and legends were credited to him. In Tibet and East Asia he is revered as ‘the second Buddha’.",
+    "He wrote at a time of ferment in Buddhism. The Abhidharma schools had analysed experience into its ultimate constituents, dharmas, each defined by its own intrinsic nature, or svabhāva, and treated them as the final building blocks of reality. At the same time the new Mahayana movement was producing the Perfection of Wisdom sutras, which declared that all dharmas are empty. Nagarjuna gave that declaration a rigorous philosophical defence. His target was the very idea of svabhāva — of anything that exists by itself — whether held by fellow Buddhists or by the Brahmanical schools, such as the logicians of the Nyaya school, whose categories he also attacked.",
+    "His main work is the Mūlamadhyamakakārikā, the ‘Fundamental Verses on the Middle Way’: about 450 compressed verses in 27 chapters, examining in turn causation, motion, the senses, the aggregates, agent and action, the self, time, the Buddha, the Four Noble Truths, nirvana and the holding of views. Shorter works include the Vigrahavyāvartanī, ‘The End of Disputes’, seventy verses with his own prose commentary answering objections; the ‘Sixty Verses on Reasoning’; the ‘Seventy Verses on Emptiness’; the ‘Pulverisation’, an attack on the Nyaya categories; and the Ratnāvalī, or ‘Precious Garland’, which gives a king advice on ethics and government. Several survive complete only in Tibetan or Chinese translation, and many more texts were ascribed to him with less reason.",
+    "At the centre of his thought is śūnyatā, ‘emptiness’. To say that a thing is empty is to say that it lacks svabhāva: it exists only in dependence on causes and conditions, on its parts, and on the concepts and names by which we pick it out. Emptiness is therefore not nothingness. Nagarjuna identifies it with the Buddha’s teaching of dependent origination, and calls it the middle way between the view that things exist absolutely and the view that they do not exist at all. His opening verses praise the Buddha for teaching a dependent origination in which nothing ceases or arises, nothing is annihilated or eternal, nothing is one or many, and nothing comes or goes. His method is to take a view, about causation or motion for example, and show that every way of stating it — that a thing arises from itself, from something else, from both or from neither — collapses into contradiction.",
+    "Critics, both Buddhist and Brahmanical, charged him with nihilism: if everything is empty, they asked, are the Buddha’s Four Noble Truths empty too, and with them the path? Nagarjuna turned the charge around. It is only because things are empty that they can arise and change, so only in an empty world are suffering, its cause and its cessation possible. He distinguished two truths, the conventional truth of everyday life and the ultimate truth of emptiness, insisting that the ultimate can be taught only through the conventional. Emptiness is itself empty, a medicine and not a new doctrine. When opponents said that his arguments refute themselves, he answered that he advanced no thesis. And in his chapter on nirvana he concluded that there is not the slightest difference between samsara and nirvana.",
+    "Nagarjuna’s disciple Aryadeva continued his work, and later Indian commentators — Buddhapalita, Bhaviveka in the sixth century and Candrakirti in the seventh — made Madhyamaka one of the two great philosophical schools of Mahayana Buddhism. In China, the monk Kumarajiva translated his verses early in the fifth century, laying the basis for the ‘Three Treatise’ school and shaping Chan (Zen) and Tiantai thought; in Tibet, Candrakirti’s reading of Nagarjuna became the standard philosophical view. Whether the early Advaita Vedanta of Gaudapada and Shankara owes him a debt is still debated. Western scholars first read him as a nihilist; Theodore Stcherbatsky in 1927 rendered his ‘emptiness’ as ‘relativity’, T. R. V. Murti in 1955 compared him to Kant, and later readers have likened him to Wittgenstein. Jay Garfield’s 1995 translation and commentary brought him into contemporary debates about metaphysics without foundations."
+  ],
+  "importantWorks": [
+    {
+      "title": "Fundamental Verses on the Middle Way (Mūlamadhyamakakārikā)",
+      "year": 0,
+      "synopsis": "About 450 verses in 27 chapters, the founding text of the Madhyamaka school. Chapter by chapter it argues that causation, motion, the self, time and even nirvana lack intrinsic nature, identifies emptiness with dependent origination, and distinguishes conventional from ultimate truth.",
+      "excerpt": "There nothing disappears, / Nor anything appears, / Nothing has an end, / Nor is there anything eternal, / Nothing is identical (with itself), / Nor is there anything differentiated, / Nothing moves, / Neither hither nor thither."
+    },
+    {
+      "title": "The End of Disputes (Vigrahavyāvartanī)",
+      "year": 0,
+      "synopsis": "Seventy verses with Nagarjuna’s own prose commentary, answering objections from Buddhist and Nyaya opponents. Against the charge that the claim ‘all things are empty’ refutes itself, he replies that his words are empty too and that he advances no thesis to be refuted."
+    },
+    {
+      "title": "Precious Garland (Ratnāvalī)",
+      "year": 0,
+      "synopsis": "Verses of advice addressed to a king, probably of the Satavahana dynasty. Besides setting out emptiness, it explains the path to a good rebirth and to liberation, and urges generosity, justice and care for the poor in government."
+    }
+  ]
+}

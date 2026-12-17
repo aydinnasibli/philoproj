@@ -1,0 +1,30 @@
+{
+  "slug": "advaita-vedanta",
+  "title": "Advaita Vedanta",
+  "status": "published",
+  "eraRange": "c. AD 550 onward",
+  "startYear": 550,
+  "tagline": "The self is Brahman",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "shankara",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Reality is one without a second: Brahman, pure existence and consciousness.",
+    "The true self (ātman) is identical with Brahman.",
+    "The world of many things depends on Brahman and has no being apart from it.",
+    "Ignorance superimposes body and mind on the self, causing bondage and suffering.",
+    "Liberation comes through knowledge, not ritual or action.",
+    "The Upanishads, taught by a teacher, are the means of that knowledge."
+  ],
+  "description": [
+    "Advaita Vedanta, ‘non-dual Vedanta’, is the best-known school of Vedanta, the tradition that interprets the Upanishads, the Bhagavad Gita and the Brahma Sutras. Its first surviving work is Gaudapada’s verses on the Mandukya Upanishad, usually dated to the sixth century, though Shankara spoke of an older line of teachers. Shankara, in the eighth century, gave the school its classic form in his commentaries and in A Thousand Teachings.",
+    "Advaitins hold that only Brahman, pure existence and consciousness, is ultimately real, and that the self (ātman) is identical with it. The everyday world is real for practical purposes but depends wholly on Brahman, as a pot depends on clay or a snake seen in the dark depends on the rope mistaken for it. Bondage arises from ignorance (avidyā), which superimposes body and mind on the self; liberation (mokṣa) is not reached by ritual or effort but by knowledge, gained from scripture through listening, reflection and contemplation.",
+    "After Shankara the school divided into the Bhamati and Vivarana sub-schools, which disagreed over where ignorance resides and how it relates to māyā, the power by which the one appears as many. Ramanuja’s ‘qualified non-dualism’ and Madhva’s dualism grew up in argument with it. Through monasteries traditionally traced to Shankara, and through modern teachers such as Swami Vivekananda and Ramana Maharshi, Advaita became one of the most influential forms of Hindu thought in India and abroad."
+  ]
+}

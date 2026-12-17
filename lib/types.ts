@@ -169,7 +169,7 @@ export type SchoolMember = {
 };
 
 /** An era as a span of time (used for the bands and labels on the Lineage time ruler). */
-export type EraBand = { _id: string; title: string; slug: string; startYear?: number; endYear?: number };
+export type EraBand = { _id: string; title: string; slug: string; tradition: string; startYear?: number; endYear?: number };
 
 // ── Learning Paths ──────────────────────────────────────────────────────────
 
@@ -218,3 +218,6 @@ export type MapPath = {
   estimatedMinutes: number;
   steps: MapPathStep[];
 };
+
+/** The tradition whose eras run the length of the site's timelines; other traditions' eras are shown beside it. */
+export const MAIN_TRADITION = "Western";

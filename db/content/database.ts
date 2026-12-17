@@ -58,6 +58,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
     eras: eras.sort(bySlug).map((e) => ({
       slug: e.slug,
       title: e.title,
+      tradition: e.tradition,
       startYear: e.startYear,
       endYear: e.endYear,
       description: e.description,
@@ -190,7 +191,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
   const later: BatchItem<"pg">[] = [];
 
   for (const e of pick("eras", files.eras)) {
-    const row = { title: e.title, slug: e.slug, startYear: e.startYear, endYear: e.endYear, description: e.description };
+    const row = { title: e.title, slug: e.slug, tradition: e.tradition, startYear: e.startYear, endYear: e.endYear, description: e.description };
     rows.push(db.insert(t.eras).values({ id: id("eras", e.slug), ...row }).onConflictDoUpdate({ target: t.eras.id, set: row }));
   }
 

@@ -1,6 +1,6 @@
 # The Living Manuscript
 
-An interactive map of Western philosophy (thinkers, schools, lineages, and books read in the app) for curious general readers. UI and content are in English; no i18n.
+An interactive map of the world’s philosophy (thinkers, schools, lineages, and books read in the app) for curious general readers. UI and content are in English; no i18n.
 
 - Stack: Next.js 16 (App Router, Cache Components), React 19, Tailwind CSS v4, TypeScript 6, ESLint 10 flat config. Neon Postgres + Drizzle, Clerk, Upstash rate limiting, Vercel Blob, PostHog, OpenAI (`/dialogue`); hosted on Vercel.
 - Commands: `npm run dev`, `build`, `start`, `lint`, `typecheck`, `analyze`. There are no tests.

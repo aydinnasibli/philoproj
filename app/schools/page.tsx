@@ -6,7 +6,7 @@ import { safeJsonLd } from "@/lib/json-ld";
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Schools of Thought";
 const DESCRIPTION =
-  "The great philosophical traditions of Western thought: from Stoicism and Platonism to Existentialism and Analytic Philosophy.";
+  "The great philosophical traditions of the world: from Stoicism, Confucianism and Buddhism to Existentialism and Analytic Philosophy.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -31,7 +31,7 @@ export default async function SchoolsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Western Philosophy Schools of Thought",
+    name: "Philosophy Schools of Thought",
     description: DESCRIPTION,
     url: `${BASE}/schools`,
     itemListElement: schools.map((s, i) => ({
@@ -55,7 +55,7 @@ export default async function SchoolsPage() {
           </h1>
           <div className="h-px bg-linear-to-r from-zinc-700/20 to-transparent mt-6" />
           <p className="font-serif text-[0.9375rem] leading-[1.8] text-slate-500 dark:text-stone-400 mt-5 max-w-[55ch] m-0">
-            The great philosophical traditions of Western thought: from Stoicism and Platonism to Existentialism and Analytic Philosophy.
+            The great philosophical traditions of the world: from Stoicism, Confucianism and Buddhism to Existentialism and Analytic Philosophy.
           </p>
         </div>
         <div className="grid grid-cols-[repeat(auto-fill,minmax(320px,1fr))] gap-5">
