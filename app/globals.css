@@ -95,14 +95,11 @@
 /* ── Mobile chrome heights (below md) ───────────────────────
    Exact rendered heights of the fixed top bar and bottom menu in NavigationSidebar.tsx,
    used to offset page content so nothing sits underneath them. Keep in sync with that file:
-   top bar  = 8px top pad (or notch) + 40px controls (44px on touch: 44px tap targets) + 8px + 1px border
-   bottom   = 8px top pad + 56px items + 8px (or home-indicator inset) + 1px border */
+   top bar  = 6px top pad (or notch) + 44px row + 6px + 1px border
+   bottom   = 1px border + 6px top pad + 56px items + 8px (or home-indicator inset) */
 :root {
-  --mobile-header-h: calc(49px + max(8px, env(safe-area-inset-top)));
-  --mobile-nav-h: calc(65px + max(8px, env(safe-area-inset-bottom)));
-}
-@media (pointer: coarse) {
-  :root { --mobile-header-h: calc(53px + max(8px, env(safe-area-inset-top))); }
+  --mobile-header-h: calc(51px + max(6px, env(safe-area-inset-top)));
+  --mobile-nav-h: calc(63px + max(8px, env(safe-area-inset-bottom)));
 }
 
 /* Full-screen sections: the visible area between the mobile top bar and bottom menu

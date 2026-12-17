@@ -88,7 +88,7 @@ components:
     padding: "2px 10px"
   nav-item:
     backgroundColor: "transparent"
-    textColor: "{colors.annotation}"
+    textColor: "#52525b"
   nav-item-active:
     backgroundColor: "transparent"
     textColor: "{colors.active-ink}"
@@ -213,13 +213,15 @@ Monochrome on all main surfaces. Confident, not passive. Primary uses Cinzel for
 
 ### Navigation (Sidebar)
 
-Fixed 80px, icon-only at rest. Entirely monochrome.
+"Engraved" rail: fixed 80px, monochrome, every icon drawn for its own page (`components/layout/NavigationSidebar.tsx`).
 
-- **Background:** `bg-stone-50 dark:bg-stone-900`, right border `border-r border-zinc-100 dark:border-zinc-800`.
-- **Inactive:** `text-slate-500 dark:text-stone-400 opacity-55`.
-- **Active:** `text-zinc-900 dark:text-zinc-300 opacity-100`. Active icon container: `bg-zinc-900/9 dark:bg-zinc-300/9` (8px radius, 40x40). Active indicator: `absolute -left-4 top-1/2 -translate-y-1/2 w-0.5 h-5 bg-zinc-900 dark:bg-zinc-300 rounded-r-sm`.
-- **Transition:** `transition-opacity duration-300` for items, `transition-[background] duration-300` for icon container.
-- **Brand label:** EB Garamond italic, `text-xs text-zinc-950/45 dark:text-stone-100/45 tracking-widest [writing-mode:vertical-lr] rotate-180`.
+- **Icons:** custom 24-unit glyphs, stroke 1.35, 22px: a spiral (Network), a line of descent (Lineage), a portico (Schools), a portrait medallion (Thinkers), a dotted route (Paths), a quill (My Notes), two speech bubbles (Dialogue). No stock icon set.
+- **Order:** the five pages that explore the canon, a 26px hairline, then the reader's own pages (My Notes, Dialogue). Items sit together under the seal, not spread over the window height.
+- **Labels:** always shown, sans 11.5px, `text-zinc-600 dark:text-stone-400`; hover and active go to full ink, active label semibold.
+- **Active marker:** a 38x34 box `bg-zinc-900/[.075] dark:bg-stone-100/9` (9px radius) behind the icon and a 2px ink bar on the rail's left edge. Both slide to the new page (0.35s, ease-out-expo), not on first paint.
+- **Brand:** a 44px seal with an italic Garamond "M" in a double ring, linking home.
+- **Theme and account:** 38px hairline circles at the foot of the rail.
+- **Phones:** top bar with a small seal, "The Living Manuscript" in Cinzel and the two circles; bottom bar with Network, Lineage, Schools, Thinkers and More, the same glyphs and a sliding pill marker. More opens a bottom sheet listing Paths, My Notes and Dialogue, each with a one-line description. The bars' heights are the `--mobile-header-h` and `--mobile-nav-h` tokens in `app/globals.css`.
 
 ### Philosopher Panel (Signature Component)
 
