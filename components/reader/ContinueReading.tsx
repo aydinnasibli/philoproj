@@ -3,22 +3,24 @@
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { BookOpen } from "lucide-react";
-import { readPlace, subscribePlace } from "./reading-place";
+import { bookProgress, readPlace, subscribePlace } from "./reading-place";
 
 /**
- * On a book's contents page: "Start reading", or, once the reader has been here before,
- * "Continue: Book III" back to their place (and a quieter way to start over).
+ * On a book's page: "Start reading", or, once the reader has been here before, "Continue reading" back
+ * to their place, how far through the book they are, and a quieter way to start over.
  */
 export default function ContinueReading({
   thinker,
   text,
   startHref,
-  chapterCount,
+  chapterWords,
+  startPosition,
 }: {
   thinker: string;
   text: string;
   startHref: string;
-  chapterCount: number;
+  chapterWords: number[];
+  startPosition: number;
 }) {
   // Compared as a string so the snapshot stays stable between renders.
   const raw = useSyncExternalStore(
@@ -27,27 +29,34 @@ export default function ContinueReading({
     () => "null",
   );
   const place = JSON.parse(raw) as ReturnType<typeof readPlace>;
-  const valid = place && place.position >= 1 && place.position <= chapterCount;
+  const valid = place && place.position >= 1 && place.position <= chapterWords.length;
 
   if (!valid) {
     return (
-      <Link className="btn primary" href={startHref}>
-        <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
-        Start reading
-      </Link>
+      <div className="rd-acts">
+        <Link className="btn primary" href={startHref}>
+          <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
+          Start reading
+        </Link>
+      </div>
     );
   }
+  const whole = Math.round(bookProgress(place, chapterWords, startPosition) * 100);
   return (
     <>
-      <Link className="btn primary" href={`/philosophers/${thinker}/read/${text}/${place.position}#continue`}>
-        <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
-        Continue reading
-      </Link>
-      <span className="rd-place">
+      <div className="rd-acts">
+        <Link className="btn primary" href={`/philosophers/${thinker}/read/${text}/${place.position}#continue`}>
+          <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
+          Continue reading
+        </Link>
+        <Link className="rd-tl" href={startHref}>
+          Start from the beginning
+        </Link>
+      </div>
+      <p className="rd-place">
         You stopped in <b>{place.title}</b>
-        {place.progress > 0.02 && place.progress < 0.98 ? `, ${Math.round(place.progress * 100)}% through` : ""}.{" "}
-        <Link href={startHref}>Start from the beginning</Link>
-      </span>
+        {place.progress > 0.02 && place.progress < 0.98 ? `, ${Math.round(place.progress * 100)}% through it` : ""}. {whole}% of the book read.
+      </p>
     </>
   );
 }

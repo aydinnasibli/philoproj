@@ -15,14 +15,15 @@ function inline(text: string): ReactNode[] {
   });
 }
 
-function Block({ block }: { block: string }) {
-  if (block.startsWith("## ")) return <h2>{inline(block.slice(3))}</h2>;
+/** Each block carries its index (data-b), so a highlight can be kept as a block and a character range. */
+function Block({ block, index }: { block: string; index: number }) {
+  if (block.startsWith("## ")) return <h2 data-b={index}>{inline(block.slice(3))}</h2>;
 
   if (block.startsWith("^ ")) {
     const text = block.slice(2);
     const mark = text.match(/^\[(\d+[a-z]?)\]\s*/);
     return (
-      <p className="note">
+      <p className="note" data-b={index}>
         {mark && <span className="note-n">{mark[1]}</span>}
         {inline(mark ? text.slice(mark[0].length) : text)}
       </p>
@@ -32,7 +33,7 @@ function Block({ block }: { block: string }) {
   const lines = block.split("\n");
   if (lines.every((l) => l.startsWith("| "))) {
     return (
-      <div className="table" tabIndex={0} role="group" aria-label="Table">
+      <div className="table" tabIndex={0} role="group" aria-label="Table" data-b={index}>
         {/* Italic marks would break the columns here, so they are dropped. */}
         <pre>{lines.map((l) => l.slice(2).replace(/_/g, "")).join("\n")}</pre>
       </div>
@@ -42,11 +43,11 @@ function Block({ block }: { block: string }) {
     const text = lines.map((l) => l.replace(/^> ?/, ""));
     // One line: a quotation set in. Several: verse, line by line.
     return text.length === 1 ? (
-      <blockquote>
+      <blockquote data-b={index}>
         <p>{inline(text[0])}</p>
       </blockquote>
     ) : (
-      <p className="verse">
+      <p className="verse" data-b={index}>
         {text.map((l, i) => (
           <Fragment key={i}>
             {i > 0 && <br />}
@@ -56,7 +57,7 @@ function Block({ block }: { block: string }) {
       </p>
     );
   }
-  return <p>{inline(block)}</p>;
+  return <p data-b={index}>{inline(block)}</p>;
 }
 
 export default function ChapterText({ body }: { body: string }) {
@@ -64,7 +65,7 @@ export default function ChapterText({ body }: { body: string }) {
   return (
     <div className="rd-text">
       {blocks.map((b, i) => (
-        <Block key={i} block={b} />
+        <Block key={i} block={b} index={i} />
       ))}
     </div>
   );

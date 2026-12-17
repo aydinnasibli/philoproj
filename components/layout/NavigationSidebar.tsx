@@ -12,7 +12,7 @@ const yes = () => true;
 const no = () => false;
 
 // Each glyph draws its own page: a house with an open door, the spiral, a line of descent, a portico, a portrait medallion,
-// a dotted route, a quill, two voices.
+// books on a shelf, a dotted route, a quill, two voices.
 function Glyph({ children, size = 22 }: { children: ReactNode; size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -49,6 +49,11 @@ const ThinkersGlyph = () => (
     <path d="M7.4 17.6c.9-2.5 2.6-3.7 4.6-3.7s3.7 1.2 4.6 3.7" />
   </Glyph>
 );
+const LibraryGlyph = () => (
+  <Glyph>
+    <path d="M4.5 20V6.5h3.2V20M8.9 20V4h3.2v16M13.3 20.2l2.9-13.6 3.1.7-2.9 13.4" /><path d="M3 20.5h18M4.5 9h3.2M8.9 7h3.2" />
+  </Glyph>
+);
 const PathsGlyph = () => (
   <Glyph>
     <path d="M5 19.5c2.5-.5 3.5-3 5.2-5.3S14 12 15.5 9.5 17 5.5 19 4.5" strokeDasharray=".01 3" />
@@ -81,12 +86,13 @@ const NAV_ITEMS = [
   { href: "/lineage", label: "Lineage", hint: "How schools grew from each other", Icon: LineageGlyph },
   { href: "/schools", label: "Schools", hint: "The great traditions", Icon: SchoolsGlyph },
   { href: "/philosophers", label: "Thinkers", hint: "Every portrait, by era", Icon: ThinkersGlyph },
+  { href: "/library", label: "Library", hint: "Books to read in full", Icon: LibraryGlyph },
   { href: "/paths", label: "Paths", hint: "Guided reading routes", Icon: PathsGlyph },
   { href: "/my-notes", label: "My Notes", hint: "What you have written", Icon: NotesGlyph },
   { href: "/dialogue", label: "Dialogue", hint: "Talk with a philosopher", Icon: DialogueGlyph },
 ] as const;
 // The reader's own pages sit apart from the ones that explore the canon.
-const OWN_FROM = 6;
+const OWN_FROM = 7;
 
 const focusRing = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400";
 const circle = `touch-target size-[38px] rounded-full grid place-items-center border border-zinc-950/14 dark:border-stone-100/14 text-zinc-600 dark:text-stone-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 hover:border-zinc-950/30 dark:hover:text-stone-100 dark:hover:border-stone-100/30 ${focusRing}`;
@@ -133,9 +139,11 @@ function AuthButton({ isSignedIn, size = 38 }: { isSignedIn: boolean | undefined
   );
 }
 
-// Active item comes from the top-level route segment (null on the home page). Unlike usePathname,
-// this resolves on the server too, so the first paint already marks the right page.
-function isActiveHref(href: string, segment: string | null) {
+// Active item comes from the top-level route segment (null on the home page), so the first paint already
+// marks the right page. A book being read lives under /philosophers but belongs to the Library.
+const READER_PATH = /^\/philosophers\/[^/]+\/read\//;
+function isActiveHref(href: string, segment: string | null, pathname: string) {
+  if (READER_PATH.test(pathname)) return href === "/library";
   return href === "/" ? segment === null : segment === href.slice(1);
 }
 
@@ -178,13 +186,14 @@ function useMarker<T extends HTMLElement>(activeIndex: number) {
 
 export default function NavigationSidebar() {
   const segment = useSelectedLayoutSegment();
+  const pathname = usePathname();
   const { isSignedIn } = useAuth();
   const { resolvedTheme, setTheme } = useTheme();
   const mounted = useSyncExternalStore(noop, yes, no);
   const isDark = mounted && resolvedTheme === "dark";
   const toggleTheme = useCallback(() => setTheme(isDark ? "light" : "dark"), [isDark, setTheme]);
 
-  const activeIndex = NAV_ITEMS.findIndex(({ href }) => isActiveHref(href, segment));
+  const activeIndex = NAV_ITEMS.findIndex(({ href }) => isActiveHref(href, segment, pathname));
   const { containerRef, targetRef, pos, transition } = useMarker<HTMLDivElement>(activeIndex);
 
   return (
@@ -192,6 +201,7 @@ export default function NavigationSidebar() {
       {/* ── Desktop rail ─────────────────────────────────────── */}
       <nav
         aria-label="Main"
+        data-site-chrome=""
         style={{ viewTransitionName: "site-sidebar" }}
         className="animate-fade-in hidden md:flex fixed left-0 top-0 bottom-0 w-20 overflow-y-auto overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden bg-stone-50 dark:bg-stone-900 border-r border-zinc-950/7 dark:border-stone-100/8 flex-col items-center py-[22px] z-40"
       >
@@ -246,6 +256,7 @@ export default function NavigationSidebar() {
 
       {/* ── Phone top bar ────────────────────────────────────── */}
       <header
+        data-site-chrome=""
         style={{ viewTransitionName: "site-header" }}
         className="fixed top-0 inset-x-0 md:hidden z-50 flex items-center justify-between pl-3.5 pr-3 pb-1.5 pt-[max(6px,env(safe-area-inset-top))] bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-sm border-b border-zinc-950/7 dark:border-stone-100/8"
       >
@@ -270,6 +281,7 @@ const MOBILE_OVERFLOW = NAV_ITEMS.slice(5);
 
 function MobileBottomNav({ segment }: { segment: string | null }) {
   const pathname = usePathname();
+  const isActive = (href: string) => isActiveHref(href, segment, pathname);
   const [moreOpen, setMoreOpen] = useState(false);
   // Close the sheet whenever the route changes (back button, links inside the page, …).
   const [openedOn, setOpenedOn] = useState(pathname);
@@ -277,8 +289,8 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
     setOpenedOn(pathname);
     if (moreOpen) setMoreOpen(false);
   }
-  const overflowActive = MOBILE_OVERFLOW.some(({ href }) => isActiveHref(href, segment));
-  const primaryIndex = MOBILE_PRIMARY.findIndex(({ href }) => isActiveHref(href, segment));
+  const overflowActive = MOBILE_OVERFLOW.some(({ href }) => isActive(href));
+  const primaryIndex = MOBILE_PRIMARY.findIndex(({ href }) => isActive(href));
   // The More button carries the marker while one of its pages is open.
   const { containerRef, targetRef, pos, transition } = useMarker<HTMLElement>(overflowActive ? MOBILE_PRIMARY.length : primaryIndex);
 
@@ -307,6 +319,7 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
     <nav
       ref={containerRef}
       aria-label="Main"
+      data-site-chrome=""
       style={{ viewTransitionName: "site-bottom-nav" }}
       className="fixed bottom-0 inset-x-0 md:hidden z-50 flex justify-around items-start pt-1.5 pb-[max(8px,env(safe-area-inset-bottom))] bg-stone-50/97 dark:bg-stone-900/97 backdrop-blur-sm border-t border-zinc-950/7 dark:border-stone-100/8"
     >
@@ -356,16 +369,16 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
             >
               <div aria-hidden="true" className="w-9 h-1 rounded-full bg-zinc-950/15 dark:bg-stone-100/15 mx-auto mb-3" />
               {MOBILE_OVERFLOW.map(({ href, label: text, hint, Icon }) => {
-                const isActive = isActiveHref(href, segment);
+                const active = isActive(href);
                 return (
                   <Link
                     key={href}
                     href={href}
-                    aria-current={isActive ? "page" : undefined}
+                    aria-current={active ? "page" : undefined}
                     onClick={() => setMoreOpen(false)}
                     className={`no-underline flex items-center gap-3.5 min-h-[60px] rounded-[10px] border-b last:border-b-0 border-zinc-950/7 dark:border-stone-100/8 ${focusRing}`}
                   >
-                    <span className={`size-10 rounded-[10px] grid place-items-center ${isActive ? "bg-zinc-900/[.075] dark:bg-stone-100/9 text-zinc-950 dark:text-stone-100" : "text-zinc-600 dark:text-stone-400"}`}>
+                    <span className={`size-10 rounded-[10px] grid place-items-center ${active ? "bg-zinc-900/[.075] dark:bg-stone-100/9 text-zinc-950 dark:text-stone-100" : "text-zinc-600 dark:text-stone-400"}`}>
                       <Icon />
                     </span>
                     <span>

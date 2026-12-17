@@ -409,9 +409,16 @@ export async function getReaderText(slug: string, textSlug: string): Promise<Rea
   if (slug === PLACEHOLDER_SLUG) return null;
 
   const [row] = await db
-    .select({ text: t.texts, thinkerName: t.philosophers.name, works: t.philosophers.importantWorks })
+    .select({
+      text: t.texts,
+      thinkerName: t.philosophers.name,
+      avatarUrl: t.philosophers.avatarUrl,
+      era: t.eras.title,
+      works: t.philosophers.importantWorks,
+    })
     .from(t.texts)
     .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)))
+    .leftJoin(t.eras, eq(t.eras.id, t.philosophers.eraId))
     .where(and(eq(t.philosophers.slug, slug), eq(t.texts.slug, textSlug)))
     .limit(1);
   if (!row) return null;
@@ -421,6 +428,7 @@ export async function getReaderText(slug: string, textSlug: string): Promise<Rea
     .from(t.textChapters)
     .where(eq(t.textChapters.textId, row.text.id))
     .orderBy(asc(t.textChapters.position));
+  const work = row.works.find((w) => w.text === row.text.slug);
 
   return {
     slug: row.text.slug,
@@ -430,41 +438,64 @@ export async function getReaderText(slug: string, textSlug: string): Promise<Rea
     sourceUrl: row.text.sourceUrl,
     wordCount: row.text.wordCount,
     startPosition: Math.min(row.text.startPosition, chapters.length || 1),
-    thinker: { name: row.thinkerName, slug },
-    year: row.works.find((w) => w.text === row.text.slug)?.year ?? 0,
+    thinker: { name: row.thinkerName, slug, avatarUrl: row.avatarUrl, era: row.era ?? "" },
+    year: work?.year ?? 0,
+    synopsis: work?.synopsis ?? "",
     chapters,
   };
 }
 
-/** Every book in the reader with its thinker, oldest first: the home page's shelf. */
+/** Every book in the reader with its thinker, oldest first: the Library and the home page's shelf. */
 export async function getLibrary(): Promise<LibraryBook[]> {
   "use cache";
   cacheLife("weeks");
   cacheTag(CONTENT_TAGS.philosophers);
-  const rows = await db
-    .select({
-      slug: t.texts.slug,
-      title: t.texts.title,
-      wordCount: t.texts.wordCount,
-      name: t.philosophers.name,
-      thinkerSlug: t.philosophers.slug,
-      avatarUrl: t.philosophers.avatarUrl,
-      birthYear: t.philosophers.birthYear,
-      works: t.philosophers.importantWorks,
-    })
-    .from(t.texts)
-    .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)));
+  const [rows, chapterRows] = await Promise.all([
+    db
+      .select({
+        id: t.texts.id,
+        slug: t.texts.slug,
+        title: t.texts.title,
+        translator: t.texts.translator,
+        wordCount: t.texts.wordCount,
+        startPosition: t.texts.startPosition,
+        name: t.philosophers.name,
+        thinkerSlug: t.philosophers.slug,
+        avatarUrl: t.philosophers.avatarUrl,
+        birthYear: t.philosophers.birthYear,
+        works: t.philosophers.importantWorks,
+        era: t.eras.title,
+      })
+      .from(t.texts)
+      .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)))
+      .leftJoin(t.eras, eq(t.eras.id, t.philosophers.eraId)),
+    db
+      .select({ textId: t.textChapters.textId, wordCount: t.textChapters.wordCount })
+      .from(t.textChapters)
+      .orderBy(asc(t.textChapters.textId), asc(t.textChapters.position)),
+  ]);
+  const words = new Map<string, number[]>();
+  for (const c of chapterRows) pushTo(words, c.textId, c.wordCount);
+  const work = (r: (typeof rows)[number]) => r.works.find((w) => w.text === r.slug);
   // Oldest first: by the year written, or the author's birth when that is not known.
-  const when = (r: (typeof rows)[number]) => r.works.find((w) => w.text === r.slug)?.year || (r.birthYear ?? 0);
+  const when = (r: (typeof rows)[number]) => work(r)?.year || (r.birthYear ?? 0);
   return rows
     .sort((a, b) => when(a) - when(b))
-    .map((r) => ({
-      slug: r.slug,
-      title: r.title,
-      year: r.works.find((w) => w.text === r.slug)?.year ?? 0,
-      wordCount: r.wordCount,
-      thinker: { name: r.name, slug: r.thinkerSlug, avatarUrl: r.avatarUrl },
-    }));
+    .map((r) => {
+      const chapterWords = words.get(r.id) ?? [];
+      return {
+        slug: r.slug,
+        title: r.title,
+        year: work(r)?.year ?? 0,
+        wordCount: r.wordCount,
+        translator: r.translator,
+        synopsis: work(r)?.synopsis ?? "",
+        era: r.era ?? "",
+        startPosition: Math.min(r.startPosition, chapterWords.length || 1),
+        chapterWords,
+        thinker: { name: r.name, slug: r.thinkerSlug, avatarUrl: r.avatarUrl },
+      };
+    });
 }
 
 /** One chapter's text. */

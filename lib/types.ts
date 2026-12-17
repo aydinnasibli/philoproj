@@ -83,15 +83,25 @@ export type ThinkerWork = {
   read?: { href: string; words: number; translator: string };
 };
 
-/** A book in the in-app reader, with its contents (no chapter text). */
-/** A book on the home page's shelf: what the cover shows and where the reader opens it. */
+/** A book in the Library and on the home page's shelf: what the cover shows and where the reader opens it. */
 export type LibraryBook = {
   slug: string;
   title: string;
   year: number;
+  /** Words in the author's own text (from `startPosition` on). */
   wordCount: number;
+  translator: string;
+  /** The work's synopsis from the thinker's list of works. */
+  synopsis: string;
+  /** The title of the author's era, for grouping. */
+  era: string;
+  startPosition: number;
+  /** Each chapter's word count in reading order (index = position − 1), to show how far a reader is. */
+  chapterWords: number[];
   thinker: { name: string; slug: string; avatarUrl: string };
 };
+
+/** A book in the in-app reader, with its contents (no chapter text). */
 
 export type ReaderText = {
   slug: string;
@@ -102,9 +112,10 @@ export type ReaderText = {
   wordCount: number;
   /** The chapter the author's own text starts at (after a translator's introduction). */
   startPosition: number;
-  thinker: { name: string; slug: string };
-  /** The work on the thinker page it belongs to: its year, when known. */
+  thinker: { name: string; slug: string; avatarUrl: string; era: string };
+  /** The work on the thinker page it belongs to: its year, when known, and its synopsis. */
   year: number;
+  synopsis: string;
   chapters: ReaderChapterRef[];
 };
 

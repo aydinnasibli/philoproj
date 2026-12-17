@@ -4,12 +4,13 @@ import type { Metadata } from "next";
 import { ExternalLink } from "lucide-react";
 import { getReaderText, getTextParams } from "@/lib/content";
 import { readingTime } from "@/lib/reading-time";
-import type { ReaderChapterRef } from "@/lib/types";
+import BookCover from "@/components/library/BookCover";
+import BookContents from "@/components/reader/BookContents";
 import ContinueReading from "@/components/reader/ContinueReading";
 import "@/components/profile/thinker-page.css";
 import "@/components/reader/reader.css";
 
-/* A book in the reader: its title, translator and source, and its contents. */
+/* A book in the reader: its cover and facts beside its title, synopsis, the way in, and its contents. */
 
 type Props = { params: Promise<{ slug: string; text: string }> };
 
@@ -31,16 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-/** Chapters in reading order, grouped by the part they sit in (consecutive runs of the same part). */
-function groups(chapters: ReaderChapterRef[]): { part: string; chapters: ReaderChapterRef[] }[] {
-  const out: { part: string; chapters: ReaderChapterRef[] }[] = [];
-  for (const c of chapters) {
-    const last = out[out.length - 1];
-    if (last && last.part === c.part) last.chapters.push(c);
-    else out.push({ part: c.part, chapters: [c] });
-  }
-  return out;
-}
+const yearLabel = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
 
 export default async function BookPage({ params }: Props) {
   const { slug, text } = await params;
@@ -48,83 +40,73 @@ export default async function BookPage({ params }: Props) {
   if (!book) notFound();
 
   const base = `/philosophers/${slug}/read/${text}`;
-  // A translator's introduction comes first in reading order, but the contents lead with the author's text.
-  const front = book.chapters.filter((c) => c.position < book.startPosition);
-  const own = book.chapters.filter((c) => c.position >= book.startPosition);
-  const frontWords = front.reduce((n, c) => n + c.wordCount, 0);
-  const row = (c: ReaderChapterRef) => (
-    <li key={c.position}>
-      <Link href={`${base}/${c.position}`}>
-        <span className="t">{c.title}</span>
-        <span className="m">{readingTime(c.wordCount)}</span>
-      </Link>
-    </li>
-  );
 
   return (
     <div className="tp rd page-container">
       <div className="tp-top">
         <nav className="tp-crumbs" aria-label="Breadcrumb">
           <ol>
-            <li><Link href="/philosophers">Thinkers</Link></li>
-            <li><Link href={`/philosophers/${slug}`}>{book.thinker.name}</Link></li>
+            <li><Link href="/library">Library</Link></li>
             <li aria-current="page">{book.title}</li>
           </ol>
         </nav>
       </div>
 
-      <header className="rd-book">
-        <span className="eyebrow">
-          {book.thinker.name}
-          {book.year ? ` · ${book.year < 0 ? `${-book.year} BC` : book.year}` : ""}
-        </span>
-        <h1>{book.title}</h1>
-        <p className="rd-meta">
-          {book.translator && <span>Translated by {book.translator}</span>}
-          <span>{book.chapters.length} {book.chapters.length === 1 ? "chapter" : "chapters"}</span>
-          <span>About {readingTime(book.wordCount)} of reading</span>
-        </p>
-        <div className="rd-acts">
-          <ContinueReading thinker={slug} text={text} startHref={`${base}/${book.startPosition}`} chapterCount={book.chapters.length} />
-        </div>
-      </header>
+      <div className="rd-bk">
+        <aside className="rd-bk-side">
+          <BookCover title={book.title} thinker={book.thinker} sizes="(min-width: 900px) 300px, 170px" lift={false} className="rd-bk-cover" />
+          <dl className="rd-facts">
+            {book.year !== 0 && (
+              <div><dt>Written</dt><dd>{yearLabel(book.year)}</dd></div>
+            )}
+            {book.translator && (
+              <div><dt>Translated by</dt><dd>{book.translator}</dd></div>
+            )}
+            <div><dt>Chapters</dt><dd>{book.chapters.length}</dd></div>
+            <div><dt>Reading time</dt><dd>about {readingTime(book.wordCount)}</dd></div>
+          </dl>
+        </aside>
 
-      <section className="rd-contents" aria-labelledby="h-contents">
-        <h2 id="h-contents" className="eyebrow">Contents</h2>
-        {groups(own).map((g, gi) => (
-          <div key={gi} className="rd-group">
-            {g.part && <h3>{g.part}</h3>}
-            <ol>{g.chapters.map(row)}</ol>
-          </div>
-        ))}
-        {front.length > 0 && (
-          <details className="rd-group rd-front">
-            <summary>
-              <span className="t">
-                Translator’s or editor’s introduction
-                <small>
-                  {front.length} {front.length === 1 ? "chapter" : "chapters"} · about {readingTime(frontWords)} · comes before the text
-                </small>
+        <div className="rd-bk-main">
+          {book.thinker.era && <span className="eyebrow">{book.thinker.era}</span>}
+          <h1>{book.title}</h1>
+          <p className="rd-by">
+            <Link href={`/philosophers/${slug}`}>{book.thinker.name}</Link>
+          </p>
+          {book.synopsis && <p className="rd-syn">{book.synopsis}</p>}
+          <ContinueReading
+            thinker={slug}
+            text={text}
+            startHref={`${base}/${book.startPosition}`}
+            chapterWords={book.chapters.map((c) => c.wordCount)}
+            startPosition={book.startPosition}
+          />
+
+          <section className="rd-contents" aria-labelledby="h-contents">
+            <h2 id="h-contents">
+              <span>Contents</span>
+              <span>
+                {book.chapters.length} {book.chapters.length === 1 ? "chapter" : "chapters"}
               </span>
-            </summary>
-            <ol>{front.map(row)}</ol>
-          </details>
-        )}
-      </section>
+            </h2>
+            <BookContents thinker={slug} text={text} chapters={book.chapters} startPosition={book.startPosition} />
+          </section>
 
-      <p className="rd-credit">
-        Public-domain text from{" "}
-        {book.sourceUrl ? (
-          <a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">
-            {book.sourceName || "its source"}
-            <ExternalLink size={13} strokeWidth={1.6} aria-hidden="true" />
-            <span className="sr-only">(opens in a new tab)</span>
-          </a>
-        ) : (
-          book.sourceName
-        )}
-        , with its header and licence removed and its chapters set for reading here.
-      </p>
+          <p className="rd-credit">
+            Public-domain text from{" "}
+            {book.sourceUrl ? (
+              <a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">
+                {book.sourceName || "its source"}
+                <ExternalLink size={13} strokeWidth={1.6} aria-hidden="true" />
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            ) : (
+              book.sourceName
+            )}
+            , with its header and licence removed and its chapters set for reading here.
+          </p>
+        </div>
+      </div>
     </div>
   );
 }

@@ -203,6 +203,7 @@ export default async function HomePage() {
           numeral="IV"
           kicker="The library"
           title="Read the books themselves"
+          links={[{ href: "/library", label: "The whole library" }]}
           lede={
             <>
               {books.length} complete works, from {books[0].thinker.name} to {books.at(-1)!.thinker.name}, to read here
