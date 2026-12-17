@@ -13,7 +13,6 @@ import EraStrata, { type EraStrataItem } from "@/components/home/EraStrata";
 import PathList, { type HomePath } from "@/components/home/PathList";
 import Bookshelf from "@/components/home/Bookshelf";
 import SchoolIndex from "@/components/home/SchoolIndex";
-import AskForm from "@/components/home/AskForm";
 import { HomeSection } from "@/components/home/parts";
 import { safeJsonLd } from "@/lib/json-ld";
 
@@ -164,8 +163,6 @@ export default async function HomePage() {
     [born.length && died.length ? Math.round((Math.max(...died) - Math.min(...born)) / 100) : 0, "Centuries"],
   ] as const;
 
-  const askable = [...nodes].sort((a, b) => a.name.localeCompare(b.name)).map(face);
-
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }} />
@@ -236,16 +233,6 @@ export default async function HomePage() {
           <SchoolIndex schools={schoolItems} />
         </HomeSection>
       )}
-
-      <HomeSection
-        id="ask"
-        numeral="VI"
-        kicker="Dialogue"
-        title="Ask them yourself"
-        lede="Choose a thinker and put a question to them. An AI answers in their voice, drawing on what they wrote."
-      >
-        <AskForm thinkers={askable} defaultSlug="socrates" />
-      </HomeSection>
     </>
   );
 }
