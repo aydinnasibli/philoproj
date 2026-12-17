@@ -329,7 +329,7 @@ export default async function PhilosopherPage({ params }: Props) {
                 <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
                 Ask {call} a question
               </AskJump>
-              <Link className="btn ghost" href={`/my-notes?new=${encodeURIComponent(p.name)}`}>
+              <Link className="btn ghost" href={`/my-notes?about=${encodeURIComponent(p.slug)}`}>
                 <PenLine size={16} strokeWidth={1.6} aria-hidden="true" />
                 Add a note
               </Link>

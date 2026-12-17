@@ -295,6 +295,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       await createNote({
         title: `${book.title}, ${chapter.title}`.slice(0, 200),
         body: `> ${h.text}\n\n${thinker.name}, ${book.title}, ${chapter.title}`,
+        thinker: thinker.slug,
       });
       say("Saved to My Notes, with the book as its source.", "notes");
     } catch {

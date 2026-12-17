@@ -1,43 +1,59 @@
-import type { Note, Tag, Prefs } from "./types";
-import { TAG_STYLES, FALLBACK_STYLE, DEFAULT_TAGS, CARD_ROTATIONS } from "./tag-styles";
+import type { Note } from "./types";
 import { wc } from "@/lib/utils";
 
-export const PROMPTS = [
+export const BUILT_IN_TAGS = ["Reflection", "Question", "Insight", "Quote", "Dialogue", "Reading", "Personal"];
+
+const PROMPTS = [
   "What are you thinking about right now?",
   "What question has been following you today?",
   "What did you observe that made you pause?",
   "A thought you haven't written down yet…",
   "What would you tell your future self?",
   "What are you uncertain about?",
-  "Capture something before it escapes.",
   "What assumption did you question today?",
   "If Socrates asked you one question right now…",
-  "What is the examined life to you, today?",
 ];
 
-export const DEFAULT_PREFS: Prefs = { theme: "system", sort: "newest", flatCards: false, wcGoal: 200, customTags: [] };
+export const getPrompt = () => PROMPTS[Math.floor(Date.now() / 86400000) % PROMPTS.length];
 
-export const genId     = () => Date.now().toString(36) + Math.random().toString(36).slice(2);
-/** Notes get a "tmp_" id until the server has created them; they can't be saved under that id. */
-export const isTempNoteId = (id: string) => id.startsWith("tmp_");
+export const genId = () => Date.now().toString(36) + Math.random().toString(36).slice(2);
+
 /** The fields sent to updateNote. */
 export const notePayload = (n: Note) => ({
-  title: n.title, body: n.body, tags: n.tags, links: n.links, marginalia: n.marginalia,
-  pinned: n.pinned ?? false, wordCount: wc(n.body ?? ""),
+  title: n.title,
+  body: n.body,
+  tags: n.tags,
+  links: n.links,
+  marginalia: n.marginalia,
+  thinker: n.thinker,
+  pinned: n.pinned,
+  wordCount: wc(n.body),
 });
 
-export const timeAgo   = (ts: number) => {
-  const d = Math.floor((Date.now() - ts) / 86400000);
-  if (d === 0) return "today";
+/** Pinned first, then newest. */
+export const byPinThenNewest = (a: Note, b: Note) => Number(b.pinned) - Number(a.pinned) || b.createdAt - a.createdAt;
+
+/** The note's text without its markup, for previews and search. */
+export const plain = (s: string) =>
+  s.replace(/\[\[(.+?)\]\]/g, "$1").replace(/[*>#]/g, "").replace(/\s+/g, " ").trim();
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+export const dayMonth = (t: number) => {
+  const d = new Date(t);
+  return `${d.getDate()} ${MONTHS[d.getMonth()]}`;
+};
+export const fullDate = (t: number) => `${dayMonth(t)} ${new Date(t).getFullYear()}`;
+
+export const timeAgo = (t: number) => {
+  const d = Math.floor((Date.now() - t) / 86400000);
+  if (d <= 0) return "today";
   if (d === 1) return "yesterday";
-  if (d < 7)  return `${d}d ago`;
-  if (d < 30) return `${Math.floor(d / 7)}w ago`;
-  return `${Math.floor(d / 30)}mo ago`;
+  if (d < 7) return `${d} days ago`;
+  if (d < 14) return "a week ago";
+  if (d < 30) return `${Math.floor(d / 7)} weeks ago`;
+  if (d < 60) return "a month ago";
+  return `${Math.floor(d / 30)} months ago`;
 };
 
-export const getPrompt = () => PROMPTS[Math.floor(Date.now() / 86400000) % PROMPTS.length];
+export const plural = (k: number, one: string, many: string) => `${k} ${k === 1 ? one : many}`;
 export { wc };
-export const readTime  = (s: string) => { const m = Math.ceil(wc(s) / 200); return m <= 1 ? "~1 min read" : `~${m} min read`; };
-export const allTags   = (prefs: Prefs) => [...DEFAULT_TAGS, ...prefs.customTags];
-export const tagStyle  = (name: string, tags: Tag[]) => TAG_STYLES[tags.find(t => t.name === name)?.color ?? ""] ?? FALLBACK_STYLE;
-export const cardRotCls = (id: string) => CARD_ROTATIONS[parseInt(id.slice(-4), 36) % CARD_ROTATIONS.length];

@@ -29,6 +29,13 @@
       "when": 1797466440596,
       "tag": "0003_era_tradition",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797532087811,
+      "tag": "0004_note_thinker",
+      "breakpoints": true
     }
   ]
 }

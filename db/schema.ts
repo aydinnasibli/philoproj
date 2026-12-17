@@ -284,6 +284,9 @@ export const notes = pgTable(
     tags: jsonb().$type<string[]>().notNull().default([]),
     links: jsonb().$type<string[]>().notNull().default([]),
     marginalia: jsonb().$type<Marginalium[]>().notNull().default([]),
+    // The thinker the note is filed under, by slug. Not a foreign key: a renamed or unpublished
+    // thinker leaves the note as a loose leaf instead of blocking the content push.
+    thinker: text(),
     pinned: boolean().notNull().default(false),
     wordCount: integer().notNull().default(0),
     createdAt: createdAt(),

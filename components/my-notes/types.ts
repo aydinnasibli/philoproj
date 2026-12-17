@@ -1,7 +1,15 @@
-import type { NoteData, PrefsData, TagData } from "@/app/my-notes/actions";
+import type { MarginaliaData, NoteData } from "@/app/my-notes/actions";
 
-export type Note     = NoteData;
-export type Tag      = TagData;
-export type Prefs    = PrefsData;
-export type Position = { x: number; y: number };
-export type Edge     = { from: string; to: string };
+export type Note = NoteData;
+export type Marginalium = MarginaliaData;
+
+/** What the notes pages need to know about a thinker a note can be filed under. */
+export type NoteThinker = {
+  slug: string;
+  name: string;
+  /** The short form used in buttons: "Kant", "de Beauvoir". */
+  call: string;
+  years: string;
+  avatarUrl: string;
+  quote: string;
+};
