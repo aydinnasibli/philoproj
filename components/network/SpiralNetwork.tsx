@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Search, X } from "lucide-react";
 import type { InfluenceLink, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import PhilosopherPanel from "@/components/network/PhilosopherPanel";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
@@ -112,6 +113,10 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
   const [selected, setSelected] = useState<string | null>(null);
   const [moved, setMoved] = useState(false);
   const [query, setQuery] = useState("");
+  const [hits, setHits] = useState<number[] | null>(null);
+  const [hit, setHit] = useState(0);
+  const searchTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const searchBox = useRef<HTMLInputElement>(null);
 
   const selectedNode = selected ? nodes.find((n) => n._id === selected) ?? null : null;
   const frontNode = nodes[front];
@@ -550,18 +555,76 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
     setMoved(true);
   };
 
-  const find = (value: string) => {
+  // Search: a one-second pause in typing travels to the best match; no Enter needed. Best is a full name, then a
+  // name that starts with what was typed, then any word of it, then anywhere in it.
+  const fold = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const matches = (value: string) => {
+    const v = fold(value.trim());
+    if (!v) return [];
+    const rank = (n: LineageNode) => {
+      const names = [fold(n.name), fold(shortName(n))];
+      if (names.some((x) => x === v)) return 0;
+      if (names.some((x) => x.startsWith(v))) return 1;
+      if (names.some((x) => x.split(/[\s-]+/).some((w) => w.startsWith(v)))) return 2;
+      if (names.some((x) => x.includes(v))) return 3;
+      return 9;
+    };
+    return nodes
+      .map((n, i) => ({ i, r: rank(n) }))
+      .filter((m) => m.r < 9)
+      .sort((a, b) => a.r - b.r || nodes[a.i].name.length - nodes[b.i].name.length)
+      .map((m) => m.i);
+  };
+  const goTo = (list: number[], k: number) => {
+    setHits(list);
+    setHit(k);
+    if (!list.length) return;
+    // A long trip would ease through every thinker in between: cut to a few short of the match, glide the rest.
+    const to = list[k];
+    if (Math.abs(to - front) > 8) engine.current?.travelTo(to + (to > front ? -5 : 5), true);
+    engine.current?.travelTo(to);
+    setMoved(true);
+  };
+  const runSearch = (value: string) => {
+    if (searchTimer.current) clearTimeout(searchTimer.current);
+    searchTimer.current = null;
+    if (!value.trim()) return setHits(null);
+    goTo(matches(value), 0);
+  };
+  const onSearchChange = (value: string) => {
     setQuery(value);
-    const v = value.trim().toLowerCase();
-    if (!v) return;
-    const i = nodes.findIndex((n) => n.name.toLowerCase() === v || shortName(n).toLowerCase() === v);
-    if (i >= 0) {
-      engine.current?.travelTo(i);
-      setSelected(nodes[i]._id);
-      setQuery("");
-      setMoved(true);
+    setHits(null);
+    if (searchTimer.current) clearTimeout(searchTimer.current);
+    searchTimer.current = null;
+    // Wait for a full second without a keystroke, so it never jumps mid-word; one letter waits for Enter.
+    if (value.trim().length < 2) return;
+    searchTimer.current = setTimeout(() => runSearch(value), 1000);
+  };
+  const clearSearch = () => {
+    if (searchTimer.current) clearTimeout(searchTimer.current);
+    searchTimer.current = null;
+    setQuery("");
+    setHits(null);
+  };
+  const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Escape") {
+      if (!query) return;
+      e.preventDefault();
+      clearSearch();
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      // Enter right after typing searches at once; on a match already shown it opens that thinker.
+      if (searchTimer.current || !hits) runSearch(query);
+      else if (hits.length) setSelected(nodes[hits[hit]]._id);
+    } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits && hits.length > 1) {
+      e.preventDefault();
+      goTo(hits, (hit + (e.key === "ArrowDown" ? 1 : hits.length - 1)) % hits.length);
     }
   };
+  useEffect(() => () => {
+    if (searchTimer.current) clearTimeout(searchTimer.current);
+  }, []);
+  const found = hits && hits.length ? nodes[hits[hit]] : null;
 
   const atToday = front === N - 1;
   const oldest = nodes[0];
@@ -601,7 +664,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       </div>
 
       {/* Find a thinker, and the way back to the present */}
-      <div className="absolute right-[clamp(1rem,2.5vw,2.25rem)] top-[clamp(1rem,3vh,2.25rem)] flex items-center gap-2 max-md:hidden">
+      <div className="absolute right-[clamp(1rem,2.5vw,2.25rem)] top-[clamp(1rem,3vh,2.25rem)] flex flex-col-reverse items-end gap-9 max-md:hidden lg:flex-row lg:items-center lg:gap-2">
         {!atToday && (
           <button
             type="button"
@@ -611,26 +674,52 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
             Back to today
           </button>
         )}
-        <label className="relative">
-          <span className="sr-only">Find a thinker</span>
-          <input
-            type="search"
-            list="spiral-thinkers"
-            value={query}
-            onChange={(e) => find(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key !== "Enter") return;
-              const v = query.trim().toLowerCase();
-              const i = nodes.findIndex((n) => n.name.toLowerCase().includes(v));
-              if (v && i >= 0) find(nodes[i].name);
-            }}
-            placeholder="Find a thinker"
-            className="h-11 w-[15rem] rounded-full border border-zinc-950/12 dark:border-stone-100/14 bg-stone-50/85 dark:bg-stone-900/85 backdrop-blur-sm px-4 font-serif italic text-[16px] text-zinc-900 dark:text-stone-100 placeholder:text-zinc-500 dark:placeholder:text-stone-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
-          />
-          <datalist id="spiral-thinkers">
-            {nodes.map((n) => <option key={n._id} value={n.name} />)}
-          </datalist>
-        </label>
+        <div role="search" aria-label="Find a thinker" className="relative">
+          <label className="flex h-12 w-[15rem] lg:w-[19rem] items-center gap-2.5 rounded-full border border-zinc-950/10 bg-stone-50/94 pl-4 pr-1.5 text-stone-500 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] backdrop-blur-md transition-colors focus-within:border-zinc-950/25 dark:border-stone-100/12 dark:bg-stone-900/92 dark:text-stone-400 dark:focus-within:border-stone-100/30">
+            <Search size={17} aria-hidden="true" className="shrink-0" />
+            <span className="sr-only">Find a thinker</span>
+            <input
+              ref={searchBox}
+              type="search"
+              value={query}
+              onChange={(e) => onSearchChange(e.target.value)}
+              onKeyDown={onSearchKey}
+              placeholder="Find a thinker"
+              autoComplete="off"
+              spellCheck={false}
+              aria-describedby="spiral-search-status"
+              className="h-11 min-w-0 flex-1 border-0 bg-transparent font-sans text-base text-zinc-950 outline-0 placeholder:text-stone-500 dark:text-stone-100 [&::-webkit-search-cancel-button]:hidden"
+            />
+            {query && (
+              <button
+                type="button"
+                aria-label="Clear search"
+                onClick={() => {
+                  clearSearch();
+                  searchBox.current?.focus();
+                }}
+                className="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full border-0 bg-transparent text-stone-500 hover:bg-zinc-950/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100"
+              >
+                <X size={15} aria-hidden="true" />
+              </button>
+            )}
+          </label>
+          {/* What the search found, and how to get the next match or open it */}
+          <p
+            id="spiral-search-status"
+            aria-live="polite"
+            className={`absolute right-3 top-full mt-2 mb-0 whitespace-nowrap text-right font-sans text-[12px] text-zinc-600 transition-opacity duration-200 dark:text-stone-400 ${hits ? "opacity-100" : "opacity-0"}`}
+          >
+            {hits && (found ? (
+              <>
+                <span className="font-serif text-[14px] italic text-zinc-950 dark:text-stone-100">{found.name}</span>
+                {hits.length > 1 ? ` · ${hit + 1} of ${hits.length}, ↓ for the next` : ""} · Enter to read
+              </>
+            ) : (
+              <>No thinker matches &ldquo;{query.trim()}&rdquo;</>
+            ))}
+          </p>
+        </div>
       </div>
 
       {/* The thinker in front */}
