@@ -5,7 +5,7 @@ import "./LineageCanvas.css";
 import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
-import { BookOpen, Sparkle, Split } from "lucide-react";
+import { BookOpen, ChevronLeft, ChevronRight, Sparkle, Split } from "lucide-react";
 import type { EraBand, SchoolWithPhilosophers } from "@/lib/types";
 import SchoolChapterPanel from "./SchoolChapterPanel";
 import ReadingOrderPanel from "./ReadingOrderPanel";
@@ -25,7 +25,6 @@ type Props    = { schools: SchoolWithPhilosophers[]; eras: EraBand[] };
 
 const viewportTransform = (v: Viewport) => `translate(${v.panX}px, ${v.panY}px) scale(${v.zoom})`;
 
-const MIN_ZOOM     = 0.25;
 const CURRENT_YEAR = new Date().getFullYear();
 
 /* Layout, in canvas px at 100% zoom. The canvas is the area right of the sidebar. */
@@ -43,9 +42,11 @@ const LABEL_GAP     = 10;  // dot → label
 const ROW_CLEARANCE = 28;  // space kept between two labels in the same row
 const TITLE_ABOVE   = 36;  // the title sits this far above the lifeline; the tagline just below it
 const BEAD_GAP      = 22;  // min distance between two thinker portraits on one lifeline
-/** When the rows don't fit, the map is laid out on a canvas 1/s times the screen (wider, so more schools share a
- *  row) and scaled by s: it still fills the screen's width. The first s whose rows fit is used. */
-const SPREADS = [1, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.65, 0.6, 0.55, 0.5];
+/** When the rows don't fit, the map is laid out on a canvas 1/s times the screen's width (so more schools share a
+ *  row) and stays at full size: the reader moves through it era by era. The first s whose rows fit is used. */
+const SPREADS = Array.from({ length: 16 }, (_, i) => Math.round((1 - i * 0.05) * 100) / 100); // 1 … 0.25
+const ERA_INSET  = 40;  // an era, once turned to, starts this far from the left edge
+const SNAP_RANGE = 160; // a drag or sideways scroll that stops this close to an era's start settles on it
 
 const MODES: { id: Mode; label: string }[] = [
   { id: "explore", label: "Explore" },
@@ -183,21 +184,14 @@ function computeLayout(
   return { pos, labelLeft, contentBottom: start + height + LABEL_BLOCK_H };
 }
 
-/** The only camera: every school on screen. 100%, or scaled down when the rows run below the ruler, or when
- *  the map has to fit into `availW` (the width left beside an open chapter panel). Never panned by hand.
- *  `canvasW` is the width the map was laid out on: wider than the screen when it is spread (see SPREADS). */
-function fitViewport(layout: Layout, dims: { w: number; h: number }, canvasW: number, availW = dims.w, clearTop = 0): Viewport {
-  // With a ribbon open, the schools (from just above the first row) must start below `clearTop`.
-  const top = clearTop ? TOP - TITLE_ABOVE - 12 : 0;
-  const zoomY = (dims.h - RULER_H - (clearTop || 0)) / (layout.contentBottom - top);
-  const zoomX = availW / canvasW;
-  const zoom = Math.max(MIN_ZOOM, Math.min(1, zoomX, zoomY));
-  const panX = zoom >= 0.999 ? 0 : Math.max(0, (availW - canvasW * zoom) / 2);
-  const panY = clearTop
-    ? Math.max(0, clearTop - top * zoom)
-    : zoom >= 0.999 ? 0 : Math.max(0, (dims.h - RULER_H - layout.contentBottom * zoom) / 2);
-  return { zoom: zoom >= 0.999 ? 1 : zoom, panX, panY };
-}
+/** How far the map can move: sideways across the whole canvas (up to the edge of an open panel), and up or down
+ *  only when the rows run below the ruler or a ribbon pushes them down. Always at full size. */
+type Bounds = { minX: number; minY: number; maxY: number };
+const clampTo = (b: Bounds, v: Viewport): Viewport => ({
+  zoom: 1,
+  panX: Math.min(0, Math.max(b.minX, v.panX)),
+  panY: Math.min(b.maxY, Math.max(b.minY, v.panY)),
+});
 
 /** A branch into a school's first dot. While the parent is still alive the branch leaves the parent's
  *  lifeline just before the child begins; once the parent has ended, it leaves from the end of its line. */
@@ -265,8 +259,10 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const [showQuiz,       setShowQuiz]       = useState(false);
   const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
   const [measureTick,    setMeasureTick]    = useState(0);
-  const [cameraZoom,     setCameraZoom]     = useState(1);
   const [spread,         setSpread]         = useState(1);
+  const [panning,        setPanning]        = useState(false);
+  const [hintGone,       setHintGone]       = useState(false);
+  const [eraNav,         setEraNav]         = useState({ cur: 0, atStart: true, atEnd: false, down: false });
 
   const containerRef   = useRef<HTMLDivElement>(null);
   const transformRef   = useRef<HTMLDivElement>(null);
@@ -282,6 +278,10 @@ export default function LineageCanvas({ schools, eras }: Props) {
   const didDragRef     = useRef(false);
   const handledByPointerRef = useRef(false);
   const nodeDragRef    = useRef<{ id: string; startMx: number; startMy: number; startY: number } | null>(null);
+  const panDragRef     = useRef<{ startMx: number; startMy: number; panX: number; panY: number; pointerId: number } | null>(null);
+  const boundsRef      = useRef<Bounds>({ minX: 0, minY: 0, maxY: 0 });
+  // Where each era starts on the canvas, and the width of the visible map: for turning and snapping.
+  const navRef         = useRef<{ starts: number[]; viewW: number; viewH: number }>({ starts: [], viewW: 0, viewH: 0 });
   const hoveredIdRef        = useRef<string | null>(null);
   const hoveredConnectedRef = useRef<Set<string>>(new Set());
   const hoverEdgeKeysRef    = useRef<Set<string>>(new Set());
@@ -400,18 +400,20 @@ export default function LineageCanvas({ schools, eras }: Props) {
   useLayoutEffect(() => {
     const widths = new Map<string, number>();
     for (const [id, el] of labelElsRef.current) widths.set(id, el.offsetWidth);
-    // The largest spread whose rows all fit above the ruler; the last one is used even if they don't.
-    let next: Layout | null = null, s = 1;
-    for (s of SPREADS) {
+    // The narrowest canvas whose rows all fit above the ruler. Schools still alive keep a row each all the way to
+    // today, so on a short screen no width may fit: then the narrowest one with the fewest rows, which scroll.
+    let best: { s: number; layout: Layout } | null = null;
+    for (const s of SPREADS) {
       const w = dims.w / s;
       const xOf = (y: number) => xOnCanvas(scale, w, y);
-      next = computeLayout(schools, xOf, scale.lo, { w, h: (dims.h - RULER_H) / s + RULER_H }, widths,
-        (school) => xOf(Math.min(schoolEndYear(school) ?? scale.hi, scale.hi)), TOP / s);
-      if (next.contentBottom * s <= dims.h - RULER_H + 1) break;
+      const next = computeLayout(schools, xOf, scale.lo, { w, h: dims.h }, widths,
+        (school) => xOf(Math.min(schoolEndYear(school) ?? scale.hi, scale.hi)));
+      if (next.contentBottom <= dims.h - RULER_H + 1) { best = { s, layout: next }; break; }
+      if (!best || next.contentBottom < best.layout.contentBottom - 1) best = { s, layout: next };
     }
-    if (s !== spread) { setSpread(s); return; } // re-runs once the lifelines are drawn for the new width
-    posRef.current = next!.pos;
-    setLayout(next!);
+    if (best!.s !== spread) { setSpread(best!.s); return; } // re-runs once the lifelines are drawn for the new width
+    posRef.current = best!.layout.pos;
+    setLayout(best!.layout);
   }, [schools, scale, dims, measureTick, spread]);
 
 
@@ -422,7 +424,17 @@ export default function LineageCanvas({ schools, eras }: Props) {
     if (transformRef.current) transformRef.current.style.transform = viewportTransform(v);
     const c = containerRef.current;
     if (c) { c.style.setProperty("--vx", String(v.panX)); c.style.setProperty("--vz", String(v.zoom)); }
+    // The era the reader is in: the one starting at the left edge, or, once the end is reached, mid-screen.
+    const { starts, viewW } = navRef.current;
+    const atStart = v.panX >= -1, atEnd = v.panX <= boundsRef.current.minX + 1;
+    const at = -v.panX + (atEnd && !atStart ? viewW / 2 : ERA_INSET + 8);
+    let cur = 0;
+    starts.forEach((x, i) => { if (x <= at) cur = i; });
+    const down = v.panY < -8; // scrolled down: schools pass under the page title
+    setEraNav((p) => (p.cur === cur && p.atStart === atStart && p.atEnd === atEnd && p.down === down ? p : { cur, atStart, atEnd, down }));
   }, []);
+
+  const clampView = useCallback((v: Viewport) => clampTo(boundsRef.current, v), []);
 
   const stopCameraAnimation = useCallback(() => {
     if (cameraRafRef.current !== null) { cancelAnimationFrame(cameraRafRef.current); cameraRafRef.current = null; }
@@ -446,6 +458,52 @@ export default function LineageCanvas({ schools, eras }: Props) {
     };
     cameraRafRef.current = requestAnimationFrame(step);
   }, [commitViewport, stopCameraAnimation]);
+
+  /* ── Moving through time: one era at a time ── */
+
+  const toEra = useCallback((i: number) => {
+    const x = navRef.current.starts[i];
+    if (x == null) return;
+    setHintGone(true);
+    animateViewportTo(clampView({ ...viewportRef.current, panX: -(x - ERA_INSET) }));
+  }, [animateViewportTo, clampView]);
+
+  const turnEra = useCallback((dir: 1 | -1) => {
+    const v = viewportRef.current, left = -v.panX;
+    const targets = navRef.current.starts.map((x) => x - ERA_INSET);
+    const t = dir > 0 ? targets.find((x) => x > left + 4) ?? -boundsRef.current.minX : targets.findLast((x) => x < left - 4) ?? 0;
+    setHintGone(true);
+    animateViewportTo(clampView({ ...v, panX: -t }));
+  }, [animateViewportTo, clampView]);
+
+  const turnBack = useCallback(() => turnEra(-1), [turnEra]);
+  const turnOn   = useCallback(() => turnEra(1), [turnEra]);
+
+  // After a drag or a sideways scroll, settle on the era whose start is nearest the left edge.
+  const snapToEra = useCallback(() => {
+    const v = viewportRef.current, left = -v.panX;
+    let best: number | null = null;
+    for (const x of navRef.current.starts) {
+      const t = x - ERA_INSET;
+      if (Math.abs(t - left) < SNAP_RANGE && (best == null || Math.abs(t - left) < Math.abs(best - left))) best = t;
+    }
+    if (best != null) animateViewportTo(clampView({ ...v, panX: -best }));
+  }, [animateViewportTo, clampView]);
+
+  // Brings a school into view beside any open panel and above the ruler, unless it is already comfortably on screen.
+  const revealSchool = useCallback((id: string) => {
+    const p = posRef.current[id];
+    if (!p) return;
+    const v = viewportRef.current, { viewW: w, viewH: h } = navRef.current;
+    const sx = p.x + v.panX, sy = p.y + v.panY;
+    const okX = sx >= 48 && sx <= w - 260, okY = sy >= TOP - 40 && sy <= h - LABEL_BLOCK_H;
+    if (okX && okY) return;
+    animateViewportTo(clampView({
+      zoom: 1,
+      panX: okX ? v.panX : -(p.x - w * 0.3),
+      panY: okY ? v.panY : -(p.y - h / 2),
+    }));
+  }, [animateViewportTo, clampView]);
 
   // Prefetch the quiz and compare code once the browser is idle, so opening them is instant.
   useEffect(() => {
@@ -525,7 +583,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
   }, [paintEdges]);
   useEffect(() => { applyHoverRef.current = applyHover; }, [applyHover]);
 
-  /* ── Pointer: dragging a school up or down (the map itself does not pan or zoom) ── */
+  /* ── Pointer: dragging a school up or down, or the map sideways through time ── */
 
   const activateWillChange = useCallback(() => {
     const el = transformRef.current;
@@ -544,16 +602,37 @@ export default function LineageCanvas({ schools, eras }: Props) {
     if (target.closest("a, button, input, [data-panel], [data-ui]")) return;
     didDragRef.current = false;
     const nodeEl = !isTouch ? (target.closest("[data-node]") as HTMLElement | null) : null;
-    if (!nodeEl) return;
+    if (!nodeEl) {
+      // Anywhere else (and anywhere at all on touch screens) drags the map through time.
+      stopCameraAnimation();
+      const v = viewportRef.current;
+      panDragRef.current = { startMx: e.clientX, startMy: e.clientY, panX: v.panX, panY: v.panY, pointerId: e.pointerId };
+      return;
+    }
     e.currentTarget.setPointerCapture(e.pointerId);
     applyHoverRef.current(null);
     activateWillChange();
     const id = nodeEl.dataset.node!;
     nodeDragRef.current = { id, startMx: e.clientX, startMy: e.clientY, startY: posRef.current[id]?.y ?? 0 };
     setDraggingNodeId(id);
-  }, [activateWillChange, isTouch]);
+  }, [activateWillChange, isTouch, stopCameraAnimation]);
 
   const handlePointerMove = useCallback((e: React.PointerEvent) => {
+    const pan = panDragRef.current;
+    if (pan) {
+      const dx = e.clientX - pan.startMx, dy = e.clientY - pan.startMy;
+      if (!didDragRef.current) {
+        if (Math.hypot(dx, dy) < 5) return;
+        didDragRef.current = true;
+        containerRef.current?.setPointerCapture(pan.pointerId);
+        applyHoverRef.current(null);
+        activateWillChange();
+        setPanning(true);
+        setHintGone(true);
+      }
+      commitViewport(clampView({ zoom: 1, panX: pan.panX + dx, panY: pan.panY + dy }));
+      return;
+    }
     if (nodeDragRef.current) {
       // Left→right is time, so a school can only be moved up or down.
       const { id, startMx, startMy, startY } = nodeDragRef.current;
@@ -574,9 +653,14 @@ export default function LineageCanvas({ schools, eras }: Props) {
         edgeElsRef.current.get(key)?.setAttribute("d", branchPath(fp, dotRadius(parent), pSpan, isAlive(pSpan, child), tp, dotRadius(child)));
       }
     }
-  }, []);
+  }, [activateWillChange, clampView, commitViewport]);
 
   const handlePointerUp = useCallback(() => {
+    if (panDragRef.current) {
+      panDragRef.current = null;
+      if (didDragRef.current) { setPanning(false); snapToEra(); }
+      return;
+    }
     {
       const clickedNodeId = nodeDragRef.current?.id;
       if (nodeDragRef.current && didDragRef.current) {
@@ -590,11 +674,12 @@ export default function LineageCanvas({ schools, eras }: Props) {
       nodeDragRef.current = null; setDraggingNodeId(null);
       if (transformRef.current) transformRef.current.style.willChange = "auto";
     }
-  }, []);
+  }, [snapToEra]);
 
   const handlePointerLeave = useCallback(() => {
     // With pointer capture active, this only fires when no drag is in progress — safe to clean up
-    if (nodeDragRef.current) return;
+    if (nodeDragRef.current || (panDragRef.current && didDragRef.current)) return;
+    panDragRef.current = null;
     applyHoverRef.current(null);
     if (transformRef.current) transformRef.current.style.willChange = "auto";
     didDragRef.current = false;
@@ -616,7 +701,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
     setMode(m);
   }, []);
 
-  // Opens a school's chapter (from the panels or the quiz). Every school is always on screen.
+  // Opens a school's chapter (from the panels or the quiz); the map turns to it (see revealSchool).
   const centerOnNode = useCallback((schoolId: string) => {
     setMode("explore");
     setReadFor(null);
@@ -658,8 +743,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
     return { isDimmed, isMarked };
   };
 
-  // The camera follows the layout: everything fits, and an open chapter panel makes the map shrink beside it
-  // (the ruler moves with it, so years stay under their schools). On narrow screens the panel overlays instead.
+  // The width of map left visible beside an open panel (on narrow screens the panel covers the whole map instead).
   const panelOpen = (mode === "explore" && selectedId !== null) || reading !== null;
   const availW = panelOpen && dims.w - PANEL_W >= MIN_MAP_W ? dims.w - PANEL_W : dims.w;
   // A mode ribbon pushes the map down below it instead of covering the first row.
@@ -674,13 +758,6 @@ export default function LineageCanvas({ schools, eras }: Props) {
     ro.observe(el);
     return () => ro.disconnect();
   }, [showRibbon]);
-
-  useLayoutEffect(() => {
-    const target = fitViewport(layout, dims, canvasW, availW, ribbonBottom);
-    setCameraZoom(target.zoom);
-    if (firstFitRef.current) { firstFitRef.current = false; commitViewport(target); }
-    else animateViewportTo(target);
-  }, [layout, dims, canvasW, availW, ribbonBottom, commitViewport, animateViewportTo]);
 
   /* ── Ruler geometry (canvas px; screen position = panX + x × zoom, applied in CSS) ── */
 
@@ -698,13 +775,86 @@ export default function LineageCanvas({ schools, eras }: Props) {
     let last = -Infinity;
     for (const y of TICK_CANDIDATES) {
       if (y <= scale.lo || y >= scale.hi) continue;
-      const sx = xOfYear(y) * cameraZoom;
+      const sx = xOfYear(y);
       if (sx - last < 64) continue;
       out.push(y);
       last = sx;
     }
     return out;
-  }, [scale, xOfYear, cameraZoom]);
+  }, [scale, xOfYear]);
+
+  // The camera follows the layout at full size. An open panel covers the map's right side, so the map can move
+  // further left to bring its last schools out from under it; a mode ribbon pushes the rows down below it.
+  useLayoutEffect(() => {
+    const lift = ribbonBottom ? Math.max(0, ribbonBottom - (TOP - TITLE_ABOVE - 12)) : 0;
+    boundsRef.current = {
+      minX: Math.min(0, availW - canvasW),
+      minY: Math.min(0, dims.h - RULER_H - layout.contentBottom),
+      maxY: lift,
+    };
+    navRef.current = { starts: eraSpans.map((e) => e.x), viewW: availW, viewH: dims.h - RULER_H };
+    const v = viewportRef.current;
+    const target = clampTo(boundsRef.current, { zoom: 1, panX: v.panX, panY: ribbonBottom ? lift : v.panY });
+    if (firstFitRef.current) { firstFitRef.current = false; commitViewport(target); }
+    else animateViewportTo(target);
+  }, [layout, dims, canvasW, availW, ribbonBottom, eraSpans, commitViewport, animateViewportTo]);
+
+  // An opened school (from a click, a panel or the quiz) is brought into view beside its panel.
+  const focusId = mode === "explore" ? selectedId : mode === "read" ? readFor : null;
+  useEffect(() => { if (focusId) revealSchool(focusId); }, [focusId, revealSchool]);
+
+  // Wheel and trackpad: scrolling either way moves through time (up and down only when the rows overflow).
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    let settle: ReturnType<typeof setTimeout> | undefined;
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.metaKey) return; // pinch and Ctrl + scroll stay the browser's zoom
+      if ((e.target as HTMLElement).closest("[role=dialog]")) return;
+      e.preventDefault();
+      stopCameraAnimation();
+      const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? el.clientWidth : 1;
+      const v = viewportRef.current, b = boundsRef.current;
+      const sideways = Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey;
+      setHintGone(true);
+      if (!sideways && b.minY < b.maxY) {
+        commitViewport(clampView({ ...v, panY: v.panY - e.deltaY * unit }));
+        return;
+      }
+      const d = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * unit;
+      commitViewport(clampView({ ...v, panX: v.panX - d }));
+      setHintGone(true);
+      clearTimeout(settle);
+      settle = setTimeout(snapToEra, 220);
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => { el.removeEventListener("wheel", onWheel); clearTimeout(settle); };
+  }, [clampView, commitViewport, snapToEra, stopCameraAnimation]);
+
+  // ← and → turn the page, from the map or from nowhere in particular (not from the panels or the sidebar).
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (!e.key.startsWith("Arrow") || e.altKey || e.ctrlKey || e.metaKey || showQuiz) return;
+      const t = e.target as HTMLElement;
+      if (t !== document.body && !containerRef.current?.contains(t)) return;
+      if (t.closest("input, textarea, select, [contenteditable], [role=dialog]")) return;
+      e.preventDefault();
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { turnEra(e.key === "ArrowRight" ? 1 : -1); return; }
+      // ↑ and ↓ move two rows, when the rows run below the ruler.
+      const v = viewportRef.current;
+      animateViewportTo(clampView({ ...v, panY: v.panY + (e.key === "ArrowUp" ? 2 : -2) * ROW_MIN_GAP }));
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [turnEra, showQuiz, animateViewportTo, clampView]);
+
+  const canTurn = canvasW > availW + 1;
+  const canMove = canTurn || layout.contentBottom > dims.h - RULER_H + 1;
+  useEffect(() => {
+    if (!canMove || hintGone) return;
+    const t = setTimeout(() => setHintGone(true), 7000);
+    return () => clearTimeout(t);
+  }, [canMove, hintGone]);
 
   const axisX0 = xOfYear(scale.lo), axisX1 = xOfYear(scale.hi);
   const atScreen = (x: number, offset = 0) => `calc(var(--vx) * 1px + ${x}px * var(--vz)${offset ? ` + ${offset}px` : ""})`;
@@ -723,7 +873,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
       role="application"
       aria-label="Philosophy school lineage canvas"
       style={rootStyle}
-      className={`parchment-bg fixed inset-y-0 right-0 left-0 md:left-20 overflow-hidden select-none touch-none ${draggingNodeId ? "cursor-grabbing" : ""}`}
+      className={`parchment-bg fixed inset-y-0 right-0 left-0 md:left-20 overflow-clip select-none touch-none ${draggingNodeId || panning ? "cursor-grabbing" : canMove ? "cursor-grab" : ""}`}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -749,7 +899,7 @@ export default function LineageCanvas({ schools, eras }: Props) {
       </div>
 
       {/* Page title, pressed into the paper: drawn before the map so its lines and schools pass over it */}
-      <div className="max-lg:sr-only letterpress absolute top-[22px] right-9 z-0 text-right pointer-events-none">
+      <div className={`max-lg:sr-only letterpress absolute top-[22px] right-9 z-0 text-right pointer-events-none transition-opacity duration-300 ${eraNav.down ? "opacity-0" : ""}`}>
         <h1 className="font-serif italic font-medium text-[26px] leading-[normal] tracking-[-0.015em] text-zinc-900/70 dark:text-stone-100/55">
           The Lineage of Schools
         </h1>
@@ -840,7 +990,11 @@ export default function LineageCanvas({ schools, eras }: Props) {
               onPointerLeave={isTouch ? undefined : () => { if (!nodeDragRef.current) applyHover(null); }}
               onClick={(e) => handleNodeClick(school._id, e)}
               onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
-              onFocus={(e) => { if (mode === "explore" && e.currentTarget.matches(":focus-visible")) applyHover(school._id); }}
+              onFocus={(e) => {
+                if (!e.currentTarget.matches(":focus-visible")) return;
+                revealSchool(school._id);
+                if (mode === "explore") applyHover(school._id);
+              }}
               onBlur={() => { if (hoveredIdRef.current === school._id) applyHover(null); }}
             >
               {/* Lifeline: founding → end; a school still alive fades out toward today */}
@@ -965,37 +1119,68 @@ export default function LineageCanvas({ schools, eras }: Props) {
         </div>
       )}
 
-      {/* Time axis: the era bands and years under the map, on the same camera as the schools */}
+      {/* How to move, until the reader has moved once */}
+      {canMove && !hintGone && (
+        <p className="animate-fade-in pointer-events-none absolute bottom-[92px] left-1/2 -translate-x-1/2 z-20 whitespace-nowrap rounded-full border border-zinc-200 dark:border-stone-700 bg-stone-50/92 dark:bg-stone-900/92 px-3.5 py-1.5 font-sans text-[12.5px] text-zinc-600 dark:text-stone-400">
+          {isTouch ? "Swipe to move around the map" : `Drag or scroll to move around${canTurn ? " \u00b7 \u2190 \u2192 turn the eras" : ""}`}
+        </p>
+      )}
+
+      {/* Time axis: the era bands and years under the map, on the same camera as the schools. Each era is a button
+          that turns the map to it; the arrows at the ends turn one era back or on. */}
       <section
         data-ui
-        aria-label="Time axis"
-        className="absolute inset-x-0 bottom-0 h-[76px] z-20 overflow-hidden bg-stone-50 dark:bg-stone-900 border-t border-zinc-950/8 dark:border-stone-100/10 cursor-default"
+        aria-label="Eras"
+        className="absolute inset-x-0 bottom-0 h-[76px] z-20 overflow-clip bg-stone-50 dark:bg-stone-900 border-t border-zinc-950/8 dark:border-stone-100/10 cursor-default"
       >
-        {eraSpans.map((e) => (
-          <div
+        {eraSpans.map((e, i) => (
+          <button
             key={e.id}
+            type="button"
             title={e.label}
+            aria-label={`Go to ${e.label}`}
+            aria-current={canTurn && eraNav.cur === i ? "true" : undefined}
+            onClick={() => toEra(i)}
+            onFocus={(ev) => {
+              const r = ev.currentTarget.getBoundingClientRect(), box = ev.currentTarget.parentElement!.getBoundingClientRect();
+              if (r.left < box.left || r.left > box.right - 60) toEra(i);
+            }}
             style={{ left: atScreen(e.x), width: `calc(${e.w}px * var(--vz))` }}
-            className="absolute inset-y-0 border-l border-dashed border-zinc-950/10 dark:border-stone-100/10 even:bg-zinc-950/[0.025] dark:even:bg-stone-100/[0.035]"
+            className="group absolute inset-y-0 flex flex-col justify-start text-left border-l border-dashed border-zinc-950/10 dark:border-stone-100/10 even:bg-zinc-950/[0.025] dark:even:bg-stone-100/[0.035] aria-[current=true]:bg-zinc-950/[0.055] dark:aria-[current=true]:bg-stone-100/[0.06] cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-zinc-600"
           >
-            {eraLabelFits(e.label, e.w * cameraZoom) && (
-              <div className="h-[34px] flex items-center px-2 font-cinzel text-[9.5px] leading-[1.25] tracking-[0.1em] uppercase text-zinc-600 dark:text-stone-400">
+            {eraLabelFits(e.label, e.w) && (
+              <span className="h-[34px] flex items-center px-2 font-cinzel text-[9.5px] leading-[1.25] tracking-[0.1em] uppercase text-zinc-600 dark:text-stone-400 transition-colors duration-200 group-hover:text-zinc-950 dark:group-hover:text-stone-100 group-aria-[current=true]:text-zinc-950 dark:group-aria-[current=true]:text-stone-100">
                 <span className="line-clamp-2">{e.label}</span>
-              </div>
+              </span>
             )}
-          </div>
+          </button>
         ))}
         <div
           aria-hidden="true"
           style={{ left: atScreen(axisX0), width: `calc(${axisX1 - axisX0}px * var(--vz))` }}
-          className="absolute top-[38px] h-px bg-stone-300 dark:bg-stone-600"
+          className="absolute top-[38px] h-px bg-stone-300 dark:bg-stone-600 pointer-events-none"
         />
         {ticks.map((y) => (
-          <div key={y} style={{ left: atScreen(xOfYear(y)) }} className="absolute top-[38px] -translate-x-1/2 flex flex-col items-center gap-1">
-            <i aria-hidden="true" className="w-px h-1.5 bg-stone-400 dark:bg-stone-500" />
+          <div key={y} aria-hidden="true" style={{ left: atScreen(xOfYear(y)) }} className="absolute top-[38px] -translate-x-1/2 flex flex-col items-center gap-1 pointer-events-none">
+            <i className="w-px h-1.5 bg-stone-400 dark:bg-stone-500" />
             <span className="font-serif italic text-[12.5px] leading-none text-slate-500 dark:text-stone-400 whitespace-nowrap">{tickLabel(y)}</span>
           </div>
         ))}
+        {canTurn && ([-1, 1] as const).map((dir) => {
+          const disabled = dir < 0 ? eraNav.atStart : eraNav.atEnd;
+          return (
+            <button
+              key={dir}
+              type="button"
+              aria-label={dir < 0 ? "Previous era" : "Next era"}
+              disabled={disabled}
+              onClick={dir < 0 ? turnBack : turnOn}
+              className={`absolute inset-y-0 ${dir < 0 ? "left-0 border-r" : "right-0 border-l"} w-11 grid place-items-center border-zinc-950/8 dark:border-stone-100/10 bg-stone-50 dark:bg-stone-900 text-zinc-700 dark:text-stone-300 cursor-pointer transition-colors duration-200 hover:bg-stone-100 hover:text-zinc-950 dark:hover:bg-stone-800 dark:hover:text-stone-100 disabled:cursor-default disabled:text-zinc-300 disabled:hover:bg-stone-50 dark:disabled:text-stone-700 dark:disabled:hover:bg-stone-900 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-zinc-600`}
+            >
+              {dir < 0 ? <ChevronLeft size={18} strokeWidth={1.6} aria-hidden="true" /> : <ChevronRight size={18} strokeWidth={1.6} aria-hidden="true" />}
+            </button>
+          );
+        })}
       </section>
 
       {/* Chapter panel */}
