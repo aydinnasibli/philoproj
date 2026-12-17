@@ -2,20 +2,35 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-/* Small pieces the home page's sections share. */
+/* Small pieces the home page's sections share. They follow the rest of the site (the Thinkers index and
+ * the thinker page): grid paper showing through, italic Garamond titles, Cinzel labels, vellum panels,
+ * muted portraits and ink buttons. */
 
-export const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
+export const yearLabel = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
 
 export function lifeYears(b: number, d: number): string {
-  if (!b && !d) return "";
-  if (b < 0 && d < 0) return `${-b}–${-d} BC`;
-  if (b < 0) return `${-b} BC – AD ${d}`;
-  return `${b}–${d}`;
+  if (b && d) return `${yearLabel(b)} — ${yearLabel(d)}`;
+  return b ? `Born ${yearLabel(b)}` : "";
 }
 
-const initial = (name: string) => name.trim().charAt(0).toUpperCase();
+const initial = (name: string) => name.replace(/^The\s+/, "").trim().charAt(0).toUpperCase();
 
-/** A thinker's portrait in a circle, or their initial on a sheet when there is no portrait. */
+export const eyebrow = "font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400";
+export const smallCaps = "font-sans text-[10.5px] font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400";
+export const panel =
+  "rounded-[4px] border border-zinc-950/7 dark:border-stone-100/8 bg-stone-50/78 dark:bg-stone-900/78";
+export const muted = "saturate-[.55] contrast-[1.02]";
+
+const focusRing =
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300";
+
+export const textLink = `font-cinzel text-[10.5px] tracking-[0.2em] uppercase text-zinc-700 dark:text-stone-300 underline decoration-zinc-950/20 dark:decoration-stone-100/25 underline-offset-[6px] transition-[color,text-decoration-color] duration-200 hover:text-zinc-950 dark:hover:text-stone-100 hover:decoration-current inline-flex items-center min-h-11 rounded-[2px] ${focusRing}`;
+
+export const solidButton = `inline-flex items-center justify-center gap-3 min-h-[46px] px-[26px] rounded-[2px] bg-zinc-950 text-stone-50 dark:bg-stone-50 dark:text-zinc-950 font-cinzel text-[11.5px] tracking-[0.22em] uppercase no-underline shadow-[0_8px_32px_rgba(9,9,11,0.2),0_2px_8px_rgba(9,9,11,0.1)] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-zinc-800 dark:hover:bg-stone-300 ${focusRing}`;
+
+export const ghostButton = `inline-flex items-center justify-center gap-[9px] min-h-[46px] px-4 rounded-[2px] border border-zinc-950/15 dark:border-stone-100/18 bg-stone-50/60 dark:bg-stone-900/60 text-zinc-900 dark:text-stone-200 font-sans text-sm no-underline transition-[background-color,border-color] duration-200 hover:bg-stone-50 dark:hover:bg-stone-900 hover:border-zinc-950/28 dark:hover:border-stone-100/30 ${focusRing}`;
+
+/** A thinker's portrait in a circle, or their initial on a paper medal when there is no portrait. */
 export function Face({
   name,
   avatarUrl,
@@ -28,73 +43,77 @@ export function Face({
   px: number;
   className?: string;
 }) {
-  return (
+  return avatarUrl ? (
     <span
-      className={`relative block shrink-0 overflow-hidden rounded-full bg-stone-200 dark:bg-stone-800 ${className}`}
+      className={`relative block shrink-0 overflow-hidden rounded-full bg-zinc-900 shadow-[0_0_0_1px_rgba(9,9,11,0.1)] ${className}`}
       style={{ width: px, height: px }}
     >
-      {avatarUrl ? (
-        <Image src={avatarUrl} alt="" fill sizes={`${px}px`} className="object-cover object-[50%_20%]" />
-      ) : (
-        <span
-          aria-hidden="true"
-          className="absolute inset-0 grid place-items-center font-serif italic text-zinc-600 dark:text-stone-300"
-          style={{ fontSize: px * 0.46 }}
-        >
-          {initial(name)}
-        </span>
-      )}
+      <Image src={avatarUrl} alt="" fill sizes={`${px}px`} className={`object-cover object-[50%_20%] ${muted}`} />
+    </span>
+  ) : (
+    <span
+      aria-hidden="true"
+      className={`relative grid place-items-center shrink-0 rounded-full bg-[#f1efea] dark:bg-stone-800 font-serif italic text-zinc-700 dark:text-stone-300 shadow-[inset_0_0_0_3px_#f1efea,inset_0_0_0_4px_rgba(9,9,11,0.14),0_0_0_1px_rgba(9,9,11,0.25)] dark:shadow-[inset_0_0_0_3px_#292524,inset_0_0_0_4px_rgba(250,250,249,0.14),0_0_0_1px_rgba(250,250,249,0.2)] ${className}`}
+      style={{ width: px, height: px, fontSize: px * 0.44 }}
+    >
+      {initial(name)}
     </span>
   );
 }
 
-export const textLink =
-  "font-sans text-sm text-zinc-950 dark:text-stone-100 underline decoration-zinc-950/25 dark:decoration-stone-100/30 underline-offset-[5px] transition-[text-decoration-color] duration-200 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100 rounded-[2px]";
-
-export const solidButton =
-  "inline-flex items-center justify-center min-h-[46px] px-[1.4rem] rounded-full bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950 font-sans text-sm no-underline transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:bg-zinc-800 dark:hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100";
-
-export const ghostButton =
-  "inline-flex items-center justify-center min-h-[46px] px-[1.4rem] rounded-full border border-zinc-950/20 dark:border-stone-100/25 text-zinc-950 dark:text-stone-100 font-sans text-sm no-underline transition-[border-color,background-color] duration-300 hover:border-zinc-950/50 dark:hover:border-stone-100/60 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100";
-
-/** A section of the home page: a heading, a line on what it holds, and where to go for all of it. */
+/** A section of the home page, headed the way the Thinkers index heads an era: a numeral, the title,
+ *  a rule, and where to go for all of it. */
 export function HomeSection({
   id,
+  numeral,
+  kicker,
   title,
   lede,
   links = [],
   children,
-  tone = "paper",
 }: {
   id: string;
+  numeral: string;
+  kicker: string;
   title: string;
   lede: ReactNode;
   links?: { href: string; label: string }[];
   children: ReactNode;
-  tone?: "paper" | "sheet";
 }) {
   return (
-    <section
-      aria-labelledby={`${id}-title`}
-      className={`overflow-x-clip border-t border-zinc-950/8 dark:border-stone-100/10 py-[clamp(4rem,9vw,8rem)] ${
-        tone === "sheet" ? "bg-stone-100 dark:bg-[#141210]" : "bg-[#fafaf9] dark:bg-[#0c0a09]"
-      }`}
-    >
+    <section aria-labelledby={`${id}-title`} className="overflow-x-clip py-[clamp(3.5rem,7vw,6.5rem)]">
       <div className="page-container">
-        <header className="mb-[clamp(2.25rem,4.5vw,4rem)] flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-12">
-          <div>
-            <h2
-              id={`${id}-title`}
-              className="m-0 font-serif font-medium text-zinc-950 dark:text-stone-100 text-[clamp(2.1rem,4.6vw,4.4rem)] leading-[0.98] tracking-[-0.025em] max-w-[18ch]"
+        <header className="mb-[clamp(1.75rem,3.2vw,2.75rem)]">
+          <div className="flex items-center gap-3 sm:gap-[18px]">
+            <span
+              aria-hidden="true"
+              className="flex-none grid place-items-center size-[42px] border border-zinc-950/16 dark:border-stone-100/20 rounded-full font-cinzel text-[12.5px] tracking-[0.06em] text-zinc-700 dark:text-stone-300 bg-stone-50/70 dark:bg-stone-900/70"
             >
-              {title}
-            </h2>
-            <p className="mt-4 mb-0 max-w-[56ch] font-serif text-[clamp(1.1rem,1.4vw,1.3rem)] leading-[1.5] text-zinc-600 dark:text-stone-400">
-              {lede}
-            </p>
+              {numeral}
+            </span>
+            <span className={`${eyebrow} whitespace-nowrap`}>{kicker}</span>
+            <span aria-hidden="true" className="flex-1 h-px min-w-6 bg-zinc-950/12 dark:bg-stone-100/12" />
+            {links.length > 0 && (
+              <nav aria-label={`More: ${title}`} className="hidden lg:flex flex-wrap justify-end gap-x-6">
+                {links.map((l) => (
+                  <Link key={l.href} href={l.href} className={textLink}>
+                    {l.label}
+                  </Link>
+                ))}
+              </nav>
+            )}
           </div>
+          <h2
+            id={`${id}-title`}
+            className="mt-5 mb-0 font-serif italic font-medium text-zinc-950 dark:text-stone-100 text-[clamp(2.1rem,4vw,3.75rem)] leading-[1] tracking-[-0.02em] max-w-[22ch]"
+          >
+            {title}
+          </h2>
+          <p className="mt-4 mb-0 max-w-[56ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.55] text-zinc-700 dark:text-stone-300">
+            {lede}
+          </p>
           {links.length > 0 && (
-            <nav aria-label={`More: ${title}`} className="flex flex-wrap gap-x-6 gap-y-2 md:shrink-0 md:justify-end md:pb-2">
+            <nav aria-label={`More: ${title}`} className="lg:hidden mt-2 flex flex-wrap gap-x-6">
               {links.map((l) => (
                 <Link key={l.href} href={l.href} className={textLink}>
                   {l.label}

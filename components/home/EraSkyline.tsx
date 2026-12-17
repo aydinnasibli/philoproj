@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
-import { yearLabel } from "./parts";
+import { muted, panel } from "./parts";
 
 export type SkylineEra = {
   slug: string;
@@ -13,11 +13,12 @@ export type SkylineEra = {
 
 const initial = (name: string) => name.trim().charAt(0).toUpperCase();
 
+/** Era spans as the Thinkers index writes them: "624 – 400 BC", "323 BC – 200 AD", "1450 – 1780". */
 function eraYears(e: SkylineEra): string {
   if (e.startYear === undefined || e.endYear === undefined) return "";
-  if (e.startYear < 0 && e.endYear < 0) return `${-e.startYear}–${-e.endYear} BC`;
-  if (e.startYear < 0) return `${yearLabel(e.startYear)} – AD ${e.endYear}`;
-  return `${e.startYear}–${e.endYear}`;
+  if (e.startYear < 0 && e.endYear < 0) return `${-e.startYear} – ${-e.endYear} BC`;
+  if (e.startYear < 0) return `${-e.startYear} BC – ${e.endYear} AD`;
+  return `${e.startYear} – ${e.endYear}`;
 }
 
 /* Every thinker's face, era by era, oldest first. On wide screens each era is a column as wide as the
@@ -25,7 +26,7 @@ function eraYears(e: SkylineEra): string {
  * screens the eras stack, each as one strip of faces that scrolls sideways. */
 export default function EraSkyline({ eras }: { eras: SkylineEra[] }) {
   return (
-    <ol className="m-0 p-0 list-none flex flex-col gap-10 xl:flex-row xl:items-stretch xl:gap-[clamp(0.75rem,1.4vw,1.75rem)]">
+    <ol className={`${panel} m-0 list-none flex flex-col gap-10 p-[clamp(1.25rem,2.4vw,2.5rem)] xl:flex-row xl:items-stretch xl:gap-[clamp(0.75rem,1.4vw,1.75rem)]`}>
       {eras.map((e, ei) => {
         // A name opens rightward in a strip; in the skyline, names over the first and last eras open inward.
         const tipSide =
@@ -39,7 +40,7 @@ export default function EraSkyline({ eras }: { eras: SkylineEra[] }) {
           >
             <ul
               aria-label={e.title}
-              className="order-last xl:order-first m-0 list-none flex gap-1.5 overflow-x-auto -mx-gutter px-gutter scroll-px-gutter -mt-10 pt-10 pb-1 [scrollbar-width:thin] xl:grid xl:overflow-visible xl:mx-0 xl:px-0 xl:mt-0 xl:pt-0 xl:pb-0 xl:grid-cols-[repeat(var(--k),minmax(0,1fr))] xl:gap-[3px]"
+              className="order-last xl:order-first m-0 list-none flex gap-1.5 overflow-x-auto -mx-[clamp(1.25rem,2.4vw,2.5rem)] px-[clamp(1.25rem,2.4vw,2.5rem)] scroll-px-[clamp(1.25rem,2.4vw,2.5rem)] -mt-10 pt-10 pb-1 [scrollbar-width:thin] xl:grid xl:overflow-visible xl:mx-0 xl:px-0 xl:mt-0 xl:pt-0 xl:pb-0 xl:grid-cols-[repeat(var(--k),minmax(0,1fr))] xl:gap-[3px]"
             >
               {e.thinkers.map((t) => (
                 <li key={t.slug} className="relative w-11 shrink-0 xl:w-auto">
@@ -48,11 +49,11 @@ export default function EraSkyline({ eras }: { eras: SkylineEra[] }) {
                     aria-label={t.name}
                     className="group block relative aspect-square rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
                   >
-                    <span className="absolute inset-0 overflow-hidden rounded-full bg-stone-200 dark:bg-stone-800 transition-[scale,box-shadow] duration-200 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.35] group-hover:z-10 group-hover:shadow-[0_0_0_2px_#fafaf9] dark:group-hover:shadow-[0_0_0_2px_#0c0a09] group-focus-visible:scale-[1.35]">
+                    <span className={`absolute inset-0 overflow-hidden rounded-full transition-[scale,box-shadow] duration-200 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.35] group-hover:z-10 group-hover:shadow-[0_0_0_2px_#fafaf9] dark:group-hover:shadow-[0_0_0_2px_#1c1917] group-focus-visible:scale-[1.35] ${t.avatarUrl ? "bg-zinc-900 shadow-[0_0_0_1px_rgba(9,9,11,0.1)]" : "bg-[#f1efea] dark:bg-stone-800 shadow-[inset_0_0_0_2px_#f1efea,inset_0_0_0_3px_rgba(9,9,11,0.14),0_0_0_1px_rgba(9,9,11,0.2)] dark:shadow-[inset_0_0_0_2px_#292524,inset_0_0_0_3px_rgba(250,250,249,0.14),0_0_0_1px_rgba(250,250,249,0.2)]"}`}>
                       {t.avatarUrl ? (
-                        <Image src={t.avatarUrl} alt="" fill sizes="56px" className="object-cover object-[50%_20%]" />
+                        <Image src={t.avatarUrl} alt="" fill sizes="56px" className={`object-cover object-[50%_20%] ${muted} transition-[filter] duration-300 group-hover:saturate-100`} />
                       ) : (
-                        <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-serif italic text-[clamp(0.8rem,1.1vw,1.05rem)] text-zinc-600 dark:text-stone-300">
+                        <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-serif italic text-[clamp(0.8rem,1.1vw,1.05rem)] text-zinc-700 dark:text-stone-300">
                           {initial(t.name)}
                         </span>
                       )}
@@ -67,12 +68,14 @@ export default function EraSkyline({ eras }: { eras: SkylineEra[] }) {
                 </li>
               ))}
             </ul>
-            <div className="order-first xl:order-last mb-4 xl:mb-0 xl:mt-5 xl:min-h-[6.5rem] border-t border-zinc-950/15 dark:border-stone-100/15 pt-3">
-              <p className="m-0 font-serif text-[1.15rem] leading-[1.2] text-zinc-950 dark:text-stone-100">{e.title}</p>
-              <p className="mt-1 mb-0 font-sans text-xs text-zinc-500 dark:text-stone-400">
+            <div className="order-first xl:order-last mb-4 xl:mb-0 xl:mt-5 xl:min-h-[7rem] border-t border-zinc-950/15 dark:border-stone-100/15 pt-3">
+              <p className="m-0 font-cinzel text-[11px] leading-[1.45] tracking-[0.16em] uppercase text-zinc-800 dark:text-stone-200">{e.title}</p>
+              <p className="mt-1.5 mb-0 font-serif italic text-[15px] leading-[1.3] text-slate-500 dark:text-stone-400">
                 {eraYears(e)}
                 <span className="sr-only">, </span>
-                <span className="block">{e.thinkers.length} thinkers</span>
+              </p>
+              <p className="mt-1 mb-0 font-sans text-[10.5px] font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400">
+                {e.thinkers.length} thinkers
               </p>
             </div>
           </li>

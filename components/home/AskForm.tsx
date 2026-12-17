@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Face, solidButton } from "./parts";
+import { Face, panel, smallCaps, solidButton } from "./parts";
 
 export type AskThinker = { slug: string; name: string; avatarUrl: string };
 
@@ -20,16 +20,15 @@ export default function AskForm({ thinkers, defaultSlug }: { thinkers: AskThinke
     return t ? [{ ...s, t }] : [];
   });
 
+  const field =
+    "w-full rounded-[3px] border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-950 text-zinc-950 dark:text-stone-100 outline-0 transition-[border-color,box-shadow] duration-200 focus:border-zinc-600 dark:focus:border-stone-400 focus:shadow-[0_0_0_3px_rgba(9,9,11,0.06)]";
+
   return (
-    <div className="grid gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-      <form action="/dialogue" method="get" className="self-start flex w-full max-w-[40rem] flex-col gap-5">
+    <div className="grid gap-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+      <form action="/dialogue" method="get" className={`${panel} flex flex-col gap-5 p-[clamp(1.25rem,2.4vw,2.5rem)]`}>
         <label className="flex flex-col gap-2">
-          <span className="font-sans text-xs text-zinc-500 dark:text-stone-400">Thinker</span>
-          <select
-            name="with"
-            defaultValue={defaultSlug}
-            className="h-[52px] w-full rounded-[2px] border border-zinc-950/20 dark:border-stone-100/20 bg-transparent px-3 font-serif text-[1.1rem] text-zinc-950 dark:text-stone-100 dark:[color-scheme:dark] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
-          >
+          <span className={smallCaps}>Thinker</span>
+          <select name="with" defaultValue={defaultSlug} className={`${field} h-[52px] px-3 font-serif text-[18px] dark:[color-scheme:dark]`}>
             {thinkers.map((t) => (
               <option key={t.slug} value={t.slug}>
                 {t.name}
@@ -37,38 +36,44 @@ export default function AskForm({ thinkers, defaultSlug }: { thinkers: AskThinke
             ))}
           </select>
         </label>
-        <label className="flex min-w-0 flex-col gap-2">
-          <span className="font-sans text-xs text-zinc-500 dark:text-stone-400">Your question</span>
-          <input
-            name="q"
-            type="text"
-            required
-            maxLength={500}
-            placeholder="What is a good life?"
-            className="h-[60px] w-full rounded-[2px] border border-zinc-950/20 dark:border-stone-100/20 bg-transparent px-4 font-serif italic text-[1.35rem] text-zinc-950 dark:text-stone-100 placeholder:text-zinc-400 dark:placeholder:text-stone-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
-          />
-        </label>
-        <button type="submit" className={`${solidButton} self-start min-w-[8rem] cursor-pointer border-0`}>
-          Ask
-        </button>
+        <div className="flex flex-col gap-2">
+          <label htmlFor="home-ask-q" className={smallCaps}>
+            Your question
+          </label>
+          <div className="flex gap-2">
+            <input
+              id="home-ask-q"
+              name="q"
+              type="text"
+              required
+              maxLength={500}
+              placeholder="What is a good life?"
+              className={`${field} min-w-0 flex-1 h-[56px] px-4 font-serif text-[clamp(18px,1.4vw,21px)] placeholder:italic placeholder:text-stone-500`}
+            />
+            <button type="submit" className={`${solidButton} cursor-pointer border-0 h-[56px]`}>
+              Ask
+            </button>
+          </div>
+        </div>
+        <p className="m-0 font-sans text-[13px] text-slate-500 dark:text-stone-400">
+          Opens the Dialogue page with your question ready to send.
+        </p>
       </form>
 
       {starters.length > 0 && (
-        <div>
-          <p className="m-0 font-sans text-xs text-zinc-500 dark:text-stone-400">Or start with one of these</p>
-          <ul className="mt-3 mb-0 p-0 list-none">
+        <div className={`${panel} p-[clamp(1.25rem,2.4vw,2.5rem)]`}>
+          <p className={`m-0 ${smallCaps}`}>Or try one of these</p>
+          <ul className="mt-4 mb-0 p-0 list-none flex flex-col gap-2 items-start">
             {starters.map((s) => (
-              <li key={s.slug} className="border-b border-zinc-950/10 dark:border-stone-100/10 last:border-b-0">
+              <li key={s.slug} className="max-w-full">
                 <Link
                   href={`/dialogue?with=${encodeURIComponent(s.slug)}&q=${encodeURIComponent(s.q)}`}
-                  className="group flex items-center gap-4 py-3.5 rounded-[2px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
+                  className="group inline-flex max-w-full items-center gap-3 min-h-[52px] py-1.5 pl-1.5 pr-4 rounded-full border border-zinc-950/12 dark:border-stone-100/14 bg-stone-50 dark:bg-stone-900 transition-[border-color,background-color] duration-200 hover:border-zinc-950/28 dark:hover:border-stone-100/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300"
                 >
-                  <Face name={s.t.name} avatarUrl={s.t.avatarUrl} px={44} />
+                  <Face name={s.t.name} avatarUrl={s.t.avatarUrl} px={38} />
                   <span className="min-w-0">
-                    <span className="block font-serif italic text-[1.15rem] leading-[1.3] text-zinc-950 dark:text-stone-100 underline decoration-transparent underline-offset-4 decoration-1 transition-[text-decoration-color] duration-200 group-hover:decoration-current">
-                      {s.q}
-                    </span>
-                    <span className="block mt-0.5 font-sans text-xs text-zinc-500 dark:text-stone-400">Ask {s.t.name}</span>
+                    <span className="block font-serif text-[17px] leading-[1.3] text-zinc-900 dark:text-stone-200">{s.q}</span>
+                    <span className="block font-serif italic text-[14px] leading-[1.3] text-slate-500 dark:text-stone-400">{s.t.name}</span>
                   </span>
                 </Link>
               </li>

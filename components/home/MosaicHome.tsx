@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { lastName } from "@/lib/thinker-names";
+import { eyebrow, ghostButton, smallCaps, solidButton } from "./parts";
 
 /* The home page: one great face made of every philosopher's portrait. Each tile is a portrait, picked
  * for how light or dark it is and washed with the colour of that spot on the face. A lens under the
@@ -41,7 +42,14 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
   });
 }
 
-export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) {
+export default function MosaicHome({
+  thinkers,
+  stats,
+}: {
+  thinkers: MosaicThinker[];
+  /** Counts for the title block, as the Thinkers index shows them. */
+  stats: readonly (readonly [number, string])[];
+}) {
   const router = useRouter();
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const tipRef = useRef<HTMLDivElement>(null);
@@ -89,12 +97,15 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
       // Same rule as the `spread` variant in globals.css, so text and face agree.
       const narrow = !window.matchMedia(SPREAD).matches;
       if (narrow) {
-        const faceH = H * 0.62;
-        cell = Math.max(7, Math.round(faceH / 52));
-        cols = Math.floor(Math.min(faceH * 0.78, W) / cell);
+        // Fit the face in the room between the title and the name below it.
+        const top = (headRef.current?.getBoundingClientRect().bottom ?? r.top + H * 0.2) - r.top + 16;
+        const bottom = (footRef.current?.getBoundingClientRect().top ?? r.top + H * 0.82) - r.top - 16;
+        const faceH = Math.max(H * 0.3, bottom - top);
+        cell = Math.max(6, Math.round(faceH / 52));
+        cols = Math.floor(Math.min(faceH * 0.78, W - 16) / cell);
         rows = Math.floor(faceH / (cell * 1.25));
         ox = (W - cols * cell) / 2;
-        oy = H * 0.2;
+        oy = top + (faceH - rows * cell * 1.25) / 2;
       } else {
         // Fit the face in the room right of the text column.
         const textRight = Math.max(
@@ -300,16 +311,26 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
   const call = lastName(face.t);
 
   return (
-    <section aria-label="Made of each other" className="relative h-page overflow-hidden bg-[#fafaf9] text-zinc-950 dark:bg-[#0c0a09] dark:text-stone-100">
+    <section aria-label="Made of each other" className="relative h-page overflow-hidden text-zinc-950 dark:text-stone-100">
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full touch-none" />
 
       <div ref={headRef} className="pointer-events-none absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto top-[clamp(1.25rem,7vh,5rem)] spread:w-[min(34rem,40vw)]">
-        <h1 className="m-0 font-serif font-medium text-[clamp(2.3rem,5.4vw,5.8rem)] leading-[0.95] tracking-[-0.03em]">
+        <p className={`m-0 ${eyebrow}`}>The Living Manuscript</p>
+        <h1 className="mt-[clamp(0.75rem,1.6vh,1.25rem)] mb-0 font-serif italic font-medium text-[clamp(2.3rem,5vw,5.4rem)] leading-[0.94] tracking-[-0.03em]">
           Every face here is made of all the others
         </h1>
-        <p className="not-spread:hidden mt-5 mb-0 max-w-[30ch] font-serif text-[clamp(1.1rem,1.35vw,1.35rem)] leading-[1.45] text-zinc-600 dark:text-stone-400">
-          This is {call}, set with the portraits of {tiles.length} philosophers. Move over the face to look closer.
+        <p className="not-spread:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
+          A map of Western philosophy: who taught whom, and what they argued about. This is {call}, set with the
+          portraits of {tiles.length} philosophers. Move over the face to look closer.
         </p>
+        <dl className="not-spread:hidden mt-[clamp(1.25rem,3vh,2rem)] mb-0 flex gap-[clamp(24px,2.6vw,44px)]">
+          {stats.map(([n, label]) => (
+            <div key={label} className="flex flex-col-reverse gap-1.5">
+              <dt className={smallCaps}>{label}</dt>
+              <dd className="m-0 font-serif italic text-[clamp(30px,2.6vw,44px)] leading-none">{n}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
 
       <div ref={footRef} className="absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto bottom-[clamp(1.25rem,7vh,4rem)] spread:w-[min(30rem,40vw)]">
@@ -321,12 +342,14 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
             &ldquo;{face.t.hookQuote}&rdquo;
           </p>
         )}
-        <Link
-          href={`/philosophers/${face.t.slug}`}
-          className="mt-5 inline-flex items-center min-h-[46px] px-[1.4rem] rounded-full bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950 font-sans text-sm no-underline transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:bg-zinc-800 dark:hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
-        >
-          Read about {call}
-        </Link>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link href={`/philosophers/${face.t.slug}`} className={solidButton}>
+            Read about {call}
+          </Link>
+          <Link href="/network" className={`${ghostButton} not-spread:hidden`}>
+            Walk the network
+          </Link>
+        </div>
         <div className="mt-5 flex gap-1.5" role="group" aria-label="Choose a face">
           {faces.map((f, i) => (
             <button
@@ -335,7 +358,7 @@ export default function MosaicHome({ thinkers }: { thinkers: MosaicThinker[] }) 
               aria-label={f.t.name}
               aria-pressed={i === fi}
               onClick={() => pickRef.current(i)}
-              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-stone-200 dark:bg-stone-800 p-0 cursor-pointer transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100 ${i === fi ? "opacity-100 border-zinc-950 dark:border-stone-100" : "opacity-60 border-transparent hover:opacity-90"}`}
+              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-zinc-900 p-0 cursor-pointer shadow-[0_0_0_1px_rgba(9,9,11,0.1)] transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300 ${i === fi ? "opacity-100 border-stone-50 dark:border-stone-900 ring-1 ring-zinc-950 dark:ring-stone-100" : "opacity-60 border-transparent hover:opacity-90"}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img(f.t.avatarUrl, 96)} alt="" className="size-full object-cover" />

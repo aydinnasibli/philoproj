@@ -122,17 +122,27 @@ export default async function HomePage() {
     members: s.philosophers.map(face),
   }));
 
+  const born = nodes.map((n) => n.birthYear).filter(Boolean);
+  const died = nodes.map((n) => n.deathYear).filter(Boolean);
+  const stats = [
+    [nodes.length, "Thinkers"],
+    [schools.length, "Schools"],
+    [born.length && died.length ? Math.round((Math.max(...died) - Math.min(...born)) / 100) : 0, "Centuries"],
+  ] as const;
+
   const askable = [...nodes].sort((a, b) => a.name.localeCompare(b.name)).map(face);
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }} />
-      <MosaicHome thinkers={thinkers} />
+      <MosaicHome thinkers={thinkers} stats={stats} />
 
       <TodayThinker thinkers={today} />
 
       <HomeSection
         id="eras"
+        numeral="I"
+        kicker="The eras"
         title="Twenty-six centuries, one conversation"
         lede={
           <>
@@ -152,7 +162,8 @@ export default async function HomePage() {
       {paths.length > 0 && (
         <HomeSection
           id="paths"
-          tone="sheet"
+          numeral="II"
+          kicker="Guided study"
           title="Start with a path"
           lede="Guided routes through a question or a tradition, a few thinkers at a time, with short readings between them."
           links={[{ href: "/paths", label: "All paths" }]}
@@ -164,6 +175,8 @@ export default async function HomePage() {
       {books.length > 0 && (
         <HomeSection
           id="library"
+          numeral="III"
+          kicker="The library"
           title="Read the books themselves"
           lede={
             <>
@@ -179,7 +192,8 @@ export default async function HomePage() {
       {schoolItems.length > 0 && (
         <HomeSection
           id="schools"
-          tone="sheet"
+          numeral="IV"
+          kicker="Schools"
           title="Schools of thought"
           lede={<>{schoolItems.length} movements, from {schoolItems[0].title.replace(/^The /, "the ")} to {schoolItems.at(-1)!.title}.</>}
           links={[{ href: "/schools", label: "All schools" }]}
@@ -190,6 +204,8 @@ export default async function HomePage() {
 
       <HomeSection
         id="ask"
+        numeral="V"
+        kicker="Dialogue"
         title="Ask them yourself"
         lede="Choose a thinker and put a question to them. An AI answers in their voice, drawing on what they wrote."
       >
