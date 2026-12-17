@@ -131,22 +131,14 @@ export type LineageNode = PhilosopherNode & {
   deathYear: number;
 };
 
-export type SchoolListItem = {
-  _id: string;
-  title: string;
-  slug: string;
-  eraRange: string;
-  description: string;
-  philosopherPreview: { _id: string; name: string }[];
-  philosopherCount: number;
-};
-
 export type SchoolWithPhilosophers = {
   _id: string;
   title: string;
   slug: string;
   eraRange: string;
   startYear?: number;
+  /** The tradition most of its thinkers belong to ("Western", "Chinese", "Indian"…), from their eras. */
+  tradition: string;
   tagline?: string;
   networkX?: number;
   networkY?: number;
@@ -177,7 +169,15 @@ export type LearningPathStep = {
   title: string;
   description: string;
   type: "philosopher" | "school" | "reading";
-  philosopher?: { _id: string; name: string; slug: string; avatarUrl: string };
+  philosopher?: {
+    _id: string;
+    name: string;
+    slug: string;
+    avatarUrl: string;
+    hookQuote: string;
+    birthYear?: number;
+    deathYear?: number;
+  };
   school?: { _id: string; title: string; slug: string };
   readingContent?: string;
 };

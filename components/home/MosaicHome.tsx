@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { lastName } from "@/lib/thinker-names";
 import { eyebrow, ghostButton, smallCaps, solidButton } from "./parts";
 
@@ -55,6 +55,7 @@ export default function MosaicHome({
   const tipRef = useRef<HTMLDivElement>(null);
   const headRef = useRef<HTMLDivElement>(null);
   const footRef = useRef<HTMLDivElement>(null);
+  const colRef = useRef<HTMLDivElement>(null);
   const pickRef = useRef<(i: number) => void>(() => {});
   const faces = FACES.flatMap((f) => {
     const t = thinkers.find((x) => x.slug === f.slug);
@@ -307,6 +308,29 @@ export default function MosaicHome({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Drop the extras one by one until the column fits the screen. Watches the section (whose size the text can't
+  // change), so hiding things can't set it off again.
+  useLayoutEffect(() => {
+    const col = colRef.current;
+    const sec = col?.parentElement;
+    if (!col || !sec) return;
+    const fit = () => {
+      const steps = ["noquote", "nodesc", "nostats"];
+      steps.forEach((k) => delete col.dataset[k]);
+      for (const k of steps) {
+        // The name block may use up to half the bottom margin before anything is dropped.
+        const room = col.getBoundingClientRect().bottom - parseFloat(getComputedStyle(col).paddingBottom) / 2;
+        if ((footRef.current?.getBoundingClientRect().bottom ?? 0) <= room + 1) break;
+        col.dataset[k] = "";
+      }
+    };
+    fit();
+    void document.fonts?.ready.then(fit);
+    const ro = new ResizeObserver(fit);
+    ro.observe(sec);
+    return () => ro.disconnect();
+  }, [fi]);
+
   if (!face) return null;
   const call = lastName(face.t);
 
@@ -314,56 +338,60 @@ export default function MosaicHome({
     <section aria-label="Made of each other" className="relative h-page overflow-hidden text-zinc-950 dark:text-stone-100">
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 size-full touch-none" />
 
-      <div ref={headRef} className="pointer-events-none absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto top-[clamp(1.25rem,7vh,5rem)] spread:w-[min(34rem,40vw)]">
-        <p className={`m-0 ${eyebrow}`}>The Living Manuscript</p>
-        <h1 className="mt-[clamp(0.75rem,1.6vh,1.25rem)] mb-0 font-serif italic font-medium text-[clamp(2.3rem,5vw,5.4rem)] leading-[0.94] tracking-[-0.03em]">
-          Every face here is made of all the others
-        </h1>
-        <p className="not-spread:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
-          A map of the world’s philosophy: who taught whom, and what they argued about. This is {call}, set with the
-          portraits of {tiles.length} philosophers. Move over the face to look closer.
-        </p>
-        <dl className="not-spread:hidden mt-[clamp(1.25rem,3vh,2rem)] mb-0 flex gap-[clamp(24px,2.6vw,44px)]">
-          {stats.map(([n, label]) => (
-            <div key={label} className="flex flex-col-reverse gap-1.5">
-              <dt className={smallCaps}>{label}</dt>
-              <dd className="m-0 font-serif italic text-[clamp(30px,2.6vw,44px)] leading-none">{n}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-
-      <div ref={footRef} className="absolute left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] spread:right-auto bottom-[clamp(1.25rem,7vh,4rem)] spread:w-[min(30rem,40vw)]">
-        <p className="m-0 font-serif italic font-medium text-[clamp(2rem,3.2vw,3.2rem)] leading-none" aria-live="polite">
-          {face.t.name}
-        </p>
-        {face.t.hookQuote && (
-          <p className="not-spread:hidden mt-3 mb-0 max-w-[32ch] font-serif italic text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.4] text-zinc-700 dark:text-stone-300">
-            &ldquo;{face.t.hookQuote}&rdquo;
+      {/* Title above, name below, in one column so they can never overlap; where they don't fit, the quote, then
+          the description, then the counts give way. */}
+      <div ref={colRef} className="group/col pointer-events-none absolute inset-y-0 left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] flex flex-col justify-between gap-6 pt-[clamp(1.25rem,7vh,5rem)] pb-[clamp(1.25rem,7vh,4rem)] spread:right-auto spread:w-[min(34rem,40vw)]">
+        <div ref={headRef}>
+          <p className={`m-0 ${eyebrow}`}>The Living Manuscript</p>
+          <h1 className="mt-[clamp(0.75rem,1.6vh,1.25rem)] mb-0 font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
+            Every face here is made of all the others
+          </h1>
+          <p className="not-spread:hidden group-data-nodesc/col:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
+            A map of the world’s philosophy: who taught whom, and what they argued about. This is {call}, set with the
+            portraits of {tiles.length} philosophers. Move over the face to look closer.
           </p>
-        )}
-        <div className="mt-5 flex flex-wrap gap-3">
-          <Link href={`/philosophers/${face.t.slug}`} className={solidButton}>
-            Read about {call}
-          </Link>
-          <Link href="/network" className={`${ghostButton} not-spread:hidden`}>
-            Walk the network
-          </Link>
+          <dl className="not-spread:hidden group-data-nostats/col:hidden mt-[clamp(1.25rem,3vh,2rem)] mb-0 flex gap-[clamp(24px,2.6vw,44px)]">
+            {stats.map(([n, label]) => (
+              <div key={label} className="flex flex-col-reverse gap-1.5">
+                <dt className={smallCaps}>{label}</dt>
+                <dd className="m-0 font-serif italic text-[clamp(30px,2.6vw,44px)] leading-none">{n}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-        <div className="mt-5 flex gap-1.5" role="group" aria-label="Choose a face">
-          {faces.map((f, i) => (
-            <button
-              key={f.slug}
-              type="button"
-              aria-label={f.t.name}
-              aria-pressed={i === fi}
-              onClick={() => pickRef.current(i)}
-              className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-zinc-900 p-0 cursor-pointer shadow-[0_0_0_1px_rgba(9,9,11,0.1)] transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300 ${i === fi ? "opacity-100 border-stone-50 dark:border-stone-900 ring-1 ring-zinc-950 dark:ring-stone-100" : "opacity-60 border-transparent hover:opacity-90"}`}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img(f.t.avatarUrl, 96)} alt="" className="size-full object-cover" />
-            </button>
-          ))}
+
+        <div ref={footRef} className="pointer-events-auto spread:max-w-[30rem]">
+          <p className="m-0 font-serif italic font-medium text-[clamp(2rem,3.2vw,3.2rem)] leading-none" aria-live="polite">
+            {face.t.name}
+          </p>
+          {face.t.hookQuote && (
+            <p className="not-spread:hidden group-data-noquote/col:hidden mt-3 mb-0 max-w-[32ch] font-serif italic text-[clamp(1.05rem,1.25vw,1.25rem)] leading-[1.4] text-zinc-700 dark:text-stone-300">
+              &ldquo;{face.t.hookQuote}&rdquo;
+            </p>
+          )}
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href={`/philosophers/${face.t.slug}`} className={solidButton}>
+              Read about {call}
+            </Link>
+            <Link href="/network" className={`${ghostButton} not-spread:hidden`}>
+              Walk the network
+            </Link>
+          </div>
+          <div className="mt-5 flex gap-1.5" role="group" aria-label="Choose a face">
+            {faces.map((f, i) => (
+              <button
+                key={f.slug}
+                type="button"
+                aria-label={f.t.name}
+                aria-pressed={i === fi}
+                onClick={() => pickRef.current(i)}
+                className={`relative size-11 shrink-0 overflow-hidden rounded-full border-2 bg-zinc-900 p-0 cursor-pointer shadow-[0_0_0_1px_rgba(9,9,11,0.1)] transition-[opacity,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300 ${i === fi ? "opacity-100 border-stone-50 dark:border-stone-900 ring-1 ring-zinc-950 dark:ring-stone-100" : "opacity-60 border-transparent hover:opacity-90"}`}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={img(f.t.avatarUrl, 96)} alt="" className="size-full object-cover" />
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 

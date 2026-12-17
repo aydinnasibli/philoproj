@@ -36,24 +36,23 @@ export default function CookieConsent() {
     <div
       role="region"
       aria-label="Cookie consent"
-      className="fixed inset-x-3 z-[60] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-5 md:left-auto md:right-5 md:max-w-sm bg-stone-50 dark:bg-stone-900 border border-zinc-950/10 dark:border-stone-100/10 shadow-lg rounded-sm p-4"
+      className="fixed inset-x-3 z-[60] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-4 md:left-auto md:right-4 md:flex md:max-w-[34rem] md:items-center md:gap-4 md:py-2.5 md:pr-2.5 md:pl-4 bg-stone-50 dark:bg-stone-900 border border-zinc-950/10 dark:border-stone-100/10 shadow-lg rounded-sm p-4"
     >
-      <p className="font-sans text-sm leading-relaxed text-zinc-800 dark:text-stone-300 m-0">
-        We use cookies to understand how people use the site, so we can improve it. You can say no — the site works the
-        same either way.
+      <p className="font-sans text-sm leading-relaxed md:leading-snug md:text-[13px] text-zinc-800 dark:text-stone-300 m-0">
+        We use cookies to see how the site is used. It works the same if you say no.
       </p>
-      <div className="flex gap-2 mt-3">
+      <div className="flex gap-2 mt-3 md:mt-0 md:flex-none">
         <button
           type="button"
           onClick={() => choose(true)}
-          className="min-h-11 flex-1 px-4 font-sans text-sm font-medium bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950 rounded-sm cursor-pointer hover:bg-zinc-800 dark:hover:bg-white transition-colors"
+          className="min-h-11 flex-1 md:flex-none px-4 font-sans text-sm font-medium bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-zinc-950 rounded-sm cursor-pointer hover:bg-zinc-800 dark:hover:bg-white transition-colors"
         >
           Accept
         </button>
         <button
           type="button"
           onClick={() => choose(false)}
-          className="min-h-11 flex-1 px-4 font-sans text-sm font-medium border border-zinc-950/20 dark:border-stone-100/20 text-zinc-900 dark:text-stone-200 rounded-sm cursor-pointer hover:bg-zinc-950/5 dark:hover:bg-stone-100/5 transition-colors"
+          className="min-h-11 flex-1 md:flex-none px-4 font-sans text-sm font-medium border border-zinc-950/20 dark:border-stone-100/20 text-zinc-900 dark:text-stone-200 rounded-sm cursor-pointer hover:bg-zinc-950/5 dark:hover:bg-stone-100/5 transition-colors"
         >
           Decline
         </button>

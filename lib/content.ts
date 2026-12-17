@@ -16,7 +16,6 @@ import type {
   PhilosopherListItem,
   ReaderChapter,
   ReaderText,
-  SchoolListItem,
   SchoolWithPhilosophers,
   ThinkerIndexItem,
 } from "@/lib/types";
@@ -526,9 +525,11 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
         coreBranch: t.philosophers.coreBranch,
         birthYear: t.philosophers.birthYear,
         deathYear: t.philosophers.deathYear,
+        tradition: t.eras.tradition,
       })
       .from(t.schoolMembers)
       .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.schoolMembers.philosopherId), published(t.philosophers.status)))
+      .leftJoin(t.eras, eq(t.eras.id, t.philosophers.eraId))
       .where(inArray(t.schoolMembers.schoolId, ids))
       .orderBy(asc(t.schoolMembers.position)),
     db
@@ -548,7 +549,12 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
 
   const members = new Map<string, PhilosopherRef[]>();
   const keyThinkers = new Map<string, PhilosopherRef[]>();
+  const traditions = new Map<string, Map<string, number>>();
   for (const m of memberRows) {
+    const counts = traditions.get(m.schoolId) ?? new Map<string, number>();
+    const tradition = m.tradition ?? MAIN_TRADITION;
+    counts.set(tradition, (counts.get(tradition) ?? 0) + 1);
+    traditions.set(m.schoolId, counts);
     const ref = {
       _id: m.id,
       name: m.name,
@@ -575,6 +581,7 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
     slug: s.slug,
     eraRange: s.eraRange,
     startYear: s.startYear ?? undefined,
+    tradition: [...(traditions.get(s.id) ?? [])].sort((a, b) => b[1] - a[1])[0]?.[0] ?? MAIN_TRADITION,
     tagline: s.tagline || undefined,
     networkX: s.networkX ?? undefined,
     networkY: s.networkY ?? undefined,
@@ -638,22 +645,6 @@ export async function getSchoolBySlug(slug: string): Promise<SchoolWithPhilosoph
   return school ?? null;
 }
 
-export async function getSchoolsList(): Promise<SchoolListItem[]> {
-  "use cache";
-  cacheLife("weeks");
-  cacheTag(CONTENT_TAGS.schools, CONTENT_TAGS.philosophers);
-  const schools = await loadSchools();
-  return schools.map((s) => ({
-    _id: s._id,
-    title: s.title,
-    slug: s.slug,
-    eraRange: s.eraRange,
-    description: s.description,
-    philosopherPreview: s.philosophers.slice(0, 3).map((p) => ({ _id: p._id, name: p.name })),
-    philosopherCount: s.philosophers.length,
-  }));
-}
-
 /* ── Learning paths ────────────────────────────────────────────────────── */
 
 export async function getLearningPaths(): Promise<LearningPathListItem[]> {
@@ -712,6 +703,9 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
       philosopherName: t.philosophers.name,
       philosopherSlug: t.philosophers.slug,
       philosopherAvatar: t.philosophers.avatarUrl,
+      philosopherQuote: t.philosophers.hookQuote,
+      philosopherBorn: t.philosophers.birthYear,
+      philosopherDied: t.philosophers.deathYear,
       schoolId: t.schools.id,
       schoolTitle: t.schools.title,
       schoolSlug: t.schools.slug,
@@ -740,7 +734,15 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
         description: s.description,
         type: s.type,
         philosopher: s.philosopherId
-          ? { _id: s.philosopherId, name: s.philosopherName!, slug: s.philosopherSlug!, avatarUrl: s.philosopherAvatar ?? "" }
+          ? {
+              _id: s.philosopherId,
+              name: s.philosopherName!,
+              slug: s.philosopherSlug!,
+              avatarUrl: s.philosopherAvatar ?? "",
+              hookQuote: s.philosopherQuote ?? "",
+              birthYear: s.philosopherBorn ?? undefined,
+              deathYear: s.philosopherDied ?? undefined,
+            }
           : undefined,
         school: s.schoolId ? { _id: s.schoolId, title: s.schoolTitle!, slug: s.schoolSlug! } : undefined,
         readingContent: s.readingContent || undefined,

@@ -290,7 +290,7 @@ export default async function PhilosopherPage({ params }: Props) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
-      <ViewTracker philosopherId={p._id} slug={p.slug} />
+      <ViewTracker philosopherId={p._id} slug={p.slug} name={p.name} />
 
       <div className="tp page-container">
         <div className="tp-top">

@@ -1,6 +1,7 @@
-import { getSchoolBySlug, getSchoolSlugs } from "@/lib/content";
+import { getSchoolBySlug, getSchoolSlugs, getSchoolsWithPhilosophers } from "@/lib/content";
 import { safeJsonLd } from "@/lib/json-ld";
 import SchoolDetail from "@/components/schools/SchoolDetail";
+import { toPlate, toRoman } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
@@ -40,8 +41,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function SchoolPage({ params }: Props) {
   const { slug } = await params;
-  const school = await getSchoolBySlug(slug);
+  const [school, all] = await Promise.all([getSchoolBySlug(slug), getSchoolsWithPhilosophers()]);
   if (!school) notFound();
+
+  // Plate numbers follow the Schools index: every school in order of founding.
+  const numerals = Object.fromEntries(all.map((s, i) => [s.slug, toRoman(i + 1)]));
+  const bySlug = new Map(all.map((s) => [s.slug, s]));
+  const plates = (refs: { slug: string }[]) => refs.flatMap((r) => { const s = bySlug.get(r.slug); return s ? [toPlate(s)] : []; });
+  const at = all.findIndex((s) => s.slug === school.slug);
+  const neighbour = (i: number) => (all[i] ? { slug: all[i].slug, title: all[i].title, numeral: toRoman(i + 1) } : undefined);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -77,7 +85,15 @@ export default async function SchoolPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }}
       />
-      <SchoolDetail school={school} />
+      <SchoolDetail
+        school={school}
+        numeral={numerals[school.slug] ?? ""}
+        parents={plates(school.influencedBy)}
+        heirs={plates(school.influencedTo)}
+        numerals={numerals}
+        prev={at > 0 ? neighbour(at - 1) : undefined}
+        next={at >= 0 ? neighbour(at + 1) : undefined}
+      />
     </>
   );
 }

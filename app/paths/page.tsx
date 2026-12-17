@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getLearningPaths } from "@/lib/content";
-import PathCard from "@/components/paths/PathCard";
+import { getLearningPathBySlug, getLearningPaths } from "@/lib/content";
+import PathStrip from "@/components/paths/PathStrip";
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 
@@ -17,19 +17,18 @@ export const metadata: Metadata = {
 };
 
 export default async function PathsPage() {
-  const paths = await getLearningPaths();
+  const list = await getLearningPaths();
+  const paths = (await Promise.all(list.map((p) => getLearningPathBySlug(p.slug)))).filter((p) => p !== null);
 
   return (
-    <div className="max-w-[1100px] mx-auto px-4 md:px-10 pt-8 md:pt-16 pb-12">
+    <div className="min-h-page page-container pt-[clamp(32px,6vh,72px)] pb-24">
       <header className="mb-10">
-        <p className="font-cinzel text-[0.65rem] tracking-widest uppercase text-slate-500 dark:text-stone-400 mb-2">
-          Guided Study
-        </p>
-        <h1 className="font-serif italic font-medium text-zinc-950 dark:text-stone-100 tracking-[-0.02em] text-[clamp(2.5rem,6vw,4rem)] leading-[0.95] mb-4">
+        <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">The Living Manuscript · Paths</div>
+        <h1 className="font-serif italic font-medium text-[clamp(52px,6vw,104px)] leading-[0.92] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 mt-[18px] mb-5">
           Learning Paths
         </h1>
-        <p className="font-sans text-base text-slate-500 dark:text-stone-400 max-w-[60ch]">
-          Curated journeys through connected philosophers and schools of thought. Each path guides you step by step through a philosophical question or tradition.
+        <p className="m-0 font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.55] text-zinc-700 dark:text-stone-300 max-w-[56ch]">
+          Short journeys through thinkers who answered each other. Read them in order: each station takes a few minutes, and the last one shows where the argument ended up.
         </p>
       </header>
 
@@ -61,9 +60,9 @@ export default async function PathsPage() {
           </div>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {paths.map((path, i) => (
-            <PathCard key={path._id} path={path} index={i} />
+        <div className="grid gap-[22px]">
+          {paths.map((path) => (
+            <PathStrip key={path._id} path={path} />
           ))}
         </div>
       )}

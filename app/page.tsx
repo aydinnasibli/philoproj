@@ -12,7 +12,9 @@ import TodayThinker, { type TodayLink } from "@/components/home/TodayThinker";
 import EraStrata, { type EraStrataItem } from "@/components/home/EraStrata";
 import PathList, { type HomePath } from "@/components/home/PathList";
 import Bookshelf from "@/components/home/Bookshelf";
-import SchoolIndex from "@/components/home/SchoolIndex";
+import SchoolPlates from "@/components/home/SchoolPlates";
+import ContinueRow from "@/components/home/ContinueRow";
+import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
 import { safeJsonLd } from "@/lib/json-ld";
 
@@ -144,16 +146,6 @@ export default async function HomePage() {
   });
   const first = byBirth[0];
 
-  const schoolItems = schools.map((s) => ({
-    slug: s.slug,
-    title: s.title,
-    eraRange: s.eraRange,
-    tagline: s.tagline ?? "",
-    startYear: s.startYear ?? 0,
-    coreIdeas: s.coreIdeas.slice(0, 3),
-    ledTo: s.influencedTo.map((l) => l.slug),
-    members: s.philosophers.map(face),
-  }));
 
   const born = nodes.map((n) => n.birthYear).filter(Boolean);
   const died = nodes.map((n) => n.deathYear).filter(Boolean);
@@ -167,10 +159,13 @@ export default async function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }} />
       <MosaicHome thinkers={thinkers} stats={stats} />
+      <ContinueRow books={books} faces={nodes.map((n) => ({ slug: n.slug, avatarUrl: n.avatarUrl }))} />
+
+      <TodayThinker thinkers={today} numeral="I" />
 
       <HomeSection
         id="eras"
-        numeral="I"
+        numeral="II"
         kicker="The eras"
         title="Twenty-six centuries, in layers"
         lede={
@@ -188,8 +183,6 @@ export default async function HomePage() {
       >
         <EraStrata eras={strata} />
       </HomeSection>
-
-      <TodayThinker thinkers={today} numeral="II" />
 
       {paths.length > 0 && (
         <HomeSection
@@ -221,18 +214,28 @@ export default async function HomePage() {
         </HomeSection>
       )}
 
-      {schoolItems.length > 0 && (
+      {schools.length > 0 && (
         <HomeSection
           id="schools"
           numeral="V"
           kicker="Schools"
           title="Schools of thought"
-          lede={<>{schoolItems.length} movements, set out by descent: each school sits one row below the latest school it grew out of, so a line of teaching reads straight down the page.</>}
-          links={[{ href: "/schools", label: "All schools" }]}
+          lede={
+            <>
+              {schools.length} movements from every tradition, each drawn as a plate of its own thinkers. Here are the
+              largest; open one to read what its thinkers held and where it led.
+            </>
+          }
+          links={[
+            { href: "/schools", label: `All ${schools.length} schools` },
+            { href: "/lineage", label: "The whole family tree" },
+          ]}
         >
-          <SchoolIndex schools={schoolItems} />
+          <SchoolPlates schools={schools} />
         </HomeSection>
       )}
+
+      <WhereNext slugs={nodes.map((n) => n.slug)} />
     </>
   );
 }

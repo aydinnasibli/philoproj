@@ -1,4 +1,5 @@
-import { getLearningPathBySlug, getLearningPathSlugs } from "@/lib/content";
+import { getLearningPathBySlug, getLearningPathSlugs, getSchoolsWithPhilosophers } from "@/lib/content";
+import { toPlate, type PlateSchool } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";
@@ -40,8 +41,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function LearningPathPage({ params }: Props) {
   const { slug } = await params;
-  const path = await getLearningPathBySlug(slug);
+  const [path, all] = await Promise.all([getLearningPathBySlug(slug), getSchoolsWithPhilosophers()]);
   if (!path) notFound();
+
+  const visited = new Set(path.steps.flatMap((s) => (s.school ? [s.school.slug] : [])));
+  const schools: Record<string, PlateSchool> = Object.fromEntries(all.filter((s) => visited.has(s.slug)).map((s) => [s.slug, toPlate(s)]));
 
   const { userId } = await auth();
   const isAuthenticated = Boolean(userId);
@@ -50,8 +54,6 @@ export default async function LearningPathPage({ params }: Props) {
     : { completedSteps: [] };
 
   return (
-    <div className="px-4 md:px-10 pt-8 md:pt-16 pb-12">
-      <PathDetail path={path} completedSteps={completedSteps} isAuthenticated={isAuthenticated} />
-    </div>
+    <PathDetail path={path} schools={schools} completedSteps={completedSteps} isAuthenticated={isAuthenticated} />
   );
 }
