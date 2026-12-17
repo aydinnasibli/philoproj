@@ -136,7 +136,6 @@ export default async function HomePage() {
     return [{
       slug: e.slug,
       title: e.title,
-      short: e.title.replace(/^The\s+/, "").replace(/\s+Philosophy$/, "").replace(/\s*&\s*Roman$/, ""),
       tradition: e.tradition,
       start: e.startYear,
       end: e.endYear,
@@ -179,8 +178,9 @@ export default async function HomePage() {
         title="Twenty-six centuries, in layers"
         lede={
           <>
-            Each era is a sheet laid on the one before, at the height of its date, so the gaps between them are real
-            time. All {nodes.length} thinkers{first ? <>, from {first.name},</> : null} stand on their era.
+            Each era is a volume as thick as it lasted, laid on the pile in the order it began, with its thinkers
+            printed on its cover. Scroll to stack all {nodes.length} of them{first ? <>, from {first.name}</> : null} to
+            our own century.
           </>
         }
         links={[
