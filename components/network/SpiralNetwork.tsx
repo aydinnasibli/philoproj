@@ -25,8 +25,11 @@ const B = Math.log(K) / (2 * Math.PI);
 /** Smoothing of the travel, in ms (time to cover about two thirds of the way to the target). */
 const EASE_MS = 140;
 
-const LINK_ALPHA: Record<Strength, number> = { strong: 0.7, medium: 0.45, weak: 0.26 };
-const LINK_WIDTH: Record<Strength, number> = { strong: 1.3, medium: 1, weak: 0.8 };
+const RIBBON_ALPHA: Record<Strength, number> = { strong: 0.5, medium: 0.36, weak: 0.24 };
+/** A ribbon's width where it leaves the thinker in front, in px; it narrows to a point. */
+const RIBBON_WIDTH: Record<Strength, number> = { strong: 3.6, medium: 2.6, weak: 1.8 };
+const RIBBON_STEPS = 44;
+const LINK_GROW_MS = 650;
 
 const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
 function lifeYears(b: number, d: number): string {
@@ -147,6 +150,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
     let shownFront = -1;
     let dirty = true;
     let raf = 0;
+    let linkFocus = -1, linkStart = 0;
     let last = performance.now();
 
     // Portraits, made grey once when they arrive.
@@ -274,13 +278,16 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       const u1 = Math.min(layout.theta[N - 1] - thc + 0.5, Math.log(1.7) / B);
       ctx.lineWidth = 1;
       ctx.strokeStyle = muted;
+      // In pieces so each can fade on its own. Each piece ends exactly where the next begins: stepping
+      // by a float could stop one step short and leave a visible gap where the spiral is widest.
       for (let u = u0; u < u1; u += 0.25) {
         const [, , rho] = toScreen(u);
         ctx.globalAlpha = 0.55 * fadeOf(rho);
+        const end = Math.min(u + 0.25, u1), n = Math.max(1, Math.ceil((end - u) / 0.02));
         ctx.beginPath();
-        for (let v = u; v <= Math.min(u + 0.26, u1); v += 0.02) {
-          const [x, y] = toScreen(v);
-          if (v === u) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        for (let k = 0; k <= n; k++) {
+          const [x, y] = toScreen(u + ((end - u) * k) / n);
+          if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
         }
         ctx.stroke();
       }
@@ -296,18 +303,65 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       const related = new Set<number>([focus, ...links[focus].map((l) => l.to)]);
       const dimOthers = hover >= 0;
 
-      // The focus's connections, bowing toward the centre of the spiral.
+      // The focus's connections, as ribbons of ink. Each leaves the portrait's rim at its own spot,
+      // hair-thin, then those to older thinkers draw together toward the centre and fan out again,
+      // like a delta; those to younger thinkers arc gently along the inside of the arm. They grow
+      // out when the focus changes at rest.
+      const now = performance.now();
+      // Only a focus reached at rest grows in: while travelling, every passing thinker would restart it.
+      const travelling = Math.abs(target - c) > 0.02;
+      if (focus !== linkFocus) { linkFocus = focus; linkStart = travelling ? -Infinity : now; }
+      const grow = reduceMotion ? 1 : Math.min(1, (now - linkStart) / LINK_GROW_MS);
+      if (grow < 1) dirty = true;
+      const reach = 1 - (1 - grow) ** 3;
+      const fx = px[focus], fy = py[focus], rim = pm[focus] + 4;
+      const hubX = fx + (cx - fx) * 0.45, hubY = fy + (cy - fy) * 0.45;
+      ctx.fillStyle = ink;
       for (const l of links[focus]) {
-        const a = Math.min(pa[focus], pa[l.to]);
-        if (a < 0.03) continue;
-        const mx = (px[focus] + px[l.to]) / 2, my = (py[focus] + py[l.to]) / 2;
-        ctx.globalAlpha = LINK_ALPHA[l.strength] * a;
-        ctx.lineWidth = LINK_WIDTH[l.strength];
-        ctx.strokeStyle = ink;
+        const j = l.to, a0 = pa[focus], a1 = pa[j];
+        if (Math.max(a0, a1) < 0.03) continue;
+        // A thinker who has faded out (or left the screen) gets only a short stub pointing their way.
+        const gone = a1 < 0.12 || Math.hypot(px[j] - cx, py[j] - cy) > rhoStar * 1.25;
+        const span = gone ? 0.28 : 1;
+        const steps = Math.max(2, Math.round(RIBBON_STEPS * reach * span));
+        const past = j < focus;
+        const dx = px[j] - fx, dy = py[j] - fy, d = Math.hypot(dx, dy) || 1;
+        let h1x: number, h1y: number, h2x: number, h2y: number;
+        if (past) {
+          h1x = hubX; h1y = hubY;
+          h2x = px[j] + (cx - px[j]) * 0.3; h2y = py[j] + (cy - py[j]) * 0.3;
+        } else {
+          h1x = fx + dx / 3 + (cx - fx) * 0.12; h1y = fy + dy / 3 + (cy - fy) * 0.12;
+          h2x = fx + (dx * 2) / 3 + (cx - fx) * 0.12; h2y = fy + (dy * 2) / 3 + (cy - fy) * 0.12;
+        }
+        // Start on the rim, aimed between the trunk and the thinker, so the ribbons fan out like rays.
+        let ux = (h1x - fx) / (Math.hypot(h1x - fx, h1y - fy) || 1) + dx / d;
+        let uy = (h1y - fy) / (Math.hypot(h1x - fx, h1y - fy) || 1) + dy / d;
+        const ul = Math.hypot(ux, uy) || 1;
+        ux /= ul; uy /= ul;
+        const sx = fx + ux * rim, sy = fy + uy * rim;
+        const w0 = RIBBON_WIDTH[l.strength];
+        const left: number[] = [], right: number[] = [];
+        for (let k = 0; k <= steps; k++) {
+          const t = k / RIBBON_STEPS, m = 1 - t;
+          const x = m * m * m * sx + 3 * m * m * t * h1x + 3 * m * t * t * h2x + t * t * t * px[j];
+          const y = m * m * m * sy + 3 * m * m * t * h1y + 3 * m * t * t * h2y + t * t * t * py[j];
+          const tx = 3 * m * m * (h1x - sx) + 6 * m * t * (h2x - h1x) + 3 * t * t * (px[j] - h2x);
+          const ty = 3 * m * m * (h1y - sy) + 6 * m * t * (h2y - h1y) + 3 * t * t * (py[j] - h2y);
+          const tl = Math.hypot(tx, ty) || 1;
+          // Hair-thin at the rim, full width a little way out, then narrowing to the far end.
+          const swell = Math.min(1, t / 0.12);
+          const w = (w0 * swell * Math.max(0, 1 - t / span) ** 1.4 + (gone ? 0 : 0.5)) / 2;
+          left.push(x - (ty / tl) * w, y + (tx / tl) * w);
+          right.push(x + (ty / tl) * w, y - (tx / tl) * w);
+        }
+        ctx.globalAlpha = RIBBON_ALPHA[l.strength] * Math.max(a0, a1) * (gone ? 0.45 : 1);
         ctx.beginPath();
-        ctx.moveTo(px[focus], py[focus]);
-        ctx.quadraticCurveTo(cx + (mx - cx) * 0.5, cy + (my - cy) * 0.5, px[l.to], py[l.to]);
-        ctx.stroke();
+        ctx.moveTo(left[0], left[1]);
+        for (let k = 2; k < left.length; k += 2) ctx.lineTo(left[k], left[k + 1]);
+        for (let k = right.length - 2; k >= 0; k -= 2) ctx.lineTo(right[k], right[k + 1]);
+        ctx.closePath();
+        ctx.fill();
       }
 
       // Portraits, oldest (innermost) first so the nearer ones sit on top.
