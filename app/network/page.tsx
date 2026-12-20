@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/content";
 import SpiralNetwork from "@/components/network/SpiralNetwork";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Network";
 const DESCRIPTION =
   "Every thinker on one spiral, from the newest at the rim back to Thales at its heart. Travel back through time and see who shaped whom.";

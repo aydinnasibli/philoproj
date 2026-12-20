@@ -342,7 +342,7 @@ export default function MosaicHome({
           the description, then the counts give way. */}
       <div ref={colRef} className="group/col pointer-events-none absolute inset-y-0 left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] flex flex-col justify-between gap-6 pt-[clamp(1.25rem,7vh,5rem)] pb-[clamp(1.25rem,7vh,4rem)] spread:right-auto spread:w-[min(34rem,40vw)]">
         <div ref={headRef}>
-          <p className={`m-0 ${eyebrow}`}>The Living Manuscript</p>
+          <p className={`m-0 ${eyebrow}`}>Nousophia</p>
           <h1 className="mt-[clamp(0.75rem,1.6vh,1.25rem)] mb-0 font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
             Every face here is made of all the others
           </h1>

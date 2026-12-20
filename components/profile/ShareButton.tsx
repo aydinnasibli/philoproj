@@ -2,15 +2,14 @@
 
 import { useState, useCallback } from "react";
 import { Check, Share } from "lucide-react";
-
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
+import { SITE_URL as BASE } from "@/lib/site";
 
 export default function ShareButton({ slug, name, className }: { slug: string; name: string; className?: string }) {
   const [copied, setCopied] = useState(false);
 
   const handleShare = useCallback(async () => {
     const url = `${BASE}/philosophers/${slug}`;
-    const title = `${name} — The Living Manuscript`;
+    const title = `${name} — Nousophia`;
 
     if (navigator.share) {
       try {

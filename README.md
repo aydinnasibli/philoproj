@@ -1,4 +1,4 @@
-# The Living Manuscript
+# Nousophia
 
 An interactive map of the world’s philosophy: thinkers, schools, lineages and the connections between them.
 
@@ -30,7 +30,7 @@ Pull them from Vercel: `vercel env pull .env.local --environment=production`
 | `NEXT_PUBLIC_POSTHOG_HOST` | for analytics | `https://us.i.posthog.com` or `https://eu.i.posthog.com` |
 | `OPENAI_API_KEY`, `OPENAI_MODEL` | for dialogue | Model defaults to `gpt-4o-mini`. |
 | `CLERK_WEBHOOK_SIGNING_SECRET` | recommended | Clerk → Webhooks → endpoint `/api/webhooks/clerk` (events: `user.created`, `user.updated`, `user.deleted`). |
-| `NEXT_PUBLIC_SITE_URL` | recommended | Canonical URL, e.g. `https://thelivingmanuscript.com`. |
+| `NEXT_PUBLIC_SITE_URL` | recommended | Canonical URL, e.g. `https://www.nousophia.com`. |
 
 ## Admin access
 

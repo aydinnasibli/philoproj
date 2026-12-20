@@ -4,8 +4,7 @@ import SchoolDetail from "@/components/schools/SchoolDetail";
 import { toPlate, toRoman } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
+import { SITE_URL as BASE } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 

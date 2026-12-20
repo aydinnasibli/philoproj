@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { getLibrary } from "@/lib/content";
 import { readingTime } from "@/lib/reading-time";
 import LibraryCatalogue from "@/components/library/LibraryCatalogue";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const description = "Complete works of philosophy to read here, chapter by chapter, in public-domain translations.";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export default async function LibraryPage() {
     <div className="min-h-page page-container pt-[clamp(32px,6vh,72px)] pb-24">
       <header className="grid md:grid-cols-[minmax(0,1fr)_auto] items-end gap-x-12 gap-y-4">
         <div>
-          <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">The Living Manuscript · Library</div>
+          <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">Nousophia · Library</div>
           <h1 className="font-serif italic font-medium text-[clamp(52px,6vw,104px)] leading-[0.92] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 mt-[18px] mb-5">
             The Library
           </h1>

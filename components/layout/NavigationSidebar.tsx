@@ -6,6 +6,7 @@ import { useState, useCallback, useRef, useEffect, useSyncExternalStore, type Re
 import { createPortal } from "react-dom";
 import { SignInButton, UserButton, useAuth } from "@clerk/nextjs";
 import { useTheme } from "next-themes";
+import { PushMark } from "@/components/brand/Marks";
 
 const noop = () => () => {};
 const yes = () => true;
@@ -101,9 +102,9 @@ function Seal({ small = false }: { small?: boolean }) {
   return (
     <span
       aria-hidden="true"
-      className={`grid place-items-center rounded-full border border-zinc-950/22 dark:border-stone-100/22 shadow-[inset_0_0_0_3px_var(--color-stone-50),inset_0_0_0_4px_rgba(9,9,11,.12)] dark:shadow-[inset_0_0_0_3px_var(--color-stone-900),inset_0_0_0_4px_rgba(245,245,244,.12)] font-serif italic font-medium leading-none text-zinc-950 dark:text-stone-100 pb-0.5 ${small ? "size-[34px] text-[17px]" : "size-11 text-[22px]"}`}
+      className={`grid place-items-center rounded-full bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-stone-900 ${small ? "size-[34px]" : "size-11"}`}
     >
-      M
+      <PushMark size={small ? 26 : 34} variant="small" />
     </span>
   );
 }
@@ -205,7 +206,7 @@ export default function NavigationSidebar() {
         style={{ viewTransitionName: "site-sidebar" }}
         className="animate-fade-in hidden md:flex fixed left-0 top-0 bottom-0 w-20 overflow-y-auto overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden bg-stone-50 dark:bg-stone-900 border-r border-zinc-950/7 dark:border-stone-100/8 flex-col items-center py-[22px] z-40"
       >
-        <Link href="/" aria-label="The Living Manuscript, home" title="The Living Manuscript" className={`no-underline shrink-0 rounded-full ${focusRing}`}>
+        <Link href="/" aria-label="Nousophia, home" title="Nousophia" className={`no-underline shrink-0 rounded-full ${focusRing}`}>
           <Seal />
         </Link>
 
@@ -260,9 +261,9 @@ export default function NavigationSidebar() {
         style={{ viewTransitionName: "site-header" }}
         className="fixed top-0 inset-x-0 md:hidden z-50 flex items-center justify-between pl-3.5 pr-3 pb-1.5 pt-[max(6px,env(safe-area-inset-top))] bg-stone-50/96 dark:bg-stone-900/96 backdrop-blur-sm border-b border-zinc-950/7 dark:border-stone-100/8"
       >
-        <Link href="/" aria-label="The Living Manuscript, home" className={`no-underline flex items-center gap-2.5 h-11 rounded-full ${focusRing}`}>
+        <Link href="/" aria-label="Nousophia, home" className={`no-underline flex items-center gap-2.5 h-11 rounded-full ${focusRing}`}>
           <Seal small />
-          <span className="font-cinzel text-[10px] tracking-[0.14em] uppercase text-zinc-700 dark:text-stone-300">The Living Manuscript</span>
+          <span className="font-cinzel text-[10px] tracking-[0.14em] uppercase text-zinc-700 dark:text-stone-300">Nousophia</span>
         </Link>
         <div className="flex items-center gap-1.5">
           <ThemeButton isDark={isDark} onToggle={toggleTheme} className="size-10" />

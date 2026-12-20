@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { getEras, getThinkerIndex } from "@/lib/content";
 import ThinkerGallery, { type GalleryEra } from "@/components/archive/ThinkerGallery";
 import { safeJsonLd } from "@/lib/json-ld";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Philosophers";
 const DESCRIPTION =
   "Every thinker in the world’s philosophical traditions, era by era — from Thales and Confucius to Wittgenstein.";

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-05-22T00:00:00.000Z",
-  "title": "Design System: The Living Manuscript",
+  "title": "Design System: Nousophia",
   "extensions": {
     "colorMeta": {
       "vellum": {
@@ -142,7 +142,7 @@
   ],
   "narrative": {
     "northStar": "The Cartographer's Table",
-    "overview": "A working map is a monochrome discipline: black ink on paper, structure as the aesthetic, hierarchy through weight and scale rather than color. The Living Manuscript treats the philosophy network, the lineage timeline, and the thinkers archive as literal maps of intellectual territory. The design does not decorate this territory; it charts it.\n\nThe system operates in two registers. All main surfaces (Network, Lineage, Schools, Thinkers) use the ink-and-paper palette: near-flat monochrome with EB Garamond carrying the scholarly voice, Cinzel providing inscriptional punctuation for era labels, and Inter handling interface chrome. The My Notes section is the explicit exception: it introduces Manuscript Gold as a personal signal, marking a space that belongs to the user rather than to the canon.\n\nThe single anti-reference is Wikipedia. Wikipedia fails not through lack of decoration but through lack of confidence: dense text without typographic intention, no sense of place, no hierarchy between what is primary and what is supporting. The Living Manuscript beats Wikipedia not through contrast and color but through considered type scale, deliberate spacing, and the willingness to let blank space hold its ground.",
+    "overview": "A working map is a monochrome discipline: black ink on paper, structure as the aesthetic, hierarchy through weight and scale rather than color. Nousophia treats the philosophy network, the lineage timeline, and the thinkers archive as literal maps of intellectual territory. The design does not decorate this territory; it charts it.\n\nThe system operates in two registers. All main surfaces (Network, Lineage, Schools, Thinkers) use the ink-and-paper palette: near-flat monochrome with EB Garamond carrying the scholarly voice, Cinzel providing inscriptional punctuation for era labels, and Inter handling interface chrome. The My Notes section is the explicit exception: it introduces Manuscript Gold as a personal signal, marking a space that belongs to the user rather than to the canon.\n\nThe single anti-reference is Wikipedia. Wikipedia fails not through lack of decoration but through lack of confidence: dense text without typographic intention, no sense of place, no hierarchy between what is primary and what is supporting. Nousophia beats Wikipedia not through contrast and color but through considered type scale, deliberate spacing, and the willingness to let blank space hold its ground.",
     "keyCharacteristics": [
       "Monochrome outside /my-notes; gold is a personal signal, not an accent",
       "EB Garamond for all content the user reads; Inter for interface chrome; Cinzel for inscriptions",

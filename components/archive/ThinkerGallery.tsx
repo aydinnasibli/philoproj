@@ -379,7 +379,7 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
       {/* Header */}
       <header className="page-container grid lg:grid-cols-[minmax(0,1fr)_auto] items-end gap-x-16 gap-y-7 pt-[clamp(32px,6vh,72px)] pb-[clamp(24px,4vh,44px)]">
         <div>
-          <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">The Living Manuscript · Index</div>
+          <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">Nousophia · Index</div>
           <h1 className="font-serif italic font-medium text-[clamp(52px,6vw,104px)] leading-[0.92] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 mt-[18px] mb-5">
             Thinkers
           </h1>

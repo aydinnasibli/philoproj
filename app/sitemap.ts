@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getSitemapEntries } from "@/lib/content";
-
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
+import { SITE_URL as BASE } from "@/lib/site";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { philosophers, schools, paths, texts } = await getSitemapEntries();

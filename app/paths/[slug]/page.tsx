@@ -5,8 +5,7 @@ import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";
 import PathDetail from "@/components/paths/PathDetail";
 import { getPathProgress } from "@/app/progress/actions";
-
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
+import { SITE_URL as BASE } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 

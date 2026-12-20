@@ -56,7 +56,7 @@ export function NotesIndex({ notes, thinkers, search, setSearch, who, setWho, on
   return (
     <>
       <nav aria-label="Breadcrumb" className="mn-crumbs">
-        <Link href="/">The Living Manuscript</Link>
+        <Link href="/">Nousophia</Link>
         <span aria-hidden="true">/</span>
         <span aria-current="page">My Notes</span>
       </nav>

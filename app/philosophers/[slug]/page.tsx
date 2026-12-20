@@ -15,14 +15,12 @@ import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
+import { SITE_URL as BASE } from "@/lib/site";
 import "@/components/profile/thinker-page.css";
 
 /* The thinker page ("Polished tree"): the thinker in the middle of a
  * family tree (who came before, who came after), then who was alive at the same time, then the entry in tabs
  * beside a rail with the dialogue box and schools. */
-
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
-
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {

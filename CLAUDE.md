@@ -1,4 +1,4 @@
-# The Living Manuscript
+# Nousophia
 
 An interactive map of the world’s philosophy (thinkers, schools, lineages, and books read in the app) for curious general readers. UI and content are in English; no i18n.
 

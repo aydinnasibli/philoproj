@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { getEras, getSchoolsWithPhilosophers } from "@/lib/content";
 import LineageCanvasErrorBoundary from "@/components/lineage/LineageCanvasErrorBoundary";
 import { MAIN_TRADITION } from "@/lib/types";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const TITLE = "Lineage";
 const DESCRIPTION =
   "Trace the living lineage of philosophical thought — from the Socratic method and Confucianism through Rationalism, Empiricism, and Existentialism to Analytic Philosophy.";

@@ -1,5 +1,5 @@
 ---
-name: The Living Manuscript
+name: Nousophia
 description: An interactive map of the world’s philosophical thought, tracing lineage, ideas, and connections between history's greatest thinkers.
 colors:
   vellum: "#fafaf9"
@@ -94,17 +94,17 @@ components:
     textColor: "{colors.active-ink}"
 ---
 
-# Design System: The Living Manuscript
+# Design System: Nousophia
 
 ## 1. Overview
 
 **Creative North Star: "The Cartographer's Table"**
 
-A working map is a monochrome discipline: black ink on paper, structure as the aesthetic, hierarchy through weight and scale rather than color. The Living Manuscript treats the philosophy network, the lineage timeline, and the thinkers archive as literal maps of intellectual territory. The design does not decorate this territory; it charts it. Every typographic choice, every spacing decision, every border treatment is in service of orientation.
+A working map is a monochrome discipline: black ink on paper, structure as the aesthetic, hierarchy through weight and scale rather than color. Nousophia treats the philosophy network, the lineage timeline, and the thinkers archive as literal maps of intellectual territory. The design does not decorate this territory; it charts it. Every typographic choice, every spacing decision, every border treatment is in service of orientation.
 
 The system operates in two registers. All main surfaces (Network, Lineage, Schools, Thinkers) use the ink-and-paper palette: near-flat monochrome with EB Garamond carrying the scholarly voice, Cinzel providing inscriptional punctuation for era labels, and Inter handling interface chrome. The My Notes section is the explicit exception: it introduces Manuscript Gold as a personal signal, marking a space that belongs to the user rather than to the canon. The distinction is intentional and should be preserved.
 
-The single anti-reference is Wikipedia. Wikipedia fails not through lack of decoration but through lack of confidence: dense text without typographic intention, no sense of place, no hierarchy between what is primary and what is supporting. The Living Manuscript beats Wikipedia not through contrast and color but through considered type scale, deliberate spacing, and the willingness to let blank space hold its ground.
+The single anti-reference is Wikipedia. Wikipedia fails not through lack of decoration but through lack of confidence: dense text without typographic intention, no sense of place, no hierarchy between what is primary and what is supporting. Nousophia beats Wikipedia not through contrast and color but through considered type scale, deliberate spacing, and the willingness to let blank space hold its ground.
 
 **Key Characteristics:**
 - Monochrome outside `/my-notes`; gold is a personal signal, not an accent
@@ -156,7 +156,7 @@ The system is a two-voice arrangement. EB Garamond is the voice of the canon: ev
 
 ### Hierarchy
 
-- **Display** (EB Garamond, italic, 500, `clamp(3rem, 7vw, 5.5rem)`, line-height 1.0, -0.02em tracking): Philosopher names at hero scale; the "The Living Manuscript" hero title. One instance per view. Never in list or repeat contexts.
+- **Display** (EB Garamond, italic, 500, `clamp(3rem, 7vw, 5.5rem)`, line-height 1.0, -0.02em tracking): Philosopher names at hero scale; the "Nousophia" hero title. One instance per view. Never in list or repeat contexts.
 - **Headline** (EB Garamond, 500, `clamp(1.25rem, 2.5vw, 1.75rem)`, line-height 1.2, -0.01em tracking): Section headings inside content areas. The scholarly voice of the product.
 - **Title** (Cinzel, 400, `0.65rem`, line-height 1.4, 0.1em tracking, uppercase): Era labels on philosopher cards, period markers, philosophical era headers. Always small, always uppercase, always wide-tracked. A cartographic label, not a heading.
 - **Body** (Inter, 400, `0.9375rem`, line-height 1.7): All interface descriptions, navigation labels, metadata, tool-surface text. Max line length 65–75ch on prose.
@@ -164,7 +164,7 @@ The system is a two-voice arrangement. EB Garamond is the voice of the canon: ev
 
 **The Register Rule.** If the user is reading content, the font is EB Garamond. If the user is navigating or scanning interface chrome, the font is Inter. A philosopher's biography in Inter is wrong. A navigation label in EB Garamond is wrong. No exceptions.
 
-**The Cinzel Rule.** Cinzel appears in exactly four contexts: era labels and period markers on philosopher cards and timelines; the hero CTA ("Enter the Network"); primary action buttons within My Notes; and the "The Living Manuscript" sidebar brand label. It is always uppercase, always tracked (0.08em minimum), always small (0.6–0.75rem). It never appears in headings, body copy, descriptions, or secondary interface text.
+**The Cinzel Rule.** Cinzel appears in exactly four contexts: era labels and period markers on philosopher cards and timelines; the hero CTA ("Enter the Network"); primary action buttons within My Notes; and the "Nousophia" sidebar brand label. It is always uppercase, always tracked (0.08em minimum), always small (0.6–0.75rem). It never appears in headings, body copy, descriptions, or secondary interface text.
 
 ## 4. Elevation
 
@@ -221,7 +221,7 @@ Monochrome on all main surfaces. Confident, not passive. Primary uses Cinzel for
 - **Active marker:** a 38x34 box `bg-zinc-900/[.075] dark:bg-stone-100/9` (9px radius) behind the icon and a 2px ink bar on the rail's left edge. Both slide to the new page (0.35s, ease-out-expo), not on first paint.
 - **Brand:** a 44px seal with an italic Garamond "M" in a double ring, linking home.
 - **Theme and account:** 38px hairline circles at the foot of the rail.
-- **Phones:** top bar with a small seal, "The Living Manuscript" in Cinzel and the two circles; bottom bar with Home, Network, Lineage, Schools, Thinkers and More, the same glyphs and a sliding pill marker. More opens a bottom sheet listing Paths, My Notes and Dialogue, each with a one-line description. The bars' heights are the `--mobile-header-h` and `--mobile-nav-h` tokens in `app/globals.css`.
+- **Phones:** top bar with a small seal, "Nousophia" in Cinzel and the two circles; bottom bar with Home, Network, Lineage, Schools, Thinkers and More, the same glyphs and a sliding pill marker. More opens a bottom sheet listing Paths, My Notes and Dialogue, each with a one-line description. The bars' heights are the `--mobile-header-h` and `--mobile-nav-h` tokens in `app/globals.css`.
 
 ### Philosopher Panel (Signature Component)
 

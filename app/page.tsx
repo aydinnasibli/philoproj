@@ -17,17 +17,17 @@ import ContinueRow from "@/components/home/ContinueRow";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
 import { safeJsonLd } from "@/lib/json-ld";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const DESCRIPTION =
   "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.";
 
 export const metadata: Metadata = {
-  title: { absolute: "The Living Manuscript" },
+  title: { absolute: "Nousophia" },
   description: DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "The Living Manuscript",
+    title: "Nousophia",
     description: DESCRIPTION,
     type: "website",
     url: BASE,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Living Manuscript",
+    title: "Nousophia",
     description: DESCRIPTION,
   },
 };
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "The Living Manuscript",
+  name: "Nousophia",
   url: BASE,
   description: DESCRIPTION,
 };

@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
+import { PushMark } from "@/components/brand/Marks";
 
-export const alt = "The Living Manuscript";
+export const alt = "Nousophia";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -42,6 +43,10 @@ export default function Image() {
           }}
         />
 
+        <div style={{ display: "flex", marginBottom: 18 }}>
+          <PushMark size={120} color="#f5f0e8" />
+        </div>
+
         {/* Eyebrow */}
         <div
           style={{
@@ -70,7 +75,7 @@ export default function Image() {
             maxWidth: 900,
           }}
         >
-          The Living Manuscript
+          Nousophia
         </div>
 
         {/* Subtitle */}

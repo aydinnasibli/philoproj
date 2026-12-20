@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { getPhilosophersAlpha } from "@/lib/content";
 import DirectoryList from "@/components/archive/DirectoryList";
+import { SITE_URL as BASE } from "@/lib/site";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
 const DESCRIPTION =
   "A complete alphabetical directory of philosophical thinkers — from Thales and Confucius to Wittgenstein.";
 

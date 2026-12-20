@@ -1081,7 +1081,7 @@ export default function NetworkCanvas({ nodes, schools, paths = [], viewedIds = 
         style={{ opacity: entered ? 1 : 0 }}
       >
         <div className="font-serif italic text-[26px] font-medium leading-[normal] tracking-[-0.015em] text-zinc-900/70 dark:text-stone-100/55">
-          The Living Manuscript
+          Nousophia
         </div>
         <div className="mt-1 font-sans text-xs leading-[normal] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
           {nodes.length} {nodes.length === 1 ? "thinker" : "thinkers"}, oldest on the left

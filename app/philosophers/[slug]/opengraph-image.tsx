@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 import { getPhilosopherBySlug } from "@/lib/content";
 import { inlineMediaUrl } from "@/lib/media-server";
+import { PushMark } from "@/components/brand/Marks";
 
 export const alt = "Philosopher card";
 export const size = { width: 1200, height: 630 };
@@ -98,9 +99,10 @@ export default async function Image({ params }: { params: Promise<{ slug: string
         </div>
 
         {/* Branding */}
-        <div style={{ position: "absolute", bottom: 50, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-          <div style={{ display: "flex", fontSize: 14, fontStyle: "italic", color: "#5a5045", letterSpacing: "0.1em" }}>
-            The Living Manuscript
+        <div style={{ position: "absolute", bottom: 60, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 14, fontStyle: "italic", color: "#5a5045", letterSpacing: "0.1em" }}>
+            <PushMark size={26} color="#8a7a6a" />
+            Nousophia
           </div>
         </div>
 

@@ -10,6 +10,7 @@ import NavigationSidebar from "@/components/layout/NavigationSidebar";
 import CookieConsent from "@/components/consent/CookieConsent";
 import { Providers } from "./providers";
 import { HERO_SKIP_SCRIPT } from "@/lib/hero";
+import { SITE_URL as siteUrl } from "@/lib/site";
 
 const ebGaramond = EB_Garamond({
   subsets: ["latin"],
@@ -25,9 +26,6 @@ const cinzel = Cinzel({
   display: "optional",
   variable: "--font-cinzel",
 });
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://thelivingmanuscript.com";
-
 export const viewport: Viewport = {
   // The site starts in light mode for everyone; the in-app toggle switches to dark.
   // (Following the OS here made dark-OS users see a black flash and a dark browser bar
@@ -42,16 +40,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    template: "%s | The Living Manuscript",
-    default: "The Living Manuscript",
+    template: "%s | Nousophia",
+    default: "Nousophia",
   },
   description:
     "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
   keywords: ["philosophy", "philosophers", "history of philosophy", "network", "lineage"],
   openGraph: {
     type: "website",
-    siteName: "The Living Manuscript",
-    title: "The Living Manuscript",
+    siteName: "Nousophia",
+    title: "Nousophia",
     description:
       "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
     url: siteUrl,
@@ -59,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Living Manuscript",
+    title: "Nousophia",
     description:
       "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
   },
