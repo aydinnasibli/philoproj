@@ -32,6 +32,8 @@ const RIBBON_ALPHA: Record<Strength, number> = { strong: 0.5, medium: 0.36, weak
 const RIBBON_WIDTH: Record<Strength, number> = { strong: 3.6, medium: 2.6, weak: 1.8 };
 const RIBBON_STEPS = 44;
 const LINK_GROW_MS = 650;
+/** How far a ribbon to a thinker who has faded out or left the screen reaches, in px. */
+const STUB_PX = 70;
 /** Broad periods, by the year each begins, named so they fit every tradition on the spiral.
  * By date, not by era: eras are per tradition, and in birth order they interleave. */
 const PERIODS = [
@@ -353,12 +355,15 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         if (Math.max(a0, a1) < 0.03) continue;
         // A thinker who has faded out (or left the screen) gets only a short stub pointing their way.
         const gone = a1 < 0.12 || Math.hypot(px[j] - cx, py[j] - cy) > rhoStar * 1.25;
-        const span = gone ? 0.28 : 1;
-        const steps = Math.max(2, Math.round(RIBBON_STEPS * reach * span));
         const past = j < focus;
         const dx = px[j] - fx, dy = py[j] - fy, d = Math.hypot(dx, dy) || 1;
+        // A stub is a fixed short length, not a share of the path: to a thinker far off screen a share
+        // would still cross the whole page.
+        const span = gone ? clamp(STUB_PX / d, 0.03, 0.28) : 1;
+        const steps = Math.max(3, Math.round(RIBBON_STEPS * reach * span));
         let h1x: number, h1y: number, h2x: number, h2y: number;
-        if (past) {
+        // Close older neighbours take a direct arc too: through the trunk they would loop back on themselves.
+        if (past && d > rhoStar * 0.7) {
           h1x = hubX; h1y = hubY;
           h2x = px[j] + (cx - px[j]) * 0.3; h2y = py[j] + (cy - py[j]) * 0.3;
         } else {
