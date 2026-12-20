@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import { useState, useCallback, useEffect } from "react";
-import type { SchoolWithPhilosophers } from "@/lib/types";
-import SchoolChapterPanel from "./SchoolChapterPanel";
+import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import MapPanel from "@/components/map-panel/MapPanel";
 
-type Props = { schools: SchoolWithPhilosophers[] };
+type Props = { schools: SchoolWithPhilosophers[]; nodes: LineageNode[] };
 
-export default function LineageMobileView({ schools }: Props) {
+export default function LineageMobileView({ schools, nodes }: Props) {
   const sorted = [...schools].sort(
     (a, b) => (a.startYear ?? Infinity) - (b.startYear ?? Infinity)
   );
@@ -135,11 +135,13 @@ export default function LineageMobileView({ schools }: Props) {
         />
       )}
 
-      {/* Panel — has its own AnimatePresence internally */}
-      <SchoolChapterPanel
-        school={selected}
+      <MapPanel
+        open={selected ? { kind: "school", id: selected._id } : null}
+        mapKind="school"
+        nodes={nodes}
+        schools={schools}
+        onOpen={onNavigate}
         onClose={() => setSelected(null)}
-        onNavigate={onNavigate}
       />
     </div>
   );

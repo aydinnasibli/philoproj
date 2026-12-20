@@ -26,7 +26,7 @@ export default function LineageCanvasErrorBoundary(props: Props) {
     <ErrorBoundary fallback={errorFallback}>
       {/* Phone list: rendered on the server so phones see it before the JS loads; hidden from md up. */}
       <div className="md:hidden">
-        <LineageMobileView schools={props.schools} />
+        <LineageMobileView schools={props.schools} nodes={props.nodes} />
       </div>
       {isMobile === false && <LineageCanvasInner {...props} />}
     </ErrorBoundary>

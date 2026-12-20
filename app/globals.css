@@ -47,6 +47,8 @@
 @keyframes scale-x-in   { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: none; } }
 @keyframes pulse-ring   { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
 @keyframes spin-slow    { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes panel-in     { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes sheet-in     { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
 
 /* ── Animation utilities ───────────────────────────────────── */
 @utility animate-fade-up      { animation: fade-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
@@ -54,6 +56,8 @@
 @utility animate-fade-in      { animation: fade-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
 @utility animate-fade-down    { animation: fade-down 0.25s cubic-bezier(0.22, 1, 0.36, 1) both; }
 @utility animate-fade-in-scale { animation: fade-in-scale 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@utility animate-panel-in     { animation: panel-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@utility animate-sheet-in     { animation: sheet-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
 /* ── Reusable gradient utilities ─────────────────────────── */
 @utility accent-bright-fade-r {

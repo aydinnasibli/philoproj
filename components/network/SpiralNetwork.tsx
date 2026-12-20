@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, X } from "lucide-react";
 import type { InfluenceLink, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
-import PhilosopherPanel from "@/components/network/PhilosopherPanel";
+import MapPanel from "@/components/map-panel/MapPanel";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
 import { lastName, shortName } from "@/lib/thinker-names";
 
@@ -748,8 +748,10 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
           Walk back to {shortName(oldest)}
         </h1>
         <div className="mt-2 grid items-start">
+        {/* On phones "Back to today" takes the intro's place, so the intro yields whenever it shows,
+            not only once you have scrolled: a link straight to a thinker shows both at once. */}
         <p
-          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"}`}
+          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"} ${atToday ? "" : "max-md:opacity-0"}`}
         >
           <span className="touch:hidden">Scroll</span><span className="hidden touch:inline">Swipe</span> to travel back through all {N} thinkers, newest first. Choose anyone to read about them.
         </p>
@@ -917,19 +919,18 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         ))}
       </ol>
 
-      {selectedNode && (
-        <PhilosopherPanel
-          node={selectedNode}
-          allNodes={nodes}
-          schools={schools}
-          onClose={() => setSelected(null)}
-          onNavigate={(id) => {
-            const i = nodes.findIndex((n) => n._id === id);
-            if (i >= 0) engine.current?.travelTo(i);
-            setSelected(id);
-          }}
-        />
-      )}
+      <MapPanel
+        open={selectedNode ? { kind: "thinker", id: selectedNode._id } : null}
+        mapKind="thinker"
+        nodes={nodes}
+        schools={schools}
+        onClose={() => setSelected(null)}
+        onOpen={(id) => {
+          const i = nodes.findIndex((n) => n._id === id);
+          if (i >= 0) engine.current?.travelTo(i);
+          setSelected(id);
+        }}
+      />
     </div>
   );
 }

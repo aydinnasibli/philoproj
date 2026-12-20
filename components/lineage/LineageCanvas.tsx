@@ -6,8 +6,8 @@ import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
 import { BookOpen, ChevronLeft, ChevronRight, Sparkle, Split } from "lucide-react";
-import type { EraBand, SchoolWithPhilosophers } from "@/lib/types";
-import SchoolChapterPanel from "./SchoolChapterPanel";
+import type { EraBand, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import MapPanel, { MAP_PANEL_W } from "@/components/map-panel/MapPanel";
 import ReadingOrderPanel from "./ReadingOrderPanel";
 import { getViewedPhilosopherIds } from "@/app/progress/actions";
 
@@ -21,7 +21,7 @@ type Mode     = "explore" | "read" | "compare";
 type Edge     = { fromId: string; toId: string };
 type Layout   = { pos: Record<string, Pos>; labelLeft: Set<string>; contentBottom: number };
 type Bead     = { id: string; name: string; slug: string; avatarUrl: string; years: string; dx: number };
-type Props    = { schools: SchoolWithPhilosophers[]; eras: EraBand[] };
+type Props    = { schools: SchoolWithPhilosophers[]; nodes: LineageNode[]; eras: EraBand[] };
 
 const viewportTransform = (v: Viewport) => `translate(${v.panX}px, ${v.panY}px) scale(${v.zoom})`;
 
@@ -30,7 +30,7 @@ const CURRENT_YEAR = new Date().getFullYear();
 /* Layout, in canvas px at 100% zoom. The canvas is the area right of the sidebar. */
 const TOP           = 172; // first row sits below the toolbar and the mode ribbon
 const RULER_H       = 76;  // time axis along the bottom: era names over years
-const PANEL_W       = 420; // the chapter panel on the right; the map shrinks beside it when there is room
+const PANEL_W       = MAP_PANEL_W; // the panel on the right; the map shrinks beside it when there is room
 const MIN_MAP_W     = 700; // narrower than this beside the panel, the panel overlays the map instead
 const LABEL_BLOCK_H = 40;  // room under the lowest row: the tagline line and thinker portraits under the lifeline
 const PAD_L         = 64;
@@ -245,7 +245,7 @@ const toggleAttr = (el: Element, name: string, on: boolean) => {
   else el.removeAttribute(name);
 };
 
-export default function LineageCanvas({ schools, eras }: Props) {
+export default function LineageCanvas({ schools, nodes, eras }: Props) {
   const [isTouch] = useState(() => typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches);
   const [initialViewport] = useState<Viewport>({ zoom: 1, panX: 0, panY: 0 });
 
@@ -1022,11 +1022,11 @@ export default function LineageCanvas({ schools, eras }: Props) {
                   {step}
                 </span>
               )}
-              {/* Title above the line, motto and dates below it */}
+              {/* Title above the line, motto and dates below it. Part of the school's button: the name is what people click. */}
               <div
                 ref={(el) => { if (el) labelElsRef.current.set(school._id, el); else labelElsRef.current.delete(school._id); }}
                 style={left ? { right: r + LABEL_GAP, top: -TITLE_ABOVE } : { left: r + LABEL_GAP, top: -TITLE_ABOVE }}
-                className={`absolute whitespace-nowrap pointer-events-none [text-shadow:0_0_6px_var(--color-stone-100),0_0_2px_var(--color-stone-100)] dark:[text-shadow:0_0_6px_var(--color-stone-900),0_0_2px_var(--color-stone-900)] ${left ? "text-right" : "text-left"}`}
+                className={`absolute whitespace-nowrap [text-shadow:0_0_6px_var(--color-stone-100),0_0_2px_var(--color-stone-100)] dark:[text-shadow:0_0_6px_var(--color-stone-900),0_0_2px_var(--color-stone-900)] ${left ? "text-right" : "text-left"}`}
               >
                 <div data-lc-title className="font-serif italic text-[22px] leading-[24px] tracking-[-0.01em] text-zinc-950/85 dark:text-stone-100/85">
                   {school.title}
@@ -1131,7 +1131,9 @@ export default function LineageCanvas({ schools, eras }: Props) {
       <section
         data-ui
         aria-label="Eras"
-        className="absolute inset-x-0 bottom-0 h-[76px] z-20 overflow-clip bg-stone-50 dark:bg-stone-900 border-t border-zinc-950/8 dark:border-stone-100/10 cursor-default"
+        // Stops at an open panel's edge, so the panel never hides the "next era" arrow.
+        style={{ right: dims.w - availW }}
+        className="absolute left-0 bottom-0 h-[76px] z-20 overflow-clip bg-stone-50 dark:bg-stone-900 border-t border-zinc-950/8 dark:border-stone-100/10 cursor-default"
       >
         {eraSpans.map((e, i) => (
           <button
@@ -1183,12 +1185,15 @@ export default function LineageCanvas({ schools, eras }: Props) {
         })}
       </section>
 
-      {/* Chapter panel */}
+      {/* The school (or a thinker opened from it) */}
       {mode === "explore" && (
-        <SchoolChapterPanel
-          school={selectedId ? (schoolMap.get(selectedId) ?? null) : null}
+        <MapPanel
+          open={selectedId ? { kind: "school", id: selectedId } : null}
+          mapKind="school"
+          nodes={nodes}
+          schools={schools}
+          onOpen={centerOnNode}
           onClose={() => setSelectedId(null)}
-          onNavigate={centerOnNode}
         />
       )}
 
