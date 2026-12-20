@@ -23,6 +23,10 @@
       "strength": "medium"
     },
     {
+      "thinker": "al-kindi",
+      "strength": "strong"
+    },
+    {
       "thinker": "augustine",
       "strength": "strong"
     },
@@ -48,6 +52,10 @@
     },
     {
       "thinker": "hypatia",
+      "strength": "medium"
+    },
+    {
+      "thinker": "ibn-arabi",
       "strength": "medium"
     },
     {

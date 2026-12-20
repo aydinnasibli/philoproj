@@ -1,0 +1,46 @@
+{
+  "slug": "xunzi",
+  "name": "Xunzi",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -310,
+  "deathYear": -235,
+  "coreBranch": "Ethics",
+  "hookQuote": "Human nature is bad; what is good in us is the result of deliberate effort.",
+  "shortSummary": "A late Warring States Confucian who broke sharply with Mencius by arguing that raw human nature is self-interested and disorderly. Only through rigorous education, ritual and sustained moral craft can people bend their impulses toward goodness and justice.",
+  "avatarUrl": "",
+  "networkX": 35.5,
+  "networkY": 62,
+  "taught": [
+    {
+      "thinker": "han-feizi",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [],
+  "keyTakeaways": [
+    "Against Mencius's claim that human nature is innately good, Xunzi argued that raw human nature (xing) is bent toward self-interest, envy and unchecked desire. Goodness is not natural; it is artificial (wei) — built through deliberate effort, like straightening warped wood with heat and a press.",
+    "Ritual (li) is not empty politeness but the social architecture that channels desires without extinguishing them. By marking roles, boundaries and seasons of grief or joy, ritual lets finite resources satisfy human needs without breaking into conflict.",
+    "Heaven (Tian) is an impersonal natural order, not a moral judge that responds to prayer or sends omens to punish bad rulers. People pray for rain and it rains or doesn't; human flourishing depends on agriculture, planning and good government.",
+    "Education never finishes: 'Learning must never cease.' Through persistent study of the classics, good teachers and disciplined habits, an ordinary person can become a sage.",
+    "He developed a sharp theory of language ('rectifying names'): words are conventional tools agreed upon to mark real distinctions. Confused or manipulated language undermines clear thinking and fair law.",
+    "Music plays a vital ethical role — countering Mozi's austerity — because melody and rhythm harmonize human emotions and bind communities together without violence.",
+    "In politics he favored a blend of moral education and clear laws: strong rulers guide people with ritual and virtuous example, reserving penalties for those who refuse reform.",
+    "Two of his most famous students — Han Feizi and Li Si — became the architects of Legalism, pushing Xunzi's skepticism about raw human nature toward strict penal statecraft."
+  ],
+  "biography": [
+    "Xun Kuang, known as Xunzi ('Master Xun'), was born around 310 BC in the northern state of Zhao, during the final, fiercest decades of the Warring States period. He spent his prime at the famed Jixia Academy in the state of Qi, where scholars from rival traditions debated openly under royal patronage, and he served three times as its chief sacrificial libationer (a post akin to academy president). Later, slander forced him out of Qi, and he held a magistracy at Lanling in the southern state of Chu, where he died around 235 BC after decades of teaching and writing.",
+    "Where Mencius wrote in brisk dialogues defending an optimistic picture of the human heart, Xunzi wrote tightly argued prose essays that read like systematic philosophy. He criticized nearly every major school of his era — Laozi, Zhuangzi, Mozi, the School of Names and Mencius alike — arguing that each grasped one corner of the Way while missing the whole.",
+    "His most famous thesis is the blunt opening line of Chapter 23: 'Human nature is bad.' By 'bad' he did not mean evil by choice, but rather that humans are born with appetites for profit, sensual pleasure and revenge. Left to themselves, these impulses collide and produce chaos. Goodness, therefore, is the product of conscious craft (wei): just as a potter shapes clay or a carpenter bends crooked timber, sages invented ritual, music and law to train desire and build social harmony.",
+    "Xunzi paired this realism about human nature with a cool, naturalistic view of Heaven. In his 'Discourse on Heaven,' he argued that nature follows constant patterns indifferent to human virtue or folly. Superstitious rites do not move the weather or save a crumbling kingdom; good agriculture, fair taxes and disciplined institutions do. Ritual remains essential, he argued, not because spirits consume the offerings, but because it expresses and trains human gratitude, grief and respect.",
+    "His philosophy bridged Confucianism and the harsher realism of the rising Qin empire. Two of his pupils, Han Feizi and Li Si, drew directly on his view of human self-interest while discarding his trust in ritual and moral education — Li Si went on to serve as the first emperor's chancellor during the brutal unification of China in 221 BC.",
+    "Because of that association — and because Song-dynasty Neo-Confucians later crowned Mencius as the orthodox heir of Confucius — Xunzi was sidelined for centuries. In modern times, however, his tough-minded naturalism, theory of language and focus on institutions have brought him widespread respect as one of the sharpest analytical minds in classical Chinese philosophy."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Xunzi",
+      "year": -250,
+      "synopsis": "Thirty-two polished essays covering human nature, Heaven, ritual, music, education, military affairs and the rectification of names. Chapters such as 'Encouraging Learning,' 'Discourse on Ritual,' 'Discourse on Heaven' and 'Human Nature Is Bad' stand among the strongest prose arguments in ancient Chinese thought."
+    }
+  ]
+}

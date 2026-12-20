@@ -8,11 +8,15 @@
   "coreBranch": "Ethics",
   "hookQuote": "The tendency of man’s nature to good is like the tendency of water to flow downwards.",
   "shortSummary": "A Confucian teacher of the Warring States period who travelled between courts urging kings to rule by benevolence, Mencius argued that human nature is good: everyone is born with ‘sprouts’ of compassion, shame, deference and moral judgement that can grow into virtue. Revered as the ‘Second Sage’, he shaped Confucianism second only to Confucius himself.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/mencius-tlIu0pmd8Abzgqe2AYDLkNBBe7YeZt.jpg",
   "networkX": 31.0556,
   "networkY": 78,
   "taught": [],
   "influenced": [
+    {
+      "thinker": "wang-yangming",
+      "strength": "strong"
+    },
     {
       "thinker": "zhu-xi",
       "strength": "strong"

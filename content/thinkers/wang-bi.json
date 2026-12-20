@@ -1,0 +1,51 @@
+{
+  "slug": "wang-bi",
+  "name": "Wang Bi",
+  "status": "published",
+  "era": "imperial-china",
+  "birthYear": 226,
+  "deathYear": 249,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Words exist to capture ideas; once you have the idea, forget the words.",
+  "shortSummary": "A brilliant short-lived thinker of the Three Kingdoms period who revived and transformed Daoism as a rigorous metaphysics of non-being (wu). His commentaries on the Daodejing and Book of Changes shaped Chinese philosophy for centuries.",
+  "avatarUrl": "/media/portraits/wang-bi-EgMX5EKfqqdWvZ4GAtDetTKwRtw9ix.jpg",
+  "networkX": 46,
+  "networkY": 26,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "zhu-xi",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Non-being (wu) is not mere emptiness or zero; it is the formless ground that makes all specific forms and things possible — just as the hollow inside a wheel hub makes the cart turn.",
+    "He launched Xuanxue ('Profound Learning'), uniting Daoist metaphysics with Confucian social order rather than treating them as enemies. Confucius himself, he argued, was the supreme sage who embodied non-being silently.",
+    "In his famous commentary on the Book of Changes (Yijing), he stripped away elaborate numerical divination schemes and argued that the hexagrams point to underlying philosophical principles (li) and images.",
+    "Language and images are ladders to understanding: words capture images, images capture ideas, and once you grasp the idea you let go of the words and images — like discarding a fish trap once you have caught the fish.",
+    "Multiplicity depends on unity: a chaotic crowd is governed by one calm principle, and the ruler governs best by acting effortlessly (wuwei) rather than micromanaging every detail.",
+    "He took a balanced view of emotions: sages do feel joy and sorrow, unlike ordinary people only in not being enslaved or blinded by them.",
+    "His sharp distinction between substance (ti) and function (yong) became one of the foundational frameworks of later Chinese Buddhism and Neo-Confucianism.",
+    "He died of plague at just twenty-three, leaving a small body of writing whose intellectual reach rivaled authors who lived three times as long."
+  ],
+  "biography": [
+    "Wang Bi was born in 226 AD during the turbulent Three Kingdoms period, as the fall of the Han dynasty shattered centuries of political and intellectual certainty. Raised in a distinguished scholarly family in the state of Wei — his grandfather's cousin had owned a massive library that Wang Bi inherited — he grew up immersed in the classics and emerged as a prodigy in court debates while still a teenager.",
+    "He lived through the intellectual movement known as Xuanxue ('Profound Learning,' sometimes called Neo-Daoism), which turned away from tedious Han-dynasty scholasticism toward big metaphysical questions: What grounds the changing world? How do words connect to reality? How should a sage relate to public life?",
+    "Before turning twenty, Wang Bi completed his two defining works: a lucid commentary on the Daodejing (Laozi) and a philosophical commentary on the Book of Changes (Yijing). Where Han scholars treated the Yijing as a maze of cosmic omens and numerology, Wang Bi read it as a study of clear concepts and shifting situations, sweeping away centuries of clutter.",
+    "At the center of his thought stands wu — 'non-being' or 'nothingness.' All particular things have boundaries, names and uses, which means none of them can serve as the universal source of everything else. Only what lacks fixed form can give rise to every form, and only calm unity can govern restless variety. In politics, that meant the best ruler avoids anxious tinkering and lets natural order unfold.",
+    "In 249 AD a political coup led by Sima Yi overthrew Wang Bi's patron, Cao Shuang, leaving Wang Bi out of office. Later that same autumn he contracted a sudden illness and died at the age of twenty-three.",
+    "Despite his remarkably short life, Wang Bi's commentaries became standard texts. His version of the Daodejing remained the dominant edition studied in China and translated worldwide for over a millennium, and his Yijing commentary was adopted in the Tang-dynasty imperial curriculum. His vocabulary of non-being, principle (li) and substance-and-function (ti-yong) deeply shaped both Chinese Buddhism (especially Chan) and later Neo-Confucians like Zhu Xi."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Daodejing (Laozi zhu)",
+      "year": 245,
+      "synopsis": "A concise philosophical reading of Laozi's text that treats non-being (wu) as the formless root of being and order. It became the most widely read traditional edition of the Daodejing."
+    },
+    {
+      "title": "General Remarks on the Book of Changes (Zhouyi lüeli)",
+      "year": 246,
+      "synopsis": "An influential treatise explaining how to interpret the Yijing's hexagrams philosophically rather than through mechanical omen-reading. Contains his famous analogy of discarding the fish trap after catching the fish."
+    }
+  ]
+}

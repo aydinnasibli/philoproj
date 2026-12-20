@@ -1,0 +1,41 @@
+{
+  "slug": "kautilya",
+  "name": "Kautilya (Chanakya)",
+  "status": "published",
+  "era": "ancient-india",
+  "birthYear": -350,
+  "deathYear": -275,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "In the happiness of his subjects lies the king's happiness; in their welfare his welfare.",
+  "shortSummary": "The ancient Indian strategist and political theorist traditionally credited with the Arthashastra and with helping build the Mauryan Empire. He produced a sweeping realist handbook of statecraft, economics, law and diplomacy.",
+  "avatarUrl": "/media/portraits/kautilya-QYEY17gIpO3kic99dhVWWLhp9ufK5h.jpg",
+  "networkX": 27.5,
+  "networkY": 62,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Artha — material well-being, economic prosperity and secure governance — is the necessary base that makes dharma (duty) and kama (pleasure) possible. Without a strong, orderly state, morality cannot flourish.",
+    "The seven-element theory of the state (saptanga) treats a kingdom as an interconnected organism: ruler, ministers, territory/population, fortified capital, treasury, army and allies.",
+    "In foreign policy he developed the Mandala ('circle of states') theory: your immediate neighbor is structurally likely to be your rival, and your neighbor's neighbor your natural ally.",
+    "His sixfold diplomacy maps every option between war and peace: treaty, hostility, neutrality, marching/mobilization, seeking shelter and dual policy.",
+    "Despite a harsh realist reputation, he insisted that a ruler's legitimacy rests on public welfare — warning that an impoverished or outraged populace will topple even a heavily armed king.",
+    "He urged extensive economic administration: standardized weights, fair taxation, trade regulation, agricultural development and disaster relief funded by a healthy treasury.",
+    "His espionage and counter-intelligence chapters outline a sober, unsentimental view of keeping ministers honest and detecting conspiracies before they spark rebellion.",
+    "He is frequently paired with Machiavelli and Sunzi — though the Arthashastra is far broader than either, integrating law, taxation, infrastructure and ethics into one system of government."
+  ],
+  "biography": [
+    "Kautilya — also known as Chanakya and Vishnugupta — is traditionally remembered as the sharp-witted scholar from the ancient university center of Taxila who helped Chandragupta Maurya overthrow the Nanda dynasty around 321 BC and establish the Mauryan Empire, the largest state ancient India had seen. Much of his biography comes from later legends, including classical Sanskrit drama, which portray him as a master strategist who valued competence and discipline above royal flattery.",
+    "Modern scholarship notes that the surviving Arthashastra ('Science of Material Gain' or 'Science of Statecraft') likely incorporates earlier treatises and was edited into its final surviving form over the next few centuries, perhaps by the early centuries AD. Still, its core outlook bears the unmistakable stamp of an intensely practical administrative mind.",
+    "Divided into fifteen books, the Arthashastra covers an extraordinary range: training a ruler, organizing ministries, auditing tax collectors, maintaining roads and irrigation, regulating markets, drafting civil and criminal law, running intelligence networks and waging diplomacy or war. It treats governance neither as priestly ritual nor as romantic heroism, but as a disciplined craft.",
+    "His foreign-policy model, the rajamandala (circle of states), offers one of the earliest structural theories of international relations. Because adjacent states compete over borders, rivers and trade, geography creates recurring alliances and rivalries regardless of a king's personal wishes. Smart diplomacy uses treaties, neutrality and deterrence to conserve strength rather than rushing blindly into costly war.",
+    "Although often labeled 'India's Machiavelli' because of his candid advice on spies, propaganda and covert action, Kautilya differs sharply in one respect: he binds power tightly to social order and the material welfare of subjects, treating public ruin as the ultimate failure of statecraft.",
+    "Rediscovered in full in 1905 after centuries of being lost to circulation, the Arthashastra transformed how historians and political philosophers understand ancient India, securing Kautilya a permanent place among the world's great political realists."
+  ],
+  "importantWorks": [
+    {
+      "title": "Arthashastra",
+      "year": -300,
+      "synopsis": "A fifteen-book masterwork on political theory, public administration, economics, law, espionage and foreign policy. It sets out the seven-element theory of the state and the Mandala model of international diplomacy."
+    }
+  ]
+}

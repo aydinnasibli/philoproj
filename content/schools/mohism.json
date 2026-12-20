@@ -1,0 +1,27 @@
+{
+  "slug": "mohism",
+  "title": "Mohism",
+  "status": "published",
+  "eraRange": "c. 470 – 221 BC",
+  "startYear": -470,
+  "tagline": "Impartial care, meritocracy and the earliest consequentialist ethics in China.",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "mozi",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Impartial care (jian'ai) extending concern equally to all people rather than grading love by family closeness.",
+    "Consequentialist testing of laws and rituals by whether they bring peace, prosperity and order to ordinary people.",
+    "Strict condemnation of aggressive warfare as both unjust and self-defeating.",
+    "Empirical logic and the three gauges: precedent, observable evidence and practical benefit."
+  ],
+  "description": [
+    "Founded by Mozi during the Warring States period, Mohism stood for two centuries as Confucianism's sharpest organized rival. Organized into disciplined, tight-knit communities often drawn from artisans and engineers, the Mohists opposed lavish court rituals, inherited privilege and offensive war.",
+    "Later Mohists extended the school into pioneering Chinese logic, optics, geometry and defensive siegecraft before the Qin unification ended its independent institutional life."
+  ]
+}

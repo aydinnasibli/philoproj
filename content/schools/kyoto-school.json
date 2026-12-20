@@ -1,0 +1,27 @@
+{
+  "slug": "kyoto-school",
+  "title": "Kyoto School",
+  "status": "published",
+  "eraRange": "c. 1911 – today",
+  "startYear": 1911,
+  "tagline": "Modern Japanese philosophy uniting Zen nothingness with Western phenomenology.",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "kitaro-nishida",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Pure experience prior to the artificial split between perceiving subject and perceived object.",
+    "The logic of basho ('place') and absolute nothingness (zettai mu).",
+    "Acting intuition: knowing the world through embodied action and creative shaping.",
+    "Constructive dialogue between East Asian Buddhism and European philosophy."
+  ],
+  "description": [
+    "Founded by Kitarō Nishida at Kyoto University in the early twentieth century, the Kyoto School became modern Japan's most influential philosophical movement. Rather than treating Western and Eastern thought as separate museums, its thinkers forged original concepts drawing on both.",
+    "Through figures including Nishida, Tanabe and Nishitani, the school opened a lasting global conversation between Zen non-duality, German idealism, existentialism and phenomenology."
+  ]
+}

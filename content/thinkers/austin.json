@@ -16,6 +16,10 @@
     {
       "thinker": "derrida",
       "strength": "weak"
+    },
+    {
+      "thinker": "habermas",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

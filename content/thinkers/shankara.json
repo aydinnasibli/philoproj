@@ -8,11 +8,24 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "Release is nothing but being Brahman.",
   "shortSummary": "An Indian philosopher and teacher of the eighth century, the most authoritative thinker of Advaita Vedanta. Reading the Upanishads, he argued that reality is one, that the true self is identical with Brahman, and that liberation comes from knowledge that removes the ignorance hiding this identity.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/shankara-u5yh1JgWCup2xWcaSSPObQd5bWT49s.jpg",
   "networkX": 51.0961,
   "networkY": 70,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "abhinavagupta",
+      "strength": "medium"
+    },
+    {
+      "thinker": "madhva",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ramanuja",
+      "strength": "strong"
+    }
+  ],
   "keyTakeaways": [
     "Reality is ‘one only, without a second’. Brahman, pure existence and consciousness, is the ground of everything, and objects depend on it as a clay pot depends on clay: the pot’s separate form is only a name.",
     "The true self (ātman) is not the body or the mind but the consciousness that witnesses them, and it is identical with Brahman. Upanishadic sayings such as ‘You are that’ and ‘I am Brahman’ state this identity.",

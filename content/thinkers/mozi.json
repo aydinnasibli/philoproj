@@ -1,0 +1,46 @@
+{
+  "slug": "mozi",
+  "name": "Mozi",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -470,
+  "deathYear": -391,
+  "coreBranch": "Ethics",
+  "hookQuote": "Mutual love brings mutual benefit; partiality is the root of all harm.",
+  "shortSummary": "A Chinese thinker of the Warring States period who founded Mohism as the earliest major rival to Confucianism. He argued for impartial care (jian'ai), strict consequentialism, meritocracy and an absolute condemnation of aggressive warfare.",
+  "avatarUrl": "/media/portraits/mozi-yPISzEicH0EzZvHOn6ekGnXeiRketV.jpg",
+  "networkX": 18.5,
+  "networkY": 38,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Impartial care (jian'ai) demands extending concern equally to everyone, not grading love outward from one's own family as Confucians taught. Mozi argued that partiality drives families, clans and states to steal from and attack one another.",
+    "He judged rules, policies and traditions by a consequentialist standard: whether they promote the benefit (li) of the world — increasing wealth, population and social order — rather than by whether they match ancient ritual.",
+    "Aggressive warfare is both morally unjust and economically self-defeating. He called it the worst kind of theft, noting that a culture which condemns stealing a peach yet praises conquering a kingdom has lost its moral compass.",
+    "He rejected fatalism (ming), arguing that believing success and failure are fixed in advance makes people lazy and irresponsible. Effort and right action genuinely shape human outcomes.",
+    "He advocated thrift and opposed lavish funerals, expensive court music and extravagant display, arguing that these drain resources that could feed, clothe and shelter ordinary people.",
+    "Political authority should rest on merit rather than noble birth: rulers ought to 'elevate the worthy' regardless of status and unify moral standards upward from the village to Heaven.",
+    "Mohism developed some of the earliest Chinese logic and geometry, framing arguments around three tests: precedent in the sage kings, observable evidence from ordinary eyes and ears, and practical benefit when put into law.",
+    "Unlike Confucianism, which treated Heaven as a distant moral pattern, Mozi portrayed Heaven (Tian) as an active, impartial judge that rewards mutual care and punishes injustice."
+  ],
+  "biography": [
+    "Mo Di, known respectfully as Mozi ('Master Mo'), lived during the early Warring States period (c. 470–391 BC), probably in the state of Lu or Song. Unlike the aristocratic officials who dominated early Confucian circles, Mozi appears to have come from an artisan background. Ancient sources describe him as a skilled carpenter and engineer who built siege-defense machines and understood practical crafts. His school maintained a disciplined, almost communal lifestyle, wearing rough clothes and travelling wherever a ruler threatened to invade a weaker neighbor.",
+    "He was the first major critic of Confucius. Although he had reportedly studied Confucian texts in his youth, Mozi came to view the school's emphasis on elaborate mourning rituals, graded family loyalty and court music as wasteful and dangerous. In an age of brutal interstate war, he thought China needed a clear, universal standard of right and wrong rather than refined etiquette.",
+    "The text bearing his name, the Mozi, compiles essays written by him and his disciples alongside later Mohist chapters on logic, optics, mechanics and defensive warfare. Its core moral doctrine is structured around ten signature slogans, including 'Impartial Care,' 'Condemning Offensive War,' 'Elevating the Worthy,' 'Moderation in Expenditure,' 'Against Music' and 'Against Fatalism.' Each essay is built like a brisk, lawyerly argument aimed directly at persuading rulers.",
+    "At the center of his ethics lies jian'ai — impartial or universal care. Mozi did not deny that people feel special affection for their own parents; rather, he argued that social order collapses when rulers and clans pursue their own side's advantage at everyone else's expense. If you regard another's state like your own state, who would launch an invasion? To defend his claim that impartial care is workable, he pointed to how quickly people adapt to demanding norms — even risking their lives — when a respected ruler models and rewards them.",
+    "To test any claim or policy, Mozi proposed the 'three gauges' (sanfa): its root in the deeds of the ancient sage kings, its origin in what ordinary people actually see and hear, and its practical use when applied in government. This empirical, outcome-oriented method makes Mohism one of the world's earliest systematic forms of consequentialism and utilitarian-style reasoning.",
+    "For two centuries Mohism was Confucianism's main rival across China — Mencius complained that 'the words of Yang Zhu and Mo Di fill the world.' After the Qin unification in 221 BC, however, Mohist communities declined sharply and the text was largely neglected for nearly two millennia. Qing-dynasty scholars and twentieth-century thinkers revived it, recognizing in Mozi a remarkably modern voice for egalitarian ethics, anti-war activism and analytic logic."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Mozi (Core Essays)",
+      "year": -400,
+      "synopsis": "A compilation of essays by Mozi and his early followers arguing for impartial care, meritocracy, frugality, the rejection of fatalism and the condemnation of aggressive war. It sets out his three-gauge test for evaluating doctrines by precedent, evidence and social benefit."
+    },
+    {
+      "title": "Later Mohist Canons (Mo bian)",
+      "year": -300,
+      "synopsis": "Technical chapters added by later Mohists covering logic, definitions, disputation, optics (including pinhole camera observations), mechanics and defensive siegecraft. They represent the high-water mark of formal argumentation in early China."
+    }
+  ]
+}

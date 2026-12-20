@@ -1,0 +1,51 @@
+{
+  "slug": "mulla-sadra",
+  "name": "Mulla Sadra",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1571,
+  "deathYear": 1640,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Existence is the foundation of reality; essences are only the shadows cast by its limits.",
+  "shortSummary": "The greatest philosopher of Safavid Persia and founder of 'Transcendent Theosophy' (al-Hikma al-Muta'aliya). Working right beside Descartes's generation in Europe, he reversed centuries of Islamic metaphysics by arguing for the primacy of existence and 'substantial motion.'",
+  "avatarUrl": "/media/portraits/mulla-sadra-O08qEwTGoc1PECxKemgj4Fw5CiURrV.jpg",
+  "networkX": 67,
+  "networkY": 62,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Primacy of existence (asalat al-wujud): against Avicenna's emphasis on fixed essences and Suhrawardi's focus on essence, Sadra argued that existence (wujud) is what is truly real, while essences ('horse,' 'stone,' 'human') are merely mental boundaries.",
+    "Gradation of being (tashkik al-wujud): existence is not a flat binary switch (on/off) but a single luminous spectrum varying in intensity — like faint candlelight and blazing noon sun sharing the same nature of light.",
+    "Substantial motion (al-haraka al-jawhariyya): not just surface qualities like color or location change, but the very underlying substance of material things is in continuous dynamic flow toward greater perfection.",
+    "The human soul is 'bodily in origination and spiritual in survival': it begins entangled with the growing body and gradually intensifies its own existence through knowledge and virtue toward lasting spiritual form.",
+    "He united three paths that had long fought one another in Islamic thought: Aristotelian rational demonstration, Suhrawardi's Illuminationist intuition and Ibn Arabi's mystical metaphysics.",
+    "Unity of knower and known (ittihad al-'aqil wa-l-ma'qul): true knowledge does not merely paste a copy inside your skull; knowing transforms and expands the actual level of existence of the knower.",
+    "Because everything is dynamic existence unfolding continuously, the cosmos is inherently evolving rather than frozen in static medieval categories.",
+    "He became the towering cornerstone of later Persian and Shi'i philosophy, studied intensively across Iran and South Asia right down to the present."
+  ],
+  "biography": [
+    "Sadr al-Din Muhammad al-Shirazi, universally known as Mulla Sadra, was born around 1571 into a wealthy, influential family in Shiraz, Persia, during the golden age of the Safavid dynasty. Educated in the new imperial capital of Isfahan under brilliant masters including Mir Damad (founder of the School of Isfahan) and Baha al-Din al-Amili, he absorbed Arabic Aristotelianism, Avicenna, Illuminationism and Sufi metaphysics.",
+    "His fearless originality provoked fierce hostility from rigid legalist clerics who disapproved of philosophy and mysticism. Disillusioned, Sadra withdrew for roughly a decade to Kahak, a quiet village near Qom, devoting himself to meditation, fasting and inner reflection. That retreat produced his dramatic philosophical breakthrough: a vision of reality as dynamic, graded existence rather than static essences.",
+    "Later recalled by the governor of Shiraz to head a major new college, Sadra spent his final decades teaching, writing over forty works and mentoring eminent students who carried his system across Persia and India. He died around 1640 in Basra while making his seventh pilgrimage to Mecca on foot.",
+    "His magnum opus — The Four Intellectual Journeys (Al-Asfar al-Arba'a) — stands as one of the grandest systematic works in the entire history of philosophy. Structured around four spiritual-rational journeys (from creatures to God, within God, back from God to creatures, and among creatures with God), it seamlessly weaves tight syllogistic arguments together with visionary insight.",
+    "Working in the exact decades of René Descartes and Francis Bacon, Sadra tackled parallel foundational questions about being, mind and change — yet arrived at a radically process-oriented, existentialist metaphysics centuries before Hegel, Whitehead or Heidegger.",
+    "While long under-read in European surveys of early modern philosophy, Mulla Sadra is increasingly recognized worldwide as a major early modern thinker who transformed metaphysics into a philosophy of living, evolving existence."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Four Intellectual Journeys (Al-Asfar al-Arba'a)",
+      "year": 1628,
+      "synopsis": "Mulla Sadra's monumental four-part masterwork synthesizing Aristotelian logic, Illuminationism and Sufi metaphysics around the primacy of existence, gradation of being and substantial motion."
+    },
+    {
+      "title": "The Book of Metaphysical Penetrations (Kitab al-Masha'ir)",
+      "year": 1630,
+      "synopsis": "A crisp, compact distillation of his ontology arguing why existence precedes essence and grounds both thought and nature."
+    },
+    {
+      "title": "The Wisdom of the Throne (Al-Hikma al-'Arshiyya)",
+      "year": 1635,
+      "synopsis": "A luminous late treatise outlining his theories of God, the evolving human soul and the afterlife."
+    }
+  ]
+}

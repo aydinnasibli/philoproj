@@ -1,0 +1,51 @@
+{
+  "slug": "dogen",
+  "name": "Dōgen",
+  "status": "published",
+  "era": "medieval-japan",
+  "birthYear": 1200,
+  "deathYear": 1253,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "To study the self is to forget the self. To forget the self is to be actualized by myriad things.",
+  "shortSummary": "A thirteenth-century Japanese Zen master, founder of the Sōtō school and author of the Shōbōgenzō. In daring philosophical prose, he collapsed the gap between practice and enlightenment and reimagined time as identical with living being (uji).",
+  "avatarUrl": "/media/portraits/dogen-U63xpoq1DkliBcBWlbtPUkmeo5wEyz.jpg",
+  "networkX": 57.5,
+  "networkY": 24,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kitaro-nishida",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Practice and enlightenment are one (shusho-itto): sitting meditation (zazen) is not a ladder you climb to earn a future reward called awakening. Practicing with wholehearted attention already is awakened presence.",
+    "In his landmark essay 'Uji' ('Being-Time'), time is not an empty ticking conveyor belt passing over static objects. Everything that exists is time itself — right now, unfolding in vivid presence.",
+    "Rejecting the idea that Buddha-nature is a hidden jewel buried inside us, he re-read the classic sutra line to mean: 'All existence is Buddha-nature' — impermanence itself (trees, stones, breath, grief) is enlightenment.",
+    "His core injunction is shinjin datsuraku — 'casting off body and mind': releasing the rigid habit of dividing experience into an isolated ego inside and a separate world outside.",
+    "Language is not merely a deceptive obstacle as some Zen caricatures claim; living, poetic, paradoxical words can actively express awakening when freed from frozen concepts.",
+    "Non-dual awareness does not float above ordinary life: chopping vegetables, washing a bowl and cooking temple meals are full arenas of philosophical practice.",
+    "He wrote the Shōbōgenzō in vernacular Japanese rather than elite classical Chinese, transforming Japanese itself into a rich vehicle for deep metaphysical reasoning.",
+    "His bold insights on time, embodiment and non-duality deeply inspired Kitarō Nishida, the Kyoto School and twentieth-century dialogue with Heidegger and phenomenology."
+  ],
+  "biography": [
+    "Eihei Dōgen was born in 1200 in Kyoto into an aristocratic family during the turbulent opening years of Japan's Kamakura era. Orphaned early — his mother died when he was seven — he was struck deeply by the fragility of human life and entered the powerful Tendai monastery on Mount Hiei as a boy. There one burning question haunted him: If every being already possesses Buddha-nature, why did all Buddhas still have to practice tirelessly?",
+    "Dissatisfied with the answers in Japan, Dōgen sailed to Song-dynasty China in 1223. After wandering among Zen monasteries, he met the strict Chan master Tiantong Rujing, who transformed his life with a single remark during meditation: 'Practice Zen by casting off body and mind.' Dōgen experienced a sudden breakthrough and returned home in 1227 carrying not relics or grand texts, but only 'open hands' — grounded in simple sitting meditation.",
+    "He founded what became the Sōtō school of Japanese Zen, eventually establishing the serene mountain monastery Eihei-ji in remote Echizen province to focus purely on disciplined practice far from Kyoto politics. He died in 1253 after returning briefly to Kyoto for medical treatment.",
+    "Dōgen's philosophical masterwork, the Shōbōgenzō ('Treasury of the True Dharma Eye'), contains ninety-five essays written in vivid, inventive Japanese punctuated by daring reinterpretations of classical Chinese Zen dialogues. In essays like 'Genjōkōan' ('Actualizing the Fundamental Point') and 'Uji' ('Being-Time'), he dismantled dualistic habits — self versus world, means versus end, permanent essence versus fleeting moment.",
+    "For Dōgen, there is no static observer standing outside time waiting for enlightenment to arrive next Tuesday. Each single moment holds the whole universe unfolding in action, and genuine wisdom means participating wholeheartedly right where you stand.",
+    "Though largely restricted inside Sōtō monastic circles for centuries, Dōgen burst into global philosophy in the twentieth century when thinkers like Tetsurō Watsuji and Kitarō Nishida recognized in him a world-class metaphysician — frequently read today alongside Martin Heidegger for his extraordinary philosophy of time and being."
+  ],
+  "importantWorks": [
+    {
+      "title": "Treasury of the True Dharma Eye (Shōbōgenzō)",
+      "year": 1253,
+      "synopsis": "Dōgen's monumental collection of philosophical essays exploring being-time (uji), the unity of practice and awakening, language, embodiment and non-duality. One of the greatest works of Japanese philosophy."
+    },
+    {
+      "title": "Instructions to the Cook (Tenzo Kyōkun)",
+      "year": 1237,
+      "synopsis": "A warm, practical guide treating everyday kitchen work — choosing rice, keeping utensils clean, serving with care — as a supreme expression of awakened mind."
+    }
+  ]
+}

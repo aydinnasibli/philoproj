@@ -1,0 +1,27 @@
+{
+  "slug": "jainism",
+  "title": "Jainism",
+  "status": "published",
+  "eraRange": "c. 550 BC – today",
+  "startYear": -550,
+  "tagline": "Radical non-violence, karma and many-sided truth.",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "mahavira",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Ahimsa (non-violence) toward every living soul as the highest ethical principle.",
+    "Anekantavada (many-sidedness): reality exceeds any single dogmatic perspective.",
+    "Liberation of the eternal individual soul (jiva) by stopping and shedding subtle material karma.",
+    "Five Great Vows: non-violence, truthfulness, non-stealing, restraint and non-possession."
+  ],
+  "description": [
+    "Revived and systematized by Mahavira in ancient India, Jainism belongs alongside Buddhism to the shramana movement that questioned Vedic ritual hierarchy and creator-god theology. Its ethical core centers on deep reverence for every living being.",
+    "Over the centuries Jain philosophers developed an extraordinarily nuanced logic of conditional perspective (syadvada), turning intellectual humility into a formal tool of philosophical dialogue."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "ramanuja",
+  "name": "Ramanuja",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 1017,
+  "deathYear": 1137,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Brahman is real, the soul is real, and the world is real — all united as one living body.",
+  "shortSummary": "A South Indian theologian and philosopher, the chief architect of Vishishtadvaita ('qualified non-dualism') Vedanta. Challenging Shankara directly, he defended the reality of the physical world, individual souls and loving devotion (bhakti) to a personal God.",
+  "avatarUrl": "/media/portraits/ramanuja-G29iZcs4UKDmgp5hplmQz2BcI9e9Jy.jpg",
+  "networkX": 55.5,
+  "networkY": 60,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Vishishtadvaita ('qualified non-dualism'): reality is one, but not a blank featureless unity. Brahman (identified with Vishnu-Narayana) is a supreme personal God qualified by two real, distinct modes — conscious souls (cit) and non-conscious matter (acit).",
+    "He explained the unity using the 'body–soul' analogy: just as a person's body belongs to, depends on and is directed by the soul while remaining genuinely real, individual souls and the physical world form the 'body' of God.",
+    "Against Shankara's claim that the everyday world is superimposed error, Ramanuja launched the famous 'Seven Objections' to avidya (ignorance), asking: Whose ignorance is it? If only Brahman exists, ignorance cannot belong to Brahman without destroying its perfection.",
+    "All valid knowledge grasps things with real attributes and distinctions; perception of a completely featureless, qualityless reality is impossible.",
+    "Liberation (moksha) is not erasing your individuality into blank consciousness, but attaining joyful, eternal communion with God free of suffering and rebirth.",
+    "Knowledge and ritual duty prepare the mind, but the decisive path to liberation is bhakti — steady, loving meditation and self-surrender (prapatti) to divine grace.",
+    "He preserved a warm, inclusive social vision inspired by the Tamil Alvar poet-saints, welcoming devotion across caste and background.",
+    "His system provided the philosophical backbone for major devotional (bhakti) movements across India and set the stage for later Vedanta debates with Madhva."
+  ],
+  "biography": [
+    "Ramanuja was born in Sriperumbudur near modern Chennai in 1017 (traditional dates run 1017–1137; many modern historians estimate a slightly shorter lifespan within the late eleventh and early twelfth centuries). Trained early in the Advaita Vedanta school of Shankara at Kanchipuram, he grew increasingly dissatisfied with its claim that the world is mere appearance and that God has no real personal qualities.",
+    "Drawn instead to the ecstatic Tamil devotional hymns of the Alvar poets and the Shri Vaishnava lineage of Yamunacharya, Ramanuja eventually settled at the great temple town of Srirangam. There he organized temple administration, taught hundreds of disciples and wrote rigorous Sanskrit commentaries defending a realist, devotional reading of the Upanishads, the Bhagavad Gita and the Brahma Sutras.",
+    "Ramanuja's defining philosophical duel was with Advaita. In his magnum opus, the Shri Bhashya, he argued with devastating precision against Shankara's theory of cosmic ignorance: if Brahman is pure undifferentiated light, what hides it? And if you appeal to beginningless ignorance, you quietly sneak a second principle beside Brahman. Far more coherent, he argued, is to take the Upanishads seriously when they say God knows, loves, creates and dwells within every soul.",
+    "By framing the cosmos as God's living body, Ramanuja kept both monism and real difference alive at once. The clay pot is still clay, yet the pot really exists and serves a real purpose; likewise, souls and nature depend utterly on God without dissolving into illusion.",
+    "Legend remembers him as fiercely compassionate: after receiving a sacred mantra meant to be kept secret, he allegedly climbed the temple tower and shouted it aloud so everyone below could share in liberation.",
+    "As the foundational philosopher of Vishishtadvaita, Ramanuja deeply reshaped Indian theology, giving devotional Hinduism an intellectual counterweight to Advaita that remains vibrant across South India and worldwide."
+  ],
+  "importantWorks": [
+    {
+      "title": "Shri Bhashya (Commentary on the Brahma Sutras)",
+      "year": 1100,
+      "synopsis": "Ramanuja's masterpiece presenting Vishishtadvaita Vedanta. Its celebrated opening critique dismantles Advaita's theory of cosmic ignorance through seven sharp logical objections."
+    },
+    {
+      "title": "Summary of the Meaning of the Vedas (Vedarthasangraha)",
+      "year": 1090,
+      "synopsis": "A lucid independent treatise harmonizing Upanishadic passages around his body–soul model of God, souls and matter."
+    },
+    {
+      "title": "Commentary on the Bhagavad Gita (Gitabhashya)",
+      "year": 1105,
+      "synopsis": "A devotional reading of the Gita emphasizing steady loving meditation (bhakti) and surrender to grace as the highest path to liberation."
+    }
+  ]
+}

@@ -8,7 +8,7 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "Truth cannot contradict truth.",
   "shortSummary": "An Andalusian judge, physician and philosopher whose commentaries on nearly all of Aristotle made him ‘the Commentator’ for medieval Europe. He argued that Islamic law commands philosophy for those able to pursue it, and that demonstrated truth cannot conflict with revelation.",
-  "avatarUrl": "/media/portraits/averroes-CjIkQAQnS83bRNgUhQl2zP0M9JmgIG.jpg",
+  "avatarUrl": "/media/portraits/averroes-XxAdyLjmbZPSnICrjZPRKkadGBT6UG.jpg",
   "networkX": 54.88889,
   "networkY": 30,
   "taught": [],
@@ -20,6 +20,10 @@
     {
       "thinker": "duns-scotus",
       "strength": "weak"
+    },
+    {
+      "thinker": "ibn-khaldun",
+      "strength": "medium"
     },
     {
       "thinker": "roger-bacon",

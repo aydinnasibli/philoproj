@@ -8,7 +8,7 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "The good Nature is like water. The Physical Nature is as if you sprinkled soy and salt in it so that it all becomes one flavour.",
   "shortSummary": "A scholar, teacher and reluctant official of the Southern Song dynasty, Zhu Xi united the ideas of earlier Neo-Confucians into a system built on principle (li) and vital energy (qi). His commentaries on the Four Books were the basis of China’s civil service examinations from 1313 to 1905 and shaped thought across East Asia.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/zhu-xi-sznbk2a78ubSSfMZn3JEBNX2YozdS9.jpg",
   "networkX": 55.2963,
   "networkY": 36,
   "taught": [],
@@ -16,6 +16,10 @@
     {
       "thinker": "leibniz",
       "strength": "weak"
+    },
+    {
+      "thinker": "wang-yangming",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [

@@ -22,8 +22,16 @@
       "strength": "strong"
     },
     {
+      "thinker": "mozi",
+      "strength": "medium"
+    },
+    {
       "thinker": "voltaire",
       "strength": "medium"
+    },
+    {
+      "thinker": "xunzi",
+      "strength": "strong"
     },
     {
       "thinker": "zhu-xi",

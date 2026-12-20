@@ -1,0 +1,41 @@
+{
+  "slug": "han-feizi",
+  "name": "Han Feizi",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -280,
+  "deathYear": -233,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "A ruler does not need to wait for people to be good; he relies on laws that keep them from doing wrong.",
+  "shortSummary": "A noble-born thinker of the Warring States period and the chief theorist of Legalism. Building on Xunzi's skepticism of human nature, he designed a cool, unsentimental science of statecraft grounded in clear law, impartial enforcement and administrative technique.",
+  "avatarUrl": "/media/portraits/han-feizi-XdaE4NQmeObm0kxbl9V7PP3mtM1X4N.jpg",
+  "networkX": 39,
+  "networkY": 44,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Governance must rely on institutions, not on the personal virtue of rulers or citizens. Even a mediocre leader can govern well if backed by clear, consistent laws, whereas waiting for a sage king invites ruin.",
+    "His system rests on three pillars: fa (public, impartial law), shu (administrative technique for overseeing and checking officials) and shi (the structural power and authority built into the office itself).",
+    "People are driven reliably by self-interest, responding to reward and punishment. Laws should therefore apply equally to nobles and commoners, making compliance predictable and profitable.",
+    "Times change, so laws must change with them. He mocked Confucians who clung to ancient sage kings as being like a farmer who waits by a tree stump hoping another rabbit will run into it and break its neck.",
+    "To prevent ministers from usurping power, a ruler should align 'names' with 'reality' (xingming): compare an official's stated promise against actual results, rewarding exact fulfillment and punishing both shortfalls and overreach.",
+    "He saw private loyalty, scholarly faction and eloquent persuasion as threats to public order, warning rulers to beware ministers who flatter or trade in high-minded rhetoric.",
+    "Unlike Confucianism, which sought moral transformation, Legalism treats politics as a realist engineering problem: how to keep a state rich, orderly and militarily secure under conditions of scarcity.",
+    "Although he died in prison, his writings deeply shaped the Qin unification of China and left a lasting imprint on China's imperial bureaucracy alongside Confucianism."
+  ],
+  "biography": [
+    "Han Fei, respectfully called Han Feizi ('Master Han Fei'), was born around 280 BC into the ruling family of the small, vulnerable state of Han. Afflicted with a stutter that made public debate difficult, he poured his sharp, ironic intelligence into writing. Alongside Li Si — who would become the chancellor of Qin — he studied under the great Confucian Xunzi, absorbing Xunzi's view that human beings are naturally driven by self-interest while concluding that moral education and ritual were far too weak to stabilize a warring world.",
+    "Repeatedly unable to persuade the king of Han to adopt his reforms, Han Fei wrote blistering essays analyzing why states collapse and how rulers lose control to ambitious ministers. Copies of his work eventually reached Ying Zheng, the future First Emperor of Qin, who reportedly exclaimed that he could die happy if he could only meet the author.",
+    "In 233 BC Han Fei was sent as an envoy to Qin to negotiate on Han's behalf. Ironically, his old classmate Li Si grew jealous and suspicious of his loyalty to Han, warning the king that Han Fei would never truly serve Qin. Thrown into prison while awaiting an audience, Han Fei was pressured by Li Si into taking poison before the king could reconsider his order.",
+    "Han Fei synthesized earlier Legalist strands into one coherent philosophy of the state: Shang Yang's emphasis on strict, public law (fa); Shen Buhai's administrative methods for keeping ministers accountable (shu); and Shen Dao's focus on positional authority (shi). Together, these tools let a ruler govern without relying on charisma, luck or private virtue.",
+    "In his memorable fables, he punctured romantic ideals about the past. A man who saw a hare dash itself against a stump abandoned his plow to wait for another — just like rulers trying to solve modern crises with outdated laws. A swordsmith or arrow-maker succeeds not by hoping people are good, but by building things that work even when used imperfectly.",
+    "While Qin's harsh rule collapsed soon after the First Emperor's death, later dynasties officially denounced Legalism while quietly keeping its administrative core: written law codes, standardized ranks, surveillance of officials and performance reviews. Han Feizi is frequently compared with Niccolò Machiavelli and Thomas Hobbes as one of history's most candid theorists of political realism."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Han Feizi",
+      "year": -235,
+      "synopsis": "Fifty-five incisive essays and memorable parables outlining Legalist statecraft: public law, official accountability, positional power and an unsentimental critique of Confucian moralism. Widely regarded as the clearest realist treatise on politics from ancient China."
+    }
+  ]
+}

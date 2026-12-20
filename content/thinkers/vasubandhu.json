@@ -1,0 +1,61 @@
+{
+  "slug": "vasubandhu",
+  "name": "Vasubandhu",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 350,
+  "deathYear": 430,
+  "coreBranch": "Epistemology",
+  "hookQuote": "All this is appearance-only, because nonexistent objects appear just as a person with blurred vision sees floating hairs.",
+  "shortSummary": "A towering fourth- to fifth-century Indian Buddhist philosopher who mastered both early Abhidharma analysis and Mahayana Yogacara idealism. Writing with his half-brother Asanga, he reshaped Buddhist theories of mind, perception and karma.",
+  "avatarUrl": "/media/portraits/vasubandhu-zPC9FtitLyvP5U8o2B31HZc8VgPS8f.jpg",
+  "networkX": 43,
+  "networkY": 44,
+  "taught": [
+    {
+      "thinker": "dignaga",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "dogen",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "His early masterpiece, the Abhidharmakosha, gave a crystal-clear encyclopedic map of Buddhist psychology, breaking experience into momentary physical and mental elements (dharmas) while critiquing his own school from a Sautrantika angle.",
+    "After turning to Mahayana Yogacara, he argued for vijnapti-matra ('cognition-only' or 'representation-only'): what we experience as external material objects are appearances structured by the mind, much like vivid dreams.",
+    "He challenged atomism directly: if indivisible atoms have no size they cannot build a chair; if they have sides facing different directions they can be divided and are not truly indivisible.",
+    "To explain why our experiences are shared and karma persists without a permanent soul, Yogacara introduced the 'storehouse consciousness' (alayavijnana) — a deep subconscious stream holding karmic seeds until they ripen.",
+    "He distinguished three natures (trisvabhava): the imagined nature (false belief in fixed subjects and objects), the dependent nature (the actual flow of conditioned experience) and the perfected nature (seeing that flow free of clinging projections).",
+    "Saying 'all is cognition-only' does not mean anything goes: waking life has intersubjective regularity shaped by shared karmic habits, unlike a solitary hallucination.",
+    "Realizing the constructedness of our mental categories softens grasping, dissolving the sharp wall between 'my self' and 'the outside world.'",
+    "His writings deeply influenced East Asian Buddhism (Faxiang, Huayan, Chan/Zen) as well as Indian Buddhist epistemology through his student Dignaga."
+  ],
+  "biography": [
+    "Vasubandhu was born in Purushapura (modern Peshawar, in Gandhara) during the fourth century AD — most scholars place his life around 350–430, though a minority argue there were two distinct authors sharing the name. Raised in a learned Brahmin family, he entered Buddhist monastic life alongside his elder half-brother Asanga and quickly became famous across India for his encyclopedic memory and razor-sharp debates.",
+    "In his early career Vasubandhu studied the Sarvastivada Abhidharma in Kashmir and wrote the Abhidharmakosha ('Treasury of Abhidharma'), summarizing an enormous body of scholastic doctrine in six hundred verses — then adding a prose auto-commentary that brilliantly questioned many of its claims from the leaner Sautrantika perspective. That single book became the standard textbook of Buddhist philosophy across India, Tibet, China and Japan.",
+    "According to traditional biographies, Asanga eventually persuaded his younger brother to embrace Mahayana Buddhism and the Yogacara ('Practice of Yoga') school. Vasubandhu then poured the same analytical rigor into defending Yogacara's signature thesis: that everyday experience is 'representation-only' (vijnapti-matra).",
+    "In his compact Twenty Verses (Vimsatika), he answered common-sense objections to idealism: Why can't we walk through walls? Why do different people see the same river? Why do actions hurt if things are mind-dependent? He pointed out that dreams already contain consistent space, time and painful consequences — and argued that physical atomism runs into fatal geometric contradictions.",
+    "In his Thirty Verses (Trimsika), written late in life, Vasubandhu outlined the eight layers of consciousness — the five senses, ordinary thinking mind, ego-making consciousness and the deep storehouse consciousness (alayavijnana) — showing how liberation happens through a fundamental 'revolution of the basis' in perception.",
+    "His student Dignaga founded Buddhist logic, and translations by Xuanzang carried Vasubandhu's works to China and Japan. In contemporary philosophy of mind and epistemology, Vasubandhu is widely read alongside George Berkeley, Immanuel Kant and modern predictive-processing theories of perception."
+  ],
+  "importantWorks": [
+    {
+      "title": "Treasury of Abhidharma (Abhidharmakosha)",
+      "year": 400,
+      "synopsis": "A sweeping encyclopedic synthesis of early Buddhist metaphysics, psychology, perception and karma, accompanied by an incisive commentary critiquing scholastic excesses."
+    },
+    {
+      "title": "Twenty Verses (Vimsatika)",
+      "year": 415,
+      "synopsis": "A concise, brilliantly argued defense of Yogacara 'representation-only,' refuting material atomism and answering objections about intersubjectivity, dreams and causal effectiveness."
+    },
+    {
+      "title": "Thirty Verses (Trimsika)",
+      "year": 425,
+      "synopsis": "A compact summary of Yogacara psychology introducing the storehouse consciousness, the transformation of mental streams and the three natures of reality."
+    }
+  ]
+}

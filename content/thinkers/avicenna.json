@@ -30,12 +30,20 @@
       "strength": "strong"
     },
     {
+      "thinker": "ibn-arabi",
+      "strength": "medium"
+    },
+    {
       "thinker": "maimonides",
       "strength": "medium"
     },
     {
       "thinker": "meister-eckhart",
       "strength": "medium"
+    },
+    {
+      "thinker": "mulla-sadra",
+      "strength": "strong"
     },
     {
       "thinker": "roger-bacon",

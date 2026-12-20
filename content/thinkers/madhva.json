@@ -1,0 +1,51 @@
+{
+  "slug": "madhva",
+  "name": "Madhva",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 1238,
+  "deathYear": 1317,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Real distinction is the very fabric of existence; God alone is independent.",
+  "shortSummary": "A thirteenth-century South Indian philosopher who founded Dvaita ('dualism') Vedanta. Standing against both Shankara and Ramanuja, he insisted on five real, eternal distinctions and on God's absolute independence over a genuinely real universe.",
+  "avatarUrl": "",
+  "networkX": 59.5,
+  "networkY": 66,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Dvaita ('dualism') draws one fundamental divide: between independent reality (svatantra — God/Vishnu alone) and dependent reality (paratantra — everything else, including souls and matter).",
+    "He defended the 'Five Real Differences' (panchabheda) as permanent and irreducible: between God and souls, God and matter, one soul and another, souls and matter, and one piece of matter and another.",
+    "Against Advaita's view that difference is an illusion, Madhva argued that identity itself requires distinction: even saying 'A is B' only means something if you understand how things differ from what they are not.",
+    "Ordinary perception is fundamentally trustworthy when unimpaired; we genuinely see real trees, real friends and real suffering, not cosmic hallucinations.",
+    "Because God is completely independent and souls remain permanently distinct from Him, liberation is never merging into God — it is entering the clearest possible loving relationship with God according to each soul's nature.",
+    "He taught a controversial doctrine of the innate diversity of souls (taratamya), holding that individual souls differ permanently in their natural capacity for bliss and devotion.",
+    "He built a powerful realist epistemology grounded in the inner 'witness' (sakshi) — an infallible direct awareness that verifies basic perceptions like pleasure, pain and the passing of time.",
+    "His sharp logical style sparked centuries of fierce, brilliant debate between Dvaita and Advaita logicians across India."
+  ],
+  "biography": [
+    "Madhvacharya — born Vasudeva in 1238 near Udupi in coastal Karnataka — displayed remarkable physical vigor and intellectual independence from childhood. Ordained young into an Advaita monastery, he soon broke decisively with his teachers over non-dualism, finding their claim that the world is illusory and the soul identical with God both logically flawed and religiously untenable.",
+    "After travelling north to Badarinath in the Himalayas, Madhva returned to found his own monastic order centered on the Krishna temple at Udupi, establishing eight monasteries (ashta mathas) that still operate today in a rotating cycle of stewardship. He lived into his late seventies, writing thirty-seven concise, combative Sanskrit treatises and debating scholars across southern and northern India.",
+    "Philosophically, Madhva is the staunchest realist among the major Vedanta thinkers. He argued that Shankara's non-dualism collapses under ordinary experience: if the self were really infinite bliss, nobody would feel pain or ask questions about it. Even Ramanuja's qualified non-dualism struck him as too soft a compromise, since calling souls God's 'body' threatened to taint God's perfection with human weakness.",
+    "Instead, Madhva built Vedanta around absolute dependence versus independence. Only God is completely self-sufficient; the physical world and every individual soul truly exist, truly act and truly persist eternally, entirely sustained by divine power. To know this reality reliably, he appealed to the sakshi — an inner intuitive witness that directly registers core facts without infinite regress.",
+    "Like the two earlier Vedanta giants, he wrote commentaries on the Brahma Sutras, the Bhagavad Gita and the principal Upanishads, reading the entire triple canon consistently as teaching God's supremacy and loving devotion.",
+    "Madhva died around 1317. His tradition gave rise to the lively Kannada Haridasa devotional poets and a dazzling school of later logicians such as Jayatirtha and Vyasatirtha, keeping Vedanta's three-way debate — non-dualism, qualified non-dualism and dualism — intellectually electric for centuries."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Brahma Sutras (Brahmasutrabhashya)",
+      "year": 1275,
+      "synopsis": "Madhva's compact, forceful commentary reading Badarayana's aphorisms as a defense of Dvaita realism, God's absolute independence and eternal distinction."
+    },
+    {
+      "title": "Logical Exposition (Anuvyakhyana)",
+      "year": 1280,
+      "synopsis": "A demanding verse treatise defending Dvaita against Advaita and other rival schools, laying out his core arguments for real difference and reliable perception."
+    },
+    {
+      "title": "Examination of Truth (Tattvaviveka)",
+      "year": 1270,
+      "synopsis": "A brief independent tract sketching the core divide between independent reality (God) and dependent reality (souls and matter)."
+    }
+  ]
+}

@@ -12,7 +12,12 @@
   "networkX": 90.1975,
   "networkY": 50,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "habermas",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "Advanced industrial society controls people less by terror than by comfort: it delivers goods, absorbs opposition and makes unfreedom feel like freedom. Marcuse called the result ‘one-dimensional’ — a society in which the capacity to imagine anything beyond the existing order withers.",
     "Not all needs are genuinely our own. Many ‘false needs’ — to consume, to compete, to buy what others buy — are imposed by social interests that profit from them, and their satisfaction keeps people content with a system that limits them.",

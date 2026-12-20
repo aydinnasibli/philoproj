@@ -1,0 +1,27 @@
+{
+  "slug": "legalism",
+  "title": "Legalism",
+  "status": "published",
+  "eraRange": "c. 350 – 221 BC",
+  "startYear": -350,
+  "tagline": "Realist statecraft built on public law, administrative control and positional power.",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "han-feizi",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Public, predictable law (fa) applied impartially to nobles and commoners alike.",
+    "Administrative techniques (shu) checking stated promises against actual official performance.",
+    "Positional authority (shi) allowing institutions to work without relying on a ruler's personal virtue.",
+    "Adaptation of institutions to changing times rather than clinging to idealized past golden ages."
+  ],
+  "description": [
+    "Legalism (Fajia) emerged in Warring States China as a tough-minded engineering approach to government. Rather than trying to make citizens morally perfect, Legalist thinkers sought clear systems of law, incentive and accountability strong enough to preserve order under realistic conditions.",
+    "Synthesized by Han Feizi, Legalist statecraft powered the Qin unification of China in 221 BC and quietly shaped China's imperial legal and bureaucratic machinery for two millennia."
+  ]
+}

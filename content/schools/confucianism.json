@@ -19,6 +19,14 @@
     {
       "thinker": "zhu-xi",
       "key": false
+    },
+    {
+      "thinker": "xunzi",
+      "key": true
+    },
+    {
+      "thinker": "wang-yangming",
+      "key": true
     }
   ],
   "ledTo": [

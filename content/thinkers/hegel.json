@@ -51,11 +51,19 @@
       "strength": "strong"
     },
     {
+      "thinker": "habermas",
+      "strength": "medium"
+    },
+    {
       "thinker": "heidegger",
       "strength": "weak"
     },
     {
       "thinker": "kierkegaard",
+      "strength": "strong"
+    },
+    {
+      "thinker": "kitaro-nishida",
       "strength": "strong"
     },
     {

@@ -1,0 +1,46 @@
+{
+  "slug": "dignaga",
+  "name": "Dignaga",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 480,
+  "deathYear": 540,
+  "coreBranch": "Logic",
+  "hookQuote": "There are only two valid sources of knowledge: perception and inference.",
+  "shortSummary": "A fifth- to sixth-century South Indian Buddhist philosopher who founded the Indian Buddhist tradition of logic and epistemology. He reshaped Indian debate with his sharp divide between raw perception and conceptual language.",
+  "avatarUrl": "",
+  "networkX": 47.5,
+  "networkY": 38,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Only two means of valid knowledge (pramanas) exist: perception (pratyaksha), which grasps unique, unlabelled particulars, and inference (anumana), which works through general concepts and language.",
+    "Perception is strictly free of conceptual construction (kalpana-apodha). The moment you call something 'a blue pot,' you have left bare sensation behind and added a mental label.",
+    "How do words mean anything if only unique particulars exist? Dignaga answered with apoha ('exclusion'): calling something a 'cow' does not point to a spooky Platonic universal, but simply excludes everything that is a 'non-cow.'",
+    "He rejected testimony and scripture as independent sources of knowledge, insisting that reliable words simply reduce to valid inference about whether a speaker is trustworthy.",
+    "He formalized the 'Wheel of Reasons' (hetucakra), a three-by-three matrix testing when a logical sign reliably justifies a conclusion — helping turn Indian debate rules into systematic logic.",
+    "Every conscious awareness carries reflexive self-awareness (svasamvedana): seeing blue also implicitly includes being aware of the seeing itself, preventing an infinite regress of inner observers.",
+    "His strict nominalism challenged Hindu Nyaya and Mimamsa realists who insisted that universals like 'cowness' exist independently out in the world.",
+    "Completed and sharpened by Dharmakirti a century later, Dignaga's epistemology dominated Buddhist universities like Nalanda and traveled deeply into Tibetan philosophy."
+  ],
+  "biography": [
+    "Dignaga was born around 480 AD near Kanchipuram in southern India. Initially ordained in the Vatsiputriya Buddhist school, he broke with it over its unusual view of the person and went on to study under the Yogacara master Vasubandhu. He spent much of his career debating Hindu Nyaya, Samkhya and Mimamsa philosophers, earning a legendary reputation as a fearless logician — traditional stories claim he defeated a prominent Brahmin debater at the great monastic university of Nalanda.",
+    "At a time when rival Indian schools argued furiously over how we can know anything reliably, Dignaga executed an 'epistemological turn.' Instead of merely defending Buddhist metaphysical claims, he rebuilt the very rules of evidence, perception and language from the ground up.",
+    "His core move was a clean, uncompromising split between two modes of knowing. Perception directly contacts unique, momentary particulars without words or categories. Inference and language operate entirely through concepts — useful shortcuts for guiding action, even though they flatten unique reality into generic types.",
+    "That created an obvious puzzle: if universals are not real things out in the world, why does the word 'cow' work consistently? Dignaga's celebrated apoha ('exclusion') theory offered a radically economical solution: concepts work by carving out boundaries of difference. To call an animal a cow is to distinguish it from non-cows, without needing to invent an eternal essence floating behind every barnyard.",
+    "In his final and greatest work, the Compendium of Means of Knowledge (Pramanasamuccaya), he unified his theories of perception, inference, language and debate into one tight architecture. He died around 540 AD, leaving his work to be brilliantly expanded by Dharmakirti.",
+    "For centuries Indian philosophers across Hindu, Buddhist and Jain lines had to answer Dignaga's arguments. Though most of his Sanskrit originals were lost in India, they survived faithfully in Tibetan and Chinese translations, and modern philosophers of language and logic view him as one of the sharpest nominalists in ancient world thought."
+  ],
+  "importantWorks": [
+    {
+      "title": "Compendium of Means of Knowledge (Pramanasamuccaya)",
+      "year": 530,
+      "synopsis": "Dignaga's masterwork unifying his theories of perception, inference, the apoha theory of meaning and reflexive self-awareness. One of the foundational texts of Indian epistemology and logic."
+    },
+    {
+      "title": "Examination of the Object of Cognition (Alambanapariksha)",
+      "year": 515,
+      "synopsis": "A short, incisive treatise arguing that neither individual atoms nor aggregates of atoms can truly serve as the external cause of perceptual awareness."
+    }
+  ]
+}

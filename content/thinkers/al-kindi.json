@@ -1,0 +1,60 @@
+{
+  "slug": "al-kindi",
+  "name": "Al-Kindi",
+  "status": "published",
+  "era": "medieval",
+  "birthYear": 801,
+  "deathYear": 873,
+  "coreBranch": "Epistemology",
+  "hookQuote": "We should not be ashamed to appreciate the truth and to acquire it wherever it comes from.",
+  "shortSummary": "Known as the 'Philosopher of the Arabs,' Al-Kindi worked in ninth-century Abbasid Baghdad at the House of Wisdom. He pioneered the integration of Greek philosophy into Arabic and offered one of the earliest philosophical arguments for a finite universe.",
+  "avatarUrl": "",
+  "networkX": 49.5,
+  "networkY": 48,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "al-farabi",
+      "strength": "strong"
+    },
+    {
+      "thinker": "avicenna",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "He defended philosophy as fully compatible with Islam, famously insisting that truth is truth regardless of whether it comes from distant nations or earlier non-Muslim thinkers like Aristotle and Plato.",
+    "Against Aristotle's belief that the universe is eternal, Al-Kindi used mathematical finitude arguments to show that an actual infinite past is impossible — meaning the universe must have a beginning in time.",
+    "His 'First Cause' is the True One (al-Wahid al-Haqq): utterly simple, unified and beyond all multiplicity, from which every other being receives its limited unity.",
+    "He organized a major translation circle in Baghdad, commissioning Arabic versions of Aristotle, Plotinus and Proclus that shaped centuries of Islamic and later European scholastic philosophy.",
+    "In psychology and epistemology, he drew a sharp distinction between four kinds of intellect — building a bridge between Aristotle's active intellect and later theories of human thought.",
+    "He wrote over 250 treatises spanning not just metaphysics, but optics, music theory, cryptography (introducing frequency analysis for breaking ciphers), medicine and psychology.",
+    "His therapeutic essay 'On Dispelling Sorrows' offers an early Stoic-infused guide to resilience, reminding readers to grieve losses less and anchor happiness in what endures.",
+    "He set the founding agenda for falsafa — asking how rational inquiry, Greek science and revealed religion can illuminate one another."
+  ],
+  "biography": [
+    "Abu Yusuf Ya'qub ibn Ishaq al-Kindi was born around 801 AD in Kufa (modern Iraq) into the prominent Arab tribe of Kinda; his father served as governor of the city. Educated in Basra and Baghdad, he rose to prominence under the Abbasid caliphs al-Ma'mun and al-Mu'tasim, who patronized the translation of Greek science and philosophy into Arabic.",
+    "In Baghdad, Al-Kindi led a circle of translators and scholars who brought key works of Aristotle, Neoplatonism and Greek mathematics into Arabic — including the influential Theology of Aristotle (actually a paraphrase of Plotinus). Working at the start of this movement, he had to invent much of Arabic philosophical vocabulary from scratch.",
+    "Al-Kindi did not simply repeat Greek authors. In his flagship treatise On First Philosophy, he directly challenged Aristotle's argument for an eternal cosmos, proving by a neat mathematical contradiction that time, motion and magnitude cannot be actually infinite — anticipating arguments later popularized by Al-Ghazali and medieval Europe.",
+    "His curiosity was astonishingly broad. He wrote pioneering works on geometrical optics (influencing Ibn al-Haytham and Roger Bacon), compound medicines, planetary motion, music theory and code-breaking — producing the earliest known description of frequency analysis in cryptology.",
+    "When political winds shifted under the more conservative caliph al-Mutawakkil, Al-Kindi briefly fell out of favor and had his famed library confiscated before eventually winning it back. He died in Baghdad around 873.",
+    "Though later eclipsed in philosophical fame by Al-Farabi and Avicenna, Al-Kindi remained essential — both as the trailblazer of Arabic philosophy and, through Latin translations of his optical and psychological texts, as a key voice in medieval Europe."
+  ],
+  "importantWorks": [
+    {
+      "title": "On First Philosophy (Fi al-Falsafa al-Ula)",
+      "year": 840,
+      "synopsis": "His major metaphysical treatise defending the study of Greek philosophy, demonstrating the finitude of the universe and arguing for the absolute unity of the First Cause."
+    },
+    {
+      "title": "On Dispelling Sorrows (Fi al-Hila li-daf' al-ahzan)",
+      "year": 850,
+      "synopsis": "A warm, practical essay blending Stoic and Neoplatonic wisdom to show how rational perspective softens grief and anchors inner steadiness."
+    },
+    {
+      "title": "On the Intellect (Risala fi al-'aql)",
+      "year": 845,
+      "synopsis": "A compact, hugely influential classification of four levels of intellect that helped shape Arabic and Latin medieval theories of cognition."
+    }
+  ]
+}

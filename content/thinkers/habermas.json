@@ -1,0 +1,51 @@
+{
+  "slug": "habermas",
+  "name": "Jürgen Habermas",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1929,
+  "deathYear": null,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "The unforced force of the better argument is the only legitimate basis for democratic agreement.",
+  "shortSummary": "Germany's foremost living philosopher and the leading figure of the second generation of the Frankfurt School. He rebuilt critical theory around communication, the democratic public sphere and rational consensus rather than pure pessimism.",
+  "avatarUrl": "/media/portraits/habermas-R2rMLYEHDNWUPgUXVsOHx6Sx8SUJl9.jpg",
+  "networkX": 96.2,
+  "networkY": 68,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Against Adorno and Horkheimer's bleak view that Enlightenment reason inevitably collapses into domination, Habermas argued that reason has two sides: instrumental reason (calculating control) and communicative reason (reaching mutual understanding through speech).",
+    "The public sphere (Öffentlichkeit): healthy democracy depends on open civic spaces — cafes, presses, parliaments, media — where citizens debate common issues as equals, though money and bureaucracy constantly threaten to 'refeudalize' it.",
+    "Every time we speak seriously with someone, we implicitly raise three validity claims: that what we say is true, right/appropriate and sincere. Dialogue itself carries built-in democratic standards.",
+    "System vs. Lifeworld: modern societies split between the 'lifeworld' (everyday shared culture, trust and communication) and 'systems' (markets and state bureaucracies). Crisis strikes when market and administrative logic 'colonizes' everyday life.",
+    "Discourse ethics updates Kant's categorical imperative: instead of deciding moral rules alone in your head, a norm is valid only if everyone affected could freely agree to it in fair, open debate.",
+    "Deliberative democracy locates political legitimacy neither in raw majority power nor in timeless tradition, but in ongoing public reasoning protected by constitutional rights.",
+    "Modernity is an 'unfinished project': rather than abandoning Enlightenment ideals as postmodernists urged, we need to expand democratic communication to match global capitalism and technology.",
+    "His lively debates with Gadamer, Rawls, Foucault and Derrida shaped late-twentieth-century philosophy across Europe and North America."
+  ],
+  "biography": [
+    "Jürgen Habermas was born in 1929 in Düsseldorf, Germany, growing up under the Nazi regime — an experience that permanently anchored his commitment to constitutional democracy and open public argument. As a teenager he was briefly conscripted into the Hitler Youth; learning the full horror of the Holocaust after 1945 shattered his trust in nationalist tradition and sparked a lifelong effort to safeguard democratic reason against authoritarianism.",
+    "He earned his doctorate in Bonn in 1954 and soon became Theodor W. Adorno's research assistant at the Frankfurt Institute for Social Research, inheriting the mantle of the Frankfurt School. Yet Habermas refused to accept his mentors' despairing verdict on modern rationality. In 1962 he published his breakthrough study The Structural Transformation of the Public Sphere, tracing how eighteenth-century coffeehouses and journals fostered a new civic space for critical debate — and how modern mass media and commercial interests hollowed it out.",
+    "Over the next several decades, teaching at Heidelberg, Frankfurt and the Max Planck Institute in Starnberg, Habermas built an extraordinary synthesis connecting German critical theory, American pragmatism, speech-act theory (Austin and Searle) and developmental psychology. That effort culminated in his towering two-volume Theory of Communicative Action (1981).",
+    "In the 1980s and 1990s he turned directly to law, ethics and democratic politics — developing discourse ethics and deliberative democracy while engaging in headline philosophical debates with Hans-Georg Gadamer, Michel Foucault, Jacques Derrida and John Rawls (whom he admired as a kindred defender of constitutional justice).",
+    "Never content to stay purely academic, Habermas became postwar Germany's most prominent public intellectual: defending West Germany's break with its Nazi past during the Historians' Dispute, championing European integration and weighing in on bioethics, religion in secular societies and digital media.",
+    "Still active into his nineties, Habermas remains one of the most cited living thinkers in philosophy, law and political theory — offering a vigorous, hopeful defense of public reason in an age of polarization."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Structural Transformation of the Public Sphere",
+      "year": 1962,
+      "synopsis": "A landmark historical and theoretical analysis of how open civic debate emerged in early modern Europe and how commercial media and corporate power threaten democratic discussion today."
+    },
+    {
+      "title": "The Theory of Communicative Action",
+      "year": 1981,
+      "synopsis": "His two-volume magnum opus rebuilding critical theory around communicative rationality, everyday validity claims and the conflict between the lived human 'lifeworld' and administrative/market 'systems.'"
+    },
+    {
+      "title": "Between Facts and Norms",
+      "year": 1992,
+      "synopsis": "His major treatise in legal and political philosophy presenting deliberative democracy as the bridge between individual rights and popular sovereignty."
+    }
+  ]
+}

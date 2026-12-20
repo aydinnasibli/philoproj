@@ -8,14 +8,22 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "There is no difference at all between Nirvana and Samsara.",
   "shortSummary": "Nagarjuna was an Indian Buddhist monk of the second or third century AD and the founder of the Madhyamaka, or ‘Middle Way’, school. In tightly argued verses he held that nothing has a fixed, independent nature — all things are ‘empty’ — and that seeing this, rather than adopting any theory, is the path to freedom.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/nagarjuna-g3F1pv5jDUKqnEfuFmOIzsqUEuE5jb.jpg",
   "networkX": 43.5755,
   "networkY": 30,
   "taught": [],
   "influenced": [
     {
+      "thinker": "dogen",
+      "strength": "medium"
+    },
+    {
       "thinker": "shankara",
       "strength": "weak"
+    },
+    {
+      "thinker": "vasubandhu",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [

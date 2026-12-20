@@ -54,6 +54,10 @@
       "strength": "medium"
     },
     {
+      "thinker": "habermas",
+      "strength": "strong"
+    },
+    {
       "thinker": "hegel",
       "strength": "strong"
     },
@@ -76,6 +80,10 @@
     {
       "thinker": "kierkegaard",
       "strength": "weak"
+    },
+    {
+      "thinker": "kitaro-nishida",
+      "strength": "strong"
     },
     {
       "thinker": "nietzsche",

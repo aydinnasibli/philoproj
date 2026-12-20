@@ -1,0 +1,51 @@
+{
+  "slug": "mahavira",
+  "name": "Mahavira",
+  "status": "published",
+  "era": "ancient-india",
+  "birthYear": -599,
+  "deathYear": -527,
+  "coreBranch": "Ethics",
+  "hookQuote": "All breathing, existing, living, sentient creatures should not be slain, nor treated with violence.",
+  "shortSummary": "The twenty-fourth Tirthankara and principal historic teacher of Jainism, a contemporary of the Buddha in ancient India. He taught radical non-violence (ahimsa), strict non-attachment and a pioneering philosophy of many-sided truth (anekantavada).",
+  "avatarUrl": "/media/portraits/mahavira-c4ezlAbr39vxHxviH8dYWqZhglcgAJ.jpg",
+  "networkX": 14.5,
+  "networkY": 78,
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "patanjali",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Ahimsa (non-violence) is the supreme ethical duty, extending not just to humans and animals but to every living soul (jiva) — including plants, water and microscopic life. Harming others traps the soul in heavier karma.",
+    "Unlike the Buddha, Mahavira taught that each living being possesses a permanent, individual soul (jiva) defined by consciousness, bliss and energy, caught in cycles of rebirth until cleared of subtle material karma.",
+    "Karma is conceived literally as fine physical matter that sticks to the soul through passionate or harmful actions. Liberation comes through self-restraint, ethical purity and non-attachment that stop new karma and shed the old.",
+    "Anekantavada ('many-sidedness'): reality is complex and no single viewpoint captures it entirely. Like blindfolded people each describing a different part of an elephant, rival schools hold partial truths that should be stated conditionally.",
+    "Syadvada ('conditional predication') trains intellectual humility by qualifying every claim with 'in some respect,' preventing dogmatic conflict across philosophy and everyday life.",
+    "Five Great Vows anchor Jain ethics for monastics (and gentler versions for laypeople): non-violence, truthfulness, non-stealing, celibacy/restraint and non-possession (aparigraha).",
+    "He rejected the absolute authority of the Vedas and denied a creator god, holding that the universe is eternal and uncreated, operating through natural laws of soul, matter and karma.",
+    "His insistence on non-violence and non-possessiveness deeply influenced later Indian ethics, including Mahatma Gandhi's philosophy of satyagraha."
+  ],
+  "biography": [
+    "Vardhamana, known to history as Mahavira ('Great Hero'), was born into a royal Kshatriya family in Vaishali in northeastern India (modern Bihar) during the sixth century BC — traditional Jain chronology places his life at 599–527 BC, while many historians favor a slightly later dating roughly contemporary with the Buddha (c. 497–425 BC). Rather than claiming to found a brand-new religion, Jains honor him as the twenty-fourth and final Tirthankara ('ford-maker') who revived and systematized an ancient lineage of spiritual teachers.",
+    "At the age of thirty, after the death of his parents, Mahavira renounced his family wealth, pulled out his hair in five handfuls as a sign of austerity, and wandered for twelve and a half years practicing severe fasting, silence and complete non-harm. According to tradition, he attained kevalajnana — infinite, unobstructed knowledge — while meditating beside a river, and spent the next thirty years teaching across the Ganges plain.",
+    "Like the Buddha, Mahavira belonged to the shramana movement of wandering ascetics who questioned the authority of Vedic priests, animal sacrifice and rigid caste hierarchy. He taught in Prakrit, the everyday language of his listeners, rather than priestly Sanskrit, and welcomed men and women alike into a fourfold community of monks, nuns, laymen and laywomen.",
+    "Philosophically, Mahavira paired uncompromising ethics with remarkable epistemic humility. His radical commitment to ahimsa rested on a vivid empathy for every living being: just as you fear pain and love life, so do all other creatures. Alongside this ethical rigor stood the Jain doctrine of many-sided reality (anekantavada), later refined into systematic logic by thinkers like Siddhasena and Haribhadra.",
+    "After Mahavira's death at Pavapuri, the Jain community gradually divided into two major traditions — Digambara ('sky-clad') and Svetambara ('white-clad') — differing mainly on monastic dress and certain textual details while sharing the core philosophy of soul, karma, non-violence and many-sidedness.",
+    "Though Jains remain a relatively small community today, Mahavira's ideas have exercised outsized influence across Indian civilization — shaping vegetarianism, animal welfare, environmental ethics, intellectual pluralism and modern non-violent resistance."
+  ],
+  "importantWorks": [
+    {
+      "title": "Acaranga Sutra",
+      "year": -450,
+      "synopsis": "One of the oldest surviving Jain canonical texts, preserving early teachings on non-violence, monastic discipline and accounts of Mahavira's ascetic life. It opens with a forceful call to recognize the suffering of all living beings."
+    },
+    {
+      "title": "Sutrakritanga",
+      "year": -400,
+      "synopsis": "An early canonical treatise engaging rival schools — materialists, fatalists and Buddhists — while defending Jain karma, moral responsibility and careful restraint."
+    }
+  ]
+}

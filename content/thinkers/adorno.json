@@ -12,7 +12,12 @@
   "networkX": 91.284,
   "networkY": 78,
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "habermas",
+      "strength": "strong"
+    }
+  ],
   "keyTakeaways": [
     "Enlightenment set out to free people from fear by making them masters of nature, but the reason it relied on became a tool of control over nature and people alike. In Dialectic of Enlightenment, written with Max Horkheimer, ‘myth is already enlightenment’, and enlightenment can turn back into myth.",
     "Concepts never fully capture the things they name; something ‘non-identical’ always escapes them. Adorno’s negative dialectics keeps Hegel’s method of following contradictions but refuses its final reconciliation, turning philosophy towards what systems leave out.",

@@ -1,0 +1,51 @@
+{
+  "slug": "abhinavagupta",
+  "name": "Abhinavagupta",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 950,
+  "deathYear": 1016,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Everything shines within consciousness; nothing exists outside the light of awareness.",
+  "shortSummary": "A brilliant polymath of tenth-century Kashmir — philosopher, mystic, literary theorist and musicologist. He synthesized non-dual Kashmir Shaivism with a groundbreaking philosophy of art and aesthetic emotion (rasa).",
+  "avatarUrl": "/media/portraits/abhinavagupta-KQpIr8FBmk3I66Rm54YEM1yyvUUBVt.jpg",
+  "networkX": 54.5,
+  "networkY": 72,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Against Advaita Vedanta's claim that the world is mere appearance, Abhinavagupta's non-dual Kashmir Shaivism teaches that the universe is the real, playful self-expression of dynamic, living consciousness (Shiva-Shakti).",
+    "Consciousness has two inseparable faces: prakasha (pure luminous light that reveals things) and vimarsha (active reflective self-awareness and creative freedom by which consciousness knows and shapes itself).",
+    "Ultimate reality is not static silence but pulsating creative freedom (svatantrya), unfolding naturally into mind, language and physical world without losing its unity.",
+    "In aesthetics, he revolutionized the theory of rasa (aesthetic flavor/emotion): great theater and poetry transform raw personal emotions into shared, universal savoring free of selfish anxiety.",
+    "Aesthetic rapture (camatkara) acts like a taste of spiritual liberation: absorbed in a tragedy or song, the tight boundaries of the everyday ego soften into wide, vivid awareness.",
+    "Bondage is simply 'forgetting' one's own boundless nature — contraction of awareness rather than a permanent defect. Liberation is 'recognition' (pratyabhijna) of what you already are.",
+    "Language is not a late human convention tacked onto mute objects; subtle vibration and meaning operate at the very core of conscious experience.",
+    "He saw beauty, pleasure, music and disciplined contemplation as genuine paths to awakening rather than obstacles to be repressed."
+  ],
+  "biography": [
+    "Abhinavagupta lived in the Kashmir Valley during the late tenth and early eleventh centuries (c. 950–1016), an extraordinarily vibrant crossroads of Hindu, Buddhist and literary scholarship. Born into a respected Brahmin family descended from scholars, he lost his mother early — an event that may have deepened his lifelong sensitivity to sorrow, art and transcendence. Rather than locking himself inside a single sect, he studied eagerly with more than a dozen teachers across Shaiva, Buddhist, Jain, grammatical and dramatic traditions.",
+    "He produced over thirty-five major works ranging from encyclopedic philosophical treatises to literary criticism, music theory and commentaries on the Bhagavad Gita and classical Sanskrit theater. His intellect moved effortlessly between razor-sharp logical refutation of rival schools and soaring reflections on beauty.",
+    "Philosophically, Abhinavagupta brought the Pratyabhijna ('Recognition') school of non-dual Kashmir Shaivism to its highest expression. Where Adi Shankara treated the changing world as ultimately unreal from the highest standpoint, Abhinavagupta insisted that the world is genuinely real — not as inert dead matter separate from mind, but as the vibrant, creative play of absolute consciousness.",
+    "Equally famous is his philosophy of art. Commenting on Bharata's ancient treatise on drama, the Natyashastra, and Anandavardhana's poetics, he offered a subtle account of how spectators enjoy even painful emotions like grief or terror onstage. Art lifts emotions out of narrow personal threat into universal aesthetic savoring (rasa), giving the viewer a brief, vivid freedom from ego.",
+    "Tradition says that late in life Abhinavagupta retreated into a cave near Srinagar surrounded by hundreds of disciples, reciting a devotional hymn before disappearing from view.",
+    "Long overshadowed outside South Asia by Advaita Vedanta, Abhinavagupta is now celebrated worldwide as one of history's most original philosophers of consciousness, freedom and aesthetics."
+  ],
+  "importantWorks": [
+    {
+      "title": "Light on Tantra (Tantraloka)",
+      "year": 1000,
+      "synopsis": "A monumental encyclopedic synthesis of non-dual Kashmir Shaiva philosophy, ritual, contemplation and liberation, written with extraordinary precision and poetic clarity."
+    },
+    {
+      "title": "Commentary on the Natyashastra (Abhinavabharati)",
+      "year": 1005,
+      "synopsis": "A landmark treatise in Indian aesthetics explaining theater, music and the transformative experience of rasa (aesthetic emotion) as a parallel to spiritual awakening."
+    },
+    {
+      "title": "Commentary on the Verses on Recognition (Isvarapratyabhijnavimarshini)",
+      "year": 1010,
+      "synopsis": "His major philosophical defense of the Pratyabhijna school, arguing that absolute consciousness is dynamic, self-aware and freely manifests the real world."
+    }
+  ]
+}

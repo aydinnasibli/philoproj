@@ -1,0 +1,27 @@
+{
+  "slug": "yoga-philosophy",
+  "title": "Yoga Philosophy",
+  "status": "published",
+  "eraRange": "c. 400 AD – today",
+  "startYear": 400,
+  "tagline": "Disciplined psychology of attention, ethics and mental stillness.",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "patanjali",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Stilling the restless fluctuations of the mind so pure witness-consciousness abides clearly.",
+    "Dualist distinction between pure awareness (purusha) and changing mental/material nature (prakriti).",
+    "The Eight-Limbed Path uniting ethics, restraint, posture, breath, focus and contemplative absorption.",
+    "Balancing steady long-term practice (abhyasa) with calm non-attachment (vairagya)."
+  ],
+  "description": [
+    "One of the six classical orthodox (astika) schools of Indian philosophy, classical Yoga pairs Samkhya metaphysics with a concrete, staged discipline of attention and ethical life.",
+    "Systematized in Patanjali's Yoga Sutras, its acute analysis of habit, affliction and awareness influenced contemplative traditions across India and remains globally studied today."
+  ]
+}

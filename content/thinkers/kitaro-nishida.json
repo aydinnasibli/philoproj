@@ -1,0 +1,51 @@
+{
+  "slug": "kitaro-nishida",
+  "name": "Kitarō Nishida",
+  "status": "published",
+  "era": "modern-japan",
+  "birthYear": 1870,
+  "deathYear": 1945,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Experience is more fundamental than the individual; there is not experience because there is an individual, rather there is an individual because there is experience.",
+  "shortSummary": "Japan's foremost modern philosopher and founder of the Kyoto School. Drawing equally on Zen practice, William James and German idealism, he pioneered an original philosophy of 'pure experience' and the 'logic of absolute nothingness.'",
+  "avatarUrl": "/media/portraits/kitaro-nishida-kxUxf3iYqNxbJ2RVKfhf8Fap6Qy6Wz.jpg",
+  "networkX": 88.5,
+  "networkY": 32,
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Pure experience (junsui keiken): before we split a moment into 'I am looking' and 'that red tree,' there is an undivided field of immediate awareness. Subject and object emerge afterward as abstractions carved out of that unity.",
+    "His signature concept, basho ('place' or 'locus'), flips Western subject-predicate logic: instead of treating the self as a fixed substance holding experiences, consciousness is an open field or 'place' of absolute nothingness (zettai mu) where beings appear.",
+    "Absolute nothingness is not blank non-existence; it is the unobjectifiable clearing that cannot itself be boxed into a thing, letting concrete things, actions and selves interact freely.",
+    "He framed human existence as 'acting intuition' (kōiteki chokkan): we do not passively stare at the world from inside a glass box — we know the world by shaping it through bodily action, art and craft.",
+    "His formula 'absolutely contradictory self-identity' describes how real life holds opposites together without erasing either — unity and multiplicity, freedom and constraint, one moment and eternity.",
+    "By grounding ethics and love in the dissolution of the isolated ego, he bridged East Asian non-duality with modern personal freedom and creativity.",
+    "He founded the Kyoto School, inspiring major twentieth-century philosophers including Hajime Tanabe, Keiji Nishitani and Masao Abe.",
+    "His legacy includes intense historical debate over his late wartime essays, which critics and defenders still analyze carefully regarding modern Japanese nationalism."
+  ],
+  "biography": [
+    "Kitarō Nishida was born in 1870 in a small village near Kanazawa, just two years after the Meiji Restoration flung Japan open to Western science, law and philosophy. Educated at Tokyo Imperial University, he struggled for years in provincial high-school posts while immersing himself simultaneously in Kant, Hegel, Schopenhauer and William James — and sitting rigorously in Rinzai Zen meditation for nearly a decade.",
+    "In 1911, while newly appointed at Kyoto University, Nishida published An Inquiry into the Good (Zen no kenkyū). Written with disarming clarity, it became an instant sensation in Japan — the first original modern philosophical work in Japanese to fuse Zen insight with European and American epistemology.",
+    "Nishida did not rest on that early success. Over the next three decades he kept tearing up and rebuilding his framework to escape residual subjectivism, moving from 'pure experience' to 'self-awareness,' then to his celebrated logic of basho ('place') and 'absolute nothingness,' and finally to 'acting intuition' and the historical world.",
+    "His daily walking path beside Kyoto's Lake Biwa canal is still preserved today as the 'Philosopher's Path' (Tetsugaku no Michi), where he meditated on how to articulate East Asian insight in rigorous global philosophical terms without simply copying Europe.",
+    "During the 1930s and World War II, Nishida resisted ultra-nationalist dogma while still writing complex essays on Japan's place in world history — texts that sparked vigorous postwar debate over whether his political language offered critique or accommodation. He died in Kamakura in June 1945, two months before the war ended.",
+    "As the founder of the Kyoto School, Nishida transformed Japanese philosophy into a genuinely global conversation, opening enduring bridges between Buddhism, phenomenology, pragmatism and comparative metaphysics."
+  ],
+  "importantWorks": [
+    {
+      "title": "An Inquiry into the Good (Zen no kenkyū)",
+      "year": 1911,
+      "synopsis": "Nishida's landmark debut introducing 'pure experience' — immediate awareness prior to the split between subject and object — as the foundation of knowledge, ethics and religion."
+    },
+    {
+      "title": "From the Acting to the Seeing (Hataraku mono kara miru mono e)",
+      "year": 1927,
+      "synopsis": "Introduces his groundbreaking logic of basho ('place') and 'absolute nothingness,' stepping beyond Western subject-object epistemology."
+    },
+    {
+      "title": "Last Writings: Nothingness and the Religious Worldview",
+      "year": 1945,
+      "synopsis": "His final, poignant synthesis exploring 'absolutely contradictory self-identity,' self-awareness and the spiritual core of human existence."
+    }
+  ]
+}
