@@ -145,9 +145,6 @@
 ::view-transition-new(site-bottom-nav) {
   animation: none;
 }
-/* The home page's first-visit title screen is prerendered into every load; lib/hero.ts's pre-paint script
-   sets data-hero-skip when it shouldn't open, so it never shows before HeroOverlayClient removes it. */
-html[data-hero-skip] [data-hero-overlay] { display: none; }
 
 @keyframes vt-fade-out { from { opacity: 1; } to { opacity: 0; } }
 @keyframes vt-fade-in  { from { opacity: 0; } to { opacity: 1; } }
