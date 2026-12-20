@@ -17,7 +17,9 @@ import { lastName, shortName } from "@/lib/thinker-names";
 
 type Props = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[] };
 type Strength = InfluenceLink["strength"];
-type Link = { to: number; strength: Strength };
+/** How the other thinker stands to this one. */
+type Kind = "teacher" | "student" | "influence" | "influenced";
+type Link = { to: number; strength: Strength; kind: Kind };
 
 /** How much bigger the spiral gets with each turn. */
 const K = 2.4;
@@ -30,6 +32,17 @@ const RIBBON_ALPHA: Record<Strength, number> = { strong: 0.5, medium: 0.36, weak
 const RIBBON_WIDTH: Record<Strength, number> = { strong: 3.6, medium: 2.6, weak: 1.8 };
 const RIBBON_STEPS = 44;
 const LINK_GROW_MS = 650;
+/** Broad periods, by the year each begins, named so they fit every tradition on the spiral.
+ * By date, not by era: eras are per tradition, and in birth order they interleave. */
+const PERIODS = [
+  { from: -Infinity, name: "The ancient world", short: "Ancient" },
+  { from: 500, name: "The medieval world", short: "Medieval" },
+  { from: 1450, name: "The early modern age", short: "Early modern" },
+  { from: 1750, name: "The modern age", short: "Modern" },
+  { from: 1900, name: "The twentieth century", short: "20th century" },
+] as const;
+const periodOf = (year: number) => PERIODS.findLastIndex((p) => year >= p.from);
+const SANS = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
 const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
 function lifeYears(b: number, d: number): string {
@@ -39,27 +52,34 @@ function lifeYears(b: number, d: number): string {
   return `${b} – ${d}`;
 }
 
-/** Every pair of connected thinkers once, in both directions, by index. */
+/** Every pair of connected thinkers once, in both directions, by index, with how they are tied.
+ * A pair that is both teacher and student and an influence counts as teacher and student. */
 function buildLinks(nodes: LineageNode[]): Link[][] {
   const index = new Map(nodes.map((n, i) => [n._id, i]));
   const rank: Record<Strength, number> = { strong: 0, medium: 1, weak: 2 };
-  const best = new Map<string, Strength>();
-  const add = (a: string, b: string, s: Strength) => {
+  const pairs = new Map<string, { strength: Strength; teacher?: string; influencer?: string }>();
+  const add = (a: string, b: string, s: Strength, role: { teacher?: string; influencer?: string }) => {
     if (a === b || !index.has(a) || !index.has(b)) return;
     const key = a < b ? `${a}|${b}` : `${b}|${a}`;
-    const was = best.get(key);
-    if (!was || rank[s] < rank[was]) best.set(key, s);
+    const was = pairs.get(key);
+    if (!was) { pairs.set(key, { strength: s, ...role }); return; }
+    if (rank[s] < rank[was.strength]) was.strength = s;
+    was.teacher ??= role.teacher;
+    was.influencer ??= role.influencer;
   };
   for (const n of nodes) {
-    for (const l of n.mentors) add(n._id, l.id, l.strength);
-    for (const l of n.students) add(n._id, l.id, l.strength);
-    for (const l of n.influences) add(n._id, l.id, l.strength);
+    for (const l of n.mentors) add(n._id, l.id, l.strength, { teacher: l.id });
+    for (const l of n.students) add(n._id, l.id, l.strength, { teacher: n._id });
+    for (const l of n.influences) add(n._id, l.id, l.strength, { influencer: l.id });
   }
   const out: Link[][] = nodes.map(() => []);
-  for (const [key, strength] of best) {
-    const [a, b] = key.split("|").map((id) => index.get(id)!);
-    out[a].push({ to: b, strength });
-    out[b].push({ to: a, strength });
+  for (const [key, p] of pairs) {
+    const [a, b] = key.split("|");
+    // How `other` stands to `self`.
+    const kind = (other: string): Kind =>
+      p.teacher ? (p.teacher === other ? "teacher" : "student") : p.influencer === other ? "influence" : "influenced";
+    out[index.get(a)!].push({ to: index.get(b)!, strength: p.strength, kind: kind(b) });
+    out[index.get(b)!].push({ to: index.get(a)!, strength: p.strength, kind: kind(a) });
   }
   return out;
 }
@@ -123,6 +143,17 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
 
   const selectedNode = selected ? nodes.find((n) => n._id === selected) ?? null : null;
   const frontNode = nodes[front];
+  const period = periodOf(nodes[front]?.birthYear ?? 0);
+  // Where each period starts on the rail, as a thinker index (N when no thinker falls in it).
+  const periodStarts = useMemo(
+    () => PERIODS.map((p, k) => (k === 0 ? 0 : (i => (i < 0 ? N : i))(nodes.findIndex((n) => n.birthYear >= p.from)))),
+    [nodes, N],
+  );
+  const frontTies = useMemo(() => {
+    const ls = links[front] ?? [];
+    const by = ls.filter((l) => l.kind === "teacher" || l.kind === "influence").length;
+    return { by, of: ls.length - by };
+  }, [links, front]);
 
   useEffect(() => {
     panelOpenRef.current = !!selected;
@@ -438,21 +469,33 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         ctx.rotate(left ? ang + Math.PI : ang);
         ctx.globalAlpha = a;
         ctx.fillStyle = ink;
+        // The name alone: the front thinker's year is in the caption, and the rail shows where you are.
         ctx.font = `italic ${i === f || i === hover ? 500 : 400} ${fs}px ${serif}`;
-        const nameW = ctx.measureText(names[i]).width;
-        const yearText = yearLabel(nodes[i].birthYear);
-        ctx.font = `400 ${fs * 0.72}px ${serif}`;
-        const yearW = ctx.measureText(yearText).width;
-        const gap = fs * 0.35;
-        const total = nameW + gap + yearW;
-        const x0 = left ? -total : 0;
-        ctx.textAlign = "left";
-        ctx.font = `italic ${i === f || i === hover ? 500 : 400} ${fs}px ${serif}`;
-        ctx.fillText(names[i], x0, 0);
-        ctx.font = `400 ${fs * 0.72}px ${serif}`;
-        ctx.fillStyle = muted;
-        ctx.fillText(yearText, x0 + nameW + gap, fs * 0.06);
+        ctx.textAlign = left ? "right" : "left";
+        ctx.fillText(names[i], 0, 0);
         ctx.restore();
+      }
+
+      // Hovering a thinker tied to the one in front says how they are tied, in a tag on the inner side.
+      const tie = hover >= 0 && hover !== f ? links[f].find((l) => l.to === hover) : undefined;
+      if (tie && pa[hover] > 0.05) {
+        const who = names[f];
+        const text = { teacher: `Taught ${who}`, student: `Student of ${who}`, influence: `Influenced ${who}`, influenced: `Influenced by ${who}` }[tie.kind];
+        ctx.font = `500 12px ${SANS}`;
+        const tw = ctx.measureText(text).width + 18;
+        const ang = Math.atan2(py[hover] - cy, px[hover] - cx);
+        const d = pm[hover] + 10 + tw / 2;
+        const x = clamp(px[hover] - Math.cos(ang) * d, tw / 2 + 4, W - tw / 2 - 4);
+        const y = clamp(py[hover] - Math.sin(ang) * (pm[hover] + 18), 14, H - 14);
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = ink;
+        ctx.beginPath();
+        ctx.roundRect(x - tw / 2, y - 11, tw, 22, 11);
+        ctx.fill();
+        ctx.fillStyle = paper;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(text, x, y + 0.5);
       }
       ctx.globalAlpha = 1;
     };
@@ -783,6 +826,9 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         >
           {/* A wash of paper behind the caption, so passing thinkers never run through the text */}
           <div aria-hidden="true" className="pointer-events-none absolute -inset-x-16 -inset-y-12 -z-10 bg-[radial-gradient(closest-side,var(--color-stone-50)_55%,transparent)] dark:bg-[radial-gradient(closest-side,var(--color-stone-950)_55%,transparent)] opacity-90" />
+          <p key={period} className="animate-fade-in mt-0 mb-2 font-serif italic text-[clamp(1rem,1.2vw,1.2rem)] text-zinc-600 dark:text-stone-400">
+            {PERIODS[period].name}
+          </p>
           <div className="font-serif font-medium text-[clamp(3.25rem,7vw,6rem)] leading-[0.9] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 [font-variant-numeric:oldstyle-nums]" aria-hidden="true">
             <span ref={yearRef}>{yearLabel(frontNode.birthYear)}</span>
           </div>
@@ -792,6 +838,11 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
           <p className="mt-1 mb-0 font-sans text-[12.5px] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
             {lifeYears(frontNode.birthYear, frontNode.deathYear)}{frontNode.coreBranch ? `, ${frontNode.coreBranch}` : ""}
           </p>
+          {frontTies.by + frontTies.of > 0 && (
+            <p className="mt-1 mb-0 font-sans text-[12.5px] tracking-[0.04em] text-zinc-600 dark:text-stone-400 [font-variant-numeric:tabular-nums]">
+              Shaped by {frontTies.by} · Shaped {frontTies.of}
+            </p>
+          )}
           {frontNode.hookQuote && (
             <blockquote className="mt-3 mb-0 mx-0 font-serif italic text-[clamp(1rem,1.15vw,1.15rem)] leading-[1.4] text-zinc-800 dark:text-stone-300 line-clamp-3 max-md:line-clamp-2 max-w-[34ch]">
               &ldquo;{frontNode.hookQuote}&rdquo;
@@ -826,6 +877,26 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
             className="relative flex-1 w-11 cursor-pointer touch-none rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
           >
             <div className="absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 bg-zinc-950/15 dark:bg-stone-100/15" />
+            {/* The periods: a tick where each begins and its name beside its stretch of the rail */}
+            {PERIODS.map((p, k) => {
+              const start = periodStarts[k], end = (periodStarts[k + 1] ?? N) - 1;
+              if (start >= N || end < start) return null;
+              const at = (i: number) => (N > 1 ? (1 - i / (N - 1)) * 100 : 0);
+              const current = k === period;
+              return (
+                <div key={p.name} aria-hidden="true">
+                  {k > 0 && (
+                    <div className="absolute left-1/2 h-px w-3 -translate-x-1/2 bg-zinc-950/35 dark:bg-stone-100/35" style={{ top: `${at(start - 0.5)}%` }} />
+                  )}
+                  <span
+                    className={`absolute right-full mr-1 -translate-y-1/2 whitespace-nowrap font-serif italic text-[13px] transition-colors duration-300 max-md:hidden ${current ? "text-zinc-950 dark:text-stone-100" : "text-zinc-500 dark:text-stone-500"}`}
+                    style={{ top: `${(at(start) + at(end)) / 2}%` }}
+                  >
+                    {p.short}
+                  </span>
+                </div>
+              );
+            })}
             <div ref={railThumbRef} className="absolute left-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-zinc-950 dark:bg-stone-100" style={{ top: "0%" }} />
           </div>
           <span className="font-sans text-[11px] text-zinc-600 dark:text-stone-400 mt-2 whitespace-nowrap">{yearLabel(oldest.birthYear)}</span>
