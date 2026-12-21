@@ -6,7 +6,7 @@ import { useState, useCallback, useRef, useEffect, useSyncExternalStore, type Re
 import { createPortal } from "react-dom";
 import { SignInButton, UserButton, useAuth } from "@clerk/nextjs";
 import { useTheme } from "next-themes";
-import { PushMark } from "@/components/brand/Marks";
+import { LogoTile } from "@/components/brand/Marks";
 
 const noop = () => () => {};
 const yes = () => true;
@@ -99,14 +99,7 @@ const focusRing = "focus-visible:outline-none focus-visible:ring-2 focus-visible
 const circle = `touch-target size-[38px] rounded-full grid place-items-center border border-zinc-950/14 dark:border-stone-100/14 text-zinc-600 dark:text-stone-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 hover:border-zinc-950/30 dark:hover:text-stone-100 dark:hover:border-stone-100/30 ${focusRing}`;
 
 function Seal({ small = false }: { small?: boolean }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={`grid place-items-center rounded-full bg-zinc-950 text-stone-50 dark:bg-stone-100 dark:text-stone-900 ${small ? "size-[34px]" : "size-11"}`}
-    >
-      <PushMark size={small ? 26 : 34} variant="small" />
-    </span>
-  );
+  return <LogoTile className={`block ${small ? "size-[34px]" : "size-11"}`} size="100%" />;
 }
 
 function ThemeButton({ isDark, onToggle, className = "" }: { isDark: boolean; onToggle: () => void; className?: string }) {

@@ -2,7 +2,7 @@
 
 import { useState, useCallback, useEffect, useSyncExternalStore } from "react";
 import { HERO_CHANGE_EVENT } from "@/lib/hero-events";
-import { PushMark } from "@/components/brand/Marks";
+import { LogoTile } from "@/components/brand/Marks";
 
 const STORAGE_KEY = "tlm-onboarding-seen";
 
@@ -26,7 +26,7 @@ const STEPS = [
   {
     title: "Welcome to Nousophia",
     body: "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
-    icon: <PushMark size={44} />,
+    icon: <LogoTile size={44} />,
   },
   {
     title: "Click any philosopher",

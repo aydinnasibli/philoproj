@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { PushMark } from "@/components/brand/Marks";
+import { LogoTile } from "@/components/brand/Marks";
 
 export const alt = "Nousophia";
 export const size = { width: 1200, height: 630 };
@@ -44,7 +44,7 @@ export default function Image() {
         />
 
         <div style={{ display: "flex", marginBottom: 18 }}>
-          <PushMark size={120} color="#f5f0e8" />
+          <LogoTile size={120} tile="#f5f0e8" figure="#11151a" />
         </div>
 
         {/* Eyebrow */}
