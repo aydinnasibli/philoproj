@@ -2,7 +2,7 @@
 
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import { db, t } from "@/db";
-import { checkRateLimit } from "@/lib/rateLimit";
+import { checkRateLimit, DAY, HOUR, MINUTE, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 
 /* ── Serialisable types shared with client ── */
@@ -31,6 +31,7 @@ export type ConversationListItem = {
 
 export async function getConversations(): Promise<ConversationListItem[]> {
   const userId = await requireUser();
+  await readLimit(userId, "conversations");
   const c = t.conversations;
   const rows = await db
     .select({
@@ -51,6 +52,7 @@ export async function getConversations(): Promise<ConversationListItem[]> {
 export async function getConversation(id: string): Promise<ConversationData | null> {
   if (!isUuid(id)) throw new Error("Invalid conversation ID");
   const userId = await requireUser();
+  await readLimit(userId, "conversation");
 
   const [conversation] = await db
     .select()
@@ -81,7 +83,8 @@ export async function getConversation(id: string): Promise<ConversationData | nu
 
 export async function createConversation(philosopherSlug: string, philosopherName: string): Promise<ConversationData> {
   const userId = await requireUser();
-  await checkRateLimit(`${userId}:createConversation`, 20, 3600, { failOpen: true });
+  await checkRateLimit(`${userId}:createConversation`, 20, HOUR, { failOpen: true });
+  await checkRateLimit(`${userId}:createConversation:day`, 60, DAY, { failOpen: true });
   if (typeof philosopherSlug !== "string" || typeof philosopherName !== "string" || !philosopherSlug || !philosopherName) {
     throw new Error("Missing philosopher data");
   }
@@ -105,6 +108,7 @@ export async function createConversation(philosopherSlug: string, philosopherNam
 export async function deleteConversation(id: string): Promise<void> {
   if (!isUuid(id)) throw new Error("Invalid conversation ID");
   const userId = await requireUser();
+  await checkRateLimit(`${userId}:deleteConversation`, 30, MINUTE, { failOpen: true });
   // Messages are removed by ON DELETE CASCADE.
   const deleted = await db
     .delete(t.conversations)

@@ -159,7 +159,7 @@ export default function DialogueClient({
             ...prev,
           ]);
         } catch {
-          setError("Failed to create conversation");
+          setError("Couldn’t start a new conversation. If you have started many today, please try again tomorrow.");
           return;
         }
       }

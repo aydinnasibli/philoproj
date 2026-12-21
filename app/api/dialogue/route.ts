@@ -2,8 +2,9 @@ import { auth } from "@clerk/nextjs/server";
 import { and, desc, eq } from "drizzle-orm";
 import { NextRequest } from "next/server";
 import { db, t } from "@/db";
-import { checkRateLimit } from "@/lib/rateLimit";
+import { checkRateLimit, clientIp, DAY, HOUR, RateLimitError } from "@/lib/rateLimit";
 import { getPhilosopherBySlug } from "@/lib/content";
+import { isLiving } from "@/lib/thinker-names";
 import { captureServerError } from "@/lib/posthog-server";
 import { isUuid } from "@/lib/server-utils";
 
@@ -13,6 +14,16 @@ export const maxDuration = 60;
 
 const OPENAI_URL = "https://api.openai.com/v1/chat/completions";
 const MAX_MESSAGES = 50;
+/** Earlier turns re-sent with each message are cut to this many characters (newest kept), so a long
+ *  conversation can't make every reply cost many times more. About 4k tokens. */
+const MAX_HISTORY_CHARS = 16_000;
+
+/* What one person, one network and the whole site may spend on OpenAI. The per-network cap catches one
+ * person with many accounts; the site-wide cap bounds the bill whatever happens. */
+const PER_USER_HOUR = 20;
+const PER_USER_DAY = 60;
+const PER_IP_DAY = 150;
+const SITE_DAY = 3000;
 const MAX_CONTENT_LENGTH = 4000;
 
 function buildSystemPrompt(p: {
@@ -45,6 +56,25 @@ function modelParams(model: string): Record<string, unknown> {
     : { temperature: 0.8, max_completion_tokens: 1024 };
 }
 
+const json = (body: unknown, status: number, extra: Record<string, string> = {}) =>
+  new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", ...extra } });
+
+/** Runs the checks in order; a reached limit becomes a 429, an unavailable limiter a 503 (fail closed). */
+async function checkLimits(checks: (() => Promise<unknown>)[]): Promise<Response | null> {
+  for (const check of checks) {
+    try {
+      await check();
+    } catch (err) {
+      if (err instanceof RateLimitError) {
+        const retryAfter = Math.max(1, Math.ceil((err.reset - Date.now()) / 1000));
+        return json({ error: err.message }, 429, { "Retry-After": String(retryAfter) });
+      }
+      return json({ error: "The dialogue is unavailable for a moment. Please try again shortly." }, 503);
+    }
+  }
+  return null;
+}
+
 export async function POST(req: NextRequest) {
   const { userId } = await auth();
   if (!userId) {
@@ -54,14 +84,15 @@ export async function POST(req: NextRequest) {
     });
   }
 
-  try {
-    await checkRateLimit(`${userId}:dialogue`, 20, 3600);
-  } catch {
-    return new Response(JSON.stringify({ error: "Rate limit exceeded. Try again later." }), {
-      status: 429,
-      headers: { "Content-Type": "application/json" },
-    });
-  }
+  const limited = await checkLimits([
+    () => checkRateLimit(`${userId}:dialogue`, PER_USER_HOUR, HOUR, {
+      message: `You can send ${PER_USER_HOUR} messages an hour. Please wait a little and try again.`,
+    }),
+    () => checkRateLimit(`${userId}:dialogue:day`, PER_USER_DAY, DAY, {
+      message: `You have reached today's ${PER_USER_DAY} messages. The philosophers will be here tomorrow.`,
+    }),
+  ]);
+  if (limited) return limited;
 
   let body: { philosopherSlug: string; content: string; conversationId: string };
   try {
@@ -121,17 +152,38 @@ export async function POST(req: NextRequest) {
     .where(eq(t.conversationMessages.conversationId, conversationId))
     .orderBy(desc(t.conversationMessages.id))
     .limit(MAX_MESSAGES);
-  const history: ChatMessage[] = recent.reverse();
+  const history: ChatMessage[] = [];
+  let historyChars = 0;
+  for (const m of recent) {
+    historyChars += m.content.length;
+    if (historyChars > MAX_HISTORY_CHARS) break;
+    history.unshift(m);
+  }
 
   const messages: ChatMessage[] = [...history, { role: "user", content }];
 
   const philosopher = await getPhilosopherBySlug(philosopherSlug);
-  if (!philosopher) {
+  if (!philosopher || isLiving(philosopher)) {
     return new Response(JSON.stringify({ error: "Philosopher not found" }), {
       status: 404,
       headers: { "Content-Type": "application/json" },
     });
   }
+
+  // Checked last, after the request is known to be valid, so malformed requests can't use up the
+  // network's or the site's allowance.
+  const ip = await clientIp();
+  const siteLimited = await checkLimits([
+    ...(ip
+      ? [() => checkRateLimit(`ip:${ip}:dialogue:day`, PER_IP_DAY, DAY, {
+          message: "Too many messages from your network today. Please try again tomorrow.",
+        })]
+      : []),
+    () => checkRateLimit("site:dialogue:day", SITE_DAY, DAY, {
+      message: "The dialogue has reached its limit for today. Please come back tomorrow.",
+    }),
+  ]);
+  if (siteLimited) return siteLimited;
 
   const systemPrompt = buildSystemPrompt(philosopher);
   const apiKey = process.env.OPENAI_API_KEY;

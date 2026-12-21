@@ -3,7 +3,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { and, asc, eq, inArray, sql } from "drizzle-orm";
 import { db, t } from "@/db";
-import { checkRateLimit } from "@/lib/rateLimit";
+import { checkRateLimit, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 
 export async function trackPhilosopherView(philosopherId: string, slug: string): Promise<void> {
@@ -35,6 +35,7 @@ export async function trackPhilosopherView(philosopherId: string, slug: string):
 export async function getViewedPhilosopherIds(): Promise<string[] | null> {
   const { userId } = await auth();
   if (!userId) return null;
+  await readLimit(userId, "views");
   const rows = await db
     .select({ id: t.philosopherViews.philosopherId })
     .from(t.philosopherViews)
@@ -96,6 +97,7 @@ export async function markStepComplete(
 export async function getPathProgress(pathSlug: string): Promise<{ completedSteps: number[] }> {
   const { userId } = await auth();
   if (!userId || typeof pathSlug !== "string") return { completedSteps: [] };
+  await readLimit(userId, "pathProgress");
 
   const path = await getPathStepIds(pathSlug);
   if (!path || path.stepIds.length === 0) return { completedSteps: [] };

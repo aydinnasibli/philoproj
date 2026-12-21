@@ -1,9 +1,9 @@
 "use server";
 
-import { and, desc, eq } from "drizzle-orm";
+import { and, count, desc, eq } from "drizzle-orm";
 import { z } from "zod";
 import { db, t } from "@/db";
-import { checkRateLimit } from "@/lib/rateLimit";
+import { checkRateLimit, DAY, readLimit, RateLimitError } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 import { wc } from "@/lib/utils";
 
@@ -86,6 +86,7 @@ const MAX_NOTES = 1000;
 
 export async function listNotes(): Promise<NoteData[]> {
   const userId = await requireUser();
+  await readLimit(userId, "notes");
   const rows = await db
     .select()
     .from(t.notes)
@@ -98,6 +99,10 @@ export async function listNotes(): Promise<NoteData[]> {
 export async function createNote(data: { title: string; body: string; thinker?: string | null }): Promise<NoteData> {
   const userId = await requireUser();
   await checkRateLimit(`${userId}:createNote`, 20, 60, { failOpen: true });
+  await checkRateLimit(`${userId}:createNote:day`, 200, DAY, { failOpen: true });
+  // The list shows MAX_NOTES; past that a new note would be invisible, and storage would be unbounded.
+  const [{ n }] = await db.select({ n: count() }).from(t.notes).where(eq(t.notes.userId, userId));
+  if (n >= MAX_NOTES) throw new RateLimitError(`You can keep up to ${MAX_NOTES} notes. Delete some to write more.`, 0);
   const input = parse(noteCreateSchema, data);
   // Millisecond-precision timestamps keep the keyset cursors exact.
   const now = new Date();
@@ -156,6 +161,7 @@ export async function deleteNote(id: string): Promise<void> {
 /** Names of the reader's own kinds of note, kept beside the built-in ones. */
 export async function getCustomTags(): Promise<string[]> {
   const userId = await requireUser();
+  await readLimit(userId, "tags");
   const [row] = await db
     .select({ customTags: t.userPrefs.customTags })
     .from(t.userPrefs)
