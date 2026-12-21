@@ -47,6 +47,19 @@ export const workFile = z.strictObject({
   text: slug.optional(),
 });
 
+const url = z.string().regex(/^https?:\/\/\S+$/i).max(1000);
+
+/** Where a portrait came from, for the credit line under it. Public-domain images say so in `license`. */
+const portraitCredit = z.strictObject({
+  /** The artist or photographer, or "Unknown". */
+  author: z.string().trim().min(1).max(200),
+  /** e.g. "Public domain", "CC BY-SA 4.0". */
+  license: z.string().trim().min(1).max(100),
+  licenseUrl: url.optional(),
+  /** The file's page, e.g. on Wikimedia Commons. */
+  source: url,
+});
+
 export const thinkerFile = z.strictObject({
   slug,
   name: z.string().trim().min(1).max(200),
@@ -60,6 +73,7 @@ export const thinkerFile = z.strictObject({
   shortSummary: z.string().max(2000),
   /** /media/portraits/… (uploaded in /admin), or "" for initials. */
   avatarUrl: z.string().regex(/^(\/media\/portraits\/[A-Za-z0-9._-]+)?$/),
+  portraitCredit: portraitCredit.optional(),
   networkX: position,
   networkY: position,
   wikidataId,
@@ -195,6 +209,15 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
       ...withoutEmpty(p),
       taught: [...p.taught].sort(byThinker),
       influenced: [...p.influenced].sort(byThinker),
+      // jsonb reorders keys, so rebuild in a fixed order for pull → push to compare equal.
+      ...(p.portraitCredit && {
+        portraitCredit: {
+          author: p.portraitCredit.author,
+          license: p.portraitCredit.license,
+          ...(p.portraitCredit.licenseUrl ? { licenseUrl: p.portraitCredit.licenseUrl } : {}),
+          source: p.portraitCredit.source,
+        },
+      }),
       importantWorks: p.importantWorks.map((w) => ({
         title: w.title,
         year: w.year,

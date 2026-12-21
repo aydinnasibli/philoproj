@@ -9,6 +9,11 @@
   "hookQuote": "Thoughts without content are void; intuitions without conceptions, blind.",
   "shortSummary": "A Prussian philosopher who spent his life in Königsberg, Kant argued that the mind supplies the forms of space, time and causality to experience, and that morality rests on a law that reason gives itself. Almost all later philosophy responds to his three Critiques.",
   "avatarUrl": "/media/portraits/kant-pZTVp2iJ3A7zPvcTmigi1MIAXZbTAL.jpg",
+  "portraitCredit": {
+    "author": "Johann Gottlieb Becker",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg"
+  },
   "networkX": 72,
   "networkY": 84,
   "wikidataId": "Q9312",

@@ -9,6 +9,11 @@
   "hookQuote": "Never ask for the meaning of a word in isolation, but only in the context of a proposition.",
   "shortSummary": "A mathematician at Jena who was little read in his lifetime, Frege created modern logic, tried to show that arithmetic is a branch of logic, and drew the distinction between sense and reference. His work became the starting point of analytic philosophy.",
   "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Young_frege.jpg"
+  },
   "networkX": 84.22222,
   "networkY": 78,
   "wikidataId": "Q60028",

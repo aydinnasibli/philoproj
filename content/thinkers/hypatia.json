@@ -9,6 +9,11 @@
   "hookQuote": "",
   "shortSummary": "A mathematician, astronomer and Platonist philosopher who taught in Alexandria, Hypatia was the city’s most respected teacher until a Christian mob killed her in March 415. Her writings are lost; what is known comes from a few ancient accounts.",
   "avatarUrl": "/media/portraits/hypatia-eTmCbiSB2jNRVCl6wyHKCn9DzWP6rZ.jpg",
+  "portraitCredit": {
+    "author": "Elbert Hubbard",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hipatia67.jpg"
+  },
   "networkX": 50,
   "networkY": 36,
   "wikidataId": "Q11903",

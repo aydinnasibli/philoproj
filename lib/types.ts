@@ -1,3 +1,5 @@
+import type { PortraitCredit } from "@/db/schema";
+
 export type InfluenceLink = { id: string; strength: "strong" | "medium" | "weak" };
 
 export type PhilosopherNode = {
@@ -75,6 +77,8 @@ export type FullPhilosopher = {
   /** Wikidata item ("Q9312") and English Wikipedia article, or "" when not set. */
   wikidataId: string;
   wikipediaUrl: string;
+  /** Who made the portrait and its license, or null when not recorded. */
+  portraitCredit: PortraitCredit | null;
 };
 
 /** A work on the thinker page, with where it can be read: in the app (`read`) or elsewhere (`url`). */

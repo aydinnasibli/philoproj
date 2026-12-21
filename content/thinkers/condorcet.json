@@ -9,6 +9,11 @@
   "hookQuote": "Either no individual of the human species has any true rights, or all have the same.",
   "shortSummary": "A French mathematician and philosophe who applied probability to voting and collective decisions, campaigned against slavery and for the political rights of women, and, while hiding from the Terror, wrote the classic Enlightenment statement of the idea of human progress.",
   "avatarUrl": "/media/portraits/condorcet-vGLtuTWFRYrZVtZKjzWfWNZnqbl4bo.jpg",
+  "portraitCredit": {
+    "author": "Unknown painter",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Condorcet.PNG"
+  },
   "networkX": 72.8148,
   "networkY": 66,
   "wikidataId": "Q201477",

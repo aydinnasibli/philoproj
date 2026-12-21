@@ -45,6 +45,8 @@ const updatedAt = () =>
  * that can be read in the app; `url` is where a free copy can be read elsewhere; `excerpt` is a short
  * passage shown with the work. All three are optional: older rows were saved before they existed.
  */
+/** Who made a portrait and under what license, shown under it on the thinker page. */
+export type PortraitCredit = { author: string; license: string; licenseUrl?: string; source: string };
 export type ImportantWork = { title: string; year: number; synopsis: string; excerpt?: string; url?: string; text?: string };
 /** No longer read: these now live on the works (see ImportantWork). Kept until the column is dropped. */
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
@@ -87,6 +89,7 @@ export const philosophers = pgTable(
     shortSummary: text().notNull().default(""),
     fullBiography: text().notNull().default(""),
     avatarUrl: text().notNull().default(""),
+    portraitCredit: jsonb().$type<PortraitCredit>(),
     /** Identity links for search engines (schema.org sameAs): "Q9312" and the English Wikipedia article. */
     wikidataId: text().notNull().default(""),
     wikipediaUrl: text().notNull().default(""),

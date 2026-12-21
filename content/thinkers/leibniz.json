@@ -9,6 +9,11 @@
   "hookQuote": "The Monads have no windows, through which anything could come in or go out.",
   "shortSummary": "A German philosopher, mathematician and court official who invented the calculus independently of Newton and described the world as made of simple substances, monads, in a harmony pre-established by God. His logic, metaphysics and optimism shaped German philosophy up to Kant.",
   "avatarUrl": "/media/portraits/leibniz-LJOX4wK1BRHQ05ljSBwHuu1immYLt4.jpg",
+  "portraitCredit": {
+    "author": "Christoph Bernhard Francke",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg"
+  },
   "networkX": 67.111115,
   "networkY": 20,
   "wikidataId": "Q9047",

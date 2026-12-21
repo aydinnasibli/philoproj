@@ -9,6 +9,11 @@
   "hookQuote": "I think, therefore I am.",
   "shortSummary": "A French philosopher and mathematician who doubted everything he could, found one certainty in ‘I think, therefore I am’, and tried to rebuild knowledge on it. His dualism of mind and matter, mechanical physics and algebraic geometry shaped modern philosophy and science.",
   "avatarUrl": "/media/portraits/descartes-3YMhDTC8jwcq3TAd7zT2wc1Xq4D0Rd.jpg",
+  "portraitCredit": {
+    "author": "After Frans Hals",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+  },
   "networkX": 59.77778,
   "networkY": 78,
   "wikidataId": "Q9191",

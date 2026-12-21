@@ -9,6 +9,11 @@
   "hookQuote": "All men by nature desire to know.",
   "shortSummary": "A student of Plato for twenty years and tutor to the young Alexander the Great, Aristotle founded the Lyceum in Athens and wrote on almost every field of knowledge. His logic, metaphysics, biology and ethics of virtue shaped Islamic, Jewish and Christian thought and are still studied.",
   "avatarUrl": "/media/portraits/aristotle-dOvb4YgSmEBAStrmAAwjqSQvkyOH9v.jpg",
+  "portraitCredit": {
+    "author": "After Lysippos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+  },
   "networkX": 30.444445,
   "networkY": 30,
   "wikidataId": "Q868",

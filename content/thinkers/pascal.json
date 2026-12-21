@@ -9,6 +9,11 @@
   "hookQuote": "The heart has its reasons, which reason does not know.",
   "shortSummary": "A French mathematician, physicist and Christian writer who built a calculating machine, helped found the theory of probability and showed by experiment that the air has weight. His Provincial Letters and his posthumous Pensées, with its wager, probe the limits of reason and the human condition.",
   "avatarUrl": "/media/portraits/pascal-nIlPyWchRD7Cn6f9C3WytadrrILNMH.jpg",
+  "portraitCredit": {
+    "author": "Unknown, after François Quesnel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles,_circa_1690.JPG"
+  },
   "networkX": 62.2222,
   "networkY": 52,
   "wikidataId": "Q1290",

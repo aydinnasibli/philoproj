@@ -9,6 +9,12 @@
   "hookQuote": "There is nothing outside of the text.",
   "shortSummary": "A French philosopher born in Algeria who founded deconstruction, a way of reading that shows how the key oppositions of texts — speech and writing, presence and absence — depend on what they exclude. His work reshaped literary theory and later debates on justice and democracy.",
   "avatarUrl": "/media/portraits/derrida-LkF1k10fm0e3rgcTm6bIUDEcINF23b.jpg",
+  "portraitCredit": {
+    "author": "Auto-épreuve",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Derrida_EHESS_(cropped).png"
+  },
   "networkX": 97.75,
   "networkY": 36,
   "wikidataId": "Q130631",

@@ -350,6 +350,7 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     shortSummary: philosopher.shortSummary,
     fullBiography: philosopher.fullBiography,
     avatarUrl: philosopher.avatarUrl,
+    portraitCredit: philosopher.portraitCredit ?? null,
     importantWorks: philosopher.importantWorks.map((w) => {
       const text = w.text ? textBySlug.get(w.text) : undefined;
       return {

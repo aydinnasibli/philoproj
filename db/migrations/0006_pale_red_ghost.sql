@@ -1,0 +1,1 @@
+ALTER TABLE "philosophers" ADD COLUMN "portrait_credit" jsonb;

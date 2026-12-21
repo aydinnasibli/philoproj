@@ -9,6 +9,11 @@
   "hookQuote": "The unexamined life is not worth living.",
   "shortSummary": "Socrates of Athens wrote nothing, yet his life of questioning — about virtue, justice and how to live — and his execution in 399 BC made ethics the centre of Greek philosophy. We know him through Plato, Xenophon, Aristophanes and Aristotle, whose portraits differ.",
   "avatarUrl": "/media/portraits/socrates-DNzaZhKqvlUjP16kEXbShuUvJRvH1k.jpg",
+  "portraitCredit": {
+    "author": "Copy of Lysippos (?)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+  },
   "networkX": 20.666666,
   "networkY": 52,
   "wikidataId": "Q913",

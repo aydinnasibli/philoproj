@@ -9,6 +9,11 @@
   "hookQuote": "Never cease chiselling your statue.",
   "shortSummary": "A Greek-speaking philosopher from Egypt who taught in Rome, Plotinus recast Plato’s thought as a picture of all things flowing from a single source, the One, and of the soul’s return to it. His Enneads founded what is now called Neoplatonism.",
   "avatarUrl": "/media/portraits/plotinus-PVUGxrpTdlJeECq4JufuRxRxHwdRvW.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Plotinos.jpg"
+  },
   "networkX": 45.11111,
   "networkY": 52,
   "wikidataId": "Q134189",

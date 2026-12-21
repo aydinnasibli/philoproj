@@ -9,6 +9,11 @@
   "hookQuote": "I am a citizen of the world.",
   "shortSummary": "A philosopher from Sinope on the Black Sea who lived in Athens and Corinth with almost no possessions. The most famous of the Cynics, he used shocking acts and sharp sayings to argue that freedom comes from living by nature, not convention.",
   "avatarUrl": "/media/portraits/diogenes-rK5evJBLZNBc5LtzgIsnRWLaAMKkbE.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg"
+  },
   "networkX": 28,
   "networkY": 70,
   "wikidataId": "Q59180",

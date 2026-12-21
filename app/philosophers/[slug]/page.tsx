@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, sameAs, social, webPage } from "@/lib/seo";
 import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
-import { lastName, shortName } from "@/lib/thinker-names";
+import { isLiving, lastName, shortName } from "@/lib/thinker-names";
 import { readingTime } from "@/lib/reading-time";
 import ViewTracker from "@/components/profile/ViewTracker";
 import ShareButton from "@/components/profile/ShareButton";
@@ -16,6 +16,7 @@ import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
+import type { PortraitCredit } from "@/db/schema";
 import "@/components/profile/thinker-page.css";
 
 /* The thinker page ("Polished tree"): the thinker in the middle of a
@@ -94,6 +95,22 @@ function Glyph({ dashed }: { dashed: boolean }) {
     <svg width="20" height="6" aria-hidden="true">
       <line x1="0" y1="3" x2="20" y2="3" strokeWidth="1.6" strokeDasharray={dashed ? "3 3" : undefined} />
     </svg>
+  );
+}
+
+const sourceName = (url: string) => {
+  const host = new URL(url).hostname.replace(/^www\./, "");
+  return host === "commons.wikimedia.org" || host === "upload.wikimedia.org" ? "Wikimedia Commons" : host;
+};
+
+/** The portrait's author and license, as image licenses such as CC BY-SA require. */
+function PortraitCreditLine({ credit }: { credit: PortraitCredit }) {
+  return (
+    <p className="tp-credit">
+      Portrait: {credit.author},{" "}
+      {credit.licenseUrl ? <a href={credit.licenseUrl} rel="license noopener" target="_blank">{credit.license}</a> : credit.license}, via{" "}
+      <a href={credit.source} rel="noopener" target="_blank">{sourceName(credit.source)}</a>
+    </p>
   );
 }
 
@@ -320,6 +337,7 @@ export default async function PhilosopherPage({ params }: Props) {
                 <span className="ini-big" aria-hidden="true">{p.name.charAt(0)}</span>
               )}
             </figure>
+            {p.avatarUrl && p.portraitCredit && <PortraitCreditLine credit={p.portraitCredit} />}
             <h1 id="pname" className={p.name.length > 14 ? "long" : undefined}>{p.name}</h1>
             <p className="tp-quiet">
               {lifespan(p.birthYear, p.deathYear) && <span>{lifespan(p.birthYear, p.deathYear)}</span>}
@@ -328,10 +346,12 @@ export default async function PhilosopherPage({ params }: Props) {
             </p>
             {p.hookQuote && <blockquote className="tp-q"><p>&ldquo;{p.hookQuote}&rdquo;</p></blockquote>}
             <div className="tp-acts">
-              <AskJump className="btn primary">
-                <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
-                Ask {call} a question
-              </AskJump>
+              {!isLiving(p) && (
+                <AskJump className="btn primary">
+                  <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
+                  Ask {call} a question
+                </AskJump>
+              )}
               <Link className="btn ghost" href={`/my-notes?about=${encodeURIComponent(p.slug)}`}>
                 <PenLine size={16} strokeWidth={1.6} aria-hidden="true" />
                 Add a note
@@ -369,12 +389,14 @@ export default async function PhilosopherPage({ params }: Props) {
         <div className="lower">
           <div>{tabs.length > 0 && <ThinkerTabs tabs={tabs} label={`About ${call}`} />}</div>
           <aside className="rail" aria-label="Ask and explore">
-            <AskCard
-              slug={p.slug}
-              call={call}
-              placeholder={p.coreBranch ? `Ask about ${p.coreBranch.toLowerCase()}…` : `Ask ${call} anything…`}
-              suggestions={suggestions}
-            />
+            {!isLiving(p) && (
+              <AskCard
+                slug={p.slug}
+                call={call}
+                placeholder={p.coreBranch ? `Ask about ${p.coreBranch.toLowerCase()}…` : `Ask ${call} anything…`}
+                suggestions={suggestions}
+              />
+            )}
             {p.schools.length > 0 && (
               <section className="card" aria-labelledby="h-sch">
                 <h2 className="card-h" id="h-sch" style={{ margin: 0 }}>Schools</h2>

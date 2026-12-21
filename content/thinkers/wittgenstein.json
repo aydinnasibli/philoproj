@@ -9,6 +9,11 @@
   "hookQuote": "The limits of my language mean the limits of my world.",
   "shortSummary": "An Austrian-born philosopher who worked mainly at Cambridge. His Tractatus mapped the limits of what language can say; his later Philosophical Investigations rejected much of it and argued that meaning lies in the use of words within human practices.",
   "avatarUrl": "/media/portraits/wittgenstein-hq2QIRwhYH7Jc8bHZ5XTXDZN1AEGtn.jpg",
+  "portraitCredit": {
+    "author": "Moritz Nähr",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein_1929.jpg"
+  },
   "networkX": 89.111115,
   "networkY": 66,
   "wikidataId": "Q9391",
