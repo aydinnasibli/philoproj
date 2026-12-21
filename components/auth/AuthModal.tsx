@@ -81,7 +81,7 @@ export function AuthModalProvider({ children }: { children: ReactNode }) {
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
-        className="m-auto w-[min(28rem,calc(100vw-1.5rem))] max-h-[calc(100dvh-1.5rem)] overflow-y-auto overscroll-contain rounded-[4px] border border-zinc-950/10 bg-stone-50 p-0 text-zinc-950 shadow-[0_24px_80px_rgba(9,9,11,0.25),0_4px_16px_rgba(9,9,11,0.12)] backdrop:bg-zinc-950/35 backdrop:backdrop-blur-[2px] dark:border-stone-100/12 dark:bg-stone-900 dark:text-stone-100 open:animate-fade-in"
+        className="ph-no-capture m-auto w-[min(28rem,calc(100vw-1.5rem))] max-h-[calc(100dvh-1.5rem)] overflow-y-auto overscroll-contain rounded-[4px] border border-zinc-950/10 bg-stone-50 p-0 text-zinc-950 shadow-[0_24px_80px_rgba(9,9,11,0.25),0_4px_16px_rgba(9,9,11,0.12)] backdrop:bg-zinc-950/35 backdrop:backdrop-blur-[2px] dark:border-stone-100/12 dark:bg-stone-900 dark:text-stone-100 open:animate-fade-in"
       >
         {shown && (
           <div className="relative px-[clamp(1.25rem,5vw,2.25rem)] pt-8 pb-7">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import LegalPage, { Mail } from "@/components/legal/LegalPage";
 import { social } from "@/lib/seo";
+import CookieSettingsButton from "@/components/consent/CookieSettingsButton";
 
 const TITLE = "Privacy Policy";
 const DESCRIPTION = "What Nousophia collects when you read, sign in, take notes or talk with a thinker, who handles it, and how to have it deleted.";
@@ -29,21 +30,29 @@ export default function PrivacyPage() {
         your browser&rsquo;s site data removes them.
       </p>
 
-      <h2>Analytics and cookies</h2>
+      <h2 id="analytics">Analytics and cookies</h2>
       <p>
         We use <strong>PostHog</strong> to see which pages are read and where the site breaks. On your first visit a
-        banner asks whether we may use cookies for this.
+        banner asks whether we may use analytics cookies. Nothing is recorded until you choose, and the site works the
+        same whichever you pick.
       </p>
       <ul>
         <li>
           <strong>If you accept</strong>, PostHog stores an identifier in a cookie so it can tell repeat visits apart,
-          and records the pages you view, the links you follow and any errors the page hits.
+          and records the pages you view, the links you follow, how fast pages load and any errors the page hits. It
+          also makes <strong>session recordings</strong>: a replay of how a visit moved through the site (scrolling,
+          clicks, what was on screen) that we watch to find and fix problems. Anything you type is hidden in these
+          recordings, and your notes, your dialogues, your profile and the sign-in window are left out entirely.
         </li>
         <li>
-          <strong>If you decline</strong>, nothing is stored in your browser. PostHog still counts the visit, using a
-          short-lived hash that cannot follow you from one day to the next.
+          <strong>If you decline</strong>, nothing is stored in your browser and nothing is recorded. PostHog may still
+          count the visit, using a short-lived hash that cannot follow you from one day to the next.
         </li>
       </ul>
+      <p>
+        You can change your choice at any time: <CookieSettingsButton className="underline underline-offset-2" />{" "}
+        brings the banner back.
+      </p>
       <p>
         Analytics requests go through our own domain before reaching PostHog. We do not use advertising cookies, sell
         data, or share it with advertisers.
@@ -98,8 +107,7 @@ export default function PrivacyPage() {
 
       <h2>Your choices and rights</h2>
       <p>
-        You can change your cookie choice by clearing this site&rsquo;s data in your browser, which brings the banner
-        back. On your <Link href="/profile">profile</Link> you can correct your name and photo, download everything
+        You can change your cookie choice with <CookieSettingsButton className="underline underline-offset-2" />. On your <Link href="/profile">profile</Link> you can correct your name and photo, download everything
         we keep for your account, and delete your account, which also deletes everything tied to it. For anything
         else, write to <Mail /> from the address on your account. Depending on where you live, you may have further rights under
         laws such as the GDPR, including the right to object to processing and to complain to your data protection

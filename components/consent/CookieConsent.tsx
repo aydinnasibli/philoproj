@@ -2,7 +2,10 @@
 
 import Link from "next/link";
 import posthog from "posthog-js";
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
+
+/** Sent by the "Cookie settings" buttons (CookieSettingsButton.tsx), which stay free of PostHog themselves. */
+const REOPEN_EVENT = "nousophia:cookie-settings";
 
 type ConsentStatus = "granted" | "denied" | "pending";
 
@@ -29,8 +32,19 @@ function choose(accept: boolean) {
   listeners.forEach((l) => l());
 }
 
+/** Forgets the visitor's choice so the banner asks again: taking consent back has to be as easy as giving it. */
+function reopenCookieChoice() {
+  if (!enabled) return;
+  posthog.clear_opt_in_out_capturing();
+  listeners.forEach((l) => l());
+}
+
 export default function CookieConsent() {
   const status = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  useEffect(() => {
+    window.addEventListener(REOPEN_EVENT, reopenCookieChoice);
+    return () => window.removeEventListener(REOPEN_EVENT, reopenCookieChoice);
+  }, []);
   if (status !== "pending") return null;
 
   return (
@@ -40,8 +54,9 @@ export default function CookieConsent() {
       className="fixed inset-x-3 z-[60] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-4 md:left-auto md:right-4 md:flex md:max-w-[34rem] md:items-center md:gap-4 md:py-2.5 md:pr-2.5 md:pl-4 bg-stone-50 dark:bg-stone-900 border border-zinc-950/10 dark:border-stone-100/10 shadow-lg rounded-sm p-4"
     >
       <p className="font-sans text-sm leading-relaxed md:leading-snug md:text-[13px] text-zinc-800 dark:text-stone-300 m-0">
-        We use cookies to see how the site is used. It works the same if you say no.{" "}
-        <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
+        May we use analytics cookies? They tell us which pages are read and let us replay visits to fix what
+        breaks. Your notes and dialogues are never recorded, and the site works the same if you decline.{" "}
+        <Link href="/privacy#analytics" className="underline underline-offset-2">Privacy policy</Link>
       </p>
       <div className="flex gap-2 mt-3 md:mt-0 md:flex-none">
         <button

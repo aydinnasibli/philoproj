@@ -1,5 +1,6 @@
 "use client";
 
+import CookieSettingsButton from "@/components/consent/CookieSettingsButton";
 import Link from "next/link";
 import { usePathname, useSelectedLayoutSegment } from "next/navigation";
 import { useState, useCallback, useRef, useEffect, useSyncExternalStore, type ReactNode } from "react";
@@ -398,6 +399,7 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
               <p className="mt-2 mb-0 flex gap-5 font-sans text-[13px] text-zinc-500 dark:text-stone-400">
                 <Link href="/privacy" onClick={() => setMoreOpen(false)} className={`no-underline inline-flex min-h-11 items-center rounded-[6px] ${focusRing}`}>Privacy</Link>
                 <Link href="/terms" onClick={() => setMoreOpen(false)} className={`no-underline inline-flex min-h-11 items-center rounded-[6px] ${focusRing}`}>Terms</Link>
+                <CookieSettingsButton onClick={() => setMoreOpen(false)} className={`inline-flex min-h-11 items-center rounded-[6px] font-sans text-[13px] text-zinc-500 dark:text-stone-400 ${focusRing}`} />
               </p>
             </div>
           </>,
