@@ -1,7 +1,6 @@
 import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 
-const isProtectedRoute = createRouteMatcher(["/my-notes(.*)"]);
 const isAdminPage = createRouteMatcher(["/admin(.*)"]);
 const isAdminApi = createRouteMatcher(["/api/admin(.*)"]);
 
@@ -71,20 +70,6 @@ const csp = [
 ].join("; ");
 
 export default clerkMiddleware(async (auth, req) => {
-  if (isProtectedRoute(req)) {
-    // Signed out, a router fetch (link prefetch or client navigation) would be redirected by auth.protect()
-    // to Clerk's sign-in page on another origin, which a fetch can't follow (CSP connect-src, then CORS).
-    // An empty plain-text answer instead: not an RSC response, so the router treats it as a prefetch miss,
-    // and on a click falls back to a full page load of this URL, which auth.protect() sends to sign-in.
-    // Next strips its own `rsc` header before the proxy runs, so router fetches are told apart by the
-    // browser's Sec-Fetch-Dest ("empty"; page loads send "document"). Server actions (POST) and browsers
-    // without the header keep Clerk's default.
-    if (req.method === "GET" && req.headers.get("sec-fetch-dest") === "empty" && !(await auth()).userId) {
-      return new NextResponse("", { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
-    }
-    await auth.protect();
-  }
-
   // Admin area: Clerk session must carry publicMetadata.role === "admin"
   // (exposed via the custom session token claim `metadata`).
   // Every admin page, server action and API route re-checks this on the server.
@@ -95,10 +80,8 @@ export default clerkMiddleware(async (auth, req) => {
       if (isAdminApi(req)) {
         return NextResponse.json({ error: "Forbidden" }, { status: userId ? 403 : 401 });
       }
-      if (!userId) {
-        await auth.protect();
-      }
-      return NextResponse.redirect(new URL("/", req.url));
+      // Signed out, home with the sign-in pop-up open; signed in but not an admin, just home.
+      return NextResponse.redirect(new URL(userId ? "/" : "/#sign-in", req.url));
     }
   }
 

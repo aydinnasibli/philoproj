@@ -4,7 +4,8 @@ import Link from "next/link";
 import { usePathname, useSelectedLayoutSegment } from "next/navigation";
 import { useState, useCallback, useRef, useEffect, useSyncExternalStore, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { SignInButton, useAuth, useUser } from "@clerk/nextjs";
+import { useAuth, useUser } from "@clerk/nextjs";
+import SignInButton from "@/components/auth/SignInButton";
 import { useTheme } from "next-themes";
 import { LogoTile } from "@/components/brand/Marks";
 
@@ -137,10 +138,8 @@ function AuthButton({ isSignedIn, size = 38 }: { isSignedIn: boolean | undefined
     return <div style={box} className="rounded-full border border-zinc-950/14 dark:border-stone-100/14" />;
   }
   return !isSignedIn ? (
-    <SignInButton mode="modal">
-      <button type="button" aria-label="Sign in" title="Sign in" style={box} className={circle}>
-        <UserIcon />
-      </button>
+    <SignInButton aria-label="Sign in" title="Sign in" style={box} className={circle}>
+      <UserIcon />
     </SignInButton>
   ) : (
     <ProfileLink size={size} />

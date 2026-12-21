@@ -9,6 +9,7 @@ import { Suspense } from "react";
 import NavigationSidebar from "@/components/layout/NavigationSidebar";
 import CookieConsent from "@/components/consent/CookieConsent";
 import { Providers } from "./providers";
+import { AuthModalProvider } from "@/components/auth/AuthModal";
 import { SITE_URL as siteUrl } from "@/lib/site";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 
@@ -85,8 +86,9 @@ export default function RootLayout({
       className={`${ebGaramond.variable} ${cinzel.variable}`}
     >
       <body>
-        <ClerkProvider telemetry={{ disabled: true }}>
+        <ClerkProvider telemetry={{ disabled: true }} signInUrl="/#sign-in" signUpUrl="/#sign-up">
           <Providers initialTheme="light">
+            <AuthModalProvider>
             <Suspense fallback={<div className="fixed inset-y-0 left-0 w-20" />}>
               <NavigationSidebar />
             </Suspense>
@@ -94,6 +96,7 @@ export default function RootLayout({
               {children}
             </main>
             <CookieConsent />
+            </AuthModalProvider>
           </Providers>
         </ClerkProvider>
       </body>
