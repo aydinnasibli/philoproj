@@ -16,6 +16,7 @@ import SchoolPlates from "@/components/home/SchoolPlates";
 import ContinueRow from "@/components/home/ContinueRow";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
+import { buildThread } from "@/lib/thread";
 import { safeJsonLd } from "@/lib/json-ld";
 import { graph, ORG_ID, SITE_DESCRIPTION, SITE_NAME, webPage, social } from "@/lib/seo";
 
@@ -131,6 +132,8 @@ export default async function HomePage() {
   const first = byBirth[0];
 
 
+  const thread = buildThread(nodes);
+
   const born = nodes.map((n) => n.birthYear).filter(Boolean);
   const died = nodes.map((n) => n.deathYear).filter(Boolean);
   const stats = [
@@ -220,7 +223,7 @@ export default async function HomePage() {
         </HomeSection>
       )}
 
-      <WhereNext slugs={nodes.map((n) => n.slug)} />
+      {thread.opening.length > 0 && <WhereNext {...thread} />}
     </>
   );
 }
