@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, sameAs, social, webPage } from "@/lib/seo";
 import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
@@ -14,15 +15,14 @@ import ShareButton from "@/components/profile/ShareButton";
 import SourceExcerpt from "@/components/profile/SourceExcerpt";
 import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
-import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
+import ThinkerContents from "@/components/profile/ThinkerContents";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
 import IdeasStepper from "@/components/profile/IdeasStepper";
 import type { PortraitCredit } from "@/db/schema";
 import "@/components/profile/thinker-page.css";
 
 /* The thinker page ("Polished tree"): the thinker in the middle of a
- * family tree (who came before, who came after), then who was alive at the same time, then the entry in tabs
- * beside a rail with the dialogue box and schools. */
+ * family tree (who came before, who came after), then who was alive at the same time, then the entry as one long read (Life, Ideas, Works) between a contents list and a rail with the dialogue box and schools. */
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
@@ -184,11 +184,11 @@ export default async function PhilosopherPage({ params }: Props) {
     : [];
   const allBC = known && Math.ceil((p.deathYear + 25) / 10) * 10 <= 0;
 
-  // The entry, in tabs.
+  // The entry, read top to bottom.
   const paragraphs = p.fullBiography ? p.fullBiography.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean) : [];
-  const tabs: ThinkerTab[] = [];
+  const sections: { id: string; label: string; count?: number; content: ReactNode }[] = [];
   if (p.shortSummary || paragraphs.length) {
-    tabs.push({
+    sections.push({
       id: "life",
       label: "Life",
       content: (
@@ -204,7 +204,7 @@ export default async function PhilosopherPage({ params }: Props) {
     });
   }
   if (p.keyTakeaways.length) {
-    tabs.push({
+    sections.push({
       id: "ideas",
       label: "Ideas",
       count: p.keyTakeaways.length,
@@ -215,7 +215,7 @@ export default async function PhilosopherPage({ params }: Props) {
   }
   if (works.length) {
     const readable = works.some((w) => w.read);
-    tabs.push({
+    sections.push({
       id: "works",
       label: "Works",
       count: works.length,
@@ -368,22 +368,20 @@ export default async function PhilosopherPage({ params }: Props) {
 
         {known && (
           <section className="panel life" aria-labelledby="h-life">
-            <div className="sec-head">
-              <div>
-                <span className="eyebrow">Life and times</span>
-                <h2 id="h-life">Who was alive alongside {call}</h2>
-              </div>
-              <p>
-                Darker parts of each bar are the years shared with {call}. Point at an event to line it up across every life.
-                {allBC ? " All dates BC." : ""}
-              </p>
-            </div>
-            <LifeTimeline self={span(p)} call={call} peers={peers} events={events} />
+            <LifeTimeline self={span(p)} call={call} peers={peers} events={events} allBC={allBC} />
           </section>
         )}
 
         <div className="lower">
-          <div>{tabs.length > 0 && <ThinkerTabs tabs={tabs} label={`About ${call}`} />}</div>
+          {sections.length > 1 && <ThinkerContents links={sections.map(({ id, label, count }) => ({ id, label, count }))} label={`About ${call}`} />}
+          <div className="entry">
+            {sections.map((t) => (
+              <section key={t.id} id={t.id} className="entry-sec" aria-labelledby={`h-entry-${t.id}`}>
+                <h2 id={`h-entry-${t.id}`}>{t.label}</h2>
+                {t.content}
+              </section>
+            ))}
+          </div>
           <aside className="rail" aria-label="Ask and explore">
             {!isLiving(p) && (
               <AskCard
