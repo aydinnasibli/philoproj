@@ -11,10 +11,13 @@ type Drawing = { wires: Wire[]; trunk: string | null; pin: { x: number; y: numbe
 
 const EMPTY: Drawing = { wires: [], trunk: null, pin: null };
 
-/** A vertical S-curve from (x1, y1) down to (x2, y2). */
+/** The straight run into each arrowhead: without it the line is still bending there and the head looks crooked. */
+const RUN_IN = 14;
+/** A vertical S-curve from (x1, y1) down to (x2, y2), straight at the end. */
 const vcurve = (x1: number, y1: number, x2: number, y2: number, f = 0.55) => {
-  const k = (y2 - y1) * f;
-  return `M${x1} ${y1}C${x1} ${y1 + k} ${x2} ${y2 - k} ${x2} ${y2}`;
+  const end = y2 - RUN_IN;
+  const k = (end - y1) * f;
+  return `M${x1} ${y1}C${x1} ${y1 + k} ${x2} ${end - k} ${x2} ${end}V${y2}`;
 };
 /** n end points spread evenly across a span, so lines don't bunch up. */
 const spread = (a: number, b: number, n: number, i: number) => (n === 1 ? (a + b) / 2 : a + ((b - a) * i) / (n - 1));
@@ -90,9 +93,10 @@ export default function LineageTree({ labelledBy, children }: { labelledBy: stri
     >
       <svg className="r6-wires" aria-hidden="true">
         <defs>
+          {/* The head carries its own short stem, so a dashed line never ends in a gap before it. */}
           {(["a", "b"] as const).map((id) => (
-            <marker key={id} id={`r6${id}`} viewBox="0 0 14 14" refX="12" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
-              <path className={id} d="M2.5 2.5L12 7L2.5 11.5" fill="none" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            <marker key={id} id={`r6${id}`} viewBox="0 0 14 14" refX="10.5" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+              <path className={id} d="M4 2.5L12 7L4 11.5M1 7H11" fill="none" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             </marker>
           ))}
         </defs>

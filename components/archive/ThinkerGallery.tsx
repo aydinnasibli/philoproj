@@ -38,7 +38,7 @@ function highlight(name: string, q: string): ReactNode {
 /* ── Shared styles ── */
 
 const pillBtn =
-  "h-9 min-w-9 px-3.5 rounded-full font-sans text-[13.5px] grid place-items-center cursor-pointer transition-colors duration-200 text-zinc-500 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100 aria-pressed:bg-zinc-950/7 aria-pressed:text-zinc-950 dark:aria-pressed:bg-stone-100/10 dark:aria-pressed:text-stone-100";
+  "h-9 rounded-full font-sans text-[13.5px] grid place-items-center cursor-pointer transition-colors duration-200 text-zinc-500 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100 aria-pressed:bg-zinc-950/7 aria-pressed:text-zinc-950 dark:aria-pressed:bg-stone-100/10 dark:aria-pressed:text-stone-100";
 const capsuleDivider = "w-px h-6 shrink-0 bg-zinc-950/10 dark:bg-stone-100/12";
 const smallCaps = "font-sans text-[10.5px] font-semibold tracking-[0.16em] uppercase text-slate-500 dark:text-stone-400";
 
@@ -182,7 +182,7 @@ function SortToggle({ sort, setSort }: { sort: Sort; setSort: (s: Sort) => void 
           ["az", "A–Z"],
         ] as const
       ).map(([key, label]) => (
-        <button key={key} type="button" aria-pressed={sort === key} onClick={() => setSort(key)} className={`touch-target ${pillBtn}`}>
+        <button key={key} type="button" aria-pressed={sort === key} onClick={() => setSort(key)} className={`touch-target ${pillBtn} px-3.5`}>
           {label}
         </button>
       ))}
@@ -193,10 +193,10 @@ function SortToggle({ sort, setSort }: { sort: Sort; setSort: (s: Sort) => void 
 function ViewToggle({ view, setView }: { view: View; setView: (v: View) => void }) {
   return (
     <div role="group" aria-label="Layout" className="flex gap-0.5">
-      <button type="button" aria-pressed={view === "grid"} aria-label="Portrait grid" onClick={() => setView("grid")} className={`touch-target ${pillBtn} w-10 h-10 px-0`}>
+      <button type="button" aria-pressed={view === "grid"} aria-label="Portrait grid" onClick={() => setView("grid")} className={`touch-target ${pillBtn} w-9 shrink-0`}>
         <LayoutGrid size={16} strokeWidth={1.7} aria-hidden="true" />
       </button>
-      <button type="button" aria-pressed={view === "list"} aria-label="Compact list" onClick={() => setView("list")} className={`touch-target ${pillBtn} w-10 h-10 px-0`}>
+      <button type="button" aria-pressed={view === "list"} aria-label="Compact list" onClick={() => setView("list")} className={`touch-target ${pillBtn} w-9 shrink-0`}>
         <List size={16} strokeWidth={1.7} aria-hidden="true" />
       </button>
     </div>

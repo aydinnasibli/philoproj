@@ -1,7 +1,7 @@
-import { getSchoolBySlug, getSchoolSlugs, getSchoolsWithPhilosophers } from "@/lib/content";
+import { getLibrary, getSchoolBySlug, getSchoolSlugs, getSchoolsWithPhilosophers, getThinkerIndex } from "@/lib/content";
 import { safeJsonLd } from "@/lib/json-ld";
 import SchoolDetail from "@/components/schools/SchoolDetail";
-import { toPlate, toRoman } from "@/components/schools/plates";
+import { toPlate } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
@@ -30,15 +30,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function SchoolPage({ params }: Props) {
   const { slug } = await params;
-  const [school, all] = await Promise.all([getSchoolBySlug(slug), getSchoolsWithPhilosophers()]);
+  const [school, all, thinkers, library] = await Promise.all([getSchoolBySlug(slug), getSchoolsWithPhilosophers(), getThinkerIndex(), getLibrary()]);
   if (!school) notFound();
 
-  // Plate numbers follow the Schools index: every school in order of founding.
-  const numerals = Object.fromEntries(all.map((s, i) => [s.slug, toRoman(i + 1)]));
   const bySlug = new Map(all.map((s) => [s.slug, s]));
   const plates = (refs: { slug: string }[]) => refs.flatMap((r) => { const s = bySlug.get(r.slug); return s ? [toPlate(s)] : []; });
   const at = all.findIndex((s) => s.slug === school.slug);
-  const neighbour = (i: number) => (all[i] ? { slug: all[i].slug, title: all[i].title, numeral: toRoman(i + 1) } : undefined);
+  const neighbour = (i: number) => (all[i] ? { slug: all[i].slug, title: all[i].title } : undefined);
+
+  const memberSlugs = new Set(school.philosophers.map((p) => p.slug));
+  const books = library.filter((b) => memberSlugs.has(b.thinker.slug));
 
   const path = `/schools/${school.slug}`;
   const summary = introText(school.description);
@@ -75,10 +76,10 @@ export default async function SchoolPage({ params }: Props) {
       />
       <SchoolDetail
         school={school}
-        numeral={numerals[school.slug] ?? ""}
+        thinkers={thinkers}
+        books={books}
         parents={plates(school.influencedBy)}
         heirs={plates(school.influencedTo)}
-        numerals={numerals}
         prev={at > 0 ? neighbour(at - 1) : undefined}
         next={at >= 0 ? neighbour(at + 1) : undefined}
       />
