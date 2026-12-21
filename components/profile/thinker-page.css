@@ -221,6 +221,18 @@
   .tp { --namecol: 108px; --tlgap: 12px; }
   .tp-top { padding-top: 4px; }
   .tp-row { grid-template-columns: minmax(0, 1fr); }
+  /* Before: one swipeable strip of faces, so the thinker is on the first screen instead of under a long list. */
+  .tp-before .tp-row { display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 2px; max-width: none; margin-inline: calc(var(--spacing-gutter) * -1); padding: 2px var(--spacing-gutter) 6px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--spacing-gutter); scrollbar-width: none; }
+  .tp-before .tp-row::-webkit-scrollbar { display: none; }
+  .tp-before .tp-row > li { flex: none; scroll-snap-align: start; }
+  .tp-before .tp-row > li:first-child { margin-left: auto; }
+  .tp-before .tp-row > li:last-child { margin-right: auto; }
+  .tp-before .r6-tile { flex-direction: column; gap: 6px; width: 98px; min-height: 0; padding: 6px 2px 4px; background: transparent; text-align: center; }
+  .tp-before .r6-tile .face { width: 52px !important; height: 52px !important; font-size: 20px !important; }
+  .tp-before .r6-tile b, .tp-before .r6-tile.m b { font-size: 15px; overflow-wrap: anywhere; }
+  .tp-before .r6-tile small { margin-top: 2px; font-size: 10px; line-height: 1.3; letter-spacing: 0; white-space: normal; text-wrap: balance; }
+  .tp-before .r6-tile .rel { justify-content: center; gap: 4px; margin-top: 4px; font-size: 9px; letter-spacing: 0.1em; }
+  .tp-before .r6-tile .rel svg { display: none; }
   .tp-mid h1 { font-size: clamp(50px, 14vw, 64px); }
   .tp-mid h1.long { font-size: clamp(38px, 10vw, 48px); }
   .r6-tile small { white-space: normal; }

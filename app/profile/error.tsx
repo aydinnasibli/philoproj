@@ -25,7 +25,7 @@ export default function ProfileError({
       )}
       <button
         onClick={reset}
-        className="mt-2 bg-transparent py-2 px-6 text-xs font-cinzel tracking-widest cursor-pointer rounded-xs transition-[color,border-color] duration-150 border border-stone-300 dark:border-stone-700 text-stone-400 dark:text-stone-500 hover:border-zinc-700 dark:hover:border-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-400"
+        className="mt-2 inline-flex min-h-11 items-center bg-transparent px-6 text-xs font-cinzel tracking-widest cursor-pointer rounded-xs transition-[color,border-color] duration-150 border border-stone-400 dark:border-stone-600 text-zinc-700 dark:text-stone-300 hover:border-zinc-700 dark:hover:border-zinc-400 hover:text-zinc-950 dark:hover:text-stone-100"
       >
         Try again
       </button>

@@ -310,7 +310,7 @@ export default function DialogueClient({
           <p className="font-sans text-sm text-slate-500 dark:text-stone-400 max-w-[36ch] leading-relaxed">
             Sign in to converse with history&apos;s greatest philosophers — powered by AI.
           </p>
-          <SignInButton className="mt-2 bg-transparent py-2 px-6 text-xs font-cinzel tracking-widest cursor-pointer rounded-xs transition-[color,border-color] duration-150 border border-stone-300 dark:border-stone-700 text-stone-400 dark:text-stone-500 hover:border-zinc-700 dark:hover:border-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-400">
+          <SignInButton className="mt-2 inline-flex min-h-11 items-center justify-center rounded-[2px] border-0 bg-zinc-950 px-6 font-cinzel text-[11px] uppercase tracking-[0.22em] text-stone-50 cursor-pointer transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:bg-stone-100 dark:text-zinc-950 dark:hover:bg-stone-300 dark:focus-visible:outline-stone-300">
             Sign in
           </SignInButton>
         </div>

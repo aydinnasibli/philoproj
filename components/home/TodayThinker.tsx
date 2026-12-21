@@ -118,9 +118,12 @@ function ThreadMap({ t }: { t: TodayItem }) {
             gsap.set(p, { clearProps: "strokeDasharray,strokeDashoffset" });
           }),
         });
-        tl.to(ps.filter((p) => p.dataset.side === "in"), { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06 })
-          .fromTo(el.querySelector("[data-centre] [data-tile]"), { scale: 0.85 }, { scale: 1, duration: 0.5, ease: "expo.out" }, "-=0.2")
-          .to(ps.filter((p) => p.dataset.side === "out"), { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06 }, "-=0.3");
+        // A thinker may have no threads on one side; GSAP warns on an empty target.
+        const ins = ps.filter((p) => p.dataset.side === "in");
+        const outs = ps.filter((p) => p.dataset.side === "out");
+        if (ins.length) tl.to(ins, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06 });
+        tl.fromTo(el.querySelector("[data-centre] [data-tile]"), { scale: 0.85 }, { scale: 1, duration: 0.5, ease: "expo.out" }, ins.length ? "-=0.2" : 0);
+        if (outs.length) tl.to(outs, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06 }, "-=0.3");
       }, el);
       kill = () => ctx.revert();
     });
