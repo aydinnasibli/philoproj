@@ -16,6 +16,7 @@ import SourceExcerpt from "@/components/profile/SourceExcerpt";
 import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerContents from "@/components/profile/ThinkerContents";
+import WorksPages from "@/components/profile/WorksPages";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
 import IdeasStepper from "@/components/profile/IdeasStepper";
 import type { PortraitCredit } from "@/db/schema";
@@ -221,12 +222,13 @@ export default async function PhilosopherPage({ params }: Props) {
       count: works.length,
       content: (
         <>
-          <ol className="works">
-            {works.map((w) => (
-              <li key={w.title}>
-                <span className="yr">{w.year ? (w.year < 0 ? `${-w.year} BC` : `${w.year}`) : ""}</span>
-                <div>
-                  <h3>{w.title}</h3>
+          <WorksPages
+            author={p.name}
+            works={works.map((w) => ({
+              title: w.title,
+              year: w.year ? (w.year < 0 ? `${-w.year} BC` : `${w.year}`) : "",
+              detail: (
+                <>
                   {w.synopsis && <p>{w.synopsis}</p>}
                   {w.excerpt && <div className="w-excerpt"><SourceExcerpt excerpt={w.excerpt} author={p.name} /></div>}
                   {w.read ? (
@@ -250,10 +252,10 @@ export default async function PhilosopherPage({ params }: Props) {
                       </div>
                     )
                   )}
-                </div>
-              </li>
-            ))}
-          </ol>
+                </>
+              ),
+            }))}
+          />
           {readable && <p className="panel-note">Full texts are public-domain translations from Project Gutenberg.</p>}
         </>
       ),

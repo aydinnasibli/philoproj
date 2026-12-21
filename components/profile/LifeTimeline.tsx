@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
-/* "Life and times" on the thinker page: pick a moment in the thinker's life (birth, a work, death) and every
- * contemporary in the archive is lined up at that year, with their age then, or how long before they died or
- * after they were born. */
+/* "Life and times" on the thinker page: every contemporary in the archive drawn as a line from birth to death,
+ * packed together a few to a row, with their face where their life begins. Picking a moment in the thinker's
+ * life (birth, a work, death) drops a line through that year and brings forward whoever was alive then. */
 
 export type LifeSpan = { slug: string; name: string; label: string; avatarUrl: string; birth: number; death: number };
 type Ev = { year: number; label: string };
@@ -28,6 +28,7 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
   const [k, setK] = useState(events.length > 2 ? 1 : 0);
   const ev = events[k];
   const y = ev.year;
+  const box = useRef<HTMLDivElement>(null);
 
   // The scale frames this life with some years either side; longer lives run off its edges and fade.
   const pad = Math.max(30, Math.round((self.death - self.birth) * 0.5));
@@ -39,6 +40,16 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
   const ticks: number[] = [];
   for (let t = Math.ceil(Y0 / step) * step; t <= Y1; t += step) ticks.push(t);
   const tickLabel = (t: number) => (allBC ? `${Math.abs(t)}` : Y0 >= 0 ? `${t}` : fmtYear(t));
+
+  // On phones the chart scrolls inside its box: keep the chosen year in view.
+  const x = X(y);
+  useEffect(() => {
+    const el = box.current;
+    const river = el?.firstElementChild as HTMLElement | null;
+    if (!el || !river || el.scrollWidth <= el.clientWidth) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left: river.offsetLeft + (river.offsetWidth * x) / 100 - el.clientWidth / 2, behavior: reduce ? "auto" : "smooth" });
+  }, [x]);
 
   const age = y - self.birth;
   const kicker = k === 0 ? `${call} is born` : k === events.length - 1 ? `${call} dies, aged ${age}` : `${call} is ${age}`;
@@ -54,71 +65,77 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
     );
   }
 
+  // Pack the lives into rows: each one goes in the first row where it starts after the last one there ends.
+  // A short life still takes enough room for its face and name.
+  const MIN = 13;
+  const ends: number[] = [];
+  const bars = [...peers, self]
+    .sort((a, b) => a.birth - b.birth)
+    .map((p) => {
+      const l = X(Math.max(p.birth, Y0));
+      const r = X(Math.min(p.death, Y1));
+      let row = ends.findIndex((end) => l >= end + 0.8);
+      if (row < 0) row = ends.push(0) - 1;
+      ends[row] = Math.max(r, l + MIN);
+      const on = p.birth <= y && p.death >= y;
+      const status = on
+        ? y === p.birth ? "born this year" : y === p.death ? "dies this year" : `aged ${y - p.birth}`
+        : p.death < y ? `died ${years(y - p.death)} before` : `born ${years(p.birth - y)} later`;
+      return { p, l, w: r - l, row, on, status, self: p.slug === self.slug, clip: p.birth < Y0, clipr: p.death > Y1 };
+    });
+
   return (
     <div className="lt">
-      <div className="lt-side">
-        <span className="eyebrow">Life and times</span>
-        <h2 id="h-life">{call}’s world, moment by moment</h2>
+      <div className="lt-head">
+        <div>
+          <span className="eyebrow">Life and times</span>
+          <h2 id="h-life">Lives side by side</h2>
+        </div>
         <p className="lt-intro">
-          Choose a moment in {call}’s life to see who else was alive, and how old they were.{allBC ? " All dates BC." : ""}
+          Everyone in the archive who shared some years with {call}, each life drawn from birth to death. Choose a moment
+          to see who was alive then.{allBC ? " All dates BC." : ""}
         </p>
-        <ol className="lt-events" aria-label={`Moments in ${call}’s life`}>
-          {events.map((e, i) => (
-            <li key={i}>
-              <button type="button" aria-pressed={i === k} onClick={() => setK(i)}>
-                <b>{allBC ? Math.abs(e.year) : fmtYear(e.year)}</b>
-                <span>{e.label}</span>
-              </button>
-            </li>
-          ))}
-        </ol>
       </div>
 
-      <div className="lt-main">
-        <div className="lt-now" aria-live="polite">
-          <p className="lt-kicker">
-            <Face p={self} size={40} />
-            <span>{fmtYear(y)} · {kicker}</span>
-          </p>
-          <h3 key={k}>{ev.label}</h3>
-          <p className="lt-count">{alive} of the {peers.length} thinkers below {alive === 1 ? "was" : "were"} alive that year.</p>
-        </div>
+      <ol className="lt-events" aria-label={`Moments in ${call}’s life`}>
+        {events.map((e, i) => (
+          <li key={i}>
+            <button type="button" aria-pressed={i === k} onClick={() => setK(i)}>
+              <b>{allBC ? Math.abs(e.year) : fmtYear(e.year)}</b>
+              <span>{e.label}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
 
-        <div className="lt-chart" style={{ "--x": X(y) / 100 } as React.CSSProperties}>
-          <i className="lt-cursor" aria-hidden="true" />
+      <p className="lt-now" aria-live="polite">
+        <span>{fmtYear(y)} · {kicker}</span> {alive} of the {peers.length} others {alive === 1 ? "was" : "were"} alive.
+      </p>
+
+      <div className="lt-scroll" ref={box}>
+        <div className="lt-river" style={{ "--x": `${X(y)}%`, height: ends.length * 50 } as React.CSSProperties}>
+          {ticks.map((t) => <i key={t} className="lt-grid" style={{ left: `${X(t)}%` }} aria-hidden="true" />)}
           <ul aria-label="Contemporaries">
-            {peers.map((p) => {
-              const on = p.birth <= y && p.death >= y;
-              const status = on
-                ? y === p.birth ? "born this year" : y === p.death ? "dies this year" : `aged ${y - p.birth}`
-                : p.death < y ? `died ${years(y - p.death)} before` : `born ${years(p.birth - y)} later`;
-              return (
-                <li key={p.slug} className={on ? "on" : undefined}>
-                  <Link className="lt-name" href={`/philosophers/${p.slug}`}>
-                    <Face p={p} size={28} />
-                    <span>
-                      <b>{p.label}</b>
-                      <small>{life(p.birth, p.death)}</small>
-                    </span>
-                  </Link>
-                  <div className="lt-track" aria-hidden="true">
-                    <span
-                      className={`lt-bar${p.birth < Y0 ? " clip" : ""}${p.death > Y1 ? " clipr" : ""}`}
-                      style={{ left: `${X(Math.max(p.birth, Y0))}%`, width: `${X(Math.min(p.death, Y1)) - X(Math.max(p.birth, Y0))}%` }}
-                    />
-                  </div>
-                  <span className="lt-status">{status}</span>
-                </li>
-              );
-            })}
+            {bars.map(({ p, l, w, row, on, status, self: me, clip, clipr }) => (
+              <li key={p.slug} className={`${on ? "on" : ""}${me ? " me" : ""}`} style={{ left: `${l}%`, width: `${Math.max(w, MIN)}%`, top: row * 50 }}>
+                <Link
+                  href={`/philosophers/${p.slug}`}
+                  className={`lt-life${clip ? " clip" : ""}${clipr ? " clipr" : ""}`}
+                  aria-current={me ? "page" : undefined}
+                >
+                  <Face p={p} size={40} />
+                  <b>{p.label}</b>
+                  <small>{on ? (y === p.birth ? "born" : y === p.death ? "dies" : `${y - p.birth}`) : life(p.birth, p.death)}</small>
+                  <span className="sr-only">, {life(p.birth, p.death)}, {status} in {fmtYear(y)}</span>
+                </Link>
+              </li>
+            ))}
           </ul>
-          <div className="lt-axis" aria-hidden="true">
-            <span />
-            <div className="lt-track">
-              {ticks.map((t) => <span key={t} style={{ left: `${X(t)}%` }}>{tickLabel(t)}</span>)}
-            </div>
-            <span />
-          </div>
+          <i className="lt-cursor" aria-hidden="true" />
+        </div>
+        <div className="lt-axis" aria-hidden="true">
+          {ticks.map((t) => <span key={t} style={{ left: `${X(t)}%` }}>{tickLabel(t)}</span>)}
+          <b style={{ left: `${X(y)}%` }}>{allBC ? Math.abs(y) : fmtYear(y)}</b>
         </div>
       </div>
     </div>
