@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import { collectionPage, social } from "@/lib/seo";
 import { getSchoolsWithPhilosophers } from "@/lib/content";
 import SchoolsIndex from "@/components/schools/SchoolsIndex";
 import { toPlate } from "@/components/schools/plates";
 import { MAIN_TRADITION } from "@/lib/types";
 import { safeJsonLd } from "@/lib/json-ld";
-import { SITE_URL as BASE } from "@/lib/site";
 
 const TITLE = "Schools of Thought";
 const DESCRIPTION =
@@ -14,17 +14,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/schools" },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    type: "website",
-    url: `${BASE}/schools`,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
+  ...social(TITLE, DESCRIPTION, "/schools"),
 };
 
 export default async function SchoolsPage() {
@@ -34,19 +24,7 @@ export default async function SchoolsPage() {
     schools.some((s) => s.tradition === t),
   );
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "Philosophy Schools of Thought",
-    description: DESCRIPTION,
-    url: `${BASE}/schools`,
-    itemListElement: schools.map((s, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      url: `${BASE}/schools/${s.slug}`,
-      name: s.title,
-    })),
-  };
+  const jsonLd = collectionPage("/schools", TITLE, DESCRIPTION, schools.map((s) => [s.title, `/schools/${s.slug}`]), "Schools");
 
   return (
     <div className="min-h-page">

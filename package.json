@@ -13,7 +13,8 @@
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
     "content:pull": "tsx db/content/pull.ts",
-    "content:push": "tsx db/content/push.ts"
+    "content:push": "tsx db/content/push.ts",
+    "indexnow": "tsx scripts/indexnow.ts"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.15.0",

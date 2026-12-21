@@ -4,7 +4,7 @@ import SchoolDetail from "@/components/schools/SchoolDetail";
 import { toPlate, toRoman } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { SITE_URL as BASE } from "@/lib/site";
+import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -17,24 +17,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const school = await getSchoolBySlug(slug);
   if (!school) return { title: "Not Found" };
 
-  const description = school.description || `Explore the ${school.title} school of philosophy.`;
-  const url = `${BASE}/schools/${school.slug}`;
+  const description = metaDescription(school.description || `Explore the ${school.title} school of philosophy.`);
 
   return {
-    title: school.title,
+    title: fitTitle([`${school.title}: Core Ideas and Key Thinkers`, `${school.title}: Core Ideas`, school.title]),
     description,
     alternates: { canonical: `/schools/${school.slug}` },
-    openGraph: {
-      title: school.title,
-      description,
-      type: "website",
-      url,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: school.title,
-      description,
-    },
+    ...social(school.title, description, `/schools/${school.slug}`, { type: "article", ownImage: true }),
   };
 }
 
@@ -50,33 +39,31 @@ export default async function SchoolPage({ params }: Props) {
   const at = all.findIndex((s) => s.slug === school.slug);
   const neighbour = (i: number) => (all[i] ? { slug: all[i].slug, title: all[i].title, numeral: toRoman(i + 1) } : undefined);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "EducationalOrganization",
-        name: school.title,
-        description: school.description || undefined,
-        url: `${BASE}/schools/${school.slug}`,
-        ...(school.eraRange && { temporalCoverage: school.eraRange }),
-        ...(school.philosophers.length > 0 && {
-          member: school.philosophers.map((p) => ({
-            "@type": "Person",
-            name: p.name,
-            url: `${BASE}/philosophers/${p.slug}`,
-          })),
-        }),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home",    item: BASE },
-          { "@type": "ListItem", position: 2, name: "Schools", item: `${BASE}/schools` },
-          { "@type": "ListItem", position: 3, name: school.title, item: `${BASE}/schools/${school.slug}` },
-        ],
-      },
-    ],
-  };
+  const path = `/schools/${school.slug}`;
+  const thinkerRef = (p: { name: string; slug: string }) => ({ "@type": "Person", name: p.name, url: absUrl(`/philosophers/${p.slug}`) });
+  const jsonLd = graph(
+    webPage("WebPage", path, school.title, school.description, {
+      breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
+      mainEntity: { "@id": `${absUrl(path)}#article` },
+    }),
+    {
+      // A school of thought is a body of ideas, not an organization: the page is an article about it.
+      "@type": "Article",
+      "@id": `${absUrl(path)}#article`,
+      headline: school.title,
+      description: school.description || undefined,
+      url: absUrl(path),
+      inLanguage: "en",
+      author: { "@id": ORG_ID },
+      publisher: { "@id": ORG_ID },
+      image: `${absUrl(path)}/opengraph-image`,
+      about: { "@type": "Thing", name: school.title, ...(school.tagline && { description: school.tagline }), ...sameAs(school) },
+      ...(school.eraRange && { temporalCoverage: school.eraRange }),
+      ...(school.coreIdeas.length > 0 && { keywords: school.coreIdeas.join(", ") }),
+      ...(school.philosophers.length > 0 && { mentions: school.philosophers.map(thinkerRef) }),
+    },
+    { ...breadcrumbs([["Schools", "/schools"], [school.title, path]]), "@id": `${absUrl(path)}#breadcrumb` },
+  );
 
   return (
     <>

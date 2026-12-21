@@ -13,6 +13,10 @@ const year = z.number().int().min(-5000).max(3000).nullable();
 const status = z.enum(["draft", "published"]);
 const strength = z.enum(["strong", "medium", "weak"]);
 const position = z.number().min(0).max(100);
+/** Wikidata item ("Q9312") and English Wikipedia article: who or what the page is about, for search engines. */
+const wikidataId = z.string().regex(/^Q[1-9]\d*$/, "a Wikidata id like Q9312").optional();
+const wikipediaUrl = z.string().regex(/^https:\/\/en\.wikipedia\.org\/wiki\/\S+$/).max(500).optional();
+
 const paragraphs = (max: number) =>
   z
     .array(z.string().trim().min(1))
@@ -58,6 +62,8 @@ export const thinkerFile = z.strictObject({
   avatarUrl: z.string().regex(/^(\/media\/portraits\/[A-Za-z0-9._-]+)?$/),
   networkX: position,
   networkY: position,
+  wikidataId,
+  wikipediaUrl,
   /** Thinkers this one taught directly. */
   taught: z.array(link),
   /** Thinkers this one influenced without teaching them. */
@@ -78,6 +84,8 @@ export const schoolFile = z.strictObject({
   tagline: z.string().max(200),
   networkX: position.nullable(),
   networkY: position.nullable(),
+  wikidataId,
+  wikipediaUrl,
   /** In order; `key` marks a key thinker. */
   members: z.array(z.strictObject({ thinker: slug, key: z.boolean() })),
   /** Schools this one influenced or gave rise to. */
@@ -172,12 +180,19 @@ export function fromParagraphs(paragraphs: string[]): string {
  * fields that are empty are left out. Files are written in this form and compared in it, so a pull
  * followed by a push changes nothing.
  */
+/** Optional identity fields are left out of the files when empty. */
+function withoutEmpty<T extends { wikidataId?: string; wikipediaUrl?: string }>(item: T): T {
+  return Object.fromEntries(
+    Object.entries(item).filter(([k, v]) => !((k === "wikidataId" || k === "wikipediaUrl") && !v)),
+  ) as T;
+}
+
 export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Content[K][number] {
   if (kind === "thinkers") {
     const p = item as ThinkerFile;
     const byThinker = (a: { thinker: string }, b: { thinker: string }) => a.thinker.localeCompare(b.thinker);
     return {
-      ...p,
+      ...withoutEmpty(p),
       taught: [...p.taught].sort(byThinker),
       influenced: [...p.influenced].sort(byThinker),
       importantWorks: p.importantWorks.map((w) => ({
@@ -192,7 +207,7 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
   }
   if (kind === "schools") {
     const s = item as SchoolFile;
-    return { ...s, ledTo: [...s.ledTo].sort() } satisfies SchoolFile as Content[K][number];
+    return { ...withoutEmpty(s), ledTo: [...s.ledTo].sort() } satisfies SchoolFile as Content[K][number];
   }
   return item;
 }

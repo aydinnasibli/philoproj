@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { absUrl, breadcrumbs, graph, social, webPage } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import { getChapterParams, getReaderChapter, getReaderText } from "@/lib/content";
 import ChapterText from "@/components/reader/ChapterText";
 import ChapterReader from "@/components/reader/ChapterReader";
@@ -22,10 +24,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [book, ch] = await Promise.all([getReaderText(slug, text), getReaderChapter(slug, text, toPosition(chapter))]);
   if (!book || !ch) return { title: "Not Found" };
   const title = `${ch.title} · ${book.title}`;
+  const description = `${ch.title} of ${book.title} by ${book.thinker.name}${book.translator ? `, translated by ${book.translator}` : ""}. Free to read.`;
+  const path = `/philosophers/${slug}/read/${text}/${ch.position}`;
   return {
     title,
-    description: `${ch.title} of ${book.title} by ${book.thinker.name}${book.translator ? `, translated by ${book.translator}` : ""}. Free to read.`,
-    alternates: { canonical: `/philosophers/${slug}/read/${text}/${ch.position}` },
+    description,
+    alternates: { canonical: path },
+    ...social(title, description, path, { type: "book", image: `/philosophers/${slug}/read/${text}/opengraph-image` }),
   };
 }
 
@@ -34,7 +39,35 @@ export default async function ChapterPage({ params }: Props) {
   const [book, ch] = await Promise.all([getReaderText(slug, text), getReaderChapter(slug, text, toPosition(chapter))]);
   if (!book || !ch) notFound();
 
+  const bookPath = `/philosophers/${slug}/read/${text}`;
+  const path = `${bookPath}/${ch.position}`;
+  const jsonLd = graph(
+    webPage("WebPage", path, `${ch.title} · ${book.title}`, `${ch.title} of ${book.title} by ${book.thinker.name}`, {
+      breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
+    }),
+    {
+      "@type": "Chapter",
+      name: ch.title,
+      position: ch.position,
+      url: absUrl(path),
+      wordCount: ch.wordCount,
+      isPartOf: {
+        "@type": "Book",
+        "@id": `${absUrl(bookPath)}#book`,
+        name: book.title,
+        url: absUrl(bookPath),
+        author: { "@type": "Person", name: book.thinker.name, url: absUrl(`/philosophers/${slug}`) },
+      },
+    },
+    {
+      ...breadcrumbs([["Library", "/library"], [book.title, bookPath], [ch.title, path]]),
+      "@id": `${absUrl(path)}#breadcrumb`,
+    },
+  );
+
   return (
+    <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     <ChapterReader
       key={ch.position}
       thinker={{ slug, name: book.thinker.name, avatarUrl: book.thinker.avatarUrl }}
@@ -44,5 +77,6 @@ export default async function ChapterPage({ params }: Props) {
     >
       <ChapterText body={ch.body} />
     </ChapterReader>
+    </>
   );
 }

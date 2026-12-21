@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, social, webPage } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import { ExternalLink } from "lucide-react";
 import { getReaderText, getTextParams } from "@/lib/content";
 import { readingTime } from "@/lib/reading-time";
@@ -23,12 +25,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const book = await getReaderText(slug, text);
   if (!book) return { title: "Not Found" };
   const title = `${book.title} by ${book.thinker.name}`;
-  const description = `Read ${book.title} by ${book.thinker.name} in full${book.translator ? `, in ${book.translator}’s translation` : ""}. A public-domain text, free to read.`;
+  const description = metaDescription(
+    `Read ${book.title} by ${book.thinker.name} free and in full${book.translator ? `, in ${book.translator}’s translation` : ""}.${book.synopsis ? ` ${book.synopsis}` : ""}`,
+  );
   return {
-    title,
+    title: fitTitle([`${title}: Read Free Online`, title, book.title]),
     description,
     alternates: { canonical: `/philosophers/${slug}/read/${text}` },
-    openGraph: { title, description, type: "book" },
+    ...social(title, description, `/philosophers/${slug}/read/${text}`, { type: "book", ownImage: true }),
   };
 }
 
@@ -40,9 +44,38 @@ export default async function BookPage({ params }: Props) {
   if (!book) notFound();
 
   const base = `/philosophers/${slug}/read/${text}`;
+  const jsonLd = graph(
+    webPage("WebPage", base, book.title, book.synopsis || `${book.title} by ${book.thinker.name}`, {
+      breadcrumb: { "@id": `${absUrl(base)}#breadcrumb` },
+      mainEntity: { "@id": `${absUrl(base)}#book` },
+    }),
+    {
+      "@type": "Book",
+      "@id": `${absUrl(base)}#book`,
+      name: book.title,
+      url: absUrl(base),
+      author: { "@type": "Person", name: book.thinker.name, url: absUrl(`/philosophers/${slug}`) },
+      ...(book.translator && { translator: { "@type": "Person", name: book.translator } }),
+      ...(book.synopsis && { abstract: book.synopsis }),
+      dateCreated: isoYear(book.year),
+      inLanguage: "en",
+      bookFormat: "https://schema.org/EBook",
+      wordCount: book.wordCount,
+      isAccessibleForFree: true,
+      copyrightNotice: "Public domain",
+      image: `${absUrl(base)}/opengraph-image`,
+      ...(book.sourceUrl && { isBasedOn: book.sourceUrl }),
+      hasPart: book.chapters.map((c) => ({ "@type": "Chapter", name: c.title, position: c.position, url: absUrl(`${base}/${c.position}`) })),
+    },
+    {
+      ...breadcrumbs([["Library", "/library"], [book.thinker.name, `/philosophers/${slug}`], [book.title, base]]),
+      "@id": `${absUrl(base)}#breadcrumb`,
+    },
+  );
 
   return (
     <div className="tp rd page-container">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
       <div className="tp-top">
         <nav className="tp-crumbs" aria-label="Breadcrumb">
           <ol>

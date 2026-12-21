@@ -81,6 +81,8 @@ export async function snapshot(db: Db): Promise<Snapshot> {
         avatarUrl: p.avatarUrl,
         networkX: p.networkX,
         networkY: p.networkY,
+        wikidataId: p.wikidataId,
+        wikipediaUrl: p.wikipediaUrl,
         taught: outgoing("mentorship"),
         influenced: outgoing("influence"),
         keyTakeaways: p.keyTakeaways,
@@ -99,6 +101,8 @@ export async function snapshot(db: Db): Promise<Snapshot> {
           tagline: s.tagline,
           networkX: s.networkX,
           networkY: s.networkY,
+          wikidataId: s.wikidataId,
+          wikipediaUrl: s.wikipediaUrl,
           members: members
             .filter((m) => m.schoolId === s.id)
             .map((m) => ({ thinker: thinkerSlug.get(m.philosopherId)!, key: m.isKeyThinker })),
@@ -212,6 +216,8 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       shortSummary: c.shortSummary,
       fullBiography: fromParagraphs(c.biography),
       avatarUrl: c.avatarUrl,
+      wikidataId: c.wikidataId ?? "",
+      wikipediaUrl: c.wikipediaUrl ?? "",
       importantWorks: c.importantWorks,
       keyTakeaways: c.keyTakeaways,
     };
@@ -237,6 +243,8 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       networkY: s.networkY,
       description: fromParagraphs(s.description),
       coreIdeas: s.coreIdeas,
+      wikidataId: s.wikidataId ?? "",
+      wikipediaUrl: s.wikipediaUrl ?? "",
     };
     rows.push(db.insert(t.schools).values({ id: schoolId, ...row }).onConflictDoUpdate({ target: t.schools.id, set: row }));
     later.push(db.delete(t.schoolMembers).where(eq(t.schoolMembers.schoolId, schoolId)));

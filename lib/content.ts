@@ -338,6 +338,9 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
 
   return {
     _id: philosopher.id,
+    updatedAt: philosopher.updatedAt.toISOString(),
+    wikidataId: philosopher.wikidataId,
+    wikipediaUrl: philosopher.wikipediaUrl,
     name: philosopher.name,
     slug: philosopher.slug,
     coreBranch: philosopher.coreBranch,
@@ -618,6 +621,8 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
     networkY: s.networkY ?? undefined,
     description: s.description,
     coreIdeas: s.coreIdeas,
+    wikidataId: s.wikidataId,
+    wikipediaUrl: s.wikipediaUrl,
     philosophers: members.get(s.id) ?? [],
     keyThinkers: keyThinkers.get(s.id) ?? [],
     influencedBy: influencedBy.get(s.id) ?? [],
@@ -784,7 +789,7 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
 
 /* ── Sitemap ───────────────────────────────────────────────────────────── */
 
-export type SitemapEntry = { slug: string; updatedAt: Date };
+export type SitemapEntry = { slug: string; updatedAt: Date; image?: string };
 
 export async function getSitemapEntries(): Promise<{
   philosophers: SitemapEntry[];
@@ -799,7 +804,7 @@ export async function getSitemapEntries(): Promise<{
 
   const [philosophers, schools, paths, textRows] = await Promise.all([
     db
-      .select({ slug: t.philosophers.slug, updatedAt: t.philosophers.updatedAt })
+      .select({ slug: t.philosophers.slug, updatedAt: t.philosophers.updatedAt, image: t.philosophers.avatarUrl })
       .from(t.philosophers)
       .where(published(t.philosophers.status)),
     db.select({ slug: t.schools.slug, updatedAt: t.schools.updatedAt }).from(t.schools).where(published(t.schools.status)),

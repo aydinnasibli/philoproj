@@ -2,10 +2,11 @@ import { getLearningPathBySlug, getLearningPathSlugs, getSchoolsWithPhilosophers
 import { toPlate, type PlateSchool } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { absUrl, breadcrumbs, graph, metaDescription, ORG_ID, social, webPage } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import { auth } from "@clerk/nextjs/server";
 import PathDetail from "@/components/paths/PathDetail";
 import { getPathProgress } from "@/app/progress/actions";
-import { SITE_URL as BASE } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -19,22 +20,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const path = await getLearningPathBySlug(slug);
   if (!path) return { title: "Not Found" };
 
-  const description = path.description || `Explore the "${path.title}" learning path.`;
+  const description = metaDescription(path.description || `Explore the "${path.title}" learning path.`);
 
   return {
     title: path.title,
     description,
     alternates: { canonical: `/paths/${path.slug}` },
-    openGraph: {
-      title: path.title,
-      description,
-      url: `${BASE}/paths/${path.slug}`,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: path.title,
-      description,
-    },
+    ...social(path.title, description, `/paths/${path.slug}`, { type: "article", ownImage: true }),
   };
 }
 
@@ -52,7 +44,40 @@ export default async function LearningPathPage({ params }: Props) {
     ? await getPathProgress(slug)
     : { completedSteps: [] };
 
+  const pagePath = `/paths/${path.slug}`;
+  const jsonLd = graph(
+    webPage("WebPage", pagePath, path.title, path.description, { breadcrumb: { "@id": `${absUrl(pagePath)}#breadcrumb` } }),
+    {
+      "@type": "LearningResource",
+      name: path.title,
+      description: path.description,
+      url: absUrl(pagePath),
+      inLanguage: "en",
+      learningResourceType: "Learning path",
+      educationalLevel: path.difficulty,
+      timeRequired: `PT${path.estimatedMinutes}M`,
+      isAccessibleForFree: true,
+      publisher: { "@id": ORG_ID },
+      ...(path.tags.length > 0 && { keywords: path.tags.join(", ") }),
+      hasPart: {
+        "@type": "ItemList",
+        itemListOrder: "https://schema.org/ItemListOrderAscending",
+        numberOfItems: path.steps.length,
+        itemListElement: path.steps.map((s, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: s.title,
+          ...(s.philosopher ? { url: absUrl(`/philosophers/${s.philosopher.slug}`) } : s.school ? { url: absUrl(`/schools/${s.school.slug}`) } : {}),
+        })),
+      },
+    },
+    { ...breadcrumbs([["Learning Paths", "/paths"], [path.title, pagePath]]), "@id": `${absUrl(pagePath)}#breadcrumb` },
+  );
+
   return (
+    <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
     <PathDetail path={path} schools={schools} completedSteps={completedSteps} isAuthenticated={isAuthenticated} />
+    </>
   );
 }

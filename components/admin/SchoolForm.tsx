@@ -87,6 +87,12 @@ export default function SchoolForm({
           <Field label="Tagline" htmlFor="tagline" hint="Short label shown on the Lineage canvas.">
             <TextInput id="tagline" value={form.tagline} onChange={(e) => set("tagline", e.target.value)} />
           </Field>
+          <Field label="Wikidata id" htmlFor="wikidata" hint="e.g. Q9312. Tells search engines exactly who or what this page is about.">
+            <TextInput id="wikidata" value={form.wikidataId} onChange={(e) => set("wikidataId", e.target.value)} />
+          </Field>
+          <Field label="Wikipedia article" htmlFor="wikipedia" hint="English Wikipedia link.">
+            <TextInput id="wikipedia" value={form.wikipediaUrl} onChange={(e) => set("wikipediaUrl", e.target.value)} />
+          </Field>
           <Field label="Era range (display text)" htmlFor="range" hint="e.g. c. 470–399 BC">
             <TextInput id="range" value={form.eraRange} onChange={(e) => set("eraRange", e.target.value)} />
           </Field>

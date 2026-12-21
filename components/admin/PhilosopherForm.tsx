@@ -145,6 +145,12 @@ export default function PhilosopherForm({
           <Field label="Core branch" htmlFor="branch" hint="e.g. Ethics, Metaphysics">
             <TextInput id="branch" value={form.coreBranch} onChange={(e) => set("coreBranch", e.target.value)} />
           </Field>
+          <Field label="Wikidata id" htmlFor="wikidata" hint="e.g. Q9312. Tells search engines exactly who or what this page is about.">
+            <TextInput id="wikidata" value={form.wikidataId} onChange={(e) => set("wikidataId", e.target.value)} />
+          </Field>
+          <Field label="Wikipedia article" htmlFor="wikipedia" hint="English Wikipedia link.">
+            <TextInput id="wikipedia" value={form.wikipediaUrl} onChange={(e) => set("wikipediaUrl", e.target.value)} />
+          </Field>
           <Field label="Signature quote" htmlFor="quote">
             <TextInput id="quote" value={form.hookQuote} onChange={(e) => set("hookQuote", e.target.value)} />
           </Field>

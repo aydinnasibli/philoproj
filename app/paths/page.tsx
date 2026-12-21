@@ -1,26 +1,27 @@
 import type { Metadata } from "next";
+import { collectionPage, social } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
 import { getLearningPathBySlug, getLearningPaths } from "@/lib/content";
 import PathStrip from "@/components/paths/PathStrip";
-import { SITE_URL as BASE } from "@/lib/site";
+
+const DESCRIPTION = "Curated journeys through connected philosophers and schools of thought.";
 
 export const metadata: Metadata = {
   title: "Learning Paths",
-  description: "Curated journeys through connected philosophers and schools of thought.",
+  description: DESCRIPTION,
   alternates: { canonical: "/paths" },
-  openGraph: {
-    title: "Learning Paths",
-    description: "Curated journeys through connected philosophers and schools of thought.",
-    url: `${BASE}/paths`,
-  },
+  ...social("Learning Paths", DESCRIPTION, "/paths"),
 };
 
 export default async function PathsPage() {
   const list = await getLearningPaths();
   const paths = (await Promise.all(list.map((p) => getLearningPathBySlug(p.slug)))).filter((p) => p !== null);
+  const jsonLd = collectionPage("/paths", "Learning Paths", DESCRIPTION, paths.map((p) => [p.title, `/paths/${p.slug}`]));
 
   return (
     <div className="min-h-page page-container pt-[clamp(32px,6vh,72px)] pb-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
       <header className="mb-10">
         <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">Nousophia · Paths</div>
         <h1 className="font-serif italic font-medium text-[clamp(52px,6vw,104px)] leading-[0.92] tracking-[-0.03em] text-zinc-950 dark:text-stone-100 mt-[18px] mb-5">

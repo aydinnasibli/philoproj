@@ -21,7 +21,7 @@ The site caches content for weeks. An /admin save clears that cache; a push cann
 
 Chapter text is split into blocks by a blank line. A block starting `## ` is a heading inside the chapter, lines starting `> ` are verse or a quotation (line breaks kept), `| ` lines are a table kept in its columns, `^ ` is a translator's note, and anything else is a paragraph, with `_italics_`. Word counts are worked out on push.
 
-Years are whole numbers, negative for BC. A work's `year` is `0` when unknown. A work's `url` is a free copy elsewhere; `text` is the slug of one of the thinker's books in `books/`, read in the app. `avatarUrl` points at a portrait uploaded through /admin. `status` is `draft` or `published`; drafts never show on the site.
+Years are whole numbers, negative for BC. A work's `year` is `0` when unknown. A work's `url` is a free copy elsewhere; `text` is the slug of one of the thinker's books in `books/`, read in the app. `avatarUrl` points at a portrait uploaded through /admin. Thinkers and schools may have `wikidataId` (e.g. `"Q9312"`) and `wikipediaUrl` (an `https://en.wikipedia.org/wiki/…` link): they tell search engines and AI answers exactly who or what the page is about. Leave them out rather than guess. `status` is `draft` or `published`; drafts never show on the site.
 
 The shapes and limits are in `db/content/format.ts`; they match the admin forms.
 

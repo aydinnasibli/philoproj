@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { collectionPage, social } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import { getLibrary } from "@/lib/content";
 import { readingTime } from "@/lib/reading-time";
 import LibraryCatalogue from "@/components/library/LibraryCatalogue";
-import { SITE_URL as BASE } from "@/lib/site";
 
 const description = "Complete works of philosophy to read here, chapter by chapter, in public-domain translations.";
 
@@ -10,15 +11,17 @@ export const metadata: Metadata = {
   title: "The Library",
   description,
   alternates: { canonical: "/library" },
-  openGraph: { title: "The Library", description, url: `${BASE}/library` },
+  ...social("The Library", description, "/library"),
 };
 
 export default async function LibraryPage() {
   const books = await getLibrary();
   const words = books.reduce((n, b) => n + b.wordCount, 0);
+  const jsonLd = collectionPage("/library", "The Library", description, books.map((b) => [`${b.title} by ${b.thinker.name}`, `/philosophers/${b.thinker.slug}/read/${b.slug}`]));
 
   return (
     <div className="min-h-page page-container pt-[clamp(32px,6vh,72px)] pb-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
       <header className="grid md:grid-cols-[minmax(0,1fr)_auto] items-end gap-x-12 gap-y-4">
         <div>
           <div className="font-cinzel text-[11px] tracking-[0.26em] uppercase text-zinc-600 dark:text-stone-400">Nousophia · Library</div>

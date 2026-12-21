@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { collectionPage, social } from "@/lib/seo";
+import { safeJsonLd } from "@/lib/json-ld";
 import { getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/content";
 import SpiralNetwork from "@/components/network/SpiralNetwork";
-import { SITE_URL as BASE } from "@/lib/site";
 
 const TITLE = "Network";
 const DESCRIPTION =
@@ -11,11 +12,16 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/network" },
-  openGraph: { title: TITLE, description: DESCRIPTION, type: "website", url: `${BASE}/network` },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  ...social(TITLE, DESCRIPTION, "/network"),
 };
 
 export default async function NetworkPage() {
   const [nodes, schools] = await Promise.all([getLineageNodes(), getSchoolsWithPhilosophers()]);
-  return <SpiralNetwork nodes={nodes} schools={schools} />;
+  const jsonLd = collectionPage("/network", TITLE, DESCRIPTION, nodes.map((n) => [n.name, `/philosophers/${n.slug}`]));
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
+      <SpiralNetwork nodes={nodes} schools={schools} />
+    </>
+  );
 }

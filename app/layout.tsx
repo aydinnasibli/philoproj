@@ -10,6 +10,7 @@ import NavigationSidebar from "@/components/layout/NavigationSidebar";
 import CookieConsent from "@/components/consent/CookieConsent";
 import { Providers } from "./providers";
 import { SITE_URL as siteUrl } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 
 const ebGaramond = EB_Garamond({
   subsets: ["latin"],
@@ -39,26 +40,34 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    template: "%s | Nousophia",
-    default: "Nousophia",
+    template: `%s | ${SITE_NAME}`,
+    default: SITE_NAME,
   },
-  description:
-    "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
-  keywords: ["philosophy", "philosophers", "history of philosophy", "network", "lineage"],
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: siteUrl }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: "education",
+  // Long snippets and large image previews let search and AI answers quote and show more of each page.
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large", "max-video-preview": -1 },
+  },
+  formatDetection: { telephone: false, address: false, email: false },
   openGraph: {
     type: "website",
-    siteName: "Nousophia",
-    title: "Nousophia",
-    description:
-      "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+    siteName: SITE_NAME,
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
     url: siteUrl,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nousophia",
-    description:
-      "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.",
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
   },
 };
 

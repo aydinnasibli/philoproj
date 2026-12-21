@@ -6,6 +6,7 @@ An interactive map of the world’s philosophy (thinkers, schools, lineages, and
 - Commands: `npm run dev`, `build`, `start`, `lint`, `typecheck`, `analyze`. There are no tests.
 - Database: `npm run db:generate` (after editing `db/schema.ts`; review the SQL in `db/migrations/`), `db:migrate`, `db:studio`.
 - Content: `npm run content:push` shows the diff and writes only with `-- --yes` (`--prune` also deletes); `content:pull` writes the database back to files (never books).
+- IndexNow (Bing etc.): admin saves ping changed pages on production by themselves; after a content push goes live (next deploy), run `npm run indexnow` to submit the whole sitemap. Key in `lib/indexnow.ts`, served at `/indexnow.txt`.
 - `.env.local` is pulled from Vercel **production** (see README), so `db:migrate`, `db:studio` and `content:*` work on the database named there.
 - `content/` holds eras, thinkers, schools, paths (one JSON per slug) and books; format in `content/README.md`, limits in `db/content/format.ts`. The site reads the database, not these files: a push shows on the deployed site only after the next deploy. Thinkers, schools and paths appear only when `published`.
 - Routes are in `app/` (`/admin` edits content), components in `components/<area>/`. Public reads go in `lib/content.ts` (`use cache` + tags from `lib/content-tags.ts`); admin actions call `requireAdmin()` and `updateTag()`.

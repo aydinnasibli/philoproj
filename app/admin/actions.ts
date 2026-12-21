@@ -5,6 +5,7 @@ import { del } from "@vercel/blob";
 import { and, eq, notInArray, or } from "drizzle-orm";
 import type { BatchItem } from "drizzle-orm/batch";
 import { updateTag } from "next/cache";
+import { after } from "next/server";
 import { z } from "zod";
 import { db, t } from "@/db";
 import { requireAdmin } from "@/lib/admin/auth";
@@ -19,6 +20,7 @@ import {
   type SchoolInput,
 } from "@/lib/admin/schemas";
 import { CONTENT_TAGS } from "@/lib/content-tags";
+import { submitToIndexNow } from "@/lib/indexnow";
 import { captureServerError } from "@/lib/posthog-server";
 import { mediaPathname } from "@/lib/media";
 import { isUuid } from "@/lib/server-utils";
@@ -77,6 +79,22 @@ function uniqueBy<T>(items: T[], key: (item: T) => string): T[] {
   });
 }
 
+/**
+ * Tells IndexNow engines which pages an edit changed, after the response is sent.
+ * Production only: local dev and preview deployments write to the same database but aren't the live host.
+ */
+function announce(paths: string[]) {
+  if (process.env.VERCEL_ENV !== "production") return;
+  after(async () => {
+    try {
+      const statuses = await submitToIndexNow([...paths, "/llms.txt"]);
+      if (statuses.some((s) => s >= 400)) await captureServerError(new Error(`IndexNow returned ${statuses.join(", ")}`), { context: "admin: indexnow", paths });
+    } catch (err) {
+      await captureServerError(err, { context: "admin: indexnow", paths });
+    }
+  });
+}
+
 /* ══ Eras ══════════════════════════════════════════════════════════════ */
 
 export async function saveEra(input: EraInput): Promise<ActionResult<{ id: string }>> {
@@ -130,15 +148,17 @@ export async function savePhilosopher(input: PhilosopherInput): Promise<ActionRe
   );
 
   let previousAvatar: string | null = null;
+  let previousSlug: string | null = null;
   try {
     if (existingId) {
       const [prev] = await db
-        .select({ avatarUrl: t.philosophers.avatarUrl })
+        .select({ avatarUrl: t.philosophers.avatarUrl, slug: t.philosophers.slug })
         .from(t.philosophers)
         .where(eq(t.philosophers.id, id))
         .limit(1);
       if (!prev) return fail("This thinker no longer exists. Reload the page.");
       previousAvatar = prev.avatarUrl;
+      previousSlug = prev.slug;
     }
 
     await runBatch([
@@ -154,6 +174,8 @@ export async function savePhilosopher(input: PhilosopherInput): Promise<ActionRe
 
   if (previousAvatar && previousAvatar !== values.avatarUrl) await deleteBlob(previousAvatar);
   updateTag(CONTENT_TAGS.philosophers);
+  // A renamed slug's old address now 404s; announcing it lets engines drop it.
+  announce([`/philosophers/${values.slug}`, ...(previousSlug && previousSlug !== values.slug ? [`/philosophers/${previousSlug}`] : []), "/philosophers"]);
   return { ok: true, data: { id } };
 }
 
@@ -167,8 +189,9 @@ export async function deletePhilosopher(id: string): Promise<ActionResult> {
     const [deleted] = await db
       .delete(t.philosophers)
       .where(eq(t.philosophers.id, id))
-      .returning({ avatarUrl: t.philosophers.avatarUrl });
+      .returning({ avatarUrl: t.philosophers.avatarUrl, slug: t.philosophers.slug });
     avatarUrl = deleted?.avatarUrl;
+    if (deleted) announce([`/philosophers/${deleted.slug}`, "/philosophers"]);
   } catch (err) {
     return dbError(err, "admin: delete philosopher");
   }
@@ -214,6 +237,7 @@ export async function saveSchool(input: SchoolInput): Promise<ActionResult<{ id:
     return dbError(err, "admin: save school");
   }
   updateTag(CONTENT_TAGS.schools);
+  announce([`/schools/${values.slug}`, "/schools"]);
   return { ok: true, data: { id } };
 }
 
@@ -221,7 +245,8 @@ export async function deleteSchool(id: string): Promise<ActionResult> {
   await requireAdmin();
   if (!isUuid(id)) return fail("Invalid id");
   try {
-    await db.delete(t.schools).where(eq(t.schools.id, id));
+    const [deleted] = await db.delete(t.schools).where(eq(t.schools.id, id)).returning({ slug: t.schools.slug });
+    if (deleted) announce([`/schools/${deleted.slug}`, "/schools"]);
   } catch (err) {
     return dbError(err, "admin: delete school");
   }
@@ -288,6 +313,7 @@ export async function savePath(input: PathInput): Promise<ActionResult<{ id: str
     return dbError(err, "admin: save path");
   }
   updateTag(CONTENT_TAGS.paths);
+  announce([`/paths/${values.slug}`, "/paths"]);
   return { ok: true, data: { id } };
 }
 
@@ -295,7 +321,8 @@ export async function deletePath(id: string): Promise<ActionResult> {
   await requireAdmin();
   if (!isUuid(id)) return fail("Invalid id");
   try {
-    await db.delete(t.learningPaths).where(eq(t.learningPaths.id, id));
+    const [deleted] = await db.delete(t.learningPaths).where(eq(t.learningPaths.id, id)).returning({ slug: t.learningPaths.slug });
+    if (deleted) announce([`/paths/${deleted.slug}`, "/paths"]);
   } catch (err) {
     return dbError(err, "admin: delete path");
   }

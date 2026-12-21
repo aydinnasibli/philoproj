@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, sameAs, social, webPage } from "@/lib/seo";
 import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
 import { lastName, shortName } from "@/lib/thinker-names";
@@ -15,7 +16,6 @@ import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
-import { SITE_URL as BASE } from "@/lib/site";
 import "@/components/profile/thinker-page.css";
 
 /* The thinker page ("Polished tree"): the thinker in the middle of a
@@ -32,15 +32,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await getPhilosopherBySlug(slug);
   if (!p) return { title: "Not Found" };
 
-  const description = p.shortSummary ?? `Explore the philosophy of ${p.name}.`;
-  const url = `${BASE}/philosophers/${p.slug}`;
+  const description = metaDescription(p.shortSummary || `Explore the philosophy of ${p.name}.`);
 
   return {
-    title: p.name,
+    // The search title names what the page answers; the share card keeps just the name.
+    title: fitTitle([`${p.name}: Key Ideas, Works and Influences`, `${p.name}: Key Ideas and Works`, `${p.name}: Life and Ideas`, p.name]),
     description,
     alternates: { canonical: `/philosophers/${p.slug}` },
-    openGraph: { title: p.name, description, type: "profile", url },
-    twitter: { card: "summary_large_image", title: p.name, description },
+    ...social(p.name, description, `/philosophers/${p.slug}`, { type: "profile", ownImage: true }),
   };
 }
 
@@ -257,33 +256,39 @@ export default async function PhilosopherPage({ params }: Props) {
     "Where should a beginner start with you?",
   ];
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        name: p.name,
-        description: p.shortSummary || undefined,
-        url: `${BASE}/philosophers/${p.slug}`,
-        ...(p.avatarUrl && { image: p.avatarUrl }),
-        // schema.org dates are ISO 8601 years ("0204"); BC years have no valid form there, so they're left out.
-        ...(p.birthYear > 0 && { birthDate: String(p.birthYear).padStart(4, "0") }),
-        ...(p.deathYear > 0 && { deathDate: String(p.deathYear).padStart(4, "0") }),
-        ...(p.coreBranch && { knowsAbout: p.coreBranch }),
-        ...(p.mentors.length > 0 && {
-          mentor: p.mentors.map((m) => ({ "@type": "Person", name: m.name, url: `${BASE}/philosophers/${m.slug}` })),
-        }),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home",         item: BASE },
-          { "@type": "ListItem", position: 2, name: "Philosophers", item: `${BASE}/philosophers` },
-          { "@type": "ListItem", position: 3, name: p.name,         item: `${BASE}/philosophers/${p.slug}` },
-        ],
-      },
-    ],
-  };
+  const path = `/philosophers/${p.slug}`;
+  const personRef = (r: PersonRef) => ({ "@type": "Person", name: r.name, url: absUrl(`/philosophers/${r.slug}`) });
+  const jsonLd = graph(
+    webPage("ProfilePage", path, p.name, p.shortSummary, {
+      dateModified: p.updatedAt,
+      mainEntity: { "@id": `${absUrl(path)}#person` },
+      breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
+    }),
+    {
+      "@type": "Person",
+      "@id": `${absUrl(path)}#person`,
+      name: p.name,
+      description: p.shortSummary || undefined,
+      url: absUrl(path),
+      jobTitle: "Philosopher",
+      ...sameAs(p),
+      ...(p.avatarUrl && { image: absUrl(p.avatarUrl) }),
+      birthDate: isoYear(p.birthYear),
+      deathDate: isoYear(p.deathYear),
+      knowsAbout: [p.coreBranch, ...p.schools.map((s) => s.title)].filter(Boolean),
+      // Teachers and students knew each other; looser influences stay in the page text.
+      ...(p.mentors.length + p.students.length > 0 && { knows: [...p.mentors, ...p.students].map(personRef) }),
+    },
+    ...p.importantWorks.map((w) => ({
+      "@type": "CreativeWork",
+      name: w.title,
+      author: { "@id": `${absUrl(path)}#person` },
+      ...(w.synopsis && { abstract: w.synopsis }),
+      dateCreated: isoYear(w.year),
+      ...(w.read ? { url: absUrl(w.read.href), isAccessibleForFree: true } : w.url ? { url: w.url } : {}),
+    })),
+    { ...breadcrumbs([["Philosophers", "/philosophers"], [p.name, path]]), "@id": `${absUrl(path)}#breadcrumb` },
+  );
 
   return (
     <>

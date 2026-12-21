@@ -3,7 +3,7 @@ import { getPhilosopherBySlug } from "@/lib/content";
 import { inlineMediaUrl } from "@/lib/media-server";
 import { LogoTile } from "@/components/brand/Marks";
 
-export const alt = "Philosopher card";
+export const alt = "A philosopher’s portrait card on Nousophia";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

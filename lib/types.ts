@@ -70,6 +70,11 @@ export type FullPhilosopher = {
   /** Thinkers this one influenced (not students). */
   influenced: PersonRef[];
   schools: { _id: string; title: string; slug: string; eraRange: string; tagline?: string }[];
+  /** ISO timestamp of the last edit. */
+  updatedAt: string;
+  /** Wikidata item ("Q9312") and English Wikipedia article, or "" when not set. */
+  wikidataId: string;
+  wikipediaUrl: string;
 };
 
 /** A work on the thinker page, with where it can be read: in the app (`read`) or elsewhere (`url`). */
@@ -155,6 +160,9 @@ export type SchoolWithPhilosophers = {
   networkY?: number;
   description: string;
   coreIdeas: string[];
+  /** Wikidata item and English Wikipedia article, or "" when not set. */
+  wikidataId: string;
+  wikipediaUrl: string;
   philosophers: SchoolMember[];
   keyThinkers: SchoolMember[];
   influencedBy: { _id: string; title: string; slug: string }[];

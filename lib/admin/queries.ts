@@ -106,6 +106,8 @@ export async function getPhilosopherForEdit(id: string): Promise<PhilosopherInpu
     shortSummary: p.shortSummary,
     fullBiography: p.fullBiography,
     avatarUrl: p.avatarUrl,
+    wikidataId: p.wikidataId,
+    wikipediaUrl: p.wikipediaUrl,
     importantWorks: p.importantWorks.map((w) => ({
       title: w.title,
       year: w.year,
@@ -207,6 +209,8 @@ export async function getSchoolForEdit(id: string): Promise<SchoolInput | null> 
     networkY: s.networkY,
     description: s.description,
     coreIdeas: s.coreIdeas,
+    wikidataId: s.wikidataId,
+    wikipediaUrl: s.wikipediaUrl,
     members,
     influencedBy: links.filter((l) => l.targetId === id).map((l) => l.sourceId),
     influencedTo: links.filter((l) => l.sourceId === id).map((l) => l.targetId),

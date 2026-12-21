@@ -31,6 +31,16 @@ const httpUrl = z
   .max(1000)
   .refine((v) => v === "" || /^https?:\/\/\S+$/i.test(v), "Links must start with http:// or https://");
 
+const wikidataId = z
+  .string()
+  .trim()
+  .refine((v) => v === "" || /^Q[1-9]\d*$/.test(v), "A Wikidata id looks like Q9312");
+const wikipediaUrl = z
+  .string()
+  .trim()
+  .max(500)
+  .refine((v) => v === "" || /^https:\/\/en\.wikipedia\.org\/wiki\/\S+$/.test(v), "Use an English Wikipedia link (https://en.wikipedia.org/wiki/…)");
+
 const linkList = z.array(z.object({ id, strength: z.enum(STRENGTHS) })).max(200);
 
 /* ── Era ── */
@@ -63,6 +73,8 @@ export const philosopherInput = z.object({
   shortSummary: text(2000),
   fullBiography: text(50_000),
   avatarUrl: blobUrl,
+  wikidataId,
+  wikipediaUrl,
   importantWorks: z
     .array(
       z.object({
@@ -104,6 +116,8 @@ export const schoolInput = z.object({
   networkY: z.number().min(0).max(100).nullable(),
   description: text(20_000),
   coreIdeas: z.array(required("Core idea", 500)).max(30),
+  wikidataId,
+  wikipediaUrl,
   members: z.array(z.object({ philosopherId: id, isKeyThinker: z.boolean() })).max(200),
   influencedBy: z.array(id).max(100),
   influencedTo: z.array(id).max(100),

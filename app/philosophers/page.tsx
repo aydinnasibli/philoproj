@@ -3,6 +3,7 @@ import { getEras, getThinkerIndex } from "@/lib/content";
 import ThinkerGallery, { type GalleryEra } from "@/components/archive/ThinkerGallery";
 import { safeJsonLd } from "@/lib/json-ld";
 import { SITE_URL as BASE } from "@/lib/site";
+import { breadcrumbs, graph, webPage, social } from "@/lib/seo";
 
 const TITLE = "Philosophers";
 const DESCRIPTION =
@@ -25,17 +26,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/philosophers" },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    type: "website",
-    url: `${BASE}/philosophers`,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
+  ...social(TITLE, DESCRIPTION, "/philosophers"),
 };
 
 export default async function PhilosophersPage() {
@@ -49,19 +40,22 @@ export default async function PhilosophersPage() {
   }));
   const philosophers = [...thinkers].sort((a, b) => a.name.localeCompare(b.name));
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "Philosophers Directory",
-    description: DESCRIPTION,
-    url: `${BASE}/philosophers`,
-    itemListElement: philosophers.map((p, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      url: `${BASE}/philosophers/${p.slug}`,
-      name: p.name,
-    })),
-  };
+  const jsonLd = graph(
+    webPage("CollectionPage", "/philosophers", TITLE, DESCRIPTION, {
+      mainEntity: {
+        "@type": "ItemList",
+        name: "Philosophers",
+        numberOfItems: philosophers.length,
+        itemListElement: philosophers.map((p, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          url: `${BASE}/philosophers/${p.slug}`,
+          name: p.name,
+        })),
+      },
+    }),
+    breadcrumbs([["Philosophers", "/philosophers"]]),
+  );
 
   return (
     <>

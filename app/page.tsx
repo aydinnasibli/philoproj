@@ -17,36 +17,18 @@ import ContinueRow from "@/components/home/ContinueRow";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
 import { safeJsonLd } from "@/lib/json-ld";
-import { SITE_URL as BASE } from "@/lib/site";
+import { graph, ORG_ID, SITE_DESCRIPTION, SITE_NAME, webPage, social } from "@/lib/seo";
 
-const DESCRIPTION =
-  "A living map of the world’s philosophical thought — trace the lineage, ideas, and connections of history's greatest thinkers.";
+const DESCRIPTION = SITE_DESCRIPTION;
 
 export const metadata: Metadata = {
   title: { absolute: "Nousophia" },
   description: DESCRIPTION,
   alternates: { canonical: "/" },
-  openGraph: {
-    title: "Nousophia",
-    description: DESCRIPTION,
-    type: "website",
-    url: BASE,
-    locale: "en_US",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Nousophia",
-    description: DESCRIPTION,
-  },
+  ...social(SITE_NAME, DESCRIPTION, "/"),
 };
 
-const websiteJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Nousophia",
-  url: BASE,
-  description: DESCRIPTION,
-};
+const homeJsonLd = graph(webPage("WebPage", "/", SITE_NAME, DESCRIPTION, { about: { "@id": ORG_ID } }));
 
 const face = (p: { slug: string; name: string; avatarUrl: string }) => ({ slug: p.slug, name: p.name, avatarUrl: p.avatarUrl });
 
@@ -157,7 +139,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(homeJsonLd) }} />
       <MosaicHome thinkers={thinkers} stats={stats} />
       <ContinueRow books={books} faces={nodes.map((n) => ({ slug: n.slug, avatarUrl: n.avatarUrl }))} />
 

@@ -1,18 +1,24 @@
 import type { MetadataRoute } from "next";
 import { getSitemapEntries } from "@/lib/content";
 import { SITE_URL as BASE } from "@/lib/site";
+import { absUrl } from "@/lib/seo";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { philosophers, schools, paths, texts } = await getSitemapEntries();
 
+  // An index page changes when anything it lists does (Google uses lastModified, not priority).
+  const latest = (entries: { updatedAt: Date }[]) =>
+    entries.length ? new Date(Math.max(...entries.map((e) => e.updatedAt.getTime()))) : undefined;
+  const all = [...philosophers, ...schools, ...paths, ...texts];
+
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: BASE,                   changeFrequency: "weekly",  priority: 1   },
-    { url: `${BASE}/philosophers`, changeFrequency: "weekly",  priority: 0.9 },
-    { url: `${BASE}/schools`,      changeFrequency: "weekly",  priority: 0.9 },
-    { url: `${BASE}/network`,      changeFrequency: "weekly",  priority: 0.9 },
-    { url: `${BASE}/lineage`,      changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE}/library`,      changeFrequency: "weekly",  priority: 0.8 },
-    { url: `${BASE}/paths`,        changeFrequency: "weekly",  priority: 0.7 },
+    { url: BASE,                   lastModified: latest(all),          changeFrequency: "weekly",  priority: 1   },
+    { url: `${BASE}/philosophers`, lastModified: latest(philosophers), changeFrequency: "weekly",  priority: 0.9 },
+    { url: `${BASE}/schools`,      lastModified: latest(schools),      changeFrequency: "weekly",  priority: 0.9 },
+    { url: `${BASE}/network`,      lastModified: latest(philosophers), changeFrequency: "weekly",  priority: 0.9 },
+    { url: `${BASE}/lineage`,      lastModified: latest(all),          changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/library`,      lastModified: latest(texts),        changeFrequency: "weekly",  priority: 0.8 },
+    { url: `${BASE}/paths`,        lastModified: latest(paths),        changeFrequency: "weekly",  priority: 0.7 },
   ];
 
   return [
@@ -22,6 +28,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: p.updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      // Portraits in the image sitemap, so they can be found in Google Images.
+      ...(p.image && { images: [absUrl(p.image)] }),
     })),
     ...texts.map((x) => ({
       url: `${BASE}/philosophers/${x.slug}`,

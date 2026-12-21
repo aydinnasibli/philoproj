@@ -87,6 +87,9 @@ export const philosophers = pgTable(
     shortSummary: text().notNull().default(""),
     fullBiography: text().notNull().default(""),
     avatarUrl: text().notNull().default(""),
+    /** Identity links for search engines (schema.org sameAs): "Q9312" and the English Wikipedia article. */
+    wikidataId: text().notNull().default(""),
+    wikipediaUrl: text().notNull().default(""),
     importantWorks: jsonb().$type<ImportantWork[]>().notNull().default([]),
     keyTakeaways: jsonb().$type<string[]>().notNull().default([]),
     /** Deprecated: moved into `importantWorks` (excerpt + url). The site no longer reads it; drop once the new code is live. */
@@ -184,6 +187,9 @@ export const schools = pgTable(
     networkY: real(),
     description: text().notNull().default(""),
     coreIdeas: jsonb().$type<string[]>().notNull().default([]),
+    /** Identity links for search engines (schema.org sameAs). */
+    wikidataId: text().notNull().default(""),
+    wikipediaUrl: text().notNull().default(""),
     createdAt: createdAt(),
     updatedAt: updatedAt(),
   },
