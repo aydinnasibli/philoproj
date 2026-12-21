@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/wittgenstein-hq2QIRwhYH7Jc8bHZ5XTXDZN1AEGtn.jpg",
   "networkX": 89.111115,
   "networkY": 66,
+  "wikidataId": "Q9391",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
   "taught": [
     {
       "thinker": "anscombe",

@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/locke-NHzQTwRY9EVY5Blz3l8dA0LnMZIovq.jpg",
   "networkX": 64.666664,
   "networkY": 66,
+  "wikidataId": "Q9353",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Locke",
   "taught": [
     {
       "thinker": "shaftesbury",
@@ -93,7 +95,8 @@
       "year": 1689,
       "synopsis": "Written in Latin in exile and published in English by William Popple. The magistrate’s power covers only civil interests, and since belief cannot be forced, churches should be voluntary societies tolerated by the state — though Locke excluded atheists.",
       "excerpt": "The commonwealth seems to me to be a society of men constituted only for the procuring, preserving, and advancing their own civil interests. Civil interests I call life, liberty, health, and indolency of body; and the possession of outward things, such as money, lands, houses, furniture, and the like. It is the duty of the civil magistrate, by the impartial execution of equal laws, to secure unto all the people in general and to every one of his subjects in particular the just possession of these things belonging to this life.",
-      "url": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration"
+      "url": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration",
+      "text": "a-letter-concerning-toleration"
     },
     {
       "title": "An Essay Concerning Human Understanding",

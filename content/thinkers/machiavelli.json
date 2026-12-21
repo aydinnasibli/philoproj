@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/machiavelli-ELNhg48xXyykfcJWVbjUkxaXLl416S.jpg",
   "networkX": 57.9444,
   "networkY": 52,
+  "wikidataId": "Q1399",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
   "taught": [],
   "influenced": [
     {
@@ -75,7 +77,8 @@
       "year": 1532,
       "synopsis": "Written in 1513–14 and printed after his death, a short treatise on how new rulers can gain and keep power. It sets aside the conventional virtues where they conflict with keeping the state, and analyses the parts played by virtù and fortune in political success.",
       "url": "https://www.gutenberg.org/ebooks/1232",
-      "excerpt": "But, it being my intention to write a thing which shall be useful to him who apprehends it, it appears to me more appropriate to follow up the real truth of the matter than the imagination of it; for many have pictured republics and principalities which in fact have never been known or seen, because how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation; for a man who wishes to act entirely up to his professions of virtue soon meets with what destroys him among so much that is evil."
+      "excerpt": "But, it being my intention to write a thing which shall be useful to him who apprehends it, it appears to me more appropriate to follow up the real truth of the matter than the imagination of it; for many have pictured republics and principalities which in fact have never been known or seen, because how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation; for a man who wishes to act entirely up to his professions of virtue soon meets with what destroys him among so much that is evil.",
+      "text": "the-prince"
     },
     {
       "title": "Discourses on the First Decade of Titus Livius",

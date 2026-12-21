@@ -1,0 +1,42 @@
+{
+  "slug": "philosophy-of-science",
+  "title": "Philosophy of Science",
+  "status": "published",
+  "eraRange": "c. 1620 onward",
+  "startYear": 1620,
+  "tagline": "How inquiry tests, corrects and transforms knowledge",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q59115",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Philosophy_of_science",
+  "members": [
+    {
+      "thinker": "francis-bacon",
+      "key": true
+    },
+    {
+      "thinker": "comte",
+      "key": false
+    },
+    {
+      "thinker": "popper",
+      "key": true
+    },
+    {
+      "thinker": "kuhn",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Scientific knowledge rests on disciplined empirical testing rather than unexamined authority or habit.",
+    "Francis Bacon championed systematic induction and experiment to uncover natural regularities.",
+    "Auguste Comte framed positive science as the mature stage of human inquiry grounded in observable laws.",
+    "Karl Popper argued that science advances by bold conjectures and strict falsification, not final proof.",
+    "Thomas Kuhn showed that history moves through 'normal science' inside shared paradigms punctuated by revolutions."
+  ],
+  "description": [
+    "Philosophy of science examines what distinguishes reliable empirical inquiry from dogma, how theories earn or lose support, and whether scientific progress is cumulative or revolutionary. Its modern roots trace to Francis Bacon's call in 1620 to replace deductive scholasticism with controlled observation and experiment.",
+    "In the nineteenth century Auguste Comte proposed positivism, treating observable regularities as the foundation of knowledge. In the twentieth century Karl Popper and Thomas Kuhn reshaped the field with rival models of scientific change: Popper portraying science as relentless error-correction through falsifiable hypotheses, and Kuhn highlighting how shared paradigms guide and occasionally overturn entire research communities."
+  ]
+}

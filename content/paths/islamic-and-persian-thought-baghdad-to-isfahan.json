@@ -1,0 +1,72 @@
+{
+  "slug": "islamic-and-persian-thought-baghdad-to-isfahan",
+  "title": "Islamic and Persian Thought: Baghdad to Isfahan",
+  "status": "published",
+  "description": "Follow eight centuries of debate between Greek reason, revelation, history, and mysticism — from Abbasid Baghdad and Islamic Spain to Safavid Persia.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 40,
+  "tags": [
+    "Islamic Philosophy",
+    "Medieval",
+    "Metaphysics"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "al-kindi",
+      "title": "Truth wherever it comes from",
+      "description": "Start in ninth-century Baghdad, where Al-Kindi opened Arabic philosophy to Greek science and argument."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "al-farabi",
+      "title": "The virtuous city",
+      "description": "See how Al-Farabi joined Platonic politics with Aristotelian logic."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "avicenna",
+      "title": "Essence, existence, and the Floating Man",
+      "description": "Meet the towering systematizer whose thought shaped both East and medieval Europe."
+    },
+    {
+      "type": "reading",
+      "title": "The great clash over reason",
+      "description": "How Al-Ghazali's critique reshaped philosophy — and how Averroes answered back.",
+      "content": [
+        "In The Incoherence of the Philosophers, Al-Ghazali attacked causal necessity and the eternity of the world with surgical philosophical rigor — using logic itself to show logic's limits.",
+        "A century later in Córdoba, Averroes replied with The Incoherence of the Incoherence, defending Aristotelian demonstration and the harmony of philosophy and scripture. That exchange echoed across Jewish and Christian Europe for centuries."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "al-ghazali",
+      "title": "Reason tests its own limits",
+      "description": "Explore Al-Ghazali's skeptical challenge to causation and turn toward lived certainty."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "averroes",
+      "title": "Defending Aristotle in Córdoba",
+      "description": "Follow the Commentator who handed Aristotle back to medieval Europe."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "ibn-arabi",
+      "title": "Unity of being and imagination",
+      "description": "Enter Ibn Arabi's visionary metaphysics of mirrors, self-disclosure, and spiritual openness."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "ibn-khaldun",
+      "title": "The science of history",
+      "description": "See how Ibn Khaldun invented social theory around group solidarity and the rise and fall of dynasties."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "mulla-sadra",
+      "title": "Existence in motion",
+      "description": "End in Safavid Persia with Mulla Sadra's dynamic synthesis of reason, intuition, and being."
+    }
+  ]
+}

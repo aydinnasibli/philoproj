@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
   "networkX": 84.22222,
   "networkY": 78,
+  "wikidataId": "Q60028",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Gottlob_Frege",
   "taught": [
     {
       "thinker": "carnap",

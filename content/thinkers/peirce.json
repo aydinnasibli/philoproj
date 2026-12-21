@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/peirce-nYrVUTMYihoywJeshxlByhFlmdQF9X.jpg",
   "networkX": 80.963,
   "networkY": 36,
+  "wikidataId": "Q187520",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Sanders_Peirce",
   "taught": [
     {
       "thinker": "dewey",
@@ -57,21 +59,24 @@
       "year": 1868,
       "synopsis": "Published in the Journal of Speculative Philosophy, it rejects Cartesian universal doubt and individual certainty, and argues that we have no power of introspection or intuition, no thought without signs and no conception of the absolutely unknowable. Philosophy, like science, must proceed as the work of a community.",
       "url": "https://en.wikisource.org/wiki/Some_Consequences_of_Four_Incapacities",
-      "excerpt": "We cannot begin with complete doubt. We must begin with all the prejudices which we actually have when we enter upon the study of philosophy. These prejudices are not to be dispelled by a maxim, for they are things which it does not occur to us can be questioned. Hence this initial scepticism will be a mere self-deception, and not real doubt; and no one who follows the Carte  sian method will ever be satisfied until be has formally recovered all those beliefs which in form he has given up."
+      "excerpt": "We cannot begin with complete doubt. We must begin with all the prejudices which we actually have when we enter upon the study of philosophy. These prejudices are not to be dispelled by a maxim, for they are things which it does not occur to us can be questioned. Hence this initial scepticism will be a mere self-deception, and not real doubt; and no one who follows the Carte  sian method will ever be satisfied until be has formally recovered all those beliefs which in form he has given up.",
+      "text": "some-consequences-of-four-incapacities"
     },
     {
       "title": "The Fixation of Belief",
       "year": 1877,
       "synopsis": "The first of the ‘Illustrations of the Logic of Science’ in Popular Science Monthly. Inquiry is the struggle from doubt to belief, and of four methods of settling opinion — tenacity, authority, the a priori method and science — only science can satisfy doubt in the long run.",
       "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/November_1877/Illustrations_of_the_Logic_of_Science_I",
-      "excerpt": "The irritation of doubt causes a struggle to attain a state of belief. I shall term this struggle inquiry, though it must be admitted that this is sometimes not a very apt designation. The irritation of doubt is the only immediate motive for the struggle to attain belief. It is certainly best for us that our beliefs should be such as may truly guide our actions so as to satisfy our desires; and this reflection will make us reject any belief which does not seem to have been so formed as to insure this result."
+      "excerpt": "The irritation of doubt causes a struggle to attain a state of belief. I shall term this struggle inquiry, though it must be admitted that this is sometimes not a very apt designation. The irritation of doubt is the only immediate motive for the struggle to attain belief. It is certainly best for us that our beliefs should be such as may truly guide our actions so as to satisfy our desires; and this reflection will make us reject any belief which does not seem to have been so formed as to insure this result.",
+      "text": "fixation-of-belief"
     },
     {
       "title": "How to Make Our Ideas Clear",
       "year": 1878,
       "synopsis": "The second paper of the series, which adds to Descartes’ and Leibniz’s clearness and distinctness a third grade of clearness given by the pragmatic maxim, and defines truth and reality through the final agreement of inquirers. It is usually taken as the founding text of pragmatism.",
       "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/January_1878/Illustrations_of_the_Logic_of_Science_II",
-      "excerpt": "It appears, then, that the rule for attaining the third grade of clearness of apprehension is as follows: Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object."
+      "excerpt": "It appears, then, that the rule for attaining the third grade of clearness of apprehension is as follows: Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object.",
+      "text": "how-to-make-our-ideas-clear"
     },
     {
       "title": "On the Algebra of Logic: A Contribution to the Philosophy of Notation",

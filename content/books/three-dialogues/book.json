@@ -1,0 +1,23 @@
+{
+  "slug": "three-dialogues",
+  "thinker": "berkeley",
+  "title": "Three Dialogues between Hylas and Philonous",
+  "translator": "",
+  "sourceName": "Wikisource",
+  "sourceUrl": "https://en.wikisource.org/wiki/Three_Dialogues_Between_Hylas_and_Philonous",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "The First Dialogue"
+    },
+    {
+      "part": "",
+      "title": "The Second Dialogue"
+    },
+    {
+      "part": "",
+      "title": "The Third Dialogue"
+    }
+  ]
+}

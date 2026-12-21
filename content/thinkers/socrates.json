@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/socrates-DNzaZhKqvlUjP16kEXbShuUvJRvH1k.jpg",
   "networkX": 20.666666,
   "networkY": 52,
+  "wikidataId": "Q913",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Socrates",
   "taught": [
     {
       "thinker": "antisthenes",

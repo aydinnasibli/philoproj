@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/thales-7SgWW7uxHxdIX0qjDW5UEf5qC4dCd9.jpg",
   "networkX": 6,
   "networkY": 30,
+  "wikidataId": "Q36303",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Thales_of_Miletus",
   "taught": [
     {
       "thinker": "anaximander",

@@ -7,6 +7,8 @@
   "tagline": "Pleasure as peace",
   "networkX": 26.5,
   "networkY": 72,
+  "wikidataId": "Q179541",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Epicureanism",
   "members": [
     {
       "thinker": "epicurus",
@@ -15,6 +17,10 @@
     {
       "thinker": "lucretius",
       "key": true
+    },
+    {
+      "thinker": "gassendi",
+      "key": false
     }
   ],
   "ledTo": [],

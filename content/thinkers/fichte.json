@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/fichte-K4cSZWR8FlDj5ff6q06iqcZvJzIql2.jpg",
   "networkX": 75.6667,
   "networkY": 58,
+  "wikidataId": "Q102585",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Fichte",
   "taught": [
     {
       "thinker": "schopenhauer",

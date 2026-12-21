@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/plotinus-PVUGxrpTdlJeECq4JufuRxRxHwdRvW.jpg",
   "networkX": 45.11111,
   "networkY": 52,
+  "wikidataId": "Q134189",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Plotinus",
   "taught": [
     {
       "thinker": "porphyry",
@@ -89,7 +91,8 @@
       "year": 254,
       "synopsis": "The first treatise Plotinus wrote, placed by Porphyry as Ennead I.6. Beauty is not mere symmetry but the presence of form; the soul that purifies itself becomes able to see Beauty itself, and the Good beyond it.",
       "excerpt": "Withdraw into yourself and look. And if you do not find yourself beautiful yet, act as does the creator of a statue that is to be made beautiful: he cuts away here, he smoothes there, he makes this line lighter, this other purer, until a lovely face has grown upon his work. So do you also: cut away all that is excessive, straighten all that is crooked, bring light to all that is overcast, labour to make all one glow of beauty and never cease chiselling your statue, until there shall shine out on you from it the godlike splendour of virtue, until you shall see the perfect goodness surely established in the stainless shrine.",
-      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6"
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_1/Ennead_1.6",
+      "text": "on-beauty"
     },
     {
       "title": "On the Descent of the Soul into Bodies",
@@ -103,7 +106,8 @@
       "year": 0,
       "synopsis": "One of the early treatises, though Porphyry placed it last in the Enneads (VI.9). Everything that exists depends on unity; the One is beyond all being and thought, and the soul reaches it only by setting aside every form and becoming one itself.",
       "excerpt": "There is thus a converse in virtue of which the essential man outgrows Being, becomes identical with the Transcendent of Being. The self thus lifted, we are in the likeness of the Supreme: if from that heightened self we pass still higher—image to archetype—we have won the Term of all our journeying. Fallen back again, we waken the virtue within until we know ourselves all order once more; once more we are lightened of the burden and move by virtue towards Intellectual-Principle and through the Wisdom in That to the Supreme.",
-      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_5/Ennead_6.9"
+      "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)/Volume_5/Ennead_6.9",
+      "text": "on-the-good-or-the-one"
     },
     {
       "title": "On the Three Primary Hypostases",

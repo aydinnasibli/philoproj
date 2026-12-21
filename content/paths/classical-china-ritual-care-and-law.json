@@ -1,0 +1,60 @@
+{
+  "slug": "classical-china-ritual-care-and-law",
+  "title": "Classical China: Ritual, Care, and Law",
+  "status": "published",
+  "description": "During China's Warring States period, rival masters argued over how to mend a fractured world: through family virtue and ritual, impartial care, strict law, or letting go of forced control altogether.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 35,
+  "tags": [
+    "Chinese Philosophy",
+    "Ethics",
+    "Political Philosophy"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "confucius",
+      "title": "Virtue starts at home",
+      "description": "Meet Confucius and his blueprint for humane order through ritual, learning, and moral example."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "mozi",
+      "title": "The first critic: impartial care",
+      "description": "See why Mozi rejected graded family loyalty and attacked aggressive war with outcome-based logic."
+    },
+    {
+      "type": "reading",
+      "title": "Two bets on human nature",
+      "description": "A quick guide to the central argument inside early Confucianism.",
+      "content": [
+        "After Confucius died, his followers split over a sharp question: are human beings born leaning toward goodness, or leaning toward self-interest?",
+        "Mencius bet on innate sprouts of compassion that need gentle watering; Xunzi bet on raw appetites that need deliberate shaping through education, music, and ritual. That single disagreement still runs through modern ethics and politics."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "mencius",
+      "title": "The sprout of compassion",
+      "description": "Follow Mencius's famous argument that anyone instinctively rushes to save a child near a well."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "xunzi",
+      "title": "Goodness as deliberate craft",
+      "description": "Contrast Mencius with Xunzi's tough-minded case for ritual, clear language, and institutions."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "han-feizi",
+      "title": "From ritual to law",
+      "description": "Watch Xunzi's student turn skepticism about human nature into Legalist statecraft."
+    },
+    {
+      "type": "school",
+      "school": "daoism",
+      "title": "Stepping outside the contest",
+      "description": "End with Laozi and Zhuangzi, who questioned whether forced rules can ever cure a noisy world."
+    }
+  ]
+}

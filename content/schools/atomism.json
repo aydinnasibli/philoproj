@@ -1,0 +1,42 @@
+{
+  "slug": "atomism",
+  "title": "Atomism",
+  "status": "published",
+  "eraRange": "c. 460 BC – AD 1655",
+  "startYear": -460,
+  "tagline": "Nothing exists except atoms and empty space",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q178668",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Atomism",
+  "members": [
+    {
+      "thinker": "democritus",
+      "key": true
+    },
+    {
+      "thinker": "epicurus",
+      "key": true
+    },
+    {
+      "thinker": "lucretius",
+      "key": false
+    },
+    {
+      "thinker": "gassendi",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "All physical reality consists of indivisible particles (atoms) moving through empty space (void).",
+    "Change is the rearrangement of atoms, not true creation from nothing or destruction into nothing.",
+    "Sensory qualities like color, sweetness and heat arise from how atomic arrangements affect our senses.",
+    "Natural phenomena follow lawful physical causes rather than divine anger or capricious miracles.",
+    "Epicurus added the subtle atomic 'swerve' to break strict determinism and preserve human freedom."
+  ],
+  "description": [
+    "Ancient atomism began in fifth-century BC Greece with Leucippus and his pupil Democritus as a bold answer to Parmenides' claim that change is impossible. If reality consists of tiny, unchanging, indivisible bodies (atomoi) moving in empty void, then ordinary birth, growth and decay are simply the combining and separating of permanent parts.",
+    "Epicurus adopted and reshaped atomism into a therapeutic physics meant to banish fear of the gods and of death, and Lucretius preserved that vision in his soaring Latin poem On the Nature of Things. After centuries of eclipse under Aristotelian physics, Pierre Gassendi revived a Christianized atomism in seventeenth-century France, paving the way for modern chemistry and mechanical science."
+  ]
+}

@@ -7,6 +7,8 @@
   "tagline": "Greek reason in Arabic",
   "networkX": null,
   "networkY": null,
+  "wikidataId": "Q193104",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_philosophy",
   "members": [
     {
       "thinker": "al-kindi",
@@ -27,6 +29,10 @@
     {
       "thinker": "averroes",
       "key": true
+    },
+    {
+      "thinker": "mulla-sadra",
+      "key": false
     }
   ],
   "ledTo": [

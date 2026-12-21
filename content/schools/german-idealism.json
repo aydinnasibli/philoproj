@@ -7,6 +7,8 @@
   "tagline": "Spirit & dialectic",
   "networkX": 81.333336,
   "networkY": 28,
+  "wikidataId": "Q679842",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/German_idealism",
   "members": [
     {
       "thinker": "fichte",
@@ -19,6 +21,14 @@
     {
       "thinker": "schelling",
       "key": true
+    },
+    {
+      "thinker": "schopenhauer",
+      "key": false
+    },
+    {
+      "thinker": "feuerbach",
+      "key": false
     }
   ],
   "ledTo": [

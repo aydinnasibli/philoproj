@@ -1,0 +1,84 @@
+{
+  "slug": "indian-philosophy-non-violence-to-non-duality",
+  "title": "Indian Philosophy: From Non-Violence to Non-Duality",
+  "status": "published",
+  "description": "Journey through 1,800 years of South Asian thought: Jain non-violence, Buddhist analysis of emptiness and perception, Yoga psychology, Kashmiri aesthetics, and the great three-way Vedanta debate.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "tags": [
+    "Indian Philosophy",
+    "Metaphysics",
+    "Epistemology"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "mahavira",
+      "title": "Ahimsa and many-sided truth",
+      "description": "Begin with Jainism's radical non-violence and humble insistence that no single view holds all of reality."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "buddha",
+      "title": "Suffering, impermanence, and no-self",
+      "description": "Follow the Buddha's diagnosis of clinging and his path beyond rigid metaphysical dogma."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "nagarjuna",
+      "title": "Emptiness as interdependence",
+      "description": "Watch Nagarjuna dismantle fixed essences using relentless logical argument."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "vasubandhu",
+      "title": "Cognition-only and deep mind",
+      "description": "Explore Yogacara's sharp critique of atomism and its layered map of consciousness."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "dignaga",
+      "title": "Perception vs. concepts",
+      "description": "See how Dignaga rebuilt Indian logic around raw sensation and linguistic exclusion."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "patanjali",
+      "title": "Stilling the restless mind",
+      "description": "Step into classical Yoga's practical psychology of habit, attention, and awareness."
+    },
+    {
+      "type": "reading",
+      "title": "The three-way Vedanta debate",
+      "description": "One question, three classic answers on God, soul, and world.",
+      "content": [
+        "Reading the same Upanishads and Brahma Sutras, Vedanta's three great masters reached strikingly different conclusions about unity and difference.",
+        "Adi Shankara taught pure non-duality (reality is one without a second); Ramanuja countered with qualified non-duality (souls and matter form God's real living body); and Madhva defended strict dualism (five permanent real distinctions between independent God and dependent creation)."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "shankara",
+      "title": "Non-duality: one without a second",
+      "description": "Meet Advaita Vedanta's rigorous account of Brahman, witness-consciousness, and ignorance."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "ramanuja",
+      "title": "Qualified non-duality and devotion",
+      "description": "See how Ramanuja defended real individuality, real nature, and loving bhakti."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "madhva",
+      "title": "Strict realism and dependence",
+      "description": "Discover Dvaita's sharp logical case for eternal difference."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "abhinavagupta",
+      "title": "Consciousness as creative play",
+      "description": "Finish in Kashmir with non-dual awareness fused to theater, beauty, and aesthetic savoring."
+    }
+  ]
+}

@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/moore-RqZhpyqyLeS41MFm0MwHGxHT3MRymc.jpg",
   "networkX": 88.5,
   "networkY": 52,
+  "wikidataId": "Q295386",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/G._E._Moore",
   "taught": [],
   "influenced": [
     {
@@ -67,7 +69,8 @@
       "year": 1903,
       "synopsis": "An article in Mind arguing that idealism rests on the premise that to be is to be perceived, and that this premise confuses the act of awareness with its object. It became a founding text of the realist turn in British philosophy.",
       "url": "https://en.wikisource.org/wiki/The_Refutation_of_Idealism",
-      "excerpt": "Reality may be spiritual, for all I know; and I devoutly hope it is. But I take ‘Idealism’ to be a wide term and to include not only this interesting conclusion, but a number of arguments which are supposed to be, if not sufficient, at least necessary, to prove it."
+      "excerpt": "Reality may be spiritual, for all I know; and I devoutly hope it is. But I take ‘Idealism’ to be a wide term and to include not only this interesting conclusion, but a number of arguments which are supposed to be, if not sufficient, at least necessary, to prove it.",
+      "text": "refutation-of-idealism"
     },
     {
       "title": "Ethics",

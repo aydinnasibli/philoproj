@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/epicurus-MYLTVHLOwAeb2vecF3mcsRwmjUnkr6.jpg",
   "networkX": 32.88889,
   "networkY": 58,
+  "wikidataId": "Q43216",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Epicurus",
   "taught": [],
   "influenced": [
     {
@@ -59,7 +61,8 @@
       "year": 0,
       "synopsis": "A summary of his physics for students who could not read the longer treatises: nothing comes from nothing, the universe consists of bodies and void, atoms and their properties, countless worlds, perception and the mortality of the soul.",
       "excerpt": "Further, the whole of being consists of bodies and space. For the existence of bodies is everywhere attested by sense itself, and it is upon sensation that reason must rely when it attempts to infer the unknown from the known. And if there were no space (which we call also void and place and intangible nature), bodies would have nothing in which to be and through which to move, as they are plainly seen to move.",
-      "url": "https://en.wikisource.org/wiki/Letter_to_Herodotus"
+      "url": "https://en.wikisource.org/wiki/Letter_to_Herodotus",
+      "text": "letter-to-herodotus"
     },
     {
       "title": "Letter to Pythocles",
@@ -73,7 +76,8 @@
       "year": 0,
       "synopsis": "A short summary of his ethics: the gods are not to be feared, death is nothing to us, desires must be sorted, and pleasure rightly understood — freedom from pain and trouble — is the beginning and end of the blessed life.",
       "excerpt": "When we say, then, that pleasure is the end and aim, we do not mean the pleasures of the prodigal or the pleasures of sensuality, as we are understood to do by some through ignorance, prejudice, or wilful misrepresentation. By pleasure we mean the absence of pain in the body and of trouble in the soul. It is not an unbroken succession of drinking-bouts and of revelry, not sexual love, not the enjoyment of the fish and other delicacies of a luxurious table, which produce a pleasant life; it is sober reasoning, searching out the grounds of every choice and avoidance, and banishing those beliefs through which the greatest tumults take possession of the soul.",
-      "url": "https://en.wikisource.org/wiki/Letter_to_Menoeceus"
+      "url": "https://en.wikisource.org/wiki/Letter_to_Menoeceus",
+      "text": "letter-to-menoeceus"
     },
     {
       "title": "Principal Doctrines",

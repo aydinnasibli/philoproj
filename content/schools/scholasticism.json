@@ -7,6 +7,8 @@
   "tagline": "Faith seeking understanding",
   "networkX": 50,
   "networkY": 34,
+  "wikidataId": "Q41679",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Scholasticism",
   "members": [
     {
       "thinker": "anselm",
@@ -31,6 +33,10 @@
     {
       "thinker": "william-of-ockham",
       "key": true
+    },
+    {
+      "thinker": "roger-bacon",
+      "key": false
     }
   ],
   "ledTo": [

@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/aristotle-dOvb4YgSmEBAStrmAAwjqSQvkyOH9v.jpg",
   "networkX": 30.444445,
   "networkY": 30,
+  "wikidataId": "Q868",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Aristotle",
   "taught": [],
   "influenced": [
     {
@@ -214,7 +216,8 @@
       "year": -335,
       "synopsis": "The first surviving theory of literature: poetry as imitation, and tragedy as the imitation of a serious action that through pity and fear brings about catharsis. Plot, he argues, matters more than character. A second book, on comedy, is lost.",
       "excerpt": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play; in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions. By 'language embellished,' I mean language into which rhythm, 'harmony,' and song enter. By 'the several kinds in separate parts,' I mean, that some parts are rendered through the medium of verse alone, others again with the aid of song.",
-      "url": "https://www.gutenberg.org/ebooks/1974"
+      "url": "https://www.gutenberg.org/ebooks/1974",
+      "text": "poetics"
     }
   ]
 }

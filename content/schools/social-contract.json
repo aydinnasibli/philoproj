@@ -7,6 +7,8 @@
   "tagline": "Government by consent",
   "networkX": null,
   "networkY": null,
+  "wikidataId": "Q1326430",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Social_contract",
   "members": [
     {
       "thinker": "hobbes",
@@ -23,6 +25,10 @@
     {
       "thinker": "rawls",
       "key": true
+    },
+    {
+      "thinker": "grotius",
+      "key": false
     }
   ],
   "ledTo": [

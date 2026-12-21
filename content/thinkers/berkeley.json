@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/berkeley-rfQfsffgXoW1fxrUTfF0w4UHLbvVSA.jpg",
   "networkX": 68.3333,
   "networkY": 58,
+  "wikidataId": "Q82049",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Berkeley",
   "taught": [],
   "influenced": [
     {
@@ -77,7 +79,8 @@
       "year": 1713,
       "synopsis": "A restatement of the Principles in which Philonous (‘lover of mind’) leads Hylas (from the Greek for ‘matter’) from belief in matter to immaterialism. It argues that the materialist, not the immaterialist, ends in scepticism.",
       "url": "https://www.gutenberg.org/ebooks/4724",
-      "excerpt": "You see, Hylas, the water of yonder fountain, how it is forced upwards, in a round column, to a certain height; at which it breaks, and falls back into the basin from whence it rose: its ascent, as well as descent, proceeding from the same uniform law or principle of gravitation. Just so, the same Principles which, at first view, lead to Scepticism, pursued to a certain point, bring men back to Common Sense."
+      "excerpt": "You see, Hylas, the water of yonder fountain, how it is forced upwards, in a round column, to a certain height; at which it breaks, and falls back into the basin from whence it rose: its ascent, as well as descent, proceeding from the same uniform law or principle of gravitation. Just so, the same Principles which, at first view, lead to Scepticism, pursued to a certain point, bring men back to Common Sense.",
+      "text": "three-dialogues"
     },
     {
       "title": "De Motu",

@@ -6,11 +6,13 @@
   "birthYear": 350,
   "deathYear": 450,
   "coreBranch": "Philosophy of Mind",
-  "hookQuote": "Yoga is the stilling of the turnings of the mind.",
-  "shortSummary": "The Indian compiler and systematizer of the Yoga Sutras (often dated c. 350–450 AD), one of the six classical schools of Hindu philosophy. He distilled centuries of contemplative practice into a disciplined psychology of attention, suffering and liberation.",
+  "hookQuote": "Yoga is the stilling of the changing states of the mind.",
+  "shortSummary": "The Indian compiler of the Yoga Sutras (often dated c. 350–450 AD), one of the six classical schools of Hindu philosophy. He distilled centuries of contemplative practice into a disciplined psychology of attention, suffering and liberation.",
   "avatarUrl": "",
   "networkX": 46.5,
   "networkY": 62,
+  "wikidataId": "Q231680",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Patanjali",
   "taught": [],
   "influenced": [
     {
@@ -19,28 +21,32 @@
     }
   ],
   "keyTakeaways": [
-    "Yoga is defined in the second sutra as citta-vritti-nirodha: the stilling or cessation of the mind's restless fluctuations. When mental chatter stops, the witness-consciousness (purusha) abides in its own true nature.",
-    "He adopts a dualist metaphysics borrowed from Samkhya: pure awareness (purusha) is distinct from material nature (prakriti), which includes the body, senses and thinking mind itself.",
-    "Suffering arises from five mental afflictions (kleshas), rooted in ignorance (avidya) — mistaking the impermanent for permanent, the painful for pleasant, the impure for pure and the non-self for the self.",
-    "The Eight-Limbed Path (ashtanga yoga) integrates ethics, discipline and meditation: restraint (yama), observance (niyama), posture (asana), breath control (pranayama), sense withdrawal (pratyahara), concentration (dharana), meditation (dhyana) and absorption (samadhi).",
-    "Rather than treating ethical rules as add-ons, Patanjali makes non-violence (ahimsa), truthfulness and non-grasping the foundation required before deep mental stillness becomes stable.",
-    "He balances effort with letting go: steady practice (abhyasa) over a long time must be paired with non-attachment (vairagya) toward results and distractions.",
-    "Mental habits (samskaras) form grooves that pull attention back into old reactions; calm, repeated observation gradually weakens those grooves.",
-    "Unlike Vedanta's non-dual Brahman, classical Yoga treats Ishvara ('the Lord') not as a creator deity but as a special, untouched model of pure consciousness useful as a focus of contemplation."
+    "Yoga is defined in the second sutra as citta-vritti-nirodha: stilling the restless ripples of the mind so pure awareness can rest clearly.",
+    "Following Samkhya dualism, he separates pure witnessing awareness (purusha) from material nature (prakriti), which includes the body, senses and everyday thoughts.",
+    "Suffering grows out of five mental afflictions (kleshas), beginning with ignorance — confusing temporary moods and bodies for a permanent self.",
+    "His eight-limbed path (ashtanga yoga) unites ethics, posture, breath, sensory withdrawal and three deepening stages of attention and absorption.",
+    "Ethical restraints such as non-violence (ahimsa), truthfulness and non-grasping come first because calm focus cannot survive on a restless, dishonest life.",
+    "Progress requires pairing steady, patient practice (abhyasa) with letting go of obsession over results (vairagya).",
+    "Old mental habits (samskaras) carve grooves in attention, and replacing destructive thoughts with constructive opposites gradually weakens them.",
+    "Unlike Vedanta's all-encompassing Brahman, classical Yoga treats Ishvara ('the Lord') as a special, untouched example of pure awareness useful for focus."
   ],
   "biography": [
-    "Patanjali is the name attached to the Yoga Sutras, the foundational treatise of the Yoga school — one of the six orthodox (astika) philosophies of classical India. Traditional accounts identify him with the grammarian Patanjali of the second century BC and sometimes with a medical author as well, imagining one sage who cured errors of speech, body and mind. Most modern historians separate these figures and date the compiler of the Yoga Sutras to around the fourth or fifth century AD, when existing contemplative techniques were organized into crisp aphorisms alongside Buddhist and Samkhya debates.",
-    "Little is known about his personal life. Like many Indian philosophical classics, the text gives no autobiography and speaks in compact, memorizable sentences (sutras) meant to be unpacked by a living teacher and later commentaries — above all Vyasa's authoritative Bhashya, which shaped how every subsequent generation read it.",
-    "Across 195 (or 196) brief sutras divided into four chapters — Contemplation, Practice, Powers and Isolation — Patanjali builds a remarkably systematic manual of mind. He diagnoses why human beings suffer, maps how attention scatters across memory, fantasy, sleep and judgment, and lays out a staged path to inner clarity.",
-    "The core problem is misidentification. The changing mind belongs to nature (prakriti), yet we confuse its thoughts, anxieties and ego-stories with pure awareness (purusha). Through disciplined practice and steady non-attachment, the mind grows calm and transparent, no longer imposing its noise onto awareness. The final goal is kaivalya ('isolation' or liberation): awareness recognizing its freedom from mental entanglement.",
-    "Notably, posture (asana) occupies only three sutras in the entire text — described simply as a steady, comfortable seat. The intensely physical, athletic styles of modern yoga developed much later through medieval Hatha Yoga and twentieth-century syntheses.",
-    "Patanjali's framework profoundly shaped Indian psychology, monastic discipline and comparative philosophy of mind. Today the Yoga Sutras remain one of the most widely translated and studied texts in world philosophy, valued by contemplatives and scholars alike for their exact analysis of habit, attention and awareness."
+    "Patanjali is the name attached to the Yoga Sutras, the foundational text of classical Yoga — one of the six orthodox (astika) schools of Indian philosophy. Traditional Indian accounts often identify him with the famed Sanskrit grammarian Patanjali of the second century BC, though most modern historians date the compilation of the Yoga Sutras to roughly the fourth or fifth century AD. Rather than inventing meditation from scratch, the compiler wove together centuries of contemplative discipline shared across Hindu, Buddhist and Jain traditions.",
+    "Almost nothing certain is known about his personal life. Like many Indian philosophical classics, the Yoga Sutras contain no biography and speak in fiercely compressed aphorisms (sutras) meant to be memorized and unpacked with a teacher and commentary — above all the influential fifth-century commentary attributed to Vyasa. Many scholars note that the text reads closely together with Vyasa's commentary, treating the pair almost as a single unified work.",
+    "Across roughly 195 short sutras (exact counts vary slightly by manuscript) arranged in four chapters — Contemplation, Practice, Powers and Isolation — Patanjali lays out a calm, practical manual of human attention. His famous opening definition (1.2) says: 'Yoga is the stilling of the changing states of the mind' (in Charles Johnston's 1912 translation). Think of a muddy pond stirred by wind: while waves chop across the surface, you cannot see the pebbles on the bottom. Quiet the ripples, and the water clears by itself — without adding anything new.",
+    "His metaphysics borrows heavily from Samkhya dualism. Everything that changes — your body, memories, anxieties, opinions and even your inner narrator — belongs to material nature (prakriti). Pure witnessing awareness (purusha) simply watches. Suffering starts when we confuse the two: like someone watching a scary movie so intensely they jump out of their chair and forget they are sitting safely in a theater. Liberation means untangling awareness from the mental drama.",
+    "To make that untangling doable, Patanjali maps an eight-limbed path (ashtanga yoga). It starts with ethics: restraints toward others (yamas — non-violence, truthfulness, non-stealing, moderation and non-greed) and personal habits (niyamas — cleanliness, contentment, discipline, self-study and surrender). Only after ethics come posture (asana), breath regulation (pranayama), pulling back the senses (pratyahara), focused concentration (dharana), steady meditation (dhyana) and deep absorption (samadhi). Strikingly for modern readers, physical posture gets only three brief sutras — defined simply as a steady, comfortable seat for meditation. Athletic yoga flows grew centuries later out of medieval Hatha Yoga and modern fitness culture.",
+    "Patanjali is also a shrewd observer of everyday habit. He names five root afflictions (kleshas): ignorance, egoism, craving, aversion and clinging to life. When a nagging, angry thought keeps repeating — like a song stuck on loop in your head — he advises deliberately cultivating its constructive opposite (pratipaksha-bhavana) rather than straining to crush it by force. Lasting change relies on two wings working together: steady, long-term practice (abhyasa) and non-attachment to outcomes (vairagya).",
+    "Critics challenged Patanjali's framework from several angles. Non-dualist Vedantins argued that separating pure awareness (purusha) from nature (prakriti) creates an unbridgeable split — asking how two totally different realities can interact at all. Buddhist thinkers debated whether the Yoga Sutras borrowed key terminology from early Buddhist meditation manuals without crediting them. Modern readers also sometimes pause at Chapter Three's catalogue of extraordinary contemplative 'powers' (siddhis), though Patanjali himself warns that chasing those powers distracts from true liberation.",
+    "For more than a millennium, the Yoga Sutras shaped Indian psychology, monastic training and meditation manuals across traditions. Today the text sits at the heart of global interest in both physical yoga and philosophy of mind, read by anyone curious about how attention works, why habits grip us, and what steadiness of mind might look like."
   ],
   "importantWorks": [
     {
       "title": "Yoga Sutras",
       "year": 400,
-      "synopsis": "A four-chapter collection of 195 terse aphorisms organizing classical Yoga into a complete philosophy of mind, ethics and liberation. It introduces the five mental afflictions, the eight-limbed path and the stillness of consciousness."
+      "synopsis": "A four-chapter collection of roughly 195 terse aphorisms setting out classical Yoga's philosophy of mind, ethics and liberation, including the five mental afflictions and the eight-limbed path. Translated into English by Charles Johnston in 1912.",
+      "excerpt": "Yoga is the stilling of the changing states of the mind.",
+      "url": "https://www.gutenberg.org/cache/epub/2526/pg2526-images.html"
     }
   ]
 }

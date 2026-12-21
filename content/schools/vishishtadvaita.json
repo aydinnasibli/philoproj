@@ -1,0 +1,30 @@
+{
+  "slug": "vishishtadvaita",
+  "title": "Vishishtadvaita Vedanta",
+  "status": "published",
+  "eraRange": "c. AD 1017 onward",
+  "startYear": 1017,
+  "tagline": "One ultimate reality qualified by real souls and world",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q3561031",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vishishtadvaita",
+  "members": [
+    {
+      "thinker": "ramanuja",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Brahman is a single supreme personal reality (Vishnu) rich in real, positive qualities.",
+    "Individual conscious souls (cit) and physical matter (acit) are genuinely real, not cosmic illusion.",
+    "Souls and matter form the living 'body' of God, wholly dependent on and sustained from within by Brahman.",
+    "Perception directly grasps real structured objects rather than projecting false names onto a blank canvas.",
+    "Liberation comes through loving devotion (bhakti) and divine grace grounded in right knowledge."
+  ],
+  "description": [
+    "Vishishtadvaita ('qualified non-dualism') is the major devotional realist tradition within Vedanta, given its classical philosophical articulation by Ramanuja in the eleventh and twelfth centuries. Drawing on both the Sanskrit Upanishads and the ecstatic Tamil hymns of the Alvar poets, it offered a rigorous counterweight to Advaita Vedanta.",
+    "Against Shankara's claim that the changing world is ultimately illusory, Ramanuja argued that one supreme reality can genuinely include internal distinctions: souls and nature truly exist and act, yet depend completely on God just as a body depends on the self within it. Vishishtadvaita remains a cornerstone of Shri Vaishnava theology and Indian philosophy."
+  ]
+}

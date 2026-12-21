@@ -1,0 +1,29 @@
+{
+  "slug": "kashmir-shaivism",
+  "title": "Kashmir Shaivism",
+  "status": "published",
+  "eraRange": "c. AD 850–1200",
+  "startYear": 850,
+  "tagline": "The world is the vibrant play of free consciousness",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q1734884",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashmir_Shaivism",
+  "members": [
+    {
+      "thinker": "abhinavagupta",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Ultimate reality is Shiva: dynamic, self-luminous, absolutely free consciousness (cit).",
+    "Unlike Advaita illusionism, the changing world is genuinely real as consciousness expressing itself.",
+    "Liberation comes through recognition (pratyabhijñā) of one's own nature within ordinary experience.",
+    "Aesthetic savoring (rasa) lifts emotion beyond personal threat into a vivid tasting of freedom."
+  ],
+  "description": [
+    "Kashmir Shaivism—especially its Pratyabhijna ('Recognition') school—flourished in the Kashmir Valley from the ninth through twelfth centuries, reaching its highest philosophical and aesthetic synthesis in the encyclopedic writings of Abhinavagupta.",
+    "Rather than treating the material world as an illusion to escape, Kashmir Shaivism celebrates the universe as the dynamic, joyful self-expression of free consciousness. Its subtle insights into awareness, language, embodiment and artistic emotion (rasa) make it one of India's richest traditions in philosophy of mind and aesthetics."
+  ]
+}

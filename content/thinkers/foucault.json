@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/foucault-7QBGS68DzU1Q1Afl3khvdfKDTAKzUa.jpg",
   "networkX": 97.5,
   "networkY": 52,
+  "wikidataId": "Q44272",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Michel_Foucault",
   "taught": [
     {
       "thinker": "derrida",

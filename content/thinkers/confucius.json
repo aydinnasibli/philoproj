@@ -11,6 +11,8 @@
   "avatarUrl": "",
   "networkX": 12.7746,
   "networkY": 22,
+  "wikidataId": "Q4604",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Confucius",
   "taught": [],
   "influenced": [
     {
@@ -62,7 +64,8 @@
       "year": 0,
       "synopsis": "Twenty books of short sayings, conversations and anecdotes about Confucius and his disciples, compiled by his followers over one or more generations after his death; how much goes back to him is still debated. It sets out his teaching on humaneness, ritual, learning, the family and government by virtue, and was the most widely studied book in East Asia for two millennia.",
       "excerpt": "The Master said, ‘If the people be led by laws, and uniformity sought to be given them by punishments, they will try to avoid the punishment, but have no sense of shame. If they be led by virtue, and uniformity sought to be given them by the rules of propriety, they will have the sense of shame, and moreover will become good.’",
-      "url": "https://www.gutenberg.org/ebooks/4094"
+      "url": "https://www.gutenberg.org/ebooks/4094",
+      "text": "confucian-analects"
     },
     {
       "title": "The Spring and Autumn Annals (Chunqiu)",

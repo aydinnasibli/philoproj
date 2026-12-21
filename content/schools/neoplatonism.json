@@ -7,6 +7,8 @@
   "tagline": "The One & emanation",
   "networkX": 42.166668,
   "networkY": 56,
+  "wikidataId": "Q162145",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Neoplatonism",
   "members": [
     {
       "thinker": "plotinus",
@@ -23,6 +25,22 @@
     {
       "thinker": "proclus",
       "key": true
+    },
+    {
+      "thinker": "boethius",
+      "key": false
+    },
+    {
+      "thinker": "eriugena",
+      "key": false
+    },
+    {
+      "thinker": "nicholas-of-cusa",
+      "key": false
+    },
+    {
+      "thinker": "meister-eckhart",
+      "key": false
     }
   ],
   "ledTo": [

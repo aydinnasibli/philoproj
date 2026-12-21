@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/hegel-BuKzrlfDRhVMMhO5KaYouQIoUJsEc0.jpg",
   "networkX": 76.888885,
   "networkY": 70,
+  "wikidataId": "Q9235",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel",
   "taught": [
     {
       "thinker": "feuerbach",

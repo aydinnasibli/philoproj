@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/parmenides-52OKCHdR0PVjgFbWUPOZYctJb3RGII.jpg",
   "networkX": 15.777778,
   "networkY": 66,
+  "wikidataId": "Q125551",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Parmenides",
   "taught": [
     {
       "thinker": "zeno-of-elea",

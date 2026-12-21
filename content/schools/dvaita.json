@@ -1,0 +1,30 @@
+{
+  "slug": "dvaita",
+  "title": "Dvaita Vedanta",
+  "status": "published",
+  "eraRange": "c. AD 1238 onward",
+  "startYear": 1238,
+  "tagline": "Five eternal differences sustained by one supreme God",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q3041865",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Dvaita_Vedanta",
+  "members": [
+    {
+      "thinker": "madhva",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Only God (Vishnu) is completely independent (svatantra); all souls and matter are eternally dependent (paratantra).",
+    "Five real, irreducible differences (pañca-bheda) structure reality permanently.",
+    "The physical world and ordinary experience are genuinely real, not illusory appearance.",
+    "An inner intuitive witness (sākṣī) grounds direct self-certainty and blocks infinite regress.",
+    "Liberation is reached through sincere devotion (bhakti) and divine grace, preserving individual identity."
+  ],
+  "description": [
+    "Dvaita ('dualism') is the staunchly realist and pluralist school of Vedanta founded by Madhvacharya in thirteenth-century Karnataka. Disputing both Shankara's strict non-dualism and Ramanuja's qualified non-dualism, Madhva read the Upanishads, Bhagavad Gita and Brahma Sutras as affirming the absolute supremacy of God alongside the genuine, enduring reality of individual souls and the physical world.",
+    "Centered on the eight monasteries (ashta mathas) at Udupi, the tradition went on to inspire the Kannada Haridasa devotional poets and a dazzling lineage of later analytic logicians including Jayatirtha and Vyasatirtha, keeping Vedanta's classic three-way debate alive for centuries."
+  ]
+}

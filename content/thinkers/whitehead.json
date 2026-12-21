@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/whitehead-eP04PBmPs4mfpzZSTbFCdJERORT32k.jpg",
   "networkX": 85.8518,
   "networkY": 36,
+  "wikidataId": "Q183372",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead",
   "taught": [
     {
       "thinker": "quine",

@@ -7,10 +7,12 @@
   "deathYear": 1253,
   "coreBranch": "Metaphysics",
   "hookQuote": "To study the self is to forget the self. To forget the self is to be actualized by myriad things.",
-  "shortSummary": "A thirteenth-century Japanese Zen master, founder of the Sōtō school and author of the Shōbōgenzō. In daring philosophical prose, he collapsed the gap between practice and enlightenment and reimagined time as identical with living being (uji).",
+  "shortSummary": "A thirteenth-century Japanese Zen master, founder of the Sōtō school and author of the Shōbōgenzō. In daring Japanese prose, he collapsed the gap between practice and awakening and treated time itself as identical with living being (uji).",
   "avatarUrl": "/media/portraits/dogen-U63xpoq1DkliBcBWlbtPUkmeo5wEyz.jpg",
   "networkX": 57.5,
   "networkY": 24,
+  "wikidataId": "Q318064",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/D%C5%8Dgen",
   "taught": [],
   "influenced": [
     {
@@ -19,33 +21,35 @@
     }
   ],
   "keyTakeaways": [
-    "Practice and enlightenment are one (shusho-itto): sitting meditation (zazen) is not a ladder you climb to earn a future reward called awakening. Practicing with wholehearted attention already is awakened presence.",
-    "In his landmark essay 'Uji' ('Being-Time'), time is not an empty ticking conveyor belt passing over static objects. Everything that exists is time itself — right now, unfolding in vivid presence.",
-    "Rejecting the idea that Buddha-nature is a hidden jewel buried inside us, he re-read the classic sutra line to mean: 'All existence is Buddha-nature' — impermanence itself (trees, stones, breath, grief) is enlightenment.",
-    "His core injunction is shinjin datsuraku — 'casting off body and mind': releasing the rigid habit of dividing experience into an isolated ego inside and a separate world outside.",
-    "Language is not merely a deceptive obstacle as some Zen caricatures claim; living, poetic, paradoxical words can actively express awakening when freed from frozen concepts.",
-    "Non-dual awareness does not float above ordinary life: chopping vegetables, washing a bowl and cooking temple meals are full arenas of philosophical practice.",
-    "He wrote the Shōbōgenzō in vernacular Japanese rather than elite classical Chinese, transforming Japanese itself into a rich vehicle for deep metaphysical reasoning.",
-    "His bold insights on time, embodiment and non-duality deeply inspired Kitarō Nishida, the Kyoto School and twentieth-century dialogue with Heidegger and phenomenology."
+    "Practice and enlightenment are one (shusho-itto): sitting meditation (zazen) is not a chore you finish to earn awakening later, but the living expression of awakening right now.",
+    "In his essay 'Uji' ('Being-Time'), time is not an empty ticking clock passing over objects — every existing thing is time unfolding right now.",
+    "Re-reading a classic Buddhist phrase as 'All existence is Buddha-nature,' he refused to treat enlightenment as a hidden gem locked inside human minds.",
+    "His central teaching of 'casting off body and mind' (shinjin datsuraku) means dropping the habit of treating yourself as an isolated observer separate from the world.",
+    "Unlike Zen caricatures that dismiss words completely, Dōgen used inventive, poetic language to loosen frozen concepts and express awakening directly.",
+    "Everyday work — washing a bowl, sweeping a porch, cooking rice — carries the exact same spiritual weight as formal seated meditation.",
+    "By writing the Shōbōgenzō in vernacular Japanese instead of classical Chinese, he shaped Japanese itself into a language for rigorous philosophy.",
+    "His ideas on time, embodiment and non-duality inspired Kitarō Nishida, the Kyoto School and twentieth-century comparisons with Heidegger."
   ],
   "biography": [
-    "Eihei Dōgen was born in 1200 in Kyoto into an aristocratic family during the turbulent opening years of Japan's Kamakura era. Orphaned early — his mother died when he was seven — he was struck deeply by the fragility of human life and entered the powerful Tendai monastery on Mount Hiei as a boy. There one burning question haunted him: If every being already possesses Buddha-nature, why did all Buddhas still have to practice tirelessly?",
-    "Dissatisfied with the answers in Japan, Dōgen sailed to Song-dynasty China in 1223. After wandering among Zen monasteries, he met the strict Chan master Tiantong Rujing, who transformed his life with a single remark during meditation: 'Practice Zen by casting off body and mind.' Dōgen experienced a sudden breakthrough and returned home in 1227 carrying not relics or grand texts, but only 'open hands' — grounded in simple sitting meditation.",
-    "He founded what became the Sōtō school of Japanese Zen, eventually establishing the serene mountain monastery Eihei-ji in remote Echizen province to focus purely on disciplined practice far from Kyoto politics. He died in 1253 after returning briefly to Kyoto for medical treatment.",
-    "Dōgen's philosophical masterwork, the Shōbōgenzō ('Treasury of the True Dharma Eye'), contains ninety-five essays written in vivid, inventive Japanese punctuated by daring reinterpretations of classical Chinese Zen dialogues. In essays like 'Genjōkōan' ('Actualizing the Fundamental Point') and 'Uji' ('Being-Time'), he dismantled dualistic habits — self versus world, means versus end, permanent essence versus fleeting moment.",
-    "For Dōgen, there is no static observer standing outside time waiting for enlightenment to arrive next Tuesday. Each single moment holds the whole universe unfolding in action, and genuine wisdom means participating wholeheartedly right where you stand.",
-    "Though largely restricted inside Sōtō monastic circles for centuries, Dōgen burst into global philosophy in the twentieth century when thinkers like Tetsurō Watsuji and Kitarō Nishida recognized in him a world-class metaphysician — frequently read today alongside Martin Heidegger for his extraordinary philosophy of time and being."
+    "Eihei Dōgen was born in 1200 in Kyoto into an aristocratic family during the turbulent early years of Japan's Kamakura period. Orphaned young — his mother died when he was seven — he watched incense smoke curl and fade at her funeral and felt the suddenness of impermanence. Ordained as a teenager at Mount Hiei, the great Tendai monastic center above Kyoto, he became obsessed with one nagging contradiction: if Buddhist scripture says every being already has Buddha-nature, why do monks have to meditate and study so hard to achieve it?",
+    "Unable to find a satisfying answer in Japan, Dōgen sailed across dangerous seas to Song-dynasty China in 1223. After visiting several Chan monasteries, he studied under the strict master Tiantong Rujing. One morning during seated meditation, Rujing scolded a dozing monk, saying that meditation meant 'casting off body and mind' (shinjin datsuraku). Hearing those words, Dōgen had a decisive breakthrough: enlightenment is not a shiny prize waiting at the end of a long training road; practice itself is the enactment of awakening.",
+    "Returning to Japan in 1227, Dōgen founded what became the Sōtō school of Zen, teaching shikantaza — 'just sitting' in quiet, alert awareness without chasing dramatic visions or clever riddles. Finding Kyoto's political rivalries suffocating, he later moved deep into the snowy mountains of Echizen province to establish Eihei-ji, a monastery centered on strict daily practice. He died in Kyoto in 1253 at age fifty-three while seeking medical care.",
+    "Dōgen's masterwork, the Shōbōgenzō ('Treasury of the True Dharma Eye'), gathers ninety-five essays written in bold, layered Japanese. Rather than smoothing over contradictions, he twisted familiar Chinese Zen lines in surprising ways to shake readers out of lazy assumptions. His insistence that practice and enlightenment are one (shusho-itto) works like playing music: you do not endure piano scales merely so that one magical Tuesday you can stop playing and collect a certificate called 'Music.' Sitting down and playing the note attentively right now is already music.",
+    "In his most famous philosophical essay, Uji ('Being-Time'), Dōgen dismantled the ordinary image of time as a conveyor belt carrying solid things from yesterday to tomorrow. Instead, time and existence are the same thing: a pine tree is time, climbing a mountain is time, your own worried thought is time. Picture watching a single frame of a runner crossing a finish line: you do not separate the runner from the moment of running. Each moment holds the whole unfolding situation without blocking the next.",
+    "He also rewrote how Buddhists talked about Buddha-nature. Turning a classic Chinese line so it reads 'All existence is Buddha-nature' instead of 'All beings have Buddha-nature,' he refused to treat awakening as a secret treasure tucked inside human skulls. Rivers, mountains, pots, falling leaves and ordinary chores all belong to reality equally. In Instructions to the Cook (Tenzo Kyōkun), he told the monastery's head cook that washing rice carefully and refusing to waste a single cabbage leaf embodies the exact same clarity as formal meditation.",
+    "Critics both then and now have questioned Dōgen's demanding vision. Rival Rinzai Zen masters argued that quiet 'just sitting' without pointed koan questioning could leave students drifting peacefully without breaking through confusion. In the twentieth century, some Japanese scholars of the 'Critical Buddhism' movement sparked fierce debate by accusing later Zen traditions — and even parts of Dōgen's legacy — of slipping toward a cozy acceptance of the social status quo, while defenders countered that Dōgen explicitly insisted on moral responsibility and impermanence.",
+    "For centuries the Shōbōgenzō was kept largely inside Sōtō monastic circles and rarely studied by outsiders. That changed in the twentieth century when philosophers such as Tetsurō Watsuji and Kitarō Nishida brought Dōgen into global philosophy. Today his essays on being-time, language and ordinary embodiment are regularly read alongside Heraclitus, Martin Heidegger and Alfred North Whitehead."
   ],
   "importantWorks": [
     {
       "title": "Treasury of the True Dharma Eye (Shōbōgenzō)",
       "year": 1253,
-      "synopsis": "Dōgen's monumental collection of philosophical essays exploring being-time (uji), the unity of practice and awakening, language, embodiment and non-duality. One of the greatest works of Japanese philosophy."
+      "synopsis": "A monumental collection of ninety-five philosophical essays in vernacular Japanese covering being-time (uji), the unity of practice and awakening, Buddha-nature, language and embodiment. No public-domain English translation from 1930 or earlier exists."
     },
     {
       "title": "Instructions to the Cook (Tenzo Kyōkun)",
       "year": 1237,
-      "synopsis": "A warm, practical guide treating everyday kitchen work — choosing rice, keeping utensils clean, serving with care — as a supreme expression of awakened mind."
+      "synopsis": "A warm, practical manual treating everyday monastery kitchen work — choosing rice, keeping utensils clean and wasting nothing — as a direct expression of awakened attention."
     }
   ]
 }

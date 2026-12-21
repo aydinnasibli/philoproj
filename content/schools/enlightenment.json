@@ -7,6 +7,8 @@
   "tagline": "Dare to know",
   "networkX": null,
   "networkY": null,
+  "wikidataId": "Q12539",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
   "members": [
     {
       "thinker": "montesquieu",
@@ -38,6 +40,14 @@
     },
     {
       "thinker": "condorcet",
+      "key": false
+    },
+    {
+      "thinker": "shaftesbury",
+      "key": false
+    },
+    {
+      "thinker": "thomas-reid",
       "key": false
     }
   ],

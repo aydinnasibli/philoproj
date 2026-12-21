@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/plato-jPfDduG6ZZne0McEMXuZvT2ITxF22Q.png",
   "networkX": 25.555555,
   "networkY": 36,
+  "wikidataId": "Q859",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Plato",
   "taught": [
     {
       "thinker": "aristotle",

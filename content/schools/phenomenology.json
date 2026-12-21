@@ -7,6 +7,8 @@
   "tagline": "To the things themselves",
   "networkX": null,
   "networkY": null,
+  "wikidataId": "Q179235",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Phenomenology_(philosophy)",
   "members": [
     {
       "thinker": "husserl",
@@ -34,6 +36,10 @@
     },
     {
       "thinker": "merleau-ponty",
+      "key": false
+    },
+    {
+      "thinker": "brentano",
       "key": false
     }
   ],

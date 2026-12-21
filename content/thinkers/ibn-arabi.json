@@ -6,11 +6,13 @@
   "birthYear": 1165,
   "deathYear": 1240,
   "coreBranch": "Metaphysics",
-  "hookQuote": "My heart has become capable of every form: it is a pasture for gazelles and a convent for Christian monks.",
-  "shortSummary": "An Andalusian Sufi mystic and metaphysician known as 'the Greatest Master' (al-Shaykh al-Akbar). He forged a sweeping visionary philosophy of the Unity of Being (wahdat al-wujud), imagination and spiritual pluralism that reshaped Islamic thought.",
+  "hookQuote": "I follow the religion of Love: whatever way Love's camels take, that is my religion and my faith.",
+  "shortSummary": "An Andalusian Sufi mystic and metaphysician known as 'the Greatest Master' (al-Shaykh al-Akbar). He built a sweeping philosophy of the Unity of Being (wahdat al-wujud), active imagination and spiritual openness that reshaped Islamic thought.",
   "avatarUrl": "/media/portraits/ibn-arabi-010enCWjGHiDVjWS7bsgpyoMrpfPX5.jpg",
   "networkX": 56.5,
   "networkY": 52,
+  "wikidataId": "Q46420",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ibn_Arabi",
   "taught": [],
   "influenced": [
     {
@@ -19,38 +21,42 @@
     }
   ],
   "keyTakeaways": [
-    "Unity of Being (wahdat al-wujud): there is ultimately only one real Existence (God), and every created thing is a finite reflection or self-disclosure (tajalli) of that single reality — like countless images in polished mirrors.",
-    "God is simultaneously utterly transcendent (beyond every concept or image) and deeply immanent (closer to us than our own jugular vein). Balanced wisdom holds both together without collapsing into naive pantheism.",
-    "The world of imagination (alam al-khayal) is a genuine intermediary realm between pure spirit and dense matter — where invisible meanings take vivid form in dreams, visions, symbols and art.",
-    "He framed the human ideal as the 'Complete Human' (al-insan al-kamil): the realized person who mirrors all divine qualities in harmony, balancing mercy, strength, reason and awe.",
-    "Every religious tradition and belief binds God into a particular 'knot' or concept; wise hearts stay open beyond rigid dogma, recognizing the one infinite reality behind diverse forms of worship.",
-    "Compassion and love sit at the heart of existence: creation itself happens because God is a 'hidden treasure' that longed to be known.",
-    "He saw rational theology as useful for clearing errors, yet limited — direct unveiling (kashf) and creative imagination reach depths that bare syllogisms cannot.",
-    "His massive body of work shaped Sufi orders, Persian poetry, Ottoman scholarship and the transcendent philosophy of Mulla Sadra."
+    "Unity of Being (wahdat al-wujud) holds that there is ultimately only one real Existence (God), and every created thing is a finite reflection of that single reality.",
+    "God is both beyond every human concept (transcendent) and intimately close to every creature (immanent), so wise understanding holds both sides together.",
+    "Active imagination (alam al-khayal) is a real middle world between pure spirit and physical matter where invisible meanings take visible shape in dreams, symbols and art.",
+    "His human ideal, the 'Complete Human' (al-insan al-kamil), balances all divine qualities — mercy, justice, reason and awe — in one harmonized life.",
+    "Every rigid creed wraps the infinite God into a finite 'knot' or concept, so an open heart recognizes the one reality behind many forms of worship.",
+    "Creation is not a one-time spark in the distant past; every single instant brings a fresh 'new creation' sustained continuously by divine mercy.",
+    "Rational theology is useful for spotting logical errors, yet direct unveiling (kashf) and imagination reach insights that bare syllogisms miss.",
+    "His writings shaped Sufi orders, Persian poetry, Ottoman scholarship and the later transcendent philosophy of Mulla Sadra."
   ],
   "biography": [
-    "Muhammad ibn Ali ibn Arabi was born in 1165 in Murcia in Islamic Spain (Al-Andalus) and raised in Seville, where his father served in the Almohad administration. As a teenager he experienced a profound spiritual awakening during a severe illness, turning away from a conventional career as a secretary or judge. In a celebrated childhood meeting in Córdoba arranged by his father, the young Ibn Arabi reportedly stunned the great Aristotelian philosopher Averroes by calmly declaring that direct insight confirms truth in ways rational argument alone cannot — yet also differs sharply from it.",
-    "Around 1200 he left Spain permanently for the eastern Islamic world, travelling through Tunis, Cairo, Mecca, Baghdad, Konya and Aleppo before settling finally in Damascus in 1223. Throughout his travels he wrote with staggering speed, producing more than 300 works spanning metaphysics, scriptural commentary, law, poetry and visionary autobiography.",
-    "His encyclopedic magnum opus, The Meccan Illuminations (Al-Futuhat al-Makkiyya), fills thousands of pages covering every corner of Islamic spirituality and cosmology. Late in life he distilled his mature metaphysics into the compact, intensely debated Ringstones of Wisdom (Fusus al-Hikam), in which twenty-seven prophets each illuminate a unique facet of divine wisdom.",
-    "Philosophically, Ibn Arabi united Neoplatonic emanation, deep Quranic meditation and radical phenomenology of imagination. Creation is not a one-time ancient event but a perpetual 'new creation' in every breath — a continuous unfolding of divine names into finite forms. Nothing outside God possesses independent existence, yet finite creatures retain their distinctness as mirrors of those infinite possibilities.",
-    "He died peacefully in Damascus in 1240, honored by admirers as al-Shaykh al-Akbar ('the Greatest Master') and criticized sharply by literalist jurists such as Ibn Taymiyya, who worried his monism blurred the creator-creature boundary.",
-    "Across the next seven centuries Ibn Arabi became perhaps the most influential metaphysician in the Islamic world from North Africa to Ottoman Turkey, Persia and South Asia. Today he is studied widely in comparative philosophy and philosophy of religion for his daring vision of imagination, plural truth and being."
+    "Muhammad ibn Ali ibn Arabi was born in 1165 in Murcia in Islamic Spain (Al-Andalus) and raised in Seville, where his father served the Almohad administration. As a teenager he experienced a sharp spiritual awakening during a solitary retreat. Soon after, he had a famous meeting in Córdoba with the aging Aristotelian philosopher Averroes, who asked the young mystic whether philosophical reason and mystical insight reached the exact same truth. Ibn Arabi replied: 'Yes and no; between the yes and the no, spirits take flight from their matter.' According to Ibn Arabi's own later account, Averroes turned pale and sat trembling at the answer.",
+    "Around 1200, Ibn Arabi left Spain permanently for the eastern Islamic world, traveling through Tunis, Cairo, Mecca, Baghdad, Konya and Aleppo before settling in Damascus in 1223. Everywhere he went he taught, advised rulers and wrote at an astonishing pace, leaving behind hundreds of treatises, letters and poems covering law, cosmology, psychology and Quranic interpretation. In Mecca he met a learned scholar from Isfahan whose daughter, Nizam, inspired the love poetry of The Interpreter of Desires (Tarjuman al-Ashwaq).",
+    "His encyclopedic masterwork, The Meccan Illuminations (Al-Futuhat al-Makkiyya), spans hundreds of chapters mapping Sufi practice, ritual, cosmology and metaphysics. Late in life he distilled his mature ideas into the compact, demanding Ringstones of Wisdom (Fusus al-Hikam), where each of twenty-seven chapters examines a distinct facet of divine wisdom through the figure of a prophet from Adam to Muhammad.",
+    "Philosophically, Ibn Arabi drew on Neoplatonic ideas, close Quranic reading and his own original view of imagination. Later followers summed up his core doctrine as wahdat al-wujud — the 'unity of being' (a phrase Ibn Arabi himself rarely used verbatim, though it became the standard label for his thought). Picture a hall lined with differently shaped mirrors — flat, curved, wide and tiny — all reflecting the exact same sunlight. Each mirror shows a different shape and brightness, yet there is only one sun. In the same way, Ibn Arabi taught that there is only one true, self-subsistent Reality (al-Haqq), and the countless things in the universe are finite mirrors displaying different facets of that single Reality.",
+    "Creation, he argued, is not like a clockmaker winding a watch once and walking away. Every instant brings a 'new creation' (khalq jadid) — a continuous breathing-out and renewal of forms by divine mercy. Nothing stands on its own for even two consecutive moments. Think of a movie projected on a screen: it looks like one solid, continuous scene, yet it depends frame by frame on the projector light shining right now.",
+    "He also treated human imagination (khayal) far more seriously than most medieval philosophers. Rather than dismissing imagination as daydreaming or fake memory, he described it as an intermediate bridge (barzakh) between invisible meaning and physical matter. Dreams, metaphors, music and art live in that bridge world, turning abstract truths like courage or grief into images you can actually feel. In his famous poem from Tarjuman al-Ashwaq, he pushed that openness to religion itself: any single belief captures one facet of the infinite, like looking at a city from only one rooftop, so a wise heart stays capable of recognizing beauty across different faiths.",
+    "Critics pushed back strongly. Literalist jurists — most famously Ibn Taymiyya in the fourteenth century — accused Ibn Arabi's followers of blurring the essential line between Creator and creature, warning that if everything is a reflection of God, sin and disobedience might look less serious. Some modern readers also find his dense, symbolic style hard to separate from speculation, and historians note that scholars still disagree on whether his views amount to strict monism or a subtler form of panentheism (where God includes the universe yet remains beyond it).",
+    "Ibn Arabi died peacefully in Damascus in 1240, honored by admirers as al-Shaykh al-Akbar ('the Greatest Master'). Over the next seven centuries his ideas traveled from North Africa and Ottoman Turkey to Safavid Persia and Mughal India, shaping poets, architects, legal scholars and philosophers such as Mulla Sadra. Today he stands as a central figure in global discussions of mysticism, imagination and religious pluralism."
   ],
   "importantWorks": [
     {
       "title": "The Meccan Illuminations (Al-Futuhat al-Makkiyya)",
       "year": 1238,
-      "synopsis": "A colossal 560-chapter encyclopedia of Sufi metaphysics, ethics, cosmology, law and visionary philosophy, written over three decades after his formative pilgrimage to Mecca."
+      "synopsis": "A massive 560-chapter encyclopedia of Sufi metaphysics, ethics, law, cosmology and spiritual psychology compiled over three decades after his pilgrimage to Mecca."
     },
     {
       "title": "Ringstones of Wisdom (Fusus al-Hikam)",
       "year": 1229,
-      "synopsis": "His concise, electrifying late masterpiece meditating on twenty-seven prophets to express the unity of being, transcendence-immanence and religious pluralism."
+      "synopsis": "His concise, challenging late masterpiece meditating on twenty-seven prophets to express the unity of being, divine transcendence and immanence, and spiritual pluralism."
     },
     {
       "title": "The Interpreter of Desires (Tarjuman al-Ashwaq)",
       "year": 1215,
-      "synopsis": "A celebrated collection of mystical love poems expressing divine beauty, longing and openness across religious forms."
+      "synopsis": "Sixty-one mystical love poems expressing longing, divine beauty and openness across religious traditions. Ibn Arabi later wrote a line-by-line commentary explaining their symbolic meanings. Translated into English by Reynold A. Nicholson in 1911.",
+      "excerpt": "My heart has become capable of every form; it is a pasture for gazelles and a convent for Christian monks, And a temple for idols and the pilgrim's Ka'ba and the tables of the Tora and the book of the Koran. I follow the religion of Love: whatever way Love's camels take, that is my religion and my faith.",
+      "url": "https://archive.org/details/tarjumanalashwaq00ibnaiala"
     }
   ]
 }

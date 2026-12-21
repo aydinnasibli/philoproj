@@ -11,6 +11,8 @@
   "avatarUrl": "/media/portraits/brentano-UYNfphDmIfTbYb4WORRyru2SemU5l4.jpg",
   "networkX": 80.7593,
   "networkY": 50,
+  "wikidataId": "Q57196",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Brentano",
   "taught": [
     {
       "thinker": "husserl",
