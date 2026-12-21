@@ -20,7 +20,8 @@ const FIGURE = "M25.9 54.8L25.6 55.1L25.2 55.6L24.7 56.1L24.2 56.8L23.6 57.5L23.
 const INCISIONS = "M42.7 44.7L42.9 45L43.2 45.4L43.5 45.9L43.8 46.4L44.2 46.9L44.5 47.4L44.8 47.8L45.1 48.1L45.4 48.3L45.7 48.6L46 48.9L46.2 49.1L46.4 49.4L46.7 49.5M18.6 65L18.1 65.5L17.6 65.9L17.1 66.3L16.6 66.6L16.1 67L15.6 67.4L15.1 67.8L14.7 68.3L14.3 68.8L13.9 69.4L13.6 70L13.3 70.6L13 71.1M40.5 56L40.5 56.8L40.4 57.7L40.3 58.4L40.3 59.1L40.2 59.7L40.2 60.4L40 61L39.7 61.7L39.4 62.4L39.1 63L38.9 63.5M31.3 57.7L31.8 57L32.3 56.3L32.8 55.7L33.3 55.1L33.9 54.6L34.6 54.1L35.3 53.7L36.1 53.3L36.9 52.8L37.6 52.4L38.3 52L38.9 51.5L39.4 51L39.9 50.4L40.4 49.8M37.3 53.1Q39.4 53.3 39.9 55.2M18.9 64.3Q20.6 63.8 21.4 65.6M36.4 46.2Q38.8 44.6 41.2 46.1M34.9 51.4Q36.1 50.7 36.6 51.9M33.7 52.6Q34.8 51.9 35.3 53.1M42.7 38.7Q45 38.7 47.3 40M45.7 41.5L46.7 41.3M43.7 43.1Q44.3 44.2 43.9 45.4";
 const HIGHLIGHTS = "M55.4 35 A11.5 11.5 0 0 1 65.2 27.5M58.8 34.7 A8.5 8.5 0 0 1 63.2 30.9";
 const HIGHLIGHT_LOW = "M76.8 42.8 A11.3 11.3 0 0 1 70 49.5";
-const SLOPE = "M11 77.67L83 49.66";
+// The hill, already clipped to a frame inset from the tile's edge so the tile keeps its outline.
+const HILL = "M81.39 49.07L83.84 48.80L86.30 48.73L88.75 48.85L91.21 49.17L93.32 49.60L93.32 66.55L93.11 69.18L92.49 71.75L91.48 74.19L90.10 76.45L88.38 78.46L86.37 80.17L84.12 81.55L81.68 82.57L79.11 83.18L76.47 83.39L17.53 83.39L14.89 83.18L12.32 82.57L9.88 81.55L7.63 80.17L5.62 78.46L5.51 78.33L7.70 77.01L10.16 75.89L74.02 51.05L76.47 50.20L78.93 49.54Z";
 
 // Without explicit colours the tile follows the theme through these variables. next/og images can't read CSS
 // variables, so they always pass both colours.
@@ -39,15 +40,16 @@ export function LogoTile({
   return (
     <svg viewBox="0 0 100 100" width={size} height={size} className={themed ? `${THEMED} ${className}` : className} {...a11y(title)}>
       <rect width="100" height="100" rx="22" fill={bg} />
-      <g transform="translate(50 50) scale(1.045) translate(-41.85 -39.18)">
+      <g transform="translate(50 52) scale(0.95) translate(-47 -39.18)">
         <circle cx="66.16" cy="38.93" r="14.5" fill={fg} />
         <path d={HIGHLIGHTS} fill="none" stroke={bg} strokeWidth="1.1" strokeLinecap="round" />
         <path d={HIGHLIGHT_LOW} fill="none" stroke={bg} strokeWidth="0.8" strokeLinecap="round" />
         {/* The outline in the tile colour keeps the figure apart from the stone where they touch. */}
         <path d={FIGURE} fill="none" stroke={bg} strokeWidth="1.8" strokeLinejoin="round" />
+        {/* Drawn over the outline so his feet join the ground. */}
+        <path d={HILL} fill={fg} />
         <path d={FIGURE} fill={fg} />
         <path d={INCISIONS} fill="none" stroke={bg} strokeWidth="0.75" strokeLinecap="round" strokeLinejoin="round" />
-        <path d={SLOPE} stroke={fg} strokeWidth="4" strokeLinecap="round" />
       </g>
     </svg>
   );
