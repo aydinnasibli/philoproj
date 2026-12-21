@@ -16,6 +16,7 @@ import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerTabs, { type ThinkerTab } from "@/components/profile/ThinkerTabs";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
+import IdeasStepper from "@/components/profile/IdeasStepper";
 import type { PortraitCredit } from "@/db/schema";
 import "@/components/profile/thinker-page.css";
 
@@ -46,7 +47,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /* ── Formatting ── */
 
-const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 
 /** "428 BC", "1033 AD": the year format used across the app. */
 const year = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
@@ -209,11 +209,7 @@ export default async function PhilosopherPage({ params }: Props) {
       label: "Ideas",
       count: p.keyTakeaways.length,
       content: (
-        <ol className="ideas">
-          {p.keyTakeaways.map((idea, i) => (
-            <li key={i}><span className="num" aria-hidden="true">{ROMAN[i] ?? i + 1}</span><p>{idea}</p></li>
-          ))}
-        </ol>
+        <IdeasStepper ideas={p.keyTakeaways} call={call} />
       ),
     });
   }

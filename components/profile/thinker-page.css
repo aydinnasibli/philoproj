@@ -141,6 +141,9 @@
 .tp .ev b { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: var(--meta); }
 .tp .ev span { display: block; font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink-2); line-height: 1.25; }
 .tp .leader { position: absolute; top: 0; width: 0; border-left: 1px solid rgb(var(--ink-rgb) / 0.3); }
+.tp .tl-events.stacked { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2px 24px; padding-top: 12px; }
+.tp .tl-events.stacked .ev { position: static; display: flex; align-items: baseline; gap: 10px; padding: 6px 0; white-space: normal; }
+.tp .tl-events.stacked .ev b { flex: none; width: 5.2em; }
 .tp .ev:hover span, .tp .ev.on span { text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.3); text-underline-offset: 3px; }
 .tp .tl-empty { margin: 4px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--ink-soft); }
 
@@ -150,7 +153,11 @@
 .tp .tab { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 50px; padding: 0 2px; border: 0; background: none; cursor: pointer; font-family: var(--serif); font-size: 20px; color: var(--tab); transition: color 0.2s; white-space: nowrap; }
 .tp .tab small { font-family: var(--sans); font-size: 11px; color: var(--meta); border: 1px solid var(--divider); border-radius: 99px; padding: 1px 7px; line-height: 1.4; }
 .tp .tab:hover, .tp .tab[aria-selected="true"] { color: var(--ink); }
-.tp .tab[aria-selected="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--ink); }
+.tp .tabs { position: relative; }
+/* Until the sliding line is measured, the selected tab draws its own. */
+.tp .tabs:not(.has-ink) .tab[aria-selected="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--ink); }
+.tp .tab-ink { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--ink); transition: transform 0.4s var(--ease), width 0.4s var(--ease); pointer-events: none; }
+.tp [role="tabpanel"].in:not([hidden]) { animation: tp-swap 0.42s var(--ease) both; }
 .tp .tab:focus-visible { outline: 2px solid var(--meta); outline-offset: -2px; }
 .tp [role="tabpanel"]:focus-visible { outline: none; }
 .tp .prose { font-family: var(--serif); font-size: var(--text); line-height: 1.68; color: var(--ink-soft); max-width: 66ch; }
@@ -158,10 +165,20 @@
 .tp .prose p + p { margin-top: 1.05em; }
 .tp .lead { font-family: var(--serif); font-size: clamp(22px, 1.7vw, 27px); line-height: 1.45; color: var(--ink); margin: 0 0 28px; max-width: 26em; text-wrap: pretty; }
 .tp .dropcap::first-letter { float: left; font-weight: 500; font-size: 4.3em; line-height: 0.78; margin: 0.07em 0.1em 0 -0.02em; color: var(--ink); }
-.tp .ideas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
-.tp .ideas li { padding: 22px 22px 24px; border: 1px solid var(--line); border-radius: 4px; background: rgb(var(--paper-rgb) / 0.7); }
-.tp .ideas .num { display: block; font-family: var(--cinzel); font-size: 15px; letter-spacing: 0.1em; color: var(--meta); margin-bottom: 14px; }
-.tp .ideas p { margin: 0; font-family: var(--serif); font-size: clamp(21px, 1.5vw, 24px); line-height: 1.32; color: var(--ink); }
+.tp .idea-step { max-width: 44em; margin: 0 auto; padding: clamp(8px, 2vw, 24px) 0 8px; text-align: center; }
+.tp .idea-slide { min-height: 15em; animation: tp-swap 0.42s var(--ease) both; }
+.tp .idea-count { margin: 0 0 22px; font-family: var(--cinzel); font-size: 13px; letter-spacing: 0.22em; color: var(--meta); }
+.tp .idea-count span { font-family: var(--serif); font-style: italic; font-size: 15px; letter-spacing: 0; text-transform: none; margin: 0 0.3em; }
+.tp .idea-step h3 { margin: 0 auto 18px; max-width: 18em; font-style: italic; font-weight: 400; font-size: clamp(30px, 2.8vw, 42px); line-height: 1.15; color: var(--ink); text-wrap: balance; }
+.tp .idea-body { margin: 0 auto; max-width: 34em; font-family: var(--serif); font-size: clamp(19px, 1.35vw, 22px); line-height: 1.6; color: var(--ink-soft); text-wrap: pretty; }
+.tp .idea-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 36px; }
+.tp .idea-arrow { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border: 1px solid rgb(var(--ink-rgb) / 0.15); border-radius: 999px; background: transparent; color: var(--ink-2); cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+.tp .idea-arrow:hover { border-color: rgb(var(--ink-rgb) / 0.32); background: var(--vellum); }
+.tp .idea-nums { display: flex; gap: 2px; }
+.tp .idea-nums button { min-width: 38px; height: 44px; padding: 0 4px; border: 0; border-bottom: 2px solid transparent; background: none; font-family: var(--cinzel); font-size: 12px; letter-spacing: 0.06em; color: var(--meta); cursor: pointer; transition: color 0.2s, border-color 0.2s; }
+.tp .idea-nums button:hover { color: var(--ink); }
+.tp .idea-nums button[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tp .idea-arrow:focus-visible, .tp .idea-nums button:focus-visible { outline: 2px solid var(--meta); outline-offset: 2px; }
 .tp .works { list-style: none; margin: 0; padding: 0; max-width: 44em; }
 .tp .works li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); padding: 0 0 24px; }
 .tp .works li + li { padding-top: 24px; border-top: 1px solid var(--line); }
@@ -175,6 +192,10 @@
 .tp .works .w-read .via { font-size: 12.5px; line-height: 1.45; color: var(--meta); }
 .tp .panel-note { margin: 18px 0 0; font-size: 13px; color: var(--meta); }
 .tp .rail { display: flex; flex-direction: column; gap: 16px; }
+/* The rail stays beside the reader while the tabs scroll; it scrolls on its own only if the window is too short for it. */
+@media (min-width: 1101px) {
+  .tp .rail { position: sticky; top: 24px; max-height: calc(100dvh - 48px); overflow-y: auto; scrollbar-width: thin; }
+}
 .tp .card { background: rgb(var(--paper-rgb) / 0.82); border: 1px solid var(--line); border-radius: 4px; padding: 22px 22px 20px; }
 .tp .card-h { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-family: var(--cinzel); font-weight: 400; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--ink-soft); line-height: 1.4; }
 .tp .card-h svg { color: var(--meta); }
@@ -257,6 +278,9 @@
   .tp .tabs { overflow-x: auto; gap: 18px; scrollbar-width: none; }
   .tp .tab { font-size: 18px; }
   .tp .works li { grid-template-columns: minmax(0, 1fr); }
+  .tp .idea-nums { display: none; }
+  .tp .idea-nav { gap: 24px; margin-top: 28px; }
+  .tp .idea-slide { min-height: 0; }
   .tp .works .yr { padding: 0 0 4px; }
   .tp .card { padding: 20px 16px 18px; }
 }

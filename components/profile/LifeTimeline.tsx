@@ -60,12 +60,14 @@ export default function LifeTimeline({ self, call, peers, events }: { self: Life
     if (window.matchMedia("(max-width: 1100px)").matches) {
       setSpots(null);
       setLaneH(null);
+      box.classList.remove("stacked");
       setGuideBottom(box.offsetHeight);
       return;
     }
-    const W = box.clientWidth, LANE = 46, GAP = 4, LANES = 3;
+    // Set directly, not through state, so the labels are measured at their one-line width every time.
+    box.classList.remove("stacked");
+    const W = box.clientWidth, LANE = 46, GAP = 4;
     const evs = [...box.querySelectorAll<HTMLElement>(".ev")].map((el) => ({ x: (X(events[Number(el.dataset.ev)].year) / 100) * W, w: el.offsetWidth }));
-    let best: { c: number; list: Spot[] } | null = null;
     const cur: Spot[] = [];
     const ok = (e: { x: number }, lane: number, a: number, b: number) => {
       if (a < 0 || b > W + 30) return false;
@@ -77,21 +79,36 @@ export default function LifeTimeline({ self, call, peers, events }: { self: Life
       return true;
     };
     const cost = () => Math.max(...cur.map((p) => p.lane)) * 100 + cur.reduce((n, p) => n + p.lane * 3 + (p.r ? 1 : 0), 0);
-    const dfs = (i: number) => {
-      if (i === evs.length) {
-        const c = cost();
-        if (!best || c < best.c) best = { c, list: cur.map((p) => ({ ...p })) };
-        return;
-      }
-      const e = evs[i];
-      for (let lane = 0; lane < LANES; lane++) for (const r of [false, true]) {
-        const a = r ? e.x - e.w : e.x, b = r ? e.x : e.x + e.w;
-        if (ok(e, lane, a, b)) { cur.push({ lane, a, b, r, x: e.x }); dfs(i + 1); cur.pop(); }
-      }
-    };
-    dfs(0);
+    // Fewest lanes first; the step budget keeps a crowded life from freezing the page.
+    let best: { c: number; list: Spot[] } | null = null;
+    for (let lanes = 3; lanes <= 5 && !best; lanes++) {
+      let steps = 0;
+      const dfs = (i: number) => {
+        if (++steps > 40000) return;
+        if (i === evs.length) {
+          const c = cost();
+          if (!best || c < best.c) best = { c, list: cur.map((p) => ({ ...p })) };
+          return;
+        }
+        const e = evs[i];
+        for (let lane = 0; lane < lanes; lane++) for (const r of [false, true]) {
+          const a = r ? e.x - e.w : e.x, b = r ? e.x : e.x + e.w;
+          if (ok(e, lane, a, b)) { cur.push({ lane, a, b, r, x: e.x }); dfs(i + 1); cur.pop(); }
+        }
+      };
+      dfs(0);
+    }
     const found = best as { c: number; list: Spot[] } | null;
-    const list = found ? found.list : evs.map((e) => ({ lane: 0, a: e.x, b: e.x + e.w, r: false, x: e.x }));
+    // Too crowded to label on the scale without collisions: list the events instead, as on tablets.
+    if (!found) {
+      setSpots(null);
+      setLaneH(null);
+      box.classList.add("stacked");
+      box.style.height = "";
+      setGuideBottom(box.offsetHeight);
+      return;
+    }
+    const list = found.list;
     const h = (Math.max(0, ...list.map((p) => p.lane)) + 1) * LANE + 14;
     setSpots(list);
     setLaneH(h);
