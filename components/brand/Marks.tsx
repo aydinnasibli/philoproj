@@ -22,17 +22,17 @@ export function PushMark({ size = 40, color = "currentColor", className, title, 
     <svg viewBox="0 0 100 100" width={size} height={size} className={className} {...a11y(title)}>
       {small ? (
         <>
-          <path d="M6 74 L94 38" stroke={color} strokeWidth={9.5} strokeLinecap="round" />
-          <circle cx={59.42} cy={27.35} r={17} fill={color} />
-          <path d="M15 67 L30.5 50 M30.5 50 L37.5 53 L36.5 59.5 M30.5 50 L40 38.5 L47.4 38.75" fill="none" stroke={color} strokeWidth={8.5} strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx={35.5} cy={29.5} r={8.6} fill={color} />
+          <path d="M5 80 L95 43" stroke={color} strokeWidth={9} strokeLinecap="round" />
+          <circle cx={57} cy={33} r={16.5} fill={color} />
+          <path d="M14 71 L30 52 L35 63 M30 52 L38.5 40.5 L41 40.5" fill="none" stroke={color} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx={31} cy={27.5} r={8.5} fill={color} />
         </>
       ) : (
         <>
-          <path d="M6 74 L94 38" stroke={color} strokeWidth={7} strokeLinecap="round" />
-          <circle cx={59.34} cy={29.81} r={16} fill={color} />
-          <path d="M15 67 L30.5 50 M30.5 50 L37.5 53 L36.5 59.5 M30.5 50 L40 38.5 L46.7 38.75 M40 38.5 L53.6 44.5" fill="none" stroke={color} strokeWidth={6.5} strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx={35.5} cy={29.5} r={7.2} fill={color} />
+          <path d="M6 74 L94 38" stroke={color} strokeWidth={5.5} strokeLinecap="round" />
+          <circle cx={57.6} cy={34.8} r={13} fill={color} />
+          <path d="M15 67 L30.5 50 L35 59.5 M30.5 50 L40 38.5 L44.6 39" fill="none" stroke={color} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx={35.5} cy={29.5} r={6.5} fill={color} />
         </>
       )}
     </svg>
