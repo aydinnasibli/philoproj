@@ -64,6 +64,10 @@ export default function WhereNext({ slugs }: { slugs: string[] }) {
             ))}
           </ul>
         </div>
+        <p className="mt-[clamp(3rem,6vw,5rem)] mb-0 flex gap-6 font-sans text-[13px] text-zinc-500 dark:text-stone-400">
+          <Link href="/privacy" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Privacy</Link>
+          <Link href="/terms" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">Terms</Link>
+        </p>
       </div>
     </section>
   );

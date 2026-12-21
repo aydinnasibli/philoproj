@@ -41,3 +41,8 @@ export function lastName(t: { slug: string; name: string }): string {
   if (ofPlace) return ofPlace[1];
   return name.split(" ").at(-1) ?? t.name;
 }
+
+/** No recorded death and born in modern times. The AI dialogue never speaks as a living person: it would put
+ *  invented words in a real person's mouth (likeness and defamation risk). Ancient thinkers with an unknown
+ *  death year are not caught, since their birth year is far older. */
+export const isLiving = (p: { birthYear?: number | null; deathYear?: number | null }) => !p.deathYear && (p.birthYear ?? 0) > 1900;

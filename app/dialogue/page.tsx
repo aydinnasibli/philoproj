@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";
 import { getConversations } from "./actions";
 import { getPhilosophersAlpha } from "@/lib/content";
+import { isLiving } from "@/lib/thinker-names";
 import DialogueClient from "@/components/dialogue/DialogueClient";
 
 export const metadata: Metadata = {
@@ -36,7 +37,7 @@ export default async function DialoguePage({ searchParams }: { searchParams: Pro
     <DialogueClient
       isAuthenticated
       initialConversations={conversations}
-      philosophers={philosophers}
+      philosophers={philosophers.filter((p) => !isLiving(p))}
       startWith={startWith}
       startQuestion={startQuestion}
     />

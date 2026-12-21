@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import posthog from "posthog-js";
 import { useSyncExternalStore } from "react";
 
@@ -39,7 +40,8 @@ export default function CookieConsent() {
       className="fixed inset-x-3 z-[60] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-4 md:left-auto md:right-4 md:flex md:max-w-[34rem] md:items-center md:gap-4 md:py-2.5 md:pr-2.5 md:pl-4 bg-stone-50 dark:bg-stone-900 border border-zinc-950/10 dark:border-stone-100/10 shadow-lg rounded-sm p-4"
     >
       <p className="font-sans text-sm leading-relaxed md:leading-snug md:text-[13px] text-zinc-800 dark:text-stone-300 m-0">
-        We use cookies to see how the site is used. It works the same if you say no.
+        We use cookies to see how the site is used. It works the same if you say no.{" "}
+        <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
       </p>
       <div className="flex gap-2 mt-3 md:mt-0 md:flex-none">
         <button

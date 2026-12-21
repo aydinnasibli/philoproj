@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useSelectedLayoutSegment } from "next/navigation";
 import { useState, useCallback, useRef, useEffect, useSyncExternalStore, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { SignInButton, UserButton, useAuth } from "@clerk/nextjs";
+import { SignInButton, useAuth, useUser } from "@clerk/nextjs";
 import { useTheme } from "next-themes";
 import { LogoTile } from "@/components/brand/Marks";
 
@@ -110,6 +110,27 @@ function ThemeButton({ isDark, onToggle, className = "" }: { isDark: boolean; on
   );
 }
 
+// Our own /profile page instead of Clerk's account popup.
+function ProfileLink({ size }: { size: number }) {
+  const { user } = useUser();
+  const active = usePathname() === "/profile";
+  return (
+    <Link
+      href="/profile"
+      aria-label="Your profile"
+      title="Your profile"
+      aria-current={active ? "page" : undefined}
+      style={{ width: size, height: size }}
+      className={`touch-target no-underline block shrink-0 overflow-hidden rounded-full border ${active ? "border-zinc-950 dark:border-stone-100" : "border-zinc-950/14 dark:border-stone-100/14"} ${focusRing}`}
+    >
+      {user?.imageUrl && (
+        // eslint-disable-next-line @next/next/no-img-element -- Clerk's image host is in the CSP, not in next/image's remotePatterns.
+        <img src={user.imageUrl} alt="" width={size} height={size} className="size-full object-cover" />
+      )}
+    </Link>
+  );
+}
+
 function AuthButton({ isSignedIn, size = 38 }: { isSignedIn: boolean | undefined; size?: number }) {
   const box = { width: size, height: size };
   if (isSignedIn === undefined) {
@@ -122,14 +143,7 @@ function AuthButton({ isSignedIn, size = 38 }: { isSignedIn: boolean | undefined
       </button>
     </SignInButton>
   ) : (
-    <UserButton
-      appearance={{
-        elements: {
-          userButtonAvatarBox: { width: size, height: size, borderRadius: 999, border: "1px solid rgba(9,9,11,0.14)" },
-          userButtonTrigger: { boxShadow: "none", "&:focus": { boxShadow: "none" } },
-        },
-      }}
-    />
+    <ProfileLink size={size} />
   );
 }
 
@@ -382,6 +396,10 @@ function MobileBottomNav({ segment }: { segment: string | null }) {
                   </Link>
                 );
               })}
+              <p className="mt-2 mb-0 flex gap-5 font-sans text-[13px] text-zinc-500 dark:text-stone-400">
+                <Link href="/privacy" onClick={() => setMoreOpen(false)} className={`no-underline inline-flex min-h-11 items-center rounded-[6px] ${focusRing}`}>Privacy</Link>
+                <Link href="/terms" onClick={() => setMoreOpen(false)} className={`no-underline inline-flex min-h-11 items-center rounded-[6px] ${focusRing}`}>Terms</Link>
+              </p>
             </div>
           </>,
           document.body,
