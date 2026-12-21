@@ -26,6 +26,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
   const [focus, setFocus] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [save, setSave] = useState<SaveState>("idle");
+  const [saveError, setSaveError] = useState("");
   const [pencil, setPencil] = useState("");
   const [, startTransition] = useTransition();
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -36,11 +37,12 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
     pending.current = null;
     startTransition(async () => {
       setSave("saving");
-      try {
-        await updateNote(n.id, notePayload(n));
+      const res = await updateNote(n.id, notePayload(n)).catch(() => null);
+      if (res?.ok) {
         setSave("saved");
         setTimeout(() => setSave((s) => (s === "saved" ? "idle" : s)), 1800);
-      } catch {
+      } else {
+        setSaveError(res ? res.error : "Not saved. Check your connection; your next change will try again.");
         setSave("error");
       }
     });
@@ -137,7 +139,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
           <button type="button" className="link" onClick={() => setConfirmDelete(true)}>Delete</button>
         )}
         <span className="say keep" role="status">
-          {save === "saving" ? "Saving…" : save === "saved" ? "Saved" : save === "error" ? "Not saved. Check your connection; your next change will try again." : ""}
+          {save === "saving" ? "Saving…" : save === "saved" ? "Saved" : save === "error" ? saveError : ""}
         </span>
       </div>
 

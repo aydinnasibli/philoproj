@@ -13,6 +13,8 @@ export async function register() {
 /** Sends uncaught server errors (render, route handlers, server actions) to PostHog. */
 export const onRequestError: Instrumentation.onRequestError = async (err, request, context) => {
   if (process.env.NEXT_RUNTIME !== "nodejs") return;
+  // A reached rate limit is expected, not a bug; reporting it would let a script flood error tracking.
+  if (err instanceof Error && err.name === "RateLimitError") return;
 
   // Tie the error to the visitor when they have a PostHog cookie (only after consent).
   let distinctId: string | undefined;

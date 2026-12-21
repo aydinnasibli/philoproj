@@ -3,7 +3,7 @@
 import { and, count, desc, eq } from "drizzle-orm";
 import { z } from "zod";
 import { db, t } from "@/db";
-import { checkRateLimit, DAY, readLimit, RateLimitError } from "@/lib/rateLimit";
+import { type ActionResult, checkRateLimit, DAY, limited, readLimit, RateLimitError } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 import { wc } from "@/lib/utils";
 
@@ -96,64 +96,82 @@ export async function listNotes(): Promise<NoteData[]> {
   return rows.map(toNote);
 }
 
-export async function createNote(data: { title: string; body: string; thinker?: string | null }): Promise<NoteData> {
-  const userId = await requireUser();
-  await checkRateLimit(`${userId}:createNote`, 20, 60, { failOpen: true });
-  await checkRateLimit(`${userId}:createNote:day`, 200, DAY, { failOpen: true });
-  // The list shows MAX_NOTES; past that a new note would be invisible, and storage would be unbounded.
-  const [{ n }] = await db.select({ n: count() }).from(t.notes).where(eq(t.notes.userId, userId));
-  if (n >= MAX_NOTES) throw new RateLimitError(`You can keep up to ${MAX_NOTES} notes. Delete some to write more.`, 0);
-  const input = parse(noteCreateSchema, data);
-  // Millisecond-precision timestamps keep the keyset cursors exact.
-  const now = new Date();
-  const [row] = await db
-    .insert(t.notes)
-    .values({
-      userId,
-      title: input.title,
-      body: input.body,
-      thinker: input.thinker,
-      wordCount: wc(input.body),
-      createdAt: now,
-      updatedAt: now,
-    })
-    .returning();
-  return toNote(row);
+export async function createNote(data: { title: string; body: string; thinker?: string | null }): Promise<ActionResult<NoteData>> {
+  return limited(async () => {
+    const userId = await requireUser();
+    await checkRateLimit(`${userId}:createNote`, 20, 60, {
+      failOpen: true,
+      message: "That is a lot of new notes in a minute. Please wait a moment and try again.",
+    });
+    await checkRateLimit(`${userId}:createNote:day`, 200, DAY, {
+      failOpen: true,
+      message: "You have written 200 new notes today, the daily limit. You can write more tomorrow.",
+    });
+    // The list shows MAX_NOTES; past that a new note would be invisible, and storage would be unbounded.
+    const [{ n }] = await db.select({ n: count() }).from(t.notes).where(eq(t.notes.userId, userId));
+    if (n >= MAX_NOTES) throw new RateLimitError(`You can keep up to ${MAX_NOTES} notes. Delete some to write more.`, 0);
+    const input = parse(noteCreateSchema, data);
+    // Millisecond-precision timestamps keep the keyset cursors exact.
+    const now = new Date();
+    const [row] = await db
+      .insert(t.notes)
+      .values({
+        userId,
+        title: input.title,
+        body: input.body,
+        thinker: input.thinker,
+        wordCount: wc(input.body),
+        createdAt: now,
+        updatedAt: now,
+      })
+      .returning();
+    return toNote(row);
+  });
 }
 
-export async function updateNote(id: string, data: Omit<NoteData, "id" | "createdAt" | "updatedAt">): Promise<void> {
+export async function updateNote(id: string, data: Omit<NoteData, "id" | "createdAt" | "updatedAt">): Promise<ActionResult> {
   if (!isUuid(id)) throw new Error("Invalid note ID");
-  const userId = await requireUser();
-  await checkRateLimit(`${userId}:updateNote`, 120, 60, { failOpen: true });
-  const input = parse(noteUpdateSchema, data);
+  return limited(async () => {
+    const userId = await requireUser();
+    await checkRateLimit(`${userId}:updateNote`, 120, 60, {
+      failOpen: true,
+      message: "Not saved: too many saves in a minute. Your next change will try again.",
+    });
+    const input = parse(noteUpdateSchema, data);
 
-  const updated = await db
-    .update(t.notes)
-    .set({
-      title: input.title,
-      body: input.body,
-      tags: input.tags,
-      links: input.links,
-      marginalia: input.marginalia,
-      thinker: input.thinker,
-      pinned: input.pinned,
-      wordCount: wc(input.body),
-      updatedAt: new Date(),
-    })
-    .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
-    .returning({ id: t.notes.id });
-  if (updated.length === 0) throw new Error("Note not found");
+    const updated = await db
+      .update(t.notes)
+      .set({
+        title: input.title,
+        body: input.body,
+        tags: input.tags,
+        links: input.links,
+        marginalia: input.marginalia,
+        thinker: input.thinker,
+        pinned: input.pinned,
+        wordCount: wc(input.body),
+        updatedAt: new Date(),
+      })
+      .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
+      .returning({ id: t.notes.id });
+    if (updated.length === 0) throw new Error("Note not found");
+  });
 }
 
-export async function deleteNote(id: string): Promise<void> {
+export async function deleteNote(id: string): Promise<ActionResult> {
   if (!isUuid(id)) throw new Error("Invalid note ID");
-  const userId = await requireUser();
-  await checkRateLimit(`${userId}:deleteNote`, 20, 60, { failOpen: true });
-  const deleted = await db
-    .delete(t.notes)
-    .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
-    .returning({ id: t.notes.id });
-  if (deleted.length === 0) throw new Error("Note not found");
+  return limited(async () => {
+    const userId = await requireUser();
+    await checkRateLimit(`${userId}:deleteNote`, 20, 60, {
+      failOpen: true,
+      message: "That is a lot of deleting in a minute. Please wait a moment and try again.",
+    });
+    const deleted = await db
+      .delete(t.notes)
+      .where(and(eq(t.notes.id, id), eq(t.notes.userId, userId)))
+      .returning({ id: t.notes.id });
+    if (deleted.length === 0) throw new Error("Note not found");
+  });
 }
 
 /* ── User prefs ── */

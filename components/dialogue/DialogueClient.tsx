@@ -2,7 +2,7 @@
 
 import { useState, useCallback, useRef, useEffect } from "react";
 import Image from "next/image";
-import { SignInButton } from "@clerk/nextjs";
+import SignInButton from "@/components/auth/SignInButton";
 import type { PhilosopherListItem } from "@/lib/types";
 import type { ConversationListItem, MessageData } from "@/app/dialogue/actions";
 import {
@@ -115,7 +115,11 @@ export default function DialogueClient({
   const handleDeleteConversation = useCallback(
     async (id: string) => {
       try {
-        await deleteConversation(id);
+        const res = await deleteConversation(id);
+        if (!res.ok) {
+          setError(res.error);
+          return;
+        }
         setConversations((prev) => prev.filter((c) => c.id !== id));
         if (selectedId === id) {
           abortRef.current?.abort();
@@ -142,10 +146,15 @@ export default function DialogueClient({
       let conversationId = selectedId;
       if (!conversationId) {
         try {
-          const conv = await createConversation(
+          const res = await createConversation(
             selectedPhilosopher.slug,
             selectedPhilosopher.name,
           );
+          if (!res.ok) {
+            setError(res.error);
+            return;
+          }
+          const conv = res.data;
           conversationId = conv.id;
           setSelectedId(conv.id);
           setConversations((prev) => [
@@ -159,7 +168,7 @@ export default function DialogueClient({
             ...prev,
           ]);
         } catch {
-          setError("Couldn’t start a new conversation. If you have started many today, please try again tomorrow.");
+          setError("Couldn’t start a new conversation. Please try again.");
           return;
         }
       }
@@ -301,10 +310,8 @@ export default function DialogueClient({
           <p className="font-sans text-sm text-slate-500 dark:text-stone-400 max-w-[36ch] leading-relaxed">
             Sign in to converse with history&apos;s greatest philosophers — powered by AI.
           </p>
-          <SignInButton mode="modal">
-            <button className="mt-2 bg-transparent py-2 px-6 text-xs font-cinzel tracking-widest cursor-pointer rounded-xs transition-[color,border-color] duration-150 border border-stone-300 dark:border-stone-700 text-stone-400 dark:text-stone-500 hover:border-zinc-700 dark:hover:border-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-400">
-              Sign in
-            </button>
+          <SignInButton className="mt-2 bg-transparent py-2 px-6 text-xs font-cinzel tracking-widest cursor-pointer rounded-xs transition-[color,border-color] duration-150 border border-stone-300 dark:border-stone-700 text-stone-400 dark:text-stone-500 hover:border-zinc-700 dark:hover:border-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-400">
+            Sign in
           </SignInButton>
         </div>
       </div>

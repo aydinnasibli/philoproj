@@ -2,7 +2,7 @@
 
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import { db, t } from "@/db";
-import { checkRateLimit, DAY, HOUR, MINUTE, readLimit } from "@/lib/rateLimit";
+import { type ActionResult, checkRateLimit, DAY, HOUR, limited, MINUTE, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 
 /* ── Serialisable types shared with client ── */
@@ -81,38 +81,51 @@ export async function getConversation(id: string): Promise<ConversationData | nu
   };
 }
 
-export async function createConversation(philosopherSlug: string, philosopherName: string): Promise<ConversationData> {
-  const userId = await requireUser();
-  await checkRateLimit(`${userId}:createConversation`, 20, HOUR, { failOpen: true });
-  await checkRateLimit(`${userId}:createConversation:day`, 60, DAY, { failOpen: true });
-  if (typeof philosopherSlug !== "string" || typeof philosopherName !== "string" || !philosopherSlug || !philosopherName) {
-    throw new Error("Missing philosopher data");
-  }
-  if (philosopherSlug.length > 200 || philosopherName.length > 200) throw new Error("Invalid philosopher data");
+export async function createConversation(philosopherSlug: string, philosopherName: string): Promise<ActionResult<ConversationData>> {
+  return limited(async () => {
+    const userId = await requireUser();
+    await checkRateLimit(`${userId}:createConversation`, 20, HOUR, {
+      failOpen: true,
+      message: "You have started 20 conversations this hour. Please continue one of them, or try again later.",
+    });
+    await checkRateLimit(`${userId}:createConversation:day`, 60, DAY, {
+      failOpen: true,
+      message: "You have started 60 conversations today. The philosophers will be here tomorrow.",
+    });
+    if (typeof philosopherSlug !== "string" || typeof philosopherName !== "string" || !philosopherSlug || !philosopherName) {
+      throw new Error("Missing philosopher data");
+    }
+    if (philosopherSlug.length > 200 || philosopherName.length > 200) throw new Error("Invalid philosopher data");
 
-  const [row] = await db
-    .insert(t.conversations)
-    .values({ userId, philosopherSlug, philosopherName })
-    .returning();
+    const [row] = await db
+      .insert(t.conversations)
+      .values({ userId, philosopherSlug, philosopherName })
+      .returning();
 
-  return {
-    id: row.id,
-    philosopherSlug: row.philosopherSlug,
-    philosopherName: row.philosopherName,
-    messages: [],
-    createdAt: row.createdAt.getTime(),
-    updatedAt: row.updatedAt.getTime(),
-  };
+    return {
+      id: row.id,
+      philosopherSlug: row.philosopherSlug,
+      philosopherName: row.philosopherName,
+      messages: [],
+      createdAt: row.createdAt.getTime(),
+      updatedAt: row.updatedAt.getTime(),
+    };
+  });
 }
 
-export async function deleteConversation(id: string): Promise<void> {
+export async function deleteConversation(id: string): Promise<ActionResult> {
   if (!isUuid(id)) throw new Error("Invalid conversation ID");
-  const userId = await requireUser();
-  await checkRateLimit(`${userId}:deleteConversation`, 30, MINUTE, { failOpen: true });
-  // Messages are removed by ON DELETE CASCADE.
-  const deleted = await db
-    .delete(t.conversations)
-    .where(and(eq(t.conversations.id, id), eq(t.conversations.userId, userId)))
-    .returning({ id: t.conversations.id });
-  if (deleted.length === 0) throw new Error("Conversation not found");
+  return limited(async () => {
+    const userId = await requireUser();
+    await checkRateLimit(`${userId}:deleteConversation`, 30, MINUTE, {
+      failOpen: true,
+      message: "That is a lot of deleting in a minute. Please wait a moment and try again.",
+    });
+    // Messages are removed by ON DELETE CASCADE.
+    const deleted = await db
+      .delete(t.conversations)
+      .where(and(eq(t.conversations.id, id), eq(t.conversations.userId, userId)))
+      .returning({ id: t.conversations.id });
+    if (deleted.length === 0) throw new Error("Conversation not found");
+  });
 }

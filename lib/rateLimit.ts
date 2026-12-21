@@ -2,6 +2,7 @@ import "server-only";
 import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
 import { headers } from "next/headers";
+import { after } from "next/server";
 import { captureServerError } from "@/lib/posthog-server";
 
 const redis = Redis.fromEnv();
@@ -33,6 +34,33 @@ export class RateLimitError extends Error {
   }
 }
 
+/** What a server action returns when it can be refused by a limit: Next.js hides thrown error messages
+ *  from the browser in production, so the visitor's message has to travel as a value. */
+export type ActionResult<T = void> = { ok: true; data: T } | { ok: false; error: string };
+
+/** Runs a server action's body; a reached limit becomes `{ ok: false, error }`, anything else still throws. */
+export async function limited<T>(run: () => Promise<T>): Promise<ActionResult<T>> {
+  try {
+    return { ok: true, data: await run() };
+  } catch (err) {
+    if (err instanceof RateLimitError) return { ok: false, error: err.message };
+    throw err;
+  }
+}
+
+/* During an outage every call fails; one report a minute per instance is enough to see it, and sending it
+ * after the response keeps PostHog's round trip off every visitor's request. */
+const OUTAGE_REPORT_INTERVAL = 60_000;
+let lastOutageReport = 0;
+
+function reportOutage(err: unknown, maxRequests: number, windowSeconds: number) {
+  const now = Date.now();
+  if (now - lastOutageReport < OUTAGE_REPORT_INTERVAL) return;
+  lastOutageReport = now;
+  // The identifier is left out: it can hold the visitor's IP address.
+  after(() => captureServerError(err, { context: "rateLimit unavailable", limit: `${maxRequests}/${windowSeconds}s` }));
+}
+
 export const MINUTE = 60;
 export const HOUR = 3600;
 export const DAY = 86_400;
@@ -57,7 +85,7 @@ export async function checkRateLimit(
     result = await getLimiter(maxRequests, windowSeconds).limit(identifier);
     if (result.reason === "timeout") throw new Error("Upstash rate limit timed out");
   } catch (err) {
-    await captureServerError(err, { context: "rateLimit unavailable", identifier });
+    reportOutage(err, maxRequests, windowSeconds);
     if (opts.failOpen) return { remaining: maxRequests, reset: Date.now() + windowSeconds * 1000 };
     throw err;
   }

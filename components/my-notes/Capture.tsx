@@ -8,13 +8,13 @@ export function Capture({ initial, thinkerList, placeholder, onSave, onClose }: 
   initial: Draft;
   thinkerList: NoteThinker[];
   placeholder: string;
-  /** Resolves when the note exists; rejects to keep the sheet open. */
-  onSave: (d: Draft) => Promise<void>;
+  /** Resolves when the note exists, or with a message to show when it was refused; rejects on failure. */
+  onSave: (d: Draft) => Promise<string | void>;
   onClose: () => void;
 }) {
   const [draft, setDraft] = useState(initial);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState("");
   const bodyRef = useRef<HTMLTextAreaElement>(null);
   const sheetRef = useRef<HTMLFormElement>(null);
   const opener = useRef<Element | null>(null);
@@ -31,11 +31,10 @@ export function Capture({ initial, thinkerList, placeholder, onSave, onClose }: 
     const d = { ...draft, title: draft.title.trim(), body: draft.body.trim() };
     if (!d.title && !d.body) return onClose();
     setBusy(true);
-    setError(false);
-    try {
-      await onSave(d);
-    } catch {
-      setError(true);
+    setError("");
+    const refused = await onSave(d).catch(() => "The note could not be saved. Check your connection and try again.");
+    if (refused) {
+      setError(refused);
       setBusy(false);
     }
   }
@@ -87,7 +86,7 @@ export function Capture({ initial, thinkerList, placeholder, onSave, onClose }: 
             {thinkerList.map((t) => <option key={t.slug} value={t.slug}>{t.name}</option>)}
           </select>
         </label>
-        {error && <p className="err" role="alert">The note could not be saved. Check your connection and try again.</p>}
+        {error && <p className="err" role="alert">{error}</p>}
         <div className="row">
           <span className="hint">⌘ Enter to save · Esc to close</span>
           <button type="button" className="link" onClick={onClose}>Cancel</button>

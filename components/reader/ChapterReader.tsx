@@ -3,7 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
-import { SignInButton, useAuth } from "@clerk/nextjs";
+import { useAuth } from "@clerk/nextjs";
+import SignInButton from "@/components/auth/SignInButton";
 import { ALargeSmall, ArrowLeft, Copy, Highlighter, List, Maximize2, Minimize2, NotebookPen, Trash2, X } from "lucide-react";
 import type { ReaderChapterRef } from "@/lib/types";
 import { readingTime } from "@/lib/reading-time";
@@ -291,17 +292,17 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       say("Highlighted. Your highlights are listed in the contents.");
       return;
     }
-    try {
-      await createNote({
-        title: `${book.title}, ${chapter.title}`.slice(0, 200),
-        body: `> ${h.text}\n\n${thinker.name}, ${book.title}, ${chapter.title}`,
-        thinker: thinker.slug,
-      });
+    const res = await createNote({
+      title: `${book.title}, ${chapter.title}`.slice(0, 200),
+      body: `> ${h.text}\n\n${thinker.name}, ${book.title}, ${chapter.title}`,
+      thinker: thinker.slug,
+    }).catch(() => null);
+    if (res?.ok) {
       say("Saved to My Notes, with the book as its source.", "notes");
-    } catch {
-      saveHighlights(thinker.slug, book.slug, [...list, { ...h, note: false }]);
-      say("Couldn’t save to My Notes just now. The passage is still highlighted.");
+      return;
     }
+    saveHighlights(thinker.slug, book.slug, [...list, { ...h, note: false }]);
+    say(`${res ? res.error : "Couldn’t save to My Notes just now."} The passage is still highlighted.`);
   };
   const remove = () => {
     if (!selected?.existing) return;
@@ -615,9 +616,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
             <span>{toast.text}</span>
             {toast.kind === "notes" && <Link href="/my-notes">Open My Notes</Link>}
             {toast.kind === "signin" && (
-              <SignInButton mode="modal">
-                <button type="button">Sign in</button>
-              </SignInButton>
+              <SignInButton>Sign in</SignInButton>
             )}
           </>
         )}

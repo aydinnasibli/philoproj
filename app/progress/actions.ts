@@ -3,7 +3,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { and, asc, eq, inArray, sql } from "drizzle-orm";
 import { db, t } from "@/db";
-import { checkRateLimit, readLimit } from "@/lib/rateLimit";
+import { checkRateLimit, RateLimitError, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 
 export async function trackPhilosopherView(philosopherId: string, slug: string): Promise<void> {
@@ -13,7 +13,12 @@ export async function trackPhilosopherView(philosopherId: string, slug: string):
   if (!userId) return;
   if (!isUuid(philosopherId) || typeof slug !== "string" || slug.length === 0 || slug.length > 200) return;
 
-  await checkRateLimit(`${userId}:trackView`, 120, 60, { failOpen: true });
+  try {
+    await checkRateLimit(`${userId}:trackView`, 120, 60, { failOpen: true });
+  } catch (err) {
+    if (err instanceof RateLimitError) return;
+    throw err;
+  }
 
   try {
     await db
@@ -65,7 +70,7 @@ export async function markStepComplete(
   pathSlug: string,
   stepIndex: number,
   totalSteps: number,
-): Promise<{ completed: true }> {
+): Promise<{ completed: boolean }> {
   if (typeof pathSlug !== "string" || pathSlug.trim().length === 0 || pathSlug.length > 200) {
     throw new Error("Invalid pathSlug");
   }
@@ -73,7 +78,13 @@ export async function markStepComplete(
   if (!Number.isInteger(stepIndex) || stepIndex < 0 || stepIndex >= totalSteps) throw new Error("Invalid stepIndex");
 
   const userId = await requireUser();
-  await checkRateLimit(`${userId}:markStep`, 60, 60, { failOpen: true });
+  try {
+    await checkRateLimit(`${userId}:markStep`, 60, 60, { failOpen: true });
+  } catch (err) {
+    // Only scripts get here; the step is simply left unmarked.
+    if (err instanceof RateLimitError) return { completed: false };
+    throw err;
+  }
 
   const path = await getPathStepIds(pathSlug);
   if (!path) throw new Error("Path not found");

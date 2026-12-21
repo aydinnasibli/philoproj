@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { SignInButton } from "@clerk/nextjs";
+import SignInButton from "@/components/auth/SignInButton";
 import { useCallback, useEffect, useMemo, useState, useTransition } from "react";
 import { createNote, deleteNote } from "@/app/my-notes/actions";
 import type { Note, NoteThinker } from "./types";
@@ -74,9 +74,7 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
           <p>Write as you read. Each note is kept with the thinker it is about, with room in the margin for second thoughts.</p>
         </header>
         <div className="mn-acts">
-          <SignInButton mode="modal">
-            <button type="button" className="ink">Sign in to write</button>
-          </SignInButton>
+          <SignInButton className="ink">Sign in to write</SignInButton>
           <Link className="ghost" href="/philosophers">Browse the thinkers</Link>
         </div>
       </div>
@@ -96,8 +94,10 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
     }
   }
 
-  async function saveDraft(d: Draft) {
-    const saved = await createNote(d);
+  async function saveDraft(d: Draft): Promise<string | void> {
+    const res = await createNote(d);
+    if (!res.ok) return res.error;
+    const saved = res.data;
     setNotes((p) => [saved, ...p]);
     closeDraft();
     open(saved.id);
@@ -109,11 +109,10 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
     setNotes((p) => p.filter((n) => n.id !== gone.id));
     close();
     startTransition(async () => {
-      try {
-        await deleteNote(gone.id);
-      } catch {
+      const res = await deleteNote(gone.id).catch(() => null);
+      if (!res?.ok) {
         setNotes((p) => [gone, ...p]);
-        setFailed(`“${gone.title || "Untitled"}” could not be deleted. It is back in your notes.`);
+        setFailed(`“${gone.title || "Untitled"}” could not be deleted. It is back in your notes.${res ? ` ${res.error}` : ""}`);
         setTimeout(() => setFailed(""), 5000);
       }
     });

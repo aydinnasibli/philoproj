@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState, type ReactNode } from "react";
-import { SignInButton, useClerk, useReverification, useUser } from "@clerk/nextjs";
+import { useClerk, useReverification, useSession, useUser } from "@clerk/nextjs";
+import { isReverificationCancelledError } from "@clerk/nextjs/errors";
+import SignInButton from "@/components/auth/SignInButton";
 import { eyebrow, ghostButton, solidButton } from "@/components/home/parts";
 import { deleteMyAccount, exportMyData } from "@/app/profile/actions";
 
@@ -57,9 +59,7 @@ export default function ProfileClient({ stats }: { stats: ProfileStats | null })
           <p className="mt-5 mb-0 max-w-[48ch] font-serif text-[clamp(17px,1.35vw,20px)] leading-[1.55] text-zinc-700 dark:text-stone-300">
             Sign in to keep notes, track the thinkers and paths you have read, and talk with a philosopher.
           </p>
-          <SignInButton mode="modal">
-            <button type="button" className={`${solidButton} mt-8 cursor-pointer border-0`}>Sign in</button>
-          </SignInButton>
+          <SignInButton className={`${solidButton} mt-8 cursor-pointer border-0`}>Sign in</SignInButton>
         </div>
       </div>
     );
@@ -272,26 +272,47 @@ function SignInInfo() {
 
 function PasswordForm() {
   const { user } = useUser();
+  const { session } = useSession();
   const [current, setCurrent] = useState("");
   const [next, setNext] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
-  // Clerk asks the user to confirm who they are again when the session is old.
-  const updatePassword = useReverification((p: { currentPassword: string; newPassword: string }) =>
-    user?.updatePassword({ ...p, signOutOfOtherSessions: true }),
+  const currentRef = useRef("");
+  const reverifyError = useRef<string | null>(null);
+  // When the session is old Clerk wants the user to confirm who they are again. Instead of Clerk's own
+  // dialog, the current password they just typed does that.
+  const updatePassword = useReverification(
+    (p: { currentPassword: string; newPassword: string }) => user?.updatePassword({ ...p, signOutOfOtherSessions: true }),
+    {
+      onNeedsReverification: async ({ complete, cancel, level }) => {
+        reverifyError.current = null;
+        try {
+          const started = await session?.startVerification({ level: level ?? "first_factor" });
+          if (started?.status === "needs_first_factor") {
+            const done = await session?.attemptFirstFactorVerification({ strategy: "password", password: currentRef.current });
+            if (done?.status === "complete") return complete();
+          }
+          reverifyError.current = "We couldn’t confirm it’s you. Sign out, sign in again, then change your password.";
+        } catch (err) {
+          reverifyError.current = clerkMessage(err);
+        }
+        cancel();
+      },
+    },
   );
 
   async function save(e: FormEvent) {
     e.preventDefault();
     setBusy(true);
     setMsg(null);
+    currentRef.current = current;
     try {
       await updatePassword({ currentPassword: current, newPassword: next });
       setCurrent("");
       setNext("");
       setMsg({ ok: true, text: "Password changed. Other devices have been signed out." });
     } catch (err) {
-      setMsg({ ok: false, text: clerkMessage(err) });
+      setMsg({ ok: false, text: isReverificationCancelledError(err) ? (reverifyError.current ?? clerkMessage(err)) : clerkMessage(err) });
     } finally {
       setBusy(false);
     }
@@ -306,10 +327,11 @@ function PasswordForm() {
       </div>
       <div>
         <label htmlFor="pw-new" className={label}>New password</label>
-        <input id="pw-new" type="password" className={input} value={next} minLength={8} autoComplete="new-password" onChange={(e) => setNext(e.target.value)} />
+        <input id="pw-new" type="password" className={input} value={next} minLength={15} autoComplete="new-password" aria-describedby="pw-new-hint" onChange={(e) => setNext(e.target.value)} />
+        <p id="pw-new-hint" className="mt-1.5 mb-0 font-sans text-[13px] text-zinc-500 dark:text-stone-400">At least 15 characters.</p>
       </div>
       <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button type="submit" disabled={!current || next.length < 8 || busy} className={`${ghostButton} cursor-pointer disabled:cursor-default disabled:opacity-40`}>
+        <button type="submit" disabled={!current || next.length < 15 || busy} className={`${ghostButton} cursor-pointer disabled:cursor-default disabled:opacity-40`}>
           {busy ? "Changing…" : "Change password"}
         </button>
         <Status msg={msg} />

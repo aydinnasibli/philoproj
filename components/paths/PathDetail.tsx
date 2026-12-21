@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, useTransition } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { SignInButton } from "@clerk/nextjs";
+import SignInButton from "@/components/auth/SignInButton";
 import type { LearningPathFull } from "@/lib/types";
 import { markStepComplete } from "@/app/progress/actions";
 import { recordVisit } from "@/lib/recent";
@@ -75,9 +75,8 @@ export default function PathDetail({
     if (!isAuthenticated || completed.has(i)) return;
     setCompleted((prev) => new Set(prev).add(i));
     startTransition(async () => {
-      try {
-        await markStepComplete(path.slug, i, total);
-      } catch {
+      const res = await markStepComplete(path.slug, i, total).catch(() => null);
+      if (!res?.completed) {
         setCompleted((prev) => {
           const next = new Set(prev);
           next.delete(i);
@@ -153,10 +152,8 @@ export default function PathDetail({
               {completed.size} of {total} read
             </span>
           ) : (
-            <SignInButton mode="modal">
-              <button type="button" className="max-sm:hidden flex-none min-h-11 font-sans text-[12.5px] text-slate-500 dark:text-stone-400 underline underline-offset-4 decoration-zinc-950/20 hover:text-zinc-950 dark:hover:text-stone-100 cursor-pointer whitespace-nowrap">
-                Sign in to keep your place
-              </button>
+            <SignInButton className="max-sm:hidden flex-none min-h-11 font-sans text-[12.5px] text-slate-500 dark:text-stone-400 underline underline-offset-4 decoration-zinc-950/20 hover:text-zinc-950 dark:hover:text-stone-100 cursor-pointer whitespace-nowrap">
+              Sign in to keep your place
             </SignInButton>
           )}
         </div>
