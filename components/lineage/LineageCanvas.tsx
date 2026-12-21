@@ -2,7 +2,6 @@
 /* eslint-disable react-hooks/set-state-in-effect -- imperative canvas with intentional effect-driven state */
 
 import "./LineageCanvas.css";
-import Image from "next/image";
 import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
 import { BookOpen, ChevronLeft, ChevronRight, Sparkle, Split } from "lucide-react";
@@ -10,6 +9,7 @@ import type { EraBand, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import MapPanel, { MAP_PANEL_W } from "@/components/map-panel/MapPanel";
 import ReadingOrderPanel from "./ReadingOrderPanel";
 import { getViewedPhilosopherIds } from "@/app/progress/actions";
+import Thumb from "@/components/layout/Thumb";
 
 // Loaded on demand (and prefetched when the browser is idle) instead of with the canvas.
 const QuizOverlay     = dynamic(() => import("./QuizOverlay"), { ssr: false });
@@ -1050,7 +1050,7 @@ export default function LineageCanvas({ schools, nodes, eras }: Props) {
                 >
                   <span className="absolute inset-0 rounded-full overflow-hidden grid place-items-center">
                     {b.avatarUrl
-                      ? <Image src={b.avatarUrl} alt="" fill sizes="30px" className="object-cover grayscale" />
+                      ? <Thumb src={b.avatarUrl} alt="" px={30} className="object-cover grayscale" />
                       : b.name.charAt(0)}
                   </span>
                   <span

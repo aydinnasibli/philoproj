@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { SchoolWithPhilosophers } from "@/lib/types";
 import { lifeYears, muted } from "@/components/home/parts";
 import { SchoolPlate, toRoman, type PlateSchool } from "@/components/schools/plates";
+import { headingId, textBlocks } from "@/lib/long-text";
 
 type Neighbour = { slug: string; title: string; numeral: string };
 
@@ -33,7 +34,7 @@ export default function SchoolDetail({
 }) {
   const key = new Set(school.keyThinkers.map((k) => k._id));
   const members = [...school.philosophers].sort((a, b) => (a.birthYear ?? 0) - (b.birthYear ?? 0));
-  const paragraphs = school.description.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+  const blocks = textBlocks(school.description);
 
   return (
     <div className="min-h-page page-container pb-24">
@@ -100,11 +101,17 @@ export default function SchoolDetail({
 
       <div className="grid lg:grid-cols-2 gap-x-[72px] gap-y-10 mt-16 pt-11 border-t border-zinc-950/16 dark:border-stone-100/18">
         <div>
-          {paragraphs.map((p, i) => (
-            <p key={i} className="m-0 mb-[1.1em] max-w-[66ch] font-serif text-[1.2rem] leading-[1.75] text-zinc-950 dark:text-stone-100">
-              {p}
-            </p>
-          ))}
+          {blocks.map((b, i) =>
+            b.kind === "heading" ? (
+              <h2 key={i} id={headingId(b.text)} className="m-0 mt-10 mb-4 max-w-[66ch] font-serif italic font-medium text-[1.6rem] leading-tight text-zinc-950 dark:text-stone-100">
+                {b.text}
+              </h2>
+            ) : (
+              <p key={i} className="m-0 mb-[1.1em] max-w-[66ch] font-serif text-[1.2rem] leading-[1.75] text-zinc-950 dark:text-stone-100">
+                {b.text}
+              </p>
+            ),
+          )}
         </div>
         {school.coreIdeas.length > 0 && (
           <div>

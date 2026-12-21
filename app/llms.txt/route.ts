@@ -2,6 +2,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { getEras, getLearningPaths, getLibrary, getSchoolsWithPhilosophers, getThinkerIndex } from "@/lib/content";
 import { CONTENT_TAGS } from "@/lib/content-tags";
 import { SITE_DESCRIPTION, SITE_NAME, absUrl } from "@/lib/seo";
+import { introText } from "@/lib/long-text";
 
 /* llms.txt (llmstxt.org): a plain map of the site for AI assistants and answer engines. */
 
@@ -44,7 +45,7 @@ async function buildLlmsTxt(): Promise<string> {
   if (schools.length > 0) {
     out.push("", "## Schools of thought", "");
     for (const s of schools) {
-      const about = s.tagline || s.description;
+      const about = s.tagline || introText(s.description);
       out.push(`- [${s.title}](${absUrl(`/schools/${s.slug}`)})${s.eraRange ? `, ${s.eraRange}` : ""}${about ? `: ${oneLine(about)}` : ""}`);
     }
   }

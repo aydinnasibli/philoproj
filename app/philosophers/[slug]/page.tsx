@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, sameAs, social, webPage } from "@/lib/seo";
+import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
 import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
 import { isLiving, lastName, shortName } from "@/lib/thinker-names";
@@ -21,6 +21,7 @@ import AskCard, { AskJump } from "@/components/profile/AskCard";
 import IdeasStepper from "@/components/profile/IdeasStepper";
 import type { PortraitCredit } from "@/db/schema";
 import "@/components/profile/thinker-page.css";
+import Thumb from "@/components/layout/Thumb";
 
 /* The thinker page ("Polished tree"): the thinker in the middle of a
  * family tree (who came before, who came after), then who was alive at the same time, then the entry as one long read (Life, Ideas, Works) between a contents list and a rail with the dialogue box and schools. */
@@ -118,7 +119,7 @@ function PortraitCreditLine({ credit }: { credit: PortraitCredit }) {
 function Face({ person, size, medal = false }: { person: Pick<PersonRef, "name" | "avatarUrl">; size: number; medal?: boolean }) {
   return (
     <span className={`face${medal && !person.avatarUrl ? " ini" : ""}`} style={{ width: size, height: size, fontSize: Math.round(size * 0.42) }}>
-      {person.avatarUrl ? <Image src={person.avatarUrl} alt="" fill sizes={`${size}px`} /> : person.name.charAt(0)}
+      {person.avatarUrl ? <Thumb src={person.avatarUrl} alt="" px={size} /> : person.name.charAt(0)}
     </span>
   );
 }
@@ -276,6 +277,7 @@ export default async function PhilosopherPage({ params }: Props) {
   const jsonLd = graph(
     webPage("ProfilePage", path, p.name, p.shortSummary, {
       dateModified: p.updatedAt,
+      author: { "@id": ORG_ID },
       mainEntity: { "@id": `${absUrl(path)}#person` },
       breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
     }),

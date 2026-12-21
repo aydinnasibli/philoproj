@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect } from "react";
 import type { SchoolWithPhilosophers } from "@/lib/types";
+import { introText } from "@/lib/long-text";
 
 interface Props {
   schoolA: SchoolWithPhilosophers | null;
@@ -116,7 +117,7 @@ function SchoolColumn({
 
       {/* Description */}
       <p className="font-serif text-[0.9375rem] leading-loose text-slate-500 dark:text-stone-400 mb-4">
-        {school.description}
+        {introText(school.description)}
       </p>
 
       {/* Core ideas */}

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import type { LibraryBook } from "@/lib/types";
@@ -8,6 +7,7 @@ import { readingTime } from "@/lib/reading-time";
 import { eyebrow, muted, yearLabel } from "@/components/home/parts";
 import { bookProgress, readPlace, subscribePlace, type ReadingPlace } from "@/components/reader/reading-place";
 import BookCover from "./BookCover";
+import Thumb from "@/components/layout/Thumb";
 
 /*
  * The Library: the books a reader has started ("On your desk"), then every book as a cover, filtered by
@@ -125,7 +125,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
                     className={`grid grid-cols-[88px_minmax(0,1fr)] gap-[18px] p-3.5 rounded-[3px] no-underline bg-stone-50/78 dark:bg-stone-900/78 border border-zinc-950/10 dark:border-stone-100/12 transition-colors duration-200 hover:border-zinc-950/25 dark:hover:border-stone-100/28 ${focusRing}`}
                   >
                     <span className="relative block aspect-[3/4] overflow-hidden rounded-[2px] bg-zinc-900">
-                      {b.thinker.avatarUrl && <Image src={b.thinker.avatarUrl} alt="" fill sizes="88px" className={`object-cover object-[50%_18%] ${muted}`} />}
+                      {b.thinker.avatarUrl && <Thumb src={b.thinker.avatarUrl} alt="" px={88} className={`object-cover object-[50%_18%] ${muted}`} />}
                     </span>
                     <span className="min-w-0">
                       <span className={`${eyebrow} block truncate text-[10px]!`}>{b.thinker.name}</span>

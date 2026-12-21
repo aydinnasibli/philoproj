@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import Thumb from "@/components/layout/Thumb";
 
 /* "Life and times" on the thinker page: every contemporary in the archive drawn as a line from birth to death,
  * packed together a few to a row, with their face where their life begins. Picking a moment in the thinker's
@@ -18,7 +18,7 @@ const years = (n: number) => `${n} year${n === 1 ? "" : "s"}`;
 function Face({ p, size }: { p: Pick<LifeSpan, "name" | "avatarUrl">; size: number }) {
   return (
     <span className="face" style={{ width: size, height: size, fontSize: Math.round(size * 0.42) }}>
-      {p.avatarUrl ? <Image src={p.avatarUrl} alt="" fill sizes={`${size}px`} /> : p.name.charAt(0)}
+      {p.avatarUrl ? <Thumb src={p.avatarUrl} alt="" px={size} /> : p.name.charAt(0)}
     </span>
   );
 }

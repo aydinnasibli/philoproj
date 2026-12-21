@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { muted, panel } from "./parts";
+import Thumb from "@/components/layout/Thumb";
 
 export type SkylineEra = {
   slug: string;
@@ -86,7 +86,7 @@ function Skyline({ eras, scaled, style }: { eras: SkylineEra[]; scaled: boolean;
                   >
                     <span className={`absolute inset-0 overflow-hidden rounded-full transition-[scale,box-shadow] duration-200 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.35] group-hover:z-10 group-hover:shadow-[0_0_0_2px_#fafaf9] dark:group-hover:shadow-[0_0_0_2px_#1c1917] group-focus-visible:scale-[1.35] ${t.avatarUrl ? "bg-zinc-900 shadow-[0_0_0_1px_rgba(9,9,11,0.1)]" : "bg-[#f1efea] dark:bg-stone-800 shadow-[inset_0_0_0_2px_#f1efea,inset_0_0_0_3px_rgba(9,9,11,0.14),0_0_0_1px_rgba(9,9,11,0.2)] dark:shadow-[inset_0_0_0_2px_#292524,inset_0_0_0_3px_rgba(250,250,249,0.14),0_0_0_1px_rgba(250,250,249,0.2)]"}`}>
                       {t.avatarUrl ? (
-                        <Image src={t.avatarUrl} alt="" fill sizes="56px" className={`object-cover object-[50%_20%] ${muted} transition-[filter] duration-300 group-hover:saturate-100`} />
+                        <Thumb src={t.avatarUrl} alt="" px={56} className={`object-cover object-[50%_20%] ${muted} transition-[filter] duration-300 group-hover:saturate-100`} />
                       ) : (
                         <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-serif italic text-[clamp(0.8rem,1.1vw,1.05rem)] text-zinc-700 dark:text-stone-300">
                           {initial(t.name)}

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import type { ReactNode } from "react";
+import Thumb from "@/components/layout/Thumb";
 
 /** A thinker's portrait in a circle, or their initial when there is none. */
 export function Face({ name, avatarUrl, size, ringed = false }: { name: string; avatarUrl?: string; size: number; ringed?: boolean }) {
@@ -13,7 +13,7 @@ export function Face({ name, avatarUrl, size, ringed = false }: { name: string; 
       }`}
     >
       {avatarUrl
-        ? <Image src={avatarUrl} alt="" fill sizes={`${size}px`} className="object-cover saturate-[.55] contrast-[1.02]" />
+        ? <Thumb src={avatarUrl} alt="" px={size} className="object-cover saturate-[.55] contrast-[1.02]" />
         : name.charAt(0)}
     </span>
   );

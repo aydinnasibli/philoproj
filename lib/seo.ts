@@ -1,4 +1,5 @@
 import { SITE_URL as BASE } from "@/lib/site";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export const SITE_NAME = "Nousophia";
 export const SITE_DESCRIPTION =
@@ -44,6 +45,11 @@ const SITE_NODES = [
     url: BASE,
     logo: { "@type": "ImageObject", url: `${BASE}/apple-icon`, width: 180, height: 180 },
     description: SITE_DESCRIPTION,
+    email: CONTACT_EMAIL,
+    contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: CONTACT_EMAIL, url: `${BASE}/contact` },
+    // How entries are made and corrected: what search engines read as the site's editorial standards.
+    publishingPrinciples: `${BASE}/about#editorial-policy`,
+    correctionsPolicy: `${BASE}/about#corrections`,
   },
   {
     "@type": "WebSite",

@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { LearningPathFull } from "@/lib/types";
 import { muted } from "@/components/home/parts";
+import Thumb from "@/components/layout/Thumb";
 
 export const LEVEL: Record<string, string> = {
   beginner: "For beginners",
@@ -29,7 +29,7 @@ export default function PathStrip({ path }: { path: LearningPathFull }) {
                 key={i}
                 className={`relative flex-none w-[84px] h-[108px] overflow-hidden rounded-t-[42px] rounded-b-[2px] shadow-[0_0_0_4px_#f5f5f4,0_0_0_5px_rgba(9,9,11,0.16)] dark:shadow-[0_0_0_4px_#1c1917,0_0_0_5px_rgba(250,250,249,0.18)] ${p.avatarUrl ? "bg-zinc-900" : "grid place-items-center bg-[#f1efea] dark:bg-stone-800 font-serif italic text-[1.8rem] text-zinc-700 dark:text-stone-300"}`}
               >
-                {p.avatarUrl ? <Image src={p.avatarUrl} alt="" fill sizes="84px" className={`object-cover object-[50%_20%] ${muted}`} /> : initial(p.name)}
+                {p.avatarUrl ? <Thumb src={p.avatarUrl} alt="" px={84} className={`object-cover object-[50%_20%] ${muted}`} /> : initial(p.name)}
               </span>
             );
           }

@@ -342,9 +342,12 @@ export default function MosaicHome({
           the description, then the counts give way. */}
       <div ref={colRef} className="group/col pointer-events-none absolute inset-y-0 left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] flex flex-col justify-between gap-6 pt-[clamp(1.25rem,7vh,5rem)] pb-[clamp(1.25rem,7vh,4rem)] spread:right-auto spread:w-[min(34rem,40vw)]">
         <div ref={headRef}>
-          <p className={`m-0 ${eyebrow}`}>Nousophia</p>
-          <h1 className="mt-[clamp(0.75rem,1.6vh,1.25rem)] mb-0 font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
-            Every face here is made of all the others
+          {/* The brand line sits inside the h1 so the page's main heading names the site, with no change to the look. */}
+          <h1 className="m-0">
+            <span className={`block ${eyebrow}`}>Nousophia</span>
+            <span className="mt-[clamp(0.75rem,1.6vh,1.25rem)] block font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
+              Every face here is made of all the others
+            </span>
           </h1>
           <p className="not-spread:hidden group-data-nodesc/col:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
             A map of the world’s philosophy: who taught whom, and what they argued about. This is {call}, set with the

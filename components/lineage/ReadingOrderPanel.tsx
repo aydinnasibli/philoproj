@@ -1,12 +1,12 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect } from "react";
 import { ArrowRight, Check, X } from "lucide-react";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
 import type { SchoolMember, SchoolWithPhilosophers } from "@/lib/types";
 import { TAKE_AWAY } from "./readingNotes";
+import Thumb from "@/components/layout/Thumb";
 
 type Props = {
   /** The school the reader wants to understand. */
@@ -118,7 +118,7 @@ export default function ReadingOrderPanel({ target, steps, viewed, onClose, onOp
                           }`}
                         >
                           <span className="relative w-6 h-6 shrink-0 rounded-full overflow-hidden grid place-items-center bg-zinc-900 dark:bg-stone-700 font-serif italic text-[11px] text-stone-50">
-                            {p.avatarUrl ? <Image src={p.avatarUrl} alt="" fill sizes="24px" className="object-cover grayscale" /> : p.name.charAt(0)}
+                            {p.avatarUrl ? <Thumb src={p.avatarUrl} alt="" px={24} className="object-cover grayscale" /> : p.name.charAt(0)}
                             {done && (
                               <span className="absolute inset-0 grid place-items-center bg-zinc-950/55">
                                 <Check size={13} strokeWidth={2.4} className="text-stone-50" aria-label="opened" />

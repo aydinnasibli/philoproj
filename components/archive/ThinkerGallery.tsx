@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, LayoutGrid, List, Search, X } from "lucide-react";
 import type { ThinkerIndexItem } from "@/lib/types";
+import Thumb from "@/components/layout/Thumb";
 
 export type GalleryEra = { slug: string; title: string; short: string; numeral: string; years: string };
 
@@ -108,7 +109,7 @@ function ThinkerRow({ t, q, eraShort }: { t: ThinkerIndexItem; q: string; eraSho
     >
       <span className="relative w-11 h-11 rounded-full overflow-hidden grid place-items-center bg-zinc-900 font-serif italic text-lg text-stone-50 shadow-[0_0_0_1px_rgba(9,9,11,0.1)]">
         {t.avatarUrl
-          ? <Image src={t.avatarUrl} alt="" fill sizes="44px" className="object-cover saturate-[.55]" />
+          ? <Thumb src={t.avatarUrl} alt="" px={44} className="object-cover saturate-[.55]" />
           : initial(t.name)}
       </span>
       <span className="min-w-0">

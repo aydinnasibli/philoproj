@@ -1,8 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { eyebrow } from "@/components/home/parts";
-
-export const CONTACT_EMAIL = "nousophia@proton.me";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export function Mail() {
   return <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
@@ -49,7 +48,9 @@ export default function LegalPage({
         </div>
 
         <p className="mt-14 mb-0 border-t border-zinc-950/10 pt-6 font-sans text-sm text-zinc-500 dark:border-stone-100/12 dark:text-stone-400">
-          See also the <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link> and the{" "}
+          See also <Link href="/about" className="underline underline-offset-4">about Nousophia</Link>,{" "}
+          <Link href="/contact" className="underline underline-offset-4">contact</Link>, the{" "}
+          <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link> and the{" "}
           <Link href="/terms" className="underline underline-offset-4">terms of use</Link>.
         </p>
       </div>

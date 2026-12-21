@@ -3,6 +3,7 @@ import type { SchoolWithPhilosophers } from "@/lib/types";
 import { lastName } from "@/lib/thinker-names";
 import { Face, ROMAN, SectionTitle, Seal, Strip, chip, ideaItem, ideaList, type StripItem } from "./parts";
 import type { PanelItem } from "./MapPanel";
+import { introParagraphs } from "@/lib/long-text";
 
 /** The school's dates as its era range gives them ("c. 300 BC – AD 200"): the start, and the end or "today". */
 function ends(eraRange: string): [string, string] {
@@ -15,7 +16,7 @@ function ends(eraRange: string): [string, string] {
 export default function SchoolView({ school, go }: { school: SchoolWithPhilosophers; go: (item: PanelItem) => void }) {
   const [storyOpen, setStoryOpen] = useState(false);
   const keyIds = new Set(school.keyThinkers.map((k) => k._id));
-  const paragraphs = school.description.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+  const paragraphs = introParagraphs(school.description);
   const [from, to] = ends(school.eraRange);
   const stillAlive = /today/i.test(to);
   // In order along the lifeline, spaced evenly: many overlap in time, and the ends carry the dates.

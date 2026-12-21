@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import Thumb from "@/components/layout/Thumb";
 
 /* Small pieces the home page's sections share. They follow the rest of the site (the Thinkers index and
  * the thinker page): grid paper showing through, italic Garamond titles, Cinzel labels, vellum panels,
@@ -48,7 +48,7 @@ export function Face({
       className={`relative block shrink-0 overflow-hidden rounded-full bg-zinc-900 shadow-[0_0_0_1px_rgba(9,9,11,0.1)] ${className}`}
       style={{ width: px, height: px }}
     >
-      <Image src={avatarUrl} alt="" fill sizes={`${px}px`} className={`object-cover object-[50%_20%] ${muted}`} />
+      <Thumb src={avatarUrl} alt="" px={px} className={`object-cover object-[50%_20%] ${muted}`} />
     </span>
   ) : (
     <span

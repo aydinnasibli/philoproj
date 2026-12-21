@@ -2,7 +2,7 @@ import { getLearningPathBySlug, getLearningPathSlugs, getSchoolsWithPhilosophers
 import { toPlate, type PlateSchool } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { absUrl, breadcrumbs, graph, metaDescription, ORG_ID, social, webPage } from "@/lib/seo";
+import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, social, webPage } from "@/lib/seo";
 import { safeJsonLd } from "@/lib/json-ld";
 import { auth } from "@clerk/nextjs/server";
 import PathDetail from "@/components/paths/PathDetail";
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = metaDescription(path.description || `Explore the "${path.title}" learning path.`);
 
   return {
-    title: path.title,
+    title: fitTitle([`${path.title}: A Guided Philosophy Reading Path`, `${path.title}: A Philosophy Reading Path`, `${path.title}: A Reading Path`, path.title]),
     description,
     alternates: { canonical: `/paths/${path.slug}` },
     ...social(path.title, description, `/paths/${path.slug}`, { type: "article", ownImage: true }),

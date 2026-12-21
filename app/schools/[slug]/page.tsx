@@ -5,6 +5,7 @@ import { toPlate, toRoman } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
+import { introText } from "@/lib/long-text";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const school = await getSchoolBySlug(slug);
   if (!school) return { title: "Not Found" };
 
-  const description = metaDescription(school.description || `Explore the ${school.title} school of philosophy.`);
+  const description = metaDescription(introText(school.description) || `Explore the ${school.title} school of philosophy.`);
 
   return {
     title: fitTitle([`${school.title}: Core Ideas and Key Thinkers`, `${school.title}: Core Ideas`, school.title]),
@@ -40,9 +41,10 @@ export default async function SchoolPage({ params }: Props) {
   const neighbour = (i: number) => (all[i] ? { slug: all[i].slug, title: all[i].title, numeral: toRoman(i + 1) } : undefined);
 
   const path = `/schools/${school.slug}`;
+  const summary = introText(school.description);
   const thinkerRef = (p: { name: string; slug: string }) => ({ "@type": "Person", name: p.name, url: absUrl(`/philosophers/${p.slug}`) });
   const jsonLd = graph(
-    webPage("WebPage", path, school.title, school.description, {
+    webPage("WebPage", path, school.title, summary, {
       breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
       mainEntity: { "@id": `${absUrl(path)}#article` },
     }),
@@ -51,7 +53,7 @@ export default async function SchoolPage({ params }: Props) {
       "@type": "Article",
       "@id": `${absUrl(path)}#article`,
       headline: school.title,
-      description: school.description || undefined,
+      description: summary || undefined,
       url: absUrl(path),
       inLanguage: "en",
       author: { "@id": ORG_ID },

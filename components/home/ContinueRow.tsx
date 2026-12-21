@@ -1,12 +1,12 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { readPlace, subscribePlace } from "@/components/reader/reading-place";
 import { readRecent, recentSnapshot, subscribeRecent } from "@/lib/recent";
 import type { LibraryBook } from "@/lib/types";
 import { eyebrow, muted, smallCaps } from "./parts";
+import Thumb from "@/components/layout/Thumb";
 
 type Face = { slug: string; avatarUrl: string };
 
@@ -92,7 +92,7 @@ export default function ContinueRow({ books, faces }: { books: LibraryBook[]; fa
               >
                 {it.avatar && (
                   <span className="relative block h-12 w-[38px] flex-none overflow-hidden rounded-[2px] bg-zinc-800 shadow-[0_0_0_1px_rgba(9,9,11,0.1)]">
-                    <Image src={it.avatar} alt="" fill sizes="38px" className={`object-cover object-[50%_20%] ${muted}`} />
+                    <Thumb src={it.avatar} alt="" px={38} className={`object-cover object-[50%_20%] ${muted}`} />
                   </span>
                 )}
                 <span className="min-w-0">

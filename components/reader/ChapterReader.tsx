@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { useAuth } from "@clerk/nextjs";
@@ -25,6 +24,7 @@ import {
   type Highlight,
   type ReaderPrefs,
 } from "./reading-place";
+import Thumb from "@/components/layout/Thumb";
 
 /*
  * A chapter in the reader, as one quiet column on plain paper. A slim bar (contents, reading settings,
@@ -528,7 +528,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       <div className="rdr-scrim" data-open={drawer ? "" : undefined} onClick={() => setDrawer(null)} aria-hidden="true" />
       <aside ref={drawerRef} id="rdr-drawer" className="rdr-drawer" data-open={drawer ? "" : undefined} aria-label={`${book.title}: contents and highlights`} inert={!drawer}>
         <div className="dh">
-          <span className="cv">{thinker.avatarUrl && <Image src={thinker.avatarUrl} alt="" fill sizes="44px" />}</span>
+          <span className="cv">{thinker.avatarUrl && <Thumb src={thinker.avatarUrl} alt="" px={44} />}</span>
           <span className="tt">
             <b>{book.title}</b>
             <small>

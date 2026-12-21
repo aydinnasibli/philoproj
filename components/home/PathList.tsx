@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { lastName } from "@/lib/thinker-names";
 import { muted, panel } from "./parts";
+import Thumb from "@/components/layout/Thumb";
 
 export type HomePath = {
   slug: string;
@@ -62,7 +62,7 @@ export default function PathList({ paths }: { paths: HomePath[] }) {
                 <span key={f.slug} data-step className="relative flex w-14 flex-col items-center gap-1.5 max-[520px]:w-auto">
                   <span className="relative block h-[50px] w-10 overflow-hidden rounded-[2px] bg-zinc-800 shadow-[0_0_0_3px_#fafaf9,0_0_0_4px_rgba(9,9,11,0.12)] max-[520px]:h-[42px] max-[520px]:w-[34px] dark:shadow-[0_0_0_3px_#1c1917,0_0_0_4px_rgba(250,250,249,0.14)]">
                     {f.avatarUrl ? (
-                      <Image src={f.avatarUrl} alt="" fill sizes="40px" className={`object-cover object-[50%_20%] ${muted}`} />
+                      <Thumb src={f.avatarUrl} alt="" px={40} className={`object-cover object-[50%_20%] ${muted}`} />
                     ) : (
                       <span className="grid size-full place-items-center bg-[#f1efea] font-serif text-xl italic text-zinc-700 dark:bg-stone-800 dark:text-stone-300">
                         {initial(f.name)}

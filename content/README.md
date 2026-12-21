@@ -15,7 +15,7 @@ The site caches content for weeks. An /admin save clears that cache; a push cann
 
 - `eras/<slug>.json` — `tradition` names the timeline the era belongs to (`Western`, `Chinese`, `Indian`…). Eras of one tradition follow each other; eras of different traditions overlap. The Lineage ruler shows only the `Western` eras.
 - `thinkers/<slug>.json` — `era` is an era slug. `taught` lists thinkers this one taught directly; `influenced` lists thinkers they influenced without teaching them. Write each link once, on the earlier thinker. `biography` is a list of paragraphs.
-- `schools/<slug>.json` — `members` in display order (`key` marks a key thinker); `ledTo` lists schools this one influenced or gave rise to.
+- `schools/<slug>.json` — `members` in display order (`key` marks a key thinker); `ledTo` lists schools this one influenced or gave rise to. `description` is a list of paragraphs; one starting `## ` is a subheading on the school's page. The paragraphs before the first subheading are the summary shown in the map panel, search results and share cards, so keep them short and self-contained.
 - `paths/<slug>.json` — `steps` in order: a thinker, a school, or a reading with `content` as a list of paragraphs. A step keeps its saved progress while it stays at the same position.
 - `books/<slug>/book.json` — a book read in the app at /philosophers/<thinker>/read/<slug>. `chapters` lists each chapter's `title` and `part` (a group in the contents, `""` for none) in reading order; `startChapter` is where the author's own text begins, after a translator's introduction. The text of chapter 1 is in `001.txt`, chapter 2 in `002.txt`, and so on, one file per entry of `chapters`.
 

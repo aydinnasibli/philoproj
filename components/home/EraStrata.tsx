@@ -1,11 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { lastName } from "@/lib/thinker-names";
 import { eyebrow, textLink } from "./parts";
 import "./strata.css";
+import Thumb from "@/components/layout/Thumb";
 
 export type StrataThinker = { slug: string; name: string; avatarUrl: string };
 export type EraStrataItem = {
@@ -244,7 +244,7 @@ export default function EraStrata({ eras }: { eras: EraStrataItem[] }) {
                           style={{ width: v.tile, height: v.tile }}
                         >
                           {t.avatarUrl ? (
-                            <Image src={t.avatarUrl} alt="" fill sizes={`${v.tile * 2}px`} />
+                            <Thumb src={t.avatarUrl} alt="" px={v.tile} />
                           ) : v.tile >= 44 ? (
                             // No portrait: the name set like a medal's legend, which reads better than a lone initial.
                             <span className="vol-name font-cinzel" style={{ fontSize: Math.max(7, Math.min(13, (v.tile * 1.5) / Math.max(5, lastName(t).length))) }}>

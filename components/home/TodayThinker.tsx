@@ -6,6 +6,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useThinkerOfDay } from "@/lib/thinker-of-day";
 import { lastName } from "@/lib/thinker-names";
 import { eyebrow, ghostButton, lifeYears, muted, smallCaps, solidButton } from "./parts";
+import Thumb from "@/components/layout/Thumb";
 
 export type TodayLink = { slug: string; name: string; avatarUrl: string; kind: "taught" | "influenced" };
 
@@ -41,7 +42,7 @@ function Tile({ t, big = false }: { t: { slug: string; name: string; avatarUrl: 
       style={{ width: w, height: h }}
     >
       {t.avatarUrl ? (
-        <Image src={t.avatarUrl} alt="" fill sizes={`${w}px`} className={`object-cover object-[50%_20%] ${muted}`} />
+        <Thumb src={t.avatarUrl} alt="" px={w} className={`object-cover object-[50%_20%] ${muted}`} />
       ) : (
         <span aria-hidden="true" className="grid size-full place-items-center bg-[#f1efea] font-serif italic text-zinc-700 dark:bg-stone-800 dark:text-stone-300" style={{ fontSize: w * 0.5 }}>
           {initial(t.name)}
