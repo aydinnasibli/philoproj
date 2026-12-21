@@ -20,12 +20,14 @@ import { safeJsonLd } from "@/lib/json-ld";
 import { graph, ORG_ID, SITE_DESCRIPTION, SITE_NAME, webPage, social } from "@/lib/seo";
 
 const DESCRIPTION = SITE_DESCRIPTION;
+const HOME_TITLE = `${SITE_NAME}: An Interactive Map of World Philosophy`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Nousophia" },
+  // The brand alone says nothing to a searcher; the title also names what the site is.
+  title: { absolute: HOME_TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/" },
-  ...social(SITE_NAME, DESCRIPTION, "/"),
+  ...social(HOME_TITLE, DESCRIPTION, "/"),
 };
 
 const homeJsonLd = graph(webPage("WebPage", "/", SITE_NAME, DESCRIPTION, { about: { "@id": ORG_ID } }));

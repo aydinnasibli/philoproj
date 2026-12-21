@@ -5,13 +5,15 @@ import Link from "next/link";
 import { getLearningPathBySlug, getLearningPaths } from "@/lib/content";
 import PathStrip from "@/components/paths/PathStrip";
 
-const DESCRIPTION = "Curated journeys through connected philosophers and schools of thought.";
+const TITLE = "Guided Reading Paths Through Philosophy";
+const DESCRIPTION =
+  "Short guided routes through philosophy: follow thinkers who answered each other, from classical China and India to Islamic thought and the West.";
 
 export const metadata: Metadata = {
-  title: "Learning Paths",
+  title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/paths" },
-  ...social("Learning Paths", DESCRIPTION, "/paths"),
+  ...social(TITLE, DESCRIPTION, "/paths"),
 };
 
 export default async function PathsPage() {

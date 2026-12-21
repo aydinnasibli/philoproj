@@ -5,13 +5,15 @@ import { getLibrary } from "@/lib/content";
 import { readingTime } from "@/lib/reading-time";
 import LibraryCatalogue from "@/components/library/LibraryCatalogue";
 
-const description = "Complete works of philosophy to read here, chapter by chapter, in public-domain translations.";
+const TITLE = "Read Classic Philosophy Books Free Online";
+const description =
+  "Read classic works of philosophy free and in full: Plato, Confucius, the Dhammapada, Machiavelli, Kant and more, in public-domain translations.";
 
 export const metadata: Metadata = {
-  title: "The Library",
+  title: TITLE,
   description,
   alternates: { canonical: "/library" },
-  ...social("The Library", description, "/library"),
+  ...social(TITLE, description, "/library"),
 };
 
 export default async function LibraryPage() {

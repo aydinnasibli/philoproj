@@ -6,7 +6,7 @@ import { toPlate } from "@/components/schools/plates";
 import { MAIN_TRADITION } from "@/lib/types";
 import { safeJsonLd } from "@/lib/json-ld";
 
-const TITLE = "Schools of Thought";
+const TITLE = "Schools of Philosophy: The Major Traditions";
 const DESCRIPTION =
   "The great philosophical traditions of the world: from Stoicism, Confucianism and Buddhism to Existentialism and Analytic Philosophy.";
 

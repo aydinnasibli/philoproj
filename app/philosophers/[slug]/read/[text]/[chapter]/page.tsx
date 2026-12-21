@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { absUrl, breadcrumbs, graph, social, webPage } from "@/lib/seo";
+import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, social, webPage } from "@/lib/seo";
 import { safeJsonLd } from "@/lib/json-ld";
 import { getChapterParams, getReaderChapter, getReaderText } from "@/lib/content";
 import ChapterText from "@/components/reader/ChapterText";
@@ -24,10 +24,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [book, ch] = await Promise.all([getReaderText(slug, text), getReaderChapter(slug, text, toPosition(chapter))]);
   if (!book || !ch) return { title: "Not Found" };
   const title = `${ch.title} · ${book.title}`;
-  const description = `${ch.title} of ${book.title} by ${book.thinker.name}${book.translator ? `, translated by ${book.translator}` : ""}. Free to read.`;
+  // The chapter's own opening makes each chapter's description different from its siblings'.
+  const opening = ch.body
+    .split(/\n\s*\n/)
+    .find((b) => b.trim() && !/^(## |\^ |\| )/.test(b))
+    ?.replace(/^> /gm, "")
+    .replace(/_/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  const description = metaDescription(`${ch.title} of ${book.title} by ${book.thinker.name}, free to read: ${opening ?? ""}`);
   const path = `/philosophers/${slug}/read/${text}/${ch.position}`;
   return {
-    title,
+    title: fitTitle([`${ch.title} · ${book.title} by ${book.thinker.name}`, title]),
     description,
     alternates: { canonical: path },
     ...social(title, description, path, { type: "book", image: `/philosophers/${slug}/read/${text}/opengraph-image` }),

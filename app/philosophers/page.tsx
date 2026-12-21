@@ -5,7 +5,7 @@ import { safeJsonLd } from "@/lib/json-ld";
 import { SITE_URL as BASE } from "@/lib/site";
 import { breadcrumbs, graph, webPage, social } from "@/lib/seo";
 
-const TITLE = "Philosophers";
+const TITLE = "List of Philosophers by Era and Tradition";
 const DESCRIPTION =
   "Every thinker in the world’s philosophical traditions, era by era — from Thales and Confucius to Wittgenstein.";
 

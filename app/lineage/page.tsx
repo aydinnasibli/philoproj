@@ -5,9 +5,9 @@ import { getEras, getLineageNodes, getSchoolsWithPhilosophers } from "@/lib/cont
 import LineageCanvasErrorBoundary from "@/components/lineage/LineageCanvasErrorBoundary";
 import { MAIN_TRADITION } from "@/lib/types";
 
-const TITLE = "Lineage";
+const TITLE = "Timeline of Philosophy: Schools and Thinkers";
 const DESCRIPTION =
-  "Trace the living lineage of philosophical thought — from the Socratic method and Confucianism through Rationalism, Empiricism, and Existentialism to Analytic Philosophy.";
+  "A timeline of philosophy: every school of thought from the Milesians and Confucius to Existentialism and Analytic Philosophy, and who led to whom.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 export default async function LineagePage() {
   const [schools, eras, nodes] = await Promise.all([getSchoolsWithPhilosophers(), getEras(), getLineageNodes()]);
   // The ruler's era bands follow one another, so only one tradition's eras can label it.
-  const jsonLd = collectionPage("/lineage", TITLE, DESCRIPTION, schools.map((s) => [s.title, `/schools/${s.slug}`]));
+  const jsonLd = collectionPage("/lineage", TITLE, DESCRIPTION, schools.map((s) => [s.title, `/schools/${s.slug}`]), "Lineage");
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
