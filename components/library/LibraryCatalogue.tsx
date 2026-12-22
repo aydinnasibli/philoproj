@@ -26,6 +26,13 @@ type Sort = "old" | "short" | "az";
 
 const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300";
 const bookHref = (b: LibraryBook) => `/philosophers/${b.thinker.slug}/read/${b.slug}`;
+/** The years a group's dated books cover ("399 BC — 369 BC"); empty when none is dated. */
+const yearSpan = (books: LibraryBook[]) => {
+  const years = books.map((b) => b.year).filter((y) => y !== 0);
+  if (years.length === 0) return "";
+  const [first, last] = [Math.min(...years), Math.max(...years)];
+  return first === last ? yearLabel(first) : `${yearLabel(first)} — ${yearLabel(last)}`;
+};
 const sortTitle = (t: string) => t.replace(/^(The|An|A) /, "");
 
 function SectionHead({ numeral, title, id }: { numeral: string; title: string; id: string }) {
@@ -80,12 +87,10 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
   const shown = books.filter((b) => fits(b.wordCount));
   const sorted =
     sort === "old" ? shown : [...shown].sort(sort === "short" ? (a, b) => a.wordCount - b.wordCount : (a, b) => sortTitle(a.title).localeCompare(sortTitle(b.title)));
-  const eras: { era: string; books: LibraryBook[] }[] = [];
-  for (const b of sorted) {
-    const last = eras.at(-1);
-    if (last && last.era === b.era) last.books.push(b);
-    else eras.push({ era: b.era, books: [b] });
-  }
+  // Neighbouring eras overlap in time, so an era's books are not always next to each other in date order.
+  const byEra = new Map<string, LibraryBook[]>();
+  for (const b of sorted) byEra.set(b.era, [...(byEra.get(b.era) ?? []), b]);
+  const eras = [...byEra].map(([era, inEra]) => ({ era, books: inEra, span: yearSpan(inEra) }));
 
   const cover = (b: LibraryBook) => {
     const f = progress(b);
@@ -205,8 +210,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
                 {g.era}
                 <small className="block mt-1.5 font-sans not-italic font-normal text-[12.5px] text-slate-500 dark:text-stone-400">
                   {g.books.length} {g.books.length === 1 ? "book" : "books"}
-                  {g.books[0].year ? ` · ${yearLabel(g.books[0].year)}` : ""}
-                  {g.books.length > 1 && g.books.at(-1)!.year ? ` — ${yearLabel(g.books.at(-1)!.year)}` : ""}
+                  {g.span && ` · ${g.span}`}
                 </small>
               </h3>
               <ul className={grid}>{g.books.map(cover)}</ul>
