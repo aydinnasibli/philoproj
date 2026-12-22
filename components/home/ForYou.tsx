@@ -11,9 +11,11 @@ import { eyebrow, muted, textLink } from "./parts";
 
 const DAY = 86_400_000;
 /** A passage comes back once it has had time to be forgotten. */
-const OLD_ENOUGH = 14 * DAY;
+const OLD_ENOUGH = 3 * DAY;
 
 function ago(ms: number): string {
+  const days = Math.floor(ms / DAY);
+  if (days < 14) return `${days} days ago`;
   const weeks = Math.floor(ms / (7 * DAY));
   if (weeks < 9) return `${weeks} weeks ago`;
   const months = Math.floor(ms / (30.4 * DAY));
@@ -32,7 +34,7 @@ function passageOfDay(books: LibraryBook[]) {
   return book ? { h, book, when: ago(now - h.at) } : null;
 }
 
-/* Drawn from what the reader has read here: books linked to the last one, and a passage they marked weeks ago.
+/* Drawn from what the reader has read here: books linked to the last one, and a passage they marked days or months ago.
  * A first visit shows nothing. */
 export default function ForYou({ books, after }: { books: LibraryBook[]; after: Record<string, Suggestion[]> }) {
   const { isSignedIn } = useAuth();
@@ -95,7 +97,7 @@ export default function ForYou({ books, after }: { books: LibraryBook[]; after: 
               &ldquo;{passage.h.text}&rdquo;
             </blockquote>
             <figcaption className="mt-3 font-sans text-[13px] text-slate-600 dark:text-stone-400">
-              {passage.book.thinker.name}, {passage.book.title}
+              {passage.book.author}, {passage.book.title}
             </figcaption>
             <div className="flex flex-wrap gap-x-6">
               <Link href={`/philosophers/${passage.h.thinker}/read/${passage.h.book}/${passage.h.position}#passage-${passage.h.block}`} className={textLink}>

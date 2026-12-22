@@ -7,7 +7,7 @@ import LibraryCatalogue from "@/components/library/LibraryCatalogue";
 
 const TITLE = "Read Classic Philosophy Books Free Online";
 const description =
-  "Read classic works of philosophy free and in full: Plato, Confucius, the Dhammapada, Machiavelli, Kant and more, in public-domain translations.";
+  "Read classic works of philosophy free: Plato, Confucius, the Dhammapada, Machiavelli, Kant and more, in public-domain translations.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 export default async function LibraryPage() {
   const books = await getLibrary();
   const words = books.reduce((n, b) => n + b.wordCount, 0);
-  const jsonLd = collectionPage("/library", "The Library", description, books.map((b) => [`${b.title} by ${b.thinker.name}`, `/philosophers/${b.thinker.slug}/read/${b.slug}`]));
+  const jsonLd = collectionPage("/library", "The Library", description, books.map((b) => [`${b.title} by ${b.author}`, `/philosophers/${b.thinker.slug}/read/${b.slug}`]));
 
   return (
     <div className="min-h-page page-container pt-[clamp(32px,6vh,72px)] pb-24">
@@ -31,7 +31,7 @@ export default async function LibraryPage() {
             The Library
           </h1>
           <p className="m-0 font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.55] text-zinc-700 dark:text-stone-300 max-w-[56ch]">
-            The books you can read here in full, in public-domain translations. Pick by the time you have: an evening, a week, or a long read.
+            The books you can read here, in public-domain translations; a few are selections or single volumes, and say so. Pick by the time you have: an evening, a week, or a long read.
           </p>
         </div>
         {books.length > 0 && (

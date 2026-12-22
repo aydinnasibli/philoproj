@@ -1,11 +1,12 @@
 import { useMemo } from "react";
+import type { LinkNature } from "@/db/schema";
 import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import { lastName, shortName } from "@/lib/thinker-names";
 import { Face, SectionTitle, Strip, chip, lifeLabel, yearLabel, type StripItem } from "./parts";
 import type { PanelItem } from "./MapPanel";
 
 type Rel = "teacher" | "influence" | "student" | "influenced";
-type Tie = { node: LineageNode; rel: Rel; strong: boolean };
+type Tie = { node: LineageNode; rel: Rel; strong: boolean; nature?: LinkNature };
 
 const STRENGTH = { strong: 0, medium: 1, weak: 2 } as const;
 
@@ -16,7 +17,7 @@ function buildTies(node: LineageNode, byId: Map<string, LineageNode>, all: Linea
       .sort((a, b) => STRENGTH[a.strength] - STRENGTH[b.strength])
       .flatMap((l) => {
         const n = byId.get(l.id);
-        return n ? [{ node: n, rel, strong: l.strength === "strong" }] : [];
+        return n ? [{ node: n, rel, strong: l.strength === "strong", nature: l.nature }] : [];
       });
   const teachers = pick(node.mentors ?? [], "teacher");
   const students = pick(node.students ?? [], "student");
@@ -24,10 +25,10 @@ function buildTies(node: LineageNode, byId: Map<string, LineageNode>, all: Linea
   const shapedAll = all
     .flatMap((o) => {
       const l = o._id !== node._id && !taken.has(o._id) ? (o.influences ?? []).find((x) => x.id === node._id) : undefined;
-      return l ? [{ node: o, rel: "influenced" as const, strong: l.strength === "strong", s: STRENGTH[l.strength] }] : [];
+      return l ? [{ node: o, rel: "influenced" as const, strong: l.strength === "strong", nature: l.nature, s: STRENGTH[l.strength] }] : [];
     })
     .sort((a, b) => a.s - b.s)
-    .map(({ node: n, rel, strong }) => ({ node: n, rel, strong }));
+    .map(({ node: n, rel, strong, nature }) => ({ node: n, rel, strong, nature }));
   // A mutual influence (Sartre ↔ de Beauvoir) is listed once, running from the older thinker to the younger.
   const mutual = new Set(shapedAll.map((t) => t.node._id));
   const drewOn = pick(node.influences ?? [], "influence").filter(
@@ -95,7 +96,7 @@ export default function ThinkerView({ node, nodes, byId, schools, go }: {
         {node.eraTitle && <div className="mb-1 font-cinzel text-[10px] tracking-[0.18em] uppercase text-zinc-500 dark:text-stone-400">{node.eraTitle}</div>}
         <h2 className="m-0 font-serif italic font-medium text-[40px] leading-none tracking-[-0.02em] text-zinc-950 dark:text-stone-100">{shortName(node)}</h2>
         <div className="mt-1.5 font-sans text-[12.5px] tracking-[0.06em] text-zinc-600 dark:text-stone-400">
-          {lifeLabel(node.birthYear, node.deathYear)}{node.coreBranch ? ` · ${node.coreBranch}` : ""}
+          {lifeLabel(node.birthYear, node.deathYear, node.circa)}{node.coreBranch ? ` · ${node.coreBranch}` : ""}
         </div>
       </div>
 
@@ -134,9 +135,13 @@ export default function ThinkerView({ node, nodes, byId, schools, go }: {
       )}
 
       {group("Taught by", ties.teachers)}
-      {group("Drew on", ties.drewOn)}
+      {group("Drew on", ties.drewOn.filter((t) => !t.nature))}
+      {group("Argued against", ties.drewOn.filter((t) => t.nature === "critic"))}
+      {group("Perhaps drew on", ties.drewOn.filter((t) => t.nature === "disputed"))}
       {group("Taught", ties.students)}
-      {group("Influenced", ties.shaped)}
+      {group("Influenced", ties.shaped.filter((t) => !t.nature))}
+      {group("Answered by critics", ties.shaped.filter((t) => t.nature === "critic"))}
+      {group("Perhaps influenced", ties.shaped.filter((t) => t.nature === "disputed"))}
       {before.length + after.length === 0 && (
         <p className="mt-3.5 mb-0 font-serif text-[17.5px] leading-[1.6] text-zinc-700 dark:text-stone-300">No connections on the map yet.</p>
       )}

@@ -1,3 +1,4 @@
+import type { Circa } from "@/db/schema";
 import type { ReactNode } from "react";
 import Thumb from "@/components/layout/Thumb";
 
@@ -51,8 +52,9 @@ export const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X
 
 export const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
 
-export function lifeLabel(b?: number, d?: number): string {
+export function lifeLabel(b?: number, d?: number, circa: Circa = ""): string {
   if (b == null) return "";
+  if (circa && d != null) return `c. ${lifeLabel(b, d).replace(" – ", circa === "both" ? " – c. " : " – ")}`;
   if (d == null) return `born ${yearLabel(b)}`;
   if (b < 0 && d < 0) return `${-b} – ${-d} BC`;
   if (b < 0) return `${-b} BC – AD ${d}`;

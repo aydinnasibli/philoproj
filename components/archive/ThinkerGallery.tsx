@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, LayoutGrid, List, Search, X } from "lucide-react";
 import type { ThinkerIndexItem } from "@/lib/types";
+import { found } from "@/lib/find";
+import { lifeYears } from "@/components/home/parts";
 import Thumb from "@/components/layout/Thumb";
 
 export type GalleryEra = { slug: string; title: string; short: string; numeral: string; years: string };
@@ -15,8 +17,6 @@ type View = "grid" | "list";
 
 /* ── Formatting ── */
 
-const year = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
-const lifespan = (b: number, d: number) => (b && d ? `${year(b)} — ${year(d)}` : b ? `Born ${year(b)}` : "");
 const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const initial = (name: string) => name.replace(/^The\s+/, "").trim().charAt(0);
@@ -83,7 +83,7 @@ function ThinkerCard({ t, q, eraShort, priority }: { t: ThinkerIndexItem; q: str
           {highlight(t.name, q)}
         </h3>
         <p className="m-0 mt-[5px] font-sans text-[12px] sm:text-[12.5px] tracking-[0.01em] text-slate-500 dark:text-stone-400">
-          {lifespan(t.birthYear, t.deathYear)}
+          {lifeYears(t.birthYear, t.deathYear, t.circa)}
         </p>
         {t.hookQuote && (
           <p className="m-0 mt-3 font-serif text-[clamp(14.5px,1.05vw,16px)] leading-[1.38] text-zinc-700 dark:text-stone-300 line-clamp-2">
@@ -115,7 +115,7 @@ function ThinkerRow({ t, q, eraShort }: { t: ThinkerIndexItem; q: string; eraSho
       <span className="min-w-0">
         <b className="block font-serif italic font-medium text-[19px] leading-[1.15] text-zinc-950 dark:text-stone-100">{highlight(t.name, q)}</b>
         <small className="block mt-[3px] font-sans text-xs text-slate-500 dark:text-stone-400">
-          {lifespan(t.birthYear, t.deathYear)}
+          {lifeYears(t.birthYear, t.deathYear, t.circa)}
           {eraShort && ` · ${eraShort}`}
         </small>
       </span>
@@ -249,7 +249,7 @@ export default function ThinkerGallery({ thinkers, eras }: Props) {
     () =>
       thinkers.filter(
         (t) =>
-          (!query || [t.name, t.coreBranch, t.hookQuote].some((f) => f && fold(f).includes(fold(query)))) &&
+          (!query || found(query, t.name, ...t.otherNames, t.coreBranch, t.hookQuote, t.shortSummary)) &&
           (!branch || t.coreBranch === branch),
       ),
     [thinkers, query, branch],

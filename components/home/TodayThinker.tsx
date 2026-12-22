@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useThinkerOfDay } from "@/lib/thinker-of-day";
 import { lastName } from "@/lib/thinker-names";
+import type { Circa } from "@/db/schema";
 import { eyebrow, ghostButton, lifeYears, muted, smallCaps, solidButton } from "./parts";
 import Thumb from "@/components/layout/Thumb";
 
@@ -18,6 +19,7 @@ export type TodayItem = {
   shortSummary: string;
   birthYear: number;
   deathYear: number;
+  circa: Circa;
   eraTitle: string;
   coreBranch: string;
   /** Who taught or influenced them, strongest and oldest first. */
@@ -226,7 +228,7 @@ export default function TodayThinker({ thinkers, numeral }: { thinkers: TodayIte
                   {t.name}
                 </p>
                 <p className="mt-3 mb-0 flex flex-wrap items-center gap-x-3.5 gap-y-1 font-sans text-[13.5px] text-slate-500 dark:text-stone-400">
-                  <span>{lifeYears(t.birthYear, t.deathYear)}</span>
+                  <span>{lifeYears(t.birthYear, t.deathYear, t.circa)}</span>
                   {t.eraTitle && <span className="font-cinzel text-[10.5px] uppercase tracking-[0.16em]">{t.eraTitle}</span>}
                   {t.coreBranch && <span className={smallCaps}>{t.coreBranch}</span>}
                 </p>

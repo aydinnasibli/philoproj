@@ -50,6 +50,9 @@ export type PortraitCredit = { author: string; license: string; licenseUrl?: str
 export type ImportantWork = { title: string; year: number; synopsis: string; excerpt?: string; url?: string; text?: string };
 /** No longer read: these now live on the works (see ImportantWork). Kept until the column is dropped. */
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
+/** Which of a thinker's dates are approximate. */
+export type Circa = "" | "birth" | "both";
+export type LinkNature = "" | "critic" | "disputed";
 export type Marginalium = { id: string; text: string; createdAt: number };
 export type CustomTag = { name: string; color: string };
 /** How the reader likes a book set. The app checks the values when it reads them (see reading-place.ts). */
@@ -83,6 +86,10 @@ export const philosophers = pgTable(
     /** Negative = BC. */
     birthYear: integer(),
     deathYear: integer(),
+    /** Which life dates are approximate and shown with "c.". */
+    circa: text().$type<Circa>().notNull().default(""),
+    /** Other spellings and names people search by ("Ibn Rushd" for Averroes). */
+    otherNames: jsonb().$type<string[]>().notNull().default([]),
     hookQuote: text().notNull().default(""),
     coreBranch: text().notNull().default(""),
     /** Position on the network canvas, 0–100 (%). */
@@ -119,6 +126,8 @@ export const texts = pgTable(
       .references(() => philosophers.id, { onDelete: "cascade" }),
     slug: text().notNull(),
     title: text().notNull(),
+    /** Who wrote it, when that is not the thinker it is kept under (Plato's Apology, under Socrates). */
+    author: text().notNull().default(""),
     /** "Benjamin Jowett"; empty when the book was written in English. */
     translator: text().notNull().default(""),
     /** Where the text was taken from, for the credit line: "Project Gutenberg" and the book's page there. */
@@ -168,6 +177,8 @@ export const philosopherLinks = pgTable(
       .references(() => philosophers.id, { onDelete: "cascade" }),
     type: philosopherLinkType().notNull(),
     strength: linkStrength().notNull().default("strong"),
+    /** "critic": the later thinker argued against the earlier one; "disputed": scholars doubt the link. */
+    nature: text().$type<LinkNature>().notNull().default(""),
   },
   (t) => [
     primaryKey({ columns: [t.sourceId, t.targetId, t.type] }),

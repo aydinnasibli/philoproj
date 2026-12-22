@@ -9,7 +9,7 @@ export type YearInPhilosophy = {
   year: number;
   /** Years with something to show, newest first (always including this one). */
   years: number[];
-  finished: { slug: string; title: string; thinker: Person }[];
+  finished: { slug: string; title: string; author: string; thinker: Person }[];
   booksOpened: number;
   thinkers: number;
   eras: { title: string; tradition: string; thinkers: number }[];
@@ -105,7 +105,7 @@ export async function getYear(userId: string, wanted?: number): Promise<YearInPh
       .flatMap((b) => {
         const known = library.find((l) => l.slug === b.book && l.thinker.slug === b.thinker);
         const thinker = person(b.thinker);
-        return known && thinker ? [{ slug: b.book, title: known.title, thinker }] : [];
+        return known && thinker ? [{ slug: b.book, title: known.title, author: known.author, thinker }] : [];
       }),
     booksOpened: read.length,
     thinkers: met.size,

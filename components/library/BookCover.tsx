@@ -6,12 +6,15 @@ const initial = (name: string) => name.trim().charAt(0).toUpperCase();
 /** A book's cover: the author's portrait with a paper label carrying the title and the author. */
 export default function BookCover({
   title,
+  author,
   thinker,
   sizes,
   lift = true,
   className = "",
 }: {
   title: string;
+  /** Named on the label; the portrait is the thinker the book is kept under. */
+  author: string;
   thinker: { name: string; avatarUrl: string };
   sizes: string;
   /** Rise on hover of the nearest `group` (a link around the cover). */
@@ -41,7 +44,7 @@ export default function BookCover({
       )}
       <div className="absolute inset-x-[7%] bottom-[6%] rounded-[2px] bg-stone-50 dark:bg-stone-900 px-[clamp(0.6rem,1vw,0.9rem)] py-[clamp(0.6rem,1vw,0.85rem)]">
         <p className="m-0 font-serif italic font-medium text-[clamp(0.98rem,1.25vw,1.2rem)] leading-[1.12] text-zinc-950 dark:text-stone-100 [text-wrap:balance]">{title}</p>
-        <p className="mt-1.5 mb-0 font-cinzel text-[0.62rem] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400 truncate">{thinker.name}</p>
+        <p className="mt-1.5 mb-0 font-cinzel text-[0.62rem] tracking-[0.14em] uppercase text-slate-500 dark:text-stone-400 truncate">{author}</p>
       </div>
     </div>
   );

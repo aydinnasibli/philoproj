@@ -5,8 +5,13 @@ import { useAuth } from "@clerk/nextjs";
 import { UserRound } from "lucide-react";
 import { getMyThinkers } from "@/app/progress/actions";
 import SignInButton from "@/components/auth/SignInButton";
+import { storedBooks } from "@/components/reader/reading-place";
+import { readRecent } from "@/lib/recent";
 
-type State = { status: "off" | "loading" | "failed" | "invite" } | { status: "on"; slugs: string[] };
+type State = { status: "off" | "loading" | "failed" } | { status: "on"; slugs: string[] };
+
+/** The thinkers this browser has seen opened or read, for a reader without an account. */
+const hereOnly = () => [...readRecent().filter((v) => v.kind === "thinker").map((v) => v.slug), ...storedBooks().map((b) => b.split("/")[0])];
 
 /** "My map": lights up the thinkers the reader has opened, read or written about. */
 export function useMyMap(nodes: { slug: string }[]) {
@@ -15,7 +20,7 @@ export function useMyMap(nodes: { slug: string }[]) {
 
   const toggle = useCallback(() => {
     if (state.status !== "off") return setState({ status: "off" });
-    if (!isSignedIn) return setState({ status: "invite" });
+    if (!isSignedIn) return setState({ status: "on", slugs: hereOnly() });
     setState({ status: "loading" });
     getMyThinkers()
       .catch(() => null)
@@ -23,8 +28,7 @@ export function useMyMap(nodes: { slug: string }[]) {
       .then((slugs) => setState((now) => (now.status !== "loading" ? now : slugs ? { status: "on", slugs } : { status: "failed" })));
   }, [state.status, isSignedIn]);
 
-  // Signing in from the invitation answers it; signing out takes the map away.
-  const status = (state.status === "invite" && isSignedIn) || (state.status === "on" && !isSignedIn) ? "off" : state.status;
+  const { status } = state;
   const slugs = status === "on" && state.status === "on" ? state.slugs : null;
   const known = useMemo(() => {
     const mine = new Set(slugs);
@@ -32,6 +36,7 @@ export function useMyMap(nodes: { slug: string }[]) {
   }, [slugs, nodes]);
   return {
     status,
+    signedIn: !!isSignedIn,
     toggle,
     count: known.size,
     total: nodes.length,
@@ -72,13 +77,13 @@ export function MyMapStatus({ map, className = "" }: { map: MyMap; className?: s
       {map.status === "failed" && "Your map couldn’t be loaded. Try again in a moment."}
       {map.status === "on" &&
         (map.count > 0
-          ? `${map.count} of ${map.total} thinkers are on your map: the ones you have opened, read or written about.`
+          ? <>{map.count} of {map.total} thinkers are on your map<span className="max-md:hidden">: the ones you have opened, read or written about</span>.</>
           : "Nobody is on your map yet. Open a thinker or read a book, and they light up here.")}
-      {map.status === "invite" && (
+      {map.status === "on" && !map.signedIn && (
         <>
-          Sign in to light up the thinkers you have opened, read and written about.
+          {" "}It is kept in this browser only.
           <SignInButton className="mt-1 flex min-h-11 cursor-pointer items-center border-0 bg-transparent p-0 font-sans text-[13px] not-italic underline underline-offset-4">
-            Sign in
+            Sign in to keep it
           </SignInButton>
         </>
       )}

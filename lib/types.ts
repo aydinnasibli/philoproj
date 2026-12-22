@@ -1,6 +1,6 @@
-import type { PortraitCredit } from "@/db/schema";
+import type { Circa, LinkNature, PortraitCredit } from "@/db/schema";
 
-export type InfluenceLink = { id: string; strength: "strong" | "medium" | "weak" };
+export type InfluenceLink = { id: string; strength: "strong" | "medium" | "weak"; nature?: LinkNature };
 
 export type PhilosopherNode = {
   _id: string;
@@ -24,6 +24,7 @@ export type PhilosopherListItem = {
   coreBranch: string;
   birthYear: number;
   deathYear: number;
+  circa: Circa;
   avatarUrl: string;
   eraTitle: string;
   eraId: string;
@@ -31,7 +32,7 @@ export type PhilosopherListItem = {
   shortSummary: string;
 };
 
-export type ThinkerIndexItem = PhilosopherListItem & { eraSlug: string; connections: number };
+export type ThinkerIndexItem = PhilosopherListItem & { eraSlug: string; connections: number; otherNames: string[] };
 
 export type EraWithPhilosophers = {
   _id: string;
@@ -56,6 +57,7 @@ export type FullPhilosopher = {
   coreBranch: string;
   birthYear: number;
   deathYear: number;
+  circa: Circa;
   hookQuote: string;
   shortSummary: string;
   fullBiography: string;
@@ -96,6 +98,10 @@ export type ThinkerWork = {
 export type LibraryBook = {
   slug: string;
   title: string;
+  /** Who wrote it: usually the thinker it is kept under. */
+  author: string;
+  /** Other names of the thinker it is kept under, to search by. */
+  otherNames: string[];
   year: number;
   /** Words in the author's own text (from `startPosition` on). */
   wordCount: number;
@@ -115,6 +121,8 @@ export type LibraryBook = {
 export type ReaderText = {
   slug: string;
   title: string;
+  /** Who wrote it: usually the thinker it is kept under. */
+  author: string;
   translator: string;
   sourceName: string;
   sourceUrl: string;
@@ -140,15 +148,20 @@ export type PersonRef = {
   coreBranch: string;
   birthYear?: number;
   deathYear?: number;
+  circa?: Circa;
+  /** How the link to the thinker whose page it is stands, when it is more than influence. */
+  nature?: LinkNature;
 };
 
 export type LineageNode = PhilosopherNode & {
+  otherNames: string[];
   eraId: string;
   eraTitle: string;
   eraSlug: string;
   eraDescription: string;
   birthYear: number;
   deathYear: number;
+  circa: Circa;
 };
 
 export type SchoolWithPhilosophers = {
@@ -181,6 +194,7 @@ export type SchoolMember = {
   coreBranch: string;
   birthYear?: number;
   deathYear?: number;
+  circa?: Circa;
 };
 
 /** An era as a span of time (used for the bands and labels on the Lineage time ruler). */
@@ -200,6 +214,7 @@ export type LearningPathStep = {
     hookQuote: string;
     birthYear?: number;
     deathYear?: number;
+    circa?: Circa;
   };
   school?: { _id: string; title: string; slug: string };
   readingContent?: string;

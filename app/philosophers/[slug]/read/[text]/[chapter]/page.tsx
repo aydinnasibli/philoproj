@@ -33,10 +33,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .replace(/_/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  const description = metaDescription(`${ch.title} of ${book.title} by ${book.thinker.name}, free to read: ${opening ?? ""}`);
+  const description = metaDescription(`${ch.title} of ${book.title} by ${book.author}, free to read: ${opening ?? ""}`);
   const path = `/philosophers/${slug}/read/${text}/${ch.position}`;
   return {
-    title: fitTitle([`${ch.title} · ${book.title} by ${book.thinker.name}`, title]),
+    title: fitTitle([`${ch.title} · ${book.title} by ${book.author}`, title]),
     description,
     alternates: { canonical: path },
     ...social(title, description, path, { type: "book", image: `/philosophers/${slug}/read/${text}/opengraph-image` }),
@@ -57,7 +57,7 @@ export default async function ChapterPage({ params }: Props) {
   const bookPath = `/philosophers/${slug}/read/${text}`;
   const path = `${bookPath}/${ch.position}`;
   const jsonLd = graph(
-    webPage("WebPage", path, `${ch.title} · ${book.title}`, `${ch.title} of ${book.title} by ${book.thinker.name}`, {
+    webPage("WebPage", path, `${ch.title} · ${book.title}`, `${ch.title} of ${book.title} by ${book.author}`, {
       breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
     }),
     {
@@ -71,7 +71,7 @@ export default async function ChapterPage({ params }: Props) {
         "@id": `${absUrl(bookPath)}#book`,
         name: book.title,
         url: absUrl(bookPath),
-        author: { "@type": "Person", name: book.thinker.name, url: absUrl(`/philosophers/${slug}`) },
+        author: { "@type": "Person", name: book.author, ...(book.author === book.thinker.name && { url: absUrl(`/philosophers/${slug}`) }) },
       },
     },
     {

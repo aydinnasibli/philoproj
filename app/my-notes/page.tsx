@@ -29,7 +29,7 @@ export default async function MyNotesPage({ searchParams }: {
     slug: p.slug,
     name: p.name,
     call: lastName(p),
-    years: lifeYears(p.birthYear, p.deathYear),
+    years: lifeYears(p.birthYear, p.deathYear, p.circa),
     avatarUrl: p.avatarUrl,
     quote: p.hookQuote,
   }));

@@ -118,9 +118,11 @@ export default function QuizOverlay({ onClose, onResult }: Props) {
       {/* Close */}
       <button
         onClick={onClose}
-        className="fixed top-[60px] md:top-8 right-9 bg-transparent border-none font-sans text-xs tracking-widest uppercase cursor-pointer px-2.5 py-1.5 transition-colors duration-200 text-zinc-950/22 dark:text-stone-100/22 hover:text-zinc-950/60 dark:hover:text-stone-100/60"
+        aria-label="Close"
+        className="fixed top-[52px] md:top-5 right-2 md:right-9 z-10 min-h-11 min-w-11 bg-transparent border-none font-sans text-xs tracking-widest uppercase cursor-pointer px-2.5 transition-colors duration-200 text-zinc-600 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100"
       >
-        esc
+        <span className="touch:hidden">esc</span>
+        <span className="hidden touch:inline">Close</span>
       </button>
 
       <div className="w-full max-w-[640px] px-4 md:px-12 pt-[72px] md:pt-[60px] pb-10 md:pb-[60px] relative">

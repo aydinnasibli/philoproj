@@ -26,7 +26,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   }
 
   const lifespan = p.birthYear
-    ? `${formatYear(p.birthYear)} – ${p.deathYear ? formatYear(p.deathYear) : "present"}`
+    ? `${p.circa ? "c. " : ""}${formatYear(p.birthYear)} – ${p.circa === "both" ? "c. " : ""}${p.deathYear ? formatYear(p.deathYear) : "present"}`
     : "";
 
   return new ImageResponse(

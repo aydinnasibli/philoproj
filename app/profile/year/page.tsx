@@ -100,7 +100,7 @@ export default async function YearPage({ searchParams }: { searchParams: Promise
                 {y.finished.map((b) => (
                   <li key={`${b.thinker.slug}/${b.slug}`} className="min-w-0 max-w-[230px]">
                     <Link href={`/philosophers/${b.thinker.slug}/read/${b.slug}`} className="group block rounded-[2px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300">
-                      <BookCover title={b.title} thinker={b.thinker} sizes="(min-width: 640px) 230px, 45vw" />
+                      <BookCover title={b.title} author={b.author} thinker={b.thinker} sizes="(min-width: 640px) 230px, 45vw" />
                     </Link>
                   </li>
                 ))}

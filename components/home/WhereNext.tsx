@@ -207,7 +207,7 @@ export default function WhereNext({ thinkers, opening }: { thinkers: ThreadThink
             >
               {now.name}
             </p>
-            <p className="mt-1.5 mb-0 font-sans text-[13.5px] text-slate-500 dark:text-stone-400">{lifeYears(now.birthYear, now.deathYear)}</p>
+            <p className="mt-1.5 mb-0 font-sans text-[13.5px] text-slate-500 dark:text-stone-400">{lifeYears(now.birthYear, now.deathYear, now.circa)}</p>
           </div>
 
           {now.next.length > 0 ? (
@@ -241,7 +241,7 @@ export default function WhereNext({ thinkers, opening }: { thinkers: ThreadThink
                         </span>
                         <span className="mt-1 block font-sans text-[13px] leading-[1.4] text-slate-500 dark:text-stone-400">
                           {taught ? "taught by" : "influenced by"} {now.name}
-                          <span className="hidden sm:block">{lifeYears(t.birthYear, t.deathYear)}</span>
+                          <span className="hidden sm:block">{lifeYears(t.birthYear, t.deathYear, t.circa)}</span>
                         </span>
                       </span>
                     </button>

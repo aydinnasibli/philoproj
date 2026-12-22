@@ -2,17 +2,20 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import type { Circa } from "@/db/schema";
 import Thumb from "@/components/layout/Thumb";
 
 /* "Life and times" on the thinker page: every contemporary in the archive drawn as a line from birth to death,
  * packed together a few to a row, with their face where their life begins. Picking a moment in the thinker's
  * life (birth, a work, death) drops a line through that year and brings forward whoever was alive then. */
 
-export type LifeSpan = { slug: string; name: string; label: string; avatarUrl: string; birth: number; death: number };
+export type LifeSpan = { slug: string; name: string; label: string; avatarUrl: string; birth: number; death: number; circa: Circa };
 type Ev = { year: number; label: string };
 
 const fmtYear = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
-const life = (b: number, d: number) => `${fmtYear(b)} – ${fmtYear(d)}`;
+const life = (p: Pick<LifeSpan, "birth" | "death" | "circa">) => `${p.circa ? "c. " : ""}${fmtYear(p.birth)} – ${p.circa === "both" ? "c. " : ""}${fmtYear(p.death)}`;
+/** "aged 20", or "about 20" when the birth is a guess. */
+const aged = (p: Pick<LifeSpan, "birth" | "circa">, y: number) => `${p.circa ? "about " : ""}${y - p.birth}`;
 const years = (n: number) => `${n} year${n === 1 ? "" : "s"}`;
 
 function Face({ p, size }: { p: Pick<LifeSpan, "name" | "avatarUrl">; size: number }) {
@@ -51,8 +54,7 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
     el.scrollTo({ left: river.offsetLeft + (river.offsetWidth * x) / 100 - el.clientWidth / 2, behavior: reduce ? "auto" : "smooth" });
   }, [x]);
 
-  const age = y - self.birth;
-  const kicker = k === 0 ? `${call} is born` : k === events.length - 1 ? `${call} dies, aged ${age}` : `${call} is ${age}`;
+  const kicker = k === 0 ? `${call} is born` : k === events.length - 1 ? `${call} dies, aged ${aged(self, y)}` : `${call} is ${aged(self, y)}`;
   const alive = peers.filter((p) => p.birth <= y && p.death >= y).length;
 
   if (!peers.length) {
@@ -79,7 +81,7 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
       ends[row] = Math.max(r, l + MIN);
       const on = p.birth <= y && p.death >= y;
       const status = on
-        ? y === p.birth ? "born this year" : y === p.death ? "dies this year" : `aged ${y - p.birth}`
+        ? y === p.birth ? "born this year" : y === p.death ? "dies this year" : `aged ${aged(p, y)}`
         : p.death < y ? `died ${years(y - p.death)} before` : `born ${years(p.birth - y)} later`;
       return { p, l, w: r - l, row, on, status, self: p.slug === self.slug, clip: p.birth < Y0, clipr: p.death > Y1 };
     });
@@ -125,8 +127,8 @@ export default function LifeTimeline({ self, call, peers, events, allBC }: { sel
                 >
                   <Face p={p} size={40} />
                   <b>{p.label}</b>
-                  <small>{on ? (y === p.birth ? "born" : y === p.death ? "dies" : `${y - p.birth}`) : life(p.birth, p.death)}</small>
-                  <span className="sr-only">, {life(p.birth, p.death)}, {status} in {fmtYear(y)}</span>
+                  <small>{on ? (y === p.birth ? "born" : y === p.death ? "dies" : `${p.circa ? "c. " : ""}${y - p.birth}`) : life(p)}</small>
+                  <span className="sr-only">, {life(p)}, {status} in {fmtYear(y)}</span>
                 </Link>
               </li>
             ))}

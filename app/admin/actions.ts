@@ -161,12 +161,22 @@ export async function savePhilosopher(input: PhilosopherInput): Promise<ActionRe
       previousSlug = prev.slug;
     }
 
+    // The form does not show what a link is like (a critic, a doubted link), so it is carried over.
+    const natures = existingId
+      ? await db
+          .select()
+          .from(t.philosopherLinks)
+          .where(or(eq(t.philosopherLinks.sourceId, id), eq(t.philosopherLinks.targetId, id)))
+      : [];
+    const natureOf = new Map(natures.map((l) => [`${l.sourceId}:${l.targetId}:${l.type}`, l.nature]));
+    const kept = links.map((l) => ({ ...l, nature: natureOf.get(`${l.sourceId}:${l.targetId}:${l.type}`) ?? ("" as const) }));
+
     await runBatch([
       existingId
         ? db.update(t.philosophers).set(values).where(eq(t.philosophers.id, id))
         : db.insert(t.philosophers).values({ id, ...values }),
       db.delete(t.philosopherLinks).where(or(eq(t.philosopherLinks.sourceId, id), eq(t.philosopherLinks.targetId, id))),
-      ...(links.length > 0 ? [db.insert(t.philosopherLinks).values(links)] : []),
+      ...(kept.length > 0 ? [db.insert(t.philosopherLinks).values(kept)] : []),
     ]);
   } catch (err) {
     return dbError(err, "admin: save philosopher");

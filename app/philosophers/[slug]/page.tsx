@@ -6,11 +6,12 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { absUrl, breadcrumbs, fitTitle, graph, isoYear, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
-import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare, PenLine } from "lucide-react";
+import { ArrowRight, BookOpen, ExternalLink, Globe, MessageSquare } from "lucide-react";
 import type { FullPhilosopher, PersonRef } from "@/lib/types";
 import { isLiving, lastName, shortName } from "@/lib/thinker-names";
 import { readingTime } from "@/lib/reading-time";
 import ViewTracker from "@/components/profile/ViewTracker";
+import AddNote from "@/components/profile/AddNote";
 import ShareButton from "@/components/profile/ShareButton";
 import SourceExcerpt from "@/components/profile/SourceExcerpt";
 import LineageTree from "@/components/profile/LineageTree";
@@ -19,7 +20,8 @@ import ThinkerContents from "@/components/profile/ThinkerContents";
 import WorksPages from "@/components/profile/WorksPages";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
 import IdeasStepper from "@/components/profile/IdeasStepper";
-import type { PortraitCredit } from "@/db/schema";
+import type { Circa, PortraitCredit } from "@/db/schema";
+import { lifeYears } from "@/components/home/parts";
 import "@/components/profile/thinker-page.css";
 import Thumb from "@/components/layout/Thumb";
 
@@ -50,9 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 /* ── Formatting ── */
 
 
-/** "428 BC", "1033 AD": the year format used across the app. */
-const year = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
-const lifespan = (b?: number, d?: number) => (b && d ? `${year(b)} — ${year(d)}` : b ? `Born ${year(b)}` : "");
+const lifespan = (t: { birthYear?: number; deathYear?: number; circa?: Circa }) => lifeYears(t.birthYear ?? 0, t.deathYear ?? 0, t.circa);
 /** "570–399 BC", "384 BC – 430 AD", "1596–1804": the span a row of thinkers covers. */
 function fmtSpan(a: number, b: number): string {
   if (a < 0 && b < 0) return `${-a}–${-b} BC`;
@@ -75,6 +75,9 @@ function sourceHost(url: string): string {
 type Kind = "m-in" | "in" | "m-out" | "out";
 type Branch = { person: PersonRef; kind: Kind };
 const REL: Record<Kind, string> = { "m-in": "Teacher", in: "Drew on", "m-out": "Student", out: "Shaped" };
+/** What the tile says when the link is more than influence, for someone before the thinker and after. */
+const NATURE = { critic: { in: "Argued against", out: "Critic" }, disputed: { in: "Perhaps drew on", out: "Perhaps shaped" } } as const;
+const relation = ({ person, kind }: Branch) => (person.nature && (kind === "in" || kind === "out") ? NATURE[person.nature][kind] : REL[kind]);
 const born = (x: PersonRef) => x.birthYear ?? 0;
 
 /** Everyone before the thinker (teachers, influences) and after (students, those they shaped), oldest first.
@@ -159,8 +162,8 @@ function Tile({ person, kind }: Branch) {
       <Face person={person} size={taught ? 68 : 52} medal />
       <span className="tx">
         <b>{shortName(person)}</b>
-        <small>{lifespan(person.birthYear, person.deathYear)}</small>
-        <span className="rel"><Glyph dashed={!taught} />{REL[kind]}</span>
+        <small>{lifespan(person)}</small>
+        <span className="rel"><Glyph dashed={!taught} />{relation({ person, kind })}</span>
       </span>
     </Link>
   );
@@ -196,8 +199,8 @@ export default async function PhilosopherPage({ params }: Props) {
 
   // Life and times: everyone alive at the same time, oldest first, and the events of this life.
   const known = p.birthYear !== 0 && p.deathYear !== 0;
-  const span = (x: { slug: string; name: string; avatarUrl: string; birthYear: number; deathYear: number }): LifeSpan =>
-    ({ slug: x.slug, name: x.name, label: shortName(x), avatarUrl: x.avatarUrl, birth: x.birthYear, death: x.deathYear });
+  const span = (x: { slug: string; name: string; avatarUrl: string; birthYear: number; deathYear: number; circa: Circa }): LifeSpan =>
+    ({ slug: x.slug, name: x.name, label: shortName(x), avatarUrl: x.avatarUrl, birth: x.birthYear, death: x.deathYear, circa: x.circa });
   const peers = known
     ? everyone
         .filter((o) => o.slug !== p.slug && o.birthYear && o.deathYear && o.birthYear <= p.deathYear && o.deathYear >= p.birthYear)
@@ -267,7 +270,7 @@ export default async function PhilosopherPage({ params }: Props) {
                         Read it here
                       </Link>
                       <span className="via">
-                        Full text{w.read.translator ? `, translated by ${w.read.translator}` : ""} · about {readingTime(w.read.words)}
+                        {w.read.translator ? `Translated by ${w.read.translator} · about ` : "About "} {readingTime(w.read.words)}
                       </span>
                     </div>
                   ) : (
@@ -285,7 +288,7 @@ export default async function PhilosopherPage({ params }: Props) {
               ),
             }))}
           />
-          {readable && <p className="panel-note">Full texts are public-domain translations from Project Gutenberg.</p>}
+          {readable && <p className="panel-note">The texts to read here are public-domain editions from Project Gutenberg and Wikisource.</p>}
         </>
       ),
     });
@@ -368,11 +371,12 @@ export default async function PhilosopherPage({ params }: Props) {
             {p.avatarUrl && p.portraitCredit && <PortraitCreditLine credit={p.portraitCredit} />}
             <h1 id="pname" className={p.name.length > 14 ? "long" : undefined}>{p.name}</h1>
             <p className="tp-quiet">
-              {lifespan(p.birthYear, p.deathYear) && <span>{lifespan(p.birthYear, p.deathYear)}</span>}
-              {lifespan(p.birthYear, p.deathYear) && p.coreBranch && <i className="sep" aria-hidden="true" />}
+              {lifespan(p) && <span>{lifespan(p)}</span>}
+              {lifespan(p) && p.coreBranch && <i className="sep" aria-hidden="true" />}
               {p.coreBranch && <Link href={`/philosophers?branch=${encodeURIComponent(p.coreBranch)}`}>{p.coreBranch}</Link>}
             </p>
             {p.hookQuote && <blockquote className="tp-q"><p>&ldquo;{p.hookQuote}&rdquo;</p></blockquote>}
+            {p.shortSummary && <p className="tp-who">{p.shortSummary}</p>}
             <div className="tp-acts">
               {!isLiving(p) && (
                 <AskJump className="btn primary">
@@ -380,10 +384,7 @@ export default async function PhilosopherPage({ params }: Props) {
                   Ask {call} a question
                 </AskJump>
               )}
-              <Link className="btn ghost" href={`/my-notes?about=${encodeURIComponent(p.slug)}`}>
-                <PenLine size={16} strokeWidth={1.6} aria-hidden="true" />
-                Add a note
-              </Link>
+              <AddNote slug={p.slug} name={shortName(p)} />
               <ShareButton slug={p.slug} name={p.name} className="btn ghost" />
               <Link className="btn ghost" href={`/network?thinker=${encodeURIComponent(p.slug)}`}>
                 <Globe size={16} strokeWidth={1.6} aria-hidden="true" />

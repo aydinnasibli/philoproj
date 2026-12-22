@@ -37,7 +37,7 @@ export default function Bookshelf({ books }: { books: LibraryBook[] }) {
             href={`/philosophers/${b.thinker.slug}/read/${b.slug}`}
             className="group block rounded-[2px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:focus-visible:outline-stone-100"
           >
-            <BookCover title={b.title} thinker={b.thinker} sizes="(min-width: 1024px) 18vw, (min-width: 640px) 30vw, 45vw" />
+            <BookCover title={b.title} author={b.author} thinker={b.thinker} sizes="(min-width: 1024px) 18vw, (min-width: 640px) 30vw, 45vw" />
             <p className="mt-3 mb-0 font-sans text-[12.5px] text-slate-500 dark:text-stone-400">
               {[b.year ? yearLabel(b.year) : "", b.wordCount ? `about ${readingTime(b.wordCount)}` : ""].filter(Boolean).join(", ")}
             </p>

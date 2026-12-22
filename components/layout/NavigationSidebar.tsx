@@ -89,7 +89,7 @@ const NAV_ITEMS = [
   { href: "/lineage", label: "Lineage", hint: "How schools grew from each other", Icon: LineageGlyph },
   { href: "/schools", label: "Schools", hint: "The great traditions", Icon: SchoolsGlyph },
   { href: "/philosophers", label: "Thinkers", hint: "Every portrait, by era", Icon: ThinkersGlyph },
-  { href: "/library", label: "Library", hint: "Books to read in full", Icon: LibraryGlyph },
+  { href: "/library", label: "Library", hint: "Classic books to read here", Icon: LibraryGlyph },
   { href: "/paths", label: "Paths", hint: "Guided reading routes", Icon: PathsGlyph },
   { href: "/my-notes", label: "My Notes", hint: "What you have written", Icon: NotesGlyph },
   { href: "/dialogue", label: "Dialogue", hint: "Talk with a philosopher", Icon: DialogueGlyph },
@@ -284,8 +284,10 @@ export default function NavigationSidebar() {
   );
 }
 
-const MOBILE_PRIMARY = NAV_ITEMS.slice(0, 5);
-const MOBILE_OVERFLOW = NAV_ITEMS.slice(5);
+// On a phone the pages to read from come first; the wide family tree and the schools wait under More.
+const MOBILE_FIRST: readonly string[] = ["/", "/network", "/philosophers", "/library", "/paths"];
+const MOBILE_PRIMARY = NAV_ITEMS.filter(({ href }) => MOBILE_FIRST.includes(href));
+const MOBILE_OVERFLOW = NAV_ITEMS.filter(({ href }) => !MOBILE_FIRST.includes(href));
 
 function MobileBottomNav({ segment }: { segment: string | null }) {
   const pathname = usePathname();

@@ -107,6 +107,7 @@ export default async function HomePage() {
       shortSummary: n.shortSummary,
       birthYear: n.birthYear,
       deathYear: n.deathYear,
+      circa: n.circa,
       eraTitle: n.eraTitle,
       coreBranch: n.coreBranch,
       learnedFrom: toLinks([
@@ -171,6 +172,7 @@ export default async function HomePage() {
         }
         links={[
           { href: "/network", label: "Walk the spiral" },
+          { href: "#next-title", label: "Follow a thread" },
           { href: "/lineage", label: "See who taught whom" },
           { href: "/philosophers", label: `All ${nodes.length} thinkers` },
         ]}

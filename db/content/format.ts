@@ -32,7 +32,11 @@ export const eraFile = z.strictObject({
   description: z.string().max(5000),
 });
 
-const link = z.strictObject({ thinker: slug, strength });
+const taughtLink = z.strictObject({ thinker: slug, strength });
+const influenceLink = taughtLink.extend({
+  /** "critic": they argued against this thinker; "disputed": scholars doubt the link. */
+  nature: z.enum(["critic", "disputed"]).optional(),
+});
 
 export const workFile = z.strictObject({
   title: z.string().trim().min(1).max(300),
@@ -68,6 +72,10 @@ export const thinkerFile = z.strictObject({
   /** Negative = BC. */
   birthYear: year,
   deathYear: year,
+  /** Approximate dates, shown with "c.": the birth, or both. */
+  circa: z.enum(["birth", "both"]).optional(),
+  /** Other spellings and names people search by. */
+  otherNames: z.array(z.string().trim().min(1).max(100)).max(12).optional(),
   coreBranch: z.string().max(100),
   hookQuote: z.string().max(500),
   shortSummary: z.string().max(2000),
@@ -79,9 +87,9 @@ export const thinkerFile = z.strictObject({
   wikidataId,
   wikipediaUrl,
   /** Thinkers this one taught directly. */
-  taught: z.array(link),
+  taught: z.array(taughtLink),
   /** Thinkers this one influenced without teaching them. */
-  influenced: z.array(link),
+  influenced: z.array(influenceLink),
   keyTakeaways: z.array(z.string().trim().min(1).max(500)).max(30),
   biography: paragraphs(50_000),
   importantWorks: z.array(workFile).max(50),
@@ -136,6 +144,8 @@ export const bookFile = z.strictObject({
   /** The thinker whose book it is; the reader lives at /philosophers/<thinker>/read/<slug>. */
   thinker: slug,
   title: z.string().trim().min(1).max(300),
+  /** Who wrote it, when that is not the thinker it is kept under. */
+  author: z.string().trim().min(1).max(200).optional(),
   /** Empty when the book was written in English. */
   translator: z.string().max(200),
   /** Where the text was taken from, for the credit line. */

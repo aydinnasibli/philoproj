@@ -67,7 +67,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
       const outgoing = (type: "mentorship" | "influence") =>
         links
           .filter((l) => l.sourceId === p.id && l.type === type)
-          .map((l) => ({ thinker: thinkerSlug.get(l.targetId)!, strength: l.strength }));
+          .map((l) => ({ thinker: thinkerSlug.get(l.targetId)!, strength: l.strength, ...(l.nature && { nature: l.nature }) }));
       return canonical("thinkers", {
         slug: p.slug,
         name: p.name,
@@ -75,6 +75,8 @@ export async function snapshot(db: Db): Promise<Snapshot> {
         era: p.eraId ? eraSlug.get(p.eraId) ?? null : null,
         birthYear: p.birthYear,
         deathYear: p.deathYear,
+        ...(p.circa && { circa: p.circa }),
+        ...(p.otherNames.length > 0 && { otherNames: p.otherNames }),
         coreBranch: p.coreBranch,
         hookQuote: p.hookQuote,
         shortSummary: p.shortSummary,
@@ -159,7 +161,7 @@ export function diff(files: Content, db: Content): Diff {
         continue;
       }
       const after = canonical(kind, item) as Record<string, unknown>;
-      const fields = Object.keys(after).filter((k) => JSON.stringify(after[k]) !== JSON.stringify(before[k]));
+      const fields = [...new Set([...Object.keys(before), ...Object.keys(after)])].filter((k) => JSON.stringify(after[k]) !== JSON.stringify(before[k]));
       if (fields.length) result.changed.push({ slug: item.slug, fields });
       else result.same++;
     }
@@ -210,6 +212,8 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       eraId: c.era ? id("eras", c.era) : null,
       birthYear: c.birthYear,
       deathYear: c.deathYear,
+      circa: c.circa ?? ("" as const),
+      otherNames: c.otherNames ?? [],
       hookQuote: c.hookQuote,
       coreBranch: c.coreBranch,
       networkX: c.networkX,
@@ -228,7 +232,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
     const links = [
       ...c.taught.map((l) => ({ ...l, type: "mentorship" as const })),
       ...c.influenced.map((l) => ({ ...l, type: "influence" as const })),
-    ].map((l) => ({ sourceId: thinkerId, targetId: id("thinkers", l.thinker), type: l.type, strength: l.strength }));
+    ].map((l) => ({ sourceId: thinkerId, targetId: id("thinkers", l.thinker), type: l.type, strength: l.strength, nature: ("nature" in l && l.nature) || ("" as const) }));
     if (links.length) later.push(db.insert(t.philosopherLinks).values(links));
   }
 
@@ -336,6 +340,7 @@ const md5 = (s: string) => createHash("md5").update(s, "utf8").digest("hex");
 type BookState = {
   thinker: string;
   title: string;
+  author: string;
   translator: string;
   sourceName: string;
   sourceUrl: string;
@@ -347,6 +352,7 @@ export type BookSnapshot = { books: Map<string, BookState>; ids: Map<string, str
 const stateOf = (b: Book): BookState => ({
   thinker: b.thinker,
   title: b.title,
+  author: b.author ?? "",
   translator: b.translator,
   sourceName: b.sourceName,
   sourceUrl: b.sourceUrl,
@@ -363,6 +369,7 @@ export async function snapshotBooks(db: Db): Promise<BookSnapshot> {
         slug: t.texts.slug,
         thinker: t.philosophers.slug,
         title: t.texts.title,
+        author: t.texts.author,
         translator: t.texts.translator,
         sourceName: t.texts.sourceName,
         sourceUrl: t.texts.sourceUrl,
@@ -380,6 +387,7 @@ export async function snapshotBooks(db: Db): Promise<BookSnapshot> {
     books.set(x.slug, {
       thinker: x.thinker,
       title: x.title,
+      author: x.author,
       translator: x.translator,
       sourceName: x.sourceName,
       sourceUrl: x.sourceUrl,
@@ -442,6 +450,7 @@ export async function applyBooks(db: Db, files: Book[], snap: BookSnapshot, d: B
       philosopherId: thinkers.get(book.thinker)!,
       slug: book.slug,
       title: book.title,
+      author: book.author ?? "",
       translator: book.translator,
       sourceName: book.sourceName,
       sourceUrl: book.sourceUrl,

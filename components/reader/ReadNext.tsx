@@ -23,7 +23,7 @@ export default function ReadNext({ title, suggestions }: { title: string; sugges
                 <b>{s.title}</b>
                 <span>{s.reason}</span>
                 <small>
-                  {s.thinker.name} · {readingTime(s.wordCount)}
+                  {s.author} · {readingTime(s.wordCount)}
                 </small>
               </span>
             </Link>

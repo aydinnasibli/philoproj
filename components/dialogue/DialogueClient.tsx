@@ -278,42 +278,34 @@ export default function DialogueClient({
 
   if (!isAuthenticated) {
     return (
-      <div className="relative flex h-page items-center justify-center flex-col gap-5 text-center p-10 bg-stone-100 dark:bg-stone-900 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 flex flex-col justify-center gap-5 px-6 md:px-24 opacity-[0.07] blur-[2px] select-none"
-        >
-          <div className="flex justify-end">
-            <div className="max-w-[40ch] rounded-2xl bg-zinc-900 dark:bg-stone-200 px-5 py-3 text-left font-sans text-sm text-stone-100 dark:text-zinc-900">
-              What does it mean to live a good life?
-            </div>
-          </div>
-          <div className="flex justify-start">
-            <div className="max-w-[52ch] rounded-2xl border border-stone-300 dark:border-stone-700 px-5 py-3 text-left font-serif italic text-base text-zinc-900 dark:text-stone-100">
-              The unexamined life is not worth living. Virtue, not pleasure, is the soul&apos;s truest harmony — and harmony is its own reward.
-            </div>
-          </div>
-          <div className="flex justify-end">
-            <div className="max-w-[40ch] rounded-2xl bg-zinc-900 dark:bg-stone-200 px-5 py-3 text-left font-sans text-sm text-stone-100 dark:text-zinc-900">
-              But how do we know what virtue is?
-            </div>
-          </div>
-        </div>
+      <div className="min-h-page page-container flex flex-col items-center py-[clamp(2.5rem,7vh,5rem)]">
+        <h1 className="m-0 text-center font-serif text-[clamp(2.2rem,5vw,3.4rem)] font-medium italic leading-[1.05] text-zinc-950 dark:text-stone-100">
+          Philosophical Dialogue
+        </h1>
+        <p className="mt-4 mb-0 max-w-[48ch] text-center font-serif text-[1.15rem] leading-[1.55] text-zinc-700 dark:text-stone-300">
+          Put your own question to a philosopher and talk it through. AI writes the answers from what the thinker taught; they are not the thinker’s own words.
+        </p>
 
-        <div className="relative z-10 flex flex-col items-center gap-5">
-          <div className="font-cinzel text-3xl tracking-[.3em] text-stone-300 dark:text-stone-700">
-            ✦
-          </div>
-          <h1 className="font-serif italic text-2xl text-zinc-950 dark:text-stone-100">
-            Philosophical Dialogue
-          </h1>
-          <p className="font-sans text-sm text-slate-500 dark:text-stone-400 max-w-[36ch] leading-relaxed">
-            Sign in to converse with history&apos;s greatest philosophers — powered by AI.
+        <section aria-labelledby="sample-title" className="mt-9 w-full max-w-[44rem] rounded-[4px] border border-zinc-950/8 bg-stone-50/85 p-[clamp(1.25rem,3vw,2rem)] dark:border-stone-100/10 dark:bg-stone-900/85">
+          <h2 id="sample-title" className="m-0 font-cinzel text-[11px] uppercase tracking-[0.22em] text-zinc-600 dark:text-stone-400">
+            An example, with Epictetus
+          </h2>
+          <p className="mt-5 mb-0 ml-auto w-fit max-w-[85%] rounded-2xl bg-zinc-900 px-5 py-3 font-sans text-[15px] leading-relaxed text-stone-100 dark:bg-stone-200 dark:text-zinc-900">
+            I can’t stop worrying about what people at work think of me.
           </p>
-          <SignInButton className="mt-2 inline-flex min-h-11 items-center justify-center rounded-[2px] border-0 bg-zinc-950 px-6 font-cinzel text-[11px] uppercase tracking-[0.22em] text-stone-50 cursor-pointer transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:bg-stone-100 dark:text-zinc-950 dark:hover:bg-stone-300 dark:focus-visible:outline-stone-300">
-            Sign in
-          </SignInButton>
-        </div>
+          <div className="mt-4 max-w-[92%] rounded-2xl border border-stone-300 px-5 py-4 font-serif text-[1.1rem] leading-[1.6] text-zinc-900 dark:border-stone-700 dark:text-stone-100">
+            <p className="m-0">
+              Begin by sorting what is yours from what is not. Your judgements, your aims and what you choose to do are yours. Your reputation is not: it is made in other people’s minds, and you do not hold the key to them.
+            </p>
+            <p className="mt-3 mb-0">
+              So long as you want what others control, you will be anxious, and you will be their servant. Ask instead whether you did your work honestly today. What would change for you, if that were the only question you had to answer?
+            </p>
+          </div>
+        </section>
+
+        <SignInButton className="mt-8 inline-flex min-h-11 items-center justify-center rounded-[2px] border-0 bg-zinc-950 px-6 font-cinzel text-[11px] uppercase tracking-[0.22em] text-stone-50 cursor-pointer transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:bg-stone-100 dark:text-zinc-950 dark:hover:bg-stone-300 dark:focus-visible:outline-stone-300">
+          Sign in to ask your own
+        </SignInButton>
       </div>
     );
   }

@@ -204,7 +204,7 @@ export type Sent = { dirty: Record<string, number>; gone: string[] };
 
 const BOOK_KEY = /^reader(?:-read|-hl|-shelf|-done)?:([a-z0-9-]+\/[a-z0-9-]+)$/;
 
-function storedBooks(): string[] {
+export function storedBooks(): string[] {
   const found = new Set<string>();
   try {
     for (let i = 0; i < localStorage.length; i++) {

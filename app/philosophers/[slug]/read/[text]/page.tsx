@@ -24,9 +24,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, text } = await params;
   const book = await getReaderText(slug, text);
   if (!book) return { title: "Not Found" };
-  const title = `${book.title} by ${book.thinker.name}`;
+  const title = `${book.title} by ${book.author}`;
   const description = metaDescription(
-    `Read ${book.title} by ${book.thinker.name} free and in full${book.translator ? `, in ${book.translator}’s translation` : ""}.${book.synopsis ? ` ${book.synopsis}` : ""}`,
+    `Read ${book.title} by ${book.author} free${book.translator ? `, in ${book.translator}’s translation` : ""}.${book.synopsis ? ` ${book.synopsis}` : ""}`,
   );
   return {
     title: fitTitle([`${title}: Read Free Online`, title, book.title]),
@@ -45,7 +45,7 @@ export default async function BookPage({ params }: Props) {
 
   const base = `/philosophers/${slug}/read/${text}`;
   const jsonLd = graph(
-    webPage("WebPage", base, book.title, book.synopsis || `${book.title} by ${book.thinker.name}`, {
+    webPage("WebPage", base, book.title, book.synopsis || `${book.title} by ${book.author}`, {
       breadcrumb: { "@id": `${absUrl(base)}#breadcrumb` },
       mainEntity: { "@id": `${absUrl(base)}#book` },
     }),
@@ -54,7 +54,7 @@ export default async function BookPage({ params }: Props) {
       "@id": `${absUrl(base)}#book`,
       name: book.title,
       url: absUrl(base),
-      author: { "@type": "Person", name: book.thinker.name, url: absUrl(`/philosophers/${slug}`) },
+      author: { "@type": "Person", name: book.author, ...(book.author === book.thinker.name && { url: absUrl(`/philosophers/${slug}`) }) },
       ...(book.translator && { translator: { "@type": "Person", name: book.translator } }),
       ...(book.synopsis && { abstract: book.synopsis }),
       dateCreated: isoYear(book.year),
@@ -87,7 +87,7 @@ export default async function BookPage({ params }: Props) {
 
       <div className="rd-bk">
         <aside className="rd-bk-side">
-          <BookCover title={book.title} thinker={book.thinker} sizes="(min-width: 900px) 300px, 170px" lift={false} className="rd-bk-cover" />
+          <BookCover title={book.title} author={book.author} thinker={book.thinker} sizes="(min-width: 900px) 300px, 170px" lift={false} className="rd-bk-cover" />
           <dl className="rd-facts">
             {book.year !== 0 && (
               <div><dt>Written</dt><dd>{yearLabel(book.year)}</dd></div>
@@ -104,7 +104,13 @@ export default async function BookPage({ params }: Props) {
           {book.thinker.era && <span className="eyebrow">{book.thinker.era}</span>}
           <h1>{book.title}</h1>
           <p className="rd-by">
-            <Link href={`/philosophers/${slug}`}>{book.thinker.name}</Link>
+            {book.author === book.thinker.name ? (
+              <Link href={`/philosophers/${slug}`}>{book.author}</Link>
+            ) : (
+              <>
+                {book.author}, on <Link href={`/philosophers/${slug}`}>{book.thinker.name}</Link>
+              </>
+            )}
           </p>
           {book.synopsis && <p className="rd-syn">{book.synopsis}</p>}
           <ContinueReading

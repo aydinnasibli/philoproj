@@ -1,5 +1,6 @@
 "use client";
 
+import { readOwner } from "@/components/reader/reading-place";
 import { useState } from "react";
 import { useSignIn } from "@clerk/nextjs";
 import {
@@ -264,8 +265,8 @@ export default function SignInForm({ onDone, onSwitch }: { onDone: () => void; o
 
   return (
     <AuthShell
-      kicker="Sign in"
-      title="Welcome back"
+      kicker={readOwner() ? "Sign in" : "Your account"}
+      title={readOwner() ? "Welcome back" : "Sign in"}
       lede="Pick up your notes, your reading and your dialogues where you left them."
       footer={
         <>

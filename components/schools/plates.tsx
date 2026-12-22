@@ -41,7 +41,7 @@ function Tile({ member, sizes }: { member: SchoolMember; sizes: string }) {
         <Image src={member.avatarUrl} alt="" fill sizes={sizes} className={`object-cover object-[50%_22%] ${muted}`} />
       </div>
     );
-  const years = lifeYears(member.birthYear ?? 0, member.deathYear ?? 0);
+  const years = lifeYears(member.birthYear ?? 0, member.deathYear ?? 0, member.circa);
   return (
     <div className="grid place-items-center p-2.5 text-center bg-[#f1efea] dark:bg-stone-800 shadow-[inset_0_0_0_1px_rgba(9,9,11,0.09),inset_0_0_0_6px_#f1efea,inset_0_0_0_7px_rgba(9,9,11,0.09)] dark:shadow-[inset_0_0_0_1px_rgba(250,250,249,0.1),inset_0_0_0_6px_#292524,inset_0_0_0_7px_rgba(250,250,249,0.1)]">
       <span>

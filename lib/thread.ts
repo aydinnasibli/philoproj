@@ -1,3 +1,4 @@
+import type { Circa } from "@/db/schema";
 import type { LineageNode } from "@/lib/types";
 import { shortName } from "@/lib/thinker-names";
 
@@ -9,6 +10,7 @@ export type ThreadThinker = {
   avatarUrl: string;
   birthYear: number;
   deathYear: number;
+  circa: Circa;
   /** Who picks the thread up from here, in order of birth. Indexes, so the page carries each thinker once. */
   next: ThreadStep[];
 };
@@ -36,6 +38,7 @@ export function buildThread(nodes: LineageNode[]): { thinkers: ThreadThinker[]; 
     avatarUrl: n.avatarUrl,
     birthYear: n.birthYear,
     deathYear: n.deathYear,
+    circa: n.circa,
     next: [...heirs[i]]
       .sort(([a], [b]) => Number(!!nodes[b].avatarUrl) - Number(!!nodes[a].avatarUrl) || heirs[b].size - heirs[a].size)
       .slice(0, CHOICES)

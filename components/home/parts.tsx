@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import Thumb from "@/components/layout/Thumb";
+import type { Circa } from "@/db/schema";
 
 /* Small pieces the home page's sections share. They follow the rest of the site (the Thinkers index and
  * the thinker page): grid paper showing through, italic Garamond titles, Cinzel labels, vellum panels,
@@ -8,9 +9,11 @@ import Thumb from "@/components/layout/Thumb";
 
 export const yearLabel = (y: number) => `${Math.abs(y)} ${y < 0 ? "BC" : "AD"}`;
 
-export function lifeYears(b: number, d: number): string {
-  if (b && d) return `${yearLabel(b)} — ${yearLabel(d)}`;
-  return b ? `Born ${yearLabel(b)}` : "";
+/** `circa` marks the dates that are approximate. */
+export function lifeYears(b: number, d: number, circa: Circa = ""): string {
+  const from = `${circa ? "c. " : ""}${yearLabel(b)}`;
+  if (b && d) return `${from} — ${circa === "both" ? "c. " : ""}${yearLabel(d)}`;
+  return b ? `Born ${from}` : "";
 }
 
 const initial = (name: string) => name.replace(/^The\s+/, "").trim().charAt(0).toUpperCase();

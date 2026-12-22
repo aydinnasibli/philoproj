@@ -56,11 +56,11 @@ export default function PathList({ paths }: { paths: HomePath[] }) {
             href={`/paths/${p.slug}`}
             className={`${panel} group flex h-full flex-col p-[clamp(1.25rem,2vw,1.75rem)] no-underline transition-[box-shadow,border-color,background-color] duration-300 ease-[cubic-bezier(.22,1,.36,1)] hover:border-zinc-950/12 hover:bg-stone-50 hover:shadow-[0_8px_28px_rgba(17,21,26,0.08)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:hover:border-stone-100/14 dark:hover:bg-stone-900 dark:focus-visible:outline-stone-300`}
           >
-            <div data-chain aria-hidden="true" className="relative mb-[22px] flex items-start justify-between">
-              <span data-wire className="absolute top-[24px] right-5 left-5 h-px origin-left bg-zinc-900/50 max-[520px]:top-[21px] dark:bg-stone-300/50" />
+            <div data-chain aria-hidden="true" className="@container relative mb-[22px] flex items-start justify-between">
+              <span data-wire className="absolute top-[24px] right-5 left-5 h-px origin-left bg-zinc-900/50 @max-[340px]:top-[21px] dark:bg-stone-300/50" />
               {p.faces.map((f) => (
-                <span key={f.slug} data-step className="relative flex w-14 flex-col items-center gap-1.5 max-[520px]:w-auto">
-                  <span className="relative block h-[50px] w-10 overflow-hidden rounded-[2px] bg-zinc-800 shadow-[0_0_0_3px_#fafaf9,0_0_0_4px_rgba(9,9,11,0.12)] max-[520px]:h-[42px] max-[520px]:w-[34px] dark:shadow-[0_0_0_3px_#1c1917,0_0_0_4px_rgba(250,250,249,0.14)]">
+                <span key={f.slug} data-step className="relative flex w-14 flex-col items-center gap-1.5 @max-[340px]:w-auto @max-[510px]:nth-[n+8]:hidden">
+                  <span className="relative block h-[50px] w-10 overflow-hidden rounded-[2px] bg-zinc-800 shadow-[0_0_0_3px_#fafaf9,0_0_0_4px_rgba(9,9,11,0.12)] @max-[340px]:h-[42px] @max-[340px]:w-[34px] dark:shadow-[0_0_0_3px_#1c1917,0_0_0_4px_rgba(250,250,249,0.14)]">
                     {f.avatarUrl ? (
                       <Thumb src={f.avatarUrl} alt="" px={40} className={`object-cover object-[50%_20%] ${muted}`} />
                     ) : (
@@ -69,7 +69,7 @@ export default function PathList({ paths }: { paths: HomePath[] }) {
                       </span>
                     )}
                   </span>
-                  <small className="whitespace-nowrap text-center font-sans text-[11px] leading-[1.2] text-slate-500 max-[520px]:hidden dark:text-stone-400">
+                  <small className="whitespace-nowrap text-center font-sans text-[11px] leading-[1.2] text-slate-500 @max-[340px]:hidden dark:text-stone-400">
                     {lastName(f)}
                   </small>
                 </span>

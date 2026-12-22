@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useAuth } from "@clerk/nextjs";
+import { Search } from "lucide-react";
+import { found } from "@/lib/find";
 import type { LibraryBook } from "@/lib/types";
 import { readingTime } from "@/lib/reading-time";
 import { eyebrow, muted, yearLabel } from "@/components/home/parts";
@@ -63,6 +65,7 @@ function Progress({ value }: { value: number }) {
 
 export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
   const [length, setLength] = useState<LengthKey>("all");
+  const [query, setQuery] = useState("");
   const [sort, setSort] = useState<Sort>("old");
 
   const reading = useReading(books);
@@ -83,7 +86,9 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
   const finishedNumeral = finished.length ? numerals.shift()! : "";
 
   const fits = LENGTHS.find((l) => l.key === length)!.fits;
-  const shown = books.filter((b) => fits(b.wordCount));
+  const q = query.trim();
+  const listed = q ? books.filter((b) => found(q, b.title, b.author, b.thinker.name, ...b.otherNames, b.translator)) : books;
+  const shown = listed.filter((b) => fits(b.wordCount));
   const sorted =
     sort === "old" ? shown : [...shown].sort(sort === "short" ? (a, b) => a.wordCount - b.wordCount : (a, b) => sortTitle(a.title).localeCompare(sortTitle(b.title)));
   // Neighbouring eras overlap in time, so an era's books are not always next to each other in date order.
@@ -96,7 +101,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
     return (
       <li key={`${b.thinker.slug}/${b.slug}`} className="min-w-0">
         <Link href={bookHref(b)} className={`group block no-underline rounded-[2px] ${focusRing}`}>
-          <BookCover title={b.title} thinker={b.thinker} sizes="(min-width: 1280px) 14vw, (min-width: 768px) 22vw, 45vw" />
+          <BookCover title={b.title} author={b.author} thinker={b.thinker} sizes="(min-width: 1280px) 14vw, (min-width: 768px) 22vw, 45vw" />
           {f > 0 && (
             <span className="block mt-2.5">
               <Progress value={f} />
@@ -132,7 +137,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
                       {b.thinker.avatarUrl && <Thumb src={b.thinker.avatarUrl} alt="" px={88} className={`object-cover object-[50%_18%] ${muted}`} />}
                     </span>
                     <span className="min-w-0">
-                      <span className={`${eyebrow} block truncate text-[10px]!`}>{b.thinker.name}</span>
+                      <span className={`${eyebrow} block truncate text-[10px]!`}>{b.author}</span>
                       <span className="block mt-1 font-serif italic font-medium text-[1.4rem] leading-[1.15] text-zinc-950 dark:text-stone-100">{b.title}</span>
                       <span className="block mt-1.5 font-sans text-[13.5px] text-zinc-700 dark:text-stone-300">
                         Stopped in <span className="font-serif italic text-[1.02rem]">{p.title}</span>
@@ -168,6 +173,19 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
 
       <section aria-labelledby="catalogue-title" className="mt-[clamp(3rem,6vw,5rem)]">
         <SectionHead numeral={numerals[0]} title="The catalogue" id="catalogue-title" />
+        <label className="mb-4 flex h-12 max-w-[28rem] items-center gap-2.5 rounded-full border border-zinc-950/12 bg-stone-50/90 px-4 text-stone-500 transition-colors focus-within:border-zinc-950/35 dark:border-stone-100/14 dark:bg-stone-900/90 dark:text-stone-400 dark:focus-within:border-stone-100/35">
+          <Search size={17} aria-hidden="true" className="shrink-0" />
+          <span className="sr-only">Search the library</span>
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search by title or author"
+            autoComplete="off"
+            spellCheck={false}
+            className="h-11 min-w-0 flex-1 border-0 bg-transparent font-sans text-base text-zinc-950 outline-0 placeholder:text-stone-500 dark:text-stone-100"
+          />
+        </label>
         <div className="flex flex-wrap items-center gap-x-7 gap-y-1 border-b border-zinc-950/9 dark:border-stone-100/10">
           <span id="length-label" className="font-serif italic text-[1.15rem] text-zinc-700 dark:text-stone-300 mr-1">
             How long do you have?
@@ -186,7 +204,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
                   }`}
                 >
                   {l.label}
-                  <span className="ml-1.5 font-sans text-[11px] tracking-normal opacity-70">{books.filter((b) => l.fits(b.wordCount)).length}</span>
+                  <span className="ml-1.5 font-sans text-[11px] tracking-normal opacity-70">{listed.filter((b) => l.fits(b.wordCount)).length}</span>
                 </button>
               );
             })}
@@ -209,7 +227,7 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
           {sorted.length} {sorted.length === 1 ? "book" : "books"}
         </p>
         {sorted.length === 0 ? (
-          <p className="py-16 font-serif italic text-[1.15rem] text-slate-500 dark:text-stone-400">No books of that length yet.</p>
+          <p className="py-16 font-serif italic text-[1.15rem] text-slate-500 dark:text-stone-400">{q ? `No book matches “${q}”${length === "all" ? "" : " at that length"}.` : "No books of that length yet."}</p>
         ) : sort !== "old" ? (
           <ul className={`${grid} mt-9`}>{sorted.map(cover)}</ul>
         ) : (

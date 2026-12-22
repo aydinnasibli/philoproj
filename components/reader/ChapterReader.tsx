@@ -269,6 +269,11 @@ export default function ChapterReader({ thinker, book, chapters, chapter, after,
     (open ? notesTitle : notesBtn).current?.focus({ preventScroll: true });
   }, [holdPlace]);
 
+  // On a phone the notes cover half the page: the next chapter opens without them.
+  useEffect(() => () => {
+    if (window.matchMedia("(max-width: 767px)").matches) notesFlag.write(false);
+  }, []);
+
   // On a phone the notes sit at the bottom, where the keyboard would cover them: lift them above it.
   useEffect(() => {
     const vv = window.visualViewport;

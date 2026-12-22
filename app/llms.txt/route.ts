@@ -29,7 +29,7 @@ async function buildLlmsTxt(): Promise<string> {
     `> ${SITE_DESCRIPTION}`,
     "",
     `${SITE_NAME} is a free, English-language guide to the history of philosophy across the world's traditions (Greek, Chinese, Indian, Islamic, Japanese, Korean, African, Latin American, European and more). ` +
-      `It has ${thinkers.length} thinkers, ${schools.length} schools of thought and ${books.length} public-domain books to read in full. ` +
+      `It has ${thinkers.length} thinkers, ${schools.length} schools of thought and ${books.length} public-domain books to read. ` +
       "Each thinker page gives dates, a summary, key ideas, major works, and who taught and influenced whom.",
     "",
     "## Main pages",
@@ -38,7 +38,7 @@ async function buildLlmsTxt(): Promise<string> {
     `- [Schools of thought](${absUrl("/schools")}): the traditions, their core ideas and key thinkers`,
     `- [Lineage](${absUrl("/lineage")}): schools and thinkers on one timeline`,
     `- [Network](${absUrl("/network")}): who shaped whom`,
-    `- [Library](${absUrl("/library")}): complete works in public-domain translations`,
+    `- [Library](${absUrl("/library")}): classic books, most of them complete, in public-domain translations`,
     `- [Learning paths](${absUrl("/paths")}): short guided routes through connected thinkers`,
   ];
 
@@ -62,7 +62,7 @@ async function buildLlmsTxt(): Promise<string> {
   if (books.length > 0) {
     out.push("", "## Library", "");
     for (const b of books) {
-      out.push(`- [${b.title}](${absUrl(`/philosophers/${b.thinker.slug}/read/${b.slug}`)}) by ${b.thinker.name}${b.translator ? `, translated by ${b.translator}` : ""}`);
+      out.push(`- [${b.title}](${absUrl(`/philosophers/${b.thinker.slug}/read/${b.slug}`)}) by ${b.author}${b.translator ? `, translated by ${b.translator}` : ""}`);
     }
   }
 

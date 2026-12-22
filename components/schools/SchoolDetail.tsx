@@ -124,7 +124,7 @@ export default function SchoolDetail({
                   href={`/philosophers/${b.thinker.slug}/read/${b.slug}`}
                   className={`no-underline flex flex-col items-center justify-between text-center w-[clamp(136px,15vw,220px)] aspect-3/4 px-4 pt-6 pb-5 bg-[#fbf8f1] dark:bg-stone-800 border border-zinc-950/14 dark:border-stone-100/18 shadow-[8px_9px_0_-1px_#e7e2d6,8px_9px_0_0_rgba(9,9,11,0.14)] dark:shadow-[8px_9px_0_-1px_#1c1917,8px_9px_0_0_rgba(250,250,249,0.18)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${ring}`}
                 >
-                  <span className="font-cinzel text-[11px] leading-normal tracking-[0.12em] uppercase text-zinc-600 dark:text-stone-400">{b.thinker.name}</span>
+                  <span className="font-cinzel text-[11px] leading-normal tracking-[0.12em] uppercase text-zinc-600 dark:text-stone-400">{b.author}</span>
                   <span className="font-serif italic font-medium text-[clamp(1.2rem,1.7vw,1.6rem)] leading-[1.12] text-zinc-950 dark:text-stone-100 wrap-anywhere">{b.title}</span>
                   <span className="font-sans text-[12.5px] text-zinc-600 dark:text-stone-400">
                     {b.chapterWords.length} {b.chapterWords.length === 1 ? "chapter" : "chapters"}
@@ -194,7 +194,7 @@ function PlateLeaf({ plate }: { plate: Plate }) {
       <span className="grid content-center gap-1.5 min-h-[132px] py-4 px-[clamp(1.25rem,2.6vw,2.75rem)] bg-stone-50 dark:bg-stone-900">
         <span className="flex flex-wrap items-baseline gap-x-3">
           <span className={`font-serif italic font-medium text-[1.55rem] leading-[1.1] text-zinc-950 dark:text-stone-100 ${hoverLine}`}>{t.name}</span>
-          <span className="font-sans text-[13px] text-zinc-600 dark:text-stone-400">{lifeYears(t.birthYear, t.deathYear)}</span>
+          <span className="font-sans text-[13px] text-zinc-600 dark:text-stone-400">{lifeYears(t.birthYear, t.deathYear, t.circa)}</span>
         </span>
         <span className="font-serif italic text-[1.15rem] leading-[1.32] text-zinc-700 dark:text-stone-300 line-clamp-3">
           {t.hookQuote ? `“${t.hookQuote}”` : t.shortSummary}

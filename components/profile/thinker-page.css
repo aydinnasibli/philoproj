@@ -63,6 +63,18 @@
 .tp-quiet a:hover { color: var(--ink); text-decoration-color: currentColor; }
 .tp-q { margin: 12px 0 0; max-width: 34em; font-family: var(--serif); font-style: italic; font-size: clamp(19px, 1.35vw, 26px); line-height: 1.35; color: var(--ink-soft); text-wrap: balance; animation: tp-swap 0.45s var(--ease) both; }
 .tp-q p { margin: 0; }
+.tp-note { width: min(34rem, calc(100vw - 2rem)); margin: auto; padding: 0; border: 1px solid rgb(var(--ink-rgb) / 0.12); border-radius: 4px; background: rgb(var(--paper-rgb)); color: var(--ink); box-shadow: 0 24px 80px rgba(9,9,11,0.25); }
+.tp-note::backdrop { background: rgba(9,9,11,0.35); }
+.tp-note > div { padding: 26px clamp(20px, 5vw, 32px); }
+.tp-note h2 { margin: 0 0 16px; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 26px; line-height: 1.15; }
+.tp-note p { margin: 0 0 16px; font-family: var(--serif); font-size: 18px; line-height: 1.5; }
+.tp-note p a { text-decoration: underline; text-underline-offset: 4px; }
+.tp-note textarea { display: block; width: 100%; min-height: 10rem; margin-bottom: 16px; padding: 12px 14px; border: 1px solid rgb(var(--ink-rgb) / 0.18); border-radius: 2px; background: transparent; color: inherit; font-family: var(--serif); font-size: 18px; line-height: 1.55; resize: vertical; }
+.tp-note textarea:focus { outline: 0; border-color: rgb(var(--ink-rgb) / 0.55); }
+.tp-note-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.tp-note .btn:disabled { opacity: 0.45; cursor: default; }
+/* On phones the long lists of other thinkers would come before the first word on who this is. */
+.tp-who { display: none; }
 @keyframes tp-swap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .tp-acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-top: clamp(18px, 1.6vw, 26px); }
 .tp-acts .btn { height: auto; min-height: 46px; max-width: 100%; }
@@ -289,6 +301,9 @@
   .tp-before .r6-tile .rel { justify-content: center; gap: 4px; margin-top: 4px; font-size: 9px; letter-spacing: 0.1em; }
   .tp-before .r6-tile .rel svg { display: none; }
   .tp-mid h1 { font-size: clamp(50px, 14vw, 64px); }
+  .tp-who { display: block; margin: 16px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.5; color: var(--ink-2); text-align: left; }
+  .tp-who ~ .tp-acts { margin-top: 22px; }
+  #life .lead { display: none; }
   .tp-mid h1.long { font-size: clamp(38px, 10vw, 48px); }
   .r6-tile small { white-space: normal; }
   .row-l { font-size: 10.5px; letter-spacing: 0.2em; gap: 4px 10px; flex-wrap: wrap; }

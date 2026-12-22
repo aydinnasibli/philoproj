@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, X } from "lucide-react";
 import type { InfluenceLink, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import type { LinkNature } from "@/db/schema";
+import { lifeLabel } from "@/components/map-panel/parts";
 import { MyMapButton, MyMapStatus, useMyMap } from "@/components/map-panel/MyMap";
 import MapPanel from "@/components/map-panel/MapPanel";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
@@ -20,7 +22,7 @@ type Props = { nodes: LineageNode[]; schools: SchoolWithPhilosophers[] };
 type Strength = InfluenceLink["strength"];
 /** How the other thinker stands to this one. */
 type Kind = "teacher" | "student" | "influence" | "influenced";
-type Link = { to: number; strength: Strength; kind: Kind };
+type Link = { to: number; strength: Strength; kind: Kind; nature?: LinkNature };
 
 /** How much bigger the spiral gets with each turn. */
 const K = 2.4;
@@ -51,32 +53,26 @@ const periodOf = (year: number) => PERIODS.findLastIndex((p) => year >= p.from);
 const SANS = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
 const yearLabel = (y: number) => (y < 0 ? `${-y} BC` : `${y}`);
-function lifeYears(b: number, d: number): string {
-  if (!b && !d) return "";
-  if (b < 0 && d < 0) return `${-b} – ${-d} BC`;
-  if (b < 0) return `${-b} BC – AD ${d}`;
-  return `${b} – ${d}`;
-}
 
 /** Every pair of connected thinkers once, in both directions, by index, with how they are tied.
  * A pair that is both teacher and student and an influence counts as teacher and student. */
 function buildLinks(nodes: LineageNode[]): Link[][] {
   const index = new Map(nodes.map((n, i) => [n._id, i]));
   const rank: Record<Strength, number> = { strong: 0, medium: 1, weak: 2 };
-  const pairs = new Map<string, { strength: Strength; teacher?: string; influencer?: string }>();
-  const add = (a: string, b: string, s: Strength, role: { teacher?: string; influencer?: string }) => {
+  const pairs = new Map<string, { strength: Strength; teacher?: string; influencer?: string; nature?: LinkNature }>();
+  const add = (a: string, b: string, s: Strength, role: { teacher?: string; influencer?: string; nature?: LinkNature }) => {
     if (a === b || !index.has(a) || !index.has(b)) return;
     const key = a < b ? `${a}|${b}` : `${b}|${a}`;
     const was = pairs.get(key);
     if (!was) { pairs.set(key, { strength: s, ...role }); return; }
     if (rank[s] < rank[was.strength]) was.strength = s;
     was.teacher ??= role.teacher;
-    was.influencer ??= role.influencer;
+    if (!was.influencer) Object.assign(was, { influencer: role.influencer, nature: role.nature });
   };
   for (const n of nodes) {
     for (const l of n.mentors) add(n._id, l.id, l.strength, { teacher: l.id });
     for (const l of n.students) add(n._id, l.id, l.strength, { teacher: n._id });
-    for (const l of n.influences) add(n._id, l.id, l.strength, { influencer: l.id });
+    for (const l of n.influences) add(n._id, l.id, l.strength, { influencer: l.id, nature: l.nature });
   }
   const out: Link[][] = nodes.map(() => []);
   for (const [key, p] of pairs) {
@@ -84,8 +80,9 @@ function buildLinks(nodes: LineageNode[]): Link[][] {
     // How `other` stands to `self`.
     const kind = (other: string): Kind =>
       p.teacher ? (p.teacher === other ? "teacher" : "student") : p.influencer === other ? "influence" : "influenced";
-    out[index.get(a)!].push({ to: index.get(b)!, strength: p.strength, kind: kind(b) });
-    out[index.get(b)!].push({ to: index.get(a)!, strength: p.strength, kind: kind(a) });
+    const nature = p.teacher ? undefined : p.nature;
+    out[index.get(a)!].push({ to: index.get(b)!, strength: p.strength, kind: kind(b), nature });
+    out[index.get(b)!].push({ to: index.get(a)!, strength: p.strength, kind: kind(a), nature });
   }
   return out;
 }
@@ -257,8 +254,8 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       const avail = W - pw;
       if (narrow) {
         cxTarget = W * 0.37;
-        cy = H * 0.43;
-        rhoStar = Math.min(W * 0.4, H * 0.24);
+        cy = H * 0.46;
+        rhoStar = Math.min(W * 0.37, H * 0.21);
         alpha0 = -0.5;
         return;
       } else {
@@ -506,7 +503,11 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       const tie = hover >= 0 && hover !== f ? links[f].find((l) => l.to === hover) : undefined;
       if (tie && pa[hover] > 0.05) {
         const who = names[f];
-        const text = { teacher: `Taught ${who}`, student: `Student of ${who}`, influence: `Influenced ${who}`, influenced: `Influenced by ${who}` }[tie.kind];
+        const text = tie.nature === "critic"
+          ? tie.kind === "influence" ? `Criticised by ${who}` : `Argued against ${who}`
+          : tie.nature === "disputed"
+          ? tie.kind === "influence" ? `Perhaps influenced ${who}` : `Perhaps influenced by ${who}`
+          : { teacher: `Taught ${who}`, student: `Student of ${who}`, influence: `Influenced ${who}`, influenced: `Influenced by ${who}` }[tie.kind];
         ctx.font = `500 12px ${SANS}`;
         const tw = ctx.measureText(text).width + 18;
         const ang = Math.atan2(py[hover] - cy, px[hover] - cx);
@@ -581,17 +582,23 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       }
       return best;
     };
-    let drag: { id: number; y: number; start: number; startY: number; moved: boolean } | null = null;
+    let drag: { id: number; startX: number; start: number; startY: number; axis: "" | "x" | "y"; moved: boolean } | null = null;
     const onDown = (e: PointerEvent) => {
-      drag = { id: e.pointerId, y: e.clientY, start: target, startY: e.clientY, moved: false };
+      drag = { id: e.pointerId, startX: e.clientX, start: target, startY: e.clientY, axis: "", moved: false };
       canvas.setPointerCapture(e.pointerId);
     };
     const onMove = (e: PointerEvent) => {
       const r = canvas.getBoundingClientRect();
       if (drag && drag.id === e.pointerId) {
-        if (Math.abs(e.clientY - drag.startY) > 6) drag.moved = true;
+        const dx = e.clientX - drag.startX;
+        const dy = e.clientY - drag.startY;
+        // Sideways works too: the way the finger sets off is the way it travels.
+        if (!drag.axis && Math.max(Math.abs(dx), Math.abs(dy)) > 6) {
+          drag.axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+          drag.moved = true;
+        }
         if (drag.moved) {
-          travelTo(drag.start + (e.clientY - drag.startY) / 26);
+          travelTo(drag.start + (drag.axis === "x" ? dx : dy) / 26);
           firstMove();
         }
         return;
@@ -685,7 +692,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
     const v = fold(value.trim());
     if (!v) return [];
     const rank = (n: LineageNode) => {
-      const names = [fold(n.name), fold(shortName(n))];
+      const names = [n.name, shortName(n), ...n.otherNames].map(fold);
       if (names.some((x) => x === v)) return 0;
       if (names.some((x) => x.startsWith(v))) return 1;
       if (names.some((x) => x.split(/[\s-]+/).some((w) => w.startsWith(v)))) return 2;
@@ -754,6 +761,55 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
   const newest = nodes[N - 1];
   if (!frontNode) return null;
 
+  const search = (
+    <div role="search" aria-label="Find a thinker" className="relative">
+      <label className="flex h-12 max-md:h-11 md:w-[15rem] lg:w-[19rem] items-center gap-2.5 rounded-full border border-zinc-950/10 bg-stone-50/94 pl-4 pr-1.5 text-stone-500 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] backdrop-blur-md transition-colors focus-within:border-zinc-950/25 dark:border-stone-100/12 dark:bg-stone-900/92 dark:text-stone-400 dark:focus-within:border-stone-100/30">
+        <Search size={17} aria-hidden="true" className="shrink-0" />
+        <span className="sr-only">Find a thinker</span>
+        <input
+          ref={searchBox}
+          type="search"
+          value={query}
+          onChange={(e) => onSearchChange(e.target.value)}
+          onKeyDown={onSearchKey}
+          placeholder="Find a thinker"
+          autoComplete="off"
+          spellCheck={false}
+          aria-describedby="spiral-search-status"
+          className="h-11 min-w-0 flex-1 border-0 bg-transparent font-sans text-base text-zinc-950 outline-0 placeholder:text-stone-500 dark:text-stone-100 [&::-webkit-search-cancel-button]:hidden"
+        />
+        {query && (
+          <button
+            type="button"
+            aria-label="Clear search"
+            onClick={() => {
+              clearSearch();
+              searchBox.current?.focus();
+            }}
+            className="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full border-0 bg-transparent text-stone-500 hover:bg-zinc-950/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100"
+          >
+            <X size={15} aria-hidden="true" />
+          </button>
+        )}
+      </label>
+      {/* What the search found, and how to get the next match or open it */}
+      <p
+        id="spiral-search-status"
+        aria-live="polite"
+        className={`absolute right-3 top-full mt-2 mb-0 whitespace-nowrap text-right max-md:rounded-full max-md:bg-stone-50/95 max-md:px-3 max-md:py-1 dark:max-md:bg-stone-900/95 max-md:right-0 font-sans text-[12px] text-zinc-600 transition-opacity duration-200 dark:text-stone-400 ${hits ? "opacity-100" : "opacity-0"}`}
+      >
+        {hits && (found ? (
+          <>
+            <span className="font-serif text-[14px] italic text-zinc-950 dark:text-stone-100">{found.name}</span>
+            {hits.length > 1 ? ` · ${hit + 1} of ${hits.length}${isMobile ? "" : ", ↓ for the next"}` : ""}{isMobile ? "" : " · Enter to read"}
+          </>
+        ) : (
+          <>No thinker matches &ldquo;{query.trim()}&rdquo;</>
+        ))}
+      </p>
+    </div>
+  );
+
   return (
     <div className="relative h-page overflow-hidden select-none">
       <canvas
@@ -787,9 +843,11 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         )}
         </div>
         <div className="mt-3 flex flex-col items-start gap-2">
-          <MyMapButton map={map} className="pointer-events-auto h-11 px-4 text-[13px]" />
-          {/* On phones it takes the intro's place as plain text: a card would cover the spiral or the caption. */}
-          <MyMapStatus map={map} className="pointer-events-auto max-md:border-0 max-md:bg-transparent max-md:p-0 max-md:shadow-none dark:max-md:bg-transparent" />
+          <div className="flex w-[calc(100vw-2.5rem)] max-w-[22rem] items-center gap-2 md:w-auto">
+            <MyMapButton map={map} className="pointer-events-auto h-11 shrink-0 px-4 text-[13px]" />
+            {isMobile && <div className="pointer-events-auto min-w-0 flex-1">{search}</div>}
+          </div>
+          <MyMapStatus map={map} className="pointer-events-auto" />
         </div>
       </div>
 
@@ -804,58 +862,13 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
             Back to today
           </button>
         )}
-        <div role="search" aria-label="Find a thinker" className="relative">
-          <label className="flex h-12 w-[15rem] lg:w-[19rem] items-center gap-2.5 rounded-full border border-zinc-950/10 bg-stone-50/94 pl-4 pr-1.5 text-stone-500 shadow-[0_18px_40px_-22px_rgba(9,9,11,.35),0_2px_6px_rgba(9,9,11,.04)] backdrop-blur-md transition-colors focus-within:border-zinc-950/25 dark:border-stone-100/12 dark:bg-stone-900/92 dark:text-stone-400 dark:focus-within:border-stone-100/30">
-            <Search size={17} aria-hidden="true" className="shrink-0" />
-            <span className="sr-only">Find a thinker</span>
-            <input
-              ref={searchBox}
-              type="search"
-              value={query}
-              onChange={(e) => onSearchChange(e.target.value)}
-              onKeyDown={onSearchKey}
-              placeholder="Find a thinker"
-              autoComplete="off"
-              spellCheck={false}
-              aria-describedby="spiral-search-status"
-              className="h-11 min-w-0 flex-1 border-0 bg-transparent font-sans text-base text-zinc-950 outline-0 placeholder:text-stone-500 dark:text-stone-100 [&::-webkit-search-cancel-button]:hidden"
-            />
-            {query && (
-              <button
-                type="button"
-                aria-label="Clear search"
-                onClick={() => {
-                  clearSearch();
-                  searchBox.current?.focus();
-                }}
-                className="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full border-0 bg-transparent text-stone-500 hover:bg-zinc-950/6 hover:text-zinc-950 dark:hover:bg-stone-100/8 dark:hover:text-stone-100"
-              >
-                <X size={15} aria-hidden="true" />
-              </button>
-            )}
-          </label>
-          {/* What the search found, and how to get the next match or open it */}
-          <p
-            id="spiral-search-status"
-            aria-live="polite"
-            className={`absolute right-3 top-full mt-2 mb-0 whitespace-nowrap text-right font-sans text-[12px] text-zinc-600 transition-opacity duration-200 dark:text-stone-400 ${hits ? "opacity-100" : "opacity-0"}`}
-          >
-            {hits && (found ? (
-              <>
-                <span className="font-serif text-[14px] italic text-zinc-950 dark:text-stone-100">{found.name}</span>
-                {hits.length > 1 ? ` · ${hit + 1} of ${hits.length}, ↓ for the next` : ""} · Enter to read
-              </>
-            ) : (
-              <>No thinker matches &ldquo;{query.trim()}&rdquo;</>
-            ))}
-          </p>
-        </div>
+        {!isMobile && search}
       </div>
 
       {/* The thinker in front */}
       {!(isMobile && selectedNode) && (
         <section
-          className="absolute isolate left-[clamp(1.25rem,3vw,2.75rem)] bottom-[clamp(1rem,4vh,2.75rem)] right-16 md:right-auto md:max-w-[25rem]"
+          className="pointer-events-none absolute isolate left-[clamp(1.25rem,3vw,2.75rem)] bottom-[clamp(1rem,4vh,2.75rem)] right-16 md:right-auto md:max-w-[25rem]"
         >
           {/* A wash of paper behind the caption, so passing thinkers never run through the text */}
           <div aria-hidden="true" className="pointer-events-none absolute -inset-x-16 -inset-y-12 -z-10 bg-[radial-gradient(closest-side,var(--color-stone-50)_55%,transparent)] dark:bg-[radial-gradient(closest-side,var(--color-stone-950)_55%,transparent)] opacity-90" />
@@ -869,7 +882,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
             {shortName(frontNode)}
           </h2>
           <p className="mt-1 mb-0 font-sans text-[12.5px] tracking-[0.04em] text-zinc-600 dark:text-stone-400">
-            {lifeYears(frontNode.birthYear, frontNode.deathYear)}{frontNode.coreBranch ? `, ${frontNode.coreBranch}` : ""}
+            {lifeLabel(frontNode.birthYear, frontNode.deathYear, frontNode.circa)}{frontNode.coreBranch ? `, ${frontNode.coreBranch}` : ""}
           </p>
           {frontTies.by + frontTies.of > 0 && (
             <p className="mt-1 mb-0 font-sans text-[12.5px] tracking-[0.04em] text-zinc-600 dark:text-stone-400 [font-variant-numeric:tabular-nums]">
@@ -884,7 +897,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
           <button
             type="button"
             onClick={() => setSelected(frontNode._id)}
-            className="mt-4 inline-flex items-center h-11 px-5 rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-sans text-[13px] cursor-pointer transition-opacity duration-200 hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+            className="pointer-events-auto mt-4 inline-flex items-center h-11 px-5 rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-sans text-[13px] cursor-pointer transition-opacity duration-200 hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
           >
             Read about {lastName(frontNode)}
           </button>

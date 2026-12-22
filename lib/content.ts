@@ -88,6 +88,7 @@ async function getPublishedLinks(where?: SQL) {
       targetId: t.philosopherLinks.targetId,
       type: t.philosopherLinks.type,
       strength: t.philosopherLinks.strength,
+      nature: t.philosopherLinks.nature,
     })
     .from(t.philosopherLinks)
     .innerJoin(linkSource, and(eq(linkSource.id, t.philosopherLinks.sourceId), eq(linkSource.status, "published")))
@@ -111,11 +112,13 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
         coreBranch: t.philosophers.coreBranch,
         hookQuote: t.philosophers.hookQuote,
         shortSummary: t.philosophers.shortSummary,
+        otherNames: t.philosophers.otherNames,
         avatarUrl: t.philosophers.avatarUrl,
         networkX: t.philosophers.networkX,
         networkY: t.philosophers.networkY,
         birthYear: t.philosophers.birthYear,
         deathYear: t.philosophers.deathYear,
+        circa: t.philosophers.circa,
         eraId: t.eras.id,
         eraTitle: t.eras.title,
         eraSlug: t.eras.slug,
@@ -136,7 +139,7 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
       pushTo(mentors, l.targetId, { id: l.sourceId, strength: l.strength });
       pushTo(students, l.sourceId, { id: l.targetId, strength: l.strength });
     } else {
-      pushTo(influences, l.targetId, { id: l.sourceId, strength: l.strength });
+      pushTo(influences, l.targetId, { id: l.sourceId, strength: l.strength, ...(l.nature && { nature: l.nature }) });
     }
   }
 
@@ -147,6 +150,7 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
     coreBranch: p.coreBranch,
     hookQuote: p.hookQuote,
     shortSummary: p.shortSummary,
+    otherNames: p.otherNames,
     avatarUrl: p.avatarUrl,
     networkX: p.networkX,
     networkY: p.networkY,
@@ -159,6 +163,7 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
     eraDescription: p.eraDescription ?? "",
     birthYear: p.birthYear ?? 0,
     deathYear: p.deathYear ?? 0,
+    circa: p.circa,
   }));
 }
 
@@ -177,6 +182,7 @@ export async function getPhilosophersAlpha(): Promise<PhilosopherListItem[]> {
       coreBranch: t.philosophers.coreBranch,
       birthYear: t.philosophers.birthYear,
       deathYear: t.philosophers.deathYear,
+        circa: t.philosophers.circa,
       avatarUrl: t.philosophers.avatarUrl,
       hookQuote: t.philosophers.hookQuote,
       shortSummary: t.philosophers.shortSummary,
@@ -195,6 +201,7 @@ export async function getPhilosophersAlpha(): Promise<PhilosopherListItem[]> {
     coreBranch: p.coreBranch,
     birthYear: p.birthYear ?? 0,
     deathYear: p.deathYear ?? 0,
+    circa: p.circa,
     avatarUrl: p.avatarUrl,
     hookQuote: p.hookQuote,
     shortSummary: p.shortSummary,
@@ -218,9 +225,11 @@ export async function getThinkerIndex(): Promise<ThinkerIndexItem[]> {
         coreBranch: t.philosophers.coreBranch,
         birthYear: t.philosophers.birthYear,
         deathYear: t.philosophers.deathYear,
+        circa: t.philosophers.circa,
         avatarUrl: t.philosophers.avatarUrl,
         hookQuote: t.philosophers.hookQuote,
         shortSummary: t.philosophers.shortSummary,
+        otherNames: t.philosophers.otherNames,
         eraId: t.eras.id,
         eraTitle: t.eras.title,
         eraSlug: t.eras.slug,
@@ -245,9 +254,11 @@ export async function getThinkerIndex(): Promise<ThinkerIndexItem[]> {
     coreBranch: p.coreBranch,
     birthYear: p.birthYear ?? 0,
     deathYear: p.deathYear ?? 0,
+    circa: p.circa,
     avatarUrl: p.avatarUrl,
     hookQuote: p.hookQuote,
     shortSummary: p.shortSummary,
+    otherNames: p.otherNames,
     eraTitle: p.eraTitle ?? "",
     eraId: p.eraId ?? "",
     eraSlug: p.eraSlug ?? "",
@@ -287,6 +298,8 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     coreBranch: linkSource.coreBranch,
     birthYear: linkSource.birthYear,
     deathYear: linkSource.deathYear,
+    circa: linkSource.circa,
+    nature: t.philosopherLinks.nature,
   };
   /** Published thinkers linked to this one: `incoming` = they → this one, `outgoing` = this one → them. */
   const linked = (type: "mentorship" | "influence", direction: "incoming" | "outgoing") =>
@@ -334,6 +347,8 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     coreBranch: r.coreBranch,
     birthYear: r.birthYear ?? undefined,
     deathYear: r.deathYear ?? undefined,
+    circa: r.circa,
+    nature: r.nature,
   });
 
   return {
@@ -346,6 +361,7 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     coreBranch: philosopher.coreBranch,
     birthYear: philosopher.birthYear ?? 0,
     deathYear: philosopher.deathYear ?? 0,
+    circa: philosopher.circa,
     hookQuote: philosopher.hookQuote,
     shortSummary: philosopher.shortSummary,
     fullBiography: philosopher.fullBiography,
@@ -440,6 +456,7 @@ export async function getReaderText(slug: string, textSlug: string): Promise<Rea
   return {
     slug: row.text.slug,
     title: row.text.title,
+    author: row.text.author || row.thinkerName,
     translator: row.text.translator,
     sourceName: row.text.sourceName,
     sourceUrl: row.text.sourceUrl,
@@ -463,6 +480,7 @@ export async function getLibrary(): Promise<LibraryBook[]> {
         id: t.texts.id,
         slug: t.texts.slug,
         title: t.texts.title,
+        author: t.texts.author,
         translator: t.texts.translator,
         wordCount: t.texts.wordCount,
         startPosition: t.texts.startPosition,
@@ -470,6 +488,7 @@ export async function getLibrary(): Promise<LibraryBook[]> {
         thinkerSlug: t.philosophers.slug,
         avatarUrl: t.philosophers.avatarUrl,
         birthYear: t.philosophers.birthYear,
+        otherNames: t.philosophers.otherNames,
         works: t.philosophers.importantWorks,
         era: t.eras.title,
       })
@@ -493,6 +512,8 @@ export async function getLibrary(): Promise<LibraryBook[]> {
       return {
         slug: r.slug,
         title: r.title,
+        author: r.author || r.name,
+        otherNames: r.otherNames,
         year: work(r)?.year ?? 0,
         wordCount: r.wordCount,
         translator: r.translator,
@@ -563,6 +584,7 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
         coreBranch: t.philosophers.coreBranch,
         birthYear: t.philosophers.birthYear,
         deathYear: t.philosophers.deathYear,
+        circa: t.philosophers.circa,
         tradition: t.eras.tradition,
       })
       .from(t.schoolMembers)
@@ -601,6 +623,7 @@ async function loadSchools(where?: SQL): Promise<SchoolWithPhilosophers[]> {
       coreBranch: m.coreBranch,
       birthYear: m.birthYear ?? undefined,
       deathYear: m.deathYear ?? undefined,
+      circa: m.circa,
     };
     pushTo(members, m.schoolId, ref);
     if (m.isKeyThinker) pushTo(keyThinkers, m.schoolId, ref);
@@ -707,6 +730,9 @@ export async function getLearningPaths(): Promise<LearningPathListItem[]> {
     .where(published(t.learningPaths.status))
     .orderBy(desc(t.learningPaths.createdAt));
 
+  // The ones that ask for no background come first, the shortest of them at the top.
+  const LEVELS = ["beginner", "intermediate", "advanced"];
+  rows.sort((a, b) => LEVELS.indexOf(a.difficulty) - LEVELS.indexOf(b.difficulty) || a.estimatedMinutes - b.estimatedMinutes);
   return rows.map((p) => ({
     _id: p.id,
     title: p.title,
@@ -746,6 +772,7 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
       philosopherQuote: t.philosophers.hookQuote,
       philosopherBorn: t.philosophers.birthYear,
       philosopherDied: t.philosophers.deathYear,
+      philosopherCirca: t.philosophers.circa,
       schoolId: t.schools.id,
       schoolTitle: t.schools.title,
       schoolSlug: t.schools.slug,
@@ -782,6 +809,7 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
               hookQuote: s.philosopherQuote ?? "",
               birthYear: s.philosopherBorn ?? undefined,
               deathYear: s.philosopherDied ?? undefined,
+              circa: s.philosopherCirca ?? undefined,
             }
           : undefined,
         school: s.schoolId ? { _id: s.schoolId, title: s.schoolTitle!, slug: s.schoolSlug! } : undefined,

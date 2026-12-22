@@ -163,7 +163,7 @@ export default function PathDetail({
         const p = st.type === "philosopher" ? st.philosopher : undefined;
         const school = st.type === "school" && st.school ? schools[st.school.slug] : undefined;
         const reading = paragraphs(st.readingContent);
-        const when = p ? lifeYears(p.birthYear ?? 0, p.deathYear ?? 0) : school ? school.eraRange : "A reading";
+        const when = p ? lifeYears(p.birthYear ?? 0, p.deathYear ?? 0, p.circa) : school ? school.eraRange : "A reading";
         const done = completed.has(i);
         return (
           <section
@@ -186,8 +186,8 @@ export default function PathDetail({
                 <GroupPortrait school={school} sizes="(min-width: 1024px) 300px, 60vw" className="h-full" />
               </div>
             ) : (
-              <div className={`${pictureFrame} grid content-center p-10 bg-stone-50/80 dark:bg-stone-900/80 font-serif italic text-[1.3rem] leading-[1.7] text-zinc-700 dark:text-stone-300`} aria-hidden="true">
-                <span className="line-clamp-[9]">{reading[0]}</span>
+              <div className={`${pictureFrame} max-lg:hidden grid place-items-center bg-stone-50/80 dark:bg-stone-900/80 font-serif italic text-[9rem] text-zinc-400 dark:text-stone-600`} aria-hidden="true">
+                ¶
               </div>
             )}
 

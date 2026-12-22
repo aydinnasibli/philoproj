@@ -19,11 +19,11 @@ export type MosaicThinker = { slug: string; name: string; avatarUrl: string; hoo
  *  (left, top and width as shares of the picture; the height is 1.25 × the width). */
 const FACES: { slug: string; box: [number, number, number] }[] = [
   { slug: "kant", box: [0.12, 0.02, 0.72] },
-  { slug: "socrates", box: [0.12, 0, 0.8] },
+  { slug: "confucius", box: [0.18, 0, 0.62] },
   { slug: "de-beauvoir", box: [0.12, 0.04, 0.8] },
   { slug: "nietzsche", box: [0.14, 0.04, 0.72] },
-  { slug: "plato", box: [0.08, 0, 0.86] },
-  { slug: "hume", box: [0.16, 0, 0.7] },
+  { slug: "tagore", box: [0.08, 0.02, 0.86] },
+  { slug: "socrates", box: [0.12, 0, 0.8] },
 ];
 
 const TW = 40, TH = 50; // a tile in the atlas
