@@ -5,6 +5,13 @@
   "era": "islamic-world",
   "birthYear": 1138,
   "deathYear": 1204,
+  "circa": "birth",
+  "otherNames": [
+    "Rambam",
+    "Moses ben Maimon",
+    "Moshe ben Maimon",
+    "Musa ibn Maymun"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "Know that the negative attributes of God are the true attributes.",
   "shortSummary": "A Jewish philosopher, legal scholar and physician, born in Córdoba, who spent most of his life in Egypt. His Mishneh Torah codified Jewish law, and his Guide for the Perplexed brought the Bible and Aristotelian philosophy together, shaping Jewish thought and Latin scholasticism alike.",

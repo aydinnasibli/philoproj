@@ -5,6 +5,11 @@
   "era": "islamic-world",
   "birthYear": 1058,
   "deathYear": 1111,
+  "otherNames": [
+    "Algazel",
+    "Al-Ghazzali",
+    "Ghazzali"
+  ],
   "coreBranch": "Epistemology",
   "hookQuote": "The thirst for knowledge was innate in me from an early age; it was like a second nature implanted by God, without any will on my part.",
   "shortSummary": "A Persian Sunni theologian, jurist and mystic who left a leading professorship in Baghdad in 1095 for the Sufi path. His Incoherence of the Philosophers attacked Avicenna’s metaphysics and questioned necessary causation; his Revival of the Religious Sciences shaped Islamic ethics.",
@@ -22,7 +27,8 @@
   "influenced": [
     {
       "thinker": "averroes",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "ibn-arabi",

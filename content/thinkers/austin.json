@@ -17,7 +17,8 @@
   "influenced": [
     {
       "thinker": "derrida",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic"
     },
     {
       "thinker": "habermas",

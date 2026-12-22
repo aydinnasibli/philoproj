@@ -5,6 +5,10 @@
   "era": "classical-india",
   "birthYear": 350,
   "deathYear": 430,
+  "circa": "both",
+  "otherNames": [
+    "Vasubandhu of Gandhara"
+  ],
   "coreBranch": "Epistemology",
   "hookQuote": "Everything in the three realms is only appearance.",
   "shortSummary": "Vasubandhu was a Buddhist monk of the fourth or fifth century AD, born in Gandhara in the north-west of the subcontinent. He wrote the standard handbook of Buddhist scholastic thought, and then short Yogacara works arguing that what we take for an outside world is only appearance.",

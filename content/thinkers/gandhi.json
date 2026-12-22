@@ -5,6 +5,9 @@
   "era": "modern-india",
   "birthYear": 1869,
   "deathYear": 1948,
+  "otherNames": [
+    "Mahatma Gandhi"
+  ],
   "coreBranch": "Political Philosophy",
   "hookQuote": "The means may be likened to a seed, the end to a tree; and there is just the same inviolable connection between the means and the end as there is between the seed and the tree.",
   "shortSummary": "Gandhi led India’s mass movement against British rule and worked out a philosophy of non-violent resistance, which he called satyagraha. He taught that good ends cannot be reached by bad means, that self-rule begins with ruling oneself, and that no one should be more certain of the truth than evidence and conscience allow.",
@@ -22,7 +25,8 @@
   "influenced": [
     {
       "thinker": "ambedkar",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "kwame-nkrumah",

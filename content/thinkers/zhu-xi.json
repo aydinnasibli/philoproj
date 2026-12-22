@@ -5,6 +5,9 @@
   "era": "imperial-china",
   "birthYear": 1130,
   "deathYear": 1200,
+  "otherNames": [
+    "Chu Hsi"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "The good Nature is like water. The Physical Nature is as if you sprinkled soy and salt in it so that it all becomes one flavour.",
   "shortSummary": "A scholar, teacher and reluctant official of the Southern Song dynasty, Zhu Xi united the ideas of earlier Neo-Confucians into a system built on principle (li) and vital energy (qi). His commentaries on the Four Books were the basis of China’s civil service examinations from 1313 to 1905 and shaped thought across East Asia.",
@@ -27,7 +30,8 @@
     },
     {
       "thinker": "wang-yangming",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic"
     },
     {
       "thinker": "yi-hwang",

@@ -35,7 +35,8 @@
     },
     {
       "thinker": "murdoch",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

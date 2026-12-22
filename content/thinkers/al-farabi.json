@@ -5,6 +5,11 @@
   "era": "islamic-world",
   "birthYear": 870,
   "deathYear": 950,
+  "circa": "birth",
+  "otherNames": [
+    "Alfarabi",
+    "Alpharabius"
+  ],
   "coreBranch": "Political Philosophy",
   "hookQuote": "The society in which there is a co-operation to acquire felicity is the excellent society.",
   "shortSummary": "A philosopher of tenth-century Baghdad, called the ‘Second Teacher’ after Aristotle, who gave Arabic philosophy its systematic form. He made logic the path to truth, set Greek metaphysics in a cosmos of intellects, and described a ‘virtuous city’ led by a philosopher-prophet, in which religion teaches through symbols what philosophy proves.",
@@ -22,7 +27,8 @@
   "influenced": [
     {
       "thinker": "al-ghazali",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "averroes",

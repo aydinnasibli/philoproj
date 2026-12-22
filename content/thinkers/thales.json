@@ -5,6 +5,7 @@
   "era": "pre-socratic",
   "birthYear": -624,
   "deathYear": -546,
+  "circa": "both",
   "coreBranch": "Metaphysics",
   "hookQuote": "All things are full of gods.",
   "shortSummary": "Thales of Miletus, whom Aristotle called the founder of natural philosophy, held that water is the origin of all things. He wrote nothing that survives, but his attempt to explain the world through one natural principle is where Greek philosophy begins.",
@@ -31,7 +32,8 @@
     },
     {
       "thinker": "pythagoras",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed"
     }
   ],
   "keyTakeaways": [

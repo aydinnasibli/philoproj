@@ -5,6 +5,10 @@
   "era": "medieval",
   "birthYear": 1266,
   "deathYear": 1308,
+  "circa": "birth",
+  "otherNames": [
+    "Doctor Subtilis"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "Nothing other than the will is the total cause of volition in the will.",
   "shortSummary": "A Scottish Franciscan who taught at Oxford, Paris and Cologne and was called the ‘Subtle Doctor’. He argued that ‘being’ means the same when said of God and of creatures, explained individuality by a positive ‘thisness’, and gave the will a radical freedom.",
@@ -30,7 +34,8 @@
     },
     {
       "thinker": "william-of-ockham",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

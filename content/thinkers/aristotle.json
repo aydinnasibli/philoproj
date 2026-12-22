@@ -90,7 +90,8 @@
     },
     {
       "thinker": "francis-bacon",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic"
     },
     {
       "thinker": "gadamer",

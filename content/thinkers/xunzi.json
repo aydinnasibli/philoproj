@@ -5,6 +5,12 @@
   "era": "classical-china",
   "birthYear": -310,
   "deathYear": -235,
+  "circa": "both",
+  "otherNames": [
+    "Hsun Tzu",
+    "Hsün Tzu",
+    "Xun Kuang"
+  ],
   "coreBranch": "Ethics",
   "hookQuote": "The nature of man is evil; the good which it shows is factitious.",
   "shortSummary": "Xunzi was a Confucian thinker from Zhao who taught in Qi and held office in Chu in the third century BC, shortly before China was unified. He argued that human beings are born with unruly desires and become good only through deliberate effort, guided by teachers and ritual.",

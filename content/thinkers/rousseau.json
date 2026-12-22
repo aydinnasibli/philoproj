@@ -46,7 +46,8 @@
     },
     {
       "thinker": "wollstonecraft",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

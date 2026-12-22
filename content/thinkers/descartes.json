@@ -5,6 +5,9 @@
   "era": "early-modern",
   "birthYear": 1596,
   "deathYear": 1650,
+  "otherNames": [
+    "Cartesius"
+  ],
   "coreBranch": "Epistemology",
   "hookQuote": "I think, therefore I am.",
   "shortSummary": "A French philosopher and mathematician who doubted everything he could, found one certainty in ‘I think, therefore I am’, and tried to rebuild knowledge on it. His dualism of mind and matter, mechanical physics and algebraic geometry shaped modern philosophy and science.",
@@ -22,7 +25,8 @@
   "influenced": [
     {
       "thinker": "anne-conway",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "berkeley",
@@ -50,7 +54,8 @@
     },
     {
       "thinker": "margaret-cavendish",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "mary-astell",
@@ -74,7 +79,8 @@
     },
     {
       "thinker": "vico",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

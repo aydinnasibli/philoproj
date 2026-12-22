@@ -5,6 +5,7 @@
   "era": "pre-socratic",
   "birthYear": -610,
   "deathYear": -546,
+  "circa": "both",
   "coreBranch": "Cosmology",
   "hookQuote": "They make reparation and satisfaction to one another for their injustice according to the ordering of time.",
   "shortSummary": "Anaximander of Miletus, Thales’ younger associate, held that all things arise from and return to the apeiron, ‘the boundless’. He left the oldest surviving sentence of Greek philosophy, drew the first Greek map of the world and pictured the earth resting unsupported at the centre.",
@@ -31,7 +32,8 @@
     },
     {
       "thinker": "pythagoras",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed"
     },
     {
       "thinker": "xenophanes",

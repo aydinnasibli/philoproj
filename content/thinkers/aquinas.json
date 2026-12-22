@@ -5,6 +5,10 @@
   "era": "medieval",
   "birthYear": 1225,
   "deathYear": 1274,
+  "circa": "birth",
+  "otherNames": [
+    "St Thomas"
+  ],
   "coreBranch": "Theology",
   "hookQuote": "Grace does not destroy nature but perfects it.",
   "shortSummary": "A Dominican friar and Paris master of theology who joined Aristotle’s philosophy to Christian doctrine, above all in the Summa Theologiae. He held that reason and faith cannot conflict, and his accounts of God, the soul and natural law remain central to Catholic thought.",

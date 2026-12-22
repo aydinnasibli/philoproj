@@ -5,6 +5,13 @@
   "era": "classical-india",
   "birthYear": 700,
   "deathYear": 750,
+  "circa": "both",
+  "otherNames": [
+    "Sankara",
+    "Shankaracharya",
+    "Sankaracarya",
+    "Śaṅkara"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "Release is nothing but being Brahman.",
   "shortSummary": "An Indian philosopher and teacher of the eighth century, the most authoritative thinker of Advaita Vedanta. Reading the Upanishads, he argued that reality is one, that the true self is identical with Brahman, and that liberation comes from knowledge that removes the ignorance hiding this identity.",
@@ -26,11 +33,13 @@
     },
     {
       "thinker": "madhva",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic"
     },
     {
       "thinker": "ramanuja",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic"
     },
     {
       "thinker": "vivekananda",

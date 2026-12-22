@@ -5,6 +5,10 @@
   "era": "classical-india",
   "birthYear": 480,
   "deathYear": 540,
+  "circa": "both",
+  "otherNames": [
+    "Dinnaga"
+  ],
   "coreBranch": "Logic",
   "hookQuote": "The name can express its own meaning only by repudiating the opposite meaning.",
   "shortSummary": "Dignaga was an Indian Buddhist monk of the late fifth and early sixth centuries AD who reorganised logic and the theory of knowledge. He held that we know in only two ways, by perception and by inference, and set out exactly when a reason proves its conclusion.",
@@ -35,7 +39,8 @@
     },
     {
       "thinker": "kumarila-bhatta",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

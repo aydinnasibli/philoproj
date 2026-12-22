@@ -42,7 +42,8 @@
     },
     {
       "thinker": "thomas-reid",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

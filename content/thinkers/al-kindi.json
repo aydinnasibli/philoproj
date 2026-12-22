@@ -5,6 +5,10 @@
   "era": "islamic-world",
   "birthYear": 801,
   "deathYear": 873,
+  "circa": "both",
+  "otherNames": [
+    "Alkindus"
+  ],
   "coreBranch": "Epistemology",
   "hookQuote": "We must not be ashamed to admire the truth or to acquire it, from wherever it comes.",
   "shortSummary": "The first philosopher of the Arabic tradition, al-Kindi worked in ninth-century Baghdad, where he directed a circle of translators from Greek. He argued that truth should be welcomed from any nation, that the world had a beginning, and that everything with any unity owes it to one God.",

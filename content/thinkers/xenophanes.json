@@ -5,6 +5,7 @@
   "era": "pre-socratic",
   "birthYear": -570,
   "deathYear": -478,
+  "circa": "both",
   "coreBranch": "Philosophy of Religion",
   "hookQuote": "The gods have not revealed all things to men from the beginning, but by seeking they find in time what is better.",
   "shortSummary": "A Greek poet from Colophon who spent nearly seventy years wandering the Greek world. He attacked the human-shaped gods of Homer and Hesiod, described one god unlike mortals, explained nature without myth, and was among the first to ask how far human beings can know the truth.",
@@ -30,7 +31,8 @@
     },
     {
       "thinker": "parmenides",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "disputed"
     },
     {
       "thinker": "popper",

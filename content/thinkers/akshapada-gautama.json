@@ -5,6 +5,11 @@
   "era": "ancient-india",
   "birthYear": 150,
   "deathYear": 200,
+  "circa": "both",
+  "otherNames": [
+    "Gotama",
+    "Aksapada Gautama"
+  ],
   "coreBranch": "Logic",
   "hookQuote": "Wranglings and cavils may be employed to keep up our zeal for truth just as fences of thorny boughs are used to safe-guard the growth of seeds.",
   "shortSummary": "Akshapada Gautama is the name tradition gives to the author of the Nyaya Sutra, the founding text of the Nyaya school of logic in India. The work sets out four means of knowledge, a five-step form of argument and the rules of fair and unfair debate.",
@@ -17,7 +22,8 @@
   "influenced": [
     {
       "thinker": "dignaga",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

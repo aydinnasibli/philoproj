@@ -47,7 +47,8 @@
     },
     {
       "thinker": "leibniz",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "montesquieu",
@@ -63,7 +64,8 @@
     },
     {
       "thinker": "thomas-reid",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "voltaire",

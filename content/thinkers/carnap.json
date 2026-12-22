@@ -26,7 +26,8 @@
     },
     {
       "thinker": "quine",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

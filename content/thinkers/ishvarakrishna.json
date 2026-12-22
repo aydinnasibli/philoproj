@@ -5,6 +5,11 @@
   "era": "classical-india",
   "birthYear": 330,
   "deathYear": 400,
+  "circa": "both",
+  "otherNames": [
+    "Isvarakrsna",
+    "Ishvara Krishna"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "Nothing is more modest than Nature; that is my judgment. Saying ‘I have been seen,’ she does not expose herself again to the view of Soul.",
   "shortSummary": "Ishvarakrishna wrote the Samkhyakarika, the oldest complete account of Samkhya philosophy that survives. In about seventy short verses he argues that reality consists of two kinds of thing, conscious selves and unconscious nature, and that suffering ends when a person sees the difference between them.",
@@ -21,7 +26,8 @@
     },
     {
       "thinker": "shankara",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [

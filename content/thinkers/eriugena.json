@@ -5,6 +5,11 @@
   "era": "medieval",
   "birthYear": 800,
   "deathYear": 877,
+  "circa": "both",
+  "otherNames": [
+    "Scotus Eriugena",
+    "Erigena"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "True philosophy is true religion, and conversely true religion is true philosophy.",
   "shortSummary": "An Irish scholar at the court of the Frankish king Charles the Bald, one of very few Latin scholars of his age who knew Greek well. He translated Pseudo-Dionysius into Latin and, in the Periphyseon, built a Christian Neoplatonist system in which all things proceed from God and return to him.",

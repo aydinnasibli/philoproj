@@ -5,6 +5,10 @@
   "era": "classical-china",
   "birthYear": -280,
   "deathYear": -233,
+  "circa": "birth",
+  "otherNames": [
+    "Han Fei Tzu"
+  ],
   "coreBranch": "Political Philosophy",
   "hookQuote": "No country is permanently strong. Nor is any country permanently weak.",
   "shortSummary": "Han Feizi was a nobleman of the small Chinese state of Han who died in a Qin prison in 233 BC. His essays advise rulers to rely on published laws, fixed rewards and punishments and close checks on ministers, because personal virtue is too rare to govern by.",

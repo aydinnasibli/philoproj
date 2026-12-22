@@ -34,7 +34,8 @@
     },
     {
       "thinker": "voltaire",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     },
     {
       "thinker": "william-james",

@@ -5,6 +5,9 @@
   "era": "early-modern",
   "birthYear": 1646,
   "deathYear": 1716,
+  "otherNames": [
+    "Leibnitz"
+  ],
   "coreBranch": "Metaphysics",
   "hookQuote": "The Monads have no windows, through which anything could come in or go out.",
   "shortSummary": "A German philosopher, mathematician and court official who invented the calculus independently of Newton and described the world as made of simple substances, monads, in a harmony pre-established by God. His logic, metaphysics and optimism shaped German philosophy up to Kant.",

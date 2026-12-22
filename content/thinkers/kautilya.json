@@ -5,6 +5,10 @@
   "era": "ancient-india",
   "birthYear": -350,
   "deathYear": -275,
+  "circa": "both",
+  "otherNames": [
+    "Vishnugupta"
+  ],
   "coreBranch": "Political Philosophy",
   "hookQuote": "In the happiness of his subjects lies his happiness; in their welfare his welfare.",
   "shortSummary": "Kautilya is the name given to the author of the Arthashastra, a Sanskrit treatise on running a kingdom. Tradition identifies him with Chanakya, minister of Chandragupta Maurya in the fourth century BC, but many scholars now date the book to the first centuries AD and doubt the connection.",

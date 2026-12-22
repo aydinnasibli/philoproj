@@ -5,6 +5,7 @@
   "era": "pre-socratic",
   "birthYear": -490,
   "deathYear": -420,
+  "circa": "both",
   "coreBranch": "Epistemology",
   "hookQuote": "Man is the measure of all things, of the existence of things that are, and of the non-existence of things that are not.",
   "shortSummary": "A Greek sophist from Abdera, the first to call himself a sophist openly and teach for fees, who declared that ‘man is the measure of all things’. Known mainly through Plato, he stands at the start of Western arguments about relativism, agnosticism and whether virtue can be taught.",
@@ -22,7 +23,8 @@
   "influenced": [
     {
       "thinker": "aristotle",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic"
     },
     {
       "thinker": "democritus",
@@ -30,7 +32,8 @@
     },
     {
       "thinker": "plato",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic"
     }
   ],
   "keyTakeaways": [
