@@ -28,7 +28,7 @@ export default function AboutPage() {
         <p>
           Nousophia is a free map of the world&rsquo;s philosophy for curious readers. It shows who taught and
           influenced whom, what each thinker argued, which schools they belonged to, and lets you read the classic
-          works themselves, from the Greek, Chinese, Indian, Islamic, Japanese and European traditions.
+          works themselves, from the Greek, Chinese, Indian, Islamic, Japanese, Korean, African, Latin American and European traditions.
         </p>
         <p>
           It is an independent project made by the Nousophia team. It belongs to no school of thought and takes no side

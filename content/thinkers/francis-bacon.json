@@ -83,21 +83,24 @@
       "year": 1597,
       "synopsis": "Short, aphoristic pieces of practical and moral counsel on subjects such as truth, death, ambition, friendship and studies. The first edition of 1597 held ten essays; the last, The Essays or Counsels, Civil and Moral (1625), held fifty-eight, and they made his literary reputation.",
       "url": "https://www.gutenberg.org/ebooks/575",
-      "excerpt": "Studies serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best, from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar."
+      "excerpt": "Studies serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best, from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar.",
+      "text": "bacon-essays"
     },
     {
       "title": "The Advancement of Learning",
       "year": 1605,
       "synopsis": "Written in English and dedicated to James I, it defends learning against its critics and then surveys all branches of knowledge, sorted by the faculties of memory, imagination and reason into history, poetry and philosophy, noting what is lacking in each. It is the first sketch of his programme for reform.",
       "url": "https://www.gutenberg.org/ebooks/5500",
-      "excerpt": "But the greatest error of all the rest is the mistaking or misplacing of the last or furthest end of knowledge. For men have entered into a desire of learning and knowledge, sometimes upon a natural curiosity and inquisitive appetite; sometimes to entertain their minds with variety and delight; sometimes for ornament and reputation; and sometimes to enable them to victory of wit and contradiction; and most times for lucre and profession; and seldom sincerely to give a true account of their gift of reason, to the benefit and use of men."
+      "excerpt": "But the greatest error of all the rest is the mistaking or misplacing of the last or furthest end of knowledge. For men have entered into a desire of learning and knowledge, sometimes upon a natural curiosity and inquisitive appetite; sometimes to entertain their minds with variety and delight; sometimes for ornament and reputation; and sometimes to enable them to victory of wit and contradiction; and most times for lucre and profession; and seldom sincerely to give a true account of their gift of reason, to the benefit and use of men.",
+      "text": "advancement-of-learning"
     },
     {
       "title": "Novum Organum",
       "year": 1620,
       "synopsis": "The ‘new instrument’, published in Latin as the second part of the Great Instauration. Book I diagnoses the errors of past philosophy, including the four idols of the mind; Book II sets out his method of induction by tables and exclusion, worked through on the example of heat.",
       "url": "https://www.gutenberg.org/ebooks/45988",
-      "excerpt": "The unassisted hand and the understanding left to itself possess but little power. Effects are produced by the means of instruments and helps, which the understanding requires no less than the hand; and as instruments either promote or regulate the motion of the hand, so those that are applied to the mind prompt or protect the understanding. III. Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect; for nature is only subdued by submission, and that which in contemplative philosophy corresponds with the cause in practical science becomes the rule."
+      "excerpt": "The unassisted hand and the understanding left to itself possess but little power. Effects are produced by the means of instruments and helps, which the understanding requires no less than the hand; and as instruments either promote or regulate the motion of the hand, so those that are applied to the mind prompt or protect the understanding. III. Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect; for nature is only subdued by submission, and that which in contemplative philosophy corresponds with the cause in practical science becomes the rule.",
+      "text": "novum-organum"
     },
     {
       "title": "The History of the Reign of King Henry VII",
@@ -118,7 +121,8 @@
       "year": 1626,
       "synopsis": "An unfinished utopia, published after his death, in which travellers reach the island of Bensalem, whose life centres on Salomon’s House, a college of researchers investigating nature for the public good. It became a model for later scientific societies.",
       "url": "https://www.gutenberg.org/ebooks/2434",
-      "excerpt": "Son, to make you know the true state of Salomon's House, I will keep this order. First, I will set forth unto you the end of our foundation. Secondly, the preparations and instruments we have for our works. Thirdly, the several employments and functions whereto our fellows are assigned. And fourthly, the ordinances and rites which we observe. The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible."
+      "excerpt": "Son, to make you know the true state of Salomon's House, I will keep this order. First, I will set forth unto you the end of our foundation. Secondly, the preparations and instruments we have for our works. Thirdly, the several employments and functions whereto our fellows are assigned. And fourthly, the ordinances and rites which we observe. The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible.",
+      "text": "new-atlantis"
     }
   ]
 }

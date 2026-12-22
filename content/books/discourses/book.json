@@ -1,0 +1,39 @@
+{
+  "slug": "discourses",
+  "thinker": "epictetus",
+  "title": "Discourses (Selections)",
+  "translator": "George Long",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10661",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Epictetus"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (1 of 6)"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (2 of 6)"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (3 of 6)"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (4 of 6)"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (5 of 6)"
+    },
+    {
+      "part": "",
+      "title": "A Selection from the Discourses of Epictetus (6 of 6)"
+    }
+  ]
+}

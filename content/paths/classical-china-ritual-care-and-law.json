@@ -2,9 +2,9 @@
   "slug": "classical-china-ritual-care-and-law",
   "title": "Classical China: Ritual, Care, and Law",
   "status": "published",
-  "description": "During China's Warring States period, rival masters argued over how to mend a fractured world: through family virtue and ritual, impartial care, strict law, or letting go of forced control altogether.",
+  "description": "Between about 500 and 221 BC, while the Zhou kingdom broke into warring states, Chinese thinkers argued over how to put the world back in order. This path follows the argument through Confucius, his critic Mozi, his heirs Mencius and Xunzi, the lawmaker Han Fei, and the Daoists who doubted the whole project.",
   "difficulty": "beginner",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 55,
   "tags": [
     "Chinese Philosophy",
     "Ethics",
@@ -15,46 +15,59 @@
       "type": "philosopher",
       "thinker": "confucius",
       "title": "Virtue starts at home",
-      "description": "Meet Confucius and his blueprint for humane order through ritual, learning, and moral example."
+      "description": "Confucius thought good government grows out of good people, and good people out of families where care and respect are practised daily. Inner humaneness (ren) and outward ritual (li) need each other."
     },
     {
       "type": "philosopher",
       "thinker": "mozi",
-      "title": "The first critic: impartial care",
-      "description": "See why Mozi rejected graded family loyalty and attacked aggressive war with outcome-based logic."
+      "title": "The first critic: inclusive care",
+      "description": "Mozi asked why a stranger’s suffering should count for less than a cousin’s. His test of a teaching is its results: does it bring order, enough to eat and peace?"
     },
     {
       "type": "reading",
       "title": "Two bets on human nature",
-      "description": "A quick guide to the central argument inside early Confucianism.",
+      "description": "Mencius and Xunzi both followed Confucius, and disagreed about what we are like before anyone teaches us.",
       "content": [
-        "After Confucius died, his followers split over a sharp question: are human beings born leaning toward goodness, or leaning toward self-interest?",
-        "Mencius bet on innate sprouts of compassion that need gentle watering; Xunzi bet on raw appetites that need deliberate shaping through education, music, and ritual. That single disagreement still runs through modern ethics and politics."
+        "Confucius left a gap. He taught that people become good through learning and ritual, but said very little about the raw material that learning works on. Two of his greatest followers filled the gap in opposite ways.",
+        "Mencius, in the fourth century BC, asks us to imagine a small child about to fall into a well. Anyone who sees it feels alarm at once, before thinking of a reward, of praise, or of the parents’ gratitude. That flash of concern is, for him, a ‘sprout’ of humaneness. Everyone has such sprouts, as everyone has four limbs. They still need tending: a hill stripped by axes and grazing cattle looks as if it never had trees, and a neglected person can look as if they never had a conscience.",
+        "Xunzi, writing in the third century BC, thought this confused a starting point with an achievement. Left alone, he says, people want food, comfort and gain, and end up fighting over them. Crooked wood must be steamed and pressed before it is straight, and people need teachers, ritual and deliberate effort before they are good. Morality is made, as a potter makes a pot from clay.",
+        "The two agree on more than the slogans suggest. Both hold that anyone can become a sage, and both think it takes long practice. The difference shows in what practice is for: Mencius is growing something already planted, Xunzi is building something new. As you read the next two steps, watch how each view changes what a teacher, a ruler or a law is supposed to do."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "mencius",
       "title": "The sprout of compassion",
-      "description": "Follow Mencius's famous argument that anyone instinctively rushes to save a child near a well."
+      "description": "Mencius argues that goodness is natural to us, in the way growth is natural to a plant. Rulers are held to it as well: a king who lets his people starve has failed at the one thing kings are for."
     },
     {
       "type": "philosopher",
       "thinker": "xunzi",
       "title": "Goodness as deliberate craft",
-      "description": "Contrast Mencius with Xunzi's tough-minded case for ritual, clear language, and institutions."
+      "description": "Xunzi gives the hard-headed version of Confucianism, in which ritual shapes unruly desires so that there is enough for everyone. Compare his reasons for ritual with those of Confucius."
     },
     {
       "type": "philosopher",
       "thinker": "han-feizi",
       "title": "From ritual to law",
-      "description": "Watch Xunzi's student turn skepticism about human nature into Legalist statecraft."
+      "description": "Han Fei is said to have studied with Xunzi, and he drew a colder conclusion: since few people are good, the state should rely on clear laws, rewards and punishments. Ask what is lost when character no longer matters."
     },
     {
       "type": "school",
       "school": "daoism",
       "title": "Stepping outside the contest",
-      "description": "End with Laozi and Zhuangzi, who questioned whether forced rules can ever cure a noisy world."
+      "description": "The Laozi and the Zhuangzi suggest that all this improving may be part of the trouble. End with their alternative, acting without forcing (wuwei), and see what it leaves standing of the other positions."
+    },
+    {
+      "type": "reading",
+      "title": "Who won?",
+      "description": "What became of the four answers after China was unified in 221 BC.",
+      "content": [
+        "In the short run, the lawmakers won. The state of Qin had been reorganised on strict laws, rewards for soldiers and farmers, and harsh penalties. In 221 BC its king conquered the last of his rivals and took the title of First Emperor. The dynasty he founded collapsed within about fifteen years, and later writers blamed its cruelty.",
+        "The Han dynasty that followed learned from both sides. Under Emperor Wu, in the second century BC, the Confucian classics became the basis of official education, while much of the administrative machinery of Qin stayed in place. Historians often describe the result as Confucian on the outside and Legalist within.",
+        "The Mohists faded as an organised movement, though the works gathered under Mozi’s name survived, including early studies of logic, optics and geometry. Daoist ideas never became the doctrine of the state for long, but they shaped medicine, painting, poetry and, later, the Chinese reception of Buddhism.",
+        "The questions stayed open. Should we care for everyone equally or start with those closest to us? Does good order come from good people or from good rules? Each of these thinkers would recognise the arguments we still have about both."
+      ]
     }
   ]
 }

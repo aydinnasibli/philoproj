@@ -1,0 +1,31 @@
+{
+  "slug": "statesman",
+  "thinker": "plato",
+  "title": "Statesman",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1738",
+  "startChapter": 3,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction and Analysis (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Introduction and Analysis (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Statesman (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Statesman (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Statesman (3 of 3)"
+    }
+  ]
+}

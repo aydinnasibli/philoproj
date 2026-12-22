@@ -2,9 +2,9 @@
   "slug": "faith-reason-and-the-death-of-god",
   "title": "Faith, Reason and the Death of God",
   "status": "published",
-  "description": "From Augustine's restless heart to Nietzsche's announcement that God is dead: fifteen centuries of arguing about faith and reason.",
+  "description": "Can faith and reason live together? Six thinkers across fifteen centuries give very different answers, from Augustine and Aquinas, who thought they could, to Kierkegaard, who set them apart, and Nietzsche, who asked what follows when faith goes.",
   "difficulty": "advanced",
-  "estimatedMinutes": 55,
+  "estimatedMinutes": 60,
   "tags": [
     "Religion",
     "Ethics"
@@ -14,45 +14,48 @@
       "type": "philosopher",
       "thinker": "augustine",
       "title": "Faith meets Plato",
-      "description": "Augustine brings Greek philosophy into Christian thought."
+      "description": "Augustine came to Christianity by way of the Platonists, who taught him to look inward for truth. He keeps their ideas about light and goodness, and says plainly where they stop short."
     },
     {
       "type": "philosopher",
       "thinker": "anselm",
       "title": "Faith seeking understanding",
-      "description": "Anselm tries to prove God's existence by reason alone."
+      "description": "Anselm already believes, and wants to understand what he believes. His famous argument tries to show, from the idea of God alone, that God must exist. Try to say which step you doubt."
     },
     {
       "type": "philosopher",
       "thinker": "aquinas",
       "title": "The great synthesis",
-      "description": "Aquinas shows how Aristotle and theology fit together."
+      "description": "Aquinas thinks reason can prove that God exists, though it cannot reach truths such as the Trinity. He starts from ordinary facts about change and causes, not from the idea of God."
     },
     {
       "type": "philosopher",
       "thinker": "hegel",
       "title": "Reason as Spirit",
-      "description": "Hegel folds religion into the story of reason itself."
+      "description": "Hegel does not set religion against philosophy. He thinks both express the same truth, one in images and one in concepts. Ask whether a believer could accept that."
     },
     {
       "type": "philosopher",
       "thinker": "kierkegaard",
-      "title": "The leap of faith",
-      "description": "Kierkegaard insists that faith cannot be reduced to reason."
+      "title": "Faith against the system",
+      "description": "For Kierkegaard, a truth about how to live cannot be settled by a system. Faith is a risk taken by a single person, and Abraham on the way to sacrifice Isaac shows how hard it is to explain to anyone else."
     },
     {
       "type": "philosopher",
       "thinker": "nietzsche",
       "title": "God is dead",
-      "description": "Nietzsche asks what happens to morality without God."
+      "description": "Nietzsche is less interested in whether God exists than in what belief did for us. Look for his account of where Christian morality came from, and what he fears will take its place."
     },
     {
       "type": "reading",
       "title": "What ‘God is dead’ means",
-      "description": "A short guide to a famous, often misread line.",
+      "description": "A short guide to a famous line that is often misread.",
       "content": [
-        "When Nietzsche's madman cries ‘God is dead … and we have killed him’, he is not making a scientific claim. He means that belief in God no longer anchors European culture — and that most people have not yet faced what follows.",
-        "If the old source of values is gone, Nietzsche asks, who will create new ones? The question opened the way for existentialism."
+        "The line comes from section 125 of The Gay Science (1882). A madman runs into the marketplace on a bright morning, carrying a lantern and crying that he is looking for God. The people there laugh, because most of them do not believe in God anyway. ‘Is he lost?’ they ask. ‘Is he hiding?’ The madman answers that God is dead, and that we have killed him.",
+        "So the speech is not aimed at believers. It is aimed at people who have dropped the belief and noticed nothing. The madman asks how we could drink up the sea, or unchain the earth from its sun. In Nietzsche’s view the European idea that every person matters, that pity is good, that truth is worth any sacrifice, had grown up around faith in God. Take the faith away and those ideas do not vanish at once, but nothing holds them up.",
+        "When the crowd only stares, the madman throws his lantern to the ground and says he has come too early. The news has not yet reached people’s ears. Nietzsche expected it to arrive as nihilism, the sense that nothing is worth more than anything else.",
+        "He did not think nihilism was the last word. The same event could free people to examine their values and make new ones, which is what he hoped for from the ‘free spirits’ he wrote for. Whether anyone can create values, or whether that puts more on human beings than they can carry, is the question he left to the existentialists.",
+        "Look back over the path from here. Augustine, Anselm and Aquinas assumed that reason and faith lead to the same place. Hegel tried to join them, Kierkegaard to separate them. Nietzsche asks what we owe to both once neither can be taken for granted."
       ]
     }
   ]

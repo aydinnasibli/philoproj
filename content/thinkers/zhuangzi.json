@@ -19,7 +19,12 @@
   "wikidataId": "Q47739",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhuang_Zhou",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "wang-bi",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "In his best-known story Zhuangzi dreams he is a butterfly, then wakes unsure whether he is a man who dreamt he was a butterfly or a butterfly dreaming he is a man. The story unsettles our confidence that the point of view we happen to occupy is the real one.",
     "Every judgement of ‘this is right’ and ‘that is wrong’ is made from some standpoint, and what one school calls right another calls wrong. Rather than pick a winner, Zhuangzi seeks the ‘pivot of the Way’, a centre from which all sides can be seen and answered without end.",
@@ -44,7 +49,8 @@
       "year": 0,
       "synopsis": "A book of fables, dialogues and arguments in 33 chapters, arranged by Guo Xiang around AD 300 from a longer collection. The seven Inner Chapters, closest to Zhuangzi himself, include the butterfly dream, Cook Ding and the useless tree; the later chapters add writings by followers and others.",
       "excerpt": "Chuang Tzŭ went on fishing, and without turning his head said, “I have heard that in Ch’u there is a sacred tortoise which has been dead now some three thousand years. And that the prince keeps this tortoise carefully enclosed in a chest on the altar of his ancestral temple. Now would this tortoise rather be dead and have its remains venerated, or be alive and wagging its tail in the mud?” “It would rather be alive,” replied the two officials, “and wagging its tail in the mud.” “Begone!” cried Chuang Tzŭ. “I too will wag my tail in the mud.”",
-      "url": "https://www.gutenberg.org/ebooks/59709"
+      "url": "https://www.gutenberg.org/ebooks/59709",
+      "text": "zhuangzi"
     }
   ]
 }

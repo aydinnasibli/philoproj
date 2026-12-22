@@ -1,0 +1,59 @@
+{
+  "slug": "latin-american-philosophy",
+  "title": "Latin American Philosophy",
+  "status": "published",
+  "eraRange": "c. 1500 – present",
+  "startYear": 1500,
+  "tagline": "From Nahua thought and the conquest to the philosophy of liberation.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q3745514",
+  "members": [
+    {
+      "thinker": "sor-juana",
+      "key": true
+    },
+    {
+      "thinker": "jose-carlos-mariategui",
+      "key": true
+    },
+    {
+      "thinker": "enrique-dussel",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "The conquest of the Americas raised a question that has never gone away: what conquerors owe to people they have no right to rule.",
+    "Indigenous peoples had reflective traditions of their own, such as the Nahua search for balance on a \"slippery earth\".",
+    "Ideas taken from Europe have to be tested against the history and needs of Latin America, and often changed.",
+    "Philosophy cannot ignore poverty, race and dependence, because these decide who is heard.",
+    "Ethics should begin from the people whom a social order harms or leaves out."
+  ],
+  "description": [
+    "Latin American philosophy is the philosophical thought of Mexico, Central and South America and the Spanish-speaking Caribbean, from the Indigenous civilisations and the colonial universities to the present. It includes work in nearly every European tradition, together with questions that arose from the region's own history of conquest, mixture and inequality.",
+    "Its best-known themes are the rights of Indigenous peoples, the identity of nations made from many peoples, and liberation from poverty and foreign domination. Major figures include Bartolomé de las Casas, Sor Juana Inés de la Cruz, José Carlos Mariátegui, Leopoldo Zea and Enrique Dussel.",
+    "## Did the Aztecs have philosophy?",
+    "The Nahua peoples of central Mexico, among them the Aztecs, had teachers called tlamatinime, \"knowers of things\". Their poems and speeches ask what is lasting in a world where even jade breaks. The earth is slippery, they said, and the task of life is to keep one's balance on it. According to James Maffie, they saw all reality as a single sacred energy, teotl, always in motion.",
+    "The evidence is difficult. Many painted books were burned, and most texts were written down after the conquest, often by Christian friars and their Nahua pupils. Miguel León-Portilla argued in 1956 that they contain real philosophy. Doubters answer that they are religious poetry, or that the friars shaped them. Much depends on how narrowly the word philosophy is defined. The Maya, the Inca and other peoples left traditions that raise the same question.",
+    "## The conquest and the rights of Indigenous peoples",
+    "In 1511 the friar Antonio de Montesinos asked the settlers of Hispaniola by what right they held the Indians in slavery. Bartolomé de las Casas, once a settler with Indigenous labourers himself, became the most persistent critic of the conquest. At Valladolid in 1550 and 1551 he opposed Juan Ginés de Sepúlveda, who used Aristotle's idea of natural slaves to justify war. Las Casas replied that the peoples of America were fully rational, that they governed themselves, and that faith can only be offered by persuasion.",
+    "The debate had no clear winner, and the conquest went on. Las Casas's own record is mixed: early on he proposed bringing enslaved Africans to spare the Indians, a view he later bitterly regretted. Some recent writers also note that he wished to convert Indigenous people peacefully, but still to convert them.",
+    "## Colonial universities and Sor Juana",
+    "Universities opened in Lima and Mexico in the 1550s and taught the scholastic philosophy of Spain. Alonso de la Vera Cruz wrote the first philosophical textbooks of the Americas in Mexico, and Antonio Rubio's Mexican Logic was used in Europe. The most original mind of the colony was outside the universities. Sor Juana, a nun, wrote a long poem about a soul that tries and fails to understand the universe, and in 1691 defended the right of women to study. She is often called the first feminist of the Americas.",
+    "## Independence, order and progress",
+    "The leaders of independence read the French Enlightenment and English liberals. Simón Bolívar doubted that foreign constitutions would suit peoples so different from those who had written them. In 1840 Juan Bautista Alberdi asked for a philosophy that would deal with the practical needs of the new nations.",
+    "In the later nineteenth century the answer for many was positivism, the belief of Auguste Comte that science should guide society. Brazil put its motto, \"Order and Progress\", on the flag. In Mexico it was used to defend the long dictatorship of Porfirio Díaz. Writers such as Domingo Faustino Sarmiento contrasted European civilisation with native barbarism, and some governments favoured European immigrants in order to whiten the population.",
+    "Around 1910 a new generation rebelled. Antonio Caso and José Vasconcelos in Mexico and Alejandro Korn in Argentina, helped by the ideas of Bergson, defended freedom and creativity against a mechanical picture of human beings. Vasconcelos praised the mixing of peoples as the start of a \"cosmic race\". His critics have shown that he still ranked the races, and that he expected Indigenous peoples to be absorbed.",
+    "## Mariátegui and the question of land",
+    "The Peruvian Marxist Mariátegui changed the terms of the argument in 1928. The oppression of Indigenous people was not a matter of race, culture or schooling, he wrote. It came from the ownership of land. Socialism in Peru would have to be created anew, using the cooperative habits of Andean villages. Opponents said that he idealised the Incas, and his own book contains contemptuous remarks about Black and Chinese Peruvians.",
+    "## Is there a distinctively Latin American philosophy?",
+    "From the 1940s this became a favourite subject of debate. Leopoldo Zea held that philosophy is authentic when people think about universal problems from their own circumstances. Risieri Frondizi replied that philosophy, like science, has no nationality, and that Latin America had not yet produced much that was original. In 1968 the Peruvian Augusto Salazar Bondy gave a harsher answer: a dominated culture can produce only imitation, until it ends its dependence. Zea objected that even borrowed ideas are changed by those who use them for their own purposes.",
+    "## What is the philosophy of liberation?",
+    "The philosophy of liberation began in Argentina around 1971, in the same years as liberation theology and Paulo Freire's Pedagogy of the Oppressed. Its members agreed that philosophy should serve the freedom of the poor. Dussel became its best-known voice. Drawing on Emmanuel Levinas and later on Marx, he argued that every social order treats itself as the whole, and that ethics begins when it hears those left outside. Political violence, and from 1976 a military dictatorship, drove many of the group into exile.",
+    "There were quarrels inside it from the start. Horacio Cerutti Guldberg warned that \"the people\" was a vague idea that could serve populist leaders. Ofelia Schutte criticised his early writings on women, which treated the roles of the sexes as fixed by nature, and Dussel later revised them. Philosophers trained in logic and analysis, a strong tradition in Mexico, Argentina and Brazil, have complained that commitment took the place of argument. Its defenders answer that no philosophy is neutral, and that it is better to say whose side one is on.",
+    "## Influence and open questions",
+    "The sociologist Aníbal Quijano argued that ideas of race born in the conquest still organise work and knowledge, which he called the \"coloniality of power\". María Lugones added that colonial rule also imposed its own idea of gender. This \"decolonial\" thinking is now read all over the world. Some critics say that it treats Europe as a single block, or speaks for Indigenous people more than it listens to them.",
+    "The region has also given logic one of its liveliest modern branches: the Brazilian Newton da Costa studied systems that can contain a contradiction without collapsing. What unites so varied a field is still argued over, and much of it has never been translated into English. A good place to start is Sor Juana's Answer to Sor Filotea, which is short, witty and personal, followed by the second of Mariátegui's Seven Interpretive Essays."
+  ]
+}

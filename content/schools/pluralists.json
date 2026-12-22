@@ -1,0 +1,51 @@
+{
+  "slug": "pluralists",
+  "title": "Pluralism (Presocratic)",
+  "status": "published",
+  "eraRange": "c. 470 – 420 BC",
+  "startYear": -470,
+  "tagline": "Many ingredients, one changing world",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "empedocles",
+      "key": true
+    },
+    {
+      "thinker": "anaxagoras",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "atomism"
+  ],
+  "coreIdeas": [
+    "Nothing comes from nothing, and nothing is ever wholly destroyed.",
+    "What we call birth and death is the mixing and separating of lasting ingredients.",
+    "The world is made of many basic things, not one.",
+    "Mixture needs a cause: Love and Strife, or Mind."
+  ],
+  "description": [
+    "The Pluralists were Greek philosophers of the fifth century BC who explained the changing world as a mixture of many lasting ingredients. The name covers Empedocles and Anaxagoras, who worked separately and never formed a school; later historians grouped them because they answered the same problem in similar ways.",
+    "That problem came from Parmenides, who had argued that nothing can come into being or pass away. The Pluralists accepted his argument and still tried to save the world we see. Their answer prepared the way for the atomists.",
+    "## The challenge of Parmenides",
+    "Earlier thinkers in Miletus had said that everything is really one thing, such as water or air, which turns into everything else. Parmenides objected that what is cannot come from what is not, and that nothing real can cease to be. If there is only one basic thing, it must stay for ever as it is, and change is an illusion.",
+    "The Pluralists saw a way out. Suppose there are several basic things and that none of them ever begins, ends or alters. They can still move, mix and separate. A painter makes trees, birds and people out of a few colours, Empedocles says, and nature makes everything in the same way.",
+    "## Empedocles: four roots, two forces",
+    "Empedocles (c. 495–435 BC) lived at Acragas in Sicily and wrote in verse. He named four \"roots\": earth, air, fire and water. Flesh, bone and blood are the four mixed in different proportions; bone, for instance, is two parts earth, two parts water and four parts fire.",
+    "Two forces move the roots. Love draws unlike things together, and Strife pulls them apart. They take turns. When Love rules completely, everything is blended in a single sphere; when Strife wins, the roots stand separate. A world like ours exists while the balance is shifting. He was also a religious teacher who believed that souls pass through many lives, and how this fits with his account of nature is still discussed.",
+    "## Anaxagoras: a portion of everything",
+    "Anaxagoras (c. 500–428 BC) came from Clazomenae in what is now Turkey and spent much of his life in Athens, where he was close to the statesman Pericles. He asked how hair could come from what is not hair and flesh from what is not flesh. We eat bread and drink water, and our bodies grow. His answer was that hair, flesh and everything else were already in the food, in portions too small to notice. \"In everything there is a portion of everything except Nous,\" he wrote, Nous being his word for Mind, and a thing is called after what it has most of.",
+    "At first all things were together in one mass where nothing could be made out. Then Mind, which is unmixed and the finest of all things, started a rotation that separated the dense from the rare and the dark from the bright. Socrates, in Plato's Phaedo, says that he was delighted to hear that Mind arranges everything, and then disappointed to find that Anaxagoras went on to explain things by air, ether and water.",
+    "## How do the two differ?",
+    "Empedocles has just four basic ingredients, and everything else is a compound of them. Anaxagoras has no short list. However finely a thing is divided, each piece still contains a share of everything. Empedocles explains movement by two opposed forces, Anaxagoras by a single Mind that gave the first push.",
+    "## The sun is a stone",
+    "Both men offered natural explanations of what others put down to the gods. Anaxagoras said that the sun is a fiery stone larger than the Peloponnese and that the moon shines with borrowed light. He explained eclipses correctly. He is said to have been prosecuted at Athens for impiety and to have left for Lampsacus, though the date and details of the trial are uncertain. Empedocles suggested that early living creatures included many ill-matched combinations, of which only the fit ones survived. Aristotle rejected the idea; modern readers have compared it, with caution, to natural selection.",
+    "## From the Pluralists to the atomists",
+    "Leucippus and Democritus took the next step. Their atoms, like the four roots, never begin or end, and all change is rearrangement. But atoms have no colour or warmth of their own. They differ only in things such as shape and size, and they move in empty space without needing Love, Strife or Mind.",
+    "## What lasted",
+    "The four roots, renamed elements, were taken over by Plato and Aristotle and remained part of science and medicine until the rise of modern chemistry in the eighteenth century. The principle beneath them has lasted better. That matter is neither created nor destroyed in ordinary changes, only rearranged, is still a working rule of chemistry.",
+    "A good place to start is the fragments themselves, which are short: John Burnet's Early Greek Philosophy gives an older English translation that is free to read."
+  ]
+}

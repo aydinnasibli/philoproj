@@ -1,0 +1,19 @@
+{
+  "slug": "tao-te-ching",
+  "thinker": "laozi",
+  "title": "The Tao Teh King",
+  "translator": "James Legge",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/216",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Part 1"
+    },
+    {
+      "part": "",
+      "title": "Part II"
+    }
+  ]
+}

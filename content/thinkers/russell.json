@@ -49,11 +49,11 @@
   "keyTakeaways": [
     "The grammar of a sentence can hide its logical form, and many philosophical puzzles come from mistaking one for the other. Finding the true form by analysis became the central method of analytic philosophy.",
     "The theory of descriptions: ‘the present King of France is bald’ says that there is exactly one King of France and that he is bald. Since there is none, the sentence is false — not about a shadowy non-existent king.",
-    "Logicism: all pure mathematics can be derived from a small number of logical concepts and principles. Principia Mathematica, written with Whitehead, tried to carry this out in full.",
+    "Logicism is the claim that mathematics is really logic. Principia Mathematica, written with Whitehead, tried to prove it step by step. The attempt needed assumptions, such as that there are infinitely many things, which hardly look like truths of logic, and most philosophers think it fell short. The tools it created changed logic for good.",
     "Russell’s paradox — the class of all classes that are not members of themselves both is and is not a member of itself — showed that not every condition defines a class. His answer, the theory of types, sorts entities into levels to block such self-reference.",
     "Knowledge by acquaintance, direct awareness of sense-data and universals, differs from knowledge by description, which reaches things only through true statements about them. Every proposition we can understand must be made up of things we are acquainted with.",
-    "Logical atomism: the world consists of simple facts that are independent of one another, and complex facts and ordinary objects are logical constructions out of them. An ideal logical language would show this structure plainly.",
-    "Neutral monism: mind and matter are both built out of a more basic stuff that is neither mental nor physical. In The Analysis of Mind he took over this view from William James and the American new realists.",
+    "Logical atomism holds that the world consists of simple facts, independent of one another. ‘France is at war’ does not name a mysterious thing called France; it sums up countless facts about particular people and what they do. An ideal language would show this structure openly.",
+    "Neutral monism says that mind and matter are made of the same stuff, which is in itself neither. The same event can be sorted in two ways, much as one name can appear in two lists: with other appearances of a table it belongs to physics, and with my memories and feelings it belongs to my mind.",
     "Philosophy is valuable less for definite answers than for its questions, which enlarge our sense of what is possible and loosen dogmatic certainty. He wanted beliefs held in proportion to the evidence, in politics and religion as in science."
   ],
   "biography": [
@@ -63,7 +63,7 @@
     "His popular The Problems of Philosophy (1912) and the Lowell Lectures of 1914, Our Knowledge of the External World, presented philosophy as logical analysis applied to knowledge. During the First World War his opposition to conscription led in 1916 to a fine of £100 and dismissal from his Trinity lectureship. In 1918 he was sentenced to six months in Brixton prison for an article against the war, and wrote his Introduction to Mathematical Philosophy there. That year he also gave the lectures on logical atomism.",
     "The core of his philosophy is analysis. Ordinary grammar hides logical form: ‘the present King of France is bald’ looks like a sentence about an object, but it says that there is exactly one King of France and that whoever he is, he is bald — and so it is simply false. Knowledge, he argued, rests on acquaintance with sense-data and universals; everything else is known by description. Physical objects and even minds are logical constructions from simpler data, and in The Analysis of Mind (1921) he adopted neutral monism, the view that mind and matter are built from a stuff that is neither.",
     "In 1920 he visited Soviet Russia, where he met Lenin and came away hostile to Bolshevism, and he then lectured in China. He married Dora Black in 1921, and in 1927 they founded Beacon Hill, an experimental school. He became the third Earl Russell in 1931 on his brother’s death, and married Patricia Spence in 1936. In 1940 his appointment at the City College of New York was revoked after a court found him morally unfit to teach, because of his writings on sex and marriage. He returned to Trinity in 1944.",
-    "A History of Western Philosophy (1945) became one of his best-selling books. He received the Order of Merit in 1949 and the Nobel Prize in Literature in 1950, and married Edith Finch in 1952. After the atomic bombings he campaigned against nuclear weapons: he and Albert Einstein issued the Russell–Einstein Manifesto in 1955, he became the first president of the Campaign for Nuclear Disarmament in 1958, and in 1961, aged eighty-nine, he was imprisoned for a week in connection with anti-nuclear protests. He died at Penrhyndeudraeth in Wales on 2 February 1970, aged ninety-seven.",
+    "A History of Western Philosophy (1945) became one of his best-selling books. He had supported the war against Hitler from 1940, and in the first years after it he argued that the West should threaten the Soviet Union with war to make it accept international control of atomic weapons, a position he later abandoned. He received the Order of Merit in 1949 and the Nobel Prize in Literature in 1950, and married Edith Finch in 1952. After the atomic bombings he campaigned against nuclear weapons: he and Albert Einstein issued the Russell–Einstein Manifesto in 1955, he became the first president of the Campaign for Nuclear Disarmament in 1958, and in 1961, aged eighty-nine, he was imprisoned for a week in connection with anti-nuclear protests. He died at Penrhyndeudraeth in Wales on 2 February 1970, aged ninety-seven.",
     "With Frege and Moore he is counted a founder of analytic philosophy. His logic shaped twentieth-century work on the foundations of mathematics; his theory of descriptions was called a paradigm of philosophy by Frank Ramsey; and his ideas were taken up by Wittgenstein, Carnap and the Vienna Circle, Quine and Ayer, and criticised by P. F. Strawson. His essays on religion, education, marriage and politics, among them Why I Am Not a Christian (1927), reached far beyond academic philosophy."
   ],
   "importantWorks": [
@@ -102,21 +102,48 @@
       "year": 1914,
       "synopsis": "The Lowell Lectures given in Boston in 1914: philosophy as logical analysis, with physical objects constructed from sense-data and the problems of infinity and continuity solved by the new logic.",
       "excerpt": "The topics we discussed in our first lecture, and the topics we shall discuss later, all reduce themselves, in so far as they are genuinely philosophical, to problems of logic. This is not due to any accident, but to the fact that every philosophical problem, when it is subjected to the necessary analysis and purification, is found either to be not really philosophical at all, or else to be, in the sense in which we are using the word, logical. But as the word \"logic\" is never used in the same sense by two different philosophers, some explanation of what I mean by the word is indispensable at the outset.",
-      "url": "https://www.gutenberg.org/ebooks/37090"
+      "url": "https://www.gutenberg.org/ebooks/37090",
+      "text": "our-knowledge-of-the-external-world"
+    },
+    {
+      "title": "Why Men Fight (Principles of Social Reconstruction)",
+      "year": 1916,
+      "synopsis": "Lectures given in London during the First World War. Russell argues that impulse, more than reason, drives people to war, and asks how the state, property, schools and marriage could be changed to encourage creative impulses instead.",
+      "excerpt": "Men fear thought as they fear nothing else on earth—more than ruin, more even than death.",
+      "url": "https://www.gutenberg.org/ebooks/55610",
+      "text": "why-men-fight"
+    },
+    {
+      "title": "Political Ideals",
+      "year": 1917,
+      "synopsis": "Five short essays against both unchecked capitalism and an all-powerful state. Politics should be judged by how much room it leaves for people to create and not merely to own.",
+      "excerpt": "The best life is the one in which the creative impulses play the largest part and the possessive impulses the smallest.",
+      "url": "https://www.gutenberg.org/ebooks/4776",
+      "text": "political-ideals"
     },
     {
       "title": "Mysticism and Logic",
       "year": 1918,
       "synopsis": "Essays on science, logic and the good life, including ‘A Free Man’s Worship’, ‘On the Notion of Cause’ and ‘Knowledge by Acquaintance and Knowledge by Description’.",
       "excerpt": "Metaphysics, or the attempt to conceive the world as a whole by means of thought, has been developed, from the first, by the union and conflict of two very different human impulses, the one urging men towards mysticism, the other urging them towards science. Some men have achieved greatness through one of these impulses alone, others through the other alone: in Hume, for example, the scientific impulse reigns quite unchecked, while in Blake a strong hostility to science co-exists with profound mystic insight.",
-      "url": "https://www.gutenberg.org/ebooks/25447"
+      "url": "https://www.gutenberg.org/ebooks/25447",
+      "text": "mysticism-and-logic"
+    },
+    {
+      "title": "Proposed Roads to Freedom",
+      "year": 1918,
+      "synopsis": "A fair-minded account of socialism, anarchism and syndicalism, finished just before Russell went to prison for his opposition to the war. He sets out what each promises and where he thinks each goes wrong.",
+      "excerpt": "The great majority of men and women, in ordinary times, pass through life without ever contemplating or criticising, as a whole, either their own conditions or those of the world at large.",
+      "url": "https://www.gutenberg.org/ebooks/690",
+      "text": "proposed-roads-to-freedom"
     },
     {
       "title": "The Analysis of Mind",
       "year": 1921,
       "synopsis": "Lectures arguing that mind and matter are both built from a neutral stuff, neither mental nor physical, and analysing belief, memory and desire in terms close to behaviourism.",
       "excerpt": "The stuff of which the world of our experience is composed is, in my belief, neither mind nor matter, but something more primitive than either. Both mind and matter seem to be composite, and the stuff of which they are compounded lies in a sense between the two, in a sense above them both, like a common ancestor.",
-      "url": "https://www.gutenberg.org/ebooks/2529"
+      "url": "https://www.gutenberg.org/ebooks/2529",
+      "text": "analysis-of-mind"
     },
     {
       "title": "A History of Western Philosophy",

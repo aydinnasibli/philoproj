@@ -1,0 +1,45 @@
+{
+  "slug": "jayarashi-bhatta",
+  "name": "Jayarashi Bhatta",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 770,
+  "deathYear": 830,
+  "coreBranch": "Epistemology",
+  "hookQuote": "When proper definitions are absent, how is it possible that one would treat both the cognitive criteria and their objects as genuinely real?",
+  "shortSummary": "Jayarashi Bhatta (around AD 800) wrote the strangest book to come out of the Indian materialist tradition. Taking each school’s account of knowledge in turn, he argued that none of them holds together, and that we can live perfectly well without one.",
+  "avatarUrl": "",
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q3497372",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Jayar%C4%81%C5%9Bi_Bha%E1%B9%AD%E1%B9%ADa",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Theories of knowledge go round in a circle. To know which methods can be trusted we would have to compare their results with reality, but we need trustworthy methods to find out what reality is.",
+    "He took on the definitions of perception offered by Nyaya, Mimamsa, Samkhya, Buddhist and Jain philosophers. Each, he argued, fails to separate a true perception from a mirage or a dream. It does not follow that our eyes always deceive us.",
+    "Inference is in worse trouble. It has to move from the cases we have seen to all cases, and nothing we have seen gives us that link. European readers will think of Hume, who raised a related doubt some nine centuries later.",
+    "Testimony cannot rescue us. To rely on scripture or an expert we must already know who is reliable, and the authorities contradict one another.",
+    "His method was to refute and to stop there. He draws out every consequence an opponent could accept, shows that each leads to trouble, and does not put a theory of his own in the place of the one that has fallen.",
+    "Universals, such as a ‘cowness’ shared by all cows, do not exist. If they did, they would have to be different from individual cows, or the same as them, or both, and he finds each answer impossible.",
+    "Beneath the criticism are some firm views. He treats gods, demons and atoms as stock examples of things that do not exist, rejects rebirth and the rewards of past deeds, and says that consciousness comes from a combination of the elements.",
+    "When the theories have gone, ordinary life remains. ‘The worldly path should be followed’, he quotes at the start of his book, for in everyday dealings the fool and the wise are alike."
+  ],
+  "biography": [
+    "Almost nothing is known about Jayarashi Bhatta except that he wrote one remarkable book. Scholars work out his date from the authors he seems to know and from those who first mention him: he was probably active somewhere between 770 and 840. The years given here are an estimate. He may have lived in the south of India, because the earliest writers to discuss him were Jain philosophers of the south, but the evidence is weak. His title, Bhatta, was often used by learned Brahmins, though not only by them.",
+    "His book is the Tattvopaplavasimha. The title can be understood as ‘The Lion of the Dissolution of All Categories’ or ‘The Lion Destroying the Delusion of Categories’. For centuries it was known only through remarks by other writers. In 1926 the scholars Sukhlalji Sanghavi and Rasiklal Parikh found a palm-leaf manuscript in a library at Patan in Gujarat, and they published the text in 1940. It overturned the usual picture of its author, who had been taken for an ordinary materialist.",
+    "To follow the book one has to know what it attacks. By the eighth century Indian philosophers shared a way of arguing. Before making claims about the soul, God or matter, a school set out its pramanas, the sources of knowledge it accepted. Most accepted perception and inference, and many added the testimony of a reliable person or of scripture. They disagreed about the list and the definitions, but agreed that a sound account of knowledge must come first and that everything else could be built on it.",
+    "Jayarashi goes for the foundation. Whether a source of knowledge is genuine, he says at the outset, depends on its being properly defined, and what we may say about objects depends on the sources. If the definitions fail, both go. He then takes the definitions one at a time. Suppose that perception is defined as a cognition that does not go astray. How do we find out that it has not gone astray? If by another cognition, that one has to be tested as well. If by acting on it and succeeding, we have to know that the success was real. He presses such questions on the followers of Nyaya, Mimamsa and Samkhya, and on Buddhists and Jains.",
+    "The form of argument was not new. The Buddhist Nagarjuna had used it, showing that an opponent’s view leads to consequences the opponent cannot accept. Orthodox logicians called debate of this kind mere wrangling, since the critic defends no position. Jayarashi did not see that as a fault. If someone claims to have a definition, showing that it fails is a complete reply. And to refute a claim is not to assert its opposite: when he has disposed of universals he does not tell us what there is in their stead.",
+    "Was he a materialist? The Charvakas, or Lokayatas, were known for holding that perception is the only source of knowledge and that everything, consciousness included, is made of earth, water, fire and air. Jayarashi will not defend even perception as the philosophers define it. For this reason some scholars deny that he belonged to the school. Yet he calls its legendary founder ‘Honourable Brihaspati’, quotes his verses with approval and claims to have found arguments that Brihaspati missed. He also has no time for rebirth, heaven or the authority of scripture. Many scholars therefore see him as an independent offshoot of the tradition.",
+    "It is just as hard to say what sort of sceptic he was. He never announces that nothing can be known, and he does not doubt that we see, eat and talk to our neighbours. He relies on logic throughout. His target is the claim of philosophers to have put knowledge on a secure footing. He has been compared with Sextus Empiricus, who also set argument against argument and then lived by custom. But the ancient sceptic hoped for peace of mind, and Jayarashi promises nothing of the sort. He sounds as if he is enjoying the fight, and he ends by praising his own book for crushing the conceit of charlatans.",
+    "Most Indian philosophers dealt with him by silence. The exceptions were mainly Jains. Vidyananda, writing around 850, and later Anantavirya replied to him, and Jain authors also took over his way of arguing and used it against their rivals. As late as the thirteenth century Mallishena sent readers to his book for a full refutation of the sources of knowledge. No commentary on it is known. Modern study began with the edition of 1940, and Eli Franco’s partial translation of 1987 made him known outside India. He is now read as evidence that Indian philosophy, often described as a search for liberation, had room for someone who doubted the whole enterprise."
+  ],
+  "importantWorks": [
+    {
+      "title": "Tattvopaplavasimha",
+      "year": 0,
+      "synopsis": "His only surviving work, written probably in the first half of the ninth century. It examines the definitions of perception, inference, testimony and other sources of knowledge put forward by the main Indian schools and rejects them all. Along the way it attacks universals, causation, momentariness, the soul and rebirth, and it closes with a boast that its arguments will defeat all comers."
+    }
+  ]
+}

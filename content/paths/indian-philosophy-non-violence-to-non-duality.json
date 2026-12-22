@@ -2,9 +2,9 @@
   "slug": "indian-philosophy-non-violence-to-non-duality",
   "title": "Indian Philosophy: From Non-Violence to Non-Duality",
   "status": "published",
-  "description": "Journey through 1,800 years of South Asian thought: Jain non-violence, Buddhist analysis of emptiness and perception, Yoga psychology, Kashmiri aesthetics, and the great three-way Vedanta debate.",
+  "description": "What is the self, and what would it mean to be free? Indian philosophers argued over these questions for more than two thousand years. This path goes from the Jains and the Buddha, through Buddhist logic and Yoga, to the three great schools of Vedanta and the Shaiva thinkers of Kashmir.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 80,
   "tags": [
     "Indian Philosophy",
     "Metaphysics",
@@ -14,71 +14,75 @@
     {
       "type": "philosopher",
       "thinker": "mahavira",
-      "title": "Ahimsa and many-sided truth",
-      "description": "Begin with Jainism's radical non-violence and humble insistence that no single view holds all of reality."
+      "title": "Non-violence",
+      "description": "Mahavira taught that every living thing has a soul, and that harming any of them binds one’s own. Look for how far he carries the idea, and for the later Jain view that no single standpoint gives the whole truth."
     },
     {
       "type": "philosopher",
       "thinker": "buddha",
-      "title": "Suffering, impermanence, and no-self",
-      "description": "Follow the Buddha's diagnosis of clinging and his path beyond rigid metaphysical dogma."
+      "title": "Suffering and no-self",
+      "description": "The Buddha looked for a lasting self and reported finding only changing processes: body, feeling, perception, habits, awareness. Letting go of the idea of such a self is part of the way out of suffering."
     },
     {
       "type": "philosopher",
       "thinker": "nagarjuna",
-      "title": "Emptiness as interdependence",
-      "description": "Watch Nagarjuna dismantle fixed essences using relentless logical argument."
+      "title": "Emptiness",
+      "description": "Nagarjuna argues that nothing exists on its own: everything depends on causes, on parts and on how we think of it. That is what he means by empty. It does not mean that nothing exists."
     },
     {
       "type": "philosopher",
       "thinker": "vasubandhu",
-      "title": "Cognition-only and deep mind",
-      "description": "Explore Yogacara's sharp critique of atomism and its layered map of consciousness."
+      "title": "Is the world mind-made?",
+      "description": "Vasubandhu asks how you could tell a world of objects from a well-ordered experience of one. Dreams help him make the case. He then answers the obvious objections, such as why we all seem to see the same things."
     },
     {
       "type": "philosopher",
       "thinker": "dignaga",
-      "title": "Perception vs. concepts",
-      "description": "See how Dignaga rebuilt Indian logic around raw sensation and linguistic exclusion."
+      "title": "Seeing and thinking",
+      "description": "Dignaga allows only two sources of knowledge, perception and inference. Perception meets the particular thing; words and concepts work by ruling out what it is not. Follow that second idea with an example of your own."
     },
     {
       "type": "philosopher",
       "thinker": "patanjali",
-      "title": "Stilling the restless mind",
-      "description": "Step into classical Yoga's practical psychology of habit, attention, and awareness."
+      "title": "Stilling the mind",
+      "description": "The Yoga Sutra defines yoga as the stilling of the mind’s activity, so that awareness no longer mistakes itself for what it observes. Postures take up only a few lines of it."
     },
     {
       "type": "reading",
-      "title": "The three-way Vedanta debate",
-      "description": "One question, three classic answers on God, soul, and world.",
+      "title": "Three readings of one text",
+      "description": "How Shankara, Ramanuja and Madhva read the same scriptures and reached three pictures of God, the soul and the world.",
       "content": [
-        "Reading the same Upanishads and Brahma Sutras, Vedanta's three great masters reached strikingly different conclusions about unity and difference.",
-        "Adi Shankara taught pure non-duality (reality is one without a second); Ramanuja countered with qualified non-duality (souls and matter form God's real living body); and Madhva defended strict dualism (five permanent real distinctions between independent God and dependent creation)."
+        "Vedanta means ‘the end of the Vedas’: the Upanishads, and the work of making sense of them. Its schools share the same sources, above all the Upanishads, the Bhagavad Gita and the Brahma Sutra, a set of aphorisms so brief that they can hardly be read without a commentary. That is why so much of this debate takes the form of commentary.",
+        "Take one line. In the Chandogya Upanishad a father teaches his son about the source of everything, and ends each lesson with the words tat tvam asi, ‘you are that’. What does it say?",
+        "Shankara, usually placed in the eighth century, takes it as identity. The true self and Brahman, the ground of everything, are one without a second. The world of separate things comes from ignorance, as when a rope in poor light is taken for a snake. When the light improves, no snake has to be removed; one sees that there never was one.",
+        "Ramanuja, in the eleventh and twelfth centuries, objects that love and worship need two parties, and that ignorance has to belong to someone. For him souls and matter are real, and related to God as a body is to the self that directs it: distinct, yet never separate. ‘You are that’ says that the God who made the world is also the inner self of each person.",
+        "Madhva, in the thirteenth century, holds that difference is simply what we perceive, and that scripture confirms it. God, souls and matter are distinct for ever, though all else depends on God. He even proposed dividing the Sanskrit words differently, so that they read atat tvam asi, ‘you are not that’.",
+        "It would be easy to call one of them faithful and the others clever. Each has passages the others find awkward. As you read the next three steps, ask what each thinker believes would be lost if his opponents were right."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "shankara",
-      "title": "Non-duality: one without a second",
-      "description": "Meet Advaita Vedanta's rigorous account of Brahman, witness-consciousness, and ignorance."
+      "title": "One without a second",
+      "description": "Shankara argues that only Brahman is finally real and that liberation is knowledge, not something done. Look at how he keeps everyday life meaningful at its own level."
     },
     {
       "type": "philosopher",
       "thinker": "ramanuja",
-      "title": "Qualified non-duality and devotion",
-      "description": "See how Ramanuja defended real individuality, real nature, and loving bhakti."
+      "title": "The world as God’s body",
+      "description": "Ramanuja defends the reality of persons and things, and makes devotion (bhakti) the way to God. See how he turns Shankara’s idea of ignorance against him."
     },
     {
       "type": "philosopher",
       "thinker": "madhva",
-      "title": "Strict realism and dependence",
-      "description": "Discover Dvaita's sharp logical case for eternal difference."
+      "title": "Real differences",
+      "description": "Madhva lists five differences that never disappear, beginning with the one between God and the soul. Ask what this view makes easier to explain than Shankara’s, and what it makes harder."
     },
     {
       "type": "philosopher",
       "thinker": "abhinavagupta",
-      "title": "Consciousness as creative play",
-      "description": "Finish in Kashmir with non-dual awareness fused to theater, beauty, and aesthetic savoring."
+      "title": "Consciousness at play",
+      "description": "Abhinavagupta, in Kashmir around the year 1000, also teaches that all is one consciousness, but one that is active and expresses itself as the world. His theory of what happens to us at a play is part of the same thought."
     }
   ]
 }

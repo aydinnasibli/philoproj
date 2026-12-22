@@ -1,0 +1,81 @@
+{
+  "slug": "philosophy-and-empire",
+  "title": "Philosophy and Empire",
+  "status": "published",
+  "description": "What does being ruled by others do to people, and what would it take to be free? Nine thinkers from India, the Americas and Africa who lived with empire, racism or caste, and who often disagreed about the answer.",
+  "difficulty": "beginner",
+  "estimatedMinutes": 75,
+  "tags": [
+    "Political Philosophy",
+    "Colonialism",
+    "Justice"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "du-bois",
+      "title": "Seeing yourself through other eyes",
+      "description": "Du Bois describes what it is to look at yourself through the eyes of a world that despises you. He calls it double consciousness. Start here, because Fanon, later on this path, describes something like it."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "gandhi",
+      "title": "The means are the end",
+      "description": "Gandhi argues that a country which drives out its rulers by violence will have learned their methods and kept them. Read about satyagraha, and about the serious criticisms of his views on caste and race."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "tagore",
+      "title": "A warning about nations",
+      "description": "Tagore opposed British rule and was wary of nationalism as well. The nation, he thought, is people organised as a machine for power. Compare this with Gandhi, whom he admired and argued with."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "ambedkar",
+      "title": "Freedom for whom?",
+      "description": "Ambedkar asks what independence is worth to people whose own neighbours treat them as untouchable. Caste, he says, cannot be reformed. It has to be abolished, along with the religious authority that supports it."
+    },
+    {
+      "type": "reading",
+      "title": "Gandhi and Ambedkar",
+      "description": "Two leaders who wanted a free India and disagreed about what had to change first.",
+      "content": [
+        "In 1932 the British government announced that the so-called Depressed Classes, the people treated as untouchable, would elect some representatives of their own. Ambedkar had asked for this. Without it, he believed, they would always be outvoted by those who oppressed them. Gandhi, who was in prison at Poona, began a fast to the death against the plan. He feared that it would divide Hindus for ever. Ambedkar was under enormous pressure, since if Gandhi died, revenge might fall on his people. He gave way, in return for a larger number of reserved seats, about twice as many, which would be filled by the votes of the general electorate. The agreement is known as the Poona Pact.",
+        "Behind the bargaining lay a disagreement about caste. Gandhi thought untouchability a terrible sin and worked against it. For many years, however, he defended an ideal version of the four classes, or varnas, in which everyone would follow a hereditary calling and none would rank above another. The cure was a change of heart among caste Hindus.",
+        "A reform society in Lahore invited Ambedkar to preside over its conference in 1936. It read his speech in advance and asked for changes. He refused to alter a comma, the conference was cancelled, and he published the speech himself as Annihilation of Caste. Caste, he argued, does more than divide labour. It divides the labourers themselves, and sets them in ranks. It rests on the belief that the scriptures command it, so one must have the courage to reject the authority of the scriptures. He called for a society based on liberty, equality and fraternity.",
+        "Gandhi replied in his newspaper that a religion should be judged by its best examples and not by its worst, and that the texts Ambedkar quoted could not all be accepted as the word of God. Ambedkar answered that saints had never attacked the system itself. In later years Gandhi’s position moved, and he came to favour marriage between castes. Ambedkar was not persuaded, and in 1956 he left Hinduism and became a Buddhist, with several hundred thousand followers.",
+        "The dispute raises a question that goes well beyond India. Can an unjust institution be mended by those who love the tradition it belongs to, or does justice sometimes require breaking with the tradition?"
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "jose-carlos-mariategui",
+      "title": "Neither copy nor imitation",
+      "description": "Mariátegui looks at Peru a century after independence and finds that most Indigenous people are still not free, because the land belongs to others. He takes up Marx and changes what does not fit."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "fanon",
+      "title": "What colonialism does to the mind",
+      "description": "Fanon was a psychiatrist, and he treats colonial rule as something that makes people ill. What he says about violence against it is hard to square with Gandhi, though readers dispute how far he defends violence and how far he describes it. Read both before you decide."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "kwame-nkrumah",
+      "title": "Independence is not enough",
+      "description": "A country can have a flag and an anthem and still be run from outside through trade, loans and aid. Nkrumah called this neo-colonialism. Consider also what he did with power once he held it."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "kwasi-wiredu",
+      "title": "Decolonising concepts",
+      "description": "Wiredu suggests a test. Translate a philosophical problem into your own language: if it disappears, perhaps it belonged only to the language you learned it in. He applies this to truth and to mind, and he looks to Akan tradition for a democracy that works by consensus."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "enrique-dussel",
+      "title": "Who was left out?",
+      "description": "Dussel dates the beginning of modern Europe to 1492. The confident European ‘I think’, he says, was preceded by an ‘I conquer’. Ethics should start with those whom a system makes its victims."
+    }
+  ]
+}

@@ -28,7 +28,7 @@ async function buildLlmsTxt(): Promise<string> {
     "",
     `> ${SITE_DESCRIPTION}`,
     "",
-    `${SITE_NAME} is a free, English-language guide to the history of philosophy across the world's traditions (Greek, Chinese, Indian, Islamic, Japanese, European and more). ` +
+    `${SITE_NAME} is a free, English-language guide to the history of philosophy across the world's traditions (Greek, Chinese, Indian, Islamic, Japanese, Korean, African, Latin American, European and more). ` +
       `It has ${thinkers.length} thinkers, ${schools.length} schools of thought and ${books.length} public-domain books to read in full. ` +
       "Each thinker page gives dates, a summary, key ideas, major works, and who taught and influenced whom.",
     "",

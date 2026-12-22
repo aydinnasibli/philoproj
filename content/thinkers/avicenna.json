@@ -2,7 +2,7 @@
   "slug": "avicenna",
   "name": "Avicenna (Ibn Sina)",
   "status": "published",
-  "era": "medieval",
+  "era": "islamic-world",
   "birthYear": 980,
   "deathYear": 1037,
   "coreBranch": "Metaphysics",
@@ -55,6 +55,14 @@
     {
       "thinker": "roger-bacon",
       "strength": "weak"
+    },
+    {
+      "thinker": "suhrawardi",
+      "strength": "strong"
+    },
+    {
+      "thinker": "ibn-tufayl",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [
@@ -113,7 +121,8 @@
       "year": 0,
       "synopsis": "His first work, written in his teens and dedicated to the Samanid ruler: a short treatise on the faculties of the soul, arguing that the rational soul is an immaterial substance that survives the body and receives knowledge from a separate intellect.",
       "url": "https://www.gutenberg.org/ebooks/58186",
-      "excerpt": "Therefore this outflow unto which the soul reaches is a mental essence, not a body, not in a body, standing of itself, and one which stands towards the rational soul in the stead of light to sight; yet however with this difference, namely that light supplies unto sight the power of perceiving only, and not the perceived form, whereas this essence supplies, exclusively by and through its sole and single self, unto the rational power, the power of perceiving, and brings about therein the perceived forms also, as we have set forth above."
+      "excerpt": "Therefore this outflow unto which the soul reaches is a mental essence, not a body, not in a body, standing of itself, and one which stands towards the rational soul in the stead of light to sight; yet however with this difference, namely that light supplies unto sight the power of perceiving only, and not the perceived form, whereas this essence supplies, exclusively by and through its sole and single self, unto the rational power, the power of perceiving, and brings about therein the perceived forms also, as we have set forth above.",
+      "text": "compendium-on-the-soul"
     }
   ]
 }

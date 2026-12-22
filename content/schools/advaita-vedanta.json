@@ -13,6 +13,10 @@
     {
       "thinker": "shankara",
       "key": true
+    },
+    {
+      "thinker": "vivekananda",
+      "key": false
     }
   ],
   "ledTo": [],

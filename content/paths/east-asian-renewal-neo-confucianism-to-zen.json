@@ -1,10 +1,10 @@
 {
   "slug": "east-asian-renewal-neo-confucianism-to-zen",
-  "title": "East Asian Renewal: Neo-Confucianism to Zen",
+  "title": "East Asian Renewal: From Wang Bi to the Kyoto School",
   "status": "published",
-  "description": "Trace how Chinese Daoism, Confucianism, and Buddhism blended across centuries — from Wang Bi's non-being to Zhu Xi's principle, Wang Yangming's active conscience, Dōgen's Zen time, and Kitarō Nishida's modern Kyoto School.",
+  "description": "How Daoist, Confucian and Buddhist ideas met and changed one another over seventeen centuries: from Wang Bi’s commentary on the Laozi, through Zhu Xi and Wang Yangming, to Dōgen’s Zen and the Kyoto School of modern Japan.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 50,
   "tags": [
     "Chinese Philosophy",
     "Japanese Philosophy",
@@ -14,47 +14,49 @@
     {
       "type": "philosopher",
       "thinker": "wang-bi",
-      "title": "Non-being as the ground",
-      "description": "Start with the prodigy who turned the Daodejing into a rigorous metaphysics of emptiness and principle."
+      "title": "Nothing as the ground",
+      "description": "Wang Bi died at twenty-three, having written a commentary on the Laozi that is still read. His central thought is that whatever gives rise to all things cannot itself be one of them."
     },
     {
       "type": "philosopher",
       "thinker": "zhu-xi",
       "title": "Principle and vital energy",
-      "description": "Explore Zhu Xi's grand Neo-Confucian synthesis that ruled East Asian education for six centuries."
+      "description": "Zhu Xi explained the world through li, the pattern that makes a thing what it is, and qi, the stuff it is made of. This is advice for daily life as well: to become good, investigate things until their pattern is clear."
     },
     {
       "type": "philosopher",
       "thinker": "wang-yangming",
       "title": "Knowledge is action",
-      "description": "See why Wang Yangming broke with Zhu Xi to locate moral clarity inside the living mind."
+      "description": "Wang Yangming tried Zhu Xi’s method on a clump of bamboo and fell ill. His own answer was that we already know what is right, and that knowing which does not lead to acting is not yet knowing."
     },
     {
       "type": "reading",
       "title": "Across the sea to Japan",
-      "description": "How Chinese Chan Buddhism became a distinct Japanese philosophy of time and presence.",
+      "description": "How Chinese Chan became Japanese Zen, and how Zen later met European philosophy.",
       "content": [
-        "When Dōgen sailed to Song-dynasty China in 1223, Neo-Confucianism and Chan Buddhism were both reshaping East Asian thought. He brought back a stripped-down focus on sitting meditation that collapsed the gap between practice and awakening.",
-        "Seven centuries later, Kitarō Nishida placed that Zen heritage directly into conversation with Kant, Hegel, William James, and phenomenology — forging Japan's first globally recognized modern school of philosophy."
+        "Buddhism reached China from India around the first century AD and was changed by the meeting. Early translators borrowed Daoist words for Buddhist ideas, and a school called Chan (from the Sanskrit dhyana, ‘meditation’) came to prize direct experience in ordinary life over the study of scriptures. Neo-Confucians such as Zhu Xi criticised Buddhists for turning away from family and society, while learning a good deal from them.",
+        "In 1223 a young Japanese monk named Dōgen sailed to China in search of a true teacher. He found one in Rujing, abbot of a monastery on Mount Tiantong, and returned in 1227 to teach what he had learned. Its core was seated meditation, practised for its own sake. If all beings already have the Buddha-nature, why practise at all? Tradition says that this question sent him to China. His answer was that practice is not a road to awakening. It is awakening, carried out here and now.",
+        "About seven hundred years later Japan was reading Kant, Hegel, Bergson and William James. Kitarō Nishida, who had practised Zen for years, wanted to put into philosophical argument an experience in which there is not yet a split between someone who sees and something seen. His book An Inquiry into the Good (1911) began from this ‘pure experience’, and the thinkers around him at Kyoto Imperial University became known as the Kyoto School.",
+        "Nishida did not simply translate Zen into Western terms. He used each tradition to put questions to the other. As you read Dōgen and then Nishida, ask which ideas survive the seven centuries between them, and which are new."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "dogen",
-      "title": "Being-Time in Zen",
-      "description": "Read how Dōgen dissolved the wall between fleeting moments and ultimate reality."
+      "title": "Being-time",
+      "description": "In his essay Uji, Dōgen says that things do not sit inside time as in a container: each thing, each moment of practice, is time. Read slowly, and connect it with his view that practice and awakening are one."
     },
     {
       "type": "philosopher",
       "thinker": "kitaro-nishida",
       "title": "Pure experience and nothingness",
-      "description": "Meet the founder of the Kyoto School bridging Zen awareness and Western philosophy."
+      "description": "Nishida starts from experience before it divides into self and world, and later looks for the ‘place’ in which both appear. See where he agrees with William James, and where he goes further."
     },
     {
       "type": "school",
       "school": "kyoto-school",
-      "title": "Modern East-West dialogue",
-      "description": "See how Nishida's circle opened an enduring global conversation on self and emptiness."
+      "title": "The Kyoto School",
+      "description": "Nishida’s colleagues and students, Tanabe and Nishitani among them, carried on the discussion of nothingness, religion and history. The page also covers the dispute over their writings during the war."
     }
   ]
 }

@@ -8,11 +8,11 @@
   "coreBranch": "Ethics",
   "hookQuote": "If I am asked ‘What is good?’ my answer is that good is good, and that is the end of the matter.",
   "shortSummary": "A Cambridge philosopher who, with Bertrand Russell, led the break with British idealism around 1900 and helped found analytic philosophy. His Principia Ethica argued that goodness is simple and indefinable, and his defence of common sense reshaped arguments about scepticism.",
-  "avatarUrl": "/media/portraits/moore-RqZhpyqyLeS41MFm0MwHGxHT3MRymc.jpg",
+  "avatarUrl": "/media/portraits/moore-jDuytIlUvqA7ge78Jj2vDD3UZxIadE.jpg",
   "portraitCredit": {
-    "author": "Ray Strachey",
+    "author": "Unknown",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:1914_George_Edward_Moore_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:G._E._Moore_young.jpg"
   },
   "networkX": 88.5,
   "networkY": 52,
@@ -67,7 +67,8 @@
       "year": 1903,
       "synopsis": "His most famous book: ‘good’ is a simple, indefinable property, and every attempt to define it commits the naturalistic fallacy. It ends with a consequentialist account of right action and a final chapter naming personal affection and aesthetic enjoyment as the greatest goods.",
       "url": "https://www.gutenberg.org/ebooks/53430",
-      "excerpt": "If I am asked ‘What is good?’ my answer is that good is good, and that is the end of the matter. Or if I am asked ‘How is good to be defined?’ my answer is that it cannot be defined, and that is all I have to say about it. But disappointing as these answers may appear, they are of the very last importance. To readers who are familiar with philosophic terminology, I can express their importance by saying that they amount to this: That propositions about the good are all of them synthetic and never analytic; and that is plainly no trivial matter."
+      "excerpt": "If I am asked ‘What is good?’ my answer is that good is good, and that is the end of the matter. Or if I am asked ‘How is good to be defined?’ my answer is that it cannot be defined, and that is all I have to say about it. But disappointing as these answers may appear, they are of the very last importance. To readers who are familiar with philosophic terminology, I can express their importance by saying that they amount to this: That propositions about the good are all of them synthetic and never analytic; and that is plainly no trivial matter.",
+      "text": "principia-ethica"
     },
     {
       "title": "The Refutation of Idealism",

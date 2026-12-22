@@ -30,6 +30,17 @@ const LAST_NAMES: Record<string, string> = {
   "william-of-ockham": "Ockham",
   shaftesbury: "Shaftesbury",
   "sextus-empiricus": "Sextus",
+  "sor-juana": "Sor Juana",
+  "zera-yacob": "Zera Yacob",
+  "kumarila-bhatta": "Kumarila",
+  "jayarashi-bhatta": "Jayarashi",
+  // Family name first, and too short or too common to stand alone.
+  "gongsun-long": "Gongsun Long",
+  "han-feizi": "Han Feizi",
+  "wang-bi": "Wang Bi",
+  "wang-yangming": "Wang Yangming",
+  "zhu-xi": "Zhu Xi",
+  "yi-hwang": "Yi Hwang",
 };
 
 /** The name used in running copy ("Ask Plato…", "Before Hegel"). */
@@ -39,6 +50,7 @@ export function lastName(t: { slug: string; name: string }): string {
   // "Diogenes of Sinope", "Zeno of Elea": the person is the first word, not the place.
   const ofPlace = name.match(/^(\S+) of /);
   if (ofPlace) return ofPlace[1];
+  if (name.startsWith("Ibn ")) return name;
   return name.split(" ").at(-1) ?? t.name;
 }
 

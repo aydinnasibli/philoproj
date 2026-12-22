@@ -1,0 +1,23 @@
+{
+  "slug": "categories",
+  "thinker": "aristotle",
+  "title": "The Categories",
+  "translator": "E. M. Edghill",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2412",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Section 1"
+    },
+    {
+      "part": "",
+      "title": "Section 2"
+    },
+    {
+      "part": "",
+      "title": "Section 3"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "new-atlantis",
+  "thinker": "francis-bacon",
+  "title": "The New Atlantis",
+  "translator": "",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2434",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introductory Note"
+    },
+    {
+      "part": "",
+      "title": "The New Atlantis (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "The New Atlantis (2 of 2)"
+    }
+  ]
+}

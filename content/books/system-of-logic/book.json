@@ -1,0 +1,315 @@
+{
+  "slug": "system-of-logic",
+  "thinker": "mill",
+  "title": "A System of Logic",
+  "translator": "",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/27942",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Preface to the First Edition"
+    },
+    {
+      "part": "",
+      "title": "Preface to the Third and Fourth Editions"
+    },
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter I. Of the Necessity of Commencing with an Analysis of Language"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter II. Of Names"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter III. Of the Things Denoted by Names (1 of 2)"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter III. Of the Things Denoted by Names (2 of 2)"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter IV. Of Propositions"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter V. Of the Import of Propositions"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter VI. Of Propositions Merely Verbal"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter VII. Of the Nature of Classification, and the Five Predicables"
+    },
+    {
+      "part": "Book I. Of Names and Propositions",
+      "title": "Chapter VIII. Of Definition"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter I. Of Inference, Or Reasoning, In General"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter II. Of Ratiocination, Or Syllogism"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter III. Of the Functions and Logical Value of the Syllogism"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter IV. Of Trains of Reasoning, and Deductive Sciences"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter V. Of Demonstration, and Necessary Truths"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter VI. The Same Subject Continued"
+    },
+    {
+      "part": "Book II. Of Reasoning",
+      "title": "Chapter VII. Examination of Some Opinions Opposed to the Preceding Doctrines"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter I. Preliminary Observations On Induction In General"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter II. Of Inductions Improperly So Called"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter III. Of the Ground of Induction"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter IV. Of Laws of Nature"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter V. Of the Law of Universal Causation (1 of 3)"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter V. Of the Law of Universal Causation (2 of 3)"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter V. Of the Law of Universal Causation (3 of 3)"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter VI. On the Composition of Causes"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter VII. On Observation and Experiment"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter VIII. Of the Four Methods of Experimental Inquiry"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter IX. Miscellaneous Examples of the Four Methods (1 of 2)"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter IX. Miscellaneous Examples of the Four Methods (2 of 2)"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter X. Of Plurality of Causes, and of the Intermixture of Effects"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XI. Of the Deductive Method"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XII. Of the Explanation of Laws of Nature"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XIII. Miscellaneous Examples of the Explanation of Laws of Nature"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XIV. Of the Limits to the Explanation of Laws of Nature; and of Hypotheses"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XV. Of Progressive Effects; and of the Continued Action of Causes"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XVI. Of Empirical Laws"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XVII. Of Chance and its Elimination"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XVIII. Of the Calculation of Chances"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XIX. Of the Extension of Derivative Laws to Adjacent Cases"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XX. Of Analogy"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XXI. Of the Evidence of the Law of Universal Causation"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XXII. Of Uniformities of Co-Existence Not Dependent on Causation"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XXIII. Of Approximate Generalizations, and Probable Evidence"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XXIV. Of the Remaining Laws of Nature"
+    },
+    {
+      "part": "Book III. Of Induction",
+      "title": "Chapter XXV. Of the Grounds of Disbelief"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Introduction"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter I. Of Observation and Description"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter II. Of Abstraction, or the Formation of Conceptions"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter III. Of Naming, As Subsidiary To Induction"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter IV. Of the Requisites of a Philosophical Language, and the Principles of Definition"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter V. On the Natural History of the Variations in the Meaning of Terms"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter VI. The Principles of a Philosophical Language Further Considered"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter VII. Of Classification, As Subsidiary To Induction"
+    },
+    {
+      "part": "Book IV. Of Operations Subsidiary To Induction",
+      "title": "Chapter VIII. Of Classification By Series"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter I. Of Fallacies In General"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter II. Classification of Fallacies"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter III. Fallacies of Simple Inspection; or a Priori Fallacies (1 of 2)"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter III. Fallacies of Simple Inspection; or a Priori Fallacies (2 of 2)"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter IV. Fallacies of Observation"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter V. Fallacies of Generalization"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter VI. Fallacies of Ratiocination"
+    },
+    {
+      "part": "Book V. On Fallacies",
+      "title": "Chapter VII. Fallacies of Confusion"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter I. Introductory Remarks"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter II. Of Liberty and Necessity"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter III. That There Is, or May Be, a Science of Human Nature"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter IV. Of the Laws of Mind"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter V. Of Ethology, or the Science of the Formation of Character"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter VI. General Considerations on the Social Science"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter VII. Of the Chemical, or Experimental, Method in the Social Science"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter VIII. Of the Geometrical, or Abstract, Method"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter IX. Of the Physical, or Concrete Deductive, Method"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter X. Of the Inverse Deductive, or Historical, Method"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter XI. Additional Elucidations of the Science of History"
+    },
+    {
+      "part": "Book VI. On the Logic of the Moral Sciences",
+      "title": "Chapter XII. Of the Logic of Practice, or Art; Including Morality and Policy"
+    }
+  ]
+}

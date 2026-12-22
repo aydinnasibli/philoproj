@@ -15,7 +15,9 @@
       "key": true
     }
   ],
-  "ledTo": [],
+  "ledTo": [
+    "zen"
+  ],
   "coreIdeas": [
     "All things are empty of svabhāva, an intrinsic, independent nature.",
     "Emptiness is dependent origination, and that is the middle way.",

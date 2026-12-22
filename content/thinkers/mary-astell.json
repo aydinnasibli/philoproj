@@ -8,7 +8,13 @@
   "coreBranch": "Political Philosophy",
   "hookQuote": "If all Men are born free, how is it that all Women are born Slaves?",
   "shortSummary": "An English writer from Newcastle who argued, on Cartesian and Anglican grounds, that women are as capable of reason as men and deserve a serious education. A high-church Tory, she turned the Whigs’ language of liberty against the absolute power of husbands in marriage.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/mary-astell-5jXYsh77tqVhYopb53f7uKkRNnCxK2.jpg",
+  "portraitCredit": {
+    "author": "Frontispiece of “The Excellent Woman” (1692), not a likeness of Astell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frontispiece-from-Jacques-du-Boscs-The-Excellent-Woman-1.png"
+  },
   "networkX": 67.4167,
   "networkY": 44,
   "wikidataId": "Q2359434",
@@ -40,7 +46,8 @@
       "year": 1694,
       "synopsis": "Published anonymously. It argues that women’s faults come from their education, not their nature, and proposes a ‘Religious Retirement’ — a community without binding vows where women could study, worship and form friendships, and where those who did not wish to marry could live.",
       "url": "https://www.gutenberg.org/ebooks/54984",
-      "excerpt": "The Cause therefore of the defects we labour under is, if not wholly, yet at least in the first place, to be ascribed to the mistakes of our Education, which like an Error in the first Concoction, spreads its ill Influence through all our Lives. The Soil is rich and would if well cultivated produce a noble Harvest, if then the Unskilful Managers, not only permit, but incourage noxious Weeds, tho’ we shall suffer by the Neglect, yet they ought not in justice to blame any but themselves, if they reap the Fruit of this their foolish Conduct."
+      "excerpt": "The Cause therefore of the defects we labour under is, if not wholly, yet at least in the first place, to be ascribed to the mistakes of our Education, which like an Error in the first Concoction, spreads its ill Influence through all our Lives. The Soil is rich and would if well cultivated produce a noble Harvest, if then the Unskilful Managers, not only permit, but incourage noxious Weeds, tho’ we shall suffer by the Neglect, yet they ought not in justice to blame any but themselves, if they reap the Fruit of this their foolish Conduct.",
+      "text": "serious-proposal-to-the-ladies"
     },
     {
       "title": "Letters Concerning the Love of God",
@@ -59,7 +66,8 @@
       "year": 1700,
       "synopsis": "Prompted by the separation of the Duke and Duchess of Mazarin, it examines why so many marriages are unhappy and warns women to choose with reason, since a wife is subject to her husband for life. The preface added in 1706 asks why absolute power condemned in the state is accepted in the family.",
       "url": "https://www.gutenberg.org/ebooks/61143",
-      "excerpt": "If all Men are born free, how is it that all Women are born Slaves? as they must be if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? and if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?"
+      "excerpt": "If all Men are born free, how is it that all Women are born Slaves? as they must be if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? and if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?",
+      "text": "reflections-upon-marriage"
     },
     {
       "title": "An Impartial Enquiry into the Causes of Rebellion and Civil War",

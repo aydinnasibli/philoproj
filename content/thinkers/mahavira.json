@@ -6,8 +6,8 @@
   "birthYear": -599,
   "deathYear": -527,
   "coreBranch": "Ethics",
-  "hookQuote": "All breathing, existing, living, sentient creatures should not be slain, nor treated with violence.",
-  "shortSummary": "The twenty-fourth Tirthankara and principal historic teacher of Jainism, a contemporary of the Buddha in ancient India. He taught radical non-violence (ahimsa), strict non-attachment and a pioneering philosophy of many-sided truth (anekantavada).",
+  "hookQuote": "All breathing, existing, living, sentient creatures should not be slain, nor treated with violence, nor abused, nor tormented, nor driven away.",
+  "shortSummary": "Mahavira was the ascetic teacher of the Ganges plain whom Jains revere as the twenty-fourth and last Jina, or ‘conqueror’, of the present age. He taught that souls are bound by their own acts, above all by harming other living beings, and are freed by strict self-restraint.",
   "avatarUrl": "/media/portraits/mahavira-c4ezlAbr39vxHxviH8dYWqZhglcgAJ.jpg",
   "portraitCredit": {
     "author": "Dayodaya",
@@ -23,39 +23,50 @@
   "influenced": [
     {
       "thinker": "patanjali",
-      "strength": "medium"
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "Ahimsa (non-violence) is the supreme ethical duty, extending not just to humans and animals but to every living soul (jiva) — including plants, water and microscopic life. Harming others traps the soul in heavier karma.",
-    "Unlike the Buddha, Mahavira taught that each living being possesses a permanent, individual soul (jiva) defined by consciousness, bliss and energy, caught in cycles of rebirth until cleared of subtle material karma.",
-    "Karma is conceived literally as fine physical matter that sticks to the soul through passionate or harmful actions. Liberation comes through self-restraint, ethical purity and non-attachment that stop new karma and shed the old.",
-    "Anekantavada ('many-sidedness'): reality is complex and no single viewpoint captures it entirely. Like blindfolded people each describing a different part of an elephant, rival schools hold partial truths that should be stated conditionally.",
-    "Syadvada ('conditional predication') trains intellectual humility by qualifying every claim with 'in some respect,' preventing dogmatic conflict across philosophy and everyday life.",
-    "Five Great Vows anchor Jain ethics for monastics (and gentler versions for laypeople): non-violence, truthfulness, non-stealing, celibacy/restraint and non-possession (aparigraha).",
-    "He rejected the absolute authority of the Vedas and denied a creator god, holding that the universe is eternal and uncreated, operating through natural laws of soul, matter and karma.",
-    "His insistence on non-violence and non-possessiveness deeply influenced later Indian ethics, including Mahatma Gandhi's philosophy of satyagraha."
+    "Life is everywhere. Early Jain texts find souls in people and animals, and also in plants, earth, water, fire and wind. Beings of these last kinds have only the sense of touch, yet they too can be hurt.",
+    "Non-violence, or ahimsa, is the first rule of conduct. It covers killing, abusing and driving away, and it also covers having someone else do the harm or simply consenting while they do it.",
+    "The argument for ahimsa starts from a shared experience. Ask anyone whether pain is pleasant to them and the honest answer is no. The same holds for every creature that can feel, so none should be made to suffer.",
+    "Karma is understood as something material. In the developed Jain account, fine matter flows towards a soul stirred by action and passion, sticks to it, weighs it down and keeps it moving from one birth to the next.",
+    "Freedom depends on the soul’s own effort. Restraint stops new karma from coming in, and austerities such as fasting wear away the old. No god grants release, because Jains recognise no creator and hold the universe to be without beginning.",
+    "Owning things binds a person. The Sutrakritanga says that anyone who keeps even a small property, or consents to others keeping it, will not be delivered from misery, since possession feeds attachment and the harm done to protect it.",
+    "Some questions need to be divided before they are answered. In one early scripture Mahavira says the soul is eternal in one respect and not in another: it always exists, but it passes through changing states.",
+    "The full theories of many-sidedness (anekantavada) and qualified assertion (syadvada) belong to later Jain philosophers. They built on hints in the early scriptures, and the texts do not show Mahavira himself setting out a logical system."
   ],
   "biography": [
-    "Vardhamana, known to history as Mahavira ('Great Hero'), was born into a royal Kshatriya family near Vaishali in northeastern India (modern Bihar) during the sixth century BC. Traditional Jain chronology places his life at 599–527 BC, while many modern historians estimate a slightly later span closer to that of his younger contemporary, Siddhartha Gautama (the Buddha).",
-    "At the age of thirty, following the death of his parents, Mahavira renounced royal comfort, pulled out his hair in five handfuls as a gesture of austerity, and wandered for twelve and a half years practicing rigorous fasting, silence, and deep meditation. At forty-two he attained kevala-jnana—unclouded, complete omniscience—and spent the next three decades teaching freely across the Ganges plain before passing away at Pavapuri.",
-    "Like the Buddha, Mahavira belonged to the vibrant shramana movement of wandering ascetics who challenged Vedic priestly monopoly, animal sacrifice, and rigid caste hierarchy. He taught in Prakrit, the everyday spoken language of ordinary people, welcoming both women and men from all social backgrounds into the fourfold Jain community of monks, nuns, laymen, and laywomen. Jain tradition honors him not as the religion's inventor, but as the twenty-fourth and last Tirthankara ('ford-maker') of our cosmic age.",
-    "Philosophically, Mahavira paired an uncompromising ethics of non-violence with one of antiquity's most sophisticated theories of epistemic humility. His ethical cornerstone, ahimsa ('non-harming'), goes far beyond refraining from murder: because every living being—animals, insects, plants, even tiny invisible life-forms—possesses a conscious soul (jiva) capable of suffering, violence in thought, word, or deed binds the soul in heavy karmic matter.",
-    "In metaphysics and epistemology, Mahavira taught anekantavada ('many-sidedness'): reality is richly complex and inexhaustible, possessing countless facets that no single limited viewpoint can swallow whole. Like the famous parable of blind observers touching different parts of an elephant—one calling it a wall, another a rope, another a pillar—human quarrels harden whenever we mistake our partial glimpse for the entire truth.",
-    "To keep speech honest in light of that complexity, Jain thinkers following Mahavira developed syadvada ('conditional predication'), prefacing claims with 'in a certain respect' (syat) to signal the standpoint from which a statement holds true. That discipline promoted intellectual tolerance and careful dialogue alongside fierce moral commitment.",
-    "Mahavira's monastic ethic also emphasized aparigraha (non-possessiveness) and satya (truthfulness), arguing that greed and anger poison the actor even before harming others. Liberation (moksha) frees the luminous soul from accumulated karmic dust, restoring its natural state of infinite awareness, energy, and bliss.",
-    "Though never as numerically large as Buddhism or Hinduism, the Jain tradition shaped by Mahavira exercised an outsized moral influence across India—helping inspire vegetarianism, animal sanctuaries, ecological restraint, and Mahatma Gandhi's modern philosophy of non-violent civil resistance (satyagraha)."
+    "Mahavira, ‘great hero’, is a title. According to Jain scripture his given name was Vardhamana, and he was born in Kundagrama, near Vaishali in what is now Bihar, to the warrior chief Siddhartha and his wife Trishala. Everything known of him comes from religious texts written down after his death, so history and legend are hard to separate. The scriptures say, for example, that the gods moved him as an embryo from one mother to another. That he lived, taught and led an ascetic order at about the time of the Buddha is not seriously doubted.",
+    "His dates are disputed. The Shvetambara (‘white-clad’) Jains place his death in 527 BC and the Digambara (‘sky-clad’, or naked) Jains in 510 BC. Both agree that he lived about seventy-two years, and the traditional birth date of 599 BC follows from the first reckoning. Many historians now date the Buddha later than they once did, and so move Mahavira too, putting his death nearer 425 BC. Nor did he found Jainism in the eyes of Jains. He is the last of twenty-four teachers in the present cycle of time, and scholars accept that he belonged to a movement older than himself.",
+    "He is said to have left home at about thirty. Shvetambaras hold that he had been married and had a daughter; Digambaras deny it. For more than twelve years he wandered, fasting, meditating and saying little. The Acaranga Sutra reports that he wore his robe for a year and a month and then went naked, and that in the rough country of Ladha villagers set dogs on him. At the end of this time he is said to have reached kevala, complete and unobstructed knowledge. He taught for about thirty years and died at a town called Papa.",
+    "He wrote nothing. His followers passed on his teaching by memory, and the collections that survive were composed in stages. The first book of the Acaranga Sutra is usually placed in the fourth or third century BC, among the oldest layers. The Shvetambaras accept a canon that took its present form many centuries after him, while the Digambaras hold that the original scriptures were lost. It is therefore safer to speak of what the earliest Jain texts teach in his name than of his exact words.",
+    "Those texts see the world as crowded with souls. A soul (jiva) is present in an ox or a human being, and also in a plant, a drop of water or a lump of earth. The lowest beings have only the sense of touch, but they can be injured. Jain monks therefore watch where they step and do not cook, dig or light fires. The reasoning is simple. Pain is unwelcome to everyone who is asked about it, and other living things are like us in this. To cause pain, order it or consent to it is wrong.",
+    "Harm also has a cost for the one who does it. Actions bind the soul to further births, and later Jain thinkers described this as a physical process in which fine karmic matter clings to a soul made sticky by passion. The cure has two parts: restraint, which stops new matter, and austerity, which removes the old. Monks and nuns take vows against violence, lying, theft, sexual activity and possession. This makes the path hard, and it makes each person responsible for it. A free soul rises to the very top of the universe and stays there for ever, all-knowing and separate from matter.",
+    "His rivals included Gosala, leader of the Ajivikas, who is remembered for teaching that destiny fixes everything and effort changes nothing. Buddhists rejected severe self-mortification and laid more weight on intention. In reply to such disputes Jain texts show Mahavira dividing questions. When his disciple Jamali cannot say whether the soul is eternal, he answers that it is eternal because it never ceases to be, and not eternal because it becomes now a god, now a human being. From such passages Umasvati, Samantabhadra and others, centuries later, built the theory that things have many sides and that every statement holds only from some standpoint. Critics such as Shankara replied that one thing cannot have contradictory features.",
+    "Mahavira’s community survived in India without a break, unlike the Buddhist one, and split into the Shvetambara and Digambara branches. Its monks and lay people produced a large literature on logic, grammar, mathematics and storytelling as well as religion. The vow of non-violence shaped the diet and the trades of Jain families, who avoided work that involved killing. Other Indian traditions share the ideal of ahimsa, and it is not possible to say how much each took from the others. In few of them does the duty reach so far, down to insects, seeds and water."
   ],
   "importantWorks": [
     {
-      "title": "Acaranga Sutra",
-      "year": -450,
-      "synopsis": "One of the oldest surviving Jain canonical texts, preserving early teachings on non-violence, monastic discipline and accounts of Mahavira's ascetic life. It opens with a forceful call to recognize the suffering of all living beings."
+      "title": "Acaranga Sutra (Book of Conduct)",
+      "year": -300,
+      "synopsis": "A Prakrit scripture on the conduct of monks, attributed by Shvetambara tradition to Mahavira’s teaching and composed by later followers. Its first book, among the oldest Jain texts, argues that all beings dislike pain and that violence binds whoever causes, orders or permits it. It also describes his wandering years. The excerpt is from Hermann Jacobi’s translation (1884).",
+      "excerpt": "The Arhats and Bhagavats of the past, present, and future, all say thus, speak thus, declare thus, explain thus: all breathing, existing, living, sentient creatures should not be slain, nor treated with violence, nor abused, nor tormented, nor driven away. This is the pure, unchangeable, eternal law, which the clever ones, who understand the world, have declared",
+      "url": "https://archive.org/details/gainasutras01jacouoft"
     },
     {
       "title": "Sutrakritanga",
-      "year": -400,
-      "synopsis": "An early canonical treatise engaging rival schools — materialists, fatalists and Buddhists — while defending Jain karma, moral responsibility and careful restraint."
+      "year": -300,
+      "synopsis": "An early scripture, attributed to Mahavira’s teaching but compiled by followers, that sets Jain discipline beside rival doctrines of the day and rejects them. It opens by asking what binds the soul, and answers that possessions and violence do. Later sections warn monks against comfort, flattery and family ties. The date is approximate. The excerpt is from Hermann Jacobi’s translation (1895).",
+      "excerpt": "He who owns even a small property in living or lifeless things, or consents to others holding it, will not be delivered from misery. If a man kills living beings, or causes other men to kill them, or consents to their killing them, his iniquity will go on increasing.",
+      "url": "https://archive.org/details/mlbd.gainasutraspart20000vol-45.unse"
+    },
+    {
+      "title": "Uttaradhyayana Sutra",
+      "year": -100,
+      "synopsis": "Thirty-six lectures of sermons, dialogues and verse, which Shvetambara tradition links with Mahavira’s last teaching. Scholars see a collection made over several generations, perhaps from the second century BC. It praises self-conquest above victory in war and explains karma, conduct and release. In the excerpt, translated by Hermann Jacobi (1895), King Nami explains why he is giving up his throne.",
+      "excerpt": "Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself. Fight with your Self; why fight with external foes? He who conquers himself through himself, will obtain happiness. The five senses, anger, pride, delusion, and greed—difficult to conquer is one’s self; but when that is conquered, everything is conquered.",
+      "url": "https://archive.org/details/mlbd.gainasutraspart20000vol-45.unse"
     }
   ]
 }

@@ -71,6 +71,18 @@
     {
       "thinker": "walter-benjamin",
       "strength": "medium"
+    },
+    {
+      "thinker": "kwame-nkrumah",
+      "strength": "strong"
+    },
+    {
+      "thinker": "jose-carlos-mariategui",
+      "strength": "strong"
+    },
+    {
+      "thinker": "enrique-dussel",
+      "strength": "strong"
     }
   ],
   "keyTakeaways": [
@@ -85,7 +97,7 @@
   ],
   "biography": [
     "Karl Heinrich Marx was born on 5 May 1818 in Trier, in the Prussian Rhineland, the son of Heinrich Marx, a lawyer, and Henriette Pressburg. Both parents came from rabbinical families; Heinrich became a Lutheran shortly before Karl’s birth, apparently so that he could go on practising law, and the children were baptised in 1824. Marx studied law at Bonn and from 1836 at Berlin, where he turned to the philosophy of Hegel and joined the Young Hegelians around Bruno Bauer. His dissertation on the natural philosophies of Democritus and Epicurus earned him a doctorate from the University of Jena in April 1841.",
-    "Barred from an academic career, he turned to journalism and in October 1842 became editor of the Rheinische Zeitung in Cologne, which the Prussian government suppressed in 1843; articles on a law against gathering wood in forests first led him, he later wrote, to economic questions. In June 1843 he married Jenny von Westphalen and moved to Paris, where he read the French socialists and the British economists and wrote the Economic and Philosophic Manuscripts of 1844. In August 1844 he began his lifelong partnership with Friedrich Engels. Expelled from France in 1845, he settled in Brussels, where he wrote the Theses on Feuerbach and, with Engels, The German Ideology, and gave up his Prussian citizenship; he remained stateless for the rest of his life.",
+    "Barred from an academic career, he turned to journalism and in October 1842 became editor of the Rheinische Zeitung in Cologne, which the Prussian government suppressed in 1843; articles on a law against gathering wood in forests first led him, he later wrote, to economic questions. His essay ‘On the Jewish Question’, written in 1843, argued against Bruno Bauer that Jews should have equal political rights without giving up their religion, but its second part identifies Judaism with money and huckstering. Whether the essay is antisemitic is still disputed. In June 1843 he married Jenny von Westphalen and moved to Paris, where he read the French socialists and the British economists and wrote the Economic and Philosophic Manuscripts of 1844. In August 1844 he began his lifelong partnership with Friedrich Engels. Expelled from France in 1845, he settled in Brussels, where he wrote the Theses on Feuerbach and, with Engels, The German Ideology, and gave up his Prussian citizenship; he remained stateless for the rest of his life.",
     "Commissioned by the Communist League, Marx and Engels wrote the Manifesto of the Communist Party, published in London in February 1848 as revolution broke out across Europe. Marx returned to Cologne to edit the Neue Rheinische Zeitung until it was closed in May 1849, and was then expelled. In August 1849 he settled in London. The family lived in poverty in two rooms in Dean Street, Soho, and three of their children died young. Engels, working in his family’s firm in Manchester, supported them, and from 1852 to 1862 Marx wrote for the New-York Daily Tribune, wrote The Eighteenth Brumaire of Louis Bonaparte (1852) and filled the notebooks later published as the Grundrisse (1857–58), while studying political economy in the reading room of the British Museum.",
     "In 1859 he published A Contribution to the Critique of Political Economy, and in 1864 he became the leading figure on the General Council of the International Working Men’s Association. The first volume of Capital appeared in Hamburg in 1867. His defence of the Paris Commune, The Civil War in France (1871), made him notorious, and in 1872 his conflict with the anarchist Mikhail Bakunin in effect ended the International. Often ill in his last decade, he did not finish the later volumes of Capital, but in 1875 wrote a sharp Critique of the Gotha Programme of the newly united German socialist party. Jenny died in December 1881 and their eldest daughter in January 1883. Marx died at home in London on 14 March 1883 and was buried in Highgate Cemetery.",
     "Marx took from Hegel the idea of history as a process driven by contradiction, but held that Hegel’s dialectic stood on its head and had to be ‘turned right side up again’: what drives history is not spirit but human productive activity. In the 1844 manuscripts he argued that under capitalism workers are alienated from their products, their activity, their human nature and one another. With Engels he then worked out the materialist conception of history: a society’s forces and relations of production form an economic base on which legal and political institutions and forms of consciousness rise, and when those relations hold back the productive forces an era of social revolution begins. The ruling ideas of each age, they wrote, are the ideas of its ruling class.",
@@ -115,21 +127,24 @@
       "year": 1848,
       "synopsis": "Written with Engels for the Communist League and published in London in February 1848. It sets out the theory of class struggle, praises the bourgeoisie’s historical achievements while predicting its overthrow by the proletariat, and ends by calling on the workers of all countries to unite.",
       "url": "https://www.gutenberg.org/ebooks/61",
-      "excerpt": "Constant revolutionising of production, uninterrupted disturbance of all social conditions, everlasting uncertainty and agitation distinguish the bourgeois epoch from all earlier ones. All fixed, fast-frozen relations, with their train of ancient and venerable prejudices and opinions, are swept away, all new-formed ones become antiquated before they can ossify. All that is solid melts into air, all that is holy is profaned, and man is at last compelled to face with sober senses, his real conditions of life, and his relations with his kind."
+      "excerpt": "Constant revolutionising of production, uninterrupted disturbance of all social conditions, everlasting uncertainty and agitation distinguish the bourgeois epoch from all earlier ones. All fixed, fast-frozen relations, with their train of ancient and venerable prejudices and opinions, are swept away, all new-formed ones become antiquated before they can ossify. All that is solid melts into air, all that is holy is profaned, and man is at last compelled to face with sober senses, his real conditions of life, and his relations with his kind.",
+      "text": "communist-manifesto"
     },
     {
       "title": "The Eighteenth Brumaire of Louis Bonaparte",
       "year": 1852,
       "synopsis": "A study of how Louis Bonaparte, elected president of France in 1848, seized power in the coup of 2 December 1851. It explains politics through class interests while showing how tradition and the memory of past revolutions weigh on the actors, and opens by adding to Hegel’s remark that great historic facts recur twice: ‘once as tragedy, and again as farce’.",
       "url": "https://www.gutenberg.org/ebooks/1346",
-      "excerpt": "Man makes his own history, but he does not make it out of the whole cloth; he does not make it out of conditions chosen by himself, but out of such as he finds close at hand. The tradition of all past generations weighs like an alp upon the brain of the living. At the very time when men appear engaged in revolutionizing things and themselves, in bringing about what never was before, at such very epochs of revolutionary crisis do they anxiously conjure up into their service the spirits of the past, assume their names, their battle cries, their costumes to enact a new historic scene in such time-honored disguise and with such borrowed language."
+      "excerpt": "Man makes his own history, but he does not make it out of the whole cloth; he does not make it out of conditions chosen by himself, but out of such as he finds close at hand. The tradition of all past generations weighs like an alp upon the brain of the living. At the very time when men appear engaged in revolutionizing things and themselves, in bringing about what never was before, at such very epochs of revolutionary crisis do they anxiously conjure up into their service the spirits of the past, assume their names, their battle cries, their costumes to enact a new historic scene in such time-honored disguise and with such borrowed language.",
+      "text": "eighteenth-brumaire"
     },
     {
       "title": "A Contribution to the Critique of Political Economy",
       "year": 1859,
       "synopsis": "The first published instalment of his economics, on the commodity and money. Its preface gives the most compact statement of the materialist conception of history, with the economic structure of society as the foundation on which legal and political superstructures rise.",
       "url": "https://www.gutenberg.org/ebooks/46423",
-      "excerpt": "In the social production which men carry on they enter into definite relations that are indispensable and independent of their will; these relations of production correspond to a definite stage of development of their material powers of production. The sum total of these relations of production constitutes the economic structure of society—the real foundation, on which rise legal and political superstructures and to which correspond definite forms of social consciousness. The mode of production in material life determines the general character of the social, political and spiritual processes of life. It is not the consciousness of men that determines their existence, but, on the contrary, their social existence determines their consciousness."
+      "excerpt": "In the social production which men carry on they enter into definite relations that are indispensable and independent of their will; these relations of production correspond to a definite stage of development of their material powers of production. The sum total of these relations of production constitutes the economic structure of society—the real foundation, on which rise legal and political superstructures and to which correspond definite forms of social consciousness. The mode of production in material life determines the general character of the social, political and spiritual processes of life. It is not the consciousness of men that determines their existence, but, on the contrary, their social existence determines their consciousness.",
+      "text": "critique-of-political-economy"
     },
     {
       "title": "Capital, Volume I",

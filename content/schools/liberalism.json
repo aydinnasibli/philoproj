@@ -1,0 +1,75 @@
+{
+  "slug": "liberalism",
+  "title": "Liberalism",
+  "status": "published",
+  "eraRange": "1689 – present",
+  "startYear": 1689,
+  "tagline": "Power must justify itself to free people",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q6216",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Liberalism",
+  "members": [
+    {
+      "thinker": "locke",
+      "key": true
+    },
+    {
+      "thinker": "mill",
+      "key": true
+    },
+    {
+      "thinker": "rawls",
+      "key": true
+    },
+    {
+      "thinker": "isaiah-berlin",
+      "key": true
+    },
+    {
+      "thinker": "montesquieu",
+      "key": false
+    },
+    {
+      "thinker": "adam-smith",
+      "key": false
+    },
+    {
+      "thinker": "wollstonecraft",
+      "key": false
+    },
+    {
+      "thinker": "harriet-taylor-mill",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "People are free and equal, and limits on freedom need a justification.",
+    "Government rests on the consent of the governed and is bound by law.",
+    "Everyone has rights that not even a majority may take away.",
+    "People who disagree about religion and the good life can still live together on fair terms."
+  ],
+  "description": [
+    "Liberalism is a family of political philosophies built on the idea that people are by nature free and equal, so that any power over them has to be justified. From this come its best-known demands: government by consent, the rule of law, freedom of belief and speech, and rights that protect each person.",
+    "Liberals have disagreed sharply among themselves, above all about property and about what freedom requires. In everyday politics the word means different things in different countries. As a philosophy it covers a tradition that runs from John Locke to John Rawls and beyond.",
+    "## Where did liberalism begin?",
+    "Its roots lie in the religious wars of the sixteenth and seventeenth centuries, which made it urgent to ask how people of different faiths could live under one government. The name is younger. \"Liberal\" was first used for a political party in Spain in the early nineteenth century, and was then applied backwards to earlier thinkers.",
+    "Locke's Two Treatises of Government, published in 1689, argued that people have rights to life, liberty and property before any government exists. They set up governments to protect those rights, and may replace a government that betrays its trust. In A Letter Concerning Toleration he held that the state has no business saving souls, since belief cannot be forced. His toleration had limits. He excluded atheists, and also anyone whose faith bound them to obey a foreign ruler, which is often taken to mean Roman Catholics. He also had a hand in the government of colonies that practised slavery.",
+    "## Dividing power, freeing trade",
+    "Montesquieu argued in The Spirit of the Laws (1748) that liberty is safest where the powers to make laws, carry them out and judge cases are in different hands. The idea shaped the constitution of the United States. Adam Smith defended \"the obvious and simple system of natural liberty\" in economic life. He also distrusted merchants who conspire to raise prices, and wanted the state to provide justice, defence, public works and basic schooling.",
+    "## Mill and the limits of society",
+    "John Stuart Mill feared more than tyrannical rulers. In On Liberty (1859) he warned that public opinion can crush people too. He proposed one principle: the only purpose for which power can rightly be used over adults in a civilised society, against their will, is to prevent harm to others. Their own good is not enough.",
+    "An opinion that is silenced may turn out to be true, or to hold part of the truth. Even when it is false it should be heard, because beliefs that are never challenged become dead habits. With Harriet Taylor Mill he argued for the equality of women, as Mary Wollstonecraft had done before them, pointing out that liberals who spoke of the rights of man had left out half of humanity.",
+    "## Two concepts of liberty",
+    "In a lecture of 1958 Isaiah Berlin distinguished two meanings of freedom. Negative liberty is not being interfered with. Positive liberty is being one's own master. Both are worth having, but Berlin feared that the second had been twisted by rulers who claim to know what people \"really\" want and force them to be free. Behind this lay his belief that genuine values, such as liberty and equality, may conflict, and that no perfect arrangement could satisfy them all.",
+    "## Rawls: justice as fairness",
+    "John Rawls's A Theory of Justice (1971) asks what principles we would choose if we did not know our place in society, our talents or our beliefs. Behind this \"veil of ignorance\", he argues, we would first secure equal basic liberties for all. Then we would allow inequalities only where offices are open to everyone on fair terms and the worst-off gain. In Political Liberalism (1993) he asked how a society can be stable when its citizens hold different and reasonable views of life.",
+    "## Liberals against liberals",
+    "Classical liberals and libertarians, among them Friedrich Hayek and Robert Nozick, hold that a state which redistributes wealth violates freedom. Egalitarian liberals answer that someone without food, schooling or health care is free only on paper. The quarrel goes back to the late nineteenth century, when \"new liberals\" such as T. H. Green argued that the state should help people to make use of their freedom. It still divides political parties.",
+    "## What do the critics say?",
+    "Conservatives such as Edmund Burke objected that abstract rights cut people loose from the customs that hold a society together. Marx argued that equal rights under the law hide the power of owners over workers. Communitarians say that liberals imagine a self without family, history or community. Feminists point to unfreedom in the home, which liberals long treated as private. Critics of empire note that several great liberals defended colonial rule. Mill, who worked for the East India Company, wrote in On Liberty itself that despotism is a legitimate way to govern \"barbarians\" if the aim is their improvement.",
+    "Many of these criticisms have been made in the name of freedom and equality themselves, which is one reason the tradition keeps changing.",
+    "A good place to start is On Liberty, which is short and written for everyone."
+  ]
+}

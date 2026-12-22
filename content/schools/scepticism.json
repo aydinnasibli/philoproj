@@ -19,6 +19,10 @@
       "key": true
     },
     {
+      "thinker": "cicero",
+      "key": false
+    },
+    {
       "thinker": "sextus-empiricus",
       "key": true
     }

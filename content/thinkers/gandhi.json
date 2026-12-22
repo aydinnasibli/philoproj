@@ -1,0 +1,78 @@
+{
+  "slug": "gandhi",
+  "name": "Mohandas K. Gandhi",
+  "status": "published",
+  "era": "modern-india",
+  "birthYear": 1869,
+  "deathYear": 1948,
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "The means may be likened to a seed, the end to a tree; and there is just the same inviolable connection between the means and the end as there is between the seed and the tree.",
+  "shortSummary": "Gandhi led India’s mass movement against British rule and worked out a philosophy of non-violent resistance, which he called satyagraha. He taught that good ends cannot be reached by bad means, that self-rule begins with ruling oneself, and that no one should be more certain of the truth than evidence and conscience allow.",
+  "avatarUrl": "/media/portraits/gandhi-tWNRmNoX7MP4Ez38aKUuVfZ5iIcMKN.jpg",
+  "portraitCredit": {
+    "author": "Elliott & Fry",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q1001",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "ambedkar",
+      "strength": "medium"
+    },
+    {
+      "thinker": "kwame-nkrumah",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Means shape ends. A society won by terror will have learned to live by terror. Gandhi rejected the view that a good goal excuses the way it is reached, because the way it is reached goes on living in the result.",
+    "Non-violence is active. Satyagraha, or holding firmly to truth, means openly refusing an unjust demand and accepting the punishment. It aims to change the opponent’s mind, and so it rules out hatred and deceit as well as blows.",
+    "No one owns the whole truth. People see it in part and may be mistaken. This gives a reason to prefer suffering to violence: if a resister turns out to be wrong, the cost has fallen on the resister and not on someone else.",
+    "Self-rule, or swaraj, starts within. Replacing British officials with Indian ones would change little if people were still governed by fear and greed. Political freedom has to rest on men and women who can govern themselves.",
+    "Truth is God. He began by saying that God is truth and later turned the sentence round. Even an atheist, he observed, can be devoted to truth, so the second form shuts nobody out and makes honest seeking into a kind of worship.",
+    "Civilisation is measured by conduct. In 1909 he attacked modern industry, railways, lawyers and doctors for multiplying wants and weakening character. He later softened parts of this, but kept to his view that machines should serve people and not displace them.",
+    "Untouchability is a sin, but caste divided his critics. He fought the exclusion of so-called untouchables for decades. For much of his life he also defended an ideal order of hereditary callings, which Ambedkar said could never be separated from caste itself.",
+    "Religions are different roads. Gandhi remained a Hindu and drew on Jain, Christian and Muslim teachings. Every tradition, he thought, holds truth mixed with human error, so believers should reform their own faith and not try to convert others from theirs."
+  ],
+  "biography": [
+    "Mohandas Karamchand Gandhi was born in Porbandar, in western India, on 2 October 1869. He studied law in London and in 1893 took a post in South Africa, where he stayed, with some breaks, until 1914. Being treated as inferior there turned a shy lawyer into an organiser of the Indian community. His reading mattered too: the Bhagavad Gita, the letters of the Jain thinker Rajchandra, Tolstoy on Christian non-resistance and Ruskin on the dignity of labour. In 1906, when the Transvaal required Indians to register and carry passes, he began the first campaign of the method he would name satyagraha.",
+    "The record of those years has a darker side. In the 1890s Gandhi argued that Indians deserved better treatment than Africans, whom he described with contempt and with a word now recognised as a slur. He campaigned for Indians and did not join African struggles. The historians Ashwin Desai and Goolam Vahed see him as seeking a junior place within a white empire. Others point to a change: he led stretcher-bearers who tended wounded Zulus in 1906, though the unit served on the colonial side, spoke in 1908 of a future in which the races would mix, and by 1910 wrote that Africans alone were the original inhabitants of the land.",
+    "Hind Swaraj, written at sea in 1909, puts his early philosophy into a dialogue between an editor and an impatient reader. The reader wants to drive the British out by force. The editor answers that a person who wants a rose must plant a rose and not a weed. He goes further: England rules because Indians co-operate with it and have come to admire its way of life. If they expel the English and keep that way of life, they will have ‘English rule without the Englishman’. Real self-rule is mastery of oneself.",
+    "Satyagraha puts this into practice. The resister breaks an unjust law in public, does no harm and accepts jail. In the Salt March of 1930 Gandhi walked for more than three weeks to the sea to make salt in defiance of a tax that touched the poorest. The method depends on numbers and discipline, and also on moral pressure. Critics have said that his fasts were a form of coercion, and that such methods work only against rulers who can be shamed. He replied that non-violence is not a tactic for the weak and that it asks for more courage than fighting.",
+    "His own consistency was questioned in his lifetime. In 1918 he urged villagers to enlist in the British army, on the ground that people who could not fight could not truly renounce fighting; hardly anyone came. In old age, to test his vow of celibacy, he slept beside young women, among them his grandniece Manu. Colleagues protested then, and many writers since have called it an abuse of his authority over them. He wrote about his failures more openly than most public figures, but openness does not settle the question of harm to others.",
+    "The deepest quarrel was over caste. Gandhi called untouchability a stain on Hinduism, opened his ashram to those it excluded and gave them the name Harijans, ‘children of God’, which many Dalits reject as patronising. In 1932 the British offered the ‘Depressed Classes’ separate electorates. Gandhi, in prison, began a fast to the death against this, fearing that it would split Hindus. Under that pressure B. R. Ambedkar gave way and accepted more reserved seats within a joint electorate. He later regarded the fast as a means of forcing a powerless people to surrender a right.",
+    "They argued again in 1936. In Annihilation of Caste Ambedkar held that caste rested on the Hindu scriptures and would last as long as their authority did. Gandhi answered that caste had nothing to do with religion, but he defended varna, the old idea that each person should earn a living by the calling of their ancestors, with all callings equal in worth. Ambedkar thought that this kept the cage and repainted it. Gandhi’s position moved with time. By the 1940s he was encouraging marriages between Dalits and caste Hindus, which he had once opposed.",
+    "India became independent in August 1947 and was divided at the same moment. Gandhi spent his last months trying to stop killings between Hindus, Muslims and Sikhs. On 30 January 1948 he was shot dead in Delhi by Nathuram Godse, a Hindu nationalist who thought him too generous to Muslims. Martin Luther King Jr. in the United States and Kwame Nkrumah in Ghana adapted his methods. Philosophers still discuss his account of means and ends and his link between humility about truth and the refusal to kill. Dalit and African critics have made sure that his failings are part of the discussion."
+  ],
+  "importantWorks": [
+    {
+      "title": "Indian Home Rule (Hind Swaraj)",
+      "year": 1909,
+      "synopsis": "A dialogue between an editor and a reader on what freedom for India would mean. It attacks modern civilisation, defends passive resistance and calls for self-control as the basis of self-government. Gandhi wrote it in Gujarati and made the English version himself in 1910. The excerpt is the editor’s definition of passive resistance.",
+      "excerpt": "Passive resistance is a method of securing rights by personal suffering; it is the reverse of resistance by arms. When I refuse to do a thing that is repugnant to my conscience, I use soul-force. For instance, the government of the day has passed a law which is applicable to me: I do not like it, if, by using violence, I force the government to repeal the law, I am employing what may be termed body-force. If I do not obey the law and accept the penalty for its breach, I use soul-force. It involves sacrifice of self.",
+      "url": "https://www.gutenberg.org/ebooks/40461",
+      "text": "indian-home-rule"
+    },
+    {
+      "title": "An Autobiography: The Story of My Experiments with Truth",
+      "year": 1927,
+      "synopsis": "Written as weekly articles in Gujarati from 1925 and translated into English by Mahadev Desai. It follows his life up to about 1921, treating diet, celibacy, law and politics as trials in which he tested his principles. Gandhi reports his mistakes with unusual frankness, though the choice of what to confess is his own."
+    },
+    {
+      "title": "Satyagraha in South Africa",
+      "year": 1928,
+      "synopsis": "His history of the campaigns of 1906 to 1914 against laws that required Indians to register, limited their movement and refused to recognise their marriages. It explains how the word satyagraha was chosen and how it differs from passive resistance as commonly understood. It says little of the parallel struggles of Africans, which historians have noted."
+    },
+    {
+      "title": "A Vindication of Caste",
+      "year": 1936,
+      "synopsis": "Articles in his weekly paper Harijan replying to Ambedkar’s Annihilation of Caste. Gandhi says that caste as practised harms the nation and has no basis in religion, but he defends the ideal of hereditary callings. He argues that a religion should be judged by its best examples and not by its worst.",
+      "url": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/appendix_1.html"
+    }
+  ]
+}

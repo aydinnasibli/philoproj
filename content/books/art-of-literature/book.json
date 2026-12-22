@@ -1,0 +1,47 @@
+{
+  "slug": "art-of-literature",
+  "thinker": "schopenhauer",
+  "title": "The Art of Literature",
+  "translator": "T. Bailey Saunders",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10714",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Translator's Preface"
+    },
+    {
+      "part": "",
+      "title": "On Authorship"
+    },
+    {
+      "part": "",
+      "title": "On Style"
+    },
+    {
+      "part": "",
+      "title": "On the Study of Latin"
+    },
+    {
+      "part": "",
+      "title": "On Men of Learning"
+    },
+    {
+      "part": "",
+      "title": "On Thinking for Oneself"
+    },
+    {
+      "part": "",
+      "title": "On Criticism"
+    },
+    {
+      "part": "",
+      "title": "On Reputation"
+    },
+    {
+      "part": "",
+      "title": "On Genius"
+    }
+  ]
+}

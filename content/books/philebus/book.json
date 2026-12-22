@@ -1,0 +1,35 @@
+{
+  "slug": "philebus",
+  "thinker": "plato",
+  "title": "Philebus",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1744",
+  "startChapter": 4,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction and Analysis (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Introduction and Analysis (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Introduction and Analysis (3 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Philebus (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Philebus (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Philebus (3 of 3)"
+    }
+  ]
+}

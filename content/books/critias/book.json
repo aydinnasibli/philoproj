@@ -1,0 +1,19 @@
+{
+  "slug": "critias",
+  "thinker": "plato",
+  "title": "Critias",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1571",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction and Analysis"
+    },
+    {
+      "part": "",
+      "title": "Critias"
+    }
+  ]
+}

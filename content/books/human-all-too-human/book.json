@@ -1,0 +1,31 @@
+{
+  "slug": "human-all-too-human",
+  "thinker": "nietzsche",
+  "title": "Human, All Too Human",
+  "translator": "Alexander Harvey",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/38145",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Preface"
+    },
+    {
+      "part": "",
+      "title": "Of the First and Last Things"
+    },
+    {
+      "part": "",
+      "title": "History of the Moral Feelings (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "History of the Moral Feelings (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "The Religious Life"
+    }
+  ]
+}

@@ -21,6 +21,10 @@
     {
       "thinker": "dewey",
       "key": true
+    },
+    {
+      "thinker": "ambedkar",
+      "key": false
     }
   ],
   "ledTo": [],

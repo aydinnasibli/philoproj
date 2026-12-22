@@ -121,6 +121,10 @@
     {
       "thinker": "whitehead",
       "strength": "strong"
+    },
+    {
+      "thinker": "suhrawardi",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [
@@ -134,35 +138,110 @@
     "Philosophy lives in dialogue: Plato wrote conversations, not treatises, and in the Phaedrus warns that written words cannot answer questions or defend themselves."
   ],
   "biography": [
-    "Plato was born in Athens in 428 or 427 BC, the son of Ariston and Perictione, into one of the city’s oldest and wealthiest families. His elder brothers Glaucon and Adeimantus appear as speakers in the Republic, and his sister Potone was the mother of Speusippus, who would succeed him. His mother’s brother Charmides and her cousin Critias were among the Thirty, the oligarchy that ruled Athens by terror in 404–403 BC. Diogenes Laertius reports that his given name was Aristocles and that ‘Plato’, from the Greek for ‘broad’, was a nickname, but the story is late and uncertain.",
+    "Plato was born in Athens in 428 or 427 BC, the son of Ariston and Perictione, into one of the city’s oldest and wealthiest families. His elder brothers Glaucon and Adeimantus appear as speakers in the Republic, and his sister Potone was the mother of Speusippus, who would succeed him. His mother’s cousin Critias was a leader of the Thirty, the oligarchy that ruled Athens by terror in 404–403 BC, and her brother Charmides was one of the ten men who governed the Piraeus under them. Diogenes Laertius reports that his given name was Aristocles and that ‘Plato’, from the Greek for ‘broad’, was a nickname, but the story is late and uncertain.",
     "He grew up during the Peloponnesian War and seemed headed for politics, but he joined the young men who followed Socrates. He was present at Socrates’ trial in 399 BC, as his Apology records, though the Phaedo notes that he was ill on the day of the execution. In the Seventh Letter, whose authenticity is still debated, he says that the crimes of the Thirty and then the democracy’s execution of Socrates turned him away from public life, and that he came to believe cities would never be well governed until philosophers ruled or rulers became philosophers.",
     "After Socrates’ death he is said to have stayed at Megara with Euclides and to have travelled. When he was about forty, around 388 BC, he visited southern Italy, where he came to know the Pythagorean Archytas of Tarentum, and Syracuse in Sicily, where he befriended Dion, brother-in-law of the tyrant Dionysius I. Back in Athens he began teaching in the Academy, a public gymnasium and grove outside the walls named after the hero Hecademus; the founding is usually dated around 387 BC. Aristotle joined the school at seventeen and stayed for twenty years. In 367 and again in 361 BC Plato sailed to Syracuse at Dion’s urging to educate the young ruler Dionysius II; both visits failed, and on the second he was held as a virtual prisoner. He died in Athens in 348 or 347 BC, aged about eighty, and Speusippus took over the Academy.",
     "Plato wrote dialogues, not treatises, and as far as is known every work he published survives. The ancient edition of Thrasyllus arranges thirty-six works, counting the Letters as one, in nine groups of four, though several are probably not by him. Plato never speaks in his own name; Socrates leads most of the conversations. Scholars commonly divide the dialogues into early works, in which Socrates questions people about courage, piety or virtue and leaves them at a loss; middle works such as the Phaedo, Symposium and Republic, which set out a positive philosophy; and late works such as the Theaetetus, Sophist, Timaeus and Laws, which examine and revise it. The order is inferred from style and content and is not certain.",
     "The best-known part of that philosophy is the theory of Forms. Beautiful bodies, just acts and equal sticks are many, changing and imperfect, but each shares in a single, unchanging Form — the Beautiful itself, Justice itself, the Equal itself — that can be grasped only by thought. Knowledge in the full sense is of Forms; the senses yield only opinion. In the Meno and Phaedo the soul is immortal and learning is the recollection of what it knew before birth. In the Republic the highest Form is the Good, which Socrates compares to the sun, and the allegory of the cave pictures ordinary people as prisoners watching shadows on a wall and education as the turning of the whole soul toward the light.",
-    "The Republic asks what justice is and whether the just person is better off than the unjust. Its answer is that justice has the same structure in a city and in a soul: each part — in the soul, reason, spirit and appetite — does its own work, with reason ruling. Since only those who know the Good can rule well, the just city is governed by philosopher-rulers, educated for decades and denied private property and families. In the Laws, probably his last work, an Athenian visitor instead drafts a detailed code for a city in which the law rules even the officials. The Symposium and Phaedrus treat love (erōs) as a desire for beauty that, rightly guided, leads the soul upward toward the Forms.",
+    "The Republic asks what justice is and whether the just person is better off than the unjust. Its answer is that justice has the same structure in a city and in a soul: each part — in the soul, reason, spirit and appetite — does its own work, with reason ruling. Since only those who know the Good can rule well, the just city is governed by philosopher-rulers, educated for decades and denied private property and families. Women can be rulers too. But the city also censors poetry, tells its citizens a founding ‘noble lie’ and secretly arranges the rulers’ breeding; in 1945 Karl Popper attacked it as totalitarian, a charge still debated. In the Laws, probably his last work, an Athenian visitor instead drafts a detailed code for a city in which the law rules even the officials. The Symposium and Phaedrus treat love (erōs) as a desire for beauty that, rightly guided, leads the soul upward toward the Forms.",
     "The Academy outlived him. In the third century BC it turned to scepticism, and it ceased to exist as an institution in the first century BC, but Platonists later taught again in Athens until the emperor Justinian’s ban on pagan teaching in AD 529. Aristotle built much of his own philosophy in argument with his teacher. In the third century AD Plotinus recast Plato’s thought into what is now called Neoplatonism, and through it Augustine and many Christian, Jewish and Muslim thinkers absorbed Platonic ideas. Medieval western Europe read only a few dialogues in Latin, chief among them the Timaeus, until Marsilio Ficino’s Latin translation of the complete works was printed in 1484. In 1929 Alfred North Whitehead described the European philosophical tradition as ‘a series of footnotes to Plato’."
   ],
   "importantWorks": [
+    {
+      "title": "Protagoras",
+      "year": -390,
+      "synopsis": "Socrates meets the most famous sophist of the day and asks whether virtue can be taught. By the end each has argued his way round to the other’s starting point.",
+      "excerpt": "Surely, I said, knowledge is the food of the soul; and we must take care, my friend, that the Sophist does not deceive us when he praises what he sells, like the dealers wholesale or retail who sell the food of the body.",
+      "url": "https://www.gutenberg.org/ebooks/1591",
+      "text": "protagoras"
+    },
+    {
+      "title": "Charmides",
+      "year": -390,
+      "synopsis": "A conversation in a wrestling school about temperance, or self-control. Every definition fails, including the idea that it is a knowledge of what one knows and does not know.",
+      "excerpt": "You ought not to attempt to cure the eyes without the head, or the head without the body, so neither ought you to attempt to cure the body without the soul.",
+      "url": "https://www.gutenberg.org/ebooks/1580",
+      "text": "charmides"
+    },
+    {
+      "title": "Laches",
+      "year": -390,
+      "synopsis": "Two fathers ask two generals how to bring up their sons, and Socrates turns the question into another one: what is courage? Neither general, brave as he is, can say.",
+      "excerpt": "I am of opinion that thoughtful courage is a quality possessed by very few, but that rashness and boldness, and fearlessness, which has no forethought, are very common qualities possessed by many men, many women, many children, many animals.",
+      "url": "https://www.gutenberg.org/ebooks/1584",
+      "text": "laches"
+    },
+    {
+      "title": "Lysis",
+      "year": -390,
+      "synopsis": "Socrates talks to two boys who are friends and asks what friendship is. Is it likeness, unlikeness, or being useful to each other? They part as friends who cannot say what a friend is.",
+      "excerpt": "Then which is the friend of which? Is the lover the friend of the beloved, whether he be loved in return, or hated; or is the beloved the friend; or is there no friendship at all on either side, unless they both love one another?",
+      "url": "https://www.gutenberg.org/ebooks/1579",
+      "text": "lysis"
+    },
+    {
+      "title": "Ion",
+      "year": -390,
+      "synopsis": "Ion recites Homer and moves whole crowds, but cannot explain how. Socrates suggests that neither he nor the poet works by knowledge: inspiration runs through them as magnetism runs through a chain of iron rings.",
+      "excerpt": "For the poet is a light and winged and holy thing, and there is no invention in him until he has been inspired and is out of his senses, and the mind is no longer in him.",
+      "url": "https://www.gutenberg.org/ebooks/1635",
+      "text": "ion"
+    },
+    {
+      "title": "Menexenus",
+      "year": -386,
+      "synopsis": "A funeral speech for the Athenian war dead, which Socrates says he learned from Aspasia. Readers still disagree about how far it is a parody of such speeches.",
+      "excerpt": "For noble words are a memorial and a crown of noble actions, which are given to the doers of them by the hearers.",
+      "url": "https://www.gutenberg.org/ebooks/1682",
+      "text": "menexenus"
+    },
     {
       "title": "Meno",
       "year": -385,
       "synopsis": "Can virtue be taught? Socrates leads an enslaved boy through a geometry problem to argue that learning is recollection, and distinguishes knowledge from true opinion.",
       "excerpt": "The soul, then, as being immortal, and having been born again many times, and having seen all things that exist, whether in this world or in the world below, has knowledge of them all; and it is no wonder that she should be able to call to remembrance all that she ever knew about virtue, and about everything; for as all nature is akin, and the soul has learned all things; there is no difficulty in her eliciting or as men say learning, out of a single recollection all the rest, if a man is strenuous and does not faint; for all enquiry and all learning is but recollection.",
-      "url": "https://www.gutenberg.org/ebooks/1643"
+      "url": "https://www.gutenberg.org/ebooks/1643",
+      "text": "meno"
     },
     {
       "title": "Symposium",
       "year": -385,
       "synopsis": "Guests at a dinner party give speeches in praise of love. Socrates recounts the teaching of the priestess Diotima: love rises from beautiful bodies to beautiful souls and knowledge, and finally to Beauty itself.",
       "excerpt": "And the true order of going, or being led by another, to the things of love, is to begin from the beauties of earth and mount upwards for the sake of that other beauty, using these as steps only, and from one going on to two, and from two to all fair forms, and from fair forms to fair practices, and from fair practices to fair notions, until from fair notions he arrives at the notion of absolute beauty, and at last knows what the essence of beauty is.",
-      "url": "https://www.gutenberg.org/ebooks/1600"
+      "url": "https://www.gutenberg.org/ebooks/1600",
+      "text": "symposium"
+    },
+    {
+      "title": "Gorgias",
+      "year": -385,
+      "synopsis": "Is rhetoric an art or a form of flattery? Socrates takes on Gorgias, then Polus, then Callicles, who says that the strong should take what they like. Socrates replies that doing wrong is worse than suffering it.",
+      "excerpt": "For I certainly think that I and you and every man do really believe, that to do is a greater evil than to suffer injustice: and not to be punished than to be punished.",
+      "url": "https://www.gutenberg.org/ebooks/1672",
+      "text": "gorgias"
+    },
+    {
+      "title": "Euthydemus",
+      "year": -385,
+      "synopsis": "Two brothers who can refute anything, true or false, show off their verbal tricks, and Socrates plays along. Between the jokes he argues that every other good is worth having only when wisdom guides its use.",
+      "excerpt": "Then wisdom always makes men fortunate: for by wisdom no man would ever err, and therefore he must act rightly and succeed, or his wisdom would be wisdom no longer.",
+      "url": "https://www.gutenberg.org/ebooks/1598",
+      "text": "euthydemus"
+    },
+    {
+      "title": "Cratylus",
+      "year": -385,
+      "synopsis": "Do names fit things by nature, or only by agreement? Socrates hears both sides and offers dozens of playful word origins, then concludes that we had better study things themselves than their names.",
+      "excerpt": "Heracleitus is supposed to say that all things are in motion and nothing at rest; he compares them to the stream of a river, and says that you cannot go into the same water twice.",
+      "url": "https://www.gutenberg.org/ebooks/1616",
+      "text": "cratylus"
     },
     {
       "title": "Phaedo",
       "year": -380,
       "synopsis": "Socrates’ last day in prison: arguments for the immortality of the soul, an early statement of the theory of Forms, and the account of his death by hemlock.",
       "excerpt": "For I deem that the true votary of philosophy is likely to be misunderstood by other men; they do not perceive that he is always pursuing death and dying; and if this be so, and he has had the desire of death all his life long, why when his time comes should he repine at that which he has been always pursuing and desiring?",
-      "url": "https://www.gutenberg.org/ebooks/1658"
+      "url": "https://www.gutenberg.org/ebooks/1658",
+      "text": "phaedo"
     },
     {
       "title": "Republic",
@@ -177,28 +256,72 @@
       "year": -370,
       "synopsis": "A conversation outside the city walls about love and rhetoric: the soul as a charioteer with two winged horses, love as a divine madness, and a critique of writing.",
       "excerpt": "Of the nature of the soul, though her true form be ever a theme of large and more than mortal discourse, let me speak briefly, and in a figure. And let the figure be composite—a pair of winged horses and a charioteer. Now the winged horses and the charioteers of the gods are all of them noble and of noble descent, but those of other races are mixed; the human charioteer drives his in a pair; and one of them is noble and of noble breed, and the other is ignoble and of ignoble breed; and the driving of them of necessity gives a great deal of trouble to him.",
-      "url": "https://www.gutenberg.org/ebooks/1636"
+      "url": "https://www.gutenberg.org/ebooks/1636",
+      "text": "phaedrus"
+    },
+    {
+      "title": "Parmenides",
+      "year": -370,
+      "synopsis": "The old Parmenides questions a young Socrates about the theory of Forms and raises objections that Plato leaves unanswered. The second half is a long and difficult exercise about the One.",
+      "excerpt": "He will have nothing on which his mind can rest; and so he will utterly destroy the power of reasoning, as you seem to me to have particularly noted.",
+      "url": "https://www.gutenberg.org/ebooks/1687",
+      "text": "parmenides"
     },
     {
       "title": "Theaetetus",
       "year": -369,
       "synopsis": "What is knowledge? Three answers — perception, true judgement, and true judgement with an account — are examined and found wanting, with Socrates as the midwife who tests the ideas of others.",
       "excerpt": "Well, my art of midwifery is in most respects like theirs; but differs, in that I attend men and not women; and look after their souls when they are in labour, and not after their bodies: and the triumph of my art is in thoroughly examining whether the thought which the mind of the young man brings forth is a false idol or a noble and true birth.",
-      "url": "https://www.gutenberg.org/ebooks/1726"
+      "url": "https://www.gutenberg.org/ebooks/1726",
+      "text": "theaetetus"
     },
     {
       "title": "Timaeus",
       "year": -360,
       "synopsis": "A divine craftsman shapes the world after an eternal model, giving it a soul and building its matter from geometrical figures. It was the dialogue most read in medieval western Europe.",
       "excerpt": "That which is apprehended by intelligence and reason is always in the same state; but that which is conceived by opinion with the help of sensation and without reason, is always in a process of becoming and perishing and never really is. Now everything that becomes or is created must of necessity be created by some cause, for without a cause nothing can be created. The work of the creator, whenever he looks to the unchangeable and fashions the form and nature of his work after an unchangeable pattern, must necessarily be made fair and perfect; but when he looks to the created only, and uses a created pattern, it is not fair or perfect.",
-      "url": "https://www.gutenberg.org/ebooks/1572"
+      "url": "https://www.gutenberg.org/ebooks/1572",
+      "text": "timaeus"
+    },
+    {
+      "title": "Sophist",
+      "year": -360,
+      "synopsis": "What is a sophist? To call him a maker of falsehoods, one must first explain how anyone can say what is not. A visitor from Elea does so by treating “not being” as “being different”.",
+      "excerpt": "He who says that falsehood exists has the audacity to assert the being of not-being; for this is implied in the possibility of falsehood.",
+      "url": "https://www.gutenberg.org/ebooks/1735",
+      "text": "sophist"
+    },
+    {
+      "title": "Statesman",
+      "year": -360,
+      "synopsis": "The search begun in the Sophist goes on, now for the true ruler. Ruling turns out to be like weaving: joining the bold and the gentle into one fabric. Failing a wise ruler, laws are the next best thing.",
+      "excerpt": "This then we declare to be the completion of the web of political action, which is created by a direct intertexture of the brave and temperate natures, whenever the royal science has drawn the two minds into communion with one another by unanimity and friendship.",
+      "url": "https://www.gutenberg.org/ebooks/1738",
+      "text": "statesman"
+    },
+    {
+      "title": "Critias",
+      "year": -360,
+      "synopsis": "The sequel to the Timaeus, and the source of the Atlantis story: a rich island kingdom, its canals and temples, and its war with an ancient Athens. The dialogue breaks off in the middle of a sentence.",
+      "excerpt": "And Poseidon, receiving for his lot the island of Atlantis, begat children by a mortal woman, and settled them in a part of the island, which I will describe.",
+      "url": "https://www.gutenberg.org/ebooks/1571",
+      "text": "critias"
+    },
+    {
+      "title": "Philebus",
+      "year": -355,
+      "synopsis": "Is the good life one of pleasure or of thought? Socrates argues that it is a mixture of the two, and that measure, beauty and truth are what make the mixture good.",
+      "excerpt": "Then, if we are not able to hunt the good with one idea only, with three we may catch our prey; Beauty, Symmetry, Truth are the three.",
+      "url": "https://www.gutenberg.org/ebooks/1744",
+      "text": "philebus"
     },
     {
       "title": "Laws",
       "year": -348,
       "synopsis": "Plato’s longest and probably last work: an Athenian, a Cretan and a Spartan draft the laws of a new city, Magnesia, covering education, religion, crime and government, with law ruling over the rulers.",
       "excerpt": "And when I call the rulers servants or ministers of the law, I give them this name not for the sake of novelty, but because I certainly believe that upon such service or ministry depends the well- or ill-being of the state. For that state in which the law is subject and has no authority, I perceive to be on the highway to ruin; but I see that the state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation, and every blessing which the Gods can confer.",
-      "url": "https://www.gutenberg.org/ebooks/1750"
+      "url": "https://www.gutenberg.org/ebooks/1750",
+      "text": "laws"
     }
   ]
 }

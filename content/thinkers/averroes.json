@@ -2,7 +2,7 @@
   "slug": "averroes",
   "name": "Averroes (Ibn Rushd)",
   "status": "published",
-  "era": "medieval",
+  "era": "islamic-world",
   "birthYear": 1126,
   "deathYear": 1198,
   "coreBranch": "Metaphysics",
@@ -69,7 +69,8 @@
       "year": 1179,
       "synopsis": "A legal ruling on philosophy: the religious Law commands those able to do so to study creation by demonstrative reasoning, and where demonstration conflicts with the literal sense of Scripture, the text is to be interpreted.",
       "excerpt": "As this Law is true and leads to the consideration of the knowledge of God, we Muslims should believe that rational investigation is not contrary to Law, for truth cannot contradict truth, but verifies it and bears testimony to it. … But if the Law speaks of it, either it will agree with that which has been proved by inference, or else it will disagree with it. If it is in agreement it needs no comment, and if it is opposed to the Law, an interpretation is to be sought.",
-      "url": "https://www.gutenberg.org/ebooks/65708"
+      "url": "https://www.gutenberg.org/ebooks/65708",
+      "text": "philosophy-and-theology-of-averroes"
     },
     {
       "title": "Exposition of the Methods of Proof",

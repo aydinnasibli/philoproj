@@ -390,7 +390,10 @@ export async function getTextParams(): Promise<{ slug: string; text: string }[]>
   return rows.length > 0 ? rows : [{ slug: PLACEHOLDER_SLUG, text: PLACEHOLDER_SLUG }];
 }
 
-/** Every chapter's address, for the chapter pages' static params. */
+/**
+ * The chapter each book opens at, for the chapter pages' static params. The library has thousands of
+ * chapters: the rest are rendered on their first visit and kept, so a build doesn't have to make them all.
+ */
 export async function getChapterParams(): Promise<{ slug: string; text: string; chapter: string }[]> {
   "use cache";
   cacheLife("weeks");
@@ -398,7 +401,7 @@ export async function getChapterParams(): Promise<{ slug: string; text: string; 
   const rows = await db
     .select({ slug: t.philosophers.slug, text: t.texts.slug, position: t.textChapters.position })
     .from(t.textChapters)
-    .innerJoin(t.texts, eq(t.texts.id, t.textChapters.textId))
+    .innerJoin(t.texts, and(eq(t.texts.id, t.textChapters.textId), eq(t.texts.startPosition, t.textChapters.position)))
     .innerJoin(t.philosophers, and(eq(t.philosophers.id, t.texts.philosopherId), published(t.philosophers.status)));
   return rows.length > 0
     ? rows.map((r) => ({ slug: r.slug, text: r.text, chapter: String(r.position) }))

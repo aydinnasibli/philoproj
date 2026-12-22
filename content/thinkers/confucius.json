@@ -8,7 +8,12 @@
   "coreBranch": "Ethics",
   "hookQuote": "What you do not want done to yourself, do not do to others.",
   "shortSummary": "A teacher and minor official in the small Chinese state of Lu, Confucius taught that a good society grows from cultivated persons: humane, respectful of ritual and devoted to learning and family. His sayings, collected by later disciples in the Analects, became the core of East Asian education and government for two thousand years.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/confucius-1subWfL7c8DWxoLQmoteBGtKXyPBXt.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg"
+  },
   "networkX": 12.7746,
   "networkY": 22,
   "wikidataId": "Q4604",
@@ -29,6 +34,10 @@
     },
     {
       "thinker": "voltaire",
+      "strength": "medium"
+    },
+    {
+      "thinker": "wang-bi",
       "strength": "medium"
     },
     {

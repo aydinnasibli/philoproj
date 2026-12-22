@@ -1,0 +1,61 @@
+{
+  "slug": "jewish-philosophy",
+  "title": "Jewish Philosophy",
+  "status": "published",
+  "eraRange": "c. AD 40 – present",
+  "startYear": 40,
+  "tagline": "Scripture and reason in conversation",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q837795",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Jewish_philosophy",
+  "members": [
+    {
+      "thinker": "maimonides",
+      "key": true
+    },
+    {
+      "thinker": "levinas",
+      "key": true
+    },
+    {
+      "thinker": "spinoza",
+      "key": false
+    },
+    {
+      "thinker": "walter-benjamin",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Revelation and reason both make claims on us, and need to be thought about together.",
+    "What can be said of God? For Maimonides, chiefly what God is not.",
+    "The commandments have reasons that can be looked for.",
+    "Responsibility to other people is at the centre of religious life."
+  ],
+  "description": [
+    "Jewish philosophy is the attempt to think through the beliefs, texts and way of life of Judaism with the tools of philosophy, and to bring Jewish thought to bear on general philosophical questions. It is not one doctrine. Its writers have used Plato, Aristotle, Kant and Husserl, and have disagreed about nearly everything.",
+    "It has flourished where Jews lived in close contact with a philosophical culture: in Greek-speaking Alexandria, in the Islamic world of the tenth to twelfth centuries, in Christian Spain and Provence, and in modern Germany, France and the United States.",
+    "## Philo of Alexandria",
+    "The first Jewish philosopher whose works survive in quantity is Philo, who was active in the first half of the first century AD. He read the Greek translation of the Bible through Plato and the Stoics and explained many stories as allegories of the soul. He described the divine Word, logos, as standing between God and the world. Later Jewish tradition hardly mentions him; his books were preserved by Christians.",
+    "## Thinking in Arabic",
+    "From the tenth century Jewish thinkers in the Islamic world wrote philosophy in Arabic. Saadia Gaon, head of an academy in Baghdad, argued in his Book of Beliefs and Opinions that revelation and reason lead to the same truths, reason more slowly. Solomon ibn Gabirol, a poet in Muslim Spain, wrote The Fountain of Life, a Neoplatonic work that Christian readers studied in Latin without knowing that its author, \"Avicebron\", was a Jew. Judah Halevi answered the philosophers in the Kuzari: the God of Abraham is known through the history of a people, not through proofs.",
+    "## Maimonides",
+    "Moses Maimonides (1138–1204), born in Córdoba, became a physician and leader of the Jews in Egypt. He put the whole of Jewish law in order in the Mishneh Torah and wrote the Guide of the Perplexed for students who were torn between the Bible and Aristotle.",
+    "When the Bible speaks of God's hand or anger, he says, it speaks in human terms. God has no body, and no quality that we could name in the sense in which we use the word of creatures. We come closer to the truth by saying what God is not. On the origin of the world he argued that Aristotle had not proved it to be eternal, so that one may accept creation. He also looked for the reasons behind the commandments, for example in training character or turning people away from idolatry. The book set off fierce disputes, and some communities tried to ban it.",
+    "## After Maimonides",
+    "Gersonides (1288–1344), who was also an astronomer, went further than Maimonides in following argument where it led, even limiting God's knowledge of future free choices. Hasdai Crescas (c. 1340–1410/11) attacked the Aristotelian physics on which such reasoning rested, and put love of God above knowledge of God.",
+    "## Spinoza: inside or outside?",
+    "Baruch Spinoza was expelled from the Amsterdam community in 1656, at the age of twenty-three. He knew the medieval Jewish philosophers well and criticised Maimonides for making the Bible agree with philosophy. He read the Bible as a book written by human beings in particular times. Whether he belongs to Jewish philosophy or marks a break with it has been argued ever since.",
+    "## The modern period",
+    "Moses Mendelssohn (1729–1786), a leading figure of the Berlin Enlightenment, argued that Judaism lays down a law for living and does not compel belief, and that neither state nor synagogue may force conscience. Hermann Cohen, the founder of the Marburg school of Neo-Kantianism, presented Judaism as a religion of reason with ethics at its heart.",
+    "Franz Rosenzweig began The Star of Redemption on postcards sent from the front in the First World War. Against systems that explain everything, he started from the single person who fears death. His friend Martin Buber, in I and Thou (1923), distinguished two ways of relating: to an It, which we use or observe, and to a Thou, whom we meet.",
+    "Walter Benjamin (1892–1940) wrote mostly on literature and history, but the hope of a Messiah runs through his thinking about the past. His friend Gershom Scholem founded the modern study of Kabbalah, the Jewish mystical tradition, which had grown up beside philosophy and often in argument with it.",
+    "## After the Holocaust",
+    "The murder of six million Jews put old questions about God, evil and history in a new light. Emil Fackenheim and others asked whether any traditional answer could still be given. Emmanuel Levinas, whose family in Lithuania was killed, made ethics come first: the face of another person places me under an obligation before I have chosen anything. He also wrote commentaries on the Talmud, and said that he kept these separate from his philosophical books.",
+    "## What makes philosophy Jewish?",
+    "There is no agreed answer. Some look to subject matter, others to the use of Jewish sources, others to a style that prefers commentary, question and open disagreement. Many philosophers of Jewish origin, among them Husserl and Wittgenstein, did not see their work as Jewish at all.",
+    "A good place to start is Buber's I and Thou, or the opening chapters of the Guide of the Perplexed, which M. Friedländer's translation makes free to read."
+  ]
+}

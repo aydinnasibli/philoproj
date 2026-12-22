@@ -1,0 +1,66 @@
+{
+  "slug": "vitalism",
+  "title": "Vitalism",
+  "status": "published",
+  "eraRange": "c. 1650 – 1930",
+  "startYear": 1650,
+  "tagline": "Is life more than a machine?",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q191631",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Vitalism",
+  "members": [
+    {
+      "thinker": "anne-conway",
+      "key": true
+    },
+    {
+      "thinker": "margaret-cavendish",
+      "key": true
+    },
+    {
+      "thinker": "bergson",
+      "key": true
+    },
+    {
+      "thinker": "leibniz",
+      "key": false
+    },
+    {
+      "thinker": "diderot",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "process-philosophy"
+  ],
+  "coreIdeas": [
+    "Living things cannot be fully explained as machines.",
+    "Nature is active from within and does not need to be pushed.",
+    "Life and mind may reach further down into nature than we think.",
+    "An organism is a whole whose parts exist for one another."
+  ],
+  "description": [
+    "Vitalism is the view that life cannot be explained by the pushes and pulls of lifeless matter alone. The name is used strictly for scientists and philosophers who believed in a special principle of life. It is used more loosely, as here, for those who opposed the picture of nature as a machine and held that nature is active or alive through and through.",
+    "The debate began in earnest in the seventeenth century, when Descartes described animals as complicated machines. It continued among doctors, chemists and philosophers until the twentieth century, when most biologists gave up the idea of a separate life force.",
+    "## The machine picture",
+    "Descartes divided the world into minds, which think, and bodies, which are only extended in space. Animal bodies, and human ones too, work like clocks or the fountains in a royal garden. Matter does nothing by itself; it moves because something else has moved it. The picture was very fruitful in science. It also left a puzzle. How does dead matter come to grow, heal itself, feel pain and have young?",
+    "## Margaret Cavendish: nature knows itself",
+    "Margaret Cavendish (1623–1673), Duchess of Newcastle, published her natural philosophy under her own name when few women did so. She agreed with Hobbes that everything in nature is material. But matter, she argued, moves itself, and could not move in so orderly a way unless it had some kind of sense and knowledge. When a hand throws a ball, the ball does not receive motion from the hand. It moves by its own power on the occasion of being thrown.",
+    "Every part of nature therefore has a knowledge suited to it, and human reason is one kind among many. She criticised those who trusted microscopes too far and denied that people are nature's masters.",
+    "## Anne Conway: no dead matter",
+    "Anne Conway (1631–1679) began from God. A God who is good and living, she reasoned in The Principles of the Most Ancient and Modern Philosophy, would not create something wholly dead, since it would share nothing with its maker. So body and spirit differ in degree and not in kind. Creatures can become more spiritual or more bodily, and over a long time all of them can move towards the good.",
+    "Leibniz read her work and said that his own views came close to hers. For him too the world is made of living centres of perception, which he called monads.",
+    "## Doctors and chemists",
+    "In the eighteenth century the physician Georg Ernst Stahl held that the soul governs the body and keeps it from decay. At Montpellier doctors such as Théophile de Bordeu held that living matter has powers of its own, and in 1778 Paul-Joseph Barthez wrote of a \"vital principle\" without claiming to know what it was. Denis Diderot, who made Bordeu a character in D'Alembert's Dream (written in 1769), moved in another direction: perhaps sensitivity is a general property of matter, asleep in the stone and awake in the animal.",
+    "In 1828 Friedrich Wöhler made urea, a substance found in living bodies, from materials that were not. The experiment is often said to have ended vitalism at a stroke. Historians have shown that this is a later legend. The view faded slowly, as physiology and chemistry explained one process after another.",
+    "## The last vitalists",
+    "In the 1890s the embryologist Hans Driesch separated the first cells of a sea urchin embryo and found that each could grow into a whole, though smaller, larva. No machine, he thought, could be divided and still be complete, so he concluded that a non-material factor, which he called entelechy, a word taken from Aristotle, was at work. Later biology found other explanations.",
+    "Henri Bergson's élan vital, in Creative Evolution (1907), is the most famous idea of the group. He used it for the creative push of life as a whole, which divides into species and cannot be predicted. He said himself that \"vital principle\" explains little, but that it marks our ignorance where the machine picture hides it.",
+    "## Why did vitalism lose?",
+    "A life force made no predictions that could be tested, and each time it was used to fill a gap the gap was later closed. The structure of DNA, discovered in 1953, showed how heredity could work through chemistry. Today the word is usually a term of criticism in science.",
+    "## What is left of the question?",
+    "Much of what troubled the vitalists is still discussed in other words. Organisms keep themselves going and have parts that serve the whole, and philosophers ask whether physics alone can describe this. Some philosophers of mind defend panpsychism, the view that some form of experience is basic in nature, and cite Conway and Cavendish. Political writers have asked how we would treat the natural world if we did not think of matter as dead.",
+    "A good place to start is Conway's Principles, which is brief, or Cavendish's Observations upon Experimental Philosophy."
+  ]
+}

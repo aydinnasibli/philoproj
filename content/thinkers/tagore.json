@@ -1,0 +1,96 @@
+{
+  "slug": "tagore",
+  "name": "Rabindranath Tagore",
+  "status": "published",
+  "era": "modern-india",
+  "birthYear": 1861,
+  "deathYear": 1941,
+  "coreBranch": "Aesthetics",
+  "hookQuote": "Deliverance is not for me in renunciation. I feel the embrace of freedom in a thousand bonds of delight.",
+  "shortSummary": "Rabindranath Tagore was a Bengali poet and thinker, and in 1913 the first writer from outside Europe to win the Nobel Prize in Literature. He held that people fulfil themselves through love, art and work with others, and warned that the modern nation was turning human beings into parts of a machine.",
+  "avatarUrl": "/media/portraits/tagore-DRbeu82oyNmoGvG8gLl4CFHakfqGaf.jpg",
+  "portraitCredit": {
+    "author": "Generalstabens litografiska anstalt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q7241",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "gandhi",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "The infinite is met in the finite. God is not found by turning away from the world. Friendship, music, a field in the rain or a day’s work can each open on to something without limit, if attention is full enough.",
+    "Love is a way of knowing. Understanding a thing from outside gives only partial contact with it. In love a person feels another’s joys and sorrows as their own, and learns in doing so that the self is wider than it seemed.",
+    "The nation is an organisation for power. Tagore separates it from society, which is people living together for its own sake. When politics and commerce take over the whole of life, he argued, people will do in the nation’s name what they would be ashamed to do alone.",
+    "Freedom is more than self-government. A country could drive out its foreign rulers and remain unfree through fear, caste and dead custom. He wanted independence for India and feared a freedom that copied the habits of the empire it replaced.",
+    "Children learn through living. In his school lessons were often held out of doors, and song, drama and craft counted alongside books. Teaching that only pumps in facts, he thought, leaves out sympathy and imagination, which are half of what a person is.",
+    "Art comes from surplus. People need food and shelter, and other animals do too. But human feeling runs over what survival demands, and the overflow becomes song, ornament and story. In art a person expresses a self and does not merely report facts.",
+    "Truth is bound up with humanity. In conversation with Einstein he argued that a truth with no relation to any mind could mean nothing to us. The world we know is a human world, though the mind it belongs to is larger than any individual’s.",
+    "Cultures should give and receive. He opposed both slavish copying of the West and proud isolation from it. The university he founded was meant to be a place where the learning of Asia and Europe could meet as equals."
+  ],
+  "biography": [
+    "Rabindranath Tagore was born in Calcutta on 7 May 1861 into a wealthy and gifted family. His father, Debendranath, led the Brahmo Samaj, a reform movement that drew on the Upanishads and rejected image worship. Rabindranath disliked school and was taught mostly at home. In the 1890s he managed the family’s estates by the river Padma, in what is now Bangladesh, where he came to know village poverty and the songs of the Bauls, wandering singers who look for God within the human heart. Both left a lasting mark on his poetry and thought.",
+    "He wrote poems, novels, plays, essays and some two thousand songs, nearly all in Bengali. In 1912 he put a selection of religious poems into English prose as Gitanjali, and the Nobel Prize followed a year later. A knighthood came in 1915. He gave it up in 1919 in protest after troops under British command fired on an unarmed crowd at Jallianwala Bagh in Amritsar. Songs by him became the national anthems of India and of Bangladesh. The English versions gave many foreign readers the picture of an Eastern sage, which hid his humour, his social criticism and his range.",
+    "Sadhana, a book of talks from 1913, is the clearest early statement of his philosophy. He takes from the Upanishads the idea that one spirit is present in all things, but he resists the conclusion that the world is an illusion to be left behind. A poem, he might say, has grammar and metre, and these limits are what allow its meaning to appear. In the same way the infinite shows itself through finite things. The self is a lamp whose purpose is to give light, and it is fulfilled when it is given away in love or service.",
+    "His lectures on nationalism, delivered in Japan and the United States in 1916 and 1917, while Europe was at war, brought him trouble. He defined a nation as a people organised for a mechanical purpose, and he described colonial rule in India as government by an abstract machine that touched everything and felt nothing. He warned the Japanese against copying it and told Indians that a country is not greater than the ideals of humanity. Many of his hearers were offended. Others have wondered how a colonised people could win its freedom without the very solidarity that he distrusted.",
+    "His disagreement with Gandhi came from the same concern. The two admired each other, but in the 1920s Tagore objected to the boycott of schools and the burning of foreign cloth, and he mocked the idea that everyone should spin. A duty performed by millions without thinking seemed to him another kind of bondage. When an earthquake struck Bihar in 1934, Gandhi called it a punishment for the sin of untouchability. Tagore hated untouchability too, but he protested that physical events have physical causes, and that such talk encouraged unreason in a country that already suffered from it.",
+    "Education was his longest practical work. He opened a school at Santiniketan in 1901 with a handful of boys, and it grew into Visva-Bharati, an international university inaugurated in 1921. Classes met under trees, seasons were marked with music and dance, and scholars came from China, Japan and Europe. Nearby he set up an institute for rural work with the English agriculturalist Leonard Elmhirst, dealing with farming, health and crafts. Money was always short. The aim was a person at home both in a village and in the wider world.",
+    "In 1930 he lectured at Oxford on what he called the religion of man: the divine as it is known in human love, creation and fellowship. That summer he discussed reality with Albert Einstein. Einstein held that truth is independent of human beings, and offered the case of a table that stays where it is when nobody is in the house. Tagore answered that the table belongs to a truth shared by a universal human mind. Philosophers are divided on whether he had a worked-out form of idealism or a poet’s way of speaking.",
+    "Tagore could misjudge people. In 1926 he visited Italy as the guest of Mussolini’s government and spoke warmly of its leader, and then, after meeting exiles, publicly condemned Fascism. He died in Calcutta on 7 August 1941, in the middle of another war, having written that year of his lost faith in European civilisation and his refusal to lose faith in man. Amartya Sen, who was a pupil at Santiniketan, has drawn attention to his defence of open reasoning. His writing on nationalism, long out of favour, is now widely read again."
+  ],
+  "importantWorks": [
+    {
+      "title": "Gitanjali (Song Offerings)",
+      "year": 1912,
+      "synopsis": "His own English prose versions of 103 Bengali poems, most of them addressed to God as friend, lover or king. W. B. Yeats wrote the introduction, and the book led to the Nobel Prize. It differs from the Bengali collection of the same name, published in 1910. The excerpt is poem 73 in full, in Tagore’s translation.",
+      "excerpt": "Deliverance is not for me in renunciation. I feel the embrace of freedom in a thousand bonds of delight. Thou ever pourest for me the fresh draught of thy wine of various colours and fragrance, filling this earthen vessel to the brim. My world will light its hundred different lamps with thy flame and place them before the altar of thy temple. No, I will never shut the doors of my senses. The delights of sight and hearing and touch will bear thy delight. Yes, all my illusions will burn into illumination of joy, and all my desires ripen into fruits of love.",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "text": "gitanjali"
+    },
+    {
+      "title": "Sadhana: The Realisation of Life",
+      "year": 1913,
+      "synopsis": "Eight talks on the relation of the individual to the universe, evil, the self, love, action, beauty and the infinite. Tagore reads the Upanishads as a call to live fully in the world and in union with others. The excerpt, from the chapter on soul consciousness, is in Tagore’s own English.",
+      "excerpt": "This relation of understanding is partial, but the relation of love is complete. In love the sense of difference is obliterated and the human soul fulfils its purpose in perfection, transcending the limits of itself and reaching across the threshold of the infinite. Therefore love is the highest bliss that man can attain to, for through it alone he truly knows that he is more than himself, and that he is at one with the All.",
+      "url": "https://www.gutenberg.org/ebooks/6842",
+      "text": "sadhana"
+    },
+    {
+      "title": "Nationalism",
+      "year": 1917,
+      "synopsis": "Lectures given in Japan and the United States during the First World War, on nationalism in the West, in Japan and in India. Tagore contrasts living society with the nation, a machine for power and profit, and asks India to deal with caste and with its own weaknesses. The excerpt is from the first lecture.",
+      "excerpt": "A nation, in the sense of the political and economic union of a people, is that aspect which a whole population assumes when organized for a mechanical purpose. Society as such has no ulterior purpose. It is an end in itself. It is a spontaneous self-expression of man as a social being. It is a natural regulation of human relationships, so that men can develop ideals of life in co-operation with one another.",
+      "url": "https://www.gutenberg.org/ebooks/40766",
+      "text": "nationalism"
+    },
+    {
+      "title": "Gora",
+      "year": 1910,
+      "synopsis": "A long Bengali novel about a fiercely orthodox young Hindu in Calcutta who discovers that he was born to Irish parents and has no caste at all. Through arguments between friends, families and Brahmos, Tagore examines what it means to be Indian. The hero ends by claiming a country that belongs to every community."
+    },
+    {
+      "title": "The Home and the World",
+      "year": 1916,
+      "synopsis": "A novel told by three voices: a liberal landowner, his wife and a fiery nationalist who stays in their house. The boycott of foreign goods hurts poor traders, Hindu and Muslim, and slogans become an excuse for theft and passion. The story dramatises Tagore’s fear of what happens when a country is worshipped as a god."
+    },
+    {
+      "title": "Creative Unity",
+      "year": 1922,
+      "synopsis": "Essays on poetry, the forest and the city, East and West, the nation, women and education. The common thread is that human beings live by relationship and creation, and that wealth and organisation become harmful once they are cut off from these. The closing essay sets out his plan for an international university in India.",
+      "url": "https://www.gutenberg.org/ebooks/23136",
+      "text": "creative-unity"
+    },
+    {
+      "title": "The Religion of Man",
+      "year": 1931,
+      "synopsis": "His Hibbert Lectures, given at Oxford in 1930. Tagore describes a God who is known in humanity itself, draws on the songs of the Bauls and on his own moments of vision, and argues that human beings are defined by a surplus beyond bodily need. An appendix prints his conversation with Einstein about truth and reality."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "wonhyo",
+  "name": "Wonhyo",
+  "status": "published",
+  "era": "korea",
+  "birthYear": 617,
+  "deathYear": 686,
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "Now, the fount of the One Mind is free from existence and non-existence and is independently pure.",
+  "shortSummary": "Wonhyo (617–686) was a monk of the Korean kingdom of Silla who wrote on almost every kind of Buddhism known in his day. He argued that rival doctrines describe one mind from different sides, and he carried simple Buddhist practice to ordinary people with songs and dancing.",
+  "avatarUrl": "/media/portraits/wonhyo-ODdR2AChYbTnMJbiAcGdw3dxrxg5Gm.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%9B%90%ED%9A%A8%EB%8C%80%EC%82%AC_%EC%98%81%EC%A0%95.JPG"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q485114",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Wonhyo",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "fazang",
+      "strength": "strong"
+    }
+  ],
+  "keyTakeaways": [
+    "Behind all experience is what he calls One Mind. It is not one person’s private mind but the common source of the pure and the deluded, and every living being can return to it.",
+    "One Mind has two aspects. As suchness, it is still and beyond description; as arising and ceasing, it is the busy flow of thoughts and things. They are related like the sea’s water and its waves.",
+    "Quarrels between Buddhist schools often come from taking a partial view for the whole. Wonhyo recalls the blind men who each touched one part of an elephant: none was simply wrong, and none had the elephant.",
+    "To reconcile views is not to blur them. He sets out each position, asks in what sense it holds and in what sense it fails, and shows that two claims which seem opposed may answer different questions.",
+    "Words are needed and are never enough. They point towards the truth as a finger points to the moon, so a teaching goes wrong when people cling to its wording and forget what it was meant to show.",
+    "Everyone is awakened at bottom and still has to awaken. ‘Original’ enlightenment is the mind’s own nature, while ‘actualised’ enlightenment is the slow clearing away of habits that hide it. Neither makes sense without the other.",
+    "He refused to rank the scriptures in a strict order, as Chinese schools liked to do. Fitting the Buddha’s meaning into four or five boxes, he wrote, is like emptying the ocean with a snail shell.",
+    "Learning was not a condition of salvation. After giving up a monk’s robes he is said to have gone from village to village teaching farmers and the poor to call on the name of Amitabha Buddha."
+  ],
+  "biography": [
+    "Wonhyo was born in 617 in Silla, the kingdom in the south-east of the Korean peninsula that conquered its neighbours during his lifetime. He became a monk while young and seems to have had no single teacher. What we know of him comes from a damaged stone inscription put up about a century after his death, from a Chinese collection of monks’ lives finished in 988, and from a Korean book of the thirteenth century that delights in marvels. These sources agree on his learning and his unconventional behaviour. Many of the details cannot be checked.",
+    "The best-known story tells how he set out for China with his friend Uisang, probably in 661, to study the new teachings brought from India by Xuanzang. Caught by rain at night, they slept in what they took for a cave. In a popular version he woke thirsty in the dark and drank gladly from a bowl of water. In the morning he saw that the cave was a tomb and the bowl a skull, and he felt sick. The water had not changed; his mind had. Seeing that what he sought could not be found by travelling, he turned back. Uisang went on and became the founder of the Korean Hwaeom, or Huayan, school.",
+    "A second story is about a princess. Wonhyo is said to have fathered a son with a widowed daughter of the king, and so to have broken his monastic vows. The son, Seol Chong, became a famous Confucian scholar. Wonhyo put on lay clothes and called himself a small layman. He came across an oddly shaped gourd used by entertainers, named it ‘Unhindered’, and went singing and dancing through the villages with it, so that even people without schooling learned the Buddha’s name. At the same time he was writing a great deal. Some seventy or eighty works are credited to him, of which about twenty survive, several only in part.",
+    "His thought starts from a practical problem. Over several centuries Korea had received a flood of Buddhist books from China, and they contradicted each other. The followers of Nagarjuna’s Middle Way said that all things are empty; the Yogacara school explained the world through layers of consciousness. Wonhyo found a way to hold them together in the Awakening of Faith, a short treatise on the One Mind. The first school, he says, is good at denying and the second at affirming, while this text does both freely. It speaks of the mind as it is in itself and of the same mind as it moves, and each school has described one of the two.",
+    "The image of sea and waves shows the idea. When the wind of ignorance blows, the sea of the mind rises into waves: likes, fears, a sense of ‘me’ against the world. The waves are nothing but water, and yet waves are not the same as calm. So a person is never cut off from the pure mind, even in the worst confusion, and also cannot simply declare that all is well. This is how he explains two sorts of enlightenment. The first is what the mind always is. The second is reached by practice, as when someone wakes from a dream and finds that they were at home in bed all along.",
+    "His name is linked above all with the Korean term hwajaeng, the harmonising of disputes. A lost work in ten parts was devoted to it, and fragments remain. The method can be seen in his discussion of whether all beings have Buddha-nature, which Xuanzang’s followers denied. Wonhyo examines what each side takes the words to mean, shows what truth each is protecting, and warns against holding either as a slogan. He was no mere peacemaker. He used the Indian logic of Dignaga’s school with confidence, and he wrote a sharp examination of an inference for which Xuanzang was celebrated, trying to prove it faulty.",
+    "The method can be questioned. A critic may say that some doctrines really do exclude each other, and that to call each of them partly true from a higher standpoint is to claim the last word while seeming modest. Wonhyo’s answer would be that the higher standpoint must not be clung to either. There is also a modern dispute about his image. During the Japanese occupation, Choe Namseon presented him as the creator of a ‘unified Buddhism’ in which Korea completed what India and China had begun. Later scholars have objected that this says more about twentieth-century nationalism than about the seventh century, although the evenness of Wonhyo’s own writing is not in doubt.",
+    "His commentaries were read far beyond Silla. Fazang, the great systematiser of Huayan in China, drew heavily on his explanation of the Awakening of Faith, and Zongmi knew it too. Many of his books were copied in Japan. In Korea the monk Uicheon revived his memory four centuries later, and in 1101 the court gave him the title of National Preceptor of the Harmonisation of Disputes. He has remained a popular figure as well as a philosopher, with temples, a street in Seoul, novels and films to his name, and his idea of hwajaeng is still invoked in Korea when social conflicts need a mediator."
+  ],
+  "importantWorks": [
+    {
+      "title": "Commentary on the Awakening of Faith",
+      "year": 0,
+      "synopsis": "His most influential book, an explanation of the short treatise on which he built his philosophy. It presents One Mind and its two aspects as the meeting point of the Middle Way and Yogacara schools. Fazang used it closely when he wrote his own commentary, and it is still studied as a guide to the text."
+    },
+    {
+      "title": "Exposition of the Vajrasamadhi Sutra",
+      "year": 0,
+      "synopsis": "A commentary, probably from his later years, on a scripture that many scholars believe was composed in Korea or China shortly before. Its preface describes the One Mind as beyond being and non-being. Wonhyo organises the whole sutra around a contemplation with a ‘single taste’, in which truth and the ordinary world are not divided."
+    },
+    {
+      "title": "Reconciliation of Disputes in Ten Aspects",
+      "year": 0,
+      "synopsis": "The work that gave a name to his method. Only fragments of the opening parts survive, and the full list of ten topics has to be guessed. They deal with emptiness and existence and with Buddha-nature, showing how opposed positions can be accepted in one sense and refused in another.",
+      "url": "http://www.acmuller.net/kor-bud/simmun_hwajaeng_non.html"
+    },
+    {
+      "title": "System of the Two Hindrances",
+      "year": 0,
+      "synopsis": "A technical study of what stands in the way of awakening: emotional disturbances, such as greed and anger, and mistakes about the nature of things. Wonhyo compares the accounts given by Yogacara and by the Awakening of Faith, and tries to show that their two classifications can be made to fit together."
+    },
+    {
+      "title": "Critical Discussion on Inference",
+      "year": 671,
+      "synopsis": "A treatise on logic, of which only parts survive. Using the rules worked out by Dignaga and his successors, Wonhyo tests well-known arguments, among them Xuanzang’s proof that objects of sight are not separate from consciousness, and tries to show that an opponent could construct an equally good argument for the other side."
+    },
+    {
+      "title": "Doctrinal Essentials of the Nirvana Sutra",
+      "year": 0,
+      "synopsis": "A short introduction to the scripture best known for teaching that all beings have Buddha-nature. Wonhyo collects the various accounts of nirvana and Buddha-nature given by earlier scholars and weighs what is right in each. Its closing lines mock those who squeeze the Buddha’s meaning into a fixed set of teachings and periods."
+    },
+    {
+      "title": "Awaken Your Mind and Practice",
+      "year": 0,
+      "synopsis": "A brief and forceful appeal to monks and lay followers not to waste their lives. It warns that the body will soon fail and that a day once gone does not return. It has long been part of the first training of Korean novices, and shows Wonhyo as a preacher, not a theorist."
+    }
+  ]
+}

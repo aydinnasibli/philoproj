@@ -1,0 +1,43 @@
+{
+  "slug": "gorgias",
+  "thinker": "plato",
+  "title": "Gorgias",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1672",
+  "startChapter": 4,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Introduction (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Introduction (3 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Gorgias (1 of 5)"
+    },
+    {
+      "part": "",
+      "title": "Gorgias (2 of 5)"
+    },
+    {
+      "part": "",
+      "title": "Gorgias (3 of 5)"
+    },
+    {
+      "part": "",
+      "title": "Gorgias (4 of 5)"
+    },
+    {
+      "part": "",
+      "title": "Gorgias (5 of 5)"
+    }
+  ]
+}

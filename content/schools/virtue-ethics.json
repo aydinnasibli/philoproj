@@ -1,0 +1,68 @@
+{
+  "slug": "virtue-ethics",
+  "title": "Virtue Ethics",
+  "status": "published",
+  "eraRange": "c. 350 BC; revived 1958",
+  "startYear": 1958,
+  "tagline": "What sort of person should I be?",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q1086395",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Virtue_ethics",
+  "members": [
+    {
+      "thinker": "aristotle",
+      "key": true
+    },
+    {
+      "thinker": "anscombe",
+      "key": true
+    },
+    {
+      "thinker": "foot",
+      "key": true
+    },
+    {
+      "thinker": "murdoch",
+      "key": true
+    },
+    {
+      "thinker": "confucius",
+      "key": false
+    },
+    {
+      "thinker": "aquinas",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Ethics starts from character: what kind of person to be, before what rule to follow.",
+    "Virtues such as courage, honesty and justice are learned by practice.",
+    "Acting well takes practical wisdom, the ability to see what a situation calls for.",
+    "Virtues are connected with a flourishing human life."
+  ],
+  "description": [
+    "Virtue ethics is the approach to morality that begins with character. It asks what sort of person one should be, and explains right action by what a person with courage, honesty, kindness and good judgement would do. It is usually set beside two rivals: theories based on duty, such as Kant's, and theories based on results, such as utilitarianism.",
+    "The approach is ancient. Aristotle gave it its best-known form, and Confucian ethics is often read in the same way. As a movement in modern English-speaking philosophy it is usually dated from 1958, when an article by Elizabeth Anscombe set others thinking about the virtues again.",
+    "## What is a virtue?",
+    "A virtue is a settled good quality of character. An honest person does more than tell the truth on one occasion. They tend to notice when honesty matters, care about it, tell the truth without much inner struggle, and expect it of others. A virtue therefore involves perception, feeling and choice as well as behaviour.",
+    "Aristotle held that virtues are acquired as skills are. We become just by doing just actions, as a builder learns by building. Each virtue of character lies between two ways of going wrong. Courage stands between cowardice and rashness, and generosity between meanness and waste. Where the middle lies depends on the person and the situation, and there is no formula for it.",
+    "## Practical wisdom",
+    "Rules cannot foresee every case. Should you tell a sick friend everything the doctor said, today, at the party? Someone with practical wisdom, which Aristotle calls phronesis, sees which facts matter and how to act on them. Without it good impulses go astray: kindness turns into spoiling, and frankness into cruelty.",
+    "## Flourishing",
+    "Aristotle connected the virtues with eudaimonia, often translated as happiness, but closer to living well as a human being. The virtues are part of such a life, not a price paid for it. He admitted that luck matters too, since friends, health and enough to live on can be lost. The Stoics disagreed and held that virtue is enough by itself.",
+    "## The revival: Anscombe, Foot, Murdoch",
+    "In \"Modern Moral Philosophy\" (1958) Anscombe argued that words such as \"morally ought\" are left over from a belief in a divine lawgiver. Without the lawgiver they have lost their sense. It would be better, she said, to stop using them until we have a sound account of human action, intention and flourishing.",
+    "Philippa Foot asked what we mean when we call a person or an action good. In Natural Goodness (2001) she compared moral judgement with the way we judge living things. A wolf that eats but does not join the hunt is defective as a wolf, and a person who cannot keep a promise is defective in a similar sense. Iris Murdoch, in The Sovereignty of Good (1970), turned attention to the inner life. Much of morality, she thought, is learning to see other people justly, without the distortions of self-concern.",
+    "None of the three set out to found a school. Anscombe thought that moral philosophy should wait until action, intention and virtue were better understood. Foot said that she was not a virtue ethicist, and Murdoch owed more to Plato than to Aristotle. Their work was taken up by others who did use the name.",
+    "Alasdair MacIntyre's After Virtue (1981) gave the revival a wider audience. He argued that modern moral debate is made of fragments from traditions we no longer share, and that virtues make sense within practices and communities. Rosalind Hursthouse and others have worked out in detail how virtue ethics can guide action.",
+    "## Virtue in other traditions",
+    "Confucius described the exemplary person, whose humaneness is formed by ritual, study and good company. Mencius spoke of the sprouts of virtue that everyone has. Thomas Aquinas joined Aristotle's virtues with the Christian ones of faith, hope and love. Comparing these lists shows how much agreement there is, and where it stops: Aristotle admired a proper pride that Christian writers found hard to accept.",
+    "## What are the objections?",
+    "Critics say that virtue ethics does not tell us what to do in hard cases. Its defenders answer that other theories also leave the hard cases to judgement, and that \"do what is honest\" and \"do not do what is cruel\" are real guidance. A second objection is that lists of virtues reflect their time; Aristotle's was made for free men in a society that kept slaves. A third comes from psychology. Experiments suggest that small features of a situation, such as being in a hurry, affect behaviour more than we expect, which leads some to doubt that stable characters exist.",
+    "## Virtue ethics today",
+    "The approach is used in medical ethics, in education, in business and in thinking about the environment. A related movement, virtue epistemology, asks what qualities make a good thinker, such as open-mindedness and intellectual courage.",
+    "A good place to start is Book 2 of Aristotle's Nicomachean Ethics, on how virtue is acquired."
+  ]
+}

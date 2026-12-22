@@ -19,7 +19,12 @@
       "strength": "medium"
     }
   ],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "kwasi-wiredu",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "The ‘official doctrine’ inherited from Descartes treats a person as a body inhabited by a private, non-physical mind, which Ryle mocked as ‘the Ghost in the Machine’. He argued that it is false in principle, not in detail, because it misunderstands the logic of the words we use about minds.",
     "A category mistake is presenting facts of one logical type as if they belonged to another, like the visitor who sees Oxford’s colleges and libraries and then asks where the University is. The mind is not a further thing alongside the body’s doings, any more than the University is a further building.",
@@ -69,12 +74,12 @@
     {
       "title": "Collected Papers",
       "year": 1971,
-      "synopsis": "Two volumes, Critical Essays and Collected Essays 1929–1968, gathering his papers on phenomenology, Plato, categories, ordinary language, perception and thinking. They show the development of his method from the early 1930s onwards."
+      "synopsis": "Two volumes, Critical Essays and Collected Essays 1929–1968, gathering his papers on phenomenology, Plato, categories, ordinary language, perception and thinking. They show the development of his method from the early 1930s onwards. The second volume includes ‘The Thinking of Thoughts: What is “Le Penseur” Doing?’, his best-known discussion of thin and thick descriptions."
     },
     {
       "title": "On Thinking",
       "year": 1979,
-      "synopsis": "Late essays, published after his death, on what thinking is when it is not simply the production of results, including his discussion of thin and thick descriptions in ‘The Thinking of Thoughts: What is “Le Penseur” Doing?’."
+      "synopsis": "Late essays, published after his death and edited by Konstantin Kolenda, on what thinking is when it is not simply the production of results. They include ‘Adverbial Verbs and Verbs of Thinking’ and ‘Thinking and Saying’."
     }
   ]
 }

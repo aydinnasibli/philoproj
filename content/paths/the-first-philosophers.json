@@ -2,9 +2,9 @@
   "slug": "the-first-philosophers",
   "title": "The First Philosophers",
   "status": "published",
-  "description": "How a handful of Greeks in the sixth and fifth centuries BC stopped explaining the world by myth and started asking what it is made of — and whether change is even possible.",
+  "description": "In the sixth and fifth centuries BC a handful of Greeks stopped asking which god sends the thunder and began asking what the world is made of, how it changes, and whether change is possible at all.",
   "difficulty": "beginner",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 55,
   "tags": [
     "Ancient Greece",
     "Metaphysics"
@@ -13,47 +13,62 @@
     {
       "type": "reading",
       "title": "From myth to reason",
-      "description": "What changed in Miletus around 600 BC.",
+      "description": "What changed in Miletus, a trading city on the coast of what is now Turkey, around 600 BC.",
       "content": [
-        "Before philosophy, the Greeks explained thunder, earthquakes and the seasons through the gods of Homer and Hesiod. Around 600 BC, in the trading city of Miletus, a few thinkers began to ask a different kind of question: what is everything made of, and by what natural process does it change?",
-        "Their answers — water, the boundless, number, fire — now sound strange. What lasted was the method: explanations offered openly, for others to test, criticise and improve."
+        "In Homer and Hesiod, earthquakes come from Poseidon and lightning from Zeus. These stories were not foolish. They explained why such things happen, in terms everyone understands: someone was angry, someone wanted something. What they did not offer was a way to check.",
+        "Around 600 BC, in Miletus, a few people tried another kind of answer. Thales said that the earth floats on water, which would explain why it sometimes shakes. His younger fellow citizen Anaximander saw the difficulty: if water holds up the earth, what holds up the water? He proposed that the earth rests on nothing. It stays where it is because it is at the same distance from everything around it and has no reason to move one way rather than another.",
+        "Neither theory is right. The interesting thing is what happened between them. Someone gave a reason, someone else found the weak point and gave a better one, and nobody was accused of impiety. Aristotle, looking back two hundred and fifty years later, began his history of philosophy with these men.",
+        "The line between myth and reason was never as clean as this makes it sound. Thales is reported to have said that all things are full of gods, Parmenides put his argument in the mouth of a goddess, and Empedocles claimed to be a god himself. We also know them only through fragments and later reports, some written a thousand years afterwards. Read every statement on the pages that follow as a reconstruction.",
+        "As you go, keep track of two questions. What is everything made of? And how can one thing turn into another? The first occupies the thinkers of Miletus. The second becomes urgent after Parmenides, and everyone who comes later has to answer him."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "thales",
-      "title": "Everything is water",
-      "description": "The first philosopher and his single principle."
+      "title": "Water",
+      "description": "Thales is the first name in most histories of philosophy, and he may have written nothing. Consider why water would have looked like a good candidate: it can be solid, liquid or vapour, and nothing lives without it."
     },
     {
       "type": "philosopher",
       "thinker": "anaximander",
       "title": "The boundless",
-      "description": "Thales' pupil goes beyond any familiar element."
+      "description": "If everything were water, how could there be fire? Anaximander says the source must be something with no character of its own. The one sentence of his that survives speaks of things paying a penalty to one another for their injustice."
     },
     {
       "type": "philosopher",
       "thinker": "pythagoras",
-      "title": "All is number",
-      "description": "Mathematics, music and the immortal soul."
+      "title": "Number and the soul",
+      "description": "Pythagoras is half hidden by legend. His followers noticed that musical harmony depends on simple ratios, and concluded that number is the key to everything. How much of this can be traced to him is an open question."
     },
     {
       "type": "philosopher",
       "thinker": "heraclitus",
-      "title": "Everything flows",
-      "description": "Change and the hidden logos."
+      "title": "The river",
+      "description": "Heraclitus is known as the philosopher of change. Look again: the river stays a river because its waters keep moving. Behind the change he finds a constant order, which he calls the logos."
     },
     {
       "type": "philosopher",
       "thinker": "parmenides",
       "title": "Nothing changes",
-      "description": "A poem that argues change is impossible."
+      "description": "Parmenides argues that what is not cannot be spoken or thought. If so, nothing can come into being or pass away, and the changing world we see is a deception. It is hard to say exactly where the argument fails."
     },
     {
       "type": "philosopher",
       "thinker": "anaxagoras",
       "title": "Mind sets things in order",
-      "description": "Philosophy arrives in Athens."
+      "description": "Anaxagoras accepts that nothing comes from nothing, and answers that there is a portion of everything in everything. What sorted the original mixture was Mind. He brought this philosophy to Athens and was prosecuted for it."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "empedocles",
+      "title": "Four roots, two forces",
+      "description": "Another way to answer Parmenides. Earth, air, fire and water never begin or end; Love mixes them and Strife pulls them apart. The four elements would last in science and medicine for some two thousand years."
+    },
+    {
+      "type": "school",
+      "school": "atomism",
+      "title": "Atoms and the void",
+      "description": "Leucippus and Democritus give Parmenides nearly everything he asked for. Each atom is uncreated and unchanging. But there is also empty space for atoms to move in, and that is enough to give us back a changing world."
     }
   ]
 }

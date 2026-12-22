@@ -2,13 +2,18 @@
   "slug": "al-kindi",
   "name": "Al-Kindi",
   "status": "published",
-  "era": "medieval",
+  "era": "islamic-world",
   "birthYear": 801,
   "deathYear": 873,
   "coreBranch": "Epistemology",
-  "hookQuote": "We should not be ashamed to appreciate the truth and to acquire it wherever it comes from.",
-  "shortSummary": "Known as the 'Philosopher of the Arabs,' Al-Kindi worked in ninth-century Abbasid Baghdad at the House of Wisdom. He pioneered the integration of Greek philosophy into Arabic and offered one of the earliest philosophical arguments for a finite universe.",
-  "avatarUrl": "",
+  "hookQuote": "We must not be ashamed to admire the truth or to acquire it, from wherever it comes.",
+  "shortSummary": "The first philosopher of the Arabic tradition, al-Kindi worked in ninth-century Baghdad, where he directed a circle of translators from Greek. He argued that truth should be welcomed from any nation, that the world had a beginning, and that everything with any unity owes it to one God.",
+  "avatarUrl": "/media/portraits/al-kindi-n6wtnH5Cl3FbwOtXFZGfAzQQFs9VkG.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Al-Kind%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png"
+  },
   "networkX": 49.5,
   "networkY": 48,
   "wikidataId": "Q179759",
@@ -17,7 +22,7 @@
   "influenced": [
     {
       "thinker": "al-farabi",
-      "strength": "strong"
+      "strength": "medium"
     },
     {
       "thinker": "avicenna",
@@ -25,40 +30,65 @@
     }
   ],
   "keyTakeaways": [
-    "He defended philosophy as fully compatible with Islam, famously insisting that truth is truth regardless of whether it comes from distant nations or earlier non-Muslim thinkers like Aristotle and Plato.",
-    "Against Aristotle's belief that the universe is eternal, Al-Kindi used mathematical finitude arguments to show that an actual infinite past is impossible — meaning the universe must have a beginning in time.",
-    "His 'First Cause' is the True One (al-Wahid al-Haqq): utterly simple, unified and beyond all multiplicity, from which every other being receives its limited unity.",
-    "He organized a major translation circle in Baghdad, commissioning Arabic versions of Aristotle, Plotinus and Proclus that shaped centuries of Islamic and later European scholastic philosophy.",
-    "In psychology and epistemology, he drew a sharp distinction between four kinds of intellect — building a bridge between Aristotle's active intellect and later theories of human thought.",
-    "He wrote over 250 treatises spanning not just metaphysics, but optics, music theory, cryptography (introducing frequency analysis for breaking ciphers), medicine and psychology.",
-    "His therapeutic essay 'On Dispelling Sorrows' offers an early Stoic-infused guide to resilience, reminding readers to grieve losses less and anchor happiness in what endures.",
-    "He set the founding agenda for falsafa — asking how rational inquiry, Greek science and revealed religion can illuminate one another."
+    "Truth has no nationality. Al-Kindi told those who sneered at Greek learning that nobody is lowered by truth, even when it comes from distant peoples, and that a student of truth should value nothing above it.",
+    "Philosophy and Islam can explain one another. He used Greek ideas to interpret verses of the Quran, for instance reading the ‘prostration’ of the stars as the heavens’ obedience to God in causing seasons, rain and growth below.",
+    "The world had a beginning. If past time were infinite, an endless series of moments would have had to run out before today could arrive. An endless series cannot be completed, so time, and the world with it, must have started.",
+    "Everything we can name is both one and many: a body is one thing with many parts, a species one kind with many members. Such borrowed unity needs a source that is purely one, which al-Kindi calls the True One, or God.",
+    "Ordinary description fails when applied to God. To say what something is, we place it in a kind or give it qualities, and each of these implies many things. God, who is only one, falls under none of them.",
+    "The mind does not extract ideas from what the senses report. A thought becomes active when the intellect receives a form from a ‘first intellect’ that is always thinking, much as sight becomes active when it receives a visible form.",
+    "Grief comes from loving things that can be lost. Wealth and possessions are perishable by nature, so whoever sets their heart on them invites sorrow; what the mind understands cannot be stolen or decay.",
+    "Mathematics was his tool for studying nature. He analysed light and vision with straight lines and angles, wrote on music as a science of number, and is credited with explaining how letter frequencies can break a cipher."
   ],
   "biography": [
-    "Abu Yusuf Ya'qub ibn Ishaq al-Kindi was born around 801 AD in Kufa (modern Iraq) into the prominent Arab tribe of Kinda; his father served as governor of the city. Educated in Basra and Baghdad, he rose to prominence under the Abbasid caliphs al-Ma'mun and al-Mu'tasim, who patronized the systematic translation of Greek science and philosophy into Arabic at the height of Baghdad's House of Wisdom.",
-    "In Baghdad, Al-Kindi led a circle of translators and scholars who brought key works of Aristotle, Neoplatonism, and Greek mathematics into Arabic—including the influential Theology of Aristotle, which circulated as Aristotle's own text but was in fact a paraphrase of Plotinus's Enneads. Working at the very start of this intellectual movement, he had to invent much of Arabic philosophical vocabulary from scratch, turning abstract Greek distinctions into crisp Arabic technical terms.",
-    "Al-Kindi did not simply repeat Greek authors. In his flagship treatise On First Philosophy (Fi al-Falsafa al-Ula), he defended philosophy against conservative critics by insisting that truth is truth no matter what nation or religion uncovered it, and that genuine inquiry fulfills rather than undermines revelation. He then directly challenged Aristotle's argument for an eternal cosmos, deploying mathematical finitude arguments to show that an actual infinite past, motion, or magnitude leads to contradiction—meaning the universe must have a beginning in time.",
-    "At the summit of his metaphysics stands al-Wahid al-Haqq—the True One. Every creature in the world exhibits a blend of unity and multiplicity, receiving whatever coherence it possesses from a higher cause. To halt an infinite regress, Al-Kindi argued that there must exist an utterly simple, indivisible unity from which all other beings derive their existence and order. This synthesis of Aristotelian causality and Neoplatonic oneness set the template for centuries of Islamic falsafa.",
-    "His curiosity ranged far beyond metaphysics into nearly every science of his day. He produced over 250 treatises covering geometrical optics (arguing that light radiates in straight lines from every point on a luminous body, shaping Ibn al-Haytham and Roger Bacon), compound medicines, meteorology, planetary motion, music theory, and psychology. In cryptology, his Manuscript on Deciphering Cryptographic Messages introduced frequency analysis—the earliest known systematic method for breaking substitution ciphers.",
-    "Al-Kindi also wrote with remarkable warmth about everyday human suffering. His treatise On Dispelling Sorrows blends Stoic and Neoplatonic therapy into a practical guide for resilience: because material possessions and status are temporary by nature, treating them as permanent guarantees grief. True steadiness comes from rooting happiness in rational understanding and goods that fortune cannot confiscate.",
-    "When political winds shifted under the more conservative caliph al-Mutawakkil, Al-Kindi briefly fell out of favor and had his famed library confiscated before eventually winning it back. He spent his final years continuing his scientific and philosophical work in Baghdad, where he died around 873 AD.",
-    "Though later eclipsed in philosophical fame by Al-Farabi and Avicenna, Al-Kindi remained indispensable—both as the 'Philosopher of the Arabs' who launched the Arabic philosophical tradition and, through Latin translations of his works on optics, medicine, and the four levels of intellect, as a respected authority in medieval Europe."
+    "Abu Yusuf Yaqub ibn Ishaq al-Kindi was born around the year 800; neither the date nor the place is certain. The Stanford Encyclopedia gives Basra, while other reference works give Kufa, where his father is said to have been governor. He came from the noble Arab tribe of Kinda, and later writers called him ‘the philosopher of the Arabs’. Educated in Baghdad, he was linked to the court of the caliph al-Mamun and rose highest under al-Mutasim (reigned 833–842), whose son Ahmad he tutored. Later reports say that under al-Mutawakkil he was beaten and lost his library for a time through the intrigues of rivals. He died after 866, probably in the early 870s.",
+    "The Abbasid caliphs were then paying for Greek science and philosophy to be put into Arabic. Al-Kindi directed one of the two main groups of translators; Hunayn ibn Ishaq led the other. He seems to have stood between the patrons and the scholars, many of them Christians of Syrian background, who did the translating. His circle produced the Theology of Aristotle, which is really a reworking of parts of Plotinus. Taking it for Aristotle’s own made it easier to believe that the Greeks had spoken with one voice. New Arabic words also had to be found for Greek concepts, and a list of definitions from his circle shows that vocabulary being built.",
+    "The tenth-century bookseller Ibn al-Nadim listed hundreds of his titles, far more on science and mathematics than on philosophy. Most are lost. The surviving philosophical works come largely from a single manuscript in Istanbul, and even his chief book, On First Philosophy, is incomplete. It opens with a defence of foreign learning. Unnamed critics had attacked the use of Greek books; al-Kindi replied that truth honours everyone who receives it, whoever first stated it. First philosophy, in his definition, is knowledge of the first truth, which is the cause of all truth. Metaphysics is therefore the study of God.",
+    "The book next argues that the world is not eternal, against the view of Aristotle and most Greek philosophers. Al-Kindi borrowed his case from John Philoponus, a Christian thinker of sixth-century Alexandria, though he does not say that he is contradicting Aristotle. Aristotle himself had held that nothing actually infinite can exist and that an infinite series cannot be crossed. But if the world had no beginning, infinitely many days would already have passed to reach today. The past must therefore be finite, and God must have brought the world into being from nothing. An Aristotelian can answer that any past day one picks lies only a finite distance away, and the dispute continued for centuries.",
+    "His argument for God turns on unity. Take any familiar thing: a person is one individual but has many limbs, and ‘animal’ is one kind but includes many species. Everything of this sort is one in a sense and many in a sense. Al-Kindi argues that this combination cannot be chance, and cannot be explained by anything that is itself a mixture. There must be a cause outside the series that is one and nothing else. He calls it the True One, and since to exist at all is to have some unity, it is also the cause of being. The price is that hardly anything can be said of it. This severe view of God’s oneness has been compared with that of the Mutazilites, the leading theologians of his day, but its main sources are Neoplatonic.",
+    "On the human mind he was equally firm in separating the intellectual from the bodily. The soul is an immaterial substance, and the rational soul is the true self. His short treatise On the Intellect distinguishes a first intellect, always active, from three states of the human intellect: able to think, actually thinking, and possessing a thought it can recall at will. A trained geometer who is not at present doing geometry is in the last state. The same outlook shapes his ethics. In On Dispelling Sadness he compares earthly life to a brief landing during a sea voyage: passengers who wander off collecting trinkets risk losing their place on the ship. Whoever wants only what cannot be taken away has no cause for grief.",
+    "Much of his effort went into the sciences. He treated optics geometrically, holding, as Euclid had, that sight works by rays sent out from the eye, an account Ibn al-Haytham would later replace. He wrote on music, compound drugs, weather and astrology, which he regarded as a rational science of heavenly causes. A treatise on deciphering secret messages, attributed to him and rediscovered in Istanbul in modern times, contains the earliest known account of frequency analysis: the commonest signs in a coded text probably stand for the commonest letters of the language. The Latin work On Rays, long read under his name, may not be his.",
+    "His pupils and their pupils kept his programme alive through the tenth century, and the moralist Miskawayh drew on his essay on sadness. After that he was seldom cited in Arabic, as al-Farabi and above all Avicenna set the terms of debate. One surviving refutation complained that calling God a ‘cause’ would mean that God could not help producing the world. Latin readers knew him chiefly as an astrologer, and Giles of Rome wrote against On Rays. His most lasting contribution was more general: some of the translations made around him, the Theology above all, were studied for centuries, and he showed that philosophy could be written in Arabic, by a Muslim, about questions that mattered to Muslims."
   ],
   "importantWorks": [
     {
       "title": "On First Philosophy (Fi al-Falsafa al-Ula)",
       "year": 840,
-      "synopsis": "His major metaphysical treatise defending the study of Greek philosophy, demonstrating the finitude of the universe and arguing for the absolute unity of the First Cause."
+      "synopsis": "His chief work, dedicated to the caliph al-Mutasim, so written between 833 and 842; only the first part survives. After defending the study of Greek philosophy, it argues that the world cannot be infinitely old and that all partial unity depends on a True One, to which none of our ordinary categories apply."
     },
     {
-      "title": "On Dispelling Sorrows (Fi al-Hila li-daf' al-ahzan)",
-      "year": 850,
-      "synopsis": "A warm, practical essay blending Stoic and Neoplatonic wisdom to show how rational perspective softens grief and anchors inner steadiness."
+      "title": "On the Intellect (Risala fi al-Aql)",
+      "year": 0,
+      "synopsis": "A very short treatise, the first in Arabic to sort the intellect into types. It distinguishes an ever-active first intellect from three conditions of the human mind: the bare ability to think, actual thinking, and knowledge held ready for use. Translated into Latin, it reached medieval European readers as well as later Arabic philosophers."
     },
     {
-      "title": "On the Intellect (Risala fi al-'aql)",
-      "year": 845,
-      "synopsis": "A compact, hugely influential classification of four levels of intellect that helped shape Arabic and Latin medieval theories of cognition."
+      "title": "On Dispelling Sadness (Fi al-Hila li-Daf al-Ahzan)",
+      "year": 0,
+      "synopsis": "His most important surviving work on ethics, also known as On Dispelling Sorrows. It argues that sadness comes from losing or missing what we love, that physical goods are bound to be lost, and that only the things of the mind are secure. Anecdotes, maxims and an image of life as a sea voyage make the lesson easier to practise."
+    },
+    {
+      "title": "On the Quantity of Aristotle’s Books",
+      "year": 0,
+      "synopsis": "A guide to Aristotle’s writings and the order in which to study them, though al-Kindi had clearly not read them all. It insists on mathematics as a preparation. A digression on a passage of the Quran argues that God creates from nothing, without material and without needing time, and contrasts prophetic knowledge with the slow work of philosophers."
+    },
+    {
+      "title": "On the Prostration of the Outermost Sphere",
+      "year": 0,
+      "synopsis": "Written to explain the Quranic verse in which the stars and trees prostrate themselves. Al-Kindi takes prostration to mean obedience. The heavens are alive and rational, he argues, and by moving as God commands they bring about the seasons and the mixing of the elements on which earthly life depends."
+    },
+    {
+      "title": "Discourse on the Soul",
+      "year": 0,
+      "synopsis": "A brief collection of sayings about the soul credited to Plato, Pythagoras and Aristotle, though it is doubtful how genuine the quotations are. Its message is that the rational soul is simple, separate from the body and akin to the divine, and that by purifying itself it can rise through the heavens to the world of the intellect."
+    },
+    {
+      "title": "On Perspectives (De aspectibus)",
+      "year": 0,
+      "synopsis": "A work on optics that survives only in Latin. Building on Euclid, whom it corrects on several points, it uses geometry to explain shadows, mirrors and sight, which al-Kindi thought took place by rays travelling in straight lines from the eye to the object. It was studied by writers on optics in medieval Europe."
+    },
+    {
+      "title": "On Deciphering Cryptographic Messages",
+      "year": 0,
+      "synopsis": "A treatise attributed to al-Kindi and known from an Istanbul manuscript brought to light in the twentieth century. It explains how to read a secret message by counting how often each sign appears and comparing the result with an ordinary text in the same language. It is the oldest known description of this method."
     }
   ]
 }

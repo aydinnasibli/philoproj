@@ -6,8 +6,8 @@
   "birthYear": 350,
   "deathYear": 430,
   "coreBranch": "Epistemology",
-  "hookQuote": "All this is appearance-only, because nonexistent objects appear just as a person with blurred vision sees floating hairs.",
-  "shortSummary": "A towering fourth- to fifth-century Indian Buddhist philosopher who mastered both early Abhidharma analysis and Mahayana Yogacara idealism. Writing with his half-brother Asanga, he reshaped Buddhist theories of mind, perception and karma.",
+  "hookQuote": "Everything in the three realms is only appearance.",
+  "shortSummary": "Vasubandhu was a Buddhist monk of the fourth or fifth century AD, born in Gandhara in the north-west of the subcontinent. He wrote the standard handbook of Buddhist scholastic thought, and then short Yogacara works arguing that what we take for an outside world is only appearance.",
   "avatarUrl": "/media/portraits/vasubandhu-zPC9FtitLyvP5U8o2B31HZc8VgPS8f.jpg",
   "portraitCredit": {
     "author": "Shouyi 首一",
@@ -27,44 +27,78 @@
   "influenced": [
     {
       "thinker": "dogen",
+      "strength": "weak"
+    },
+    {
+      "thinker": "fazang",
       "strength": "medium"
+    },
+    {
+      "thinker": "wonhyo",
+      "strength": "medium"
+    },
+    {
+      "thinker": "dharmakirti",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "His early masterpiece, the Abhidharmakosha, gave a crystal-clear encyclopedic map of Buddhist psychology, breaking experience into momentary physical and mental elements (dharmas) while critiquing his own school from a Sautrantika angle.",
-    "After turning to Mahayana Yogacara, he argued for vijnapti-matra ('cognition-only' or 'representation-only'): what we experience as external material objects are appearances structured by the mind, much like vivid dreams.",
-    "He challenged atomism directly: if indivisible atoms have no size they cannot build a chair; if they have sides facing different directions they can be divided and are not truly indivisible.",
-    "To explain why our experiences are shared and karma persists without a permanent soul, Yogacara introduced the 'storehouse consciousness' (alayavijnana) — a deep subconscious stream holding karmic seeds until they ripen.",
-    "He distinguished three natures (trisvabhava): the imagined nature (false belief in fixed subjects and objects), the dependent nature (the actual flow of conditioned experience) and the perfected nature (seeing that flow free of clinging projections).",
-    "Saying 'all is cognition-only' does not mean anything goes: waking life has intersubjective regularity shaped by shared karmic habits, unlike a solitary hallucination.",
-    "Realizing the constructedness of our mental categories softens grasping, dissolving the sharp wall between 'my self' and 'the outside world.'",
-    "His writings deeply influenced East Asian Buddhism (Faxiang, Huayan, Chan/Zen) as well as Indian Buddhist epistemology through his student Dignaga."
+    "A person is a name for a changing stream of physical and mental events. Vasubandhu compares the word ‘milk’, which names a set of colours, smells, tastes and textures and does not pick out an extra thing beside them.",
+    "To be real is to have effects of one’s own. A supposed self that adds nothing to what bodies, feelings and thoughts already do has no claim to exist, except as a convenient way of speaking.",
+    "Memory needs no owner. A recollection arises because an earlier experience belongs to the same causal series, much as a fruit comes from a seed through sprout, stem and flower. No lasting witness has to carry the experience along.",
+    "Things last only for a moment. Vasubandhu argues that destruction is an absence, and an absence is not something a cause can produce. So things must perish by themselves, and must do so as soon as they arise.",
+    "Experience does not prove an outside world. Dreams have settings, times and sequences, and in Buddhist hells many beings are said to see the same guardians, who are not real creatures. Appearances alone can therefore do what objects are supposed to do.",
+    "Material objects cannot be built from atoms. An atom that touched others on six sides would have six parts and so not be an atom. If it had no parts, all the atoms would fall into one place and never form a larger body.",
+    "Experience has three natures: the way things are imagined, split into subject and object; the flow of causes on which that picture depends; and the perfected nature, which is the permanent absence of the split from the flow.",
+    "His biography is uncertain. In the 1950s Erich Frauwallner proposed that two men named Vasubandhu had been confused. Some scholars still think so, while others see one author whose views developed, and the question remains open."
   ],
   "biography": [
-    "Vasubandhu was born in Purushapura (modern Peshawar, in ancient Gandhara) during the fourth century AD—most scholars place his life around 350–430, though a minority argue there may have been two distinct authors sharing the name. Raised in a learned Brahmin family, he entered Buddhist monastic life alongside his elder half-brother Asanga and quickly won renown across India for his encyclopedic memory and razor-sharp debates.",
-    "In his early career, Vasubandhu studied the Sarvastivada Abhidharma in Kashmir—a monumental scholastic project cataloging every fundamental mental and physical factor (dharma) of reality. He distilled that sprawling tradition into the Abhidharmakosha ('Treasury of Abhidharma'), six hundred tightly compressed verses that earned him instant acclaim. Yet in the prose auto-commentary accompanying the verses, he repeatedly punctured Sarvastivada realism from the leaner, moment-by-moment perspective of the Sautrantika school. That single work became the standard textbook of Buddhist philosophy across India, Tibet, China, and Japan.",
-    "According to traditional biographies, his elder brother Asanga eventually persuaded Vasubandhu to embrace Mahayana Buddhism and the Yogacara ('Practice of Yoga') school. Vasubandhu then poured the same dazzling analytical discipline into defending Yogacara's signature thesis: vijnapti-matra—that all we ever encounter in experience is 'representation-only' or 'cognition-only,' not mind-independent material atoms floating outside awareness.",
-    "In his remarkably compact Twenty Verses (Vimsatika), Vasubandhu systematically answered the toughest common-sense objections to idealism. If external objects do not exist independently, why can't we walk through walls? Why do different people share the same river or town? Why do actions produce real pain or pleasure? He pointed out that dreams already contain consistent space, time, obstacles, and real emotional consequences—and argued that the shared intersubjective world arises from karmic habits and mutual mental conditioning rather than invisible solid atoms.",
-    "In his late masterpiece, the Thirty Verses (Trimsika), Vasubandhu mapped consciousness into eight layered currents: the five sensory consciousnesses, the ordinary thinking mind, the subtle ego-making consciousness (manas) that clings to a false 'I,' and beneath them all the deep storehouse consciousness (alaya-vijnana). The storehouse holds latent karmic seeds that ripen into both our private habits and our shared perceptual environment.",
-    "Crucially, Vasubandhu paired this idealism with a three-nature analysis (trisvabhava) distinguishing the fabricated labels we project onto experience, the dependent stream of mental causation itself, and the perfected awareness freed from dualistic grasping between 'subject' and 'object.' Liberation means seeing through the illusion of a split rather than annihilating reality.",
-    "His direct disciples—above all Dignaga, founder of Buddhist epistemology and logic—carried his analytical rigor further. Centuries later, the Chinese pilgrim Xuanzang translated Vasubandhu's core treatises into Chinese, anchoring East Asian Yogacara (Weishi / Hossō) traditions.",
-    "Today Vasubandhu is widely read alongside George Berkeley, Immanuel Kant, and Edmund Husserl as one of world history's sharpest theorists of perception, idealism, and the layered structure of conscious experience."
+    "The oldest full account of Vasubandhu was written by Paramartha, an Indian monk who worked in China in the sixth century. It says that he came from Gandhara, in what is now Pakistan and Afghanistan, and was the younger brother of Asanga, a leading writer of the Yogacara (‘practice of yoga’) school. Later Tibetan histories make the two half-brothers. Paramartha links him with Gupta kings, which suggests that he was active in the late fourth or early fifth century. The stories told of him are pious ones and cannot be checked in detail, though some of them fit odd features of his books.",
+    "According to these accounts he studied the scholastic philosophy of the Vaibhashika school in Kashmir and summed it up in verse as the Treasury of Abhidharma. Its teachers were delighted. Then he published his own commentary, which attacks many of the positions stated in the verses, and they were not. Sanghabhadra, a Kashmiri scholar, wrote long replies. Later, the story goes, Asanga won him over to the Mahayana, the ‘Great Vehicle’, and he defended it for the rest of his life in commentaries on its scriptures and on works linked with his brother.",
+    "The works under his name differ enough that Erich Frauwallner argued in the 1950s for two authors, one of the fourth century and one of the fifth. Many scholars have answered that one person could have moved gradually from one position to the next, and Robert Kritzer has argued that Yogacara ideas already lie behind the Treasury commentary. There is no consensus. The works do share a way of arguing: Vasubandhu repeatedly asks whether a supposed thing does any work, and drops it if it does not.",
+    "The last chapter of the Treasury commentary applies this test to the self. Some Buddhists, the Vatsiputriyas, held that there is a ‘person’ neither the same as the body and mind nor different from them. Vasubandhu presses them to say what it does. If it is something real, it must have its own nature and causes, and if it is only a label, he has no quarrel with it. Milk is a label for a group of qualities, and a person is a label in the same way. To the question of who remembers, he replies that a recollection occurs in a stream of events which we call by one name. To say that Caitra remembers is to report that event, and nothing more.",
+    "He treats lasting objects in the same manner. Whatever is produced must perish at once, since nothing could be added later to make it perish. What looks like a steady flame, or a steady body, is a series of similar moments, each the cause of the next. He also argues against a creator god. If a single unchanging cause were enough to produce the world, everything should have come into being together; and if the god must wait for other conditions, those conditions are doing the work.",
+    "The Twenty Verses opens with the claim that everything is appearance only, like the hairs seen by someone with an eye disease. Opponents object that real objects are needed to explain why things appear at certain places and times, why many people see them and why they have effects. He answers each point with dreams and with the hells of Buddhist belief, where tormented beings together see guards who are produced by their own past deeds. He then turns to matter and argues that neither wholes nor atoms can be the objects we perceive.",
+    "The Thirty Verses describes how the appearance arises. Beneath ordinary awareness lies a ‘storehouse consciousness’ holding the seeds of past actions; from it come a mind that clings to the idea of ‘I’, and the six kinds of sense and thought. The Three Natures compares the result to a magician’s elephant: the elephant is imagined, its appearing is a real event, and there was never an elephant there. Readers disagree about what this amounts to. Some call it idealism. Others say that he is describing how minds construct their experience, and leaves the question of what lies beyond it unanswered.",
+    "His influence was wide. The Treasury is still studied in Tibetan and East Asian Buddhism, and through Chinese translations his Yogacara works became basic texts for the school known in Japan as Hosso. He also wrote on the rules of debate, and Dignaga, by tradition his pupil, took up that subject and partly corrected him. Later Indian philosophers, Buddhist and non-Buddhist, went on attacking and defending his arguments about selves, moments and external objects for centuries."
   ],
   "importantWorks": [
     {
-      "title": "Treasury of Abhidharma (Abhidharmakosha)",
+      "title": "Treasury of Abhidharma, with commentary (Abhidharmakosha)",
       "year": 400,
-      "synopsis": "A sweeping encyclopedic synthesis of early Buddhist metaphysics, psychology, perception and karma, accompanied by an incisive commentary critiquing scholastic excesses."
+      "synopsis": "A verse survey of the elements of existence, karma, the cosmos and the path, with a prose commentary that often criticises it. The final chapter argues that a person is only a name for a causal series. The date is approximate. The excerpt, from that chapter, was translated from the Tibetan by Theodore Stcherbatsky (1920).",
+      "excerpt": "We arrive at the following conclusion: just as milk and water are conventional names (for a set of independent elements), for some colour, (smell, taste and touch) taken together, so is the designation “Individual” but a common name for the different elements, which it is composed of.",
+      "url": "https://archive.org/details/TheSoulTheoryOfTheBuddhistsThStcherbatsky"
     },
     {
-      "title": "Twenty Verses (Vimsatika)",
-      "year": 415,
-      "synopsis": "A concise, brilliantly argued defense of Yogacara 'representation-only,' refuting material atomism and answering objections about intersubjectivity, dreams and causal effectiveness."
+      "title": "Twenty Verses, with commentary (Vimshatika)",
+      "year": 0,
+      "synopsis": "A short defence of the claim that everything we experience is appearance only. Vasubandhu answers four objections, about place, time, shared experience and practical effect, by pointing to dreams and to the Buddhist hells. He then argues that neither wholes nor atoms could be objects of perception, and explains how one mind can affect another directly."
     },
     {
-      "title": "Thirty Verses (Trimsika)",
-      "year": 425,
-      "synopsis": "A compact summary of Yogacara psychology introducing the storehouse consciousness, the transformation of mental streams and the three natures of reality."
+      "title": "Thirty Verses (Trimshika)",
+      "year": 0,
+      "synopsis": "A compressed account of the mind in the Yogacara manner. Three transformations of consciousness, the storehouse, the self-clinging mind and the six kinds of ordinary awareness, produce the appearance of selves and things. The poem goes on to the three natures and ends with the state in which the mind no longer grasps an object. It became a basic text in East Asia."
+    },
+    {
+      "title": "Exposition of the Three Natures (Trisvabhavanirdesha)",
+      "year": 0,
+      "synopsis": "A brief poem usually, though not always, accepted as his. It explains the imagined, dependent and perfected natures of experience and shows how each involves the others. Its best-known image is an elephant conjured from a piece of wood by a magician’s spell: the elephant appears, but only the appearing is real."
+    },
+    {
+      "title": "Explanation of the Establishment of Action (Karmasiddhi)",
+      "year": 0,
+      "synopsis": "A treatise on how an action can have results long after it is over. Vasubandhu examines and rejects several Buddhist answers, including the view that the past act somehow still exists. He argues that each act leaves a trace in a continuing series, and brings in the storehouse consciousness to explain where such traces are kept."
+    },
+    {
+      "title": "Explanation of the Five Aggregates (Panchaskandhaka)",
+      "year": 0,
+      "synopsis": "A concise guide to the terms used in Buddhist analysis of the person: material form, feeling, perception, mental formations and consciousness. Each is defined and divided into its kinds. The work covers much of the same ground as the Treasury, but it draws on Yogacara vocabulary, which makes it useful evidence in the argument over how his views developed."
+    },
+    {
+      "title": "Proper Mode of Exposition (Vyakhyayukti)",
+      "year": 0,
+      "synopsis": "A manual for those who explain Buddhist scripture. It discusses how to state the purpose of a text, gloss its words, connect its parts and answer objections. It also defends the Mahayana sutras against Buddhists who denied that they were the Buddha’s word, arguing that scripture cannot always be taken at face value."
     }
   ]
 }

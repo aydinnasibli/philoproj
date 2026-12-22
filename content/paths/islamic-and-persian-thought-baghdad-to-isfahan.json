@@ -2,9 +2,9 @@
   "slug": "islamic-and-persian-thought-baghdad-to-isfahan",
   "title": "Islamic and Persian Thought: Baghdad to Isfahan",
   "status": "published",
-  "description": "Follow eight centuries of debate between Greek reason, revelation, history, and mysticism — from Abbasid Baghdad and Islamic Spain to Safavid Persia.",
+  "description": "From ninth-century Baghdad, where Greek philosophy was translated into Arabic, to seventeenth-century Persia. Along the way: a famous attack on the philosophers and the reply to it, a mystic’s account of existence, and a new science of history.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 40,
+  "estimatedMinutes": 65,
   "tags": [
     "Islamic Philosophy",
     "Medieval",
@@ -14,59 +14,61 @@
     {
       "type": "philosopher",
       "thinker": "al-kindi",
-      "title": "Truth wherever it comes from",
-      "description": "Start in ninth-century Baghdad, where Al-Kindi opened Arabic philosophy to Greek science and argument."
+      "title": "Truth from any source",
+      "description": "Al-Kindi told his readers not to be ashamed of taking truth from foreigners. He then uses Greek arguments to defend a belief Aristotle rejected, that the world had a beginning."
     },
     {
       "type": "philosopher",
       "thinker": "al-farabi",
       "title": "The virtuous city",
-      "description": "See how Al-Farabi joined Platonic politics with Aristotelian logic."
+      "description": "Al-Farabi was called the Second Teacher, after Aristotle. He describes a city ruled by someone who is both philosopher and prophet. Religion, on this view, gives in images what philosophy gives in proofs."
     },
     {
       "type": "philosopher",
       "thinker": "avicenna",
-      "title": "Essence, existence, and the Floating Man",
-      "description": "Meet the towering systematizer whose thought shaped both East and medieval Europe."
+      "title": "Essence and existence",
+      "description": "Imagine being created all at once, floating in empty air, feeling nothing. Avicenna says you would still know that you exist. Then see how his distinction between what a thing is and that it is leads him to God."
     },
     {
       "type": "reading",
-      "title": "The great clash over reason",
-      "description": "How Al-Ghazali's critique reshaped philosophy — and how Averroes answered back.",
+      "title": "The incoherence of the philosophers",
+      "description": "Al-Ghazali’s attack on the philosophers, and the reply Averroes wrote about eighty-five years later.",
       "content": [
-        "In The Incoherence of the Philosophers, Al-Ghazali attacked causal necessity and the eternity of the world with surgical philosophical rigor — using logic itself to show logic's limits.",
-        "A century later in Córdoba, Averroes replied with The Incoherence of the Incoherence, defending Aristotelian demonstration and the harmony of philosophy and scripture. That exchange echoed across Jewish and Christian Europe for centuries."
+        "In 1095 al-Ghazali, the most famous teacher in Baghdad, finished a book called The Incoherence of the Philosophers. He had studied Avicenna closely, and he did not object to logic or mathematics. His complaint was that on questions about God the philosophers claimed proof and did not have it. He went through twenty of their theses. Three of them, he said, amounted to unbelief: that the world has always existed, that God knows particular things only in a general way, and that the body is not raised after death.",
+        "His best-known argument concerns causes. Put cotton near fire and it burns. What we see, he says, is that the burning happens with the contact, not that it happens because of it. Nothing in the idea of fire makes it contradictory for the cotton to stay unburnt. The regular order of nature is God’s habit, and God could act otherwise. Miracles are therefore possible. Hume would raise a similar doubt about causes some six and a half centuries later, and for quite different purposes.",
+        "Averroes, a judge and physician in Muslim Spain, answered in The Incoherence of the Incoherence, around 1180. To deny that things have natures and powers of their own, he argued, is to give up knowledge itself, since to know something is to know its causes. If fire has no power to burn, the word ‘fire’ no longer means anything. In a separate work, the Decisive Treatise, he argued that the Qur’an calls on those who are able to study the world by reason, and that where scripture and proof seem to clash, scripture is to be read figuratively.",
+        "It used to be said that al-Ghazali ended philosophy in the Islamic world. Few historians now accept this. Avicenna’s ideas went on being studied, often inside theology itself, and the later steps of this path show how much was still to come. Averroes had fewer readers among Muslims than among Jews and Christians: through Hebrew and Latin translations he became, in European universities, simply ‘the Commentator’ on Aristotle."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "al-ghazali",
-      "title": "Reason tests its own limits",
-      "description": "Explore Al-Ghazali's skeptical challenge to causation and turn toward lived certainty."
+      "title": "Reason tests its limits",
+      "description": "Al-Ghazali tells how he came to doubt his senses, and then reason too, before leaving his post to live among the Sufis. Read his doubts next to those of Descartes."
     },
     {
       "type": "philosopher",
       "thinker": "averroes",
-      "title": "Defending Aristotle in Córdoba",
-      "description": "Follow the Commentator who handed Aristotle back to medieval Europe."
+      "title": "The Commentator",
+      "description": "Averroes explained Aristotle line by line and defended philosophy as something religious law requires of those able to do it. See why his readers in Paris found him so useful, and so alarming."
     },
     {
       "type": "philosopher",
       "thinker": "ibn-arabi",
-      "title": "Unity of being and imagination",
-      "description": "Enter Ibn Arabi's visionary metaphysics of mirrors, self-disclosure, and spiritual openness."
+      "title": "Being and imagination",
+      "description": "For Ibn Arabi, everything that exists is a way in which the one Reality shows itself, as one face appears in many mirrors. Imagination, for him, is a way of knowing in its own right."
     },
     {
       "type": "philosopher",
       "thinker": "ibn-khaldun",
       "title": "The science of history",
-      "description": "See how Ibn Khaldun invented social theory around group solidarity and the rise and fall of dynasties."
+      "description": "Ibn Khaldun wanted to know why dynasties rise and then fall within a few generations. His answer turns on asabiyya, the solidarity of a group, and on what city life does to it."
     },
     {
       "type": "philosopher",
       "thinker": "mulla-sadra",
       "title": "Existence in motion",
-      "description": "End in Safavid Persia with Mulla Sadra's dynamic synthesis of reason, intuition, and being."
+      "description": "Mulla Sadra gathers up Avicenna, Ibn Arabi and the philosophy of illumination. His boldest claim is that change goes all the way down: things alter in their very substance, not only in their qualities."
     }
   ]
 }

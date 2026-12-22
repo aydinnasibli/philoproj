@@ -1,0 +1,73 @@
+{
+  "slug": "philosophy-of-history",
+  "title": "Philosophy of History",
+  "status": "published",
+  "eraRange": "1377 – present",
+  "startYear": 1377,
+  "tagline": "Does the past have a pattern?",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q190721",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Philosophy_of_history",
+  "members": [
+    {
+      "thinker": "ibn-khaldun",
+      "key": true
+    },
+    {
+      "thinker": "vico",
+      "key": true
+    },
+    {
+      "thinker": "hegel",
+      "key": true
+    },
+    {
+      "thinker": "marx",
+      "key": false
+    },
+    {
+      "thinker": "walter-benjamin",
+      "key": false
+    },
+    {
+      "thinker": "augustine",
+      "key": false
+    },
+    {
+      "thinker": "condorcet",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "History may have patterns or causes that no one living through it can see.",
+    "Human beings can understand history because they made it.",
+    "Each age has its own way of thinking and should not be judged only by ours.",
+    "Belief in progress needs to be argued for, and can hide what was lost."
+  ],
+  "description": [
+    "The philosophy of history asks two kinds of question. One is about the past itself: does history have a direction, a pattern or a meaning? The other is about our knowledge of it: how can we understand people of other times, and is history a science?",
+    "It is a field and not a school with a single doctrine. Its most important early works were written by Ibn Khaldun in North Africa and Giambattista Vico in Naples, both working largely alone. In the nineteenth century Hegel and Marx made history central to philosophy.",
+    "## Before the field had a name",
+    "Ancient historians often thought of events as repeating themselves. The Greek historian Polybius described governments passing from kingship through aristocracy to democracy and back again. Augustine rejected such cycles. In The City of God, begun after the sack of Rome in 410, he presented history as moving once, from creation to a last judgement, with two communities, one that loves God and one that loves itself, mixed together until the end.",
+    "## Ibn Khaldun: why dynasties fall",
+    "In 1377, in a castle in what is now Algeria, Ibn Khaldun wrote the Muqaddimah, the introduction to a universal history. Historians, he complained, repeat impossible stories because they do not ask how societies work. He proposed a new science of human society.",
+    "Its key idea is asabiyya, the solidarity that binds a group. People who live hard lives in the desert or the mountains depend on each other and are strong. They conquer a rich city, settle down, and within a few generations lose the qualities that gave them victory, until another group takes their place. He supports this with observations on climate, work, taxes and education.",
+    "## Vico: we know what we have made",
+    "Vico's New Science, published in 1725 and rewritten for later editions, rests on a principle: we can truly know only what we ourselves have made. God made nature, so our knowledge of nature is limited. Human beings made the world of nations, so we can understand it.",
+    "Early peoples, he argued, did not think as we do. They thought in images, and their myths were not lies or bad science but the way they understood the world. Nations pass through an age of gods, an age of heroes and an age of men, and may then fall back and begin again.",
+    "## The idea of progress",
+    "Enlightenment writers were more hopeful. Condorcet, in hiding from the revolutionary government in 1793–94, sketched ten stages in the progress of the human mind and looked forward to equality between nations and between women and men. Kant asked whether nature might be using our very quarrels to lead us towards a lawful peace. Johann Gottfried Herder objected to measuring every people by the standards of modern Europe: each nation, he said, has the centre of its happiness within itself.",
+    "## Hegel: reason in history",
+    "Hegel, lecturing in Berlin in the 1820s, described world history as \"the progress of the consciousness of freedom\". In the ancient East, he said, one person was free; in Greece and Rome, some; in the modern Christian world it is understood that all are. Individuals follow their own passions, and without knowing it they serve a larger development. He called this the cunning of reason.",
+    "The scheme is impressive and has been heavily criticised. Hegel treated Asia as a stage left behind and said that Africa had no history, a judgement based on ignorance that did real harm.",
+    "## Marx: history from below",
+    "Marx kept the idea of development and changed its motor. What drives history is not spirit but the way people produce what they need, and the conflicts between classes that result. \"The history of all hitherto existing society is the history of class struggles,\" he wrote with Engels in 1848. Whether he meant this as a law or as a guide to research is disputed.",
+    "## Doubts about progress",
+    "The twentieth century made confidence harder. Walter Benjamin, in theses written in 1940 while he was in danger from the Nazis, imagined the angel of history blown backwards into the future, seeing the past as one single catastrophe. What we call progress is the storm. Karl Popper argued that there can be no laws of historical destiny, since the growth of knowledge cannot be predicted, and that belief in them had served tyrants.",
+    "## How do we know the past?",
+    "The second kind of question grew in importance from the late nineteenth century. Wilhelm Dilthey held that the human sciences aim at understanding from within, while natural science explains from outside. R. G. Collingwood said that the historian re-thinks the thoughts of people in the past. Others replied that historical explanations rest on general laws like any others, or drew attention to the way historians shape events into stories.",
+    "A good place to start is Ibn Khaldun's Muqaddimah in its abridged translation, or Benjamin's few pages \"On the Concept of History\"."
+  ]
+}

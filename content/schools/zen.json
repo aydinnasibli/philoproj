@@ -1,0 +1,67 @@
+{
+  "slug": "zen",
+  "title": "Zen",
+  "status": "published",
+  "eraRange": "c. 500 – today",
+  "startYear": 500,
+  "tagline": "Awakening seen directly in one's own mind, in meditation and in daily life.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q7953",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Zen",
+  "members": [
+    {
+      "thinker": "huineng",
+      "key": true
+    },
+    {
+      "thinker": "dogen",
+      "key": true
+    },
+    {
+      "thinker": "nishitani-keiji",
+      "key": false
+    }
+  ],
+  "ledTo": [
+    "kyoto-school",
+    "neo-confucianism"
+  ],
+  "coreIdeas": [
+    "Every being already has Buddha-nature, so awakening is seeing what one is, not acquiring something new.",
+    "Words and scriptures can point to the truth but cannot replace seeing it for oneself.",
+    "Meditation and wisdom belong together, and practice includes work, meals and conversation as well as sitting.",
+    "No-thought is not a blank mind but a mind that does not cling to its thoughts.",
+    "Understanding is tested between teacher and student, often through a koan, a story or question that ordinary reasoning cannot close."
+  ],
+  "description": [
+    "Zen is the Japanese name of a school of Buddhism that began in China, where it is called Chan, and spread to Korea as Seon, to Vietnam as Thien, and to Japan. It teaches that awakening is not a distant reward. It is a direct insight into one's own mind, open to anyone, and it shows itself in the way a person sits, works, eats and speaks.",
+    "As philosophy, Zen is a sustained inquiry into the self, language and action. It asks how teachings can point beyond themselves and whether practice is a means to a goal. Its best-known thinkers include Huineng in China, Chinul in Korea and Dōgen in Japan.",
+    "## Where did Zen begin?",
+    "The word Chan comes from the Sanskrit dhyana, meditation. According to Zen's own account, the Buddha once held up a flower in silence, and only the disciple Mahakashyapa smiled. That wordless understanding passed from master to master in India until the monk Bodhidharma carried it to China around 500. He counts as the first of six Chinese patriarchs, and Huineng as the last.",
+    "Historians regard this family tree as a later construction. Little is known of Bodhidharma, although an early text linked to him speaks of two ways of entry: by principle, seeing that all beings share one true nature, and by practice, living in accordance with it. A recognisable community appears in the seventh century around Hongren and his teacher at East Mountain. The famous motto, \"a special transmission outside the scriptures, not established on words and letters\", was put together much later still.",
+    "## Huineng and the sudden teaching",
+    "Around 730 the monk Shenhui declared that the true heir of Hongren was not the honoured court teacher Shenxiu but the little-known southerner Huineng (638–713). The Platform Sutra, compiled later in the century, made Huineng the hero of a story in which an illiterate woodcutter sees what learned monks have missed.",
+    "Its teaching is that Buddha-nature is already complete. Shenxiu is made to say that the mind is a mirror to be kept free of dust; Huineng answers that there is no mirror for dust to settle on. Awakening is \"sudden\" because one either sees this or does not. Meditation and wisdom are one, like a lamp and its light.",
+    "## Is awakening sudden or gradual?",
+    "The slogan of sudden awakening left a difficulty. If nothing has to be added, it is hard to say why anyone should practise, and people who claim awakening may go on behaving badly. Zongmi (780–841) proposed sudden awakening followed by gradual cultivation: the sun rises all at once, but the frost melts slowly.",
+    "In Korea, Chinul (1158–1210) made this the basis of a system that joined meditation with the study of Huayan scripture, which still shapes Korean Seon. Others found it a compromise. In the twentieth century the monk Seongcheol replied that true awakening leaves nothing to be cultivated.",
+    "## Ordinary mind",
+    "Mazu Daoyi (709–788) taught that the ordinary mind, when it is not picking and choosing, is the Way. A story tells how his teacher cured him of sitting in order to become a Buddha. The teacher began to polish a roof tile. Asked why, he said that he was making a mirror. If a tile cannot be polished into a mirror, how could sitting make a Buddha?",
+    "Linji (died 866) spoke of \"the true person of no rank\" and told his students that if they met the Buddha on the road they should kill him. He meant that even the holiest idea becomes an obstacle when one leans on it. After the state persecution of Buddhism in the 840s, Chan communities in the countryside recovered faster than the scholarly schools of the cities, and by the Song dynasty Chan was the leading form of monastic Buddhism in China.",
+    "## What is a koan?",
+    "A koan, gong'an in Chinese, is literally a public case: a brief record of an exchange between masters and students, used as an object of meditation. Collections such as the Blue Cliff Record and the Gateless Barrier add comments and verses. Asked whether a dog has Buddha-nature, Zhaozhou answers \"No\", or \"Mu\", although every monk knew that the doctrine said yes.",
+    "There are two common ways of understanding koans. On one, they are meant to exhaust reasoning, so that a different kind of insight can break through. On the other, they are demanding literary texts that work with scripture and allusion. Dahui (1089–1163) had students concentrate on a single phrase until doubt filled the whole mind. In Japan, Hakuin (1686–1769) and his successors arranged koans into a course of training.",
+    "## Dōgen and just sitting",
+    "Two lines of Zen took root in Japan. Eisai (1141–1215) brought the Rinzai school, which stresses koans. Dōgen (1200–1253) brought the Soto school, for which the centre is seated meditation without any aim. If practice were a tool for reaching awakening, the two would be separate things. He held that they are one, so that sitting wholeheartedly is already awakening in action.",
+    "## Zen and other schools",
+    "Zen did not grow in isolation. It took emptiness from Nagarjuna's Middle Way, and from Huayan thinkers such as Fazang the vision of each thing present in all others.",
+    "Rivals objected. Scholarly Buddhists said that people who despised books could not tell awakening from self-deception; Zen teachers replied with strict supervision by a master. The Confucian Zhu Xi, who had studied Chan in his youth, charged it with abandoning family and public duty and with looking inward at the mind while neglecting the principles of things. Zen monks answered that awakening returns one to ordinary tasks. Neo-Confucians still borrowed its vocabulary and its quiet sitting.",
+    "## Does Zen have an ethics?",
+    "The poet and official Bai Juyi is said to have asked a Chan master for the heart of the teaching. Avoid evil and do good, was the reply. Any child of three knows that, said the poet. Yes, came the answer, but many people of eighty cannot do it. For Zen, morality is a skill of responding well and not mainly a list of rules.",
+    "Critics find this too thin. Talk of going beyond good and evil has been used to excuse abuse by teachers. In Zen at War (1997) Brian Victoria documented how Japanese Zen leaders supported imperial wars and praised selfless killing. The Soto school had already issued a statement of repentance in the early 1990s, and other Zen organisations apologised after the book appeared. Some scholars in the movement called Critical Buddhism argue that the idea of an inborn Buddha-nature itself weakens moral judgement.",
+    "## Zen in the modern world",
+    "D. T. Suzuki presented Zen to English readers as pure experience beyond history and logic. The Chinese historian Hu Shi replied in 1953 that Zen can only be understood as part of Chinese history, and their exchange still frames the debate. In the Kyoto School, Kitarō Nishida and Keiji Nishitani used Zen practice to rethink the self and nihilism in conversation with Western philosophy.",
+    "The claims of an unbroken lineage and of a teaching free of words now find few defenders among historians. What remains influential is Zen's question about the relation between knowing and doing, and its insistence that insight has to show itself in how one lives. A good place to start is the Platform Sutra, followed by Dōgen's short essay Genjokoan."
+  ]
+}

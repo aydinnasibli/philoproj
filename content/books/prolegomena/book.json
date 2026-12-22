@@ -1,0 +1,43 @@
+{
+  "slug": "prolegomena",
+  "thinker": "kant",
+  "title": "Prolegomena to Any Future Metaphysics",
+  "translator": "Paul Carus",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/52821",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Preamble on the Peculiarities of All Metaphysical Cognition"
+    },
+    {
+      "part": "",
+      "title": "First Part. How Is Pure Mathematics Possible?"
+    },
+    {
+      "part": "",
+      "title": "Second Part. How Is the Science of Nature Possible?"
+    },
+    {
+      "part": "",
+      "title": "Third Part. How Is Metaphysics in General Possible? (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Third Part. How Is Metaphysics in General Possible? (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Solution of the General Question: How Is Metaphysics Possible as a Science?"
+    },
+    {
+      "part": "",
+      "title": "Appendix"
+    }
+  ]
+}

@@ -42,7 +42,7 @@
     "Against Descartes, we cannot begin by doubting everything, since real doubt needs a positive reason. We have no intuition or introspection independent of inference and no thinking without signs, so knowledge rests on shared, self-correcting reasoning rather than private certainty.",
     "Every sign stands for an object to an ‘interpretant’, a further thought or response, so meaning is a three-term relation, not a two-term one. Signs are icons (by likeness), indices (by real connection, as smoke indicates fire) or symbols (by convention or habit) — the basis of modern semiotics.",
     "Besides deduction and induction there is a third kind of inference, abduction or hypothesis, which proposes an explanation of surprising facts. It is the only kind of reasoning that introduces new ideas, and Peirce saw it as the first stage of scientific inquiry.",
-    "He developed the logic of relations and, independently of Frege, a logic of quantifiers. In metaphysics he argued that chance and continuity are real and that laws of nature are habits the universe has grown into; his three categories, Firstness, Secondness and Thirdness, underlie both projects."
+    "He sorted all experience into three kinds. Firstness is sheer quality, such as the redness of red; Secondness is brute reaction, such as a door that resists a push; Thirdness is what links things by a rule or meaning, such as a habit, a sign or a law of nature. He held that all three are real, chance and law included."
   ],
   "biography": [
     "Charles Sanders Peirce — the name is pronounced ‘purse’ — was born in Cambridge, Massachusetts, on 10 September 1839, the second son of Sarah Hunt Mills Peirce and Benjamin Peirce, professor of mathematics and astronomy at Harvard and one of the leading American scientists of his day. His father took charge of much of his education. By his own later account, at about twelve he found Richard Whately’s Elements of Logic in his elder brother’s room, and from then on logic was his chief interest. He was an indifferent student at Harvard, graduating in 1859, but in 1863 he took a bachelor of science degree in chemistry summa cum laude. He also spent, he said, more than three years studying Kant’s Critique of Pure Reason for two hours a day.",
@@ -64,7 +64,7 @@
       "year": 1868,
       "synopsis": "Published in the Journal of Speculative Philosophy, it rejects Cartesian universal doubt and individual certainty, and argues that we have no power of introspection or intuition, no thought without signs and no conception of the absolutely unknowable. Philosophy, like science, must proceed as the work of a community.",
       "url": "https://en.wikisource.org/wiki/Some_Consequences_of_Four_Incapacities",
-      "excerpt": "We cannot begin with complete doubt. We must begin with all the prejudices which we actually have when we enter upon the study of philosophy. These prejudices are not to be dispelled by a maxim, for they are things which it does not occur to us can be questioned. Hence this initial scepticism will be a mere self-deception, and not real doubt; and no one who follows the Carte  sian method will ever be satisfied until be has formally recovered all those beliefs which in form he has given up.",
+      "excerpt": "We cannot begin with complete doubt. We must begin with all the prejudices which we actually have when we enter upon the study of philosophy. These prejudices are not to be dispelled by a maxim, for they are things which it does not occur to us can be questioned. Hence this initial scepticism will be a mere self-deception, and not real doubt; and no one who follows the Cartesian method will ever be satisfied until he has formally recovered all those beliefs which in form he has given up.",
       "text": "some-consequences-of-four-incapacities"
     },
     {
@@ -106,6 +106,13 @@
       "title": "What Pragmatism Is",
       "year": 1905,
       "synopsis": "Published in The Monist, it restates the pragmatic maxim in terms of general conditional habits of conduct and, distancing himself from other uses of the word, coins ‘pragmaticism’ for his own view."
+    },
+    {
+      "title": "Chance, Love, and Logic",
+      "year": 1923,
+      "synopsis": "The first book of Peirce’s essays, put together by Morris R. Cohen nine years after his death. It has the papers that began pragmatism, and the later ones on chance, law and evolution by love.",
+      "url": "https://www.gutenberg.org/ebooks/65274",
+      "text": "chance-love-and-logic"
     }
   ]
 }

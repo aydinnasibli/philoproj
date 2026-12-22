@@ -1,0 +1,39 @@
+{
+  "slug": "principles-of-philosophy",
+  "thinker": "descartes",
+  "title": "Principles of Philosophy (Selections)",
+  "translator": "John Veitch",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/4391",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Letter of the Author"
+    },
+    {
+      "part": "",
+      "title": "To the Most Serene Princess"
+    },
+    {
+      "part": "",
+      "title": "Part I. Of the Principles of Human Knowledge (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part I. Of the Principles of Human Knowledge (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Part II. Of the Principles of Material Things"
+    },
+    {
+      "part": "",
+      "title": "Part III. Of the Visible World"
+    },
+    {
+      "part": "",
+      "title": "Part IV. Of the Earth"
+    }
+  ]
+}

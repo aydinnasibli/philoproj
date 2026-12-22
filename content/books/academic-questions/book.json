@@ -1,0 +1,35 @@
+{
+  "slug": "academic-questions",
+  "thinker": "cicero",
+  "title": "The Academic Questions",
+  "translator": "C. D. Yonge",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/29247",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "First Book"
+    },
+    {
+      "part": "",
+      "title": "Second Book (1 of 4)"
+    },
+    {
+      "part": "",
+      "title": "Second Book (2 of 4)"
+    },
+    {
+      "part": "",
+      "title": "Second Book (3 of 4)"
+    },
+    {
+      "part": "",
+      "title": "Second Book (4 of 4)"
+    }
+  ]
+}

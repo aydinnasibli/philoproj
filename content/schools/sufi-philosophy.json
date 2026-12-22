@@ -1,0 +1,62 @@
+{
+  "slug": "sufi-philosophy",
+  "title": "Philosophical Sufism",
+  "status": "published",
+  "eraRange": "c. 1100 – present",
+  "startYear": 1100,
+  "tagline": "Knowing God by tasting, not only by proof",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q4117149",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Sufi_philosophy",
+  "members": [
+    {
+      "thinker": "ibn-arabi",
+      "key": true
+    },
+    {
+      "thinker": "suhrawardi",
+      "key": false
+    },
+    {
+      "thinker": "al-ghazali",
+      "key": true
+    },
+    {
+      "thinker": "mulla-sadra",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Some truths have to be experienced, as sweetness is known by tasting.",
+    "The self must be trained and purified before it can see clearly.",
+    "Everything that exists shows something of the one God.",
+    "Reason is valuable but does not reach the whole of reality."
+  ],
+  "description": [
+    "Philosophical Sufism is the meeting of Islamic mysticism with philosophy. Sufis seek a direct awareness of God through prayer, self-discipline and love. From about the twelfth century some of them, and some philosophers who admired them, worked out what such awareness implies about knowledge, existence and the self.",
+    "Its main figures are al-Ghazali, who defended the Sufi way after a crisis of doubt; Suhrawardi, who built a philosophy of light; and Ibn Arabi, whose vision of all things as appearances of one Reality shaped Islamic thought from Spain to Indonesia.",
+    "## What is Sufism?",
+    "Sufism, in Arabic tasawwuf, began among early Muslims who lived simply and feared the pull of wealth. The word probably comes from suf, the wool of their rough clothes. By the ninth and tenth centuries they had developed a language for the stages of the inner life. Rabia of Basra is remembered for loving God for his own sake, neither from fear of hell nor from hope of paradise. Al-Junayd of Baghdad taught that the self must pass away in God and then return, sober, to ordinary duties.",
+    "Some sayings shocked other Muslims. Al-Hallaj, executed in Baghdad in 922, is reported to have said \"I am the Truth\", using one of the names of God. Later Sufis debated whether he had claimed to be God or had lost sight of himself completely.",
+    "## Al-Ghazali: from doubt to tasting",
+    "In 1095 al-Ghazali, the most celebrated teacher in Baghdad, gave up his post. He tells in The Deliverer from Error how he had doubted the senses and then reason itself, and had found that the Sufis possessed something that could not be learned from books. Knowing the definition of health is not the same as being healthy. The Sufis' knowledge is by dhawq, \"tasting\".",
+    "He did not reject reason. In The Incoherence of the Philosophers he used the philosophers' own tools to argue that they had not proved their claims about God and the world, and he condemned three of their teachings as unbelief. But he kept their logic. His largest work, The Revival of the Religious Sciences, joins law, ethics and inner discipline. It did much to give Sufism a respected place in Sunni Islam.",
+    "## Suhrawardi: a philosophy of light",
+    "Suhrawardi, executed in Aleppo in 1191 when he was in his thirties, thought that Avicenna's philosophy needed a firmer foundation. We know ourselves, he pointed out, without any definition or mental image. We are simply present to ourselves. This \"knowledge by presence\" became his model for the highest knowledge.",
+    "He described reality as light in many degrees, from the Light of Lights, which is God, down to the dimness of bodies. His philosophy of illumination calls for both argument and spiritual practice. Strictly speaking he was a philosopher with Sufi sympathies and not the head of a Sufi order, but later thinkers brought the two streams together.",
+    "## Ibn Arabi: one Reality, many forms",
+    "Ibn Arabi (1165–1240), born in Murcia in Spain, wrote a vast work, The Meccan Revelations, and a short and difficult one, The Bezels of Wisdom, on which more than a hundred commentaries were written. He taught that only God exists in the full sense. Everything else is a place where one or more of God's names become visible, as a single light takes on colours in stained glass. A creature is therefore, in his phrase, \"He/not He\". The complete human being reflects all the names in balance.",
+    "The teaching is known as \"unity of being\", wahdat al-wujud, but he never used the expression, and his first followers used it rarely. It was fixed to his name largely by a hostile critic, Ibn Taymiyya. His stepson Sadr al-Din al-Qunawi set out his ideas in the language of the philosophers, and they became the common speech of learned Sufism.",
+    "## Philosophy in verse",
+    "Much of this thought travelled in poetry. Farid al-Din Attar, in The Conference of the Birds, tells of birds that set out to find their king. The thirty (si murgh) who survive discover that they themselves are the Simurgh they were looking for. Jalal al-Din Rumi's Masnavi teaches by stories that break off and return. Neither wrote systematic philosophy, but both have been read for ideas about love, the self and the limits of words.",
+    "## What were the objections?",
+    "The jurist Ibn Taymiyya (1263–1328) argued that Ibn Arabi's followers had wiped out the difference between Creator and creature, and with it the point of obeying a law. In India Ahmad Sirhindi (1564–1624) proposed that the unity Sufis experience is a unity of witnessing and not of being: in the light of the sun the stars cannot be seen, but they are still there. Defenders answered that Ibn Arabi had always insisted on both God's nearness and his distance.",
+    "## Later developments",
+    "In seventeenth-century Persia Mulla Sadra joined Avicenna, Suhrawardi and Ibn Arabi in one system, in which existence itself has degrees. In Ottoman lands, India and South-East Asia the ideas were taught in Sufi orders and argued over by scholars. In modern times Muhammad Iqbal drew on Rumi for a philosophy of the active self and criticised forms of mysticism that he thought encouraged passivity.",
+    "## Sufism and other mysticisms",
+    "Readers have compared Ibn Arabi with Meister Eckhart, and Sufi unity with Advaita Vedanta. The likenesses are real, but so are the differences. For nearly all Sufis the path runs through the Qur'an, the example of the Prophet and daily prayer.",
+    "A good place to start is al-Ghazali's The Deliverer from Error, a short account of one person's search for certainty."
+  ]
+}

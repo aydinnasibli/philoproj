@@ -1,0 +1,23 @@
+{
+  "slug": "gitanjali",
+  "thinker": "tagore",
+  "title": "Gitanjali",
+  "translator": "the author",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/7164",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Gitanjali (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Gitanjali (2 of 2)"
+    }
+  ]
+}

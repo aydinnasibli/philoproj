@@ -1,0 +1,62 @@
+{
+  "slug": "huineng",
+  "name": "Huineng",
+  "status": "published",
+  "era": "imperial-china",
+  "birthYear": 638,
+  "deathYear": 713,
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "By no means is Bodhi a kind of tree. Nor is the bright reflecting mind, a case of mirrors. Since mind is emptiness, where can dust collect?",
+  "shortSummary": "Huineng (638–713) is honoured as the Sixth Patriarch of Chan, the Chinese Buddhism known in Japan as Zen. The Platform Sutra, put together after his death, presents him as an illiterate woodcutter who taught that awakening means seeing one’s own nature. Very little about the man himself is certain.",
+  "avatarUrl": "/media/portraits/huineng-iHgOs6XUmzdoqoXAYLBpEp9L1hAVEr.jpg",
+  "portraitCredit": {
+    "author": "Zhang Shengwen",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E5%9C%8B%E6%8F%8F%E5%B7%A5%E5%BC%B5%E5%8B%9D%E6%BA%AB%E7%95%AB%E6%A2%B5%E5%83%8F-%E7%AC%AC044-049%E9%96%8B-%E7%A6%85%E5%AE%97%E5%85%AD%E7%A5%96%E5%83%8F.png"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q345012",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Huineng",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "dogen",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "The famous Huineng is largely a creation of later writers. One early list names him among the students of the monk Hongren; almost everything else, including the poor childhood and the secret robe, first appears after his death.",
+    "The Platform Sutra teaches that Buddha-nature, the capacity to awaken, is already everyone’s own nature. A person does not acquire it by good works or study. What is needed is to see it, as the sun is seen when clouds part.",
+    "Meditation and wisdom are one thing, not two steps. The book compares them to a lamp and its light: the lamp is there, the light is what it does, and nobody lights the lamp first and adds the light afterwards.",
+    "‘No-thought’ does not mean an empty head. Thoughts come and go as they always do, but the mind does not fasten on any of them. Trying to stop thinking altogether is called a serious mistake.",
+    "Awakening is sudden, in the sense that seeing one’s nature has no halfway stage. The Platform Sutra adds that the teaching itself is neither sudden nor gradual. It is people who are quick or slow to grasp it.",
+    "Sitting still is not the heart of practice. A straightforward mind while walking, standing, sitting or lying down is what counts, and a person who sits motionless without a thought is no better than a lifeless object.",
+    "Birth, schooling and region do not decide who can awaken. In the story, the teacher calls the southerner a barbarian, and Huineng replies that people may come from north or south but Buddha-nature does not.",
+    "The split between a ‘sudden’ Southern school and a ‘gradual’ Northern one was drawn mainly by the monk Shenhui, a generation later. Historians think that he described his rivals unfairly in order to win support."
+  ],
+  "biography": [
+    "Two people have to be kept apart here: a monk who died in 713, and the hero of a book that took shape decades later. For the monk there is hardly any evidence. A record from the circle of Shenxiu, a leading Chan teacher in the north, lists Huineng as one of about ten notable pupils of Hongren (601–674), and suggests that he was of regional importance in the far south. An inscription said to date from 676, marking his entry into the monkhood, is not regarded as reliable. No writing from his own hand is known.",
+    "The hero’s story is told in the Platform Sutra. His father, a demoted official, dies early, and the boy sells firewood to keep his mother. One day he hears a customer recite the Diamond Sutra and understands at once. He travels north to Hongren’s monastery and is set to work treading the mill for eight months. When Hongren asks for verses to test his monks, the head monk Shenxiu writes that the body is the tree of awakening and the mind a bright mirror, to be wiped constantly so that no dust settles. Huineng, who cannot write, has an answer put on the wall: there is no tree and no mirror stand.",
+    "Hongren, the tale goes on, calls him in at midnight, gives him the robe of succession and tells him to flee. After years in hiding he appears at a temple where two monks are arguing whether the flag or the wind is moving, and says that it is their minds. This is how Chan came to tell its own beginnings, and it has the shape of a legend: the unlikely youth, the hidden gift, the pursuit. Shenxiu was in fact a respected elder who had left Hongren long before, so the contest can hardly have taken place. The verses, too, changed. The oldest copies have ‘Buddha-nature is always pure’; ‘from the beginning not a thing is’ comes later.",
+    "The person who made Huineng matter was Shenhui (684–758). From about 730 he campaigned against the followers of Shenxiu, who enjoyed favour at court, claiming that they taught a slow, inferior path and that the true line had passed to his own master, Huineng. The Platform Sutra appeared in this setting, though it also softens Shenhui’s attack. The earliest copies, found at Dunhuang and made around 830 to 860, go back to a version of about 780. They name a disciple called Fahai as recorder, of whom nothing else is known. Editors enlarged the book in 1056 and again in 1291, and that long version is the one most often read.",
+    "Its central idea is simple. All people have Buddha-nature, and it is obscured, not destroyed, by grasping and confusion. If awakening were something produced by practice, it would have a beginning and could end. So practice must be of another kind: the direct seeing of what one already is. The mirror verse assigned to Shenxiu suggests a mind on one side and dirt on the other, with a worker between them. The reply attributed to Huineng removes the picture altogether. If mind is empty of any fixed substance, there is no surface on which dust could collect. The two verses are perhaps best read together, as a rule of steady practice and a warning about what practice is not.",
+    "The book explains this in ordinary terms. ‘No-thought’ is freedom among thoughts: someone hears an insult, the words are heard, and the mind does not carry them about all day. If thinking stopped completely, the text says, one would simply be dead and be born elsewhere. Meditation and wisdom are therefore not training and prize but two sides of one activity. The same method is applied to popular beliefs. Those who long to be reborn in the Pure Land of the west are told that it is present wherever the mind is pure, and lay people are told that they can practise at home as well as in a monastery.",
+    "Objections came early. Zongmi (780–841) accepted sudden awakening but insisted that old habits need long work afterwards, as ripples continue when the wind has dropped. Others feared that talk of an originally pure mind would excuse idleness or bad conduct. In modern times Hu Shi and others used the Dunhuang manuscripts to show how much had been invented, and Philip Yampolsky, John McRae and John Jorgensen have taken the study further. Some conclude that Huineng was little more than a name on which Chan hung its ideals. Others reply that the ideas of the Platform Sutra deserve attention whoever first set them down.",
+    "All the surviving schools of Chan came to trace themselves to him. Mazu, Linji and the other famous teachers of the eighth and ninth centuries are placed among his descendants, and so are the Seon schools of Korea and the Rinzai and Soto schools of Japan. The Platform Sutra is the only Chinese Buddhist work about a native teacher to be given the title of sutra, a word otherwise kept for the Buddha’s own discourses. Dōgen, who belonged to the lineage, still felt free to doubt that its talk of ‘seeing one’s nature’ was genuine. A lacquered mummy said to be Huineng’s is kept at the Nanhua monastery in Guangdong."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Platform Sutra (Dunhuang version)",
+      "year": 780,
+      "synopsis": "The oldest form of the book that made him famous, known from ninth-century copies found at Dunhuang. A sermon at a temple in the south is joined to the story of his life. It names Fahai as recorder, but scholars treat it as a composition of the later eighth century, not as a transcript of Huineng’s words."
+    },
+    {
+      "title": "The Platform Sutra (Zongbao edition)",
+      "year": 1291,
+      "synopsis": "The enlarged version that most later readers have known, with more stories and dialogues. Traditionally his teaching, it is the work of many hands. The excerpt, on meditation (samadhi) and wisdom (prajna), is from Wong Mou-lam’s translation of 1930, as revised by Dwight Goddard in the first edition of A Buddhist Bible (1932).",
+      "excerpt": "But we may liken Samadhi and Prajna to a glowing lamp and its light: with the glowing lamp there is light; without it there is darkness. Light is the quintessence of the glowing lamp, the glowing lamp is the expression of light. In name they are two things, but in reality they are one and the same. It is the same with Samadhi and Prajna.",
+      "url": "https://sacred-texts.com/bud/bb/bb28.htm"
+    }
+  ]
+}

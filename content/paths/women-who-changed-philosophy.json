@@ -2,9 +2,9 @@
   "slug": "women-who-changed-philosophy",
   "title": "Women Who Changed Philosophy",
   "status": "published",
-  "description": "A mathematician of late antiquity, a pioneer of women's rights and an existentialist: three women who changed philosophy, each against the odds of her time.",
+  "description": "Women have done philosophy since antiquity, usually without a university post and often without credit. Start with three of the best known, read why there seem to be so few, and then meet five more, from a medieval Paris writer to Hannah Arendt.",
   "difficulty": "beginner",
-  "estimatedMinutes": 25,
+  "estimatedMinutes": 60,
   "tags": [
     "Women in philosophy",
     "Ethics"
@@ -14,28 +14,67 @@
       "type": "philosopher",
       "thinker": "hypatia",
       "title": "The teacher of Alexandria",
-      "description": "Mathematics, Platonism and a violent death in 415."
+      "description": "Hypatia taught mathematics and Platonist philosophy to pagans and Christians alike, and was murdered by a Christian mob in 415. None of her own philosophical writing survives, so notice how we know what we know."
     },
     {
       "type": "philosopher",
       "thinker": "wollstonecraft",
       "title": "Virtue has no sex",
-      "description": "Why women's ‘inferiority’ is the product of education."
+      "description": "Wollstonecraft answers those who said that women are by nature vain and weak: bring up anyone that way and you will get the same result. Reason belongs to everyone, she argues, and so education should too."
     },
     {
       "type": "philosopher",
       "thinker": "de-beauvoir",
       "title": "Becoming a woman",
-      "description": "How woman was made man's ‘Other’."
+      "description": "‘One is not born, but rather becomes, a woman.’ Beauvoir asks how man came to be the standard and woman the exception. History, myth and everyday life all serve as her evidence."
     },
     {
       "type": "reading",
       "title": "Why so few names?",
-      "description": "On the women history left out.",
+      "description": "On who was allowed to study, whose work was kept, and how the list is changing.",
       "content": [
-        "Women have done philosophy since antiquity — Pythagorean women, Hipparchia the Cynic, Héloïse, Anne Conway, Princess Elisabeth of Bohemia, who pressed Descartes on how mind and body interact — but they were usually barred from the schools and universities where philosophy was taught, and their work was often lost or credited to men.",
-        "Wollstonecraft and Beauvoir both argued that this exclusion was not an accident of talent but a product of education and custom. Recovering forgotten women philosophers is now an active field of research."
+        "Open an older history of philosophy and you may find no women at all. There are two explanations. One is that few women wrote philosophy. The other is that they did and we stopped reading them. Both are partly true.",
+        "For most of European history women were kept out of the places where philosophy was taught. Universities in most countries did not admit them until the nineteenth century, and some gave them no degrees until the twentieth: at Cambridge, not until 1948. Those who did philosophy usually had some other way in: a learned father, as Hypatia had, a convent library, a court, or a circle of letter writers.",
+        "Letters matter more than one might think. In 1643 Princess Elisabeth of Bohemia wrote to Descartes to ask how a mind with no size or place could move a body. He never gave her an answer that satisfied her, and the question is still one of the strongest objections to his theory. Because she put it in letters and published nothing, she was long remembered as his correspondent and not as a philosopher.",
+        "Then there is what happened to the books. Anne Conway’s one treatise came out after her death without her name, described only as the work of a certain English countess. Émilie du Châtelet was remembered for a long time chiefly as Voltaire’s companion. Mill said repeatedly how much his work owed to Harriet Taylor Mill, and many scholars declined to believe him.",
+        "Both Wollstonecraft and Beauvoir had explained the pattern. Keep people from learning, then point to their ignorance as proof that they could not have learned. In the past few decades historians have been editing, translating and teaching the missing texts. The next steps introduce four writers whose work has been recovered in this way, and then Hannah Arendt, who was famous in her own lifetime."
       ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "christine-de-pizan",
+      "title": "A city of ladies",
+      "description": "Widowed at twenty-five, Christine supported her family by writing. In 1405 she imagined a city built of the lives of great women, as a reply to all the learned men who had written against them. Her method is simple: she checks what they say against what she knows."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "anne-conway",
+      "title": "Everything is alive",
+      "description": "Conway rejects Descartes’s split between mind and matter. In her view body and spirit are one kind of thing, more or less dense, and nothing in creation is quite dead. Leibniz owned her book and thought her views close to his own."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "du-chatelet",
+      "title": "The foundations of physics",
+      "description": "Du Châtelet asked what Newton’s physics needed that Newton had not supplied: an account of what space, matter and a good hypothesis are. She finished her French translation of his Principia shortly before she died in 1749."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "harriet-taylor-mill",
+      "title": "Full and equal",
+      "description": "In 1851 Harriet Taylor Mill argued that women should have the vote, the professions and the same rights in law as men, at a time when even reformers asked for less. Look too at the debate over her share in Mill’s books."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "arendt",
+      "title": "Thinking about politics",
+      "description": "Arendt did not call herself a philosopher and was not a feminist writer. She belongs here for what she did: explain how ordinary people came to serve terrible regimes, and what it means to act together in public."
+    },
+    {
+      "type": "school",
+      "school": "feminist-philosophy",
+      "title": "A field of its own",
+      "description": "How the questions raised on this path became a branch of philosophy, with its own disputes about knowledge, justice, care and what gender is."
     }
   ]
 }

@@ -8,7 +8,12 @@
   "coreBranch": "Logic",
   "hookQuote": "Plurality is never to be posited without necessity.",
   "shortSummary": "An English Franciscan logician and theologian, the leading nominalist of the Middle Ages, who held that only individual things exist and gave his name to ‘Ockham’s razor’. Accused of heresy, he fled the pope’s court in 1328 and spent his last years in Munich writing against papal power.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/william-of-ockham-4wEozYndcOPqd8uklTzKTaWVNjYkzi.jpg",
+  "portraitCredit": {
+    "author": "Andrea di Bonaiuto",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Guillaume_Occam.jpg"
+  },
   "networkX": 57.6389,
   "networkY": 70,
   "wikidataId": "Q43936",

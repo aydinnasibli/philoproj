@@ -8,7 +8,12 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "The Tao that can be trodden is not the enduring and unchanging Tao.",
   "shortSummary": "Laozi, the ‘Old Master’, is the traditional author of the Daodejing, the short classic at the root of Daoism. Whether he ever lived is uncertain, but the book’s teaching — follow the nameless Way, act without forcing, and govern by doing less — has shaped Chinese thought for more than two thousand years.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/laozi-0bh5Jk6gQmWle5xA1eznBE1EHcrrPa.jpg",
+  "portraitCredit": {
+    "author": "Igarashi Shunmei",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lao_Zi_by_Ikarashi_Shunmei.jpg"
+  },
   "networkX": 10.8125,
   "networkY": 64,
   "wikidataId": "Q9333",
@@ -52,7 +57,8 @@
       "year": 0,
       "synopsis": "A book of about five thousand characters in 81 short chapters, compiled from sayings that grew during the fifth to third centuries BC; the oldest surviving copies were buried around 300 BC. It describes the nameless dao and its de, and teaches non-action, naturalness and government by restraint.",
       "excerpt": "The highest excellence is like (that of) water. The excellence of water appears in its benefiting all things, and in its occupying, without striving (to the contrary), the low place which all men dislike. Hence (its way) is near to (that of) the Tao.",
-      "url": "https://www.gutenberg.org/ebooks/216"
+      "url": "https://www.gutenberg.org/ebooks/216",
+      "text": "tao-te-ching"
     }
   ]
 }

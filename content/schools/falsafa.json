@@ -2,7 +2,7 @@
   "slug": "falsafa",
   "title": "Falsafa (Islamic Philosophy)",
   "status": "published",
-  "eraRange": "c. 830 – 1200",
+  "eraRange": "c. 830 onward",
   "startYear": 830,
   "tagline": "Greek reason in Arabic",
   "networkX": null,
@@ -27,8 +27,16 @@
       "key": false
     },
     {
+      "thinker": "ibn-tufayl",
+      "key": false
+    },
+    {
       "thinker": "averroes",
       "key": true
+    },
+    {
+      "thinker": "suhrawardi",
+      "key": false
     },
     {
       "thinker": "mulla-sadra",
@@ -36,7 +44,8 @@
     }
   ],
   "ledTo": [
-    "scholasticism"
+    "scholasticism",
+    "sufi-philosophy"
   ],
   "coreIdeas": [
     "Demonstrative reason and revealed religion, rightly understood, do not conflict.",
@@ -65,11 +74,11 @@
     "In Muslim Spain, Ibn Rushd (1126–1198), known in Latin as Averroes, a judge and physician in Córdoba and Seville, replied with The Incoherence of the Incoherence. He defended the philosophers and in his Decisive Treatise argued that the Qur'an itself commands rational reflection, and that \"truth does not contradict truth\": where scripture seems to conflict with demonstrated truth, it must be read allegorically.",
     "He wrote commentaries on nearly all of Aristotle, so thorough that in Europe he was known simply as \"the Commentator\". His view that there is one intellect shared by all humanity provoked controversy, and a movement of \"Latin Averroists\" at the University of Paris was condemned in 1270 and 1277.",
     "## Did Islamic philosophy end with Averroes?",
-    "European historians long told the story of falsafa as ending with Averroes, because that is when Latin translation stopped. In fact, philosophy continued to flourish in the Islamic east. Suhrawardi (1154–1191) founded a philosophy of Illumination, in which reality is degrees of light. In Safavid Iran, Mulla Sadra (c. 1571–1640) argued for the \"primacy of existence\": existence, not essence, is what is fundamentally real, and it comes in degrees, constantly changing even in the substance of things. His \"transcendent philosophy\" is still studied in Iran today.",
+    "European historians long told the story of falsafa as ending with Averroes, because that is when Latin translation stopped. In fact, philosophy continued to flourish in the Islamic east. Suhrawardi (1154–1191) founded a philosophy of Illumination, in which reality is degrees of light. In Safavid Iran, Mulla Sadra (c. 1571–1636) argued for the \"primacy of existence\": existence, not essence, is what is fundamentally real, and it comes in degrees, constantly changing even in the substance of things. His \"transcendent philosophy\" is still studied in Iran today.",
     "## Falsafa vs kalam",
     "Islamic intellectual life had two rational traditions. Kalam, theology, started from revelation and used argument to defend and clarify it; the falasifa started from Greek philosophy and its standard of demonstration. Theologians often accused philosophers of heresy, while philosophers regarded theologians' arguments as merely dialectical. Over time the two grew closer, and after al-Ghazali, theologians absorbed much of Avicenna's logic and metaphysics.",
     "## The legacy of falsafa",
-    "When Latin scholars in Toledo and elsewhere translated Arabic works in the twelfth century, they gained much of Aristotle, together with Avicenna's and Averroes's commentaries. These shaped the thought of Albert the Great, Thomas Aquinas, Duns Scotus and the medieval universities. Jewish philosophers working in Arabic, such as Maimonides, belonged to the same world. Dante placed Avicenna and Averroes among the great pagans in Limbo, and Raphael is often said to have included Averroes in his School of Athens.",
+    "When scholars in Toledo translated Arabic works in the twelfth century, Latin readers gained much of Aristotle and Avicenna; Averroes's commentaries followed in the early thirteenth, translated mainly in Sicily and southern Italy. These shaped the thought of Albert the Great, Thomas Aquinas, Duns Scotus and the medieval universities. Jewish philosophers working in Arabic, such as Maimonides, belonged to the same world. Dante placed Avicenna and Averroes among the great pagans in Limbo, and Raphael is often said to have included Averroes in his School of Athens.",
     "Good places to start are Averroes's short Decisive Treatise and al-Ghazali's Deliverance from Error, both available in English, and Peter Adamson's Philosophy in the Islamic World."
   ]
 }

@@ -6,9 +6,14 @@
   "birthYear": -310,
   "deathYear": -235,
   "coreBranch": "Ethics",
-  "hookQuote": "The nature of man is evil; his goodness is only acquired training.",
-  "shortSummary": "A late Warring States Confucian who broke with Mencius by arguing that raw human nature is self-interested and disorderly. Only through steady education, ritual and shared rules can people bend those impulses toward goodness and justice.",
-  "avatarUrl": "",
+  "hookQuote": "The nature of man is evil; the good which it shows is factitious.",
+  "shortSummary": "Xunzi was a Confucian thinker from Zhao who taught in Qi and held office in Chu in the third century BC, shortly before China was unified. He argued that human beings are born with unruly desires and become good only through deliberate effort, guided by teachers and ritual.",
+  "avatarUrl": "/media/portraits/xunzi-FRsig41jdX9flRRYzY4aWrJmaPT2Fd.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%88%98%E5%9B%BD%E6%97%B6%E6%A5%9A%E5%85%B0%E9%99%B5%E4%BB%A4%E8%8D%80%E5%86%B5.jpg"
+  },
   "networkX": 35.5,
   "networkY": 62,
   "wikidataId": "Q216072",
@@ -21,31 +26,52 @@
   ],
   "influenced": [],
   "keyTakeaways": [
-    "Against Mencius's claim that people are naturally good, Xunzi argued that raw human nature seeks profit and comfort, so goodness must be built through deliberate effort.",
-    "Ritual (li) is not empty politeness but a practical design that channels human desires so people can share limited resources without tearing each other apart.",
-    "Heaven (Tian) is an impersonal natural order that does not reward virtue or answer prayers, so societies succeed through farming, planning and fair institutions.",
-    "Because human habits are malleable, study must never stop — steady practice with good teachers can reshape an ordinary person into a wise one.",
-    "Words are shared conventions agreed upon to mark real differences, so keeping names clear ('rectifying names') prevents confusion and dishonest politics.",
-    "Against Mozi's austerity, Xunzi defended music because shared rhythm and melody soften harsh feelings and bind communities together peacefully.",
-    "Rulers should combine moral education and ritual with firm, clear laws, reserving punishment for those who refuse to reform.",
-    "Two of his pupils, Han Feizi and Li Si, kept his skepticism about human nature while dropping his faith in ritual, shaping the Legalism of the Qin empire."
+    "Human nature is bad, Xunzi argued, in the sense that inborn desires lead to quarrels when followed without limit. He did not mean that people enjoy evil or are beyond help. Anyone who works at it can become good.",
+    "Goodness is the product of wei, deliberate effort or artifice. Xunzi compares moral training to pressing crooked wood straight and grinding blunt metal sharp. Older translations call the result ‘factitious’, meaning made by work and not false.",
+    "Ritual began, in his account, as an answer to scarcity. People have desires without natural limits, so they compete and fall into disorder. The ancient kings set ritual rules to divide goods, train desires and keep supply and want in balance.",
+    "Heaven, in his view, follows constant patterns and does not reward or punish. The seasons were the same under a good king and a tyrant. Human beings should attend to their own work, storing grain and governing well, instead of fearing omens.",
+    "Ceremonies can matter even when they have no magical effect. Xunzi says that rain may fall whether or not people pray for it. The sacrifice gives fitting form to human concern, and the wise understand it in that way.",
+    "Music answers a human need, since joy must find expression. Against the Mohists, who called musical performance wasteful, Xunzi argued that well-ordered music brings people of different ranks and ages into harmony and shapes their feelings.",
+    "Names have no built-in tie to things. They are fixed by agreement, and become correct once usage is settled. Clear naming still matters, because confused words let clever speakers mislead people and make orders and laws hard to follow.",
+    "The heart-mind can guide desire by judging what is acceptable. To know the Way it must be empty enough to take in new things, unified in attention, and still enough not to be disturbed by dreams and noise."
   ],
   "biography": [
-    "Xun Kuang, known as Xunzi ('Master Xun'), was born around 310 BC in the northern state of Zhao during the fierce closing century of the Warring States period. As a mature scholar he traveled to the state of Qi and joined the famed Jixia Academy, a royal center where thinkers from rival traditions debated openly under state patronage. He impressed the court enough to serve three times as its chief sacrificial libationer, a role similar to academy president. When political slander eventually forced him out of Qi, he moved south to the state of Chu, where the chief minister appointed him magistrate of Lanling. He spent his final years there writing and teaching, dying around 235 BC — scholars differ on the exact year.",
-    "If Mencius wrote in brisk, dramatic dialogues championing the human heart, Xunzi wrote tightly structured prose essays that look remarkably like modern argumentative papers. He took on nearly every major school of his day — Confucians like Mencius, Mohists, Daoists such as Zhuangzi, and the logic-minded School of Names — arguing that each thinker grasped one genuine piece of the truth while blowing it up into the whole picture. Mozi, he said, cared so much about utility that he forgot the beauty of music; Zhuangzi cared so much about nature that he forgot the value of human craft.",
-    "His most famous claim opens Chapter 23: 'The nature of man is evil; his goodness is only acquired training' (in Homer H. Dubs's 1928 translation). Xunzi did not mean people wake up plotting cruelty like cartoon villains. He meant we are born hungry, competitive, and quick to put ourselves first — and left completely unguided, those instincts collide. He loved craft analogies that make the point immediately clear: a warped wooden board does not straighten itself on the forest floor; it has to be steamed and pressed in a frame until it holds a straight line. A blunt blade needs a whetstone. Human goodness works the exact same way — it is 'artificial' (wei) in the sense of being carefully made, not fake.",
-    "That realism led straight into his defense of ritual (li) and music. Think of a crowded cafeteria or a city intersection: if everyone simply grabs whatever they want first, fights break out and nobody gets served well. Rituals — from table manners and mourning ceremonies to legal roles and fair turns — give desires safe channels so everyone can live together without constant conflict. Music, which Mozi condemned as wasteful, does the quieter emotional work: cheering up a tense room, giving grief a shared rhythm, and helping strangers feel like neighbors.",
-    "Xunzi also offered one of the ancient world's coolest, most naturalistic views of Heaven (Tian). People pray for rain during a drought, he observed, and sometimes it rains, sometimes it does not — just as it does when nobody prays at all. Shooting stars, eclipses and weird weather are not cosmic report cards sent to scold a bad king. Nature runs on steady patterns indifferent to human wishes. If a kingdom wants to survive a drought, it needs stored grain, repaired dikes and fair taxes, not magical ceremonies. Ritual still matters, Xunzi insisted, not because ghosts eat the offerings on the altar, but because the ceremony expresses and trains real human respect and gratitude.",
-    "In his essay on 'Rectifying Names' (Zhengming), Xunzi tackled language as a practical tool. Words like 'dog', 'horse' or 'unfair' are conventions agreed upon by a community so people can communicate accurately. When powerful people bend definitions — calling a tax hike a 'gift' or a war of conquest 'liberation' — shared trust collapses and laws stop working. Keeping words tied cleanly to reality is therefore a civic duty, not just a grammar lesson.",
-    "Critics faulted Xunzi on two main fronts. Later Mencian Confucians asked a sharp puzzle: if raw human nature has zero built-in goodness, how did the very first sages ever invent good rituals in the first place? Xunzi answered that humans do possess intelligence and a desire for order, allowing wise founders to learn what stops chaos — yet rivals felt this quietly smuggled goodness back in. Second, Xunzi's reputation suffered enormously because two of his most famous students, Han Feizi and Li Si, turned his dim view of human nature into harsh Legalist statecraft; Li Si served as chancellor under the brutal Qin unification of 221 BC.",
-    "When Song-dynasty Neo-Confucians like Zhu Xi promoted Mencius as the sole orthodox heir of Confucius, Xunzi was pushed to the margins for centuries and even denied a place in the Confucian temple. Today, however, scholars widely see him as one of the sharpest analytical thinkers of classical China — a tough-minded naturalist whose insights on habit, institutions, language and the limits of raw instinct feel strikingly familiar to modern psychology and political theory."
+    "Xunzi, or Master Xun, was named Xun Kuang and is also called Xun Qing. He came from the northern state of Zhao and lived in the last century of the Warring States, when seven large kingdoms fought for control of China. His birth is usually put around 310 BC. Sima Qian’s biography, written over a century after his death, is short and unreliable in places. It says that he was a senior and honoured scholar in Qi, where rulers supported a gathering of thinkers at Jixia. He later became magistrate of Lanling in Chu. He lost that post when his patron, Lord Chunshen, was assassinated in 238 BC, and he died some time afterwards.",
+    "The Xunzi reached its present form two hundred years later. The Han librarian Liu Xiang gathered 322 bundles of text, discarded 290 as duplicates and arranged the remaining thirty-two chapters. Most scholars regard the greater part as Xunzi’s own work. A few chapters look like notes or collections made by students, and some specialists have questioned the famous chapter 23 on human nature. Unlike the Analects or the Mencius, the book consists mainly of connected essays with a stated subject and a continuous argument.",
+    "Chapter 23 opposes Mencius, who had said that human nature is good. Xunzi defines nature (xing) as what is inborn and needs no learning. People are born wanting food, warmth, rest and gain, and if they simply follow these wants they fight. Courtesy and justice therefore have another source, which he calls wei, deliberate effort. A potter shapes clay into a pot, and the pot does not belong to the potter’s inborn nature. In the same way the sages made ritual and moral rules. The gap between the two thinkers is partly one of definition, since both held that anyone could become a sage.",
+    "Ritual (li) is the main tool of this reshaping. It covers sacrifices, funerals, manners and the distinctions of rank. Xunzi explains its origin through scarcity: unlimited desire meeting limited goods leads to conflict, so the early kings drew boundaries. Ritual also gives shape to feeling. Mourning a parent for a fixed period lets grief be expressed and then brings it to an end. A drinking ceremony in a village can show respect for age while letting everyone enjoy the feast. He compares ritual to the markers that show people where a river can be crossed safely.",
+    "His essay on Heaven (tian) rejects the fear of signs. Heaven’s course is constant, he writes, and did not change for the good king Yao or the tyrant Jie. If a state stores grain and spends carefully, Heaven cannot make it poor. Eclipses and strange noises may be wondered at, but the omens to dread are human ones, such as neglected fields and bad government. This is not modern science, for he had little interest in explaining natural events. His point is that people should know which tasks belong to them.",
+    "Learning requires a well-ordered heart-mind (xin), the organ of both thought and feeling. It may be obsessed by one side of a question, as Mozi was by usefulness and Zhuangzi by Heaven. The remedy is to be empty, unified and still, and so able to weigh things together. He gives language similar care. Names are conventions, but once agreed they should be kept steady, and he sorts sophisms by the way they misuse names. Readers still dispute whether he thought the Way was invented by the sages or discovered by them.",
+    "Sima Qian says that Han Fei and Li Si, who became chief minister of Qin, both studied with Xunzi. The link with Han Fei has been doubted by some recent scholars. Either way, it damaged his name among later Confucians, who blamed him for the harsh rule of Qin. The charge is weak. Xunzi admired the order he saw in Qin but thought the state lacked true Confucian scholars, and he put moral example above punishment. A stronger objection asks how the first sages created goodness if their nature was as bad as everyone else’s.",
+    "His ideas helped to shape Confucian writing on ritual and music in the Han dynasty. A full commentary, by Yang Liang, came only in AD 818. In the Song dynasty Zhu Xi and others took the side of Mencius, and Xunzi was pushed outside the approved line of teachers. Qing scholars returned to his text, and since the twentieth century he has been studied closely again. Readers now turn to him for a detailed account of how habits, institutions and shared forms can make difficult creatures fit to live together."
   ],
   "importantWorks": [
     {
-      "title": "The Xunzi",
-      "year": -250,
-      "synopsis": "Thirty-two polished essays — most likely by Xunzi, with a few compiled by his disciples — covering education, ritual, music, Heaven, language, government and human nature. Chapters such as 'Encouraging Learning,' 'Discourse on Heaven' and 'The Nature of Man Is Evil' rank among the strongest arguments in early Chinese philosophy. Homer H. Dubs translated major chapters into English in 1928 (The Works of Hsuntze).",
-      "excerpt": "The nature of man is evil; his goodness is only acquired training."
+      "title": "Encouraging Learning (Xunzi, chapter 1)",
+      "year": 0,
+      "synopsis": "The opening chapter of the received book, on learning as a lifelong labour. Progress comes from steady accumulation, good teachers and good company, as a long journey is made of small steps. Xunzi compares study to the shaping of wood and metal, images that return in his account of human nature."
+    },
+    {
+      "title": "Discourse on Heaven (Xunzi, chapter 17)",
+      "year": 0,
+      "synopsis": "An essay separating the work of Heaven from the work of human beings. Heaven’s patterns are constant and do not answer to good or bad rulers, so prosperity depends on farming, thrift and sound government. Xunzi explains eclipses and prayers for rain without treating them as messages."
+    },
+    {
+      "title": "Discourse on Ritual (Xunzi, chapter 19)",
+      "year": 0,
+      "synopsis": "Xunzi’s fullest account of why ritual exists. It begins with the conflict caused by desire and scarcity, then considers sacrifices, funerals and mourning in detail. Ritual is shown to divide goods fairly by rank and to give grief and reverence a proper measure. Parts also appear in other early ritual texts."
+    },
+    {
+      "title": "Correct Naming (Xunzi, chapter 22)",
+      "year": 0,
+      "synopsis": "A study of language and its political importance. Xunzi explains why names are needed, how the senses allow things to be grouped as the same or different, and how agreement makes a name fit. He then classifies three kinds of misleading argument and discusses how the heart-mind can govern desire."
+    },
+    {
+      "title": "Human Nature Is Bad (Xunzi, chapter 23)",
+      "year": 0,
+      "synopsis": "The essay against Mencius that made Xunzi famous and later unpopular. It argues that inborn desire leads to strife and that goodness comes from deliberate effort. Some scholars doubt that Xunzi wrote all of it. The excerpt is from James Legge’s translation, printed in the introduction to his edition of Mencius.",
+      "excerpt": "To illustrate.—A crooked stick must be submitted to the pressing-frame to soften and bend it, and then it becomes straight; a blunt knife must be submitted to the grindstone and whetstone, and then it becomes sharp: so, the nature of man, being evil, must be submitted to teachers and laws, and then it becomes correct; it must be submitted to propriety and righteousness, and then it comes under government.",
+      "url": "https://archive.org/details/prologomenatochi00leggiala"
     }
   ]
 }

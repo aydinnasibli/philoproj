@@ -98,7 +98,8 @@
       "year": -51,
       "synopsis": "A dialogue led by Scipio Aemilianus on the best form of state, which defines a commonwealth as the property of a people united by justice and common interest and defends Rome’s mixed constitution. It survives in fragments, including the passage on natural law and the closing Dream of Scipio.",
       "url": "https://archive.org/details/cicero-in-28-volumes.-vol.-16-loeb-213",
-      "excerpt": "True law is right reason in agreement with nature; it is of universal application, unchanging and everlasting; it summons to duty by its commands, and averts from wrongdoing by its prohibitions. And it does not lay its commands or prohibitions upon good men in vain, though neither have any effect on the wicked. It is a sin to try to alter this law, nor is it allowable to attempt to repeal any part of it, and it is impossible to abolish it entirely. We cannot be freed from its obligations by senate or people, and we need not look outside ourselves for an expounder or interpreter of it."
+      "excerpt": "True law is right reason in agreement with nature; it is of universal application, unchanging and everlasting; it summons to duty by its commands, and averts from wrongdoing by its prohibitions. And it does not lay its commands or prohibitions upon good men in vain, though neither have any effect on the wicked. It is a sin to try to alter this law, nor is it allowable to attempt to repeal any part of it, and it is impossible to abolish it entirely. We cannot be freed from its obligations by senate or people, and we need not look outside ourselves for an expounder or interpreter of it.",
+      "text": "on-the-commonwealth"
     },
     {
       "title": "On the Laws",
@@ -111,34 +112,47 @@
       "title": "On Ends",
       "year": -45,
       "synopsis": "Five books on the highest good, in which the Epicurean, Stoic and Antiochean theories are each stated by a spokesman and then criticised. It is the fullest comparative survey of Hellenistic ethics to survive.",
-      "url": "https://www.gutenberg.org/ebooks/29247"
+      "url": "https://www.gutenberg.org/ebooks/29247",
+      "text": "on-the-chief-good-and-evil"
     },
     {
       "title": "Tusculan Disputations",
       "year": -45,
       "synopsis": "Five conversations, set at Cicero’s villa at Tusculum, arguing that death is not an evil, that pain and grief can be borne, that emotions can be cured by reason and that virtue suffices for a happy life. It is the most complete ancient statement of philosophy as therapy for the soul.",
-      "url": "https://www.gutenberg.org/ebooks/14988"
+      "url": "https://www.gutenberg.org/ebooks/14988",
+      "text": "tusculan-disputations"
     },
     {
       "title": "On the Nature of the Gods",
       "year": -45,
       "synopsis": "A dialogue in which an Epicurean, a Stoic and an Academic sceptic debate whether the gods exist and care for the world. Cicero leaves the question open, saying only that the Stoic case seemed to him nearer to probability; Hume took it as the model for his Dialogues Concerning Natural Religion.",
       "url": "https://www.gutenberg.org/ebooks/14988",
-      "excerpt": "There are many things in philosophy, my dear Brutus, which are not as yet fully explained to us, and particularly (as you very well know) that most obscure and difficult question concerning the Nature of the Gods, so extremely necessary both towards a knowledge of the human mind and the practice of true religion: concerning which the opinions of men are so various, and so different from each other, as to lead strongly to the inference that ignorance is the cause, or origin, of philosophy, and that the Academic philosophers have been prudent in refusing their assent to things uncertain: for what is more unbecoming to a wise man than to judge rashly?"
+      "excerpt": "There are many things in philosophy, my dear Brutus, which are not as yet fully explained to us, and particularly (as you very well know) that most obscure and difficult question concerning the Nature of the Gods, so extremely necessary both towards a knowledge of the human mind and the practice of true religion: concerning which the opinions of men are so various, and so different from each other, as to lead strongly to the inference that ignorance is the cause, or origin, of philosophy, and that the Academic philosophers have been prudent in refusing their assent to things uncertain: for what is more unbecoming to a wise man than to judge rashly?",
+      "text": "on-the-nature-of-the-gods"
+    },
+    {
+      "title": "Academic Questions (Academica)",
+      "year": -45,
+      "synopsis": "Can we ever be certain of anything? Lucullus argues that the senses can be trusted, and Cicero answers as a follower of the sceptical Academy: we have to live by what is probable.",
+      "excerpt": "Nor is there any difference between us and those people who fancy that they know something, except that they do not doubt at all that those doctrines which they uphold are the truth, while we account many things as probable which we can adopt as our belief, but can hardly positively affirm.",
+      "url": "https://www.gutenberg.org/ebooks/29247",
+      "text": "academic-questions"
     },
     {
       "title": "On Friendship",
       "year": -44,
       "synopsis": "A dialogue in which Gaius Laelius recalls his friendship with Scipio Aemilianus. True friendship is possible only between good people, rests on virtue rather than advantage, and is, after wisdom, the best gift of the gods.",
       "url": "https://www.gutenberg.org/ebooks/2808",
-      "excerpt": "Now friendship may be thus defined: a complete accord on all subjects human and divine, joined with mutual goodwill and affection. And with the exception of wisdom, I am inclined to think nothing better than this has been given to man by the immortal gods. There are people who give the palm to riches or to good health, or to power and office, many even to sensual pleasures."
+      "excerpt": "Now friendship may be thus defined: a complete accord on all subjects human and divine, joined with mutual goodwill and affection. And with the exception of wisdom, I am inclined to think nothing better than this has been given to man by the immortal gods. There are people who give the palm to riches or to good health, or to power and office, many even to sensual pleasures.",
+      "text": "on-friendship-and-old-age"
     },
     {
       "title": "On Duties",
       "year": -44,
       "synopsis": "Three books addressed to his son Marcus, then a student in Athens, drawing on the Stoic Panaetius. They derive our duties from the four cardinal virtues and argue that the honourable and the useful never truly conflict; for centuries it was the most widely read guide to public and private ethics.",
       "url": "https://www.gutenberg.org/ebooks/47001",
-      "excerpt": "But since, as Plato has admirably expressed it, we are not born for ourselves alone, but our country claims a share of our being, and our friends a share; and since, as the Stoics hold, everything that the earth produces is created for man's use; and as men, too, are born for the sake of men, that they may be able mutually to help one another; in this direction we ought to follow Nature as our guide, to contribute to the general good by an interchange of acts of kindness, by giving and receiving, and thus by our skill, our industry, and our talents to cement human society more closely together, man to man."
+      "excerpt": "But since, as Plato has admirably expressed it, we are not born for ourselves alone, but our country claims a share of our being, and our friends a share; and since, as the Stoics hold, everything that the earth produces is created for man's use; and as men, too, are born for the sake of men, that they may be able mutually to help one another; in this direction we ought to follow Nature as our guide, to contribute to the general good by an interchange of acts of kindness, by giving and receiving, and thus by our skill, our industry, and our talents to cement human society more closely together, man to man.",
+      "text": "on-duties"
     }
   ]
 }

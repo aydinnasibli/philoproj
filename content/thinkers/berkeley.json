@@ -48,7 +48,7 @@
   "keyTakeaways": [
     "Sensible things — an apple, a table, a tree — are collections of ideas, and ideas exist only in being perceived: ‘their esse is percipi’. The only substances are minds, which perceive and act; there is no unthinking matter behind what we see and touch.",
     "The idea of material substance is empty or contradictory. Matter is supposed to be unperceiving yet to resemble our ideas, but ‘an idea can be like nothing but an idea’, and no one can say what the ‘substratum’ that supports qualities is supposed to be.",
-    "Locke held that colours, tastes and sounds exist only in the mind, while extension, figure and motion belong to bodies themselves. Berkeley argued that the same arguments apply to both, and that no one can conceive extension or motion without some colour or other sensible quality.",
+    "Locke held that colours, tastes and sounds, as we experience them, resemble nothing in bodies, which only have the power to cause them in us, while extension, figure and motion belong to bodies themselves. Berkeley argued that the same arguments apply to both, and that no one can conceive extension or motion without some colour or other sensible quality.",
     "There are no abstract general ideas, such as Locke’s idea of a triangle that is ‘neither oblique nor rectangle’. A word or idea becomes general by standing for any of many particular ones; belief in abstraction, Berkeley thought, lay behind the belief in matter itself.",
     "The ideas of sense are not produced by my will, and their order is steady and regular, so they must be caused by another spirit, God. What we call the laws of nature are the regular ways in which God produces ideas in us.",
     "We do not see distance directly. Sight and touch have entirely different objects, and we learn by experience to read visual signs for tangible distance and size, much as we learn the meaning of words; visible nature is in effect a language.",
@@ -70,14 +70,16 @@
       "year": 1709,
       "synopsis": "Argues that distance, size and position are not seen directly but suggested by visual signs that experience has linked with touch, and that the objects of sight and touch are wholly different. The connection between them is like that between words and what they signify.",
       "url": "https://www.gutenberg.org/ebooks/4722",
-      "excerpt": "Upon the whole, I think we may fairly conclude that the proper objects of vision constitute an universal language of the Author of nature, whereby we are instructed how to regulate our actions in order to attain those things that are necessary to the preservation and well-being of our bodies, as also to avoid whatever may be hurtful and destructive of them. It is by their information that we are principally guided in all the transactions and concerns of life."
+      "excerpt": "Upon the whole, I think we may fairly conclude that the proper objects of vision constitute an universal language of the Author of nature, whereby we are instructed how to regulate our actions in order to attain those things that are necessary to the preservation and well-being of our bodies, as also to avoid whatever may be hurtful and destructive of them. It is by their information that we are principally guided in all the transactions and concerns of life.",
+      "text": "new-theory-of-vision"
     },
     {
       "title": "A Treatise concerning the Principles of Human Knowledge",
       "year": 1710,
       "synopsis": "Published as Part I of a larger work that was never completed. Its Introduction attacks abstract ideas; the body argues that sensible things exist only in being perceived, answers objections, and draws consequences for science, mathematics and religion.",
       "url": "https://www.gutenberg.org/ebooks/4723",
-      "excerpt": "Some truths there are so near and obvious to the mind that a man need only open his eyes to see them. Such I take this important one to be, viz., that all the choir of heaven and furniture of the earth, in a word all those bodies which compose the mighty frame of the world, have not any subsistence without a mind, that their being (esse) is to be perceived or known; that consequently so long as they are not actually perceived by me, or do not exist in my mind or that of any other created spirit, they must either have no existence at all, or else subsist in the mind of some Eternal Spirit …"
+      "excerpt": "Some truths there are so near and obvious to the mind that a man need only open his eyes to see them. Such I take this important one to be, viz., that all the choir of heaven and furniture of the earth, in a word all those bodies which compose the mighty frame of the world, have not any subsistence without a mind, that their being (esse) is to be perceived or known; that consequently so long as they are not actually perceived by me, or do not exist in my mind or that of any other created spirit, they must either have no existence at all, or else subsist in the mind of some Eternal Spirit …",
+      "text": "principles-of-human-knowledge"
     },
     {
       "title": "Three Dialogues between Hylas and Philonous",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useCallback, useEffect } from "react";
 import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
 import MapPanel from "@/components/map-panel/MapPanel";
+import { lastName } from "@/lib/thinker-names";
 
 type Props = { schools: SchoolWithPhilosophers[]; nodes: LineageNode[] };
 
@@ -112,7 +113,7 @@ export default function LineageMobileView({ schools, nodes }: Props) {
                       <span className="font-sans text-[10px] text-slate-500 dark:text-stone-400 truncate">
                         {school.keyThinkers
                           .slice(0, 3)
-                          .map(p => p.name.split(" ").at(-1))
+                          .map(lastName)
                           .join(", ")}
                         {school.keyThinkers.length > 3
                           ? ` +${school.keyThinkers.length - 3}`

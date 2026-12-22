@@ -21,6 +21,18 @@
     {
       "thinker": "marcuse",
       "key": false
+    },
+    {
+      "thinker": "jose-carlos-mariategui",
+      "key": true
+    },
+    {
+      "thinker": "kwame-nkrumah",
+      "key": false
+    },
+    {
+      "thinker": "enrique-dussel",
+      "key": false
     }
   ],
   "ledTo": [

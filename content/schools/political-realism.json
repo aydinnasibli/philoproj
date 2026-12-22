@@ -1,0 +1,58 @@
+{
+  "slug": "political-realism",
+  "title": "Political Realism",
+  "status": "published",
+  "eraRange": "c. 400 BC – present",
+  "startYear": -400,
+  "tagline": "Politics as it is, not as we wish it were",
+  "networkX": null,
+  "networkY": null,
+  "members": [
+    {
+      "thinker": "machiavelli",
+      "key": true
+    },
+    {
+      "thinker": "hobbes",
+      "key": true
+    },
+    {
+      "thinker": "kautilya",
+      "key": true
+    },
+    {
+      "thinker": "han-feizi",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Study how people do behave before saying how they should.",
+    "Politics is shaped by conflict, interest and fear.",
+    "Order comes first: without it, no other good is safe.",
+    "The duties of a ruler may differ from those of a private person."
+  ],
+  "description": [
+    "Political realism is the tradition that asks us to look at politics as it is. Its writers hold that conflict, interest and the need for security are permanent features of public life, and that good intentions which ignore them do harm. The name is modern. It is used today for a theory of international relations and for a wider way of thinking about power.",
+    "Thinkers who are grouped together here never formed a school, and most never heard of one another. Kautilya in India, Han Feizi in China, Thucydides in Greece and Machiavelli in Italy reached comparable conclusions in different worlds, usually at times when many states were fighting to survive.",
+    "## Thucydides: the strong and the weak",
+    "The Athenian general Thucydides wrote his history of the war between Athens and Sparta in the late fifth century BC. States act, one of his speakers says, from fear, honour and interest. In the most famous scene, Athenian envoys tell the people of the small island of Melos that justice is a question between equals in power, while \"the strong do what they can and the weak suffer what they must\". Melos is destroyed. Soon afterwards Athens sets out on the campaign in Sicily that ruins it. Readers still disagree about whether Thucydides was stating the lesson or showing its price.",
+    "## Kautilya: the circle of states",
+    "The Arthashastra, a Sanskrit handbook of government credited to Kautilya, was probably put together in the first centuries AD from older material. It advises a king who wants to extend his power. His neighbour is his natural enemy, and his enemy's neighbour his natural friend. It lists six kinds of foreign policy, from peace to war, and explains the use of spies in detail. It also says that the king's happiness lies in the happiness of his subjects, since a poor and angry people is a danger to him.",
+    "## Han Feizi: do not wait for a sage",
+    "Han Feizi (died 233 BC) lived in the last years of the Warring States period in China. Confucians wanted government by good people. He replied that good people are rare, and that a state needs methods which work with ordinary ones: public laws, certain rewards and punishments, and careful control of officials. The state of Qin, which used such methods, conquered all the others, and its dynasty then fell within about fifteen years.",
+    "## Machiavelli: how to keep a state",
+    "Niccolò Machiavelli wrote The Prince in 1513, after losing his post in Florence and being tortured on suspicion of conspiracy. Many writers, he says, have imagined republics that never existed. A ruler who always acts as he ought, among so many who do not, will come to ruin. He must therefore learn how not to be good, and use this or not as necessity requires.",
+    "This does not make cruelty admirable. Machiavelli criticises a tyrant whose crimes brought him power but not glory. In his longer Discourses on Livy he prefers republics, and argues that the open quarrels between nobles and people kept Rome free.",
+    "## Hobbes: fear and the sovereign",
+    "Thomas Hobbes published Leviathan in 1651, after years of civil war in England. Without a power to keep them all in awe, he argued, people live in a condition of war, and life is \"solitary, poor, nasty, brutish, and short\". It is reasonable for them to give up their right to govern themselves to a sovereign who can protect them. Between states there is no such power, so kings stand facing one another \"in the state and posture of gladiators\", with their weapons pointing.",
+    "## Realism in the twentieth century",
+    "As the League of Nations failed in the 1930s, and after the war that followed, writers such as E. H. Carr and Hans Morgenthau criticised the hope that law and good will could replace the balance of power. Reinhold Niebuhr gave the argument a Christian form: groups are more selfish than individuals, and those who deny this are easily fooled. Kenneth Waltz later argued that war comes less from human nature than from a world without a common government. Morgenthau and Niebuhr both opposed the American war in Vietnam, and Morgenthau argued that it served no national interest.",
+    "## Is realism immoral?",
+    "Critics say that it dresses up selfishness as wisdom, and that by treating conflict as natural it helps to keep it going. Realists give two answers. Some say that morality applies differently to those who are responsible for others: a leader who keeps his hands clean while his people are killed has not acted well. Others say that realism is itself a moral warning against crusades. Max Weber distinguished an ethic of conviction, which looks to pure intentions, from an ethic of responsibility, which answers for the results.",
+    "There is also the question whether the realists describe facts at all. States do cooperate, keep treaties and abolish old practices such as the slave trade. Interests themselves change with what people come to believe.",
+    "## Realism today",
+    "In political philosophy Bernard Williams and Raymond Geuss have urged colleagues to start from power, history and conflict instead of from ideal justice. The first question of politics, Williams said, is how to secure order, protection, safety, trust and the conditions of cooperation.",
+    "A good place to start is chapters 15 to 18 of The Prince."
+  ]
+}

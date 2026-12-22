@@ -8,11 +8,11 @@
   "coreBranch": "Ethics",
   "hookQuote": "I have Lais, not she me; and it is not abstinence from pleasures that is best, but mastery over them without ever being worsted.",
   "shortSummary": "A Greek from Cyrene in North Africa who joined Socrates’ circle in Athens and was the first Socratic to make pleasure central to the good life. He founded the Cyrenaic school, which his daughter Arete and grandson turned into the first systematic hedonism.",
-  "avatarUrl": "/media/portraits/aristippus-3UN6DuzpznvW09hLto12BKDKwq7aB2.jpg",
+  "avatarUrl": "/media/portraits/aristippus-kv3iLFXiBPwuuyPoDTbD5655qOtYos.jpg",
   "portraitCredit": {
-    "author": "Gottlieb Friedrich Riegel",
+    "author": "Unknown",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Aristippus.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Aristippus_in_Thomas_Stanley_History_of_Philosophy.jpg"
   },
   "networkX": 24.3333,
   "networkY": 52,
@@ -46,6 +46,18 @@
   ],
   "importantWorks": [
     {
+      "title": "Xenophon’s Memorabilia (as a source)",
+      "year": -370,
+      "synopsis": "The fullest early portrait of Aristippus, written by another of Socrates’ companions. In Book II Socrates asks whether he would rather be fit to rule or to be ruled. He wants neither, but a middle road through freedom, and Socrates answers with the tale of Heracles choosing between Virtue and Vice.",
+      "url": "https://www.gutenberg.org/ebooks/1177"
+    },
+    {
+      "title": "Diogenes Laertius, Lives of the Eminent Philosophers, Book II (as a source)",
+      "year": 230,
+      "synopsis": "The main collection of stories and sayings about Aristippus, put together more than five centuries after his death from sources of uneven worth. It also lists the books credited to him and sets out the later Cyrenaic doctrine of pleasure and pain, which may owe more to his grandson than to him.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
+    },
+    {
       "title": "History of Libya",
       "year": 0,
       "synopsis": "A history of his native region in three books which, according to Diogenes Laertius, Aristippus sent to Dionysius of Syracuse. It is lost, and nothing of its contents is known."
@@ -56,19 +68,9 @@
       "synopsis": "A collection of twenty-five dialogues, some in Attic and some in Doric Greek, listed by Diogenes Laertius. All are lost, and only their titles, several of them addressed to individuals, survive."
     },
     {
-      "title": "Essays",
-      "year": 0,
-      "synopsis": "Six books of essays that some ancient authorities credited to him, while Sosicrates of Rhodes held that he wrote nothing at all. Nothing survives, so its authenticity cannot be judged."
-    },
-    {
       "title": "Occasional Writings",
       "year": 0,
       "synopsis": "Three books of chreiai — short anecdotes ending in a pointed saying — attributed to him by Sotion and Panaetius. The work is lost, but the form fits the many witty replies that later writers ascribed to him."
-    },
-    {
-      "title": "On Fortune",
-      "year": 0,
-      "synopsis": "A treatise listed among his works by Sotion and Panaetius. It is lost, and its contents are unknown."
     }
   ]
 }

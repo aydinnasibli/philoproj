@@ -1,0 +1,35 @@
+{
+  "slug": "groundwork",
+  "thinker": "kant",
+  "title": "Fundamental Principles of the Metaphysic of Morals",
+  "translator": "Thomas Kingsmill Abbott",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/5682",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Preface"
+    },
+    {
+      "part": "",
+      "title": "First Section—Transition from the Common Rational Knowledge of Morality to the Philosophical"
+    },
+    {
+      "part": "",
+      "title": "Second Section—Transition from Popular Moral Philosophy to the Metaphysic of Morals (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Second Section—Transition from Popular Moral Philosophy to the Metaphysic of Morals (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Third Section—Transition from the Metaphysic of Morals to the Critique of Pure Practical Reason"
+    },
+    {
+      "part": "",
+      "title": "Concluding Remark"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "samkhya",
+  "title": "Samkhya",
+  "status": "published",
+  "eraRange": "c. 200 BC – AD 1600",
+  "startYear": -200,
+  "tagline": "One of India's oldest systems: many conscious selves and one evolving nature.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q164828",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Samkhya",
+  "members": [
+    {
+      "thinker": "ishvarakrishna",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "yoga-philosophy"
+  ],
+  "coreIdeas": [
+    "Reality consists of two independent principles: purusha, the conscious self, and prakriti, unconscious nature.",
+    "There are many selves, and each is a pure witness that neither acts nor changes.",
+    "All of nature, including the mind, is made of three strands: sattva (clarity), rajas (energy) and tamas (inertia).",
+    "An effect already exists in its cause, so the world unfolds from nature and is not created out of nothing.",
+    "Suffering ends when a person clearly sees the difference between the self and everything that belongs to nature."
+  ],
+  "description": [
+    "Samkhya is one of the oldest schools of Indian philosophy. It explains the world through two principles that never turn into each other: purusha, the conscious self, and prakriti, the unconscious nature from which bodies, senses and even thoughts develop. People suffer because they confuse the two, and they become free by telling them apart.",
+    "The classical statement of the system is the Samkhyakarika, about seventy verses written by Ishvarakrishna in roughly the fourth or early fifth century AD. The school had no need of a creator God. Its account of nature and mind passed into Yoga, Vedanta and Indian medicine, and an earlier form of it appears in the Bhagavad Gita, so its terms are familiar to many people who have never heard its name.",
+    "## Where did Samkhya come from?",
+    "The word is connected with number and reckoning, and suits a philosophy that explains things by listing their basic parts. Tradition names the sage Kapila as founder, followed by his pupil Asuri and by Panchashikha. Nothing historical is known about Kapila, and his date cannot be fixed.",
+    "Ideas of this kind appear earlier than any surviving textbook. The Katha and Shvetashvatara Upanishads speak of an unmanifest nature and of the self beyond it. The Mahabharata describes several versions of Samkhya, and the poet Ashvaghosha says that the future Buddha studied something like it before his awakening. These early forms differ from one another. The starting date given on this page is therefore a rough marker for a tradition that took shape gradually. A larger work, the Shashtitantra or \"Sixty Topics\", is lost.",
+    "## Purusha and prakriti",
+    "Prakriti is one, active and without awareness. It is the material of everything that can be an object: rocks and rivers, but also moods, memories and decisions. Purusha is aware and does nothing at all. It is the light in which the activity of the mind is seen.",
+    "This differs from the dualism of Descartes, for whom thinking belongs to the soul and extension to matter. In Samkhya, thinking falls on nature's side of the line. A thought is a very fine material process. What the self contributes is consciousness alone.",
+    "The school offers reasons for believing in such a self. Things put together from parts serve someone else: a bed exists for the person who sleeps in it. Body and mind are put together from parts, so they too must serve something beyond themselves. Selves must also be many, since people are born, die and act at different times.",
+    "## The three gunas",
+    "Nature has three strands, called gunas. Sattva is light and clear. Rajas is mobile and stimulating. Tamas is heavy and covers things over. Every object contains all three in some proportion, and none can be found alone. The verses compare them to a lamp, where wick, oil and flame are quite different and still work together to give light.",
+    "The gunas explain character as well as matter. A calm and lucid mind has more sattva, a restless one more rajas, a dull one more tamas. The scheme is still used in India to describe foods and temperaments.",
+    "## How the world unfolds: the 25 principles",
+    "At first the three strands are in balance and nothing appears. When the balance is disturbed in the presence of the selves, development begins. Intellect comes first, then the sense of being an \"I\". From this arise the mind, five powers of sensing, five powers of acting such as speaking and grasping, and five subtle elements. The subtle elements produce the five gross ones: space, air, fire, water and earth. With prakriti itself and purusha, that makes twenty-five.",
+    "The order is surprising, because mind comes before matter in the everyday sense. Some interpreters read it as the history of the universe. Others see an analysis of experience, moving from the bare capacity to judge down to the solid things that are judged.",
+    "## Does the effect exist in the cause?",
+    "Samkhya answers yes. If a pot were not already present in the clay in some form, it would come from nothing, and then anything might come from anything. But oil is pressed from sesame seeds and never from sand. Causing something is therefore a matter of making visible what was hidden.",
+    "Nyaya philosophers disagreed. If the pot already existed, they said, the potter would have nothing to do, and we could carry water in a lump of clay. They held that the pot is a new whole. Samkhya replied that what is new is the arrangement and not the stuff.",
+    "## Is Samkhya atheistic?",
+    "The Samkhyakarika never mentions a creator, and its commentators argue that none is needed. Nature produces the world for the benefit of the selves without knowing what it does, as milk flows for the calf. The later Samkhya Sutra says that the existence of a Lord cannot be proved. The school accepted gods as long-lived beings within nature, and it treated the testimony of the Vedas as a source of knowledge, though it thought that sacrifice brought only temporary rewards.",
+    "The related Yoga school of Patanjali accepted most of this picture and added a Lord, a special self never touched by suffering. Tradition pairs the two: Samkhya gives the theory, Yoga the training.",
+    "## How does a person become free?",
+    "Bondage is a mistake about identity. The self seems to grow old, to desire and to fail, though all of that happens in nature. When the intellect becomes clear enough, it recognises \"I am not this\". Nature then withdraws from that self like a dancer who has finished her performance. Life in the body continues for a while, as a potter's wheel goes on turning after the last push. What follows is kaivalya, the state of being alone. It is described as release from pain, and not as union with God or with other selves.",
+    "## Criticisms and replies",
+    "The hardest question is how the two principles can have anything to do with each other. If the self is entirely passive, it cannot look, and it cannot be deceived. If nature is entirely blind, it cannot act for a purpose. Shankara, writing for Advaita Vedanta, added that a mindless cause could never have planned so orderly a world. The verses answer with the lame man who can see and the blind man who can walk, but both of those men have minds of their own.",
+    "Later commentators explained that the self is reflected in the intellect as a face is in a mirror, so that the intellect only seems conscious and the self only seems to act. They disagreed about whether the reflection goes one way or both.",
+    "## What remains influential or disputed",
+    "As a separate school Samkhya faded, though Vijnanabhikshu revived it in the sixteenth century by blending it with Vedanta. Its ideas had already become common property. Philosophers of mind now find interest in its claim that thinking can be a material process while consciousness is something else. Whether that claim solves a problem or only names it is still open to argument.",
+    "A good place to start reading is the Samkhyakarika itself, in Gerald Larson's Classical Samkhya, which gives a translation with a careful history of the school."
+  ]
+}

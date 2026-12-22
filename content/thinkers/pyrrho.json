@@ -8,7 +8,12 @@
   "coreBranch": "Epistemology",
   "hookQuote": "It is not easy entirely to strip oneself of human weakness.",
   "shortSummary": "A Greek philosopher from Elis who travelled to India with Alexander the Great’s army and taught that, since nothing can be firmly decided, we should hold no opinions and so live untroubled. He wrote nothing, but gave his name to Pyrrhonism, the most radical form of ancient scepticism.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/pyrrho-AA8UYH14L1bBgBW6A65EBCJ8fqF4eQ.jpg",
+  "portraitCredit": {
+    "author": "Girolamo Olgiati",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyrrho_Heliensis_-_Illustrium_philosophorum_et_sapientum_effigies_ab_eorum_numistatibus_extractae.png"
+  },
   "networkX": 31.6667,
   "networkY": 52,
   "wikidataId": "Q192313",

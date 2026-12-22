@@ -18,11 +18,20 @@
   "networkY": 58,
   "wikidataId": "Q131805",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Dewey",
-  "taught": [],
+  "taught": [
+    {
+      "thinker": "ambedkar",
+      "strength": "strong"
+    }
+  ],
   "influenced": [
     {
       "thinker": "quine",
       "strength": "weak"
+    },
+    {
+      "thinker": "kwasi-wiredu",
+      "strength": "medium"
     }
   ],
   "keyTakeaways": [
@@ -46,25 +55,44 @@
   ],
   "importantWorks": [
     {
+      "title": "The School and Society",
+      "year": 1899,
+      "synopsis": "Lectures given while Dewey was running his experimental school in Chicago. A school should be a small community where children learn by working together, not a place for sitting still and listening.",
+      "excerpt": "What the best and wisest parent wants for his own child, that must the community want for all of its children. Any other ideal for our schools is narrow and unlovely; acted upon, it destroys our democracy.",
+      "url": "https://www.gutenberg.org/ebooks/53910",
+      "text": "school-and-society"
+    },
+    {
+      "title": "How We Think",
+      "year": 1910,
+      "synopsis": "Written for teachers. Thinking begins with a real difficulty, moves to a guess, and tests the guess before accepting it; good schooling trains the habit of holding back judgement while the inquiry goes on.",
+      "excerpt": "To maintain the state of doubt and to carry on systematic and protracted inquiry—these are the essentials of thinking.",
+      "url": "https://www.gutenberg.org/ebooks/37423",
+      "text": "how-we-think"
+    },
+    {
       "title": "Democracy and Education",
       "year": 1916,
       "synopsis": "Subtitled An Introduction to the Philosophy of Education. Society exists through communication, education is the reconstruction of experience, and democracy is a shared way of life; the book criticises the dualisms of mind and body, work and leisure, theory and practice that shaped traditional schooling. Dewey later called it the fullest statement of his philosophy for many years.",
       "url": "https://www.gutenberg.org/ebooks/852",
-      "excerpt": "Society not only continues to exist by transmission, by communication, but it may fairly be said to exist in transmission, in communication. There is more than a verbal tie between the words common, community, and communication. Men live in a community in virtue of the things which they have in common; and communication is the way in which they come to possess things in common. What they must have in common in order to form a community or society are aims, beliefs, aspirations, knowledge—a common understanding—like-mindedness as the sociologists say."
+      "excerpt": "Society not only continues to exist by transmission, by communication, but it may fairly be said to exist in transmission, in communication. There is more than a verbal tie between the words common, community, and communication. Men live in a community in virtue of the things which they have in common; and communication is the way in which they come to possess things in common. What they must have in common in order to form a community or society are aims, beliefs, aspirations, knowledge—a common understanding—like-mindedness as the sociologists say.",
+      "text": "democracy-and-education"
     },
     {
       "title": "Reconstruction in Philosophy",
       "year": 1920,
       "synopsis": "Lectures given at Tokyo Imperial University in 1919. Traditional philosophy sought a fixed reality behind change; Dewey proposes instead that ideas are instruments for solving problems, tested by their consequences, and that growth, not a fixed end, is the aim of moral life.",
       "url": "https://www.gutenberg.org/ebooks/40089",
-      "excerpt": "If ideas, meanings, conceptions, notions, theories, systems are instrumental to an active reorganization of the given environment, to a removal of some specific trouble and perplexity, then the test of their validity and value lies in accomplishing this work. If they succeed in their office, they are reliable, sound, valid, good, true. If they fail to clear up confusion, to eliminate defects, if they increase confusion, uncertainty and evil when they are acted upon, then are they false."
+      "excerpt": "If ideas, meanings, conceptions, notions, theories, systems are instrumental to an active reorganization of the given environment, to a removal of some specific trouble and perplexity, then the test of their validity and value lies in accomplishing this work. If they succeed in their office, they are reliable, sound, valid, good, true. If they fail to clear up confusion, to eliminate defects, if they increase confusion, uncertainty and evil when they are acted upon, then are they false.",
+      "text": "reconstruction-in-philosophy"
     },
     {
       "title": "Human Nature and Conduct",
       "year": 1922,
       "synopsis": "Subtitled An Introduction to Social Psychology. Conduct is shaped by habit, impulse and intelligence; habits are social, and morality is the intelligent reshaping of them rather than obedience to fixed rules or ends. It contains his account of deliberation as imaginative rehearsal of possible actions.",
       "url": "https://www.gutenberg.org/ebooks/41386",
-      "excerpt": "The word habit may seem twisted somewhat from its customary use when employed as we have been using it. But we need a word to express that kind of human activity which is influenced by prior activity and in that sense acquired; which contains within itself a certain ordering or systematization of minor elements of action; which is projective, dynamic in quality, ready for overt manifestation; and which is operative in some subdued subordinate form even when not obviously dominating activity."
+      "excerpt": "The word habit may seem twisted somewhat from its customary use when employed as we have been using it. But we need a word to express that kind of human activity which is influenced by prior activity and in that sense acquired; which contains within itself a certain ordering or systematization of minor elements of action; which is projective, dynamic in quality, ready for overt manifestation; and which is operative in some subdued subordinate form even when not obviously dominating activity.",
+      "text": "human-nature-and-conduct"
     },
     {
       "title": "Experience and Nature",

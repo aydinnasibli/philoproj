@@ -1,0 +1,78 @@
+{
+  "slug": "dharmakirti",
+  "name": "Dharmakirti",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 600,
+  "deathYear": 660,
+  "coreBranch": "Epistemology",
+  "hookQuote": "All successful human action is preceded by right knowledge.",
+  "shortSummary": "Dharmakirti was the Buddhist philosopher who, building on Dignaga, gave Indian Buddhism its most influential theory of knowledge. He held that only what has causal power is real, that everything real is momentary, and that sound inference depends on natural connections between things.",
+  "avatarUrl": "/media/portraits/dharmakirti-tr6v4BvnAX8KBIGEm1iPsjVKiPzBpP.jpg",
+  "portraitCredit": {
+    "author": "Unknown (Cleveland Museum of Art)",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tibet,_c._15th-16th_century_-_Portrait_of_Dharmakirti_-_2010.474_-_Cleveland_Museum_of_Art.tif"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q457990",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharmakirti",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "abhinavagupta",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Knowledge is what makes action succeed. A thirsty person who takes a mirage for water walks towards nothing. A right cognition is one that does not mislead, because the thing it points to can do what we expect of it.",
+    "To be real is to have effects. A fire that burns is real, and an imagined fire that warms nobody is not. This test lets Dharmakirti deny reality to God, eternal souls and universals, which in his view never do anything.",
+    "Whatever exists is momentary. A thing that never changed could not produce first one effect and then another, since nothing in it would be different. If real things are always producing effects, they must be new at every moment.",
+    "Perception gives the bare particular. It is free of conceptual construction and free of error. Naming, classing and comparing come afterwards. They are useful, but the general features they deal in are made by the mind.",
+    "Inference needs a natural connection. Smoke proves fire because smoke is produced by fire. Being an oak proves being a tree because to be the first is to be the second. Mere repeated observation of two things together is not enough.",
+    "Shared words need no shared essence. We call many things trees because each differs from what does not have certain effects. The similarity lies in how we sort them for our purposes. No extra object called ‘treeness’ is present in all of them.",
+    "Caste is not a fact of nature. Those who defended it treated the classes as real kinds, like species. Dharmakirti denied that universals exist and denied this one too, along with the claim that birth or bathing makes a person pure.",
+    "Scripture comes last. Perception and inference settle what can be settled. Only on matters that neither can reach may one turn to a text, and then only if the text has stood up to examination elsewhere. Even so, it gives no certainty."
+  ],
+  "biography": [
+    "The dates of Dharmakirti’s life are still argued over. The usual estimate, about 600 to 660, rests largely on the silence of one Chinese pilgrim and the report of another. Some scholars now prefer the middle of the sixth century. Tibetan histories say that he was born in south India and went to the monastery of Nalanda in the north. They also portray him as brilliant, proud and hard to get on with. In verses at the start of his longest work he complains that most people lack the ability or the wish to understand good arguments, and expects his book to be ignored.",
+    "He wrote as an interpreter of Dignaga, who had reduced the means of knowledge to two, perception and inference. Seven works by Dharmakirti are known. The longest, the Pramanavarttika, presents itself as a commentary on Dignaga’s Compendium, but it changes a good deal. Shorter books condense the theory or treat a single question such as debate, the logical reason, relations or the existence of other minds. So thoroughly did they replace Dignaga’s own writings that later opponents of Buddhist logic usually had Dharmakirti in view.",
+    "His starting point is practical. Right knowledge matters because we act on it. What we want from fire is heat and cooking, and only a particular fire can supply them. The idea of fire in general cooks nothing. From this he draws a test of reality: what is real is what can produce an effect. Perception puts us in touch with such particulars. Thinking sorts them under general ideas that do not match anything in the world exactly, though they can still guide us to the right place, as when smoke leads us to a fire we have not seen.",
+    "The same test yields his argument for impermanence. Imagine something permanent and unchanging that causes many things. It ought to produce all of them at once, because nothing in it is waiting to be added. If it produces them one after another, then it has altered. An opponent may say that new helping conditions arrive from outside. In that case, the Buddhist replies, either the conditions change the thing or they do the work themselves. Existing and being momentary therefore go together. The argument tells against an eternal self and an eternal God, whom he also criticises directly.",
+    "Dignaga had asked that a reason should be found in similar cases and never in dissimilar ones. But nobody can inspect every case. Dharmakirti’s answer is that a reason is reliable only when it is bound by nature to what it proves. There are two such ties. One is causation: smoke comes from fire. The other is identity: an oak is a tree, or, in his own example, a shimshapa is a tree. He adds a third kind of reason for absences, as when we conclude that there is no pot on the table because one would be seen if it were there. How we ever learn that a causal tie holds remained a difficulty for his critics.",
+    "Words were a further battleground. If only particulars are real, one word cannot name a nature shared by many things. Dharmakirti developed Dignaga’s theory of exclusion and gave it a causal basis. Different herbs may each bring down a fever without sharing any extra entity, and we class them together because of what they do. He turned this against caste, since the Sanskrit word for a universal, jati, is also a word for caste. Mimamsa and Nyaya philosophers answered that ordinary perception already shows common natures, and that without them the use of words would be a mystery.",
+    "His philosophy had a religious purpose. The second chapter of the Pramanavarttika argues that the Buddha can be trusted because long practice of compassion led him to find and teach the way out of suffering. It defends rebirth against materialists, who said that mind comes from the body. Elsewhere Dharmakirti argues that an object is never found apart from the awareness of it, which leads towards the view that only mind exists. Scholars disagree about how firmly he held this. Much of his logic was written so that it would work whether or not there are external things.",
+    "Later Buddhists in India, among them Dharmottara, Shantarakshita and Kamalashila, wrote within the framework he had made. Nyaya authors such as Udayana sharpened their own theories against it, and Abhinavagupta’s Shaiva school in Kashmir took over much of his analysis of awareness while rejecting its Buddhist conclusions. None of his books was translated into Chinese in the medieval period. In Tibet they became, and remain, a central part of monastic study, where debate on the Pramanavarttika is a regular exercise. Modern philosophers discuss him alongside empiricists and nominalists in the European tradition."
+  ],
+  "importantWorks": [
+    {
+      "title": "Pramanavarttika (Commentary on Valid Cognition)",
+      "year": 0,
+      "synopsis": "His longest work, in four chapters of verse, with his own prose commentary on the chapter about inference. The other chapters deal with the authority of the Buddha, perception, and proof for others. It contains his attacks on the Veda, on caste and on belief in a creator, and it is the main text studied in Tibet."
+    },
+    {
+      "title": "Nyayabindu (Drop of Reasoning)",
+      "year": 0,
+      "synopsis": "A brief summary of his theory of knowledge in three chapters: perception, inference for oneself and inference for others. The excerpt joins sutras 1 to 4, 12, 14 and 15 of the first chapter, without the commentary between them, in Theodore Stcherbatsky’s translation from Buddhist Logic, volume 2 (1930). The words in brackets are the translator’s.",
+      "excerpt": "All successful human action is preceded by right knowledge. Therefore this (knowledge will be here) investigated. Right knowledge is twofold. Direct and indirect (perceptive and inferential). Direct knowledge means here neither construction (judgment) nor illusion. … Its object is the (extreme) particular. … That alone (which is unique) represents ultimate reality. Because the essence of reality is just efficiency.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.126229"
+    },
+    {
+      "title": "Pramanavinishchaya (Ascertainment of Valid Cognition)",
+      "year": 0,
+      "synopsis": "A middle-length treatise in verse and prose that covers perception, inference and proof. It reworks much of the Pramanavarttika in a more orderly form and contains the first developed version of the argument that whatever exists is momentary. Long known only from its Tibetan translation, it has now been published in Sanskrit from manuscripts kept in Tibet."
+    },
+    {
+      "title": "Vadanyaya (Logic of Debate)",
+      "year": 0,
+      "synopsis": "A treatise on when a debater should be judged to have lost. Dharmakirti cuts down the long list of grounds for defeat found in the Nyaya Sutra. In essence, he says, a speaker fails by not proving the thesis, and an opponent fails by not showing a real fault. It also argues that permanent things could cause nothing."
+    },
+    {
+      "title": "Santanantarasiddhi (Proof of Other Minds)",
+      "year": 0,
+      "synopsis": "A short work asking whether someone who thinks that only mind exists can still believe in other people. Dharmakirti answers that such a person can use the same reasoning as everyone else. We see speech and movement like our own, know that ours are caused by intention, and infer another mind behind theirs."
+    }
+  ]
+}

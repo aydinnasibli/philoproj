@@ -1,0 +1,80 @@
+{
+  "slug": "buddhist-philosophy-from-india-to-japan",
+  "title": "Buddhist Philosophy: From India to Japan",
+  "status": "published",
+  "description": "If there is no lasting self, what are we, and what is everything else? Follow one question for twenty-five centuries, from the Buddha’s first followers through the logicians of India to the monks of China, Korea and Japan.",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 80,
+  "tags": [
+    "Buddhism",
+    "Metaphysics",
+    "Asia"
+  ],
+  "steps": [
+    {
+      "type": "philosopher",
+      "thinker": "buddha",
+      "title": "No self to be found",
+      "description": "The Buddha looks for a lasting self in body, feelings, perceptions, habits and awareness, and finds none. Notice why he thinks this is good news: clinging to a self is what makes us suffer."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "nagarjuna",
+      "title": "Empty, not nothing",
+      "description": "Nagarjuna says that everything is empty. He does not mean that nothing exists. He means that nothing exists by itself, apart from its causes, its parts and the way we think of it."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "vasubandhu",
+      "title": "Only appearance?",
+      "description": "In dreams we see things that are not there. Vasubandhu asks how we know that waking life is different, and what is left of the idea of a world outside the mind."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "dharmakirti",
+      "title": "What is real makes a difference",
+      "description": "Dharmakirti gives Buddhism a theory of knowledge that could stand up in debate with any school. To be real, he says, is to have effects. What has effects must change, he argues, so nothing real lasts for more than a moment."
+    },
+    {
+      "type": "reading",
+      "title": "One tradition, many languages",
+      "description": "How Buddhist philosophy crossed Asia, and what happened to it on the way.",
+      "content": [
+        "Buddhism reached China in about the first century AD, along the trade routes of Central Asia. It arrived in a country with a philosophy of its own, and the first difficulty was words. How should emptiness, nirvana or karma be put into Chinese? Early translators sometimes used terms that Daoists had made familiar, such as ‘non-being’. Around 400 the monk Kumarajiva, working with a large team at Chang’an, produced versions of Nagarjuna and of many scriptures that are still read.",
+        "With the texts came a puzzle. All of them claimed to give the Buddha’s teaching, and they did not agree. Some said that there is no self. Others said that every being has the Buddha-nature, which can sound like a self after all. Chinese schools dealt with this by ranking the scriptures: the Buddha had taught different things to different listeners, and one text, usually the school’s own favourite, held the full truth. Fazang drew up a scheme of this kind. Wonhyo, in Korea, objected to rankings that set one scripture above the rest.",
+        "Emphasis changed as well. Indian philosophers had defended Buddhist claims by formal argument against rivals who did not share them. Their Chinese readers were less interested in this logic, although it was studied for a time, and more in how the ordinary world and awakening fit together. Fazang’s answer is that each thing holds every other. The Chan teachers’ answer is that awakening is not somewhere else, so one should look at one’s own mind here and now.",
+        "Korean and Japanese monks travelled to China to study, wrote in Chinese, and carried books home. They were not simply pupils. Wonhyo never went to China, yet Fazang himself made use of one of his commentaries, so ideas moved in both directions. In India, meanwhile, the great monasteries of the north-east were destroyed or abandoned in the decades around 1200, the year in which Dōgen was born. Much Indian Buddhist philosophy survives only because it had been translated into Chinese and Tibetan."
+      ]
+    },
+    {
+      "type": "philosopher",
+      "thinker": "fazang",
+      "title": "The golden lion",
+      "description": "To explain his philosophy to Empress Wu, Fazang is said to have pointed at a golden lion in the palace. The gold and the lion are not two things. From there he goes on to a universe in which each part contains the whole."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "wonhyo",
+      "title": "Ending the quarrel",
+      "description": "Wonhyo compares rival schools to the blind men who each touched one part of an elephant. Ask yourself whether his method really reconciles them, or whether some disagreements cannot be harmonised."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "huineng",
+      "title": "Nothing to polish",
+      "description": "One verse compares the mind to a mirror that must be kept clean. The answer credited to Huineng asks where the dust could settle. Read him also for what historians now say about the making of his legend."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "dogen",
+      "title": "Practice is awakening",
+      "description": "If all beings are awakened already, why practise? The question troubled Dōgen as a young monk. His answer is that sitting in meditation is not a way of getting somewhere. It is what awakening looks like."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "nishitani-keiji",
+      "title": "Emptiness after Nietzsche",
+      "description": "Nishitani had read Nietzsche and studied in Germany when Heidegger was teaching there. He brings the old idea of emptiness to a modern trouble, the suspicion that nothing matters, and says that the way out leads through it."
+    }
+  ]
+}

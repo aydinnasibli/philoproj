@@ -85,35 +85,48 @@
       "year": 1890,
       "synopsis": "Twelve years in the writing, a two-volume survey of psychology as a natural science that mixes physiology, introspection and philosophy. Its chapters on habit, the stream of thought, the self, attention and emotion became classics.",
       "url": "https://www.gutenberg.org/ebooks/57628",
-      "excerpt": "Consciousness, then, does not appear to itself chopped up in bits. Such words as ‘chain’ or ‘train’ do not describe it fitly as it presents itself in the first instance. It is nothing jointed; it flows. A ‘river’ or a ‘stream’ are the metaphors by which it is most naturally described. In talking of it hereafter, let us call it the stream of thought, of consciousness, or of subjective life."
+      "excerpt": "Consciousness, then, does not appear to itself chopped up in bits. Such words as ‘chain’ or ‘train’ do not describe it fitly as it presents itself in the first instance. It is nothing jointed; it flows. A ‘river’ or a ‘stream’ are the metaphors by which it is most naturally described. In talking of it hereafter, let us call it the stream of thought, of consciousness, or of subjective life.",
+      "text": "principles-of-psychology"
     },
     {
       "title": "The Will to Believe and Other Essays in Popular Philosophy",
       "year": 1897,
       "synopsis": "A collection of lectures and essays, including ‘Is Life Worth Living?’ and ‘The Dilemma of Determinism’. The title essay defends the right to adopt a belief, especially a religious one, when the choice is genuine and evidence cannot decide it.",
       "url": "https://www.gutenberg.org/ebooks/26659",
-      "excerpt": "The thesis I defend is, briefly stated, this: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds; for to say, under such circumstances, ‘Do not decide, but leave the question open,’ is itself a passional decision,—just like deciding yes or no,—and is attended with the same risk of losing the truth."
+      "excerpt": "The thesis I defend is, briefly stated, this: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds; for to say, under such circumstances, ‘Do not decide, but leave the question open,’ is itself a passional decision,—just like deciding yes or no,—and is attended with the same risk of losing the truth.",
+      "text": "will-to-believe"
+    },
+    {
+      "title": "Talks to Teachers on Psychology",
+      "year": 1899,
+      "synopsis": "The Principles of Psychology turned into plain talks for schoolteachers, on habit, attention, memory and will. Three talks to students follow, among them “On a Certain Blindness in Human Beings”.",
+      "excerpt": "Psychology is a science, and teaching is an art; and sciences never generate arts directly out of themselves.",
+      "url": "https://www.gutenberg.org/ebooks/16287",
+      "text": "talks-to-teachers"
     },
     {
       "title": "The Varieties of Religious Experience",
       "year": 1902,
       "synopsis": "The Gifford Lectures delivered at Edinburgh in 1901–02: a study of conversion, saintliness and mysticism from first-hand accounts. It judges religion by its fruits in life and concludes cautiously that religious experience points to a ‘more’ continuous with the self.",
       "url": "https://www.gutenberg.org/ebooks/621",
-      "excerpt": "Religion, therefore, as I now ask you arbitrarily to take it, shall mean for us the feelings, acts, and experiences of individual men in their solitude, so far as they apprehend themselves to stand in relation to whatever they may consider the divine. Since the relation may be either moral, physical, or ritual, it is evident that out of religion in the sense in which we take it, theologies, philosophies, and ecclesiastical organizations may secondarily grow."
+      "excerpt": "Religion, therefore, as I now ask you arbitrarily to take it, shall mean for us the feelings, acts, and experiences of individual men in their solitude, so far as they apprehend themselves to stand in relation to whatever they may consider the divine. Since the relation may be either moral, physical, or ritual, it is evident that out of religion in the sense in which we take it, theologies, philosophies, and ecclesiastical organizations may secondarily grow.",
+      "text": "varieties-of-religious-experience"
     },
     {
       "title": "Pragmatism",
       "year": 1907,
       "synopsis": "Lectures given at the Lowell Institute in Boston and at Columbia University in 1906–07, subtitled ‘A New Name for Some Old Ways of Thinking’ and dedicated to the memory of John Stuart Mill. It presents pragmatism as a method for settling disputes and as a theory of truth.",
       "url": "https://www.gutenberg.org/ebooks/5116",
-      "excerpt": "The pragmatic method is primarily a method of settling metaphysical disputes that otherwise might be interminable. Is the world one or many? — fated or free? — material or spiritual? — here are notions either of which may or may not hold good of the world; and disputes over such notions are unending. The pragmatic method in such cases is to try to interpret each notion by tracing its respective practical consequences. What difference would it practically make to anyone if this notion rather than that notion were true? If no practical difference whatever can be traced, then the alternatives mean practically the same thing, and all dispute is idle."
+      "excerpt": "The pragmatic method is primarily a method of settling metaphysical disputes that otherwise might be interminable. Is the world one or many? — fated or free? — material or spiritual? — here are notions either of which may or may not hold good of the world; and disputes over such notions are unending. The pragmatic method in such cases is to try to interpret each notion by tracing its respective practical consequences. What difference would it practically make to anyone if this notion rather than that notion were true? If no practical difference whatever can be traced, then the alternatives mean practically the same thing, and all dispute is idle.",
+      "text": "pragmatism"
     },
     {
       "title": "A Pluralistic Universe",
       "year": 1909,
       "synopsis": "The Hibbert Lectures at Manchester College, Oxford, in 1908. James criticises the absolute idealism of Hegel, Royce and Bradley, praises Fechner and Bergson, and argues for a world of many loosely connected parts that is never wholly unified.",
       "url": "https://www.gutenberg.org/ebooks/11984",
-      "excerpt": "Pragmatically interpreted, pluralism or the doctrine that it is many means only that the sundry parts of reality may be externally related. Everything you can think of, however vast or inclusive, has on the pluralistic view a genuinely ‘external’ environment of some sort or amount. Things are ‘with’ one another in many ways, but nothing includes everything, or dominates over everything. The word ‘and’ trails along after every sentence. Something always escapes. ‘Ever not quite’ has to be said of the best attempts made anywhere in the universe at attaining all-inclusiveness."
+      "excerpt": "Pragmatically interpreted, pluralism or the doctrine that it is many means only that the sundry parts of reality may be externally related. Everything you can think of, however vast or inclusive, has on the pluralistic view a genuinely ‘external’ environment of some sort or amount. Things are ‘with’ one another in many ways, but nothing includes everything, or dominates over everything. The word ‘and’ trails along after every sentence. Something always escapes. ‘Ever not quite’ has to be said of the best attempts made anywhere in the universe at attaining all-inclusiveness.",
+      "text": "pluralistic-universe"
     },
     {
       "title": "Essays in Radical Empiricism",

@@ -1,0 +1,27 @@
+{
+  "slug": "meno",
+  "thinker": "plato",
+  "title": "Meno",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1643",
+  "startChapter": 3,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "On the Ideas of Plato"
+    },
+    {
+      "part": "",
+      "title": "Meno (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Meno (2 of 2)"
+    }
+  ]
+}

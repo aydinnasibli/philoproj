@@ -2,9 +2,9 @@
   "slug": "logic-and-language",
   "title": "Logic and Language",
   "status": "published",
-  "description": "Three thinkers who turned philosophy toward logic and language — and founded the analytic tradition — between 1879 and 1953.",
+  "description": "Between 1879 and 1953, three thinkers turned philosophy toward logic and language and set much of the agenda of English-speaking philosophy. Follow Frege, Russell and Wittgenstein, and Wittgenstein’s argument with his younger self.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 45,
   "tags": [
     "Logic",
     "Language",
@@ -15,34 +15,37 @@
       "type": "philosopher",
       "thinker": "frege",
       "title": "A new logic",
-      "description": "Frege invents modern logic and the distinction of sense and reference."
+      "description": "Frege wanted to show that arithmetic is part of logic, and had to invent a better logic to try. Look out for his puzzle: why is it news that the morning star is the evening star, if both names stand for Venus?"
     },
     {
       "type": "philosopher",
       "thinker": "russell",
-      "title": "Analysis",
-      "description": "Russell's paradox, his theory of descriptions, and Principia Mathematica."
+      "title": "The paradox and the king of France",
+      "description": "Russell found a contradiction at the heart of Frege’s system. He also asked how ‘The present King of France is bald’ can mean something when there is no such king. His answer is that the grammar misleads us about the logic."
     },
     {
       "type": "philosopher",
       "thinker": "wittgenstein",
       "title": "Two philosophies",
-      "description": "From the picture theory to meaning as use."
+      "description": "Wittgenstein thought his first book had solved the problems of philosophy, and gave the subject up for most of a decade. Then he came back and took the book apart. Read both halves as one story."
     },
     {
       "type": "reading",
       "title": "From picture to use",
       "description": "Why Wittgenstein turned against his own first book.",
       "content": [
-        "In the Tractatus, Wittgenstein held that a sentence has meaning by picturing a possible fact, and that language has one underlying logical form. Ethics and the meaning of life lie outside what can be said.",
-        "Later he came to think this was a myth. Words are tools used in countless ‘language-games’ — giving orders, telling jokes, praying, describing — and the meaning of a word is, in most cases, its use. Philosophical confusion comes from pulling words out of the practices that give them life."
+        "The Tractatus (1921) starts from a simple thought: a sentence is a picture. A model of a road accident, with toy cars set out on a table, can show how the real cars stood, because its parts are arranged as they were. A sentence does the same with words. It means something if it shows a way things might be, and it is true if things are that way.",
+        "This draws a sharp line. The sentences of science can be pictures of facts. Statements about right and wrong, beauty, God or the meaning of life cannot, so nothing meaningful can be said in them. Wittgenstein did not think such matters were unimportant. He thought they showed themselves and could not be put into words, and the book ends by telling us to be silent about what we cannot speak of.",
+        "In the Philosophical Investigations, published in 1953 after his death, he begins again, with a passage from Augustine on how children learn words and then with a small scene. A builder calls out ‘Slab!’ and his assistant brings one. The word is not picturing anything; it is doing a job. Most words are like that. We use them to give orders, tell jokes, pray, thank, guess and greet, and he called these activities ‘language-games’, to stress that speaking is part of an activity. For a large class of cases, he says, the meaning of a word is its use in the language.",
+        "Try his own example, the word ‘game’. Chess, football, patience, a child throwing a ball at a wall: no one feature is common to them all. They are related as members of a family are, by overlapping likenesses. The demand for an exact definition, which had seemed the mark of clear thinking, turns out in many cases to be a mistake.",
+        "Philosophical problems arise, on this view, when words are taken out of the activities where they work, as when we ask what time ‘is’ as if it were the name of a thing. The cure is to look at how the words are used. The two books disagree about how language works, but they share a conviction: many deep puzzles come from misunderstanding our own language."
       ]
     },
     {
       "type": "school",
       "school": "analytic-philosophy",
       "title": "The analytic tradition",
-      "description": "What these three thinkers started."
+      "description": "What grew out of these three: Moore and common sense, the Vienna Circle, Quine, the Oxford philosophers of ordinary language, and the return of ethics and metaphysics."
     }
   ]
 }

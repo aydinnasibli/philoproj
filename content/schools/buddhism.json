@@ -27,14 +27,39 @@
       "key": true
     },
     {
+      "thinker": "dharmakirti",
+      "key": true
+    },
+    {
+      "thinker": "huineng",
+      "key": false
+    },
+    {
+      "thinker": "fazang",
+      "key": false
+    },
+    {
+      "thinker": "wonhyo",
+      "key": false
+    },
+    {
+      "thinker": "kukai",
+      "key": false
+    },
+    {
       "thinker": "dogen",
       "key": true
+    },
+    {
+      "thinker": "ambedkar",
+      "key": false
     }
   ],
   "ledTo": [
     "advaita-vedanta",
     "madhyamaka",
-    "neo-confucianism"
+    "neo-confucianism",
+    "zen"
   ],
   "coreIdeas": [
     "Life is marked by dukkha, suffering, and craving is its cause.",
@@ -46,9 +71,9 @@
   ],
   "description": [
     "Buddhism is the tradition of thought and practice that began with Siddhartha Gautama, the Buddha or \"awakened one\", who taught in northern India in the fifth century BC. Its central teaching is that suffering comes from craving and from a mistaken belief in a permanent self, and that it can end through a path of ethics, meditation and wisdom.",
-    "As philosophy, Buddhism developed some of the most searching arguments in any tradition about the self, causation, knowledge and the nature of reality, from the Buddha's own discourses through Nagarjuna's emptiness and Vasubandhu's \"consciousness only\" to Dogen's Zen.",
+    "As philosophy, Buddhism developed some of the most searching arguments in any tradition about the self, causation, knowledge and the nature of reality, from the Buddha's own discourses through Nagarjuna's emptiness and Vasubandhu's \"consciousness only\" to Dōgen's Zen.",
     "## Who was the Buddha?",
-    "Siddhartha Gautama was born at Lumbini, in what is now Nepal, into a ruling family of the Shakya clan. His dates are uncertain: tradition gives 563 to 483 BC, while many scholars now place his death around 400 BC. According to the traditional account, he left his comfortable life at twenty-nine after seeing old age, sickness and death, and spent years as a wandering ascetic, nearly starving himself.",
+    "Siddhartha Gautama was born at Lumbini, in what is now Nepal, into a ruling family of the Shakya clan. His dates are uncertain: Theravada tradition puts his death in 544 or 543 BC, older textbooks give 563 to 483 BC, and many scholars now place his death around 400 BC. According to the traditional account, he left his comfortable life at twenty-nine after seeing old age, sickness and death, and spent years as a wandering ascetic, nearly starving himself.",
     "Finding that extreme austerity led nowhere, he took a \"middle way\" between indulgence and self-mortification. Seated beneath a tree at Bodh Gaya, he attained awakening. He gave his first teaching in the Deer Park at Sarnath, near Varanasi, and taught for some forty-five years, founding a community of monks and nuns, before dying at Kushinagar at about eighty.",
     "He wrote nothing. His teachings were memorised, recited and written down centuries later, most fully in the Pali Canon of the Theravada tradition. The Dhammapada, a short collection of verses from that canon, is one of the best-loved introductions.",
     "## What are the Four Noble Truths?",
@@ -69,7 +94,7 @@
     "Vasubandhu, in the fourth or fifth century, first wrote a great summary of Abhidharma thought, then, with his elder brother Asanga, developed the Yogacara school, which held that what we take to be an outside world is constructed within consciousness. Dignaga founded the tradition of Buddhist logic and theory of knowledge, arguing that there are only two sources of knowledge, perception and inference, a line continued by Dharmakirti.",
     "## How Buddhism spread",
     "The emperor Ashoka, in the third century BC, supported Buddhism and sent missions abroad. It travelled along trade routes into Central Asia and reached China around the first century AD, where it met Daoism and Confucianism and produced new schools, above all Chan, known in Japan as Zen. Buddhism reached Tibet from the seventh century, developing the Vajrayana tradition. In India itself it declined and had largely disappeared by the thirteenth century.",
-    "In Japan, Dogen (1200–1253) brought the Soto school of Zen from China. In his Shobogenzo he taught that practice and awakening are one: to sit in meditation, \"just sitting\", is already to express buddha-nature, and he wrote with great originality about time as inseparable from being.",
+    "In Japan, Dōgen (1200–1253) brought the Soto school of Zen from China. In his Shobogenzo he taught that practice and awakening are one: to sit in meditation, \"just sitting\", is already to express buddha-nature, and he wrote with great originality about time as inseparable from being.",
     "## Is Buddhism a religion or a philosophy?",
     "It is both, and the question is partly a Western one. Buddhism has monasteries, rituals and devotion, and most Buddhists in history have been religious practitioners. But it makes no appeal to a creator god, the Buddha asked his followers to test his teaching against experience rather than accept it on authority, and Buddhist thinkers produced rigorous arguments in metaphysics, logic and ethics that philosophers still engage with.",
     "## Buddhism vs Hinduism",

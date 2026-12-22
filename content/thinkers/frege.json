@@ -8,11 +8,11 @@
   "coreBranch": "Logic",
   "hookQuote": "Never ask for the meaning of a word in isolation, but only in the context of a proposition.",
   "shortSummary": "A mathematician at Jena who was little read in his lifetime, Frege created modern logic, tried to show that arithmetic is a branch of logic, and drew the distinction between sense and reference. His work became the starting point of analytic philosophy.",
-  "avatarUrl": "/media/portraits/frege-kVin2YruGIYTAnmWsyn9B40mPanWgN.jpg",
+  "avatarUrl": "/media/portraits/frege-kgvMxNiU2c7iWKaDtWxy5ZJ25qilKZ.jpg",
   "portraitCredit": {
-    "author": "Unknown",
+    "author": "Emil Tesch (1860-1931), German photographer",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Young_frege.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Gottlob_Frege_(Emil_Tesch).png"
   },
   "networkX": 84.22222,
   "networkY": 78,
@@ -71,7 +71,7 @@
     "The Foundations of Arithmetic (1884) argued in plain prose for logicism, the view that arithmetic is a branch of logic and its truths analytic. Frege dismantled the theories that numbers are physical things, mental images or the products of intuition, and argued that a statement of number says something about a concept: ‘Jupiter has four moons’ assigns the number four to the concept ‘moon of Jupiter’. Numbers, he held, are nevertheless objects, defined by one-to-one correspondence. The book also states the context principle — that a word has meaning only in the context of a sentence. It was little noticed at the time.",
     "In a series of papers in the early 1890s — ‘Function and Concept’ (1891), ‘On Sense and Reference’ and ‘On Concept and Object’ (both 1892) — he worked out the philosophy behind his logic. A concept is a function whose values are truth-values; it is ‘unsaturated’, unlike an object. Every expression has a reference, the thing it stands for, and a sense, the way that thing is presented: ‘the morning star’ and ‘the evening star’ both refer to Venus but differ in sense. The sense of a sentence is a thought, and its reference is its truth-value.",
     "The Basic Laws of Arithmetic was to carry out the proofs in full. The first volume (1893) was coldly reviewed, and he published the second (1903) at his own expense. On 16 June 1902, while it was in press, Bertrand Russell wrote to him that Basic Law V, which lets every concept determine a class, leads to a contradiction: the class of all classes that are not members of themselves both is and is not a member of itself. Frege replied within days that the discovery had shaken the basis on which he meant to build arithmetic, and added an appendix with a repair that later proved unworkable.",
-    "Russell’s Principles of Mathematics (1903) included an appendix on Frege’s doctrines and made him better known, and the work of Russell and Whitehead in Principia Mathematica owes a large debt to the Basic Laws. Rudolf Carnap attended his lectures from 1910 to 1913. In late 1911 the young Ludwig Wittgenstein visited him in Jena; Frege, Wittgenstein said, ‘wiped the floor’ with him, and advised him to study with Russell in Cambridge. His last papers, among them ‘The Thought’ (1918), argued that thoughts belong to a ‘third realm’, neither physical things nor ideas in someone’s mind.",
+    "Russell’s Principles of Mathematics (1903) included an appendix on Frege’s doctrines and made him better known, and the work of Russell and Whitehead in Principia Mathematica owes a large debt to the Basic Laws. Rudolf Carnap attended his lectures from 1910 to 1913. In the summer of 1911 the young Ludwig Wittgenstein visited him in Jena; Frege, Wittgenstein said, ‘wiped the floor’ with him, and advised him to study with Russell in Cambridge. His last papers, among them ‘The Thought’ (1918), argued that thoughts belong to a ‘third realm’, neither physical things nor ideas in someone’s mind.",
     "After retiring from Jena he moved to Bad Kleinen, near Wismar, where he died on 26 July 1925. A diary from a few months of 1924 shows sympathy for fascism and antisemitism. He left his unpublished papers to Alfred, who passed them to the logician Heinrich Scholz in Münster; most were destroyed in an air raid on 25 March 1945, though copies of some survive. Through Russell, Wittgenstein and Carnap, and later Michael Dummett, his logic and his philosophy of language became the starting point of analytic philosophy."
   ],
   "importantWorks": [

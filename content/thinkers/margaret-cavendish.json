@@ -8,7 +8,12 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "Though I cannot be Henry the Fifth, or Charles the Second; yet, I will endeavour to be, Margaret the First.",
   "shortSummary": "An English Royalist writer, Duchess of Newcastle, who published poetry, plays, fiction and natural philosophy under her own name. She argued that nature is wholly material yet self-moving and perceptive in every part, and criticised Hobbes, Descartes and the experimental science of the Royal Society.",
-  "avatarUrl": "/media/portraits/margaret-cavendish-moSgXBYYO56ibuHTQeRS1uiURaykn3.jpg",
+  "avatarUrl": "/media/portraits/margaret-cavendish-odtT3ygmbKFPWylSMfxXSpQzJi1TUp.jpg",
+  "portraitCredit": {
+    "author": "Peter Lely",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Margaret_Cavendish,_Duchess_of_Newcastle,_by_Peter_Lely.jpg"
+  },
   "networkX": 63.037,
   "networkY": 70,
   "wikidataId": "Q242640",
@@ -52,7 +57,8 @@
       "year": 1664,
       "synopsis": "Letters to an unnamed lady weighing the opinions of Hobbes, Descartes, Henry More and van Helmont against her own. It rejects immaterial substances in nature, perception by pressure or impression, and the transfer of motion, and defends self-moving, perceptive matter.",
       "url": "https://www.gutenberg.org/ebooks/53679",
-      "excerpt": "Wherefore in my opinion, Perception is not caused either by the printing of objects, nor by pressures, for pressures would make a general stop of all natural motions, especially if there were any reaction or resistence of sense; but according to my reason, the sensitive and rational corporeal motions in one body, pattern out the Figure of another body, as of an exterior object, which may be done easily without any pressure or reaction;"
+      "excerpt": "Wherefore in my opinion, Perception is not caused either by the printing of objects, nor by pressures, for pressures would make a general stop of all natural motions, especially if there were any reaction or resistence of sense; but according to my reason, the sensitive and rational corporeal motions in one body, pattern out the Figure of another body, as of an exterior object, which may be done easily without any pressure or reaction;",
+      "text": "philosophical-letters"
     },
     {
       "title": "Observations upon Experimental Philosophy",
@@ -65,14 +71,16 @@
       "year": 1666,
       "synopsis": "A prose romance printed with the Observations, in which a young woman passes through the North Pole into another world, becomes its empress and examines its societies of learned animal-men. It combines utopia, satire on experimental science and a portrait of the author herself.",
       "url": "https://www.gutenberg.org/ebooks/51783",
-      "excerpt": "By this Poetical Description, you may perceive, that my ambition is not onely to be Empress, but Authoress of a whole World; and that the Worlds I have made, both the Blazing- and the other Philosophical World, mentioned in the first part of this Description, are framed and composed of the most pure, that is, the Rational parts of Matter, which are the parts of my Mind; which Creation was more easily and suddenly effected, than the Conquests of the two famous Monarchs of the World."
+      "excerpt": "By this Poetical Description, you may perceive, that my ambition is not onely to be Empress, but Authoress of a whole World; and that the Worlds I have made, both the Blazing- and the other Philosophical World, mentioned in the first part of this Description, are framed and composed of the most pure, that is, the Rational parts of Matter, which are the parts of my Mind; which Creation was more easily and suddenly effected, than the Conquests of the two famous Monarchs of the World.",
+      "text": "the-blazing-world"
     },
     {
       "title": "Grounds of Natural Philosophy",
       "year": 1668,
       "synopsis": "Her last and most systematic statement of her natural philosophy, a much altered second edition of Philosophical and Physical Opinions (1655), dedicated to all the universities of Europe. It treats matter, motion, perception, the human body and its diseases, and ends with speculations on other worlds.",
       "url": "https://www.gutenberg.org/ebooks/58404",
-      "excerpt": "But, as to those sorts of Substance, which some Learned Men have imagined; in my opinion, they are but the same sort of Substance that the Vulgar call, Thoughts, and I name, the Rational Parts; which, questionless, are as truly Body, as the grossest Parts in Nature: but, most Human Creatures are so troubled with the Thoughts of Dissolving, and Dis-uniting, that they turn Fancies and Imaginations, into Spirits, or Spiritual Substances;"
+      "excerpt": "But, as to those sorts of Substance, which some Learned Men have imagined; in my opinion, they are but the same sort of Substance that the Vulgar call, Thoughts, and I name, the Rational Parts; which, questionless, are as truly Body, as the grossest Parts in Nature: but, most Human Creatures are so troubled with the Thoughts of Dissolving, and Dis-uniting, that they turn Fancies and Imaginations, into Spirits, or Spiritual Substances;",
+      "text": "grounds-of-natural-philosophy"
     }
   ]
 }

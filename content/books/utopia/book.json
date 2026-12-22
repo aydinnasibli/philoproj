@@ -1,0 +1,55 @@
+{
+  "slug": "utopia",
+  "thinker": "thomas-more",
+  "title": "Utopia",
+  "translator": "Gilbert Burnet",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2130",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Discourses of Raphael Hythloday, of the Best State of a Commonwealth (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Discourses of Raphael Hythloday, of the Best State of a Commonwealth (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Of Their Towns, Particularly of Amaurot"
+    },
+    {
+      "part": "",
+      "title": "Of Their Magistrates"
+    },
+    {
+      "part": "",
+      "title": "Of Their Trades, and Manner of Life"
+    },
+    {
+      "part": "",
+      "title": "Of Their Traffic"
+    },
+    {
+      "part": "",
+      "title": "Of the Travelling of the Utopians"
+    },
+    {
+      "part": "",
+      "title": "Of Their Slaves, and of Their Marriages"
+    },
+    {
+      "part": "",
+      "title": "Of Their Military Discipline"
+    },
+    {
+      "part": "",
+      "title": "Of the Religions of the Utopians"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "african-philosophy",
+  "title": "African and Africana Philosophy",
+  "status": "published",
+  "eraRange": "c. 1900 – present",
+  "startYear": 1900,
+  "tagline": "Thought from Africa and its diaspora on reason, community and freedom.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q386260",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/African_philosophy",
+  "members": [
+    {
+      "thinker": "zera-yacob",
+      "key": false
+    },
+    {
+      "thinker": "du-bois",
+      "key": true
+    },
+    {
+      "thinker": "kwame-nkrumah",
+      "key": true
+    },
+    {
+      "thinker": "fanon",
+      "key": true
+    },
+    {
+      "thinker": "kwasi-wiredu",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Philosophy is a human activity and not the property of Europe, though what counts as African philosophy is itself debated.",
+    "Shared beliefs and proverbs are material for philosophy, but critics hold that they become philosophy only when individuals examine and argue about them.",
+    "A person becomes fully a person through relations with others, an idea found in the southern African word ubuntu and in Akan thought.",
+    "Colonial rule and slavery shaped concepts as well as institutions, so thinking freely requires examining inherited ideas.",
+    "Race is not a fact of nature that explains human worth, but it has real effects on how people see themselves and are seen."
+  ],
+  "description": [
+    "African philosophy is the philosophical thought of the peoples of Africa, from old oral and written traditions to the work of university departments today. Africana philosophy is a wider term that also takes in the African diaspora, above all the descendants of enslaved people in the Americas and the Caribbean.",
+    "It is less a school with one doctrine than a field held together by shared questions. These concern what makes a philosophy African, whether a whole people can have one, what persons owe to their communities, and how thought can free itself after slavery and colonial rule. Its best-known figures include W. E. B. Du Bois, Kwame Nkrumah, Frantz Fanon and Kwasi Wiredu.",
+    "## Is there an African philosophy before the twentieth century?",
+    "Hegel claimed in the 1820s that Africa south of the Sahara had no part in the history of reason, and many Europeans agreed. The record says otherwise. Africa has long traditions of written learning, in ancient Egypt, in Christian Ethiopia, and in Muslim cities such as Timbuktu. Anton Wilhelm Amo, born in what is now Ghana and brought to Germany as a child, taught philosophy at Halle and Jena in the 1730s.",
+    "How much of this belongs to one tradition is disputed. Augustine was a North African, yet he is usually studied as a Roman and Christian thinker. The Hatata, or Inquiry, credited to the seventeenth-century Ethiopian Zera Yacob, is often called the first modern work of African philosophy, but some scholars believe that the Italian missionary who sent it to Europe in the 1850s had written it himself. Claims that Greek philosophy was simply stolen from Egypt, as George James argued in 1954, have been rejected by most historians.",
+    "## What was the debate over ethnophilosophy?",
+    "In 1945 Placide Tempels, a Belgian missionary in the Congo, published Bantu Philosophy. He argued that Bantu peoples have a coherent view of the world, in which to be is to have force, and force can grow or shrink. The book challenged the colonial belief that Africans could not reason. The Rwandan priest Alexis Kagame and the Kenyan theologian John Mbiti did similar work on African languages, religion and ideas of time.",
+    "Critics saw a trap in the praise. Aimé Césaire pointed out that Tempels asked for respect for Bantu ideas while leaving colonial rule in place. Later Paulin Hountondji of Benin attacked what he called ethnophilosophy: the habit of describing the customs of a whole people as if they were a philosophy that everyone held and nobody had thought out. Philosophy, he said, consists of arguments by named people who can be contradicted. African philosophy is the set of such texts that Africans have written.",
+    "Defenders replied that this went too far. It seemed to deny philosophy to people without writing. Hountondji later gave more weight to oral knowledge, but he kept his main point: to say that all Africans think alike is no compliment.",
+    "## Sage philosophy",
+    "The Kenyan philosopher Henry Odera Oruka looked for a way between the two sides. From the 1970s he interviewed elders who were respected for their wisdom and pressed them with questions, as Socrates might have done. Some repeated what their community believed. Others, whom he called philosophic sages, examined it and sometimes disagreed. Paul Mbuya Akoko, a Luo elder, explained that his people's communalism was a system of cooperation and did not mean that everyone owned everything.",
+    "Oruka took this as proof that critical thought does not depend on writing or on foreign schooling. The Nigerian philosopher Peter Bodunrin objected that the interviews were joint products, shaped by the professor's questions. Oruka answered that philosophers everywhere think in response to others.",
+    "## What does ubuntu mean?",
+    "Ubuntu is a word from the Nguni languages of southern Africa, often explained by the saying that a person is a person through other persons. It names a quality, being humane, and the idea that this quality grows in good relations with others. Desmond Tutu used it to explain why South Africa, after apartheid, should seek truth and reconciliation as well as punishment. Mogobe Ramose has built a theory of being and knowledge on it, and Thaddeus Metz an ethics in which right acts are those that honour relationships of sharing and care.",
+    "A related argument concerns personhood. Ifeanyi Menkiti held that in African thought one becomes a person by degrees, through life in a community. Wiredu gave a similar account of the Akan people of Ghana. His colleague Kwame Gyekye answered that a human being is a person from the start, with rights that no community may cancel. Others worry that ubuntu is too vague, that it has been used to demand conformity or to sell products, and that it paints too rosy a picture of village life. Supporters answer that misuse does not refute it.",
+    "## Freedom, politics and decolonising the mind",
+    "Leaders of the independence movements wrote philosophy too. Léopold Senghor of Senegal celebrated a distinct Black way of feeling and knowing, under the name of Négritude. Julius Nyerere of Tanzania based socialism on the extended family. Nkrumah tried to join African, Islamic and European strands in one outlook. All three ruled through a single dominant party for a time, and Nkrumah jailed opponents without trial, which has led critics to ask how far such theories served power.",
+    "Wiredu turned to language. African philosophers, he argued, should think through ideas such as truth, mind and God in their own languages before accepting the versions they learned in English or French. Women philosophers have extended the question. Oyeronke Oyewumi claimed in 1997 that gender did not organise old Yoruba society as it did the West, and that Europeans had read it in. Others have replied that power between men and women was there, whatever the grammar says.",
+    "## Africana philosophy and the diaspora",
+    "Slavery and racism made freedom and human worth urgent questions for Black thinkers in the Americas. Frederick Douglass, Anna Julia Cooper and Du Bois wrote on them long before universities listened. Du Bois described a \"double consciousness\", the sense of always looking at oneself through the eyes of a hostile world. Alain Locke defended a plural view of values and culture. Fanon, from Martinique, showed how colonial society can lead people to despise themselves, and asked what it would take to be free.",
+    "In recent decades philosophers such as Lucius Outlaw and Lewis Gordon have used the name Africana philosophy for this whole conversation. One dispute within it is about race itself. Kwame Anthony Appiah has argued that there are no races in nature, and that Pan-African solidarity should not rest on the idea. Outlaw and others reply that groups formed by a shared history are real enough to matter.",
+    "## What remains disputed?",
+    "Few now ask whether African philosophy exists. The open questions are whether it should be written in African languages, how to use oral sources, and how to teach it without making it an appendix to Europe. Its accounts of community, language and race are discussed well beyond the continent. A good place to start is Wiredu's short essay \"Democracy and Consensus in African Traditional Politics\", which is free to read online, followed by Du Bois's The Souls of Black Folk."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "process-philosophy",
+  "title": "Process Philosophy",
+  "status": "published",
+  "eraRange": "1889 – present",
+  "startYear": 1889,
+  "tagline": "Reality is something that happens",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q2114360",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Process_philosophy",
+  "members": [
+    {
+      "thinker": "whitehead",
+      "key": true
+    },
+    {
+      "thinker": "bergson",
+      "key": true
+    },
+    {
+      "thinker": "heraclitus",
+      "key": false
+    },
+    {
+      "thinker": "william-james",
+      "key": false
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Events and activities are more basic than things.",
+    "Lasting objects are patterns that keep themselves going.",
+    "Time is real, and the future is partly open.",
+    "Nothing exists apart from its relations to other things.",
+    "We go wrong when we mistake our abstractions for concrete reality."
+  ],
+  "description": [
+    "Process philosophy holds that reality consists of activities and events and not, at bottom, of unchanging things. A river, a flame, a person or a nation is a process that keeps a certain shape for a time. In its modern form it was developed by Henri Bergson in France and Alfred North Whitehead in England and the United States.",
+    "Its supporters look back to Heraclitus, who said that new waters keep flowing over those who step into the same rivers. Its opponents are the many philosophers, from Parmenides onwards, for whom what is most real is what does not change.",
+    "## Things or processes?",
+    "Ordinary language suggests that the world is made of things that have properties: the apple is red, and later the same apple is brown. Aristotle built this into his account of substance. Change is then something that happens to a thing which stays the same underneath.",
+    "Process philosophers turn the order round. A storm is not a thing that then does some blowing; the blowing is the storm. They suggest that a tree is more like a storm than it looks. Its matter is replaced, its cells die and divide, and what we call the tree is the way all this activity holds together. To last is an achievement that needs explaining.",
+    "## Bergson: time that is lived",
+    "Bergson (1859–1941) began from the experience of time. In Time and Free Will (1889) he argued that science measures time by treating it as a line of separate points, as if it were space. Lived time, which he called duration, is not like this. In a melody each note takes its character from those before it, and the whole cannot be cut into independent pieces.",
+    "In Creative Evolution (1907) he applied the idea to life. Evolution, he thought, is neither a machine running through fixed steps nor a plan being carried out. It is a creative movement whose results cannot be known in advance, and he named its impulse élan vital. Biologists have generally rejected the impulse, but his account of time had a wide influence on philosophy and literature.",
+    "## Whitehead: the world as events",
+    "Whitehead (1861–1947) was a mathematician who had written Principia Mathematica with Bertrand Russell. After moving to Harvard in 1924, when he was sixty-three, he set out a complete metaphysics, above all in Process and Reality (1929). The final real things, he says, are \"actual occasions\", brief events of experience. Each takes in the events before it, makes something new of them, and becomes material for the next.",
+    "He did not mean that stones think. By experience he meant something far more basic than consciousness: the way each event is affected by what went before. Ordinary objects are societies of such events that pass on a common pattern.",
+    "He also warned against the \"fallacy of misplaced concreteness\", taking an abstraction for the real thing. A point without size and an instant without length are useful to a physicist, but nobody ever met one.",
+    "## God in process thought",
+    "Whitehead gave God an unusual part. God offers possibilities to each event but does not force them, and is in turn affected by what happens. Charles Hartshorne and others built on this a \"process theology\", in which God changes with the world and shares its suffering. Its critics say that such a God is too limited to be worshipped; its defenders answer that love without being affected is not love.",
+    "## Related thinkers",
+    "William James wrote of a \"stream of thought\" and of a universe still being made. Charles Peirce held that the laws of nature are habits that have grown up over time. Buddhist philosophers had long argued that what we call a person is a series of momentary events, and modern writers have compared this with Whitehead, though the two traditions grew up apart.",
+    "## What are the objections?",
+    "The first is that processes seem to need things: a dance needs dancers. Process philosophers reply that some processes, such as a change of temperature or a magnetic field, have no obvious owner. The second is identity. If a person is a chain of events, what makes tomorrow's events mine? The third is difficulty. Whitehead invented many terms, and even sympathetic readers disagree about what he meant.",
+    "## Process philosophy today",
+    "Philosophers of biology use process ideas to describe organisms, which stay alive only by exchanging matter with their surroundings. Others apply them to ecology, where relations count for as much as individuals, and to the interpretation of physics. The dispute with those who believe in lasting things continues.",
+    "A good place to start is Bergson's short Introduction to Metaphysics, or Whitehead's Science and the Modern World, which is much easier than Process and Reality."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "mimamsa",
+  "title": "Mimamsa",
+  "status": "published",
+  "eraRange": "c. 200 BC – AD 1700",
+  "startYear": -200,
+  "tagline": "The Indian school of Vedic interpretation, duty and the authority of language.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q847918",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81",
+  "members": [
+    {
+      "thinker": "kumarila-bhatta",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "advaita-vedanta"
+  ],
+  "coreIdeas": [
+    "Dharma, or what ought to be done, is known from the commands of the Veda and from no other source.",
+    "The Veda has no author, human or divine, so it cannot contain an author's mistakes or lies.",
+    "A belief counts as knowledge by itself unless something later shows it to be false.",
+    "Words and their meanings are joined by a lasting bond and not by an agreement that people once made.",
+    "The world needs no creator, and ritual acts bring their results through a power of their own."
+  ],
+  "description": [
+    "Mimamsa is the school of Indian philosophy devoted to interpreting the Vedas, the oldest scriptures of India, and above all their instructions for ritual. It asks how we can know what we ought to do. Its answer is that perception and reasoning tell us only what is the case, while duty is made known by the commands of an eternal text that nobody wrote.",
+    "In defending this position its thinkers produced some of the most careful Indian work on language, meaning and justified belief. The leading figure is Kumarila Bhatta, who wrote in the seventh century AD. The school rejected the idea of a creator God, though it was among the most orthodox of all the Hindu schools. Its rules for reading texts were later used by lawyers and theologians.",
+    "## What does Mimamsa mean?",
+    "The word means inquiry or investigation. The full name, Purva Mimamsa or \"prior inquiry\", refers to the earlier parts of the Veda, which deal with sacrifice. The study of the later parts, the Upanishads, is called Uttara Mimamsa or \"later inquiry\", and is better known as Vedanta. The two share many methods and disagree about the goal. For Mimamsa the heart of the Veda is the command to act. For Vedanta it is the knowledge of Brahman, the ultimate reality.",
+    "The founding text is the Mimamsa Sutra, ascribed to Jaimini. Its date is uncertain; estimates run from the last centuries BC to the beginning of the first millennium AD. Shabara wrote the earliest complete commentary that survives, in about AD 400. Kumarila and his rival Prabhakara both commented on Shabara, and the school divided into followers of the one and of the other.",
+    "## What is dharma?",
+    "Jaimini opens with the desire to know dharma and defines it as a good made known by a Vedic command. A typical command runs: \"One who desires heaven should perform the Agnihotra\", a daily offering of milk into the fire. The senses cannot tell us this. They show what is present, and a duty is something not yet done. Inference works from what has been perceived, so it cannot help either.",
+    "Early Mimamsa was unusual among Indian schools in not making liberation from rebirth the highest aim. It spoke of heaven and of the order kept up by regular ritual. Later authors, Kumarila among them, found a place for liberation as well.",
+    "## Why the Veda has no author",
+    "Every other statement is only as good as the person who makes it. Speakers may be ignorant, forgetful or dishonest. Mimamsa thinkers argued that the Veda escapes this problem because nobody composed it. It has been passed from teacher to pupil without any memory of a first author, and it speaks of things that no human being could have found out.",
+    "To support this they had to show that language itself has no beginning. If words got their meanings by agreement, someone must once have said \"let this be called a cow\". But that sentence could be understood only by people who already had a language. Words, they concluded, are eternal, and speakers only make them audible. Buddhists and Nyaya philosophers answered that sounds are plainly produced and pass away.",
+    "## Can we trust our beliefs?",
+    "Kumarila gave the school its most admired theory. Knowledge, he said, is valid in itself. If a belief needed to be confirmed before it could be trusted, the confirming belief would need the same, and the process would never end. We are entitled to accept what a clear awareness presents until another awareness overturns it, or until we find a fault in its source. A rope taken for a snake is corrected by a closer look.",
+    "Applied to the Veda, this shifts the burden of proof. Its commands give rise to clear beliefs. No one has shown them to be false, and a text without an author has no faulty source to discover. The same reasoning, critics observed, might protect any claim that cannot be tested. A Buddhist scripture could ask for the same courtesy. Mimamsa's reply was that Buddhist texts have a known author, who was a man like others.",
+    "## Rules for reading",
+    "Much of the school's work is practical. Vedic texts contain orders, prohibitions, names, prayers and stories. Not all of these bind the reader. A sentence such as \"the wind is the swiftest god\" commands nothing. Mimamsa treats it as praise attached to an instruction, which encourages people to carry it out. When it is unclear how the parts of a rite belong together, six kinds of evidence are ranked by strength: what a text states directly outweighs what its words only suggest, for instance.",
+    "The followers of Kumarila and Prabhakara also debated how a sentence means anything. For Kumarila, words first give their own meanings and these are then combined. For Prabhakara, a word conveys its meaning only as part of a connected whole, much as a child learns \"bring the cow\" before learning \"cow\". Similar questions occupy philosophers of language today.",
+    "## Is Mimamsa atheistic?",
+    "It has no creator. Kumarila asked what motive a perfect being could have for making a world, and why a kind one would make this one. He also asked who had watched it happen. The gods named in the rituals matter mostly as names to which offerings are addressed.",
+    "One difficulty then arises. A sacrifice is over in a day, but heaven comes after death, so something must connect them. Mimamsa says that the act produces an unseen potency, called apurva, which remains until the result ripens. Nyaya philosophers thought it more reasonable to have God keep the accounts, and to have God as the author of the Veda.",
+    "## Criticism and social order",
+    "Buddhists were the sharpest critics. Dharmakirti argued that a text with no author would be unintelligible, since words mean what speakers use them to mean. Anyone who claims to know the sense of an authorless text is in fact supplying it. He added that those who say the Veda cannot be wrong are fallible people like the rest of us.",
+    "There was a social side to the dispute. In the Mimamsa Sutra the right to perform Vedic sacrifice belongs to the three upper classes, and Shudras are excluded. Women could take part with their husbands, but not as equals. Kumarila dismissed the Buddha partly because a man born a warrior had no right to teach. For modern readers, and for critics of caste such as B. R. Ambedkar, this is a reason to separate the school's logic from the order that it upheld.",
+    "## What remains influential or disputed",
+    "Vedanta borrowed the methods of Mimamsa while denying that ritual was the highest goal; Shankara argued with it constantly and learned from it. Its rules of interpretation passed into Hindu law. Recent philosophers have compared Kumarila's theory with Western accounts on which experience justifies belief unless there is reason to doubt it. Few now accept that a text can be eternal. The question behind that claim, whether facts alone can ever tell us what we ought to do, has not gone away.",
+    "A good place to start reading is Dan Arnold's article on Kumarila in the Stanford Encyclopedia of Philosophy, which is free online and explains the main arguments clearly."
+  ]
+}

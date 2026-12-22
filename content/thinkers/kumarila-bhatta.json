@@ -1,0 +1,68 @@
+{
+  "slug": "kumarila-bhatta",
+  "name": "Kumarila Bhatta",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 620,
+  "deathYear": 690,
+  "coreBranch": "Epistemology",
+  "hookQuote": "For without some end in view, even a fool does not act.",
+  "shortSummary": "Kumarila Bhatta was the leading philosopher of Mimamsa, the Indian school devoted to interpreting Vedic ritual. He argued that beliefs are to be trusted until something shows them false, and used that principle to defend an eternal Veda with no author, human or divine, against Buddhist critics.",
+  "avatarUrl": "",
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q774847",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Kum%C4%81rila_Bha%E1%B9%AD%E1%B9%ADa",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "shankara",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "A belief is trustworthy until something defeats it. If every way of knowing had to be certified by another, the second would need a third, and no one would ever know anything. Validity therefore belongs to cognition itself, and error has to be shown.",
+    "Perception shows real things. In seeing a cow we are aware of the cow, not of a picture inside the mind. Kumarila rejects the Buddhist view that awareness is first of all aware of itself, and defends the common belief in an outer world.",
+    "General features are real. A person who sees a cow also sees that it is a cow. That shared character is present in each animal and can be perceived, so general words have something in the world to refer to.",
+    "Duty can be learned only from the Veda. Dharma concerns what should be brought about and does not yet exist. The senses reach only what is present, so they cannot reveal it. Only the language of command can do that.",
+    "The Veda has no author. A speaker may lie or be mistaken, and the trust we give a statement can be lost when the speaker’s limits are known. A text that nobody composed is free of that source of error.",
+    "Language cannot have begun with an agreement. To fix the meaning of a first word, people would have had to understand one another already. Kumarila concludes that the link between words and their meanings had no starting point in time.",
+    "There are strong objections to a creator. If God made the world for a purpose, he lacked something. If he had no purpose, his intelligence was idle. If he had to work through laws and materials, he was not wholly independent.",
+    "No human being is all-knowing. Buddhists and Jains rested their teachings on the insight of a perfected founder. Kumarila asked how followers who are not all-knowing themselves could ever recognise that someone else was."
+  ],
+  "biography": [
+    "Kumarila Bhatta lived in the seventh century AD, and the dates given here are estimates. No record of his life survives apart from legend. Because his writings mention Tamil words, some scholars think that he came from south India. One story has him study at the Buddhist monastery of Nalanda and then turn what he learned against his teachers. A Tibetan history tells the reverse: the Buddhist Dharmakirti learned his secrets, beat him in debate and converted him. Such tales are poor history. They do show that later generations saw him as the most formidable critic the Buddhists had.",
+    "His school, Mimamsa, was concerned with the ritual parts of the Veda, the oldest sacred texts of India. Its founding sutras are ascribed to Jaimini, and the earliest complete commentary is by Shabara. Kumarila wrote his works as explanations of Shabara, though he often corrects him. The Shlokavarttika, in verse, deals with knowledge, language and the self. The longer Tantravarttika turns to ritual, custom and the reading of texts, and the Tuptika covers the remaining books. A fourth work, the Brihattika, is known mostly from quotations by a Buddhist opponent, Shantarakshita.",
+    "His best-known argument concerns what makes a belief trustworthy. Suppose I see water ahead. If I may not rely on seeing until some further test has approved it, then the test must itself be approved, and so on without end. Kumarila concludes that a cognition has its authority from itself. That authority can still be lost. If I come closer and find only shimmering sand, the first belief is overturned. The burden lies with whoever doubts. His commentators disagreed over whether he meant that true cognitions are true by nature or that every clear cognition gives a first right to believe.",
+    "He applies this rule to the Veda. A command such as ‘one who desires heaven should perform the sacrifice’ produces a clear idea, and no experience can show it to be false. Other statements can be undermined by finding out that the speaker was ignorant or dishonest. The Veda, he says, has no speaker, since nobody remembers a composer and it has always been handed down from teacher to pupil. Dharmakirti replied that a text without an author would have no meaning anyone could make out. Nyaya philosophers thought it safer to say that God had composed it.",
+    "Buddhist logicians held that only momentary particulars are real and that words work by excluding what they do not apply to. Kumarila objected that this goes round in a circle. To exclude everything that is not a cow, one must already know what a cow is. He thought it simpler to admit that a real common nature is seen in each cow. On sentences he was equally direct. Each word first conveys its own meaning, and the meanings then combine. His rival Prabhakara held that words have meaning only within a whole sentence connected with action.",
+    "Mimamsa spoke of offerings to gods but had no need of a creator, and Kumarila attacked the idea at length. He asks what the maker was made of, where he stood, and why anyone kindly would fill the world with pain. To say that some pain cannot be avoided is to deny that everything depends on his will. The excerpt below gives part of this passage. In place of creation Kumarila put a world without beginning, in which ritual acts leave behind an unseen force, called apurva, that links the deed to its later result.",
+    "His defence of the Veda was also a defence of a social order. In the Tantravarttika he says that the Buddha, born a warrior, broke the duty of his class by setting up as a teacher, a role reserved for Brahmins. He treats this as a reason to distrust everything the Buddha taught. He took it for granted that Shudras, the lowest of the four classes, had no right to learn the Veda. Buddhists of his own century, Dharmakirti among them, rejected both the authority of birth and the reasoning used to support it.",
+    "Kumarila’s followers, known as the Bhattas, formed one of the two main branches of Mimamsa, the other being that of Prabhakara. Its rules for reading texts were used by writers on Hindu law and poetics as well as by theologians. Recent scholarship regards him as a strong influence on Shankara, who disagreed with him about whether ritual or knowledge leads to the highest good. The old claim that he drove Buddhism from India is not supported by evidence. Modern philosophers have returned to him chiefly for his theory of justified belief, which can be weighed apart from his faith in the Veda."
+  ],
+  "importantWorks": [
+    {
+      "title": "Shlokavarttika (Exposition in Verse)",
+      "year": 660,
+      "synopsis": "A verse commentary on the opening part of Shabara’s work, covering knowledge, perception, inference, language, the self and the case against a creator. The date is approximate. The excerpt is from the section on the relation between words and meanings, verses 53 to 55, in the translation by Ganganath Jha (1900–1908). The words in brackets are Jha’s.",
+      "excerpt": "If it be urged that “without some pain, neither the creation nor the continuation of the world would be possible,”—then (we reply that) when everything depends upon the mere will of the Creator Himself, what could be impossible for Him? And if He were to depend upon Laws and Agencies, then this fact would deprive Him of His (boasted) independence. (You say He desires to create the world,—will you let me know) what is that end which He desires, and which could not be gained without creating the world? For without some end in view, even a fool does not act. Then if He were to act so (without any end in view), then what would be the good of his intelligence?",
+      "url": "https://archive.org/details/in.ernet.dli.2015.188365"
+    },
+    {
+      "title": "Tantravarttika (Exposition of the System)",
+      "year": 0,
+      "synopsis": "A long prose work on the next part of Shabara’s commentary. It discusses how to interpret different kinds of Vedic sentence, what authority custom and later lawbooks have, and why Buddhist and other rival scriptures should be rejected. It is the main source for his views on ritual and social duty. Ganganath Jha made the full English translation.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.282920"
+    },
+    {
+      "title": "Tuptika (Brief Notes)",
+      "year": 0,
+      "synopsis": "Short prose notes on the remaining books of Shabara’s commentary, dealing mostly with technical questions of ritual: how the parts of a sacrifice fit together, and how instructions given for one rite carry over to another. It is much less read by philosophers than the two larger works, which it completes."
+    },
+    {
+      "title": "Brihattika (Great Commentary)",
+      "year": 0,
+      "synopsis": "A lost work that went over many of the same questions as the Shlokavarttika, including the authority of the Veda and the impossibility of an all-knowing person. Large parts can be recovered because the Buddhist philosopher Shantarakshita quoted them in the eighth century in order to answer them in his Tattvasamgraha."
+    }
+  ]
+}

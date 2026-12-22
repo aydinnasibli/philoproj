@@ -1,0 +1,43 @@
+{
+  "slug": "ecce-homo",
+  "thinker": "nietzsche",
+  "title": "Ecce Homo",
+  "translator": "Anthony M. Ludovici",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/52190",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Translator's Introduction"
+    },
+    {
+      "part": "",
+      "title": "Preface"
+    },
+    {
+      "part": "",
+      "title": "Why I Am So Wise"
+    },
+    {
+      "part": "",
+      "title": "Why I Am So Clever"
+    },
+    {
+      "part": "",
+      "title": "Why I Write Such Excellent Books (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Why I Write Such Excellent Books (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Why I Write Such Excellent Books (3 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Why I Am a Fatality"
+    }
+  ]
+}

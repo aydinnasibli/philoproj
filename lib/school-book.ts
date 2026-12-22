@@ -22,7 +22,7 @@ const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const shortName = (name: string) => (name.includes(" of ") ? name.split(" of ")[0] : (name.split(" ").pop() ?? name));
 
 /** Short names that in another school's guide usually mean a city or someone else ("a lecture at Berkeley"). */
-const AMBIGUOUS = new Set(["Berlin", "Berkeley", "Diogenes"]);
+const AMBIGUOUS = new Set(["Berlin", "Berkeley", "Diogenes", "Gautama"]);
 
 type NamePattern = { slug: string; re: RegExp };
 

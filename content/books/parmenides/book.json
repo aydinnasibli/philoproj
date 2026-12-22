@@ -1,0 +1,31 @@
+{
+  "slug": "parmenides",
+  "thinker": "plato",
+  "title": "Parmenides",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1687",
+  "startChapter": 3,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction and Analysis (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Introduction and Analysis (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Parmenides (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Parmenides (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Parmenides (3 of 3)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "nyaya",
+  "title": "Nyaya",
+  "status": "published",
+  "eraRange": "c. AD 150 – 1700",
+  "startYear": 150,
+  "tagline": "The Indian school of logic, evidence and debate, and its theory of the world.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q595650",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyaya",
+  "members": [
+    {
+      "thinker": "akshapada-gautama",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Knowledge comes from four sources: perception, inference, comparison and the word of a reliable person.",
+    "A good public argument has five steps, including an example that both sides accept.",
+    "The objects of experience exist independently of our awareness, and perception normally puts us in touch with them.",
+    "Doubt must have a reason, and a belief that guides successful action has earned our trust.",
+    "Each person has a lasting self, which explains how someone can remember and recognise what they once perceived."
+  ],
+  "description": [
+    "Nyaya is the school of Indian philosophy concerned above all with how we know and how we should argue. Its founding text, the Nyaya Sutra, took shape around the second century AD and is ascribed to Akshapada Gautama. The school asks what counts as evidence, sets out the steps of a sound inference and lists the mistakes and tricks that spoil a debate.",
+    "Nyaya philosophers were realists. They held that tables, trees, souls and even general features such as cowness exist whether or not anyone thinks of them. For this account of what exists they drew on a sister school, Vaisheshika, and in time the two merged. For more than a thousand years they were the chief opponents of Buddhist philosophy in India.",
+    "## What does Nyaya mean?",
+    "The Sanskrit word nyaya can mean a rule, a method or a reasoned argument. The school applied it to the examination of a subject by means of evidence. The Nyaya Sutra names sixteen topics, from the means of knowledge and doubt to quibbles and grounds for defeat, and promises that understanding them leads to the highest good. Suffering depends on mistaken ideas, so correcting error is part of the path to liberation.",
+    "The sutras are very short, and the school's thought grew through layers of commentary. Vatsyayana wrote the first surviving commentary in about the fifth century. Uddyotakara defended it against the Buddhist logician Dignaga, Vachaspati Mishra defended Uddyotakara, and Udayana, around the end of the tenth century, wrote the most famous Indian arguments for the existence of God.",
+    "## The four sources of knowledge",
+    "Nyaya calls a reliable source of knowledge a pramana. Perception comes from contact between the senses and an object. Inference moves from a sign to what it signifies, as from smoke to fire. Comparison is how we learn to apply a new word: a townsman told that a gavaya is a wild animal like a cow sees such an animal in the forest and knows what to call it. Testimony is the statement of someone who knows the facts and wishes to report them truly.",
+    "Other schools disputed the list. The materialists accepted only perception, and the Buddhists only perception and inference. Mimamsa thinkers added more.",
+    "## The five-step argument",
+    "A person may work something out alone, but convincing someone else takes more. The standard Nyaya proof has five members. There is fire on the hill. Because there is smoke. Wherever there is smoke there is fire, as in a kitchen. This hill has such smoke. Therefore there is fire on the hill.",
+    "Everything depends on the link between smoke and fire, known as pervasion. If there could be smoke without fire, the argument fails. Nyaya writers classified the ways in which a reason can go wrong: it may be found where the conclusion is false, it may prove the opposite, or it may not be present in the case at all. \"There is smoke because there is fire\" is a mistake of the first kind, since a red-hot iron ball has fire and gives no smoke.",
+    "## Why doubt needs a reason",
+    "A sceptic may ask how we know that any source of knowledge is reliable. If each has to be checked by another, the checking never ends. Nyaya replies that we do not need to certify our senses before using them. We rely on them, and when a real reason for doubt appears we investigate. A thirsty man who sees water, walks to it and drinks has all the confirmation he needs.",
+    "Udayana added that doubt has a limit in practice, and Gangesha later gave the point its best-known form. Someone who claims to doubt whether fire causes smoke still lights a fire when he wants smoke, and still eats when he is hungry. His conduct shows what he believes.",
+    "## Nyaya and Vaisheshika: what is the world made of?",
+    "Vaisheshika, whose founding sutras are ascribed to Kanada, offers a list of the basic kinds of thing. There are substances, such as earth, water, space, time, minds and selves. There are qualities, such as colour, and motions. There are universals, which many things share, and individuators, which make one atom different from another. A relation called inherence ties these together, as it ties the red colour to the pot. Later writers added absence, so that \"there is no pot on the floor\" could also describe a fact.",
+    "Material things are built from eternal atoms. A whole is a new thing over and above its parts: a cloth has a size and a use that no thread has. In this the school stood opposed to Buddhists, for whom a cloth is only a convenient name for threads arranged in a certain way.",
+    "## Self and God",
+    "Buddhists held that a person is a stream of passing events with no owner. Nyaya answered that this cannot explain recognition. When I touch the mango that I saw a moment ago, I know that the one who sees and the one who touches are the same. Desire and memory are qualities, and qualities must belong to something. That something is the self, which outlasts the body.",
+    "The argument for God runs on similar lines. Things made of parts, like pots, have makers. The earth and its plants are made of parts, so they too must have a maker, one with knowledge of all atoms and all past deeds. Buddhists and Mimamsa philosophers objected that every maker we have ever met has a body, and that growing grass shows no maker at work. Nyaya replied that the body is not the relevant part of the comparison. If one insisted on complete likeness, no inference to anything new would be possible.",
+    "## Nyaya vs Buddhist logic",
+    "The rivalry made both sides better. Dignaga and Dharmakirti argued that perception never contains concepts, that universals are mental fictions and that whatever exists lasts only a moment. Nyaya thinkers defended the ordinary view that we perceive a cow as a cow and that it is the same animal we saw yesterday. The Buddhists replied that Nyaya multiplied entities, so that every noun became a thing.",
+    "## Navya-Nyaya, the new logic",
+    "In the fourteenth century Gangesha of Mithila rebuilt the subject in his Tattvachintamani, or \"Jewel of Reflection on Truth\". He concentrated on the means of knowledge and developed a precise technical Sanskrit for stating exactly how one thing is related to another. Navya-Nyaya, or New Nyaya, flourished in Mithila and later at Navadvipa in Bengal. Its language was taken up by writers on grammar, law and poetics, and it was still being used for original work in the seventeenth century.",
+    "## What remains influential or disputed",
+    "Modern philosophers have returned to Nyaya for its treatment of testimony, its answer to scepticism and its trust in ordinary perception. Comparisons with Aristotle are debated, since the five-step argument is built around evidence and an audience and not around form alone. Its proofs of an eternal self and a divine maker have fewer defenders today, though both are still argued over in Indian philosophy.",
+    "A good place to start reading is The Nyaya-sutra: Selections with Early Commentaries, translated by Matthew Dasti and Stephen Phillips, which arranges the text by topic and explains each argument."
+  ]
+}

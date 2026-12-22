@@ -51,18 +51,28 @@
   ],
   "importantWorks": [
     {
+      "title": "A Vindication of Natural Society",
+      "year": 1756,
+      "synopsis": "A satire in the voice of the late Lord Bolingbroke. If reason can tear down revealed religion, Burke shows, the same arguments would tear down every government too. He told readers in the second edition that it was a parody.",
+      "excerpt": "Show me an absurdity in religion, and I will undertake to show you a hundred for one in political laws and institutions.",
+      "url": "https://www.gutenberg.org/ebooks/15043",
+      "text": "vindication-of-natural-society"
+    },
+    {
       "title": "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful",
       "year": 1757,
       "synopsis": "Traces the sublime to ideas of pain and danger experienced at a safe distance, and the beautiful to qualities that inspire love, grounding taste in human physiology and the passions. A second edition of 1759 added an introductory discourse on taste.",
       "url": "https://www.gutenberg.org/ebooks/15043",
-      "excerpt": "Whatever is fitted in any sort to excite the ideas of pain and danger, that is to say, whatever is in any sort terrible, or is conversant about terrible objects, or operates in a manner analogous to terror, is a source of the sublime; that is, it is productive of the strongest emotion which the mind is capable of feeling. I say the strongest emotion, because I am satisfied the ideas of pain are much more powerful than those which enter on the part of pleasure."
+      "excerpt": "Whatever is fitted in any sort to excite the ideas of pain and danger, that is to say, whatever is in any sort terrible, or is conversant about terrible objects, or operates in a manner analogous to terror, is a source of the sublime; that is, it is productive of the strongest emotion which the mind is capable of feeling. I say the strongest emotion, because I am satisfied the ideas of pain are much more powerful than those which enter on the part of pleasure.",
+      "text": "sublime-and-beautiful"
     },
     {
       "title": "Thoughts on the Cause of the Present Discontents",
       "year": 1770,
       "synopsis": "Blames the political unrest of the 1760s on a court faction that governed through royal influence rather than through ministers with the confidence of Parliament. It contains Burke’s defence of party as a legitimate association of people united by principle.",
       "url": "https://www.gutenberg.org/ebooks/2173",
-      "excerpt": "Party is a body of men united, for promoting by their joint endeavours the national interest, upon some particular principle in which they are all agreed. For my part, I find it impossible to conceive, that any one believes in his own politics, or thinks them to be of any weight, who refuses to adopt the means of having them reduced into practice. It is the business of the speculative philosopher to mark the proper ends of Government. It is the business of the politician, who is the philosopher in action, to find out proper means towards those ends, and to employ them with effect."
+      "excerpt": "Party is a body of men united, for promoting by their joint endeavours the national interest, upon some particular principle in which they are all agreed. For my part, I find it impossible to conceive, that any one believes in his own politics, or thinks them to be of any weight, who refuses to adopt the means of having them reduced into practice. It is the business of the speculative philosopher to mark the proper ends of Government. It is the business of the politician, who is the philosopher in action, to find out proper means towards those ends, and to employ them with effect.",
+      "text": "thoughts-on-the-present-discontents"
     },
     {
       "title": "Speech to the Electors of Bristol",
@@ -76,14 +86,16 @@
       "year": 1775,
       "synopsis": "Delivered in the Commons on 22 March 1775. Burke argued that the American colonists’ attachment to liberty made coercion futile and urged Parliament to give up taxing them and restore peace on practical rather than legal grounds.",
       "url": "https://www.gutenberg.org/ebooks/5655",
-      "excerpt": "The proposition is peace. Not peace through the medium of war; not peace to be hunted through the labyrinth of intricate and endless negotiations; not peace to arise out of universal discord, fomented, from principle, in all parts of the empire; not peace to depend on the juridical determination of perplexing questions, or the precise marking the shadowy boundaries of a complex government. It is simple peace; sought in its natural course, and in its ordinary haunts. It is peace sought in the spirit of peace, and laid in principles purely pacific."
+      "excerpt": "The proposition is peace. Not peace through the medium of war; not peace to be hunted through the labyrinth of intricate and endless negotiations; not peace to arise out of universal discord, fomented, from principle, in all parts of the empire; not peace to depend on the juridical determination of perplexing questions, or the precise marking the shadowy boundaries of a complex government. It is simple peace; sought in its natural course, and in its ordinary haunts. It is peace sought in the spirit of peace, and laid in principles purely pacific.",
+      "text": "speech-on-conciliation-with-america"
     },
     {
       "title": "Reflections on the Revolution in France",
       "year": 1790,
       "synopsis": "Written as a letter to a young Frenchman, it contrasts England’s inherited constitution and the Revolution of 1688 with the French attempt to rebuild society on abstract rights, and predicted that the Revolution would end in violence and military rule. His most famous work.",
       "url": "https://www.gutenberg.org/ebooks/15679",
-      "excerpt": "… the state ought not to be considered as nothing better than a partnership agreement in a trade of pepper and coffee, calico or tobacco, or some other such low concern, to be taken up for a little temporary interest, and to be dissolved by the fancy of the parties. It is to be looked on with other reverence; because it is not a partnership in things subservient only to the gross animal existence of a temporary and perishable nature. It is a partnership in all science; a partnership in all art; a partnership in every virtue, and in all perfection."
+      "excerpt": "… the state ought not to be considered as nothing better than a partnership agreement in a trade of pepper and coffee, calico or tobacco, or some other such low concern, to be taken up for a little temporary interest, and to be dissolved by the fancy of the parties. It is to be looked on with other reverence; because it is not a partnership in things subservient only to the gross animal existence of a temporary and perishable nature. It is a partnership in all science; a partnership in all art; a partnership in every virtue, and in all perfection.",
+      "text": "reflections-on-the-revolution-in-france"
     },
     {
       "title": "An Appeal from the New to the Old Whigs",

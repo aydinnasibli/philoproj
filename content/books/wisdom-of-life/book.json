@@ -1,0 +1,39 @@
+{
+  "slug": "wisdom-of-life",
+  "thinker": "schopenhauer",
+  "title": "The Wisdom of Life",
+  "translator": "T. Bailey Saunders",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10741",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Chapter I. Division of the Subject"
+    },
+    {
+      "part": "",
+      "title": "Chapter II. Personality, or What a Man Is"
+    },
+    {
+      "part": "",
+      "title": "Chapter III. Property, or What a Man Has"
+    },
+    {
+      "part": "",
+      "title": "Chapter IV. Position, or a Man's Place in the Estimation of Others (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Chapter IV. Position, or a Man's Place in the Estimation of Others (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Chapter IV. Position, or a Man's Place in the Estimation of Others (3 of 3)"
+    }
+  ]
+}

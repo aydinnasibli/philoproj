@@ -1,0 +1,56 @@
+{
+  "slug": "ishvarakrishna",
+  "name": "Ishvarakrishna",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 330,
+  "deathYear": 400,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Nothing is more modest than Nature; that is my judgment. Saying ‘I have been seen,’ she does not expose herself again to the view of Soul.",
+  "shortSummary": "Ishvarakrishna wrote the Samkhyakarika, the oldest complete account of Samkhya philosophy that survives. In about seventy short verses he argues that reality consists of two kinds of thing, conscious selves and unconscious nature, and that suffering ends when a person sees the difference between them.",
+  "avatarUrl": "",
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q6089542",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/%C4%AA%C5%9Bvarak%E1%B9%9B%E1%B9%A3%E1%B9%87a",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "abhinavagupta",
+      "strength": "weak"
+    },
+    {
+      "thinker": "shankara",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "There are two basic kinds of reality. Nature, or prakriti, is active, changing and unconscious. The self, or purusha, is conscious and does nothing. Everything in experience, including the thinking mind, belongs on the side of nature.",
+    "The mind is part of nature. Intellect, the sense of ‘I’ and the inner organ that sorts impressions are fine material things. They seem conscious only because the self is present to them, just as a jar, in an early commentator’s comparison, seems cold with cold water in it and warm with warm.",
+    "Nature has three strands, the gunas. One is light and clear, one is restless and one is heavy and dull. They oppose one another yet work together, as wick, oil and flame do in a lamp, and their proportions explain why things differ.",
+    "An effect exists already in its cause. A potter can draw a pot from clay and not from thread, and oil comes from sesame seeds and not from sand. Making something means bringing out what the material already held in another form.",
+    "There are many selves. People are born and die at different times and do not all act together. If one self were behind them all, the release or blindness of one person would be shared by everyone, which is plainly not the case.",
+    "Nature acts for the sake of the self. The verse compares the pair to a lame man carried by a blind man. One can see and cannot walk, the other can walk and cannot see, and together they make their journey.",
+    "Liberation comes from discrimination. A person who understands ‘I am not this, nothing here is mine’ no longer identifies with body or mind. Nature then stops her display for that self, as a dancer leaves the stage once she has been seen.",
+    "Ritual and medicine give only partial relief. Remedies may fail and pain returns. Vedic sacrifice, the opening verses say, is mixed with impurity, and its reward runs out in time. Lasting freedom from suffering has to come from knowledge."
+  ],
+  "biography": [
+    "Almost everything about Ishvarakrishna the man has been lost. A closing verse of his poem gives his name and says that he received the teaching through a line of pupils and condensed it. Scholars generally place him in the fourth or early fifth century AD, and the birth and death years given here are only a guess within that range. The one firm limit is a Chinese version, made with a commentary by the Indian monk Paramartha between 557 and 569. The poem must have been well known in India before then.",
+    "He did not claim to have invented the system. Samkhya, a word connected with counting and reckoning, already had a long past. The poem traces the teaching to a sage called Kapila, who taught Asuri, who taught Panchashikha. These figures belong largely to legend. Ideas of the same family appear in the Katha Upanishad and in the great epic, the Mahabharata. Ishvarakrishna says that he has set out the contents of an older work, the Shashtitantra or ‘Sixty Topics’, without its stories and its disputes with opponents. That work is lost, so his summary became the standard.",
+    "The poem starts from suffering. Pain comes from within ourselves, from other beings and from forces beyond human control. Ordinary cures work for a while. So do Vedic rituals, which are said to win heaven, but the verse calls them impure, which commentators explain by the killing of animals, and says that their results do not last. What is needed is knowledge that separates the manifest world, its unmanifest source and the one who knows them. Three means of knowledge are allowed: perception, inference and reliable testimony. The source of nature is too subtle to be seen, so it has to be inferred from its effects.",
+    "The inference depends on a theory of causation. Ishvarakrishna holds that an effect exists in its cause before it appears, and gives several reasons. What does not exist cannot be produced; a given product needs a particular material; and a cause can only make what it has the power to make. Curds come from milk and not from water. If the whole changing world is an effect, then there must be a single underlying stuff in which it was already contained. This is prakriti, nature in its original state. Nyaya philosophers replied that a pot is a new thing. If it were already in the clay, the potter’s work would be pointless.",
+    "From nature the rest unfolds in order. First comes intellect, then the sense of ‘I’, and from that the mind, the ten powers of sensing and acting, and the subtle elements that give rise to the physical ones. With nature and the self, the list comes to twenty-five principles. Three strands run through all of nature: sattva, which is light and illuminating; rajas, which moves and stimulates; and tamas, which is heavy and obstructs. The strands serve to explain differences between people as well as between things, since a clear intellect and a dull one differ only in their mixture.",
+    "The self is not on this production line. Ishvarakrishna argues that it must exist because arrangements serve someone. The commentators’ example is a bed, whose parts are put together for a person who will lie on it. Body and mind are arrangements too, and so they point beyond themselves to a conscious witness. This witness does not act or change. To the question of why unconscious nature should then work on its behalf, the poem answers with a comparison: milk flows to feed the calf, though milk knows nothing.",
+    "Release changes nothing in the self, which was never truly bound. The poem says that nature alone is bound, wanders through births and is set free. When discrimination dawns, nature withdraws like a dancer who has been seen. The body goes on for a time, as a potter’s wheel keeps turning after the hand is taken away, and at death the self stands alone. The poem does not mention a creator God. Later writers of the school argued openly against one, while the related Yoga school gave God a place in its system.",
+    "Critics went straight to the gap between the two principles. If the self never acts and nature has no awareness, it is hard to see how they could meet, or how the self could even seem to be bound. The Vedanta philosopher Shankara, who treated Samkhya as a leading opponent, argued that an unconscious nature could never produce so well ordered a world. Defenders explained the contact as a kind of reflection of the self in the intellect. The scheme itself outlasted its school. The list of principles and the three strands passed into Yoga, Vedanta, the Shaiva philosophy of Kashmir and Indian medicine."
+  ],
+  "importantWorks": [
+    {
+      "title": "Samkhyakarika (Verses on Samkhya)",
+      "year": 350,
+      "synopsis": "About seventy verses, his only known work, covering knowledge, causation, nature, the self and release. The date is approximate. The excerpt, verses 59 to 62, was translated by John Davies in Hindu Philosophy (1881). Davies writes ‘Soul’ for purusha, the conscious self, and ‘Nature’ for prakriti, and the words in brackets are his additions.",
+      "excerpt": "As a dancer, having exhibited herself on the stage ceases to dance, so does Nature (Prakriti) cease (to produce) when she has made herself manifest to soul. Generous Nature, endowed with modes, causes by manifold means, without benefit to herself, the benefit of Soul, which is devoid of modes, and makes no return. Nothing is more modest than Nature; that is my judgment. Saying ‘I have been seen,’ she does not expose herself again to the view of Soul. Wherefore not any Soul is bound, or is liberated, or migrates. It is Nature, which has many receptacles (or bodily forms of being), which is bound, or is liberated, or migrates.",
+      "url": "https://archive.org/details/hinduphilosophys00davi"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "cyrenaics",
+  "title": "Cyrenaics",
+  "status": "published",
+  "eraRange": "c. 400 – 250 BC",
+  "startYear": -400,
+  "tagline": "The pleasure of the present moment",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q750192",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyrenaics",
+  "members": [
+    {
+      "thinker": "aristippus",
+      "key": true
+    }
+  ],
+  "ledTo": [
+    "epicureanism"
+  ],
+  "coreIdeas": [
+    "Pleasure is the only thing good in itself, and pain the only thing bad in itself.",
+    "What counts is the particular pleasure felt now, not a lifetime total.",
+    "We can be certain of our own experiences, but not of the things that cause them.",
+    "Enjoy pleasures without being ruled by them."
+  ],
+  "description": [
+    "The Cyrenaics were a Greek school of philosophy that took pleasure felt in the present to be the goal of life. The school was named after Cyrene, a Greek city on the coast of what is now Libya, and traced itself to Aristippus, a companion of Socrates.",
+    "They are remembered for two bold claims: that the only thing good in itself is pleasure as we feel it now, and that we can know nothing for certain except our own experiences. No book by any of them survives.",
+    "## Who founded the Cyrenaic school?",
+    "Aristippus of Cyrene (c. 435–356 BC) came to Athens to hear Socrates and later lived by teaching, for a time at the court of Syracuse. Many stories show him at ease in luxury and equally at ease without it. Reproached for his affair with the courtesan Lais, he answered that he possessed her and was not possessed by her.",
+    "He taught his daughter Arete, and she taught her son, also named Aristippus and nicknamed \"the Mother-taught\". Ancient sources disagree about which Aristippus worked out the doctrine. Many scholars think that the grandson turned a way of living into a theory. Arete is one of the few women of the time known to have led a philosophical circle.",
+    "## Pleasure as the goal",
+    "All living things, the Cyrenaics said, seek pleasure and avoid pain from birth, without being taught. They described pleasure as a smooth movement and pain as a rough one. Between the two lies a state with neither, like the sea when it is calm, and that state is not pleasant.",
+    "The good is the particular pleasure. Happiness, understood as a whole life of pleasures added together, is worth wanting only because of the single pleasures that make it up. The past is gone and the future is uncertain, so the wise person makes good use of what is present. The Cyrenaics thought bodily pleasures stronger than those of the mind, though they allowed that we also take pleasure in things such as the good fortune of our country.",
+    "## Did they recommend a life of excess?",
+    "No. Some pleasures bring greater pains with them, and a wise person takes this into account. Wisdom is valuable because it frees us from envy, superstition and unreasonable passion, which spoil enjoyment. Aristippus put it as mastery: the best thing is not to go without pleasures but to use them without being carried away.",
+    "Their view of morality was more shocking to other Greeks. Nothing, they said, is just or shameful by nature, only by custom and law. A sensible person avoids wrongdoing because of the penalties and the bad name it brings. Friends, too, are made for the sake of their usefulness.",
+    "## What can we know?",
+    "The Cyrenaics held that we know only our own affections, the way we are being acted upon. When I taste honey I can be sure that I am being sweetened. I cannot be sure that the honey is sweet, since someone who is ill may taste it as bitter. Nor can I tell whether what you feel when you say \"sweet\" is like what I feel, although we use the same word.",
+    "This is one of the earliest statements of a problem that modern philosophers call the problem of other minds. Did they doubt that there is a world outside us at all? The ancient reports differ. The more usual reading is that they took something outside to be the cause of our experiences, and denied only that we can grasp what it is like.",
+    "## Cyrenaics and Epicureans",
+    "Epicurus agreed that pleasure is the goal and disagreed about almost everything else. For him the highest pleasure is a settled state, the absence of pain and disturbance. The Cyrenaics replied that this is the condition of someone asleep, or of a corpse. Epicurus thought that pleasures of the mind outweigh those of the body, because the mind can remember and look forward. He also believed that we should plan for a whole life, and for the Cyrenaics that was a mistake about where the good is found.",
+    "## Later Cyrenaics",
+    "Around 300 BC the school divided. Hegesias thought that happiness is impossible, since body and mind are open to so much suffering, and that the most one can aim at is to live without pain. Ancient writers called him \"the Death-persuader\" and said that he was forbidden to lecture in Alexandria because his hearers were killing themselves, a story that may be exaggerated. Anniceris gave more weight to friendship, gratitude and love of country, for which a wise person will accept some pain. Theodorus, called \"the Atheist\", made the goal joy and not single pleasures, and attacked common beliefs about the gods.",
+    "## Why did the school end?",
+    "By the middle of the third century BC the Epicureans had become the main defenders of pleasure, with a fuller account of nature, a settled community and many books. The Cyrenaics faded and are known today from reports by Diogenes Laertius, Sextus Empiricus, Cicero and Plutarch, several of them hostile.",
+    "## Why the Cyrenaics still matter",
+    "Their question about time has returned in modern philosophy: is it irrational to care less about my future than about my present? Their view of knowledge is discussed alongside Descartes and modern accounts of consciousness.",
+    "A good place to start is Book 2 of Diogenes Laertius's Lives of the Eminent Philosophers, which gives both the anecdotes about Aristippus and a summary of the school's teaching."
+  ]
+}

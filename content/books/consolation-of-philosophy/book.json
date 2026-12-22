@@ -1,0 +1,47 @@
+{
+  "slug": "consolation-of-philosophy",
+  "thinker": "boethius",
+  "title": "The Consolation of Philosophy",
+  "translator": "H. R. James",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/14328",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Preface"
+    },
+    {
+      "part": "",
+      "title": "Proem"
+    },
+    {
+      "part": "",
+      "title": "Book I. The Sorrows of Boethius"
+    },
+    {
+      "part": "",
+      "title": "Book II. The Vanity of Fortune's Gifts"
+    },
+    {
+      "part": "",
+      "title": "Book III. True Happiness and False (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book III. True Happiness and False (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book IV. Good and ILL Fortune"
+    },
+    {
+      "part": "",
+      "title": "Book V. Free Will and God's Foreknowledge"
+    },
+    {
+      "part": "",
+      "title": "Epilogue"
+    }
+  ]
+}

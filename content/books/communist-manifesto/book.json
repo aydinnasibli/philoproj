@@ -1,0 +1,27 @@
+{
+  "slug": "communist-manifesto",
+  "thinker": "marx",
+  "title": "The Communist Manifesto",
+  "translator": "Samuel Moore",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/61",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "I. Bourgeois and Proletarians"
+    },
+    {
+      "part": "",
+      "title": "II. Proletarians and Communists"
+    },
+    {
+      "part": "",
+      "title": "III. Socialist and Communist Literature"
+    },
+    {
+      "part": "",
+      "title": "IV. Position of the Communists in Relation to the Various Existing Opposition Parties"
+    }
+  ]
+}

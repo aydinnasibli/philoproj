@@ -90,7 +90,7 @@
     {
       "title": "The Clouds (by Aristophanes)",
       "year": -423,
-      "synopsis": "A comedy produced in 423 BC, the only portrait of Socrates written in his lifetime. It shows him as a fraudulent natural philosopher and sophist; Plato’s Apology names it as a source of the prejudice against him. The surviving text is a partial revision.",
+      "synopsis": "A comedy produced in 423 BC, the only full portrait of Socrates from his lifetime that survives. It shows him as a fraudulent natural philosopher and sophist; Plato’s Apology names it as a source of the prejudice against him. The surviving text is a partial revision.",
       "excerpt": "Strep. Socrates! My little Socrates! Socrates. Why callest thou me, thou creature of a day? Strep. First tell me, I beseech you, what are you doing. Soc. I am walking in the air, and speculating about the sun. Strep. And so you look down upon the gods from your basket, and not from the earth? Soc. For I should not have rightly discovered things celestial if I had not suspended the intellect, and mixed the thought in a subtle form with its kindred air. But if, being on the ground, I speculated from below on things above, I should never have discovered them. For the earth forcibly attracts to itself the meditative moisture. Water-cresses also suffer the very same thing.",
       "url": "https://www.gutenberg.org/ebooks/2562"
     },
@@ -99,7 +99,8 @@
       "year": -399,
       "synopsis": "On his way to answer the charge of impiety, Socrates asks a confident priest what piety is. Every definition fails, and his question — is the pious loved by the gods because it is pious, or pious because they love it? — is still discussed.",
       "excerpt": "EUTHYPHRO: Yes, I should say that what all the gods love is pious and holy, and the opposite which they all hate, impious. SOCRATES: Ought we to enquire into the truth of this, Euthyphro, or simply to accept the mere statement on our own authority and that of others? What do you say? EUTHYPHRO: We should enquire; and I believe that the statement will stand the test of enquiry. SOCRATES: We shall know better, my good friend, in a little while. The point which I should first wish to understand is whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods.",
-      "url": "https://www.gutenberg.org/ebooks/1642"
+      "url": "https://www.gutenberg.org/ebooks/1642",
+      "text": "euthyphro"
     },
     {
       "title": "Apology (by Plato)",
@@ -114,7 +115,8 @@
       "year": -399,
       "synopsis": "In prison, an old friend begs Socrates to escape. Socrates argues that one must never do wrong, even in return for a wrong, and imagines the Laws of Athens explaining why he should not break them.",
       "excerpt": "Are all our former admissions which were made within a few days to be thrown away? And have we, at our age, been earnestly discoursing with one another all our life long only to discover that we are no better than children? Or, in spite of the opinion of the many, and in spite of consequences whether better or worse, shall we insist on the truth of what was then said, that injustice is always an evil and dishonour to him who acts unjustly?",
-      "url": "https://www.gutenberg.org/ebooks/1657"
+      "url": "https://www.gutenberg.org/ebooks/1657",
+      "text": "crito"
     },
     {
       "title": "Symposium (by Plato)",
@@ -135,7 +137,8 @@
       "year": 0,
       "synopsis": "Xenophon’s defence and recollections of Socrates: a refutation of the charges, followed by conversations in which Socrates gives practical advice on piety, self-control, friendship and public life. It is the main alternative to Plato’s portrait.",
       "excerpt": "Capable of reasonably setting forth and defining moral questions, he was also able to test others, and where they erred, to cross-examine and convict them, and so to impel and guide them in the path of virtue and noble manhood. With these characteristics, he seemed to be the very impersonation of human perfection and happiness.",
-      "url": "https://www.gutenberg.org/ebooks/1177"
+      "url": "https://www.gutenberg.org/ebooks/1177",
+      "text": "memorabilia"
     }
   ]
 }

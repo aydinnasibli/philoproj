@@ -1,0 +1,89 @@
+{
+  "slug": "fazang",
+  "name": "Fazang",
+  "status": "published",
+  "era": "imperial-china",
+  "birthYear": 643,
+  "deathYear": 712,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "In practicing the virtues, when one is perfected, all are perfected.",
+  "shortSummary": "Fazang (643–712) gave Huayan Buddhism, one of the great philosophical schools of Tang China, its systematic form. He argued that nothing exists on its own: each thing depends on all others and helps to make them what they are. He explained this at court with mirrors, coins and a golden lion.",
+  "avatarUrl": "/media/portraits/fazang-rFESAmafYiXHymgyG9MoPQTYAF4SZV.jpg",
+  "portraitCredit": {
+    "author": "Unknown 13th-century artist",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fazang,_buddhist_Monk,_Japanese_print,_13th_century.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q1349949",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Fazang",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kukai",
+      "strength": "medium"
+    },
+    {
+      "thinker": "zhu-xi",
+      "strength": "weak"
+    }
+  ],
+  "keyTakeaways": [
+    "Nothing is what it is by itself. A thing has no fixed core of its own, which is what Buddhists call emptiness, and for Fazang this means that it exists only through its relations with everything else.",
+    "A rafter is a rafter only in a building. Taken away, it is a plank or firewood. And without the rafter this building would not be the same building, so the part and the whole make each other.",
+    "‘One is all’ does not say that everything melts into a single stuff. A rafter and a tile stay different. Each belongs to the other’s being precisely by doing its own separate job in the same whole.",
+    "A lion cast in gold is his picture of reality. The gold stands for the empty nature that all things share, the lion for the shapes it takes. There is no lion apart from the gold, and no gold without some shape.",
+    "In the old image of Indra’s net, a jewel hangs at every crossing and each jewel reflects all the others, with the reflections inside them too. Huayan thinkers used it to picture relations that never come to an end.",
+    "Counting shows that a unit depends on its series. In his example of ten coins, the first counts as ‘one’ only because it can lead on to ten, and there is no ten without the one.",
+    "Buddhist teachings that contradict each other can all be kept, because they suit different hearers. He ranked them in five levels, with the complete or ‘round’ teaching of the Flower Garland Sutra at the top.",
+    "The first true step already contains the goal. If all stages of the path depend on each other, then the moment of first setting one’s heart on awakening is not cut off from awakening itself."
+  ],
+  "biography": [
+    "Fazang was born in 643 in Chang’an, the capital of Tang China, to a family from Sogdiana, the land of merchants around Samarkand. His surname, Kang, marks that origin, though he grew up Chinese in language and education. At sixteen, the biographies say, he burned off a finger before a relic of the Buddha as an act of devotion. He then studied with Zhiyan (602–668), an expert on the Flower Garland Sutra, a vast Indian scripture whose Chinese name, Huayan, became the name of the school. A fellow student was the Korean monk Uisang, to whom he later wrote with warmth and respect.",
+    "He was ordained only after his teacher’s death and quickly became one of the best-known monks in the empire. He lectured on the Flower Garland Sutra some thirty times, worked with translators from India and Central Asia, and took part in the new and longer translation of the sutra made under the Khotanese monk Shikshananda between 695 and 699. Officials also asked him for rain in times of drought, and for rituals against the Khitan invaders in 697. The records of his life are full of marvels, such as earth tremors during his lectures, and historians read them as evidence of his reputation more than of events.",
+    "Much of this happened under Empress Wu, the only woman to rule China in her own name. She needed support that Confucian tradition would not give, and Buddhism offered it. Her patronage helped to make Huayan a leading school, and a picture of the universe with one radiant Buddha at its centre could flatter a monarch. In 705, when the empress was old and ill, Fazang took the side of those who removed her, and he went on to serve her successors. Some modern scholars see an opportunist, others a monk protecting his community. He died in 712.",
+    "The idea at the heart of his work begins from Nagarjuna’s teaching that all things are empty, that is, without an independent nature. Fazang asks what this says about how things are related. If a thing has no private core, then what it is must come from its connections. In his Treatise on the Five Teachings he examines a building. A critic asks what the building is. It is the rafter, Fazang replies, because the rafter makes the building. The critic objects that one rafter alone is not a building. True, comes the answer, but then it is not a rafter either: the name fits only when the whole is there.",
+    "From this he draws six features that belong to every part of a whole. It is the whole, since it makes the whole; it is particular, since it is one part among others. It is the same as the other parts, because all join in a single result, and different, because each keeps its own shape. It is integrated, since the parts together form one thing, and it is separate, since each stays what it is. None of the six cancels another. A football team would serve as a modern example: the goalkeeper is a goalkeeper only within a team, and is useful to it by not doing what the forwards do.",
+    "He was gifted at making such thoughts visible. It is said that he set ten mirrors around a Buddha image and a lamp, eight at the sides, one above and one below, and let his students watch the reflections multiply within reflections. The Essay on the Golden Lion belongs with this story. By tradition he pointed to a gold statue in the palace while teaching Empress Wu: the gold can take any shape, the shape is nothing apart from the gold, and in every single hair the whole golden lion is present. It is uncertain whether the text we have was written by him or records a lecture.",
+    "Several difficulties have been pressed. If everything involves everything else, it seems that a change in the smallest part should alter the entire world, and that nothing could be understood until all is. Defenders answer that Fazang is speaking of what it is for things to be what they are, not claiming that every event has a noticeable effect everywhere. Another worry is ethical: if each thing is perfect in its place, suffering and cruelty seem to be accepted. Liu Ming-wood and others have compared his world with that of Leibniz, where each substance mirrors the universe, while noting that Fazang has no creator to arrange the harmony. Even within his school there was dissent. His pupil Huiyuan rejected part of the five-level ranking.",
+    "Chengguan (738–839) and Zongmi (780–841) carried the school on, the first with a famous account of principle and phenomena, the underlying truth and particular events, as interpenetrating without obstruction. The persecution of the 840s broke its institutions, but its vocabulary passed into Chan. The Neo-Confucians of the Song dynasty, who criticised Buddhism, also worked with a contrast between principle and concrete things that owes something to Huayan. In Korea it became Hwaeom through Uisang, and in Japan Kegon, whose great temple is Todaiji in Nara. In recent decades Fazang has been read alongside theories of relations and wholes, and by environmental thinkers looking for a picture of mutual dependence."
+  ],
+  "importantWorks": [
+    {
+      "title": "Treatise on the Five Teachings of Huayan",
+      "year": 677,
+      "synopsis": "His most important systematic work, written fairly early in his career; the date is approximate. It sorts Buddhist doctrines into five levels and explains how things depend on and include each other. It contains the counting of ten coins and the dialogue on the rafter and the building, with its six characteristics."
+    },
+    {
+      "title": "Record of Exploring the Mysteries of the Flower Garland Sutra",
+      "year": 690,
+      "synopsis": "A very large commentary on the older, sixty-scroll translation of the sutra; the date is approximate. Fazang first discusses the purpose and ranking of the text and then explains it passage by passage. It sets out the ‘ten mysterious gates’, ten ways of describing how all things are present in one another without confusion."
+    },
+    {
+      "title": "Commentary on the Awakening of Faith",
+      "year": 0,
+      "synopsis": "An explanation of a short treatise on the One Mind that was hugely influential in East Asia. Fazang describes the mind as having an unchanging side and a side that arises and passes away, like water and waves. He draws at many points on the earlier commentary by the Korean monk Wonhyo."
+    },
+    {
+      "title": "Essay on the Golden Lion",
+      "year": 699,
+      "synopsis": "The best-known short introduction to Huayan thought, linked by tradition to a lecture given to Empress Wu around the turn of the eighth century. Ten brief sections use a lion made of gold to explain emptiness, appearance and mutual inclusion. Whether Fazang wrote it himself in its present form is uncertain."
+    },
+    {
+      "title": "Records of the Transmission of the Flower Garland Sutra",
+      "year": 692,
+      "synopsis": "An account of the sutra’s history in China: its translators, the monks who lectured on it, and lay people whose lives were changed by reciting or copying it. It mixes documents with miracle stories, and shows Fazang as a historian and a promoter of devotion as well as a philosopher. The date is approximate."
+    },
+    {
+      "title": "Commentary on the Heart Sutra",
+      "year": 702,
+      "synopsis": "A brief explanation of the most widely recited of the wisdom scriptures. Its line ‘form is emptiness, emptiness is form’ gives him the chance to show that emptiness is not nothingness: because things lack a fixed nature they can arise at all, and because they arise they are shown to lack one."
+    },
+    {
+      "title": "Reflections on Returning to the Source",
+      "year": 0,
+      "synopsis": "A late and compact guide to contemplation, traditionally given to Fazang although his authorship has been questioned. It moves from the one pure and perfect source of all things to its two functions and its various aspects, and ends with exercises in stilling the mind and in clear insight."
+    }
+  ]
+}

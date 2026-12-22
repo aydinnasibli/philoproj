@@ -6,9 +6,15 @@
   "birthYear": 1238,
   "deathYear": 1317,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Real distinction is the fabric of existence; God alone is independent.",
-  "shortSummary": "A thirteenth-century South Indian philosopher who founded Dvaita ('dualism') Vedanta. Against both Shankara and Ramanuja, he insisted on five permanent differences and on God's complete independence over a genuinely real world.",
-  "avatarUrl": "",
+  "hookQuote": "The Brahman is known rightly then only when He is known as separate from the Jiva.",
+  "shortSummary": "Madhva was a thirteenth-century theologian from the coast of Karnataka who founded the Dvaita, or dualist, school of Vedanta. He held that God, souls and matter are truly and permanently different, and that everything except God, whom he identified with Vishnu, exists in dependence.",
+  "avatarUrl": "/media/portraits/madhva-IHR6zkenZFahzzBBARwLgnzrUzhH3S.jpg",
+  "portraitCredit": {
+    "author": "T.sujatha",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B0%AE%E0%B0%A6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A1%E0%B1%81.jpg"
+  },
   "networkX": 59.5,
   "networkY": 66,
   "wikidataId": "Q335371",
@@ -16,41 +22,64 @@
   "taught": [],
   "influenced": [],
   "keyTakeaways": [
-    "Dvaita ('dualism') splits all reality into two levels: independent reality (svatantra — God/Vishnu alone) and dependent reality (paratantra — souls and matter).",
-    "He defended five permanent differences (panchabheda): between God and souls, God and matter, one soul and another, souls and matter, and one physical thing and another.",
-    "Against Advaita's claim that difference is an illusion, Madhva argued that even noticing two things are identical only makes sense if difference itself is real.",
-    "Healthy perception is fundamentally reliable: we genuinely see real trees, friends and suffering, not cosmic illusions.",
-    "Because souls remain permanently distinct from God, liberation means entering a clear, loving relationship with God rather than dissolving into God.",
-    "His controversial doctrine of innate soul-hierarchy (taratamya) holds that souls differ permanently in their natural capacity for understanding and joy.",
-    "His epistemology relies on the inner 'witness' (sakshi), a direct awareness that verifies basic facts like pain, pleasure and the flow of time without endless proof.",
-    "His sharp logical style launched centuries of rigorous debate between Dvaita and Advaita scholars across southern India."
+    "Reality is of two kinds, independent and dependent. Only Vishnu exists and acts by his own power. Souls and matter are fully real, but they rely on him at every moment for what they are and do.",
+    "There are five lasting differences: between God and souls, God and matter, one soul and another, souls and matter, and one material thing and another. Knowing them rightly is part of knowing God, and liberation does not remove them.",
+    "Ordinary experience deserves trust. We perceive ourselves as distinct from God and from each other. If perception were wrong about something so basic, we could not rely on it even to hear or read the scriptures.",
+    "Scripture cannot teach that the soul is God. Since we learn scripture through perception and inference, it cannot overturn them on matters they already settle. Passages that seem to speak of identity must be read as speaking of likeness or dependence.",
+    "‘You are not that.’ By dividing the Sanskrit of the Chandogya Upanishad differently, Madhva turned the best-known statement of oneness, ‘you are that’, into a denial. The reading is grammatically possible, but critics have found it forced.",
+    "Souls differ by nature. Each has its own inborn capacities and its own place in a scale of beings. Even in liberation, freed souls enjoy different degrees of bliss, each as full as that soul can hold.",
+    "Not every soul will be saved. Madhva taught that some are fit for liberation, some will go on being reborn, and some are bound for darkness. This doctrine of permanent exclusion is very unusual in Hindu thought.",
+    "Liberation is a gift. Study, right action and knowledge of God’s greatness lead to devotion, and devotion draws God’s grace, but only that grace breaks the chain of rebirth. The soul remains a servant and never becomes God."
   ],
   "biography": [
-    "Madhvacharya — born Vasudeva around 1238 in a village near Udupi on the coast of Karnataka — was known even as a boy for his physical strength and stubborn independent streak. Ordained young into a monastery of Advaita (non-dualist) Vedanta, he soon clashed openly with his teachers. He could not accept their core claim that the everyday world is an illusion and that the individual soul is actually identical with Brahman (the ultimate reality). To Madhva, that doctrine contradicted both ordinary experience and the plain wording of Hindu scripture.",
-    "After traveling north to Badarinath in the Himalayas — where tradition says the ancient sage Vyasa instructed him to write his own commentaries — Madhva returned south to found a monastery centered on the Krishna temple at Udupi. He established eight monastic houses (ashta mathas) that still rotate stewardship of the temple today, debated rival scholars across India, and wrote thirty-seven compact, combative Sanskrit treatises before his death around 1317.",
-    "In Vedanta philosophy, Madhva sits at the opposite pole from Shankara. Think of a vivid analogy: Shankara argued that individual souls are like reflections of the moon in puddles — once you understand the puddle is an illusion, there is only one moon. Madhva replied that if you stub your toe, the pain is painfully real, and no ordinary person feels like an infinite, all-knowing God. Even Ramanuja's middle position — calling souls and matter God's 'body' — went too far for Madhva, because if an imperfect world is part of God, then human weakness and suffering would stain God's perfection.",
-    "Instead, Madhva built Dvaita ('dualism') around a single crisp split: independent reality (svatantra) versus dependent reality (paratantra). Only God (Vishnu) is completely self-sufficient. Physical matter and individual souls genuinely exist and act, yet they depend on God to keep existing from moment to moment. Think of a melody playing on a speaker: the sound waves are completely real — you can hear them, dance to them, be moved by them — yet without the power source keeping the speaker running, the song stops instantly.",
-    "To map out that real world, Madhva listed five permanent differences (panchabheda): between God and souls, between God and matter, between one soul and another, between souls and matter, and between one piece of matter and another. Real variety is not a mistake to erase, he argued; it is the way reality is built. Notice how this works in everyday language: saying 'two cars are the same model' still relies on there being two distinct cars parked in two distinct spots. Erase all difference, and words stop pointing to anything.",
-    "To defend common-sense knowledge against skepticism, Madhva introduced the sakshi — an inner intuitive 'witness' inside every conscious being. Suppose someone asks how you prove you have a headache right now, or how you know five minutes just passed. If every single belief needed an outside proof, you would be trapped in an endless chain of proofs forever. The sakshi directly registers basic conscious facts — your own existence, pleasure, pain, space and time — giving perception, inference and reliable testimony a firm floor to stand on.",
-    "Critics did not let Madhva off easily. Advaita defenders like Madhusudana Sarasvati argued that treating souls as permanently separate from God limits God's infinity — if something stands outside God, God is not all-encompassing. Others sharply questioned his doctrine of taratamya (the innate, permanent ranking of souls, which in Madhva's system even places some souls beyond final liberation), objecting that it clashes with the Hindu ideal of universal mercy and makes divine justice look rigid. Even today, scholars debate how Madhva reconciles genuine human choice with God's total independence.",
-    "Like Shankara and Ramanuja before him, Madhva commented on the triple canon of Vedanta: the Brahma Sutras, the Bhagavad Gita and the principal Upanishads. His tradition inspired both the warm Kannada devotional songs of the Haridasa poets and an astonishing school of later analytic logicians led by Jayatirtha and Vyasatirtha. By defending stubborn realism and real distinction, Madhva kept Vedanta's classic three-way argument — non-dualism, qualified non-dualism and dualism — sharp and productive for centuries."
+    "Madhva was born at Pajaka, a village near Udupi on the west coast of what is now Karnataka. The usual dates are 1238 to 1317, though some scholars prefer 1199 to 1278. The main source for his life is the Madhvavijaya, a long Sanskrit poem by Narayana Panditacharya, whose father had been Madhva’s disciple. It is a work of devotion and includes many miracles, such as crossing the Ganges without getting wet. It is useful for the outline of his career, but not for every detail.",
+    "He was named Vasudeva and came from a Brahmin family. While still in his teens he became a renouncer under a teacher called Achyutapreksha, and received the name Purnaprajna; later he was known as Anandatirtha. The order he had joined read the Upanishads in the non-dualist way, and he argued with his teacher about it until he began to teach a view of his own. He travelled in north India, debated with rival scholars and set up an image of Krishna at Udupi, where the temple and its monasteries are still the centre of his tradition.",
+    "Tradition credits him with thirty-seven works, all in Sanskrit and mostly very brief in style. They include commentaries on the Brahma Sutras, the Bhagavad Gita and the main Upanishads, a verse treatise called the Anuvyakhyana which argues his case at more length, a summary of the Mahabharata and several short essays on logic and the kinds of things that exist. His followers call the system Tattvavada, the doctrine of what is real. The more common name Dvaita, ‘dualism’, is a little misleading, since he believed in very many separate things.",
+    "The basic division is between what is independent and what depends on it. Vishnu alone is independent. Souls and matter are eternal and were not made out of nothing, yet they exist, change and act only because he wills it. Madhva thought that this makes God greater than the non-dualist account does. If the soul were secretly the same as Brahman, worship would be a mistake, and there would be nobody to be grateful to. Ramanuja had also defended a personal God, but by calling souls God’s body he had, in Madhva’s eyes, brought the two too close together.",
+    "His argument begins with knowledge. When we see a tree and a stone we see that they differ, and nobody ever perceives that he or she is the ruler of the universe. Followers of Shankara replied that such experience is a shared illusion, corrected by scripture. Madhva answered that we know scripture only by hearing it and reasoning about it. If those means are unreliable, so is whatever we learn from them. Knowledge must therefore be accepted as sound in itself unless something definite shows it to be wrong, as when a rope has been taken for a snake.",
+    "That left the texts which appear to teach oneness. In the Chandogya Upanishad a father tells his son Shvetaketu nine times ‘tat tvam asi’, ‘you are that’. In the Sanskrit the preceding word ends in a long vowel, which allows the phrase to be divided as ‘atat tvam asi’, ‘you are not that’. Madhva pointed out that the father’s examples, such as rivers and the sea or a bird tied by a string, involve two things, not one. He also quoted verses which nobody else has been able to trace. Appayya Dikshita accused him of inventing them, and modern scholars still argue about the question.",
+    "His view of souls is stern. Each has a fixed character that is not the product of earlier deeds; karma only brings out what is already there. So some souls are destined for release, some for endless rebirth and some for darkness. Critics have asked how a good God could allow this, since everything depends on his will. For those who can be saved, the way lies through study, a teacher, detachment and above all devotion, which Madhva understood as love joined to knowledge of God’s greatness. He also claimed to be an incarnation of the wind god Vayu, who mediates between Vishnu and human beings.",
+    "Jayatirtha, in the fourteenth century, explained Madhva’s compressed writings in clear prose, and Vyasatirtha, in the fifteenth and sixteenth, turned them into a detailed attack on Advaita that its defenders had to answer. The poet-singers of Karnataka known as the Haridasas, among them Purandara Dasa, carried the devotion of the school to people who knew no Sanskrit. Early European scholars suggested that Madhva had borrowed from Christians, but few accept this now. Dvaita is still taught at Udupi and elsewhere as one of the three main schools of Vedanta."
   ],
   "importantWorks": [
     {
       "title": "Commentary on the Brahma Sutras (Brahmasutrabhashya)",
-      "year": 1275,
-      "synopsis": "Madhva's compact, assertive commentary reading Badarayana's aphorisms as a defense of Dvaita realism, God's complete independence and eternal distinction between God, souls and matter. Translated into English by S. Subba Rau in 1904.",
-      "url": "https://archive.org/stream/BrahmasutraMadhvaEnglish/Brahmasutra%20Madhva%20English_djvu.txt"
+      "year": 0,
+      "synopsis": "His basic reading of the text on which every school of Vedanta had to comment. He takes its opening call to enquire into Brahman as a call to know Vishnu, who is distinct from the souls and the world he governs. The style is brief and full of quotations. S. Subba Rau’s 1904 English version is linked.",
+      "url": "https://archive.org/details/BrahmasutraMadhvaEnglish"
     },
     {
-      "title": "Logical Exposition (Anuvyakhyana)",
-      "year": 1280,
-      "synopsis": "A demanding verse treatise defending Dvaita against Advaita and other rival schools, setting out Madhva's core logical arguments for real difference and reliable perception."
+      "title": "Further Explanation (Anuvyakhyana)",
+      "year": 0,
+      "synopsis": "A verse companion to his commentary on the Brahma Sutras, written to justify its readings by argument and to refute other schools. It defends the reality of difference and the reliability of perception, and is often thought his most important work. Jayatirtha’s Nyayasudha is a famous commentary on it."
     },
     {
-      "title": "Examination of Truth (Tattvaviveka)",
-      "year": 1270,
-      "synopsis": "A brief independent treatise sketching the central divide between independent reality (God) and dependent reality (souls and matter)."
+      "title": "Commentary on the Chandogya Upanishad",
+      "year": 0,
+      "synopsis": "One of his commentaries on the Upanishads. It argues that the teaching given to Shvetaketu asserts the soul’s dependence on God and denies that they are the same. The excerpt gives the Upanishad’s famous sentence as Madhva understood it, in the translation by Srisa Chandra Vasu (1910).",
+      "excerpt": "(That highest God is) the Essence and Ruler of all, the desired of all, and known through the subtlest intellect. All this universe is controlled by Him, He pervades it all and is the Good. This God is the destroyer of all and full of perfect qualities. Thou O Svetaketu art not that God (why then this conceit).",
+      "url": "https://archive.org/details/in.ernet.dli.2015.274390"
+    },
+    {
+      "title": "Commentary on the Katha Upanishad",
+      "year": 0,
+      "synopsis": "A commentary on the dialogue between the boy Nachiketas and Yama, the god of death. Madhva takes Yama to be teaching about two beings, the hidden God and the soul that undergoes death and rebirth, and holds that Brahman is rightly known only when known as separate from the soul. A 1909 translation is linked.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.282411"
+    },
+    {
+      "title": "Discernment of Reality (Tattvaviveka)",
+      "year": 0,
+      "synopsis": "A very short treatise that sorts everything there is. The first division is between the independent, which is Vishnu, and the dependent. Dependent things are then divided into positive and negative, conscious and unconscious, and so on. It offers a map of Madhva’s system in a few verses."
+    },
+    {
+      "title": "Commentary on the Bhagavad Gita (Gitabhashya)",
+      "year": 0,
+      "synopsis": "A prose commentary on the Gita, which Madhva also treated in a second work on its meaning. He reads Krishna’s teaching as a call to act without selfish desire, in devotion to Vishnu as the supreme and separate Lord. Knowledge is needed because love of God grows from knowing his greatness."
+    },
+    {
+      "title": "Determination of the Meaning of the Mahabharata (Mahabharatatatparyanirnaya)",
+      "year": 0,
+      "synopsis": "A long verse retelling that aims to show what the epics truly teach. Vishnu’s supremacy is the central theme, and Hanuman and Bhima have leading parts as incarnations of the wind god Vayu, of whom Madhva regarded himself as the third. It links his theology with stories that ordinary worshippers knew."
     }
   ]
 }

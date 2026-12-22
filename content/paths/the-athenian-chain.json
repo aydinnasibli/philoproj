@@ -2,9 +2,9 @@
   "slug": "the-athenian-chain",
   "title": "The Athenian Chain",
   "status": "published",
-  "description": "Follow philosophy from teacher to student: Socrates, his student Plato, and Plato's student Aristotle — three generations that shaped everything after them.",
+  "description": "Socrates taught Plato, and Plato taught Aristotle. Follow three generations in one city: a man who wrote nothing, a pupil who made him the hero of his dialogues, and a pupil of the pupil who rejected his teacher’s most famous idea.",
   "difficulty": "beginner",
-  "estimatedMinutes": 25,
+  "estimatedMinutes": 40,
   "tags": [
     "Ancient Greece",
     "Ethics"
@@ -14,34 +14,37 @@
       "type": "philosopher",
       "thinker": "socrates",
       "title": "Start with questions",
-      "description": "Meet the man who wrote nothing and questioned everyone."
+      "description": "Socrates claimed to know nothing worth knowing, and spent his days asking people who thought they did. Pick one of his questions, such as ‘What is courage?’, and see how far you get before he would stop you."
     },
     {
       "type": "reading",
       "title": "Why the trial mattered",
-      "description": "Two minutes on the event that turned a street philosopher into a symbol.",
+      "description": "How the death of one old man in 399 BC gave philosophy its founding story.",
       "content": [
-        "In 399 BC an Athenian jury found Socrates guilty of impiety and corrupting the young. He could have proposed exile; instead he suggested, half-seriously, that the city reward him with free meals for life.",
-        "His calm death convinced his followers that philosophy was worth living — and dying — for. Plato spent the rest of his life writing dialogues that kept Socrates' questions alive."
+        "In 399 BC three citizens, Meletus, Anytus and Lycon, brought Socrates to court. The charges were that he did not recognise the gods of the city, that he introduced new divine things, and that he corrupted the young. He was about seventy.",
+        "The timing matters. Five years earlier Athens had lost a long war against Sparta, and a group of oligarchs, the Thirty, had ruled by terror before democracy was restored. Critias, one of their leaders, had been among Socrates’ companions, as had Alcibiades, who had gone over to the enemy. An amnesty covered most offences from before the restoration, so his accusers could not easily have charged him over those friendships. Many historians think that they lay behind the case all the same.",
+        "In Plato’s Apology, Socrates does not beg. He tells the jury, several hundred citizens, that he is like a gadfly stinging a large, sleepy horse, and that they will not easily find another. They found him guilty by a fairly narrow margin. Asked to propose a penalty, he said that what he deserved was free meals at public expense, an honour given to Olympic victors. Then he offered a fine, which his friends would guarantee. The jury voted for death.",
+        "His friends arranged an escape. In the Crito he turns it down: he has lived his whole life under the laws of Athens, and to break them now because a verdict went against him would undo everything he had said about justice. He drank the hemlock among his friends, talking about the soul.",
+        "Plato was in his late twenties. He gave up the political career his family expected, and for the next fifty years wrote dialogues in which Socrates goes on asking questions. Nearly everything in this path starts from one thought: a city killed its best citizen for thinking in public. What kind of city, and what kind of knowledge, would have made that impossible?"
       ]
     },
     {
       "type": "philosopher",
       "thinker": "plato",
       "title": "From questions to Forms",
-      "description": "Plato turns Socrates' questions into a theory of reality."
+      "description": "Socrates asked what justice is, and Plato asked what such a thing would have to be: something unchanging that thought can grasp and the senses cannot. Follow the prisoners out of the cave."
     },
     {
       "type": "philosopher",
       "thinker": "aristotle",
       "title": "Back to the world",
-      "description": "Aristotle brings philosophy down from the Forms to the things around us."
+      "description": "Aristotle spent twenty years in Plato’s Academy and came away unconvinced by the Forms. The nature of a horse is in horses. The same habit of looking shapes his biology, his ethics and his politics."
     },
     {
       "type": "school",
       "school": "aristotelianism",
       "title": "Where the chain led",
-      "description": "See how Aristotle's thought lived on for two thousand years."
+      "description": "Aristotle’s school, the Lyceum, declined after a few generations. His books went on to be studied in Baghdad, Córdoba and Paris for the better part of two thousand years. This page tells how."
     }
   ]
 }

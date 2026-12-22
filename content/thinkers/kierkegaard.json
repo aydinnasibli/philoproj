@@ -8,11 +8,11 @@
   "coreBranch": "Philosophy of Religion",
   "hookQuote": "Let others complain that the times are wicked. I complain that they are paltry; for they are without passion.",
   "shortSummary": "A Danish philosopher and religious writer who argued, often through pseudonyms, that the truths that matter most must be lived rather than merely known. His accounts of choice, anxiety, despair and faith made him a forerunner of existentialism.",
-  "avatarUrl": "/media/portraits/kierkegaard-Q0FVrcfVrJCOU7PFu9VynunwzMZglL.jpg",
+  "avatarUrl": "/media/portraits/kierkegaard-LqNGtVknH0DsSqVF2i4ZkSVNnRasaM.jpg",
   "portraitCredit": {
-    "author": "Royal Danish Library",
+    "author": "The Royal Library, Denmark",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:S%C3%B8ren_Kierkegaard_(1813-1855)_-_(cropped).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Kierkegaard_portrait.png"
   },
   "networkX": 79.333336,
   "networkY": 30,
@@ -62,7 +62,7 @@
     "In 1845–46 he provoked the satirical paper The Corsair, which answered with a series of attacks that mocked even his appearance. He gave up the daily walks through Copenhagen that he called his ‘people baths’ and the idea of becoming a pastor, and began a second authorship of explicitly Christian works: Works of Love (1847), Christian Discourses (1848), and, under the pseudonym ‘Anti-Climacus’, The Sickness unto Death (1849) and Practice in Christianity (1850). In The Point of View for My Work as an Author, written in 1848 and published after his death, he claimed that he had been a religious author from first to last.",
     "Kierkegaard wrote against philosophical system-building, above all the Hegelianism that had come to dominate Copenhagen by the end of the 1830s, which he thought forgot the existing individual who must decide how to live. Recent scholars stress that his target was often the Danish Hegelians, such as J. L. Heiberg and H. L. Martensen, more than Hegel himself. In the Postscript the pseudonym Johannes Climacus argues that ‘subjectivity is truth’: in matters of existence what counts is how one relates to the truth, and since reflection can always go on, a decision requires a leap. Life can be lived in different spheres: the aesthetic, a spectator’s pursuit of the interesting; the ethical, of commitment and duty; and the religious, which in its Christian form rests on the ‘absolute paradox’ of God become man, an event that reason cannot reach.",
     "Fear and Trembling, by ‘Johannes de silentio’, asks whether Abraham’s readiness to sacrifice Isaac can be justified by a ‘teleological suspension of the ethical’, and describes a ‘knight of faith’ who looks like an ordinary citizen. The Concept of Anxiety calls anxiety ‘the dizziness of freedom’, the state in which a person faces their own possibilities. The Sickness unto Death describes the self as a synthesis of opposites that must relate itself to itself, and despair as the failure to be oneself, cured only by faith. Works of Love sets love of the neighbour, which includes everyone, against preferential love of friends and lovers, and A Literary Review (1846) criticises ‘the present age’, in which the press and an abstract ‘public’ level all individuals.",
-    "After the death of Bishop J. P. Mynster in January 1854, Martensen, his successor, called him ‘a witness to the truth’. Kierkegaard replied with an open attack on the Danish state church for confusing comfortable ‘Christendom’ with the Christianity of the New Testament, in newspaper articles and in his own broadsheet, The Moment, of which ten issues appeared in 1855. In the autumn of 1855 he collapsed in the street and was taken to hospital, where he died on 11 November 1855, aged forty-two, possibly of tuberculosis of the spine. He told his friend Emil Boesen, a pastor, that he still believed in Christ.",
+    "After the death of Bishop J. P. Mynster in January 1854, Martensen, his successor, called him ‘a witness to the truth’. Kierkegaard replied with an open attack on the Danish state church for confusing comfortable ‘Christendom’ with the Christianity of the New Testament, in newspaper articles and in his own broadsheet, The Moment, of which nine issues appeared in 1855; a tenth was ready in manuscript when he died. In the autumn of 1855 he collapsed in the street and was taken to hospital, where he died on 11 November 1855, aged forty-two, possibly of tuberculosis of the spine. He told his friend Emil Boesen, a pastor, that he still believed in Christ.",
     "Little read outside Scandinavia in the nineteenth century, he was translated into German in the early twentieth century and into Japanese before English. Heidegger, Jaspers, Marcel, Sartre and Lévinas drew on him, and he came to be called the ‘father of existentialism’, though his own thought was Christian throughout. Wittgenstein described him as by far the most profound thinker of the nineteenth century. He also influenced theologians inside and outside his own Lutheran tradition, writers from Ibsen and Kafka to Auden, and psychotherapists such as Ludwig Binswanger and R. D. Laing."
   ],
   "importantWorks": [
@@ -111,6 +111,14 @@
       "synopsis": "Anti-Climacus calls readers to become ‘contemporary’ with Christ in his lowliness, facing the possibility of offence, rather than admiring him through eighteen centuries of success. Its implied charge against the established church led toward his final attack. The link is Hollander’s 1923 selection, where it appears as ‘Preparation for a Christian Life’.",
       "excerpt": "Pause is given by the fact that he who invites is, and insists on being, the definite historic person he was 1800 years ago, and that he as this definite person, and living under the conditions then obtaining, spoke these words of invitation.—He is not, and does not wish to be, one about whom one may simply know something from history (i.e. world history, history proper, as against Sacred History); for from history one cannot \"learn\" anything about him, the simple reason being that nothing can be \"known\" about him.",
       "url": "https://www.gutenberg.org/ebooks/60333"
+    },
+    {
+      "title": "Selections from the Writings of Kierkegaard",
+      "year": 1923,
+      "synopsis": "One of the first English translations, by Lee M. Hollander. It has aphorisms from Either/Or, the banquet from Stages on Life’s Way, part of Fear and Trembling, part of Practice in Christianity, and the late attacks on the Danish Church.",
+      "excerpt": "What is a poet? An unhappy man who conceals profound anguish in his heart, but whose lips are so fashioned that when sighs and groans pass over them they sound like beautiful music.",
+      "url": "https://www.gutenberg.org/ebooks/60333",
+      "text": "selections"
     }
   ]
 }

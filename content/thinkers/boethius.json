@@ -8,7 +8,12 @@
   "coreBranch": "Metaphysics",
   "hookQuote": "So true is it that nothing is wretched, but thinking makes it so, and conversely every lot is happy if borne with equanimity.",
   "shortSummary": "A Roman senator and official under the Ostrogothic king Theoderic whose Latin translations and commentaries carried Aristotle’s logic into the medieval West. Imprisoned and executed for treason, he wrote The Consolation of Philosophy, one of the most widely read books of the Middle Ages.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/boethius-u7rWvZLbliO85HzVFjRQu3Mw9YbYU1.jpg",
+  "portraitCredit": {
+    "author": "Justus van Gent and Pedro Berruguete",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fl_Boetio_(Flavio_Boezio)_-_Studiolo_di_Federico_da_Montefeltro.jpg"
+  },
   "networkX": 50.8148,
   "networkY": 52,
   "wikidataId": "Q102851",
@@ -61,7 +66,8 @@
       "year": 524,
       "synopsis": "Written in prison while awaiting execution, in alternating prose and verse. Philosophy leads the condemned author from grief over lost fortune to the knowledge that happiness is God, that evil is powerless, and that divine foreknowledge leaves human choice free.",
       "url": "https://www.gutenberg.org/ebooks/14328",
-      "excerpt": "This is my art, this the game I never cease to play. I turn the wheel that spins. I delight to see the high come down and the low ascend. Mount up, if thou wilt, but only on condition that thou wilt not think it a hardship to come down when the rules of my game require it."
+      "excerpt": "This is my art, this the game I never cease to play. I turn the wheel that spins. I delight to see the high come down and the low ascend. Mount up, if thou wilt, but only on condition that thou wilt not think it a hardship to come down when the rules of my game require it.",
+      "text": "consolation-of-philosophy"
     },
     {
       "title": "Second Commentary on Porphyry’s Isagoge",

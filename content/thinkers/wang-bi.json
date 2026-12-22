@@ -6,8 +6,8 @@
   "birthYear": 226,
   "deathYear": 249,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Words exist to capture ideas; once you have the idea, forget the words.",
-  "shortSummary": "A short-lived thinker of China's Three Kingdoms period who recast Daoism as a clear metaphysics of non-being (wu). His commentaries on the Daodejing and Book of Changes shaped Chinese thought for more than a thousand years.",
+  "hookQuote": "Images are the means to express ideas. Words are the means to explain the images.",
+  "shortSummary": "Wang Bi was a scholar of the Chinese state of Wei who died in AD 249, aged twenty-three, after writing commentaries on the Laozi and the Book of Changes. He argued that all beings depend on wu, or ‘nothing’, a ground that is not itself a thing.",
   "avatarUrl": "/media/portraits/wang-bi-EgMX5EKfqqdWvZ4GAtDetTKwRtw9ix.jpg",
   "portraitCredit": {
     "author": "Unknown",
@@ -22,39 +22,54 @@
   "influenced": [
     {
       "thinker": "zhu-xi",
-      "strength": "medium"
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
-    "Non-being (wu) is not empty nothingness; it is the formless ground that allows specific forms and things to exist and function.",
-    "He helped launch Xuanxue ('Dark Learning'), bringing Daoist metaphysics and Confucian social order together instead of treating them as opposites.",
-    "In his Book of Changes (Yijing) commentary, he stripped away cluttered omen-reading and read the hexagrams as conceptual patterns of real-life change.",
-    "Words capture images, images capture ideas — and once you grasp the idea, you let go of the words, like putting down a fish trap after catching the fish.",
-    "A crowd of details is best steered by one calm principle, so rulers govern best through effortless restraint (wuwei) rather than frantic micromanagement.",
-    "Unlike Stoic ideals of zero emotion, Wang Bi argued that sages still feel joy and grief — they simply are not blinded or dragged around by them.",
-    "His framework pairing substance (ti) with function (yong) became a core tool of later Chinese Buddhism and Neo-Confucianism.",
-    "Dead of illness at just twenty-three, he left a small set of writings that outlived dynasties and defined standard editions of the Daodejing."
+    "Wu, often translated ‘nothing’ or ‘non-being’, is the ground of all things in Wang Bi’s thought. If the source of beings were another being, that too would need a source, and the search would never end.",
+    "The Dao is not a hidden object or a god. Every name marks one thing off from others, while the source of everything has no such limits. ‘Dao’ and ‘mysterious’ are therefore makeshift terms and not true names.",
+    "The number one, Wang Bi says, is not a number like the others but what makes them possible. In consulting the Changes, fifty yarrow stalks are gathered and one is set aside. The unused stalk lets the other forty-nine do their work.",
+    "Each hexagram of the Book of Changes has a unified meaning, which can usually be found in a single ruling line. This let Wang Bi set aside the elaborate number and image systems used by many Han dynasty interpreters.",
+    "Words explain images, and images express ideas. A reader who clings to the words loses the images, and one who clings to the images loses the idea. Wang Bi borrows Zhuangzi’s fish trap, forgotten when the fish is caught.",
+    "The sage has emotions, in Wang Bi’s view. Sages feel joy and sorrow as others do, but are not tied down by them. This was his answer to He Yan, who held that a sage has no such feelings.",
+    "Non-action (wuwei) means acting without forcing things against their nature. For a ruler it implies few demands, simple living and no display of cleverness, so that people are not stirred into rivalry and deceit.",
+    "Confucius stood above Laozi, he argued, because Confucius embodied wu and knew that it could not be taught in words. Laozi kept talking about it because he had not fully reached it."
   ],
   "biography": [
-    "Wang Bi was born in 226 AD during the turbulent Three Kingdoms period, just after the collapse of the Han dynasty shattered centuries of political unity. He grew up in the northern state of Wei inside an elite scholarly family; his grandfather's cousin had built a huge private library that passed down to Wang Bi. Reading eagerly as a boy, he quickly amazed older court scholars in debate with his poise, sharp wit and impatience with dry textbook memorization.",
-    "He became the central voice of Xuanxue ('Dark Learning' or 'Mysterious Learning,' often called Neo-Daoism), a movement that turned away from dense Han-dynasty omen calendars and pedantic footnotes toward sweeping philosophical questions: What holds a changing world together? How do language and symbols point to reality? Can a wise person serve in messy politics without losing inner calm?",
-    "Before turning twenty, Wang Bi completed his two defining works: a lucid, tightly reasoned commentary on the Daodejing (Laozi) and a philosophical commentary on the Book of Changes (Yijing). Where Han scholars treated the Yijing like a dense codebook of eclipses, weather signs and numerology, Wang Bi swept away centuries of clutter. He treated its sixty-four hexagrams as clear diagrams of shifting situations — showing how balance, timing and human choices play out under pressure.",
-    "At the core of Wang Bi's thought stands wu — 'non-being' or 'formlessness.' Why can no single specific thing explain all other things? Because every specific thing has limits: a hammer cannot boil soup, and a cup cannot drive a nail. Only something without a fixed shape can make room for every shape. Think of the empty hole in the middle of a bicycle wheel hub, or the empty space inside a backpack: it is precisely the 'nothing' in the middle that makes the wheel spin and the backpack useful.",
-    "He applied that same clarity to reading and language. Borrowing an image from the Daoist classic Zhuangzi, Wang Bi compared words to a fish trap and images to a rabbit snare: you use them to catch the idea, and once you actually have the idea in your hand, you stop clinging to the trap. Imagine arguing for an hour about the exact font on a trail sign while missing the trail itself — that is what Wang Bi thought literal-minded scholars were doing to the classics.",
-    "In politics and ethics, Wang Bi refused to pit Daoism against Confucianism. A single calm principle steadies a noisy system, just as one driver steers a bus full of passengers. A wise ruler therefore governs through effortless restraint (wuwei) rather than anxious micromanagement. In one of his boldest remarks, Wang Bi argued that Confucius — not Laozi — was the greatest sage of non-being, because Confucius embodied stillness naturally in everyday life instead of constantly writing about it. He also took a humane view of emotion: sages feel joy, sadness and affection like anyone else, but they do not get swept away by them.",
-    "In 249 AD a coup led by Sima Yi overthrew Wang Bi's political patron, Cao Shuang, costing Wang Bi his minor court post. That same autumn he caught a sudden illness — likely plague — and died at only twenty-three years old. Later conservative Confucians criticized Xuanxue thinkers for weakening respect for rigid social customs and blamed airy metaphysical talk for the political disasters of the age, though historians note that Wang Bi himself defended orderly government and family respect.",
-    "For so short a life, his reach was extraordinary. His edited version of the Daodejing became the standard text studied across China and translated worldwide for over a millennium; his Yijing commentary entered the Tang imperial curriculum; and his pairings of being and non-being (you and wu) and substance and function (ti and yong) shaped both Chinese Buddhism and later Neo-Confucians such as Zhu Xi."
+    "Wang Bi was born in AD 226, soon after the Han dynasty had fallen and China had split into three kingdoms. His family belonged to the educated elite of Wei, the northern state. Through it he had access to a famous library, said to hold almost ten thousand scrolls, that had belonged to the scholar Cai Yong. The main source for his life is a short biography by He Shao, preserved in a fifth-century commentary to the official history of the period. It describes a brilliant talker who loved music and games, and who could be tactless about other people’s failings.",
+    "His ability impressed He Yan, a powerful minister and the leading host of philosophical debate at the capital, Luoyang. Wang Bi received only a minor post, and administration did not suit him. In 249 the general Sima Yi seized control of the court and He Yan was executed. Wang Bi lost his position and died of an epidemic illness that autumn. He was twenty-three, or twenty-four by the Chinese reckoning of the time. Later writers grouped the two men as founders of xuanxue, ‘learning of the mysterious’, often called Neo-Daoism in English.",
+    "Wang Bi worked mainly by commentary. He explained the Laozi, also known as the Daodejing, and the Book of Changes (Yijing), and wrote a separate essay on the principles of each. He also wrote on the Analects of Confucius, though only quoted fragments remain. The label Neo-Daoist can mislead, because he did not see himself as leaving Confucius for a rival school. He thought that the classics, read properly, pointed to one truth, which their words could suggest but never contain.",
+    "His central question is what beings depend on. Many Han thinkers described the origin of the world as a process in which vital energy (qi) divided into yin and yang. Wang Bi asks a more abstract question. Anything with a shape or a name is limited: what is warm is not cold, and a square is not a circle. The ground of all things cannot be limited in this way, so it cannot be one more being. Even the word Dao, he says, is only a way of speaking about what has no name. He calls it wu, literally ‘not having’. Whether wu names some reality or only the absence of any particular quality is still debated.",
+    "He applies the same search for unity to the Book of Changes, a divination manual built on sixty-four six-line figures. Earlier scholars had linked the figures to calendars, directions and long lists of symbols. Wang Bi thought that they were piling image upon image and missing the sense. Each hexagram, he said, presents one kind of situation, and its meaning is generally governed by one line. The images are means to an end. Once the idea has been understood they may be let go, just as a hunter forgets the snare after catching the hare.",
+    "This view of unity leads to advice about conduct. Things have their own natural course (ziran), and good order comes from not obstructing it. Wang Bi sums up the Laozi as teaching people to honour the root and calm the branches. A ruler who fights crime with ever more laws is tending the branches, while one who reduces desire and display goes to the root. This does not mean sitting idle in a forest, nor does it abolish rank. He took social hierarchy to be part of the natural order.",
+    "He was criticised in his own time and afterwards. Guo Xiang, a later reader of the Zhuangzi, denied that nothing could produce something and held that things arise of themselves. The official Pei Wei wrote in defence of being, fearing that praise of nothing would weaken duty and good government. A hostile tradition later blamed Wang Bi and He Yan for the collapse of northern China in the fourth century. Modern scholars also warn that his Laozi is a philosophical reading, and that it should not be taken as the plain meaning of a much older book.",
+    "Even so, his text and commentary became the usual way into the Laozi, and most Western translations have been based on that version. Manuscripts found at Mawangdui in 1973 have since shown an older form with its two halves in reverse order. His Changes commentary was adopted as standard under the Tang dynasty, and it moved study of the book from prediction towards moral and philosophical meaning. Chinese Buddhists explaining emptiness worked within debates about being and nothing that he had helped to start, and Song Confucians read him even when they disagreed."
   ],
   "importantWorks": [
     {
-      "title": "Commentary on the Daodejing (Laozi zhu)",
-      "year": 245,
-      "synopsis": "A concise philosophical reading of Laozi's classic that treats non-being (wu) as the formless root of order and action. It established the dominant traditional edition of the Daodejing in China. No public-domain English translation from 1930 or earlier exists."
+      "title": "Commentary on the Laozi (Laozi zhu)",
+      "year": 0,
+      "synopsis": "A line-by-line commentary on the Daodejing, written in the 240s. It explains the Dao as the nameless ground of all things and draws out lessons for rulers about simplicity and non-interference. The text of the Laozi handed down with it became the basis of most later editions and translations."
     },
     {
-      "title": "General Remarks on the Book of Changes (Zhouyi lüeli)",
-      "year": 246,
-      "synopsis": "A short, sharp treatise explaining how to read the Yijing's hexagrams as conceptual patterns rather than mechanical omen-reading, featuring his famous analogy of letting go of the fish trap once the fish is caught."
+      "title": "Short Essay on the Laozi (Laozi zhilüe)",
+      "year": 0,
+      "synopsis": "A compact statement of what Wang Bi took the Laozi to teach as a whole. It argues that what has form and name cannot be the source of everything, and sums up the book as honouring the root and calming the branches. The surviving text was recovered from the Daoist canon and is generally accepted as his."
+    },
+    {
+      "title": "Commentary on the Book of Changes (Zhouyi zhu)",
+      "year": 0,
+      "synopsis": "A commentary on the sixty-four hexagrams and their line statements. It treats each figure as a situation with a guiding principle, and largely drops the numerical schemes of Han interpreters. Wang Bi did not comment on all the appended treatises, and Han Kangbo later supplied the missing part."
+    },
+    {
+      "title": "General Remarks on the Changes (Zhouyi lüeli)",
+      "year": 0,
+      "synopsis": "A set of short essays on how to read the Book of Changes. Wang Bi explains the ruling line of a hexagram, the relations between lines, and how words, images and ideas are connected. The section ‘Clarifying the Images’ became a standard text in Chinese discussions of language and interpretation."
+    },
+    {
+      "title": "Resolving Doubts about the Analects (Lunyu shiyi)",
+      "year": 0,
+      "synopsis": "A lost work on difficult passages in the sayings of Confucius, known from about fifty quotations in later commentaries. The fragments present Confucius as a sage who embodied the nameless Dao and taught by example. They show that Wang Bi did not regard Confucian and Daoist classics as opposed."
     }
   ]
 }

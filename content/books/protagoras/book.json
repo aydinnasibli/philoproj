@@ -1,0 +1,27 @@
+{
+  "slug": "protagoras",
+  "thinker": "plato",
+  "title": "Protagoras",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1591",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Protagoras (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Protagoras (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Protagoras (3 of 3)"
+    }
+  ]
+}

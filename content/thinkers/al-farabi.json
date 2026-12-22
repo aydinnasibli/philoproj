@@ -2,7 +2,7 @@
   "slug": "al-farabi",
   "name": "Al-Farabi",
   "status": "published",
-  "era": "medieval",
+  "era": "islamic-world",
   "birthYear": 870,
   "deathYear": 950,
   "coreBranch": "Political Philosophy",
@@ -43,6 +43,10 @@
     {
       "thinker": "mulla-sadra",
       "strength": "medium"
+    },
+    {
+      "thinker": "ibn-tufayl",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [

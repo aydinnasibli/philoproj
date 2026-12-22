@@ -1,0 +1,70 @@
+{
+  "slug": "gongsun-long",
+  "name": "Gongsun Long",
+  "status": "published",
+  "era": "classical-china",
+  "birthYear": -320,
+  "deathYear": -250,
+  "coreBranch": "Philosophy of Language",
+  "hookQuote": "A horse denotes a shape, white a colour. Describing a colour, one does not describe a shape, therefore I say that a white horse is no horse.",
+  "shortSummary": "Gongsun Long (c. 320–250 BC) was a Chinese debater of the Warring States period, famous for arguing that a white horse is not a horse. His puzzles about names, qualities and things annoyed most of his contemporaries, and scholars still disagree about how seriously he meant them.",
+  "avatarUrl": "/media/portraits/gongsun-long-QBvUJPu3eLEgSWnz2NI0jDFF7UOwmM.jpg",
+  "portraitCredit": {
+    "author": "Unknown (National Palace Museum, Taipei)",
+    "license": "OGDL-Taiwan-1.0",
+    "licenseUrl": "https://data.gov.tw/license",
+    "source": "https://commons.wikimedia.org/wiki/File:Gongsun-Long-portrait-artist-Taipei-Taiwan-National.png"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q1362266",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Gongsun_Long",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "His best-known claim is that ‘a white horse is not a horse’. It sounds absurd, but he defends it step by step against an objector who keeps insisting on common sense, and the objector never quite finds the mistake.",
+    "Different words pick out different things. ‘Horse’ names a shape and ‘white’ names a colour, so ‘white horse’, which names both together, cannot mean the same as ‘horse’ on its own.",
+    "Asking for a horse differs from asking for a white one. A yellow or black animal will do in the first case and not in the second. If the two requests can be met differently, he concludes, the two things are not the same.",
+    "His arguments turn on an ambiguity. ‘Is not’ can mean ‘is not identical to’ or ‘is not a kind of’. In the first sense he is right about white horses; in the second, which everyone naturally hears, he is wrong.",
+    "Another dialogue asks about a stone that is hard and white. The eye finds the white but not the hardness, and the hand finds the hardness but not the white. The speaker concludes that the two qualities are separate from each other.",
+    "Fitting names to things was a practical matter in his day. Rulers wanted titles to match duties and laws to be read in one way, so a person who could pull a name loose from its object seemed clever, useful and dangerous.",
+    "He was a political adviser as well as a debater. Stories show him urging kings to stop fighting and citing care for everyone alike, a doctrine of the Mohists, though it is not certain that he belonged to their movement.",
+    "Only a small part of his writing is secure. The book under his name has five dialogues, and the scholar A. C. Graham argued that three of them were put together centuries later, largely from misread Mohist texts."
+  ],
+  "biography": [
+    "Gongsun Long lived in the third century BC, in the last violent decades before China was united under the Qin. The dates usually given, about 320 to 250 BC, are estimates based on the rulers he is said to have met. He was a retainer of the Lord of Pingyuan, a powerful nobleman of the northern state of Zhao who kept a large household of advisers, swordsmen and scholars. Skill in argument was one way to earn a place there. Later writers called such people ‘disputers’, and Han dynasty librarians, sorting old books long afterwards, filed them together as the School of Names.",
+    "What is told of his life comes as anecdotes, some of them polished by storytellers. In one, he advises King Hui of Zhao that ending war requires a mind that cares for all the world without exception, and that a king who puts on mourning when he loses cities and holds a feast when he wins them has no such mind. In another, Zhao has signed a treaty with Qin in which each promises to help the other. Qin attacks Wei, Zhao wants to save Wei, and Qin complains that Zhao is breaking its word. Gongsun Long suggests the reply: Zhao wishes to rescue Wei, so by refusing to help, Qin is breaking the treaty too.",
+    "The Han catalogue credited him with fourteen scrolls. What survives is a short book, the Gongsunlongzi, with five dialogues or essays and an introduction by a later hand. For a long time all five were read as his. A. C. Graham then showed that three of them seem to be built partly from garbled pieces of the Mohist writings on logic, and so were probably composed centuries after his death. On this widely accepted view, only the discussion of the white horse, a very obscure essay on ‘indicating things’, and a small part of a third text are old enough to be by him or his circle.",
+    "The dialogue on the white horse is an exchange between a speaker and an objector. The first argument says that ‘horse’ is used for a shape and ‘white’ for a colour, and that naming a colour is not naming a shape. The second imagines sending for an animal. If a horse is wanted, a yellow or a black one can be brought; if a white horse is wanted, it cannot. The same black horse answers one request and fails the other, so the requests must be for different things. The third says that a white horse is a horse together with white, and that a thing together with something else is not simply that thing.",
+    "The objector gives the reply that most people would give. If someone owns a white horse, nobody can say that they have no horse. The trouble lies in the word translated as ‘is not’. In classical Chinese, as in English, the sentence can deny that two things are the same or deny that one belongs to a kind. White horses are not the same as horses in general, but they are certainly horses. The speaker proves the harmless claim and lets it pass for the startling one. Whether Gongsun Long saw this, and was testing his audience, or was himself puzzled, the text does not say.",
+    "Modern readers have found very different theories in these pages. In the twentieth century Fung Yu-lan took him to be discussing universals, abstract qualities such as whiteness and horseness that exist apart from particular things. Many specialists now think that this reads Plato into a Chinese text. Chad Hansen and Graham proposed that he was thinking of wholes and parts: ‘white horse’ as a sum of two components, neither of which is the whole. Others see an early grasp of the difference between a kind and its sub-kind. Christoph Harbsmeier has suggested that the dialogue was partly entertainment, a performance for a court that enjoyed watching sense tie itself in knots.",
+    "Ancient critics were less patient. Xunzi, a younger contemporary, listed the white horse among the sophistries that use names to disorder things, and thought that a good ruler should have no need to debate with such people. The Mohists, whose own logic was more careful, held plainly that a white horse is a horse and that to ride one is to ride a horse. One chapter of the Zhuangzi remarks that a horse could as well be shown not to be a horse by using something that is not a horse. Another tells how he was left open-mouthed on hearing about Zhuangzi, like a frog in a well that has been told of the sea. A last anecdote has a descendant of Confucius, Kong Chuan, offer to become his pupil if he will give up the white horse. Gongsun Long answers that without it he would have nothing to teach.",
+    "His direct influence ended with the unification of 221 BC, when the courts that had fed the disputers disappeared. The white horse survived as a byword for quibbling, and the book itself was preserved among the Daoist scriptures. Interest returned in the late nineteenth and twentieth centuries, when Chinese scholars who had met European logic looked for native counterparts to it. Today the dialogue is among the texts most often used to show that questions about meaning, reference and classification were raised in early China on their own terms. It is still a good test of a theory of language to say exactly where the argument goes wrong."
+  ],
+  "importantWorks": [
+    {
+      "title": "Gongsunlongzi (The Master Gongsun Long)",
+      "year": 0,
+      "synopsis": "The small collection that carries his name: a late introduction and five dialogues or essays on names, qualities and things. The Han catalogue listed fourteen scrolls, so most of what was once credited to him is lost. Graham’s case that three of the five pieces are later compositions is widely, though not universally, accepted."
+    },
+    {
+      "title": "On the White Horse",
+      "year": 0,
+      "synopsis": "The dialogue that made him famous, and the one most securely linked to him. A speaker defends the claim that a white horse is not a horse, with arguments from shape and colour, from what would satisfy a request, and from combination. The excerpt is from Alfred Forke’s translation of 1901.",
+      "excerpt": "When a horse is required, yellow and black ones can all be brought, but when a white horse is wanted, there is no room for yellow and black ones. Now, let a white horse be a horse. It is but one kind of those required. Then one of those required, a white horse, would not be different from a horse. Those required do not differ. Would then yellow and black ones meet the requirement or not? In so far as they would meet the requirement or not, they evidently exclude each other.",
+      "url": "https://classiques.uqam.ca/classiques/forke_alfred/the_chinese_sophists/chinese_sophists_extrait.html"
+    },
+    {
+      "title": "On Indicating Things",
+      "year": 0,
+      "synopsis": "A few hundred characters on pointing and what is pointed at, opening with a sentence often rendered ‘no thing is not indicated, but indicating is not indicated’. It is probably genuine and extremely hard to follow. Proposed readings make it about reference, about universals, or about the impossibility of pointing to everything at once."
+    },
+    {
+      "title": "On Hard and White",
+      "year": 0,
+      "synopsis": "A dialogue about a hard white stone. Sight gives the white without the hard and touch gives the hard without the white, so the speaker holds that the qualities hide from one another and are separate. Graham judged it a later forgery. The excerpt is from Alfred Forke’s translation of 1901.",
+      "excerpt": "A stone is one, hard and white are two, but as far as they are in the stone, they are either tangible or intangible, visible or invisible. The intangible separates from the tangible, the invisible hides from the visible. Who will say, that hiding is not the same as separation?",
+      "url": "https://classiques.uqam.ca/classiques/forke_alfred/the_chinese_sophists/chinese_sophists_extrait.html"
+    }
+  ]
+}

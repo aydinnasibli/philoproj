@@ -2,9 +2,9 @@
   "slug": "reason-vs-experience",
   "title": "Reason vs Experience",
   "status": "published",
-  "description": "Where does knowledge come from — pure thought or the senses? Follow the great debate of the 17th and 18th centuries to Kant's surprising answer.",
+  "description": "Where does knowledge come from: from thinking, or from the senses? The question divided philosophers of the seventeenth and eighteenth centuries. Follow the argument from Descartes and Locke to Hume’s doubts and Kant’s way out.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 60,
   "tags": [
     "Epistemology",
     "Early Modern"
@@ -14,46 +14,49 @@
       "type": "philosopher",
       "thinker": "descartes",
       "title": "Doubt everything",
-      "description": "Descartes looks for one thing that cannot be doubted."
+      "description": "Descartes sets aside whatever could possibly be false: the senses, the outside world, even arithmetic. Watch what survives, and then how much he tries to rebuild on it."
     },
     {
       "type": "school",
       "school": "rationalism",
       "title": "The rationalist programme",
-      "description": "What Descartes, Spinoza and Leibniz had in common."
+      "description": "Descartes, Spinoza and Leibniz disagreed about God, matter and freedom, but shared a hope: that reason, working as it does in mathematics, could reach the basic truths about the world."
     },
     {
       "type": "philosopher",
       "thinker": "locke",
-      "title": "The blank slate",
-      "description": "Locke answers: everything comes from experience."
+      "title": "The blank sheet",
+      "description": "Locke compares the mind at birth to white paper. Everything written on it comes from experience, either of the world or of our own minds at work. Ask how he explains ideas nobody has ever seen, such as infinity."
     },
     {
       "type": "philosopher",
       "thinker": "hume",
       "title": "The sceptical turn",
-      "description": "Hume pushes empiricism until causation itself wobbles."
+      "description": "Hume takes the empiricist rule seriously: show me the experience the idea came from. Applied to cause and effect, it finds one event following another and a habit of expecting it, and no necessity at all."
     },
     {
       "type": "school",
       "school": "empiricism",
       "title": "The empiricist case",
-      "description": "What Locke and Hume shared, and where it led."
+      "description": "What Locke, Berkeley and Hume shared and where they parted, with the line that leads from them to modern science and its philosophers."
     },
     {
       "type": "reading",
-      "title": "Kant's way out",
-      "description": "How one philosopher tried to end the debate.",
+      "title": "Kant’s way out",
+      "description": "How Kant tried to end the debate by changing the question.",
       "content": [
-        "Kant agreed with the empiricists that all knowledge begins with experience — but not that it all comes from experience. The mind, he argued, brings its own forms: space, time and concepts such as cause and effect.",
-        "That is why we can be certain that every event has a cause (the mind guarantees it), yet can never know what things are like in themselves, apart from how they appear to us. Reason and experience each need the other: ‘thoughts without content are void; intuitions without conceptions, blind’."
+        "By the 1770s the debate seemed stuck. If all knowledge comes from experience, then, as Hume showed, we can never be sure that every event must have a cause; we have only seen that events so far have had them. If knowledge comes from pure reason, it is hard to see why our reasoning should fit the world at all. Kant said that Hume had woken him from his ‘dogmatic slumber’.",
+        "His first move is a distinction. ‘Though all our knowledge begins with experience,’ he writes, ‘it by no means follows that all arises out of experience.’ Without the senses nothing would be given to us to think about. But what the senses give may be shaped by something the mind supplies.",
+        "Compare someone who always wears blue glasses. They could say, before looking, that whatever they see next will be blue, because of the glasses and not because of the things. Kant holds that space, time and basic concepts such as cause and substance are like this, except that we can never take them off. That is how we can know in advance that every event we experience will have a cause: an event that did not fit into the order of causes could not be part of our experience of one world.",
+        "There is a price. We know things as they appear to beings like us, never as they are in themselves. Reason goes wrong when it applies its concepts beyond all possible experience, to prove that God exists, that the soul is immortal, or that the world had a beginning. On that last question, Kant says, it can seem to prove both sides.",
+        "Neither party wins outright. In his own summary, ‘Thoughts without content are void; intuitions without conceptions, blind.’ Whether the peace has held is another matter. Later philosophers have asked whether the mind’s forms are the same for everyone, whether they change with history, and what the thing in itself was doing in the theory at all."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "kant",
       "title": "The synthesis",
-      "description": "Read Kant's own entry."
+      "description": "Read Kant’s own page with one question in mind: if the mind shapes what we can know, what is left of the idea that knowledge should fit the world? Then see how he makes room for freedom and duty."
     }
   ]
 }

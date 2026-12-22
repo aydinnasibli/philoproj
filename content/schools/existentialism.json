@@ -11,6 +11,10 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Existentialism",
   "members": [
     {
+      "thinker": "pascal",
+      "key": false
+    },
+    {
       "thinker": "kierkegaard",
       "key": true
     },
@@ -37,6 +41,10 @@
     {
       "thinker": "camus",
       "key": false
+    },
+    {
+      "thinker": "fanon",
+      "key": false
     }
   ],
   "ledTo": [
@@ -53,7 +61,7 @@
     "Existentialism is a movement in philosophy and literature which holds that human beings are not born with a fixed nature or purpose but make themselves through their choices. \"Existence precedes essence,\" as Jean-Paul Sartre put it: we exist first, and only afterwards define what we are.",
     "It grew from the nineteenth-century work of Søren Kierkegaard and Friedrich Nietzsche, took shape in Germany between the world wars, and became famous in Paris after 1945 through Sartre, Simone de Beauvoir and Albert Camus. Its themes are freedom, responsibility, anxiety, authenticity, death and the absurd.",
     "## Where did existentialism come from?",
-    "The word itself is late. The French philosopher Gabriel Marcel used it in the mid-1940s, and Sartre took it up in a famous public lecture in October 1945, published as Existentialism Is a Humanism. But the questions are older, and the writers now called existentialists rarely agreed with one another, and several rejected the label.",
+    "The word itself is late. The French philosopher Gabriel Marcel used it in the mid-1940s, and Sartre took it up in a famous public lecture in October 1945, published as Existentialism Is a Humanism. But the questions are older (Blaise Pascal, in the seventeenth century, already described human beings as lost between the infinitely large and the infinitely small, and fleeing the thought of death into distraction), and the writers now called existentialists rarely agreed with one another, and several rejected the label.",
     "Kierkegaard, a Danish writer of the 1840s, attacked philosophers who built grand systems and forgot the single, living individual who has to choose how to live. Truth that matters, he argued, is truth one lives by, and faith is a passionate commitment that no argument can secure. He described anxiety as \"the dizziness of freedom\", the vertigo of a being who could do anything.",
     "Nietzsche, writing in the 1880s, announced that \"God is dead\": belief in a God-given order had collapsed, and with it the foundation of European morality. The danger was nihilism, the sense that nothing matters. His answer was that human beings must create values for themselves and learn to affirm their lives, even to the point of willing that they return eternally.",
     "Novelists carried the same questions. Fyodor Dostoevsky's characters ask what follows if there is no God, and Franz Kafka's are caught in worlds that never explain themselves.",
@@ -74,7 +82,7 @@
     "## Existentialism in Paris",
     "In the years after the liberation of Paris, existentialism became a fashion as well as a philosophy. Sartre and Beauvoir wrote in the cafés of Saint-Germain-des-Prés, the Flore and the Deux Magots, and their lectures drew crowds. The press used \"existentialist\" for young people in black who stayed up late in jazz cellars, much to Sartre's irritation.",
     "## The legacy of existentialism",
-    "As a movement, existentialism gave way in the 1960s to structuralism, which saw people as shaped by language and social systems more than by free choice. But its influence spread widely. It shaped the theatre of the absurd of Samuel Beckett and Eugène Ionesco, existential psychotherapy, feminist philosophy, and the way many people still talk about authenticity, meaning and choice.",
+    "As a movement, existentialism gave way in the 1960s to structuralism, which saw people as shaped by language and social systems more than by free choice. But its influence spread widely. It shaped the theatre of the absurd of Samuel Beckett and Eugène Ionesco, existential psychotherapy, feminist philosophy, Frantz Fanon's account of what it is to be seen as Black in a white world, and the way many people still talk about authenticity, meaning and choice.",
     "Readers new to existentialism often begin with Sartre's lecture Existentialism Is a Humanism, Camus's The Myth of Sisyphus and The Stranger, and Kierkegaard's Fear and Trembling, all short and widely available."
   ]
 }

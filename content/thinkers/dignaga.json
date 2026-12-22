@@ -6,45 +6,80 @@
   "birthYear": 480,
   "deathYear": 540,
   "coreBranch": "Logic",
-  "hookQuote": "There are only two valid sources of knowledge: perception and inference.",
-  "shortSummary": "A fifth- to sixth-century South Indian Buddhist philosopher who founded the Buddhist tradition of logic and epistemology. He reshaped Indian debate by drawing a razor-sharp line between raw, wordless perception and conceptual language.",
-  "avatarUrl": "",
+  "hookQuote": "The name can express its own meaning only by repudiating the opposite meaning.",
+  "shortSummary": "Dignaga was an Indian Buddhist monk of the late fifth and early sixth centuries AD who reorganised logic and the theory of knowledge. He held that we know in only two ways, by perception and by inference, and set out exactly when a reason proves its conclusion.",
+  "avatarUrl": "/media/portraits/dignaga-uA3rLctfUTLpEqR5NJhm0dkfffnCxu.jpg",
+  "portraitCredit": {
+    "author": "Anandajoti Bhikkhu (modern relief, Buddhavanam)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:218_Dignaga_Teaching_Buddhist_Logic.jpg"
+  },
   "networkX": 47.5,
   "networkY": 38,
   "wikidataId": "Q558272",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dign%C4%81ga",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "abhinavagupta",
+      "strength": "weak"
+    },
+    {
+      "thinker": "wonhyo",
+      "strength": "weak"
+    },
+    {
+      "thinker": "dharmakirti",
+      "strength": "strong"
+    },
+    {
+      "thinker": "kumarila-bhatta",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
-    "Only two valid means of knowing (pramanas) exist: perception (pratyaksha), which grasps unique particulars, and inference (anumana), which works through general concepts.",
-    "True perception is completely free of labels and concepts: the instant you think 'that is a blue mug,' you have stepped from bare sensation into thought.",
-    "Words do not point to invisible universal essences like 'cowness'; under his apoha ('exclusion') theory, calling something a 'cow' simply separates it from everything that is not a cow.",
-    "Testimony and scripture are not separate sources of knowledge, because trusting a speaker reduces to inferring whether that person is reliable.",
-    "His 'wheel of reasons' (hetucakra) organizes evidence into a three-by-three grid to show exactly when a clue supports a conclusion and when it fails.",
-    "Every conscious thought includes built-in self-awareness (svasamvedana), avoiding an endless stack of inner observers watching each other.",
-    "His nominalist view directly challenged Hindu Nyaya and Mimamsa realists who treated universals as real objects out in the world.",
-    "Refined a century later by Dharmakirti, Dignaga's system dominated Buddhist universities such as Nalanda and became central to Tibetan philosophy."
+    "There are two means of knowledge and no more. Perception grasps the particular thing itself, while inference works with general features. Other proposed sources, such as testimony and comparison, are accepted only so far as they come down to these two.",
+    "Perception is free of concepts. Seeing a patch of blue is one thing; judging ‘this is blue’ already adds a name and a class. The judgement may be useful, but it is the mind’s work and not part of the bare perceiving.",
+    "A sound reason passes three tests. It must belong to the subject under discussion, it must be found in at least some similar cases, and it must never be found in any dissimilar case.",
+    "The wheel of reasons lists every possibility. A reason may occur in all, some or none of the similar cases, and in all, some or none of the dissimilar ones. Of the nine combinations, only two make a good argument.",
+    "Inference for oneself differs from inference for others. The first is the private step from smoke to fire. The second is putting that step into words so that another person can take it, with a thesis, a reason and examples.",
+    "Words work by exclusion, or apoha. ‘Cow’ does not name a universal cowness shared by all cows. It serves to mark off its objects from everything that is not a cow, so a general word needs no general thing behind it.",
+    "The object of awareness is a form within awareness. Atoms might cause a perception but do not look like it. A collection of atoms looks like it but is not a real thing with causal power. Neither can be the object perceived.",
+    "He changed what philosophers argued about. After him, Hindu, Buddhist and Jain thinkers who disagreed over God, the soul or scripture had first to defend their view of what counts as evidence, often in terms he had fixed."
   ],
   "biography": [
-    "Dignaga was born around 480 AD near Kanchipuram in southern India, though exact details of his life survive mainly in later Chinese and Tibetan biographies that mix history with legend. He was initially ordained in the Vatsiputriya school of Buddhism, but left it after disagreeing with its claim that a real, quasi-independent 'person' exists alongside changing mental and physical events. He went on to study under the Yogacara thinker Vasubandhu, combining close psychological analysis with Mahayana philosophy before spending much of his career teaching and debating — including, according to later tradition, at the great monastic center of Nalanda.",
-    "Indian philosophy in the fifth and sixth centuries was a lively courtroom. Hindu, Buddhist and Jain schools constantly challenged each other not just on what is true, but on how anyone can prove it (pramana theory). Dignaga executed an epistemological turn: instead of merely stating Buddhist doctrines about impermanence and no-self, he rebuilt the shared rules of valid knowing and logical proof so sharply that every rival had to play on his field.",
-    "His most famous claim reduces all valid knowledge to exactly two sources: perception (pratyaksha) and inference (anumana). Perception is strictly raw and wordless — it meets a single, unique, momentary detail before the mind names it. Inference works through general concepts, words and patterns. Think of tasting a spoonful of soup for the first time: the sudden burst of heat and salt on your tongue is raw perception. The split second later when your brain says 'too salty — it needs water,' you have switched to concepts and inference. Crucially, Dignaga insisted that scriptural authority and testimony are not a third independent source; trusting a textbook or a friend is simply an inference about whether that speaker usually tells the truth.",
-    "That clean divide created a tough puzzle: if the real world contains only unique, individual moments and no shared universal essences floating around, how do words like 'chair' or 'cow' work at all? Dignaga answered with apoha, his theory of 'exclusion.' Calling an animal a 'cow' does not mean pointing at an invisible cosmic blueprint called 'cowness' shared by every cow in history. Instead, the word draws a practical boundary: it excludes everything that is a 'non-cow.' It works like sorting laundry into 'not-socks' or filtering a search query by excluding what you do not want — language succeeds through contrast and usefulness, not hidden essences.",
-    "In formal logic, Dignaga replaced sprawling traditional debate checklists with his compact 'wheel of reasons' (hetucakra). It is a simple three-by-three table that tests a clue — such as seeing smoke on a hill and inferring fire — against two checks: does the clue show up in cases where the conclusion holds, and does it ever show up where the conclusion fails? That matrix made it immediately obvious which arguments are airtight, which are contradicted, and which are merely inconclusive.",
-    "He also defended svasamvedana, reflexive self-awareness. If seeing a red apple required a second little awareness to watch the first awareness, and a third to watch the second, knowing anything would require an infinite chain of observers. Instead, Dignaga argued, a conscious perception lights up both its object and itself at the same time — like a lamp that illuminates a room and itself without needing a second flashlight pointed at it. In his shorter Examination of the Object of Cognition (Alambanapariksha), he further argued that neither invisible individual atoms nor clumps of atoms can coherently serve as the direct external cause of our mental images, pushing the focus back onto cognition itself.",
-    "Critics came out swinging from every direction. Hindu Mimamsa and Nyaya philosophers — especially Kumarila Bhatta and Uddyotakara — mocked the apoha theory as backwards: how could you exclude 'non-cows' unless you already knew what a cow was? They also argued that everyday perception clearly sees objects with built-in qualities, not wordless flashes. Even later Buddhist thinkers within the Madhyamaka school questioned whether Dignaga's neat separation between pure perception and concept really held up under closer scrutiny.",
-    "He died around 540 AD, leaving behind the Compendium of Means of Knowledge (Pramanasamuccaya), his unfinished-seeming masterwork uniting all these threads. Although most of his original Sanskrit texts disappeared in India, faithful Tibetan and Chinese translations preserved them completely. Expanded and popularized by his brilliant successor Dharmakirti in the seventh century, Dignaga's framework became the backbone of Buddhist logic across India and Tibet — and modern philosophers of language and mind still engage his ideas on perception, exclusion and self-awareness."
+    "Very little is known about Dignaga’s life. Modern scholars usually place him at about 480 to 540, reasoning from the authors he quotes and from those who quote him. Later Tibetan histories say that he was born into a Brahmin family near Kanchi in south India, was ordained in the Vatsiputriya order and afterwards studied with Vasubandhu. The Chinese pilgrim Xuanzang, a century after his death, connects him with the Andhra country. These reports are late and mixed with wonders, and even the link with Vasubandhu rests on tradition.",
+    "His works have had an uneven history. The main one, the Compendium of Means of Knowledge, was long known chiefly through Tibetan translations, and scholars are now recovering much of the Sanskrit from a commentary by Jinendrabuddhi. The Introduction to Logic survives in Chinese, and the short Wheel of Reasons in Tibetan. The Examination of the Object of Cognition comes down in both languages. Because so much has to be reconstructed, some points of his teaching remain matters for specialists.",
+    "The Compendium begins by asking how we know anything. Dignaga allows two means, because there are two sorts of thing to be known: the particular, which is unique, and the general feature, which many things seem to share. Perception meets the particular and is, in his phrase, devoid of conceptual construction. Inference deals with general features. A traveller who sees a hill sees something quite definite. Judging that it has fire on it because it has smoke means using ideas that apply to many hills and many fires. This went against the Nyaya school, which counted four sources of knowledge.",
+    "His study of inference grew out of the practice of debate. Take a stock example: sound is impermanent, because it is produced, like a pot. The reason is good if sound really is produced, if some impermanent things are produced, and if nothing permanent is. To say that sound is permanent because it can be heard proves nothing, since only sounds are heard and there is no other case to support the claim. Earlier writers had parts of this scheme. Dignaga’s Wheel arranged all nine patterns of agreement and difference and showed why only two succeed.",
+    "He also separated the inference a person makes privately from the statement that brings someone else to the same conclusion. Modern readers disagree about what kind of logic this is. Some see a theory of strict proof. Others, among them Richard Hayes, stress that the rule rests on cases observed so far, which makes it closer to careful induction. The next great figure in the tradition, Dharmakirti, saw a gap here. He tried to close it by requiring a natural connection, such as that of cause and effect, between the reason and what it proves.",
+    "Language, for Dignaga, is a kind of inference. A listener who hears ‘cow’ is not put in direct touch with an animal, or with a universal present in every cow. The word rules out what is not a cow. This is the theory of apoha, or exclusion. It lets a philosopher who believes that only particulars are real explain how one word fits many of them. The Nyaya writer Uddyotakara and the Mimamsa writer Kumarila attacked it at length. Kumarila said that it is circular, since nobody can pick out the non-cows without already knowing what a cow is.",
+    "In the eight verses of the Examination of the Object he considers what a perception is of. An object, he says, should both cause the perception and resemble it. Single atoms fail the second test, because nothing we see looks like an atom. A heap of atoms fails the first, because a heap is not a real thing, any more than the second moon seen by someone with faulty eyes. The object must therefore be a form inside cognition that only seems to be outside. Elsewhere he writes so that people who believe in external things can accept his logic, and scholars debate how the two sides fit.",
+    "Dharmakirti’s seventh-century work, presented as a commentary on Dignaga, largely replaced his books in India, and the two together shaped Buddhist philosophy there until its end. In Tibet their logic is still part of monastic training. In China and Japan his ideas were studied mainly through the Introduction to Logic and a handbook by his follower Shankarasvamin. His opponents learned from him as well. Uddyotakara took over much of his analysis of inference while rejecting his conclusions, and Kumarila’s account of knowledge was worked out largely in reply to him."
   ],
   "importantWorks": [
     {
       "title": "Compendium of Means of Knowledge (Pramanasamuccaya)",
       "year": 530,
-      "synopsis": "Dignaga's masterwork uniting his theories of perception, inference, exclusion (apoha), reflexive self-awareness and logical debate. Survives chiefly in Tibetan translation; no 1930-or-earlier public-domain English translation exists."
+      "synopsis": "His main work, in six chapters with his own commentary. It treats perception, inference for oneself, proof for others, examples, the exclusion theory of meaning and false objections, and criticises rival schools throughout. The date is approximate. The excerpt, from the opening of the fifth chapter, was translated by Theodore Stcherbatsky in Buddhist Logic (1932).",
+      "excerpt": "Knowledge derived from words does not differ (in principle) from Inference. Indeed the name can express its own meaning only by repudiating the opposite meaning, as for instance the words «to have an origin» (designate their own meaning only through a contrast with things having no origin or eternal).",
+      "url": "https://archive.org/details/in.ernet.dli.2015.279747"
     },
     {
       "title": "Examination of the Object of Cognition (Alambanapariksha)",
-      "year": 515,
-      "synopsis": "A short, dense treatise arguing that neither individual invisible atoms nor macroscopic aggregates can satisfactorily act as the direct external object causing our perceptual awareness. Survives in Tibetan and Chinese translations."
+      "year": 0,
+      "synopsis": "Eight verses with a short commentary on what perception is about. An object must cause the perception and also share its form. Atoms could be causes but have the wrong form, and collections have the right form but are not real causes. Dignaga concludes that the object is an internal form that merely seems external."
+    },
+    {
+      "title": "Introduction to Logic (Nyayamukha)",
+      "year": 0,
+      "synopsis": "An earlier handbook on debate, preserved in two Chinese translations. It explains how to state a thesis, what makes a reason sound, how examples support it and which replies are mistaken. Dignaga later reworked much of it in the Compendium. In East Asia it was one of the texts from which Buddhist logic was learned."
+    },
+    {
+      "title": "Wheel of Reasons (Hetucakradamaru)",
+      "year": 0,
+      "synopsis": "A very short work, extant in Tibetan, that sets out nine possible relations between a reason and the cases like and unlike the thing to be proved. Two of the nine give a sound proof; the others are contradictory or inconclusive. Each is illustrated with a stock argument, several of them about whether sound is permanent."
     }
   ]
 }

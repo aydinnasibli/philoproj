@@ -47,6 +47,14 @@
     {
       "thinker": "sartre",
       "strength": "strong"
+    },
+    {
+      "thinker": "nishitani-keiji",
+      "strength": "strong"
+    },
+    {
+      "thinker": "watsuji-tetsuro",
+      "strength": "weak"
     }
   ],
   "keyTakeaways": [
@@ -61,11 +69,11 @@
   ],
   "biography": [
     "Friedrich Wilhelm Nietzsche was born on 15 October 1844 at Röcken, a village near Leipzig in Prussian Saxony, where his father, Carl Ludwig Nietzsche, was the Lutheran pastor. His father died of a brain ailment on 30 July 1849, when Friedrich was not yet five, and the family moved to Naumburg, where he grew up with his mother, Franziska, and his sister, Elisabeth. From 1858 to 1864 he was a scholarship pupil at Schulpforta, a leading Protestant boarding school, where he received a rigorous classical education.",
-    "In 1864 he entered the University of Bonn to study theology and classical philology, soon gave up theology, and in 1865 followed the philologist Friedrich Ritschl to Leipzig. That year he found Schopenhauer’s The World as Will and Representation in a bookshop, and it shaped his early thought; in November 1868 he met Richard Wagner in Leipzig. On Ritschl’s recommendation he began teaching classical philology at the University of Basel in May 1869, aged twenty-four and before he had completed his doctorate. He gave up his Prussian citizenship and remained stateless for the rest of his life. He became a frequent guest of Wagner at Tribschen, near Lucerne, and in August–October 1870 served as a medical orderly in the Franco-Prussian War, until dysentery and diphtheria ended his service.",
+    "In 1864 he entered the University of Bonn to study theology and classical philology, soon gave up theology, and in 1865 followed the philologist Friedrich Ritschl to Leipzig. That year he found Schopenhauer’s The World as Will and Representation in a bookshop, and it shaped his early thought; in November 1868 he met Richard Wagner in Leipzig. On Ritschl’s recommendation he was appointed to teach classical philology at the University of Basel early in 1869, aged twenty-four and before he had a doctorate; Leipzig then awarded him the degree without examination, and he began teaching in May. He gave up his Prussian citizenship and remained stateless for the rest of his life. He became a frequent guest of Wagner at Tribschen, near Lucerne, and in August–October 1870 served as a medical orderly in the Franco-Prussian War, until dysentery and diphtheria ended his service.",
     "His first book, The Birth of Tragedy (1872), traced Greek tragedy to the meeting of two forces, the Apollonian and the Dionysian, and blamed its death on the rationalism of Socrates; it also hailed Wagner’s music as a rebirth of tragedy. The young philologist Ulrich von Wilamowitz-Möllendorff attacked it sharply, and it damaged Nietzsche’s standing in his profession. Four Untimely Meditations followed between 1873 and 1876. He drew away from Wagner in the later 1870s, and Human, All Too Human (1878), a book of cool, sceptical aphorisms, ended their friendship.",
     "Migraines, failing eyesight and stomach illness forced him to resign his chair in June 1879. For the next ten years he lived on a small pension, moving between lodgings in Switzerland, Italy and the south of France — Sils-Maria in summer, Genoa, Nice and at last Turin. In 1882 he met the young Russian writer Lou Salomé in Rome; she declined to marry him, and the episode ended his friendship with the philosopher Paul Rée. Working largely alone and for very few readers, he wrote Daybreak (1881), The Gay Science (1882), Thus Spoke Zarathustra (1883–85), Beyond Good and Evil (1886) and On the Genealogy of Morality (1887), and in 1888 alone The Case of Wagner, Twilight of the Idols, The Antichrist and Ecce Homo.",
     "His starting point is what he called the death of God. In The Gay Science a madman announces in the market-place that God is dead and that we have killed him: belief in the Christian God has become unbelievable, and the morality that rested on it is losing its foundation, leaving Europe exposed to nihilism. In On the Genealogy of Morality he argues that the opposition of ‘good’ and ‘evil’ began in a ‘slave revolt’ in morals: the weak, driven by resentment against the strong, called humility, pity and meekness good and the nobles’ pride evil. Values, on this view, have a history and serve particular kinds of life, so they can be questioned and revalued.",
-    "Against this background he proposed ideas meant to affirm life rather than deny it. Living things, he wrote, seek above all to discharge their strength: life itself is will to power. Zarathustra teaches the Übermensch, a human being who creates his own values. The thought of eternal recurrence asks whether one could will to live one’s life again, in every detail, endlessly; to say yes is amor fati, the love of fate. He held that there is only ‘perspectival seeing’, not knowledge from nowhere, and he wrote in aphorisms, parables and polemics rather than a system.",
+    "Against this background he proposed ideas meant to affirm life rather than deny it. Living things, he wrote, seek above all to discharge their strength: life itself is will to power. Zarathustra teaches the Übermensch, a human being who creates his own values. The thought of eternal recurrence asks whether one could will to live one’s life again, in every detail, endlessly; to say yes is amor fati, the love of fate. He held that there is only ‘perspectival seeing’, not knowledge from nowhere, and he wrote in aphorisms, parables and polemics rather than a system. He rejected the equal worth of persons, attacked democracy and socialism, and in Beyond Good and Evil wrote that a higher culture needs an order of rank and slavery ‘in some sense’. Whether this amounts to a political programme is disputed.",
     "On 3 January 1889 he collapsed in the street in Turin. His friend Franz Overbeck brought him back to Basel, and after treatment in clinics there and in Jena his mother took him home to Naumburg in 1890. After her death in 1897 his sister moved him to the Villa Silberblick in Weimar. He never recovered his reason; the cause of his illness is still debated. He died in Weimar on 25 August 1900, apparently of pneumonia combined with a stroke.",
     "Elisabeth, whose husband, the antisemitic agitator Bernhard Förster, had founded a German colony in Paraguay, took control of his papers, set up the Nietzsche Archive and published a selection of his notes as The Will to Power. Her editing, her antisemitism and her welcome of Hitler to the Archive in the 1930s tied her brother’s name to the nationalism and antisemitism he had despised. After 1945 Walter Kaufmann’s translations and study, and the critical edition of Giorgio Colli and Mazzino Montinari, restored his texts. He has been read by existentialists such as Jaspers, Sartre and Camus, by Heidegger and Foucault, and by writers from Rilke to Thomas Mann."
   ],
@@ -75,14 +83,31 @@
       "year": 1872,
       "synopsis": "Greek tragedy arose from the meeting of the Apollonian, the art of form and image, and the Dionysian, the art of music and intoxication, and died with the rationalism of Socrates. His first book, it also hailed Wagner’s music as the rebirth of tragedy.",
       "excerpt": "We shall have gained much for the science of æsthetics, when once we have perceived not only by logical inference, but by the immediate certainty of intuition, that the continuous development of art is bound up with the duplexity of the Apollonian and the Dionysian: in like manner as procreation is dependent on the duality of the sexes, involving perpetual conflicts with only periodically intervening reconciliations. These names we borrow from the Greeks, who disclose to the intelligent observer the profound mysteries of their view of art, not indeed in concepts, but in the impressively clear figures of their world of deities.",
-      "url": "https://www.gutenberg.org/ebooks/51356"
+      "url": "https://www.gutenberg.org/ebooks/51356",
+      "text": "birth-of-tragedy"
+    },
+    {
+      "title": "Human, All Too Human",
+      "year": 1878,
+      "synopsis": "The book that broke with Wagner and Schopenhauer. In short numbered sections, Nietzsche looks for the ordinary human motives behind morality, religion and metaphysics. The English version here covers the first three chapters.",
+      "url": "https://www.gutenberg.org/ebooks/38145",
+      "text": "human-all-too-human"
+    },
+    {
+      "title": "The Dawn of Day (Daybreak)",
+      "year": 1881,
+      "synopsis": "Nietzsche called this the start of his campaign against morality. Its 575 short sections ask where our moral feelings come from, and find habit, fear and obedience to custom underneath many of them.",
+      "excerpt": "The snake that cannot cast its skin perishes. So too with those minds which are prevented from changing their views: they cease to be minds.",
+      "url": "https://www.gutenberg.org/ebooks/39955",
+      "text": "dawn-of-day"
     },
     {
       "title": "The Gay Science",
       "year": 1882,
       "synopsis": "Aphorisms on knowledge, art and morality in which a madman announces that God is dead and the thought of eternal recurrence first appears. A fifth book was added in 1887.",
       "excerpt": "What if a demon crept after thee into thy loneliest loneliness some day or night, and said to thee: \"This life, as thou livest it at present, and hast lived it, thou must live it once more, and also innumerable times; and there will be nothing new in it, but every pain and every joy and every thought and every sigh, and all the unspeakably small and great in thy life must come to thee again, and all in the same series and sequence—and similarly this spider and this moonlight among the trees, and similarly this moment, and I myself. The eternal sand-glass of existence will ever be turned once more, and thou with it, thou speck of dust!\"",
-      "url": "https://www.gutenberg.org/ebooks/52881"
+      "url": "https://www.gutenberg.org/ebooks/52881",
+      "text": "joyful-wisdom"
     },
     {
       "title": "Thus Spoke Zarathustra",
@@ -105,28 +130,32 @@
       "year": 1887,
       "synopsis": "Three essays on the origins of our values: good and evil in the slave revolt in morals, guilt and bad conscience in debt and punishment, and the meaning of ascetic ideals.",
       "excerpt": "The revolt of the slaves in morals begins in the very principle of resentment becoming creative and giving birth to values--a resentment experienced by creatures who, deprived as they are of the proper outlet of action, are forced to find their compensation in an imaginary revenge. While every aristocratic morality springs from a triumphant affirmation of its own demands, the slave morality says \"no\" from the very outset to what is \"outside itself,\" \"different from itself,\" and \"not itself\": and this \"no\" is its creative deed.",
-      "url": "https://www.gutenberg.org/ebooks/52319"
+      "url": "https://www.gutenberg.org/ebooks/52319",
+      "text": "genealogy-of-morals"
     },
     {
       "title": "Twilight of the Idols",
       "year": 1888,
       "synopsis": "‘How to philosophise with a hammer’: a short, fierce summary of his late thought, from the problem of Socrates and the ‘errors’ of morality to how the ‘true world’ became a fable.",
       "excerpt": "In all ages the wisest have always agreed in their judgment of life: it is no good. At all times and places the same words have been on their lips,—words full of doubt, full of melancholy, full of weariness of life, full of hostility to life. Even Socrates’ dying words were:—“To live—means to be ill a long while: I owe a cock to the god Æsculapius.” Even Socrates had had enough of it.",
-      "url": "https://www.gutenberg.org/ebooks/52263"
+      "url": "https://www.gutenberg.org/ebooks/52263",
+      "text": "twilight-of-the-idols"
     },
     {
       "title": "The Antichrist",
       "year": 1888,
       "synopsis": "An attack on Christianity as a religion of pity that turned the instincts of the weak into values; it was written in 1888 and published by his sister in 1895.",
       "excerpt": "What is good?--Whatever augments the feeling of power, the will to power, power itself, in man. What is evil?--Whatever springs from weakness. What is happiness?--The feeling that power increases--that resistance is overcome. Not contentment, but more power; not peace at any price, but war; not virtue, but efficiency (virtue in the Renaissance sense, virtu, virtue free of moral acid). The weak and the botched shall perish: first principle of our charity.",
-      "url": "https://www.gutenberg.org/ebooks/19322"
+      "url": "https://www.gutenberg.org/ebooks/19322",
+      "text": "the-antichrist"
     },
     {
       "title": "Ecce Homo",
       "year": 1888,
       "synopsis": "His autobiography, written in the last months before his collapse, with chapters such as ‘Why I Am So Wise’ and a review of each of his books. It was not published until 1908.",
       "excerpt": "As it is my intention within a very short time to confront my fellow-men with the very greatest demand that has ever yet been made upon them, it seems to me above all necessary to declare here who and what I am. As a matter of fact, this ought to be pretty well known already, for I have not \"held my tongue\" about myself. But the disparity which obtains between the greatness of my task and the smallness of my contemporaries, is revealed by the fact that people have neither heard me nor yet seen me.",
-      "url": "https://www.gutenberg.org/ebooks/52190"
+      "url": "https://www.gutenberg.org/ebooks/52190",
+      "text": "ecce-homo"
     }
   ]
 }

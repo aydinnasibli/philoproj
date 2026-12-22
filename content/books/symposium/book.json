@@ -1,0 +1,27 @@
+{
+  "slug": "symposium",
+  "thinker": "plato",
+  "title": "Symposium",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1600",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Symposium (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Symposium (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Symposium (3 of 3)"
+    }
+  ]
+}

@@ -28,7 +28,16 @@ const STEP = 12;
 const DROP = 420;
 const SIN = Math.sin((TILT * Math.PI) / 180);
 
-const TRADITION: Record<string, string> = { Western: "Greece & Europe", Indian: "India", Chinese: "China" };
+const TRADITION: Record<string, string> = {
+  Western: "Greece & Europe",
+  Indian: "India",
+  Chinese: "China",
+  Japanese: "Japan",
+  Korean: "Korea",
+  Islamic: "Islamic world",
+  African: "Africa",
+  "Latin American": "Latin America",
+};
 const CLOTH = [
   ["#f4f1ea", "#27272a"],
   ["#e6e1d6", "#27272a"],

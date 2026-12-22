@@ -2,12 +2,12 @@
   "slug": "mulla-sadra",
   "name": "Mulla Sadra",
   "status": "published",
-  "era": "early-modern",
+  "era": "islamic-world",
   "birthYear": 1571,
-  "deathYear": 1640,
+  "deathYear": 1636,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Existence is the foundation of reality; essences are only the shadows cast by its limits.",
-  "shortSummary": "The greatest philosopher of Safavid Persia and founder of 'Transcendent Theosophy' (al-Hikma al-Muta'aliya). Working right beside Descartes's generation in Europe, he reversed centuries of Islamic metaphysics by arguing for the primacy of existence and 'substantial motion.'",
+  "hookQuote": "Know that philosophy is the perfecting of the human soul, by the cognition of the true natures of existents, as they truly are…",
+  "shortSummary": "Born in Shiraz around 1571, Mulla Sadra was the leading philosopher of Safavid Iran. He joined Avicenna’s arguments to the insights of the Sufis, and held that existence, not essence, is what is real, that it comes in degrees, and that everything in nature changes in its very substance.",
   "avatarUrl": "/media/portraits/mulla-sadra-O08qEwTGoc1PECxKemgj4Fw5CiURrV.jpg",
   "portraitCredit": {
     "author": "Hooman Mallahzadeh",
@@ -22,40 +22,55 @@
   "taught": [],
   "influenced": [],
   "keyTakeaways": [
-    "Primacy of existence (asalat al-wujud): against Avicenna's emphasis on fixed essences and Suhrawardi's focus on essence, Sadra argued that existence (wujud) is what is truly real, while essences ('horse,' 'stone,' 'human') are merely mental boundaries.",
-    "Gradation of being (tashkik al-wujud): existence is not a flat binary switch (on/off) but a single luminous spectrum varying in intensity — like faint candlelight and blazing noon sun sharing the same nature of light.",
-    "Substantial motion (al-haraka al-jawhariyya): not just surface qualities like color or location change, but the very underlying substance of material things is in continuous dynamic flow toward greater perfection.",
-    "The human soul is 'bodily in origination and spiritual in survival': it begins entangled with the growing body and gradually intensifies its own existence through knowledge and virtue toward lasting spiritual form.",
-    "He united three paths that had long fought one another in Islamic thought: Aristotelian rational demonstration, Suhrawardi's Illuminationist intuition and Ibn Arabi's mystical metaphysics.",
-    "Unity of knower and known (ittihad al-'aqil wa-l-ma'qul): true knowledge does not merely paste a copy inside your skull; knowing transforms and expands the actual level of existence of the knower.",
-    "Because everything is dynamic existence unfolding continuously, the cosmos is inherently evolving rather than frozen in static medieval categories.",
-    "He became the towering cornerstone of later Persian and Shi'i philosophy, studied intensively across Iran and South Asia right down to the present."
+    "Existence comes first. A thing is not a ready-made essence waiting to be given reality, since it would have to exist already in order to receive anything. Essences are the mind’s way of sorting what exists.",
+    "Existence is one reality with many degrees, as light is one whether it comes from a candle or the sun. God is existence at its fullest; other things differ from him, and from each other, by being weaker or stronger.",
+    "Change goes all the way down. Earlier philosophers allowed a thing to change its place, size or quality; Mulla Sadra added that its substance moves too, so that a child growing old is an unfolding process.",
+    "The soul begins as something bodily. It is not inserted into the body from outside but emerges from it, develops through sensation and imagination, and can become an immaterial intellect that outlives the body.",
+    "In knowing, the knower and the known become one. The mind does not store a copy as a box holds a coin; what it understands becomes part of what it is, so learning changes a person.",
+    "The world is always new. If every natural substance is renewed at each instant, no part of the world is without a beginning in time, though God’s creative giving has never started or stopped.",
+    "Proof and spiritual insight need each other. He admired the Sufis but would not accept a claim without argument, and he thought argument alone could not give the direct awareness that prayer and self-discipline make possible.",
+    "The resurrection of the body can be understood philosophically. The soul has an imaginative power that survives death and forms a body of its own, shaped by the character a person has acquired in life."
   ],
   "biography": [
-    "Sadr al-Din Muhammad al-Shirazi, universally known as Mulla Sadra, was born around 1571 into a wealthy, influential family in Shiraz, Persia, during the cultural golden age of the Safavid dynasty. Educated in the splendid new imperial capital of Isfahan under renowned masters including Mir Damad (founder of the School of Isfahan) and Baha al-Din al-Amili, he absorbed Arabic Aristotelianism, Avicenna's metaphysics, Suhrawardi's Illuminationism, and Ibn Arabi's Sufi thought.",
-    "Despite his brilliance, Sadra's uncompromising originality provoked fierce hostility from rigid legalist clerics who viewed philosophy and mysticism with suspicion. Disillusioned with court politics and public polemics, he withdrew for roughly a decade to Kahak, a quiet village near Qom, devoting himself to meditation, fasting, scripture, and sustained inner reflection.",
-    "That retreat produced his dramatic philosophical breakthrough: Transcendent Theosophy (al-Hikma al-Muta'aliya). Rejecting the classical view that fixed essences (mahiyya) are primary, Sadra proclaimed the primacy of existence (asalat al-wujud)—arguing that real being is primary, dynamic, and graded in intensity (tashkik al-wujud), like light ranging from a faint candle to the midday sun. Essences are simply mental boundaries carved out after the fact to describe how intensely existence manifests.",
-    "Even bolder was his doctrine of substantial motion (al-haraka al-jawhariyya). Aristotle and Avicenna had held that change occurs only in accidental qualities—size, color, place—while underlying substance remains frozen. Sadra argued that the entire physical world, down to its very substance, is in continuous, lawful transformation at every instant. Every material body is perpetually becoming something new, and the human soul itself emerges from matter before unfolding toward higher intellectual and spiritual existence.",
-    "Later recalled to Shiraz by the governor to head the grand newly built Khan School (Madrasa-ye Khan), Sadra spent his final decades teaching, mentoring eminent students who carried his system across Persia and India, and authoring over forty works. He died around 1640 in Basra while making his seventh pilgrimage to Mecca on foot.",
-    "His magnum opus, The Four Intellectual Journeys (Al-Asfar al-Arba'a), stands as one of the grandest systematic works in the entire history of philosophy. Organized around four intertwined rational-spiritual journeys—from creatures to God, within God, back from God to creatures, and among creatures with God—it weaves tight syllogistic argumentation together with visionary phenomenology.",
-    "Working in the exact decades of René Descartes and Francis Bacon, Sadra grappled with parallel foundational questions about being, knowledge, consciousness, and change. Yet instead of splitting mind and matter into two rigid mechanical substances, he arrived at a radically dynamic, process-oriented metaphysics centuries before Hegel, Whitehead, or Heidegger.",
-    "While long under-read in European surveys of early modern philosophy, Mulla Sadra is increasingly recognized worldwide as a major early modern thinker who transformed classical metaphysics into a living, evolving philosophy of existence."
+    "Sadr al-Din Muhammad al-Shirazi, known as Mulla Sadra, was born in Shiraz in about 1571, the only son of a family with ties to the court. The country’s Safavid rulers had made Shia Islam the state religion. In 1591 he moved to Qazvin, the capital, and in 1597 to the new capital, Isfahan. There he studied scripture and law with Shaykh Bahai and philosophy with Mir Damad, the foremost metaphysician in Iran. Some later stories, such as his having studied with the philosopher Mir Findiriski, have no early evidence behind them.",
+    "After his father’s death he went back to Shiraz, met with hostility, and withdrew to Kahak, a village near Qom, probably for about five years. He gave the time to prayer and thought, and in 1606 began his largest book, The Four Journeys. He finished it in 1628. In the early 1630s he settled in Shiraz for good, at the governor’s request, and taught at the Khan school. His students Fayz Kashani and Lahiji became his sons-in-law. He died at Basra on the way to Mecca, on what is said to have been his seventh pilgrimage. The traditional date is 1640, but his own grandson gives a date equal to 1635 or 1636, which many scholars now prefer.",
+    "Mulla Sadra called his approach ‘transcendent wisdom’. It draws on Avicenna’s logic and metaphysics, on Suhrawardi’s philosophy of light, on Ibn Arabi, and on the Quran and the sayings of the Shia imams. He did not want merely to stack these on top of one another. Philosophy in his view perfects the soul, making it as far as possible like God, and this takes both demonstration and spiritual exercise. A truth glimpsed in contemplation has to be proved, and a proof ought to lead to seeing the thing for oneself.",
+    "His starting point is a question left by Avicenna. We can ask of a horse what it is, its essence, and whether there is one, its existence. Which of these corresponds to something real? Suhrawardi had argued for essence, and so at first did Mulla Sadra, following his teacher Mir Damad. He then changed his mind. If existence were something added to an essence, the essence would have to be there beforehand to receive it, which is absurd. What is actually there is a particular act of existing. ‘Horse’ is the outline that our minds draw around it. This position is called the primacy of existence.",
+    "If existence is what is real, how can there be many different things? He answers with the idea of gradation. A strong light and a weak light do not differ because something other than light has been added to one of them; they differ in light itself. In the same way, a stone, a plant, a person and God all exist, but with increasing intensity. This lets him say that reality is one, as the followers of Ibn Arabi did, without saying that the many things in it are illusions. God is existence without limit or defect, and all the rest depends on him so completely that its being is nothing more than a relation to him.",
+    "Existence is also in motion. For Aristotle and Avicenna a substance stayed the same underneath its changes: the apple remains while its colour turns. Avicenna had explicitly denied that substance could move. Mulla Sadra replies that qualities have no independent life, so if the colour is shifting the apple beneath it must be shifting too. A person called Zayd is therefore not an unchanging object that passes through youth and age. He is the whole course of that development, held together as one continuous existence. Time is the measure of this inner movement and not a container in which it happens.",
+    "The human soul is the best example. It starts as a power of living matter, becomes capable of sensing and imagining, and may finally exist without matter at all; he sums this up by saying that it is bodily in its origin and spiritual in its survival. Since development goes only forward, a soul cannot move back into a new body, and he rejects reincarnation. Knowledge drives the ascent. Reviving a doctrine associated with Porphyry that Avicenna had ridiculed, he argues that the mind becomes one with what it understands. After death, he adds, imagination supplies the soul with a body suited to what it has become.",
+    "His success was slow. Lahiji went back to defending Avicenna on essence, and motion in substance was widely disputed. The difficulty is plain: if substance itself flows, something must explain why it is still one thing. His reply, that the continuity of existence is enough, did not satisfy everyone. Stricter monists, for their part, thought that he had left the world too much reality of its own. Only in the nineteenth century, through teachers such as Ali Nuri and Sabzavari, did his school become dominant in Iran. In India he was long known mainly for a textbook commentary on physics and metaphysics. In the twentieth century Tabatabai and his students taught his works in Qom, and Ayatollah Khomeini was strongly influenced by them."
   ],
   "importantWorks": [
     {
-      "title": "The Four Intellectual Journeys (Al-Asfar al-Arba'a)",
+      "title": "The Four Journeys (Al-Hikma al-Mutaaliya fi al-Asfar)",
       "year": 1628,
-      "synopsis": "Mulla Sadra's monumental four-part masterwork synthesizing Aristotelian logic, Illuminationism and Sufi metaphysics around the primacy of existence, gradation of being and substantial motion."
+      "synopsis": "His great survey of philosophy, begun in 1606. The title refers to the stages of a spiritual journey: from the world to God, within God, back from God to the world, and through the world with God. It treats existence, nature and substance, the divine, and the soul, setting out earlier opinions at length before arguing for his own."
     },
     {
-      "title": "The Book of Metaphysical Penetrations (Kitab al-Masha'ir)",
-      "year": 1630,
-      "synopsis": "A crisp, compact distillation of his ontology arguing why existence precedes essence and grounds both thought and nature."
+      "title": "The Book of Metaphysical Penetrations (Kitab al-Mashair)",
+      "year": 0,
+      "synopsis": "A short statement of his doctrine of existence, and one of the best places to begin. It argues that existence cannot be defined because nothing is better known, that it and not essence is what is real, and that all other beings are related to God as rays are to a source of light."
     },
     {
-      "title": "The Wisdom of the Throne (Al-Hikma al-'Arshiyya)",
-      "year": 1635,
-      "synopsis": "A luminous late treatise outlining his theories of God, the evolving human soul and the afterlife."
+      "title": "Divine Witnesses (Al-Shawahid al-Rububiyya)",
+      "year": 0,
+      "synopsis": "A mature and compact summary of his whole system. It moves from the general features of existence to God, the soul, resurrection and prophecy, usually giving his conclusions without the long discussions of rival views found in The Four Journeys. Later teachers in Iran used it as a textbook and wrote commentaries on it."
+    },
+    {
+      "title": "Wisdom of the Throne (Al-Hikma al-Arshiyya)",
+      "year": 0,
+      "synopsis": "A late, concise treatise on God and on the fate of the soul. It explains how the soul grows from bodily beginnings, why imagination can survive the death of the body, and in what form the body is raised. It also argues that God, being perfectly simple, contains the reality of all things."
+    },
+    {
+      "title": "Keys to the Unseen (Mafatih al-Ghayb)",
+      "year": 0,
+      "synopsis": "A long theoretical introduction to understanding the Quran. Mulla Sadra argues that scripture and the universe are both books of God with outer and inner meanings, and that a reader understands them only as far as the reader’s own soul has developed. Philosophy, Sufi thought and Shia tradition are used side by side."
+    },
+    {
+      "title": "Commentary on The Sufficient Principles (Sharh Usul al-Kafi)",
+      "year": 0,
+      "synopsis": "An unfinished commentary on the most respected Shia collection of sayings of the Prophet and the imams. It reads reports about reason, knowledge and God’s unity in the light of his own philosophy, and tries to show that the teaching of the imams and the results of philosophical proof agree."
     }
   ]
 }

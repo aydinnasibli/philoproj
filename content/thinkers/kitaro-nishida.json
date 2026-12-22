@@ -6,8 +6,8 @@
   "birthYear": 1870,
   "deathYear": 1945,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Experience is more fundamental than the individual; there is not experience because there is an individual, rather there is an individual because there is experience.",
-  "shortSummary": "Japan's foremost modern philosopher and founder of the Kyoto School. Drawing equally on Zen practice, William James and German idealism, he pioneered an original philosophy of 'pure experience' and the 'logic of absolute nothingness.'",
+  "hookQuote": "It is not that experience exists because there is an individual, but that an individual exists because there is experience.",
+  "shortSummary": "Kitarō Nishida (1870–1945) was the first Japanese thinker to build an original philosophy in dialogue with the West, and the central figure of the Kyoto School. Beginning from experience before it divides into self and object, he came to see everything as standing within a final ‘place’ of absolute nothingness.",
   "avatarUrl": "/media/portraits/kitaro-nishida-kxUxf3iYqNxbJ2RVKfhf8Fap6Qy6Wz.jpg",
   "portraitCredit": {
     "author": "Unknown",
@@ -18,43 +18,68 @@
   "networkY": 32,
   "wikidataId": "Q45125",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kitar%C5%8D_Nishida",
-  "taught": [],
-  "influenced": [],
+  "taught": [
+    {
+      "thinker": "nishitani-keiji",
+      "strength": "strong"
+    }
+  ],
+  "influenced": [
+    {
+      "thinker": "watsuji-tetsuro",
+      "strength": "weak"
+    }
+  ],
   "keyTakeaways": [
-    "Pure experience (junsui keiken): before we split a moment into 'I am looking' and 'that red tree,' there is an undivided field of immediate awareness. Subject and object emerge afterward as abstractions carved out of that unity.",
-    "His signature concept, basho ('place' or 'locus'), flips Western subject-predicate logic: instead of treating the self as a fixed substance holding experiences, consciousness is an open field or 'place' of absolute nothingness (zettai mu) where beings appear.",
-    "Absolute nothingness is not blank non-existence; it is the unobjectifiable clearing that cannot itself be boxed into a thing, letting concrete things, actions and selves interact freely.",
-    "He framed human existence as 'acting intuition' (kōiteki chokkan): we do not passively stare at the world from inside a glass box — we know the world by shaping it through bodily action, art and craft.",
-    "His formula 'absolutely contradictory self-identity' describes how real life holds opposites together without erasing either — unity and multiplicity, freedom and constraint, one moment and eternity.",
-    "By grounding ethics and love in the dissolution of the isolated ego, he bridged East Asian non-duality with modern personal freedom and creativity.",
-    "He founded the Kyoto School, inspiring major twentieth-century philosophers including Hajime Tanabe, Keiji Nishitani and Masao Abe.",
-    "His legacy includes intense historical debate over his late wartime essays, which critics and defenders still analyze carefully regarding modern Japanese nationalism."
+    "Experience comes before the self. In the moment of seeing a colour or hearing a tune, there is not yet an ‘I’ here and an object there. That division is made afterwards, when we think about what happened.",
+    "Such ‘pure experience’ is not vague or mindless. A climber on a rock face or a musician in performance acts with full attention, and Nishida thought their unity of seeing and doing shows how experience works at its best.",
+    "To be good is to become one’s true self. For Nishida this does not mean following private wishes but realising the deeper unity that joins one’s own life to other people and to the world.",
+    "Whatever exists is somewhere: a colour in a field of colours, a judgement in a mind. By asking what each place is itself within, Nishida arrived at his theory of place, or basho.",
+    "The widest place cannot be another thing, or it would need a place of its own. He calls it absolute nothingness. This is no empty gap but the openness in which all things, and all selves, can appear.",
+    "We know the world by acting in it. A sculptor learns what the stone allows by carving, and the half-made figure guides the next cut. Nishida calls this two-way process ‘enactive intuition’.",
+    "Opposites can belong together without being blended. The world is one and many, made by the past and yet always making something new. His name for this is the ‘self-identity of contradictories’.",
+    "His wartime writings remain disputed. He opposed totalitarianism and conquest in principle, but gave Japan and its emperor a special role in a new world order and used slogans that the state was using for its empire."
   ],
   "biography": [
-    "Kitarō Nishida was born in 1870 in a small village near Kanazawa, just two years after the Meiji Restoration flung Japan open to Western science, law, and philosophy. Educated at Tokyo Imperial University—where he entered as a special student after leaving high school early—he spent over a decade teaching in provincial high schools while wrestling simultaneously with Kant, Hegel, Schopenhauer, and William James.",
-    "Intellectual reading alone did not satisfy him. For nearly ten years, Nishida practiced rigorous Rinzai Zen meditation, seeking a philosophical language grounded in lived immediacy rather than secondhand concepts. That fusion of disciplined contemplation and European epistemology gave his writing a rare combination of logical rigor and existential depth.",
-    "In 1911, newly appointed at Kyoto University, Nishida published An Inquiry into the Good (Zen no kenkyū). Written with disarming clarity, it became an instant landmark in modern Japan—the first original philosophical treatise in Japanese to synthesize Zen insight with Western theories of knowledge, ethics, and religion. Its starting point was 'pure experience' (junsui keiken): the undivided field of immediate awareness that exists before we split a moment into an 'I' who observes and an object that is observed.",
-    "Nishida refused to treat his early breakthrough as a finished system. Over the next three decades he repeatedly rebuilt his framework to escape any lingering subjectivism. Moving from pure experience to 'self-awareness' (jikaku), he developed his celebrated logic of basho ('place' or 'locus'). Against Western subject-predicate logic, which treats the self as a fixed substance carrying experiences, basho conceives consciousness as an open field of 'absolute nothingness' (zettai mu)—not blank non-existence, but an unobjectifiable clearing in which concrete things, actions, and persons appear.",
-    "In his later writings, Nishida anchored this metaphysics in embodiment and history through the idea of 'acting intuition' (kōiteki chokkan). Humans do not passively watch the world from behind glass; we come to know reality by physically acting in it, shaping it through craft, art, and social life while being shaped by it in turn. His paradoxical formula 'absolutely contradictory self-identity' articulated how living reality holds opposites together—unity and multiplicity, freedom and constraint, the present moment and eternity—without erasing either side.",
-    "His daily contemplative walks beside Kyoto's Lake Biwa canal remain preserved as the 'Philosopher's Path' (Tetsugaku no Michi). Teaching at Kyoto University until his retirement in 1928, he drew brilliant students around him—including Hajime Tanabe and Keiji Nishitani—forming what became known worldwide as the Kyoto School.",
-    "During the 1930s and World War II, Nishida rejected crude ultra-nationalist dogma while still composing complex essays on Japan's historical role in a global order. Those wartime texts sparked intense postwar debate among historians and philosophers over whether his language offered subtle critique or uneasy accommodation with imperial ideology. He died in Kamakura in June 1945, two months before the war ended.",
-    "By transforming Japanese philosophy from the reception of European texts into an original global voice, Nishida opened enduring bridges between Buddhism, phenomenology, pragmatism, and comparative metaphysics—bridges that continue to shape philosophy of mind, aesthetics, and inter-religious dialogue today."
+    "Kitarō Nishida was born in 1870 in a village near Kanazawa, on the Sea of Japan, two years after the Meiji government had begun remaking the country on Western lines. At school he was gifted in mathematics and formed a lifelong friendship with D. T. Suzuki, later famous for explaining Zen to the West. Both left without finishing. Nishida entered Tokyo Imperial University as a student of lower, ‘limited’ status, graduated in 1894 with a thesis on Hume’s view of causation, and became a provincial schoolteacher. For about a decade he also trained seriously in Zen meditation under masters in Kyoto.",
+    "His first book, An Inquiry into the Good, appeared in 1911 and made him known. By then he had a post at Kyoto Imperial University, where he became professor in 1914. He gathered talented younger colleagues and students, including Tanabe Hajime and Keiji Nishitani, and the circle was later named the Kyoto School. His private life was marked by loss: his first wife and four of his eight children died before him. He retired in 1928, moved to Kamakura, and wrote much of his most original work there. He died in June 1945, two months before Japan’s surrender.",
+    "An Inquiry into the Good begins with what William James had called pure experience. Philosophers usually start with a mind on one side and objects on the other and then ask how the two meet. Nishida thinks this is the wrong place to begin. When someone sees a running horse, there is at first simply the running horse; the statement ‘I see a horse running’ is a later analysis. The individual is something that takes shape within experience. Thinking, willing and even God are then explained as more or less complete forms of its unity. Critics replied that he had made one psychological state explain everything, and he came to agree that the book leaned too far towards psychology.",
+    "He next tried to explain how experience can be aware of itself, using Fichte and the Neo-Kantian philosophers of Germany, and admitted that the struggle left him dissatisfied. The way out came in 1926 with the idea of place. Aristotle had defined a substance as what is always a subject and never said of anything else. Nishida turned this round and asked about the predicate side. To judge that red is a colour is to set red within the wider field of colour, and every judgement is held within consciousness. Consciousness is therefore not a thing but a field in which things show up.",
+    "But consciousness can itself be made an object and so must have a place too. Nishida describes a series of ever wider places, from the world of physical things, through the ‘relative nothingness’ of the conscious mind, to one that is not opposed to anything at all. This he calls absolute nothingness. If it were some great being, it would be one more item needing a location. A mirror offers a rough picture: it can reflect any shape because it has no shape of its own to impose. The language has Buddhist roots, but he meant the argument to stand as philosophy, open to anyone.",
+    "In the 1930s, partly in response to Tanabe and to Marxist former students, he turned from consciousness to history. People are made by the world, by language, bodies, tools and customs, and in turn remake it; the world moves, as he puts it, from the created to the creating. His last essay applies this to religion. The self meets the absolute most directly when it faces its own death, and God would not be truly absolute if he merely stood opposite the world. God must empty himself into it. Nishida linked this both to Christian ideas of divine self-emptying and to Buddhist thought, Zen and Pure Land alike.",
+    "His conduct during the war is still argued over. In a lecture given before the emperor in 1941 he criticised any totalitarian order that leaves no place for the individual, and when officials asked him for a theory to order he is said to have lost his temper. Nationalists attacked him, and he was thought to be at risk of arrest. In 1943, pressed by a group close to the army, he wrote a statement on the new world order, hoping to give official slogans a better sense. It rejects imperialism and colonial rule, but it also accepts a leading role for Japan in East Asia and gives the imperial house a central place. It had no visible effect on policy. Defenders speak of a struggle over the meaning of words; critics say that he lent respectable language to an empire already at war.",
+    "Nishida’s prose is notoriously difficult, and some readers doubt that ‘contradictory identity’ explains anything, or that a system so concerned with unity can do justice to violence and error. Tanabe became his sharpest critic within the school. Yet nearly all later Kyoto School philosophy begins from agreement or argument with him, including the work of Nishitani and Ueda Shizuteru. The psychiatrist Kimura Bin drew on his account of the self. Interest abroad has grown with English translations and with new studies of the body, nature and dialogue between cultures. A canal-side walk in Kyoto that he is said to have used is now called the Philosopher’s Path."
   ],
   "importantWorks": [
     {
-      "title": "An Inquiry into the Good (Zen no kenkyū)",
+      "title": "An Inquiry into the Good",
       "year": 1911,
-      "synopsis": "Nishida's landmark debut introducing 'pure experience' — immediate awareness prior to the split between subject and object — as the foundation of knowledge, ethics and religion."
+      "synopsis": "His first and most widely read book. It takes pure experience, before any split between knower and known, as the only reality, and uses it to explain thinking, nature, morality and religion. The good is defined as the realisation of one’s true personality, in which the self is at one with others and with the world."
     },
     {
-      "title": "From the Acting to the Seeing (Hataraku mono kara miru mono e)",
+      "title": "Intuition and Reflection in Self-Consciousness",
+      "year": 1917,
+      "synopsis": "The record of several years’ struggle with Fichte, Bergson and the Neo-Kantians. Nishida asks how immediate experience and the act of thinking about it can belong together, and looks for the answer in self-awareness, where the self that knows is also the self that is known. He ends with the idea of an absolute free will."
+    },
+    {
+      "title": "From That Which Acts to That Which Sees",
       "year": 1927,
-      "synopsis": "Introduces his groundbreaking logic of basho ('place') and 'absolute nothingness,' stepping beyond Western subject-object epistemology."
+      "synopsis": "The book in which Nishida’s mature philosophy appears. It includes the 1926 essay on place, which argues that everything that is must be within something, and that consciousness is a field and not a thing. The series of places ends in absolute nothingness, where there is seeing without a separate seer."
     },
     {
-      "title": "Last Writings: Nothingness and the Religious Worldview",
+      "title": "Fundamental Problems of Philosophy",
+      "year": 1934,
+      "synopsis": "Two volumes, published in 1933 and 1934, that shift attention from the mind to the world of action. Reality is described as a historical world in which individuals shape one another and their surroundings while being shaped by them. Nishida also compares cultures, contrasting forms of thought centred on being with others centred on nothingness."
+    },
+    {
+      "title": "The Problem of Japanese Culture",
+      "year": 1940,
+      "synopsis": "Based on lectures given in 1938 and printed in a large popular edition. It asks what Japan can contribute to a world culture without either copying the West or shutting itself off. The book opposes turning Japan into a conquering power, but its account of the imperial house as the centre of the nation’s history has been strongly criticised."
+    },
+    {
+      "title": "The Logic of Place and the Religious Worldview",
       "year": 1945,
-      "synopsis": "His final, poignant synthesis exploring 'absolutely contradictory self-identity,' self-awareness and the spiritual core of human existence."
+      "synopsis": "His last completed essay, finished two months before his death. Religion begins, he argues, when the self becomes a problem to itself through the knowledge that it will die. God and the self are joined by ‘inverse correlation’: they meet through the self-denial of each, and never merge into one."
     }
   ]
 }

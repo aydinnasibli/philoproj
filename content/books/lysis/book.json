@@ -1,0 +1,19 @@
+{
+  "slug": "lysis",
+  "thinker": "plato",
+  "title": "Lysis",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1579",
+  "startChapter": 2,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction"
+    },
+    {
+      "part": "",
+      "title": "Lysis, or Friendship"
+    }
+  ]
+}

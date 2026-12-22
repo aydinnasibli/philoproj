@@ -1,0 +1,52 @@
+{
+  "slug": "akshapada-gautama",
+  "name": "Akshapada Gautama",
+  "status": "published",
+  "era": "ancient-india",
+  "birthYear": 150,
+  "deathYear": 200,
+  "coreBranch": "Logic",
+  "hookQuote": "Wranglings and cavils may be employed to keep up our zeal for truth just as fences of thorny boughs are used to safe-guard the growth of seeds.",
+  "shortSummary": "Akshapada Gautama is the name tradition gives to the author of the Nyaya Sutra, the founding text of the Nyaya school of logic in India. The work sets out four means of knowledge, a five-step form of argument and the rules of fair and unfair debate.",
+  "avatarUrl": "",
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q142352886",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ak%E1%B9%A3ap%C4%81da_Gautama",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "dignaga",
+      "strength": "medium"
+    }
+  ],
+  "keyTakeaways": [
+    "Knowledge comes from identifiable sources. The Nyaya Sutra names four: perception, inference, comparison with something familiar, and the word of a reliable person. Asking how a belief arose is therefore the first step in asking whether it deserves to be held.",
+    "An argument has five parts. The hill is fiery; because it is smoky; whatever is smoky is fiery, like a kitchen; this hill is smoky; therefore it is fiery. The example keeps the general rule tied to a case that both sides accept.",
+    "Doubt needs a reason. Inquiry begins where there is real uncertainty, as when a tall shape in the distance could be a post or a man. What everyone already accepts does not have to be examined merely because someone can voice a question.",
+    "Testimony is a source of knowledge in its own right. The speaker must know the matter and be willing to share it truthfully. The sutra’s English translator gives the example of a local man telling a traveller that a river can be forded.",
+    "Debate has better and worse forms. In honest discussion both sides seek the truth. In disputation a debater also uses tricks to win, and in wrangling attacks the other side without defending any view. The text catalogues the tricks so that they can be recognised.",
+    "Denying all knowledge defeats itself. A sceptic who sets out to prove that perception and inference are worthless must rely on some means of knowledge to do so. If the proof works, at least one of those means has been accepted.",
+    "The self is more than the body and senses. One person can see a thing and then touch the same thing, and can remember it later. The Nyaya Sutra argues that such recognition needs a single knower behind the separate senses.",
+    "Clear thinking serves release from suffering. Wrong understanding feeds faults such as attachment and hatred, these lead to action, action to rebirth, and rebirth to pain. Remove the error and the rest of the chain falls away in turn."
+  ],
+  "biography": [
+    "Nothing certain is known about Akshapada Gautama. His name is attached to the Nyaya Sutra, a collection of terse statements in five books that became the root text of Indian logic. Even the name raises questions. ‘Akshapada’ means something like ‘eyes in the feet’, and later legend explains it with a story: the philosopher was so lost in thought that he fell into a well, and a god gave him eyes in his feet to keep him safe. Gautama, or Gotama, is a common family name, and he should not be confused with the Buddha.",
+    "The dates given here are estimates for the text and not records of a life. Most modern scholars place the Nyaya Sutra at around the second century AD, and some put its final editing in the third. Its passages on debate may be older, and it answers sceptical arguments very like those of the Buddhist philosopher Nagarjuna. Many scholars therefore think that it grew in layers and passed through several hands. ‘Gautama’ in this entry stands for the author or editors of the text that tradition credits to him.",
+    "The book opens with a list of sixteen topics, among them the means of knowledge, the objects of knowledge, doubt, purpose, example, argument and the tricks of debaters. Four means of knowledge are recognised. Perception arises from contact between a sense and its object. Inference moves from what is perceived to what is not, as when a swollen river shows that it has rained upstream. Comparison lets someone who has been told that a certain wild ox looks like a cow recognise the animal in the forest. Testimony is the statement of a reliable person.",
+    "Inference is put to others in five steps. The usual example, supplied by the commentators, is a hill with smoke on it. The speaker states the thesis that there is fire on the hill, gives the reason, cites a familiar case such as a kitchen, applies it to the hill and restates the conclusion. Aristotle’s syllogism needs only two premises and a conclusion. The Indian form was made for a live exchange, where an opponent has to be shown both the rule and an instance of it. Later members of the school worked out in detail when smoke really does guarantee fire.",
+    "Much of the work is about how people argue. It separates sincere discussion from argument aimed only at victory, and both from the kind of wrangling in which someone attacks every position and defends none. It lists quibbles that twist the sense of a word, misleading rejoinders, and the points at which a debater must be judged to have lost. Low tactics are not recommended for their own sake. They may be used, the text says, to protect a truth from hostile attack, as a hedge of thorns protects seedlings.",
+    "The second book takes on a sceptic who denies that there are any means of knowledge. If perception must be proved by something else, the objector says, then that too needs proof, and so on without end. The reply uses the image of a lamp, which shows other things without needing a further lamp to be seen. The text adds that a person who denies every means of knowledge has nothing left with which to establish the denial. Followers of Nagarjuna answered that they claim no proof of their own and only draw out the difficulties in what others assert.",
+    "The Nyaya Sutra also defends a permanent self. Desire, aversion, effort, pleasure, pain and thought are named as its marks. A newborn turns to its mother’s breast, and the text takes this as a sign of habits from a former life. An objector compares the infant to iron drawn to a magnet, which has no memory at all. The author replies that the child is drawn to one definite thing and that desire comes from experience. Buddhists rejected the whole idea of a lasting self. A modern reader is likely to side with the objector about the infant, though the argument from memory is still discussed.",
+    "Gautama’s sutras are too brief to be read alone, and their influence came through commentary. Vatsyayana wrote the earliest one that survives, probably in the fifth century, and Uddyotakara, Vachaspati Mishra and Udayana continued the line. The Buddhist logician Dignaga built his own theory partly by criticising the Nyaya list of means of knowledge. In the fourteenth century Gangesha gave the school a new technical language, known as Navya-Nyaya or ‘New Nyaya’. Students of philosophy across India went on learning how to argue from a tradition that traced itself to this one short book."
+  ],
+  "importantWorks": [
+    {
+      "title": "Nyaya Sutra",
+      "year": 200,
+      "synopsis": "The founding text of the Nyaya school, in five books of two chapters each. It is traditionally ascribed to Gautama, though it may have several layers, and the date is approximate. The excerpt gives sutras 3, 4, 6 and 7 of the first chapter in the 1913 translation by Satish Chandra Vidyabhusana, leaving out the commentary printed between them.",
+      "excerpt": "3. Perception, inference, comparison and word (verbal testimony)—these are the means of right knowledge. 4. Perception is that knowledge which arises from the contact of a sense with its object and which is determinate, unnameable and non-erratic. … 6. Comparison is the knowledge of a thing through its similarity to another thing previously well known. 7. Word (verbal testimony) is the instructive assertion of a reliable person.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.22382"
+    }
+  ]
+}

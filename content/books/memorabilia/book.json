@@ -1,0 +1,51 @@
+{
+  "slug": "memorabilia",
+  "thinker": "socrates",
+  "title": "The Memorabilia: Recollections of Socrates",
+  "translator": "H. G. Dakyns",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1177",
+  "startChapter": 1,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Book I (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book I (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book II (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book II (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Book III (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Book III (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Book III (3 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Book IV (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Book IV (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Book IV (3 of 3)"
+    }
+  ]
+}

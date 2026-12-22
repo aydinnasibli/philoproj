@@ -2,17 +2,17 @@
   "slug": "maimonides",
   "name": "Moses Maimonides",
   "status": "published",
-  "era": "medieval",
+  "era": "islamic-world",
   "birthYear": 1138,
   "deathYear": 1204,
   "coreBranch": "Metaphysics",
   "hookQuote": "Know that the negative attributes of God are the true attributes.",
   "shortSummary": "A Jewish philosopher, legal scholar and physician, born in Córdoba, who spent most of his life in Egypt. His Mishneh Torah codified Jewish law, and his Guide for the Perplexed brought the Bible and Aristotelian philosophy together, shaping Jewish thought and Latin scholasticism alike.",
-  "avatarUrl": "/media/portraits/maimonides-nRh1XEjqvJwmHSyUmgqun6JNe03Iah.jpg",
+  "avatarUrl": "/media/portraits/maimonides-iRy3TCaIjnXNuM1j0wrvrwHCcx5Gec.jpg",
   "portraitCredit": {
-    "author": "Blaisio Ugolino",
+    "author": "Unknown",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Maimonides-2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Maimonides.jpeg"
   },
   "networkX": 56.1111,
   "networkY": 44,
@@ -88,7 +88,8 @@
       "year": 1190,
       "synopsis": "His philosophical masterpiece, written in Arabic: a reading of the Bible’s language about God, negative theology, the debate over creation and eternity, prophecy, providence and the reasons for the commandments. Through Hebrew and Latin translations it shaped both Jewish philosophy and scholasticism.",
       "url": "https://www.gutenberg.org/ebooks/73584",
-      "excerpt": "We do not reject the Eternity of the Universe, because certain passages in Scripture confirm the Creation; for such passages are not more numerous than those in which God is represented as a corporeal being; nor is it impossible or difficult to find for them a suitable interpretation. We might have explained them in the same manner as we did in respect to the Incorporeality of God."
+      "excerpt": "We do not reject the Eternity of the Universe, because certain passages in Scripture confirm the Creation; for such passages are not more numerous than those in which God is represented as a corporeal being; nor is it impossible or difficult to find for them a suitable interpretation. We might have explained them in the same manner as we did in respect to the Incorporeality of God.",
+      "text": "guide-for-the-perplexed"
     },
     {
       "title": "Treatise on Resurrection",

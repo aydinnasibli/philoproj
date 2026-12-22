@@ -66,7 +66,7 @@
     "Emile, with its ‘Profession of Faith of the Savoyard Vicar’, was condemned by the Parlement of Paris in June 1762 and a warrant issued for his arrest; Geneva had both books burned. He fled to Switzerland and settled at Môtiers in Neuchâtel, then ruled by the King of Prussia, and in 1763 renounced his Genevan citizenship. In September 1765 his house was stoned, and he moved to the Île de Saint-Pierre in the Lake of Biel until he was expelled. In January 1766 David Hume brought him to England, where he lived at Wootton in Staffordshire and worked on his Confessions, but he came to believe that Hume was part of a plot against him, and their quarrel became a public scandal. He returned to France in May 1767.",
     "In 1768 he married Thérèse in an informal ceremony, and from 1770 he lived in Paris, earning his living by copying music. Private readings of the Confessions were stopped by the police in 1771 at Mme d’Épinay’s request. He wrote Considerations on the Government of Poland, the dialogues Rousseau, Judge of Jean-Jacques, and the unfinished Reveries of the Solitary Walker. In May 1778 he accepted the Marquis de Girardin’s invitation to Ermenonville, north of Paris, and died there on 2 July 1778, apparently of a stroke. In 1794 the revolutionary Convention moved his remains to the Panthéon.",
     "Rousseau said that all his writings rested on one principle: human beings are naturally good, and society has made them wicked. In the Discourse on Inequality he pictures natural man as solitary and content, moved by love of himself (amour de soi) and by pity for others who suffer, but endowed with ‘perfectibility’, a capacity for change. As people come to live together they begin to compare themselves, and amour-propre — the need to be esteemed by others — breeds vanity, envy and dependence. Private property and the division of labour make inequality permanent, and the rich trick the poor into accepting laws that protect their gains. He never used the phrase ‘noble savage’, and he did not think a return to the state of nature possible.",
-    "The Social Contract asks what could make political authority legitimate. Force cannot, and no one can rightly give away his freedom. The answer is a compact in which each person gives himself wholly to the community and so obeys only laws he shares in making. The sovereign is the people, which acts through the general will, aimed at the common good rather than at private interests, and sovereignty can be neither transferred nor represented. Emile applies the principle of natural goodness to education: the child should be shielded from opinion and dependence, learn from things rather than words, and reach morality and religion only when reason and conscience are ready for them.",
+    "The Social Contract asks what could make political authority legitimate. Force cannot, and no one can rightly give away his freedom. The answer is a compact in which each person gives himself wholly to the community and so obeys only laws he shares in making. The sovereign is the people, which acts through the general will, aimed at the common good rather than at private interests, and sovereignty can be neither transferred nor represented. Emile applies the principle of natural goodness to education: the child should be shielded from opinion and dependence, learn from things rather than words, and reach morality and religion only when reason and conscience are ready for them. This education is for boys: Book V says that a woman’s education must be planned in relation to man, and Sophie, Emile’s future wife, is brought up to please him.",
     "His influence was wide and divided. Kant wrote that Rousseau had set him right, teaching him to honour ordinary people, and Rousseau’s idea of freedom as obedience to a self-given law shaped Kant’s ethics. The French revolutionaries, Robespierre above all, revered him; Mary Wollstonecraft attacked his account of women’s education in Emile; Hegel credited him with making the will the principle of the state but criticised the general will as a mere common element of individual wills. Julie and the Confessions shaped Romantic sensibility and modern autobiography, while liberal critics have seen in the general will a danger to individual freedom."
   ],
   "importantWorks": [
@@ -75,14 +75,24 @@
       "year": 1750,
       "synopsis": "His prize-winning answer to the Academy of Dijon: the progress of the sciences and arts has corrupted morals, weakened civic virtue and taught people to love their servitude. The essay made him famous and set the theme of his later work.",
       "url": "https://www.gutenberg.org/ebooks/46333",
-      "excerpt": "So long as government and law provide for the security and well-being of men in their common life, the arts, literature and the sciences, less despotic though perhaps more powerful, fling garlands of flowers over the chains which weigh them down. They stifle in men's breasts that sense of original liberty, for which they seem to have been born; cause them to love their own slavery, and so make of them what is called a civilised people."
+      "excerpt": "So long as government and law provide for the security and well-being of men in their common life, the arts, literature and the sciences, less despotic though perhaps more powerful, fling garlands of flowers over the chains which weigh them down. They stifle in men's breasts that sense of original liberty, for which they seem to have been born; cause them to love their own slavery, and so make of them what is called a civilised people.",
+      "text": "discourse-on-the-arts-and-sciences"
     },
     {
       "title": "Discourse on the Origin of Inequality",
       "year": 1755,
       "synopsis": "A conjectural history of humanity from a solitary, self-sufficient state of nature to societies built on property and dependence. It argues that moral and political inequality is a human creation, not a natural fact, and that existing states entrench it.",
       "url": "https://www.gutenberg.org/ebooks/46333",
-      "excerpt": "The first man who, having enclosed a piece of ground, bethought himself of saying This is mine, and found people simple enough to believe him, was the real founder of civil society. From how many crimes, wars and murders, from how many horrors and misfortunes might not any one have saved mankind, by pulling up the stakes, or filling up the ditch, and crying to his fellows, “Beware of listening to this impostor; you are undone if you once forget that the fruits of the earth, belong to us all, and the earth itself to nobody.”"
+      "excerpt": "The first man who, having enclosed a piece of ground, bethought himself of saying This is mine, and found people simple enough to believe him, was the real founder of civil society. From how many crimes, wars and murders, from how many horrors and misfortunes might not any one have saved mankind, by pulling up the stakes, or filling up the ditch, and crying to his fellows, “Beware of listening to this impostor; you are undone if you once forget that the fruits of the earth, belong to us all, and the earth itself to nobody.”",
+      "text": "discourse-on-inequality"
+    },
+    {
+      "title": "Discourse on Political Economy",
+      "year": 1755,
+      "synopsis": "Written for Diderot’s Encyclopédie. A state is not a large family, Rousseau argues, and those who govern it must follow the general will. The term gets its first careful use here, seven years before The Social Contract.",
+      "excerpt": "If you would have the general will accomplished, bring all the particular wills into conformity with it; in other words, as virtue is nothing more than this conformity of the particular wills with the general will, establish the reign of virtue.",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "text": "discourse-on-political-economy"
     },
     {
       "title": "Julie, or the New Heloise",
@@ -96,21 +106,24 @@
       "year": 1762,
       "synopsis": "Asks how political authority can be legitimate and answers with a compact by which each joins a sovereign people governed by the general will. It treats sovereignty as inalienable and unrepresentable and ends with a chapter on civil religion.",
       "url": "https://www.gutenberg.org/ebooks/46333",
-      "excerpt": "“The problem is to find a form of association which will defend and protect with the whole common force the person and goods of each associate, and in which each, while uniting himself with all, may still obey himself alone, and remain as free as before.” This is the fundamental problem of which the Social Contract provides the solution."
+      "excerpt": "“The problem is to find a form of association which will defend and protect with the whole common force the person and goods of each associate, and in which each, while uniting himself with all, may still obey himself alone, and remain as free as before.” This is the fundamental problem of which the Social Contract provides the solution.",
+      "text": "social-contract"
     },
     {
       "title": "Emile, or On Education",
       "year": 1762,
       "synopsis": "A treatise in the form of a story, following an imaginary pupil from birth to marriage to show how a person can be raised according to nature amid a corrupt society. Its ‘Profession of Faith of the Savoyard Vicar’ led to the book’s condemnation in Paris and Geneva.",
       "url": "https://www.gutenberg.org/ebooks/5427",
-      "excerpt": "God makes all things good; man meddles with them and they become evil. He forces one soil to yield the products of another, one tree to bear another's fruit. He confuses and confounds time, place, and natural conditions. He mutilates his dog, his horse, and his slave. He destroys and defaces all things; he loves all that is deformed and monstrous; he will have nothing as nature made it, not even man himself, who must learn his paces like a saddle-horse, and be shaped to his master's taste like the trees in his garden."
+      "excerpt": "God makes all things good; man meddles with them and they become evil. He forces one soil to yield the products of another, one tree to bear another's fruit. He confuses and confounds time, place, and natural conditions. He mutilates his dog, his horse, and his slave. He destroys and defaces all things; he loves all that is deformed and monstrous; he will have nothing as nature made it, not even man himself, who must learn his paces like a saddle-horse, and be shaped to his master's taste like the trees in his garden.",
+      "text": "emile"
     },
     {
       "title": "Confessions",
       "year": 1782,
       "synopsis": "His account of his life up to 1765, written between 1765 and 1770 and published after his death, the first part in 1782 and the second in 1789. Its aim of showing a self in complete truth, faults included, made it a model for modern autobiography.",
       "url": "https://www.gutenberg.org/ebooks/3913",
-      "excerpt": "I have entered upon a performance which is without example, whose accomplishment will have no imitator. I mean to present my fellow-mortals with a man in all the integrity of nature; and this man shall be myself. I know my heart, and have studied mankind; I am not made like any one I have been acquainted with, perhaps like no one in existence; if not better, I at least claim originality, and whether Nature did wisely in breaking the mould with which she formed me, can only be determined after having read this work."
+      "excerpt": "I have entered upon a performance which is without example, whose accomplishment will have no imitator. I mean to present my fellow-mortals with a man in all the integrity of nature; and this man shall be myself. I know my heart, and have studied mankind; I am not made like any one I have been acquainted with, perhaps like no one in existence; if not better, I at least claim originality, and whether Nature did wisely in breaking the mould with which she formed me, can only be determined after having read this work.",
+      "text": "confessions-of-rousseau"
     },
     {
       "title": "Reveries of the Solitary Walker",

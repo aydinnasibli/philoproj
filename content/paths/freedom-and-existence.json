@@ -2,9 +2,9 @@
   "slug": "freedom-and-existence",
   "title": "Freedom and Existence",
   "status": "published",
-  "description": "From Kierkegaard's anxiety to Beauvoir's Second Sex: what it means to be free, to choose, and to make a life without a given meaning.",
+  "description": "What does it mean to be free if no one has decided in advance what your life is for? This path runs from Kierkegaard’s anxiety and Nietzsche’s challenge to Sartre, Beauvoir and Camus.",
   "difficulty": "intermediate",
-  "estimatedMinutes": 40,
+  "estimatedMinutes": 50,
   "tags": [
     "Existentialism",
     "Ethics",
@@ -15,40 +15,48 @@
       "type": "philosopher",
       "thinker": "kierkegaard",
       "title": "The single individual",
-      "description": "Truth must be lived, and anxiety is the dizziness of freedom."
+      "description": "Kierkegaard compares anxiety to the dizziness of someone looking down into an abyss: what unsettles us is not a particular danger but our own freedom, the sense of all that we might do. See why he thinks each person has to choose a life, not only think about one."
     },
     {
       "type": "philosopher",
       "thinker": "nietzsche",
       "title": "After God",
-      "description": "If God is dead, who will create our values?"
+      "description": "If morality rested on faith and the faith has gone, where will values come from? Nietzsche suggests that values have always been made by people, for reasons they preferred not to see."
     },
     {
       "type": "philosopher",
       "thinker": "sartre",
       "title": "Condemned to be free",
-      "description": "Existence precedes essence."
+      "description": "A paper knife is designed for a purpose before it is made. A human being, Sartre says, exists first and becomes something by acting. Watch what this does to the excuse ‘that is just how I am’."
     },
     {
       "type": "philosopher",
       "thinker": "de-beauvoir",
       "title": "Freedom in a situation",
-      "description": "Why freedom must include the freedom of others — and of women."
+      "description": "Beauvoir agrees that we are free, and asks what freedom is worth to someone who is given no room to use it. The Second Sex shows how a society can turn half its members into ‘the Other’."
     },
     {
       "type": "reading",
       "title": "Bad faith",
-      "description": "Sartre's waiter, and the ways we hide from our freedom.",
+      "description": "Sartre’s waiter, and the ways we hide from our own freedom.",
       "content": [
-        "Sartre describes a café waiter whose movements are a little too precise, a little too eager: he is playing at being a waiter, as if that were all he could be. This is bad faith — pretending that our role, our past or our nature decides for us, so that we need not take responsibility for our choices.",
-        "For Sartre and Beauvoir, the honest alternative is to recognise that we are always free to take up our situation in a new way — and that our choices, made in the presence of others, help shape what everyone is free to become."
+        "In Being and Nothingness (1943) Sartre describes a waiter in a café. His step is a little too quick, his bow a little too eager, his voice a little too attentive. He is playing at being a waiter, the way a child plays at being a soldier. Sartre’s point is not that he does the job badly. He is trying to be a waiter as an inkwell is an inkwell, so completely that no choice is left in it.",
+        "Sartre calls this bad faith: lying to oneself about being free. It works in two directions. A person can pretend to be nothing but a role, a past or a temperament (‘I have always been a coward’). Or a person can pretend that none of these facts touch them, as if what they did yesterday had been done by someone else. We are neither a thing with a fixed nature nor a pure freedom floating above our lives.",
+        "It is an odd kind of lie, because the liar and the victim are the same person. To hide something from myself I must in some way know it. Sartre thinks this is possible because consciousness is never quite one with itself: I can always step back from what I am, and so can always pretend to be the one half of the truth that suits me.",
+        "Beauvoir adds something Sartre at first left out. Some people flee their freedom, and some have it taken from them. In The Ethics of Ambiguity (1947) she argues that to want one’s own freedom honestly is to want others to be free as well, since my projects mean something only among people who can take them up or refuse them."
       ]
     },
     {
       "type": "school",
       "school": "existentialism",
       "title": "The movement",
-      "description": "How existentialism became a philosophy — and a fashion."
+      "description": "How a few difficult books became a movement, a fashion and a word for a whole mood in post-war Paris, and what its critics said against it."
+    },
+    {
+      "type": "philosopher",
+      "thinker": "camus",
+      "title": "Living without appeal",
+      "description": "Camus refused the name existentialist. He asks whether life is worth living if the world gives no answer to our questions, and says yes: picture Sisyphus walking back down to his stone. Compare his revolt with Sartre’s freedom."
     }
   ]
 }

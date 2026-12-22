@@ -2,9 +2,9 @@
   "slug": "what-is-a-good-life-east-and-west",
   "title": "What Is a Good Life? East and West",
   "status": "published",
-  "description": "From Athens and China to India, the Netherlands and Japan, philosophers have offered very different answers to one practical question: what makes a human life go well? This path compares virtue, friendship, calm, usefulness and presence.",
+  "description": "What makes a human life go well? Philosophers from Athens, China, India, the Netherlands, Britain and Japan gave very different answers. This path compares virtue, friendship, calm, freedom, usefulness and attention to the present.",
   "difficulty": "beginner",
-  "estimatedMinutes": 75,
+  "estimatedMinutes": 80,
   "tags": [
     "Ethics",
     "Comparative Philosophy",
@@ -14,89 +14,91 @@
     {
       "type": "reading",
       "title": "Before you chase happiness",
-      "description": "Why philosophers draw a line between a good mood and a good life.",
+      "description": "Why philosophers separate a good mood from a good life.",
       "content": [
-        "Most people say they want to be happy, yet when you press them, they rarely mean just having a good afternoon. Eating a great slice of pizza or winning a match feels wonderful for an hour, but almost nobody would trade their whole future for a machine that only pumped pleasant feelings into their brain while leaving them asleep in a chair.",
-        "Philosophers across cultures noticed that gap early. In ancient Greece, Aristotle talked about flourishing — living well over a complete lifetime, the way a tree grows strong roots and bears fruit. In China, Confucius asked what kind of person you become through family loyalty, learning and shared manners. Both started from a sturdy assumption: a good life is something you build with habits and other people, not a lucky feeling you stumble across.",
-        "As you move through the thinkers in this path, watch for a quiet dividing line. Some say a good life is about adding the right strengths, skills and relationships. Others worry that chasing more — even more achievement or status — is exactly what keeps us anxious, and argue that peace comes from wanting less or seeing differently.",
-        "Before meeting Aristotle and Confucius, pause for a moment: think of someone you admire whose life looks genuinely well lived. What makes it good — the pleasant moments they enjoy, the way they treat people around them, or the kind of character they have built over time?"
+        "Ask people what they want from life and many will say that they want to be happy. The American philosopher Robert Nozick proposed a test. Suppose there were a machine that could give you any experiences you liked, for the rest of your life, while you floated in a tank. You would believe it was all real. Would you plug in? Many people hesitate. They seem to want more than pleasant feelings. They want to do things, to be a certain kind of person, and to be in touch with a real world and real people.",
+        "Philosophers noticed this gap long ago. Aristotle’s word eudaimonia is usually translated as happiness, but it is closer to flourishing. It describes a whole life and not a mood, which is why he says that one swallow does not make a spring, nor one fine day a happy man. In China, Confucius was asking a neighbouring question: what sort of person should one become, and how do family, learning and good manners help one get there?",
+        "The thinkers on this path fall roughly into two camps. Some hold that a good life is built by adding things: strengths of character, friends, understanding, good done to others. Some think that the trouble lies in wanting so much, and that peace comes from wanting less or from seeing more clearly. A few belong to both.",
+        "Before you go on, think of someone whose life strikes you as well lived. Is it the pleasant moments they had, the way they treated people, what they achieved, or something harder to name? Keep your answer and see which of the thinkers would agree with it."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "aristotle",
-      "title": "Flourishing as a habit",
-      "description": "See why Aristotle compared happiness to playing an instrument well over a lifetime, not a passing mood."
+      "title": "Flourishing as an activity",
+      "description": "Aristotle asks what human beings are for, as one might ask it of a flute player, and answers: living and acting with reason, and doing it well. Virtues are learned by practice, much as an instrument is. Luck matters too, and he admits it."
     },
     {
       "type": "philosopher",
       "thinker": "confucius",
-      "title": "A good life is lived with others",
-      "description": "Meet Confucius and his view that humaneness, ritual and family care shape a worthy character."
+      "title": "A life among others",
+      "description": "For Confucius nobody becomes good alone. We learn care as sons and daughters, friends and neighbours, and ritual gives that care a form. In a short account of his own life he moves from learning at fifteen to ease at seventy."
     },
     {
       "type": "reading",
-      "title": "When life hurts: enough or letting go?",
-      "description": "Moving from building character to handling pain, fear and endless wanting.",
+      "title": "When life hurts",
+      "description": "From building a character to facing pain, fear and restless wanting.",
       "content": [
-        "Aristotle and Confucius both assumed a good life happens out in the open, with friends, family, a city and enough luck to stay safe. What if luck turns bad? What if you lose someone you love, fall ill, or live under a ruler who ignores justice? That question pushed the next four stops in this path to look inward.",
-        "In India, the Buddha diagnosed everyday unhappiness as tied to craving — the habit of needing things to stay fixed when everything is changing. In Greece, Epicurus took a gentler, practical route, trimming away fear of death and status anxiety so a person can enjoy bread, water and loyal friends. Stoics went further by sorting the world into what you control and what you do not, while Daoists warned that straining too hard against life often creates the very knot you are trying to untie.",
-        "Notice how different these remedies feel from chasing success. Instead of asking 'How do I win more?', each of these traditions asks 'What extra weight am I carrying that I do not actually need?' Think of a backpack on a long hike: sometimes the fastest way to move comfortably is to unpack the rocks.",
-        "As you read the Buddha, Epicurus, the Stoics and the Daoists, keep one question in mind: is it better to shrink your desires so life cannot easily hurt you, or does caring deeply about fragile things give life its real warmth?"
+        "Aristotle grants that a good life can be ruined. Nobody would call King Priam of Troy happy, he says, after he had lost his sons and his city. If flourishing needs friends, some means and a share of luck, then it can be taken away. The next four steps are answers to that fear.",
+        "The Buddha starts from the fact that everything we hold on to changes. We suffer because we crave for things to last, and because we take ourselves to be something fixed that must be protected. The remedy is a training in conduct, attention and understanding that loosens the grip.",
+        "Epicurus, born a few years after Plato died, has a shorter list of enemies: the fear of the gods, the fear of death, and desires with no natural limit. ‘Death is nothing to us,’ he writes, ‘seeing that, when we are, death is not come, and, when death is come, we are not.’ Take away these fears and what we need turns out to be modest and easy to get: enough to eat, safety and friends.",
+        "The Stoics say that the only thing always in our power is how we judge and act, and that this is enough for a good life even on the rack. The Daoists would find that much effort suspicious. The Zhuangzi tells of a cook who never blunts his knife, because he follows the spaces already there in the ox. A good life may be less like winning a struggle and more like that.",
+        "There is a cost to weigh. If you want less, less can hurt you. Would you also love less? Each of these traditions has something to say in reply, and it is worth looking for it."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "buddha",
-      "title": "Seeing why craving hurts",
-      "description": "Explore the Four Noble Truths and the Eightfold Path as a practical diagnosis of suffering and attachment."
+      "title": "Why craving hurts",
+      "description": "The Four Noble Truths have been compared to a doctor’s visit: the illness, its cause, the news that it can be cured, and the treatment. Follow each step, and see what the Buddha means when he says that there is no self to be found."
     },
     {
       "type": "philosopher",
       "thinker": "epicurus",
-      "title": "Simple pleasures, quiet fears",
-      "description": "Learn why the real Epicurus was not a reckless partygoer, but a careful planner of modest joy and friendship."
+      "title": "Simple pleasures",
+      "description": "The word epicurean now suggests rich food. Epicurus himself lived on plain fare in a garden outside Athens, with friends who included women and slaves. His method was to sort desires into those worth meeting and those worth dropping."
     },
     {
       "type": "school",
       "school": "stoicism",
-      "title": "Steadying what you control",
-      "description": "Trace how Stoics trained their judgment to stay steady when money, health or reputation shift."
+      "title": "Steady judgement",
+      "description": "The Stoics thought that what disturbs us is not events but what we tell ourselves about them. The advice belongs to a larger view of nature, and of the duties we owe to all human beings."
     },
     {
       "type": "school",
       "school": "daoism",
-      "title": "Moving without forcing",
-      "description": "Contrast disciplined willpower with the Daoist ideal of natural ease and acting without strain."
+      "title": "Without forcing",
+      "description": "The Daoists prize what happens by itself. The useless tree in the Zhuangzi lives to a great age because no carpenter wants it. Ask what the story suggests about the kind of success the other thinkers recommend."
     },
     {
       "type": "reading",
-      "title": "Peace of mind, or everyone's good?",
-      "description": "Testing personal calm against understanding, fairness and the present moment.",
+      "title": "Peace of mind, or everyone’s good?",
+      "description": "If my aim is to be calm, do I owe anything to people who are not?",
       "content": [
-        "By this point you have met powerful tools for living calmly: habits, community, simple needs, clear boundaries and ease. Yet a sharp objection hangs in the air. If my main goal is keeping my own mind peaceful, could I end up ignoring unfairness right outside my door?",
-        "The last three stops answer that tension from very different directions. Baruch Spinoza, writing in seventeenth-century Holland, agreed that emotions can trap us — but he argued that understanding the causes behind our anger and fear sets us free to live reasonably alongside other people. Later, British utilitarians flipped the camera completely outward: your happiness counts, they said, but no more than a stranger's, so a good life measures the pain you reduce and the well-being you add across everyone.",
-        "Finally, the Japanese Zen master Dōgen pulls the whole inquiry back to the ground under your feet. Instead of treating a good life as a finish line you reach years from now — after you fix your habits or save the world — he insists that washing a bowl, listening to a friend or sitting quietly right now is already where life happens.",
-        "When you finish these last three stops, ask yourself which balance fits you best: understanding the world clearly like Spinoza, helping as many people as possible like the utilitarians, or giving your full attention to the moment right in front of you like Dōgen?"
+        "You have now met several ways to a quieter mind. An objection has been waiting. While I am training my desires, someone near me may be going hungry. Is a good life about the state of my soul, or about what I do for others?",
+        "The ancient schools had replies. Stoics held that we are citizens of one world and must act for the common good. Later Buddhists honoured the bodhisattva, who seeks to become a buddha in order to free all beings. But the question gets sharper in the last three steps.",
+        "Spinoza, writing in the Dutch Republic in the seventeenth century, thinks that the two aims meet. We are pushed around by our emotions as long as we do not understand where they come from. The more we understand, the more we act from ourselves, and the more we see that nothing is more useful to a human being than other people who also live by reason.",
+        "The utilitarians, in Britain a century later, turn the matter round. Pleasure and pain are what count, and yours count no more than anyone else’s. The best action is the one that does the most good overall. That is a demanding rule. It asks whether an evening of tranquillity is something you can afford.",
+        "Dōgen, a Zen master in thirteenth-century Japan, questions the picture that all of this shares, a goal somewhere ahead that life is a means of reaching. In his instructions for the monastery cook, washing the rice and choosing the vegetables are not preparation for practice. Done with full attention and for the sake of others, they are the practice. It is a fitting place to stop: whichever answer you prefer, it has to be lived on an ordinary day."
       ]
     },
     {
       "type": "philosopher",
       "thinker": "spinoza",
       "title": "Freedom through understanding",
-      "description": "See how Spinoza tied lasting joy to seeing clearly why things — and our own emotions — happen as they do."
+      "description": "Spinoza denies that we have free will and still gives the last part of his Ethics to human freedom. The key is the difference between being driven by causes we do not see and acting from an understanding of them."
     },
     {
       "type": "school",
       "school": "utilitarianism",
-      "title": "Counting everyone's happiness",
-      "description": "Examine the bold claim that the right life aims to reduce suffering and raise well-being for everyone equally."
+      "title": "Counting everyone",
+      "description": "Bentham and Mill hold that happiness is the only thing good in itself, and that everyone’s counts equally. Test the theory on a hard case, then see how Mill tries to answer the charge that it is a philosophy for pigs."
     },
     {
       "type": "philosopher",
       "thinker": "dogen",
-      "title": "Waking up to the life already here",
-      "description": "Close the path with Dōgen's insistence that practice and a good life happen right now, not at a distant finish line."
+      "title": "Already here",
+      "description": "Dōgen’s question as a young monk, tradition says, was why we must practise if we are already awake by nature. End the path with his answer, and with the thought that a good life may not be waiting anywhere else."
     }
   ]
 }

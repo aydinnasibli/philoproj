@@ -1,0 +1,56 @@
+{
+  "slug": "school-of-names",
+  "title": "School of Names",
+  "status": "published",
+  "eraRange": "c. 500 – 221 BC",
+  "startYear": -500,
+  "tagline": "Ancient China's paradox-makers, who tested how words fit the world.",
+  "networkX": null,
+  "networkY": null,
+  "wikidataId": "Q61906",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/School_of_Names",
+  "members": [
+    {
+      "thinker": "gongsun-long",
+      "key": true
+    }
+  ],
+  "ledTo": [],
+  "coreIdeas": [
+    "Names are applied to things by drawing distinctions, and distinctions can be drawn in more than one way.",
+    "Whether two things count as the same or different depends on the scale and the standard of comparison.",
+    "A compound name such as 'white horse' does not mean the same as either of its parts.",
+    "Measures of size, place and time, such as high and low or today and yesterday, are relative to a point of view.",
+    "Arguing both sides of a question shows how much of what seems obvious rests on the use of words."
+  ],
+  "description": [
+    "The School of Names is the later title for a loose group of Chinese debaters of the Warring States period, active up to the unification of China in 221 BC. The best known are Hui Shi, who claimed that heaven is as low as earth, and Gongsun Long, who argued that a white horse is not a horse. In their own time they were called bianzhe, disputers.",
+    "They were interested in how names fit things, what makes two things the same, and whether distinctions belong to the world or to our way of speaking. Most of their writings are lost, and much of what is known comes from opponents who thought them clever and useless. They still pushed the Mohists, Xunzi and the authors of the Zhuangzi to think harder about language.",
+    "## Was the School of Names really a school?",
+    "Probably not. The label, mingjia in Chinese, was invented in the second century BC by Han dynasty historians who were sorting the thinkers of the past into groups. The imperial library catalogue lists seven names, some of whom lived two hundred years apart. They had no founder, shared doctrine or organisation.",
+    "What connected them was an activity. In a divided China, rulers welcomed travelling experts, and public argument was both a serious tool and a form of entertainment. A person who could defend any position was useful as an envoy or adviser.",
+    "## Deng Xi, the first disputer",
+    "The earliest name on the list is Deng Xi (died 501 BC), remembered as a lawyer in the state of Zheng. He taught people how to argue their cases, and it was said that he could make right wrong and wrong right. In one story a rich man drowns and someone finds the body and asks a high price for it. Deng Xi tells the family to wait, since nobody else will buy it. He tells the finder to wait as well, since the family can buy it nowhere else.",
+    "Each piece of advice is reasonable by itself, and together they settle nothing. That was what worried people.",
+    "## Yin Wen and the insult",
+    "Yin Wen (late fourth century BC) opposed war and taught that to be insulted is no disgrace. He pressed a king who admired brave officers but would not appoint a man who refused to fight when insulted. Such a man, Yin Wen pointed out, is keeping the king's own law against brawling, and may have every virtue of a good officer. The king's use of the name 'officer' was confused.",
+    "## Who was Hui Shi?",
+    "Hui Shi lived in the fourth century BC and served as chief minister of the state of Wei, also called Liang. His books were said to fill five carts, and all of them are lost. In the Zhuangzi he appears as Zhuangzi's friend and favourite opponent. In the most famous scene they stand on a bridge and Zhuangzi remarks that the fish below are happy. You are not a fish, says Hui Shi, so how do you know?",
+    "One anecdote shows his view of explanation. A king asked him to stop using comparisons. Hui Shi asked how one could describe a dan, a kind of bow for shooting pellets, to a man who had never seen one. To say that a dan is like a dan is useless; to say that it is like a bow with a bamboo string tells him something. Explaining, he concluded, is using what people know to make them know what they do not.",
+    "## Hui Shi's ten theses",
+    "The last chapter of the Zhuangzi lists ten statements under his name, without his reasons. The largest thing has nothing outside it, and the smallest has nothing inside it. The sun at noon is already setting. One can leave for Yue today and arrive yesterday. The ten thousand things are all the same and all different. Care for all things without limit, for heaven and earth are one body.",
+    "Interpreters have to guess at the arguments. A common reading is that each thesis exposes a distinction which depends on scale or standpoint. Mountains and marshes differ in height for a walker, but not when they are measured against the sky. If all divisions are relative in this way, nothing cuts the world into separate parts, and the last thesis draws a moral: concern for others should have no boundary either.",
+    "## Why is a white horse not a horse?",
+    "Gongsun Long (c. 320–250 BC) was a guest of the Lord of Pingyuan in Zhao. In his dialogue on the white horse he argues that 'horse' names a shape and 'white' a colour, and that a person who asks for a horse will accept a black one, while a person who asks for a white horse will not. So a white horse and a horse are different.",
+    "The puzzle turns on what 'is not' means. A white horse is not identical with horse in general, but it certainly belongs to the kind. Modern scholars have read the dialogue as a theory of abstract qualities, an analysis of parts and wholes, or a joke. Of the five dialogues that carry his name, A. C. Graham showed that three were probably composed much later.",
+    "## What did their critics say?",
+    "The Mohists gave the most technical reply. In their Canons they worked out how names apply to things by likeness, and held that hardness and whiteness fill the same stone and cannot be pulled apart. A related essay states flatly that a white horse is a horse. They wanted sound inference because they wanted to reform the world.",
+    "The Confucian Xunzi complained that the disputers cared nothing for right and wrong. Names, he said, are conventions fixed by rulers so that people can understand one another, and to tamper with them is like tampering with weights and measures. The last chapter of the Zhuangzi says that they could defeat people's mouths but not win their hearts, and compares Hui Shi's labours to those of a mosquito.",
+    "An earlier chapter of the Zhuangzi is more subtle. It agrees that distinctions can always be redrawn, but thinks that proving this by clever argument misses the point. A wise person uses whichever distinction fits the occasion and holds on to none.",
+    "## The School of Names and the Greek sophists",
+    "The comparison with the sophists is old and only partly fair. Both groups argued for pay or patronage and were accused of making the weaker case win. But the sophists also taught citizens how to speak in assemblies and courts, for which China had no equivalent. Hui Shi's paradoxes are sometimes set beside those of Zeno of Elea, though Zeno's arguments survive and his do not.",
+    "## What remains influential or disputed?",
+    "The disputers vanished with the rival courts that had supported them. Interest revived in the twentieth century, when Hu Shi and Fung Yu-lan looked for native beginnings of logic. Scholars still disagree about whether Gongsun Long was a serious theorist, and whether Hui Shi's theses form a system. Their questions about sameness and reference are still alive in the philosophy of language.",
+    "A good place to start is the last chapter of the Zhuangzi, in Burton Watson's or A. C. Graham's translation, together with the dialogue on the white horse."
+  ]
+}

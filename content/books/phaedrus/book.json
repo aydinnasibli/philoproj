@@ -1,0 +1,31 @@
+{
+  "slug": "phaedrus",
+  "thinker": "plato",
+  "title": "Phaedrus",
+  "translator": "Benjamin Jowett",
+  "sourceName": "Project Gutenberg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1636",
+  "startChapter": 3,
+  "chapters": [
+    {
+      "part": "",
+      "title": "Introduction (1 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Introduction (2 of 2)"
+    },
+    {
+      "part": "",
+      "title": "Phaedrus (1 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Phaedrus (2 of 3)"
+    },
+    {
+      "part": "",
+      "title": "Phaedrus (3 of 3)"
+    }
+  ]
+}

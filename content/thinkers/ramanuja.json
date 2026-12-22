@@ -6,8 +6,8 @@
   "birthYear": 1017,
   "deathYear": 1137,
   "coreBranch": "Metaphysics",
-  "hookQuote": "Brahman is real, the soul is real, and the world is real — all united as one living body.",
-  "shortSummary": "A South Indian theologian and philosopher, the chief architect of Vishishtadvaita ('qualified non-dualism') Vedanta. Challenging Shankara directly, he defended the reality of the physical world, individual souls and loving devotion (bhakti) to a personal God.",
+  "hookQuote": "All states of consciousness have for their object something that is marked by some difference.",
+  "shortSummary": "Ramanuja was a south Indian theologian of the eleventh and twelfth centuries AD who gave the devotion of Vishnu’s worshippers a philosophical defence. He argued against Shankara’s school that souls and the world are real, and that they depend on God as a body depends on its soul.",
   "avatarUrl": "/media/portraits/ramanuja-G29iZcs4UKDmgp5hplmQz2BcI9e9Jy.jpg",
   "portraitCredit": {
     "author": "Todayindian",
@@ -20,42 +20,60 @@
   "wikidataId": "Q1741798",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramanuja",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "madhva",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
-    "Vishishtadvaita ('qualified non-dualism'): reality is one, but not a blank featureless unity. Brahman (identified with Vishnu-Narayana) is a supreme personal God qualified by two real, distinct modes — conscious souls (cit) and non-conscious matter (acit).",
-    "He explained the unity using the 'body–soul' analogy: just as a person's body belongs to, depends on and is directed by the soul while remaining genuinely real, individual souls and the physical world form the 'body' of God.",
-    "Against Shankara's claim that the everyday world is superimposed error, Ramanuja launched the famous 'Seven Objections' to avidya (ignorance), asking: Whose ignorance is it? If only Brahman exists, ignorance cannot belong to Brahman without destroying its perfection.",
-    "All valid knowledge grasps things with real attributes and distinctions; perception of a completely featureless, qualityless reality is impossible.",
-    "Liberation (moksha) is not erasing your individuality into blank consciousness, but attaining joyful, eternal communion with God free of suffering and rebirth.",
-    "Knowledge and ritual duty prepare the mind, but the decisive path to liberation is bhakti — steady, loving meditation and self-surrender (prapatti) to divine grace.",
-    "He preserved a warm, inclusive social vision inspired by the Tamil Alvar poet-saints, welcoming devotion across caste and background.",
-    "His system provided the philosophical backbone for major devotional (bhakti) movements across India and set the stage for later Vedanta debates with Madhva."
+    "The world is God’s body. Ramanuja defines a body as something that a conscious being supports, controls and uses for its own ends. Souls and matter stand to Brahman in this relation, so they are real and distinct but never independent.",
+    "Unity can contain difference. Brahman is one because everything else exists only as its attribute or mode. This is why his system was later named Vishishtadvaita, the non-duality of a whole that is qualified by its parts.",
+    "There is no experience of something without qualities. Every act of awareness presents its object as this and not that. A reality with no features at all could not be shown by perception, inference or scripture, since all three deal in differences.",
+    "Consciousness belongs to someone. ‘I know’ describes a knower who has awareness as a property, as a lamp has light. Ramanuja rejects the view that the self is pure awareness and that the sense of being ‘I’ is an error.",
+    "Ignorance cannot explain the world. If only pure, unlimited consciousness exists, there is nobody who could be ignorant. Brahman, being knowledge itself, cannot house its opposite, and individual souls are supposed to be the result of ignorance, not its owner.",
+    "‘You are that’ joins two descriptions of one being. ‘That’ means Brahman as cause of the world; ‘you’ means Brahman as the inner ruler of the soul addressed. The sentence states a real unity without cancelling the soul.",
+    "Devotion is a form of knowledge. Bhakti means keeping God in mind steadily, ‘like the flow of oil’, until remembering becomes as vivid as seeing. It is filled with love, and God responds by choosing the person who loves.",
+    "God is personal and good. Brahman is Vishnu, free from every fault and full of excellent qualities such as knowledge, power and compassion. Texts that call Brahman ‘without qualities’ deny only bad qualities, on Ramanuja’s reading."
   ],
   "biography": [
-    "Ramanuja was born in Sriperumbudur near modern Chennai in 1017; while traditional biographies celebrate a remarkable lifespan from 1017 to 1137, many modern historians place his active career within a slightly shorter span across the late eleventh and early twelfth centuries. Trained early in the Advaita Vedanta school of Shankara at Kanchipuram, he grew increasingly dissatisfied with its core claim that the everyday world is mere appearance and that ultimate reality possesses no real personal qualities.",
-    "Drawn instead to the deeply emotional Tamil devotional hymns of the Alvar poets and the Shri Vaishnava philosophical lineage of Yamunacharya, Ramanuja broke decisively with his early teacher. Eventually settling at the great island temple town of Srirangam in Tamil Nadu, he organized temple administration, guided hundreds of disciples, and composed lucid Sanskrit commentaries defending a realist, devotional reading of the Upanishads, the Bhagavad Gita, and the Brahma Sutras.",
-    "Ramanuja's defining intellectual duel was with Advaita non-dualism. In his magnum opus, the Shri Bhashya, he launched a famous series of objections against Shankara's theory of cosmic ignorance (avidya): if Brahman is pure, undifferentiated light, where could ignorance possibly reside, and how could anything conceal pure awareness? If one appeals to beginningless ignorance to explain illusion, one quietly sneaks a second independent principle beside Brahman.",
-    "Far more coherent, Ramanuja argued, is to take scriptural language seriously when it declares that ultimate reality knows, loves, creates, and dwells within every soul. His system, Vishishtadvaita ('qualified non-dualism'), affirms that there is one ultimate reality—Brahman identified with Vishnu—yet this single reality genuinely contains real internal distinctions: conscious individual souls (chit) and physical matter (achit).",
-    "His signature analogy framed the entire universe of souls and matter as God's living body (sharira-shariri bhava). Just as a human mind animates, supports, and guides a body without being reduced to flesh or destroyed when the body changes, God sustains and directs every soul and atom from within. The clay pot really is clay, yet it still exists as a real pot serving a real purpose; likewise, finite beings depend utterly on God without dissolving into illusion.",
-    "In epistemology, Ramanuja defended direct realism, arguing that ordinary perception grasps genuinely structured objects rather than a blank canvas onto which the mind projects false names. Even so-called errors contain a real grain of truth—what we misperceive is a partial aspect of something genuinely present, not pure fabrication.",
-    "Traditional stories remember Ramanuja as fiercely compassionate as well as logically relentless. After receiving a sacred mantra meant to be whispered only to the initiated few, he allegedly climbed the temple tower and shouted it aloud to the crowd below—willing to risk spiritual punishment so ordinary people of every background could share in liberation.",
-    "As the foundational architect of Vishishtadvaita, Ramanuja deeply reshaped Indian theology and philosophy, giving devotional Hinduism a formidable intellectual counterweight to Advaita that remains vibrant across South India and in global comparative philosophy."
+    "Tradition gives Ramanuja a life of 120 years, from 1017 to 1137. Many historians find this too neat and prefer something like 1077 to 1157. Neither set of dates can be proved. He was born into a Brahmin family at Sriperumbudur, near modern Chennai, and most of what is told of him comes from the hagiographies of his community, the Shri Vaishnavas. They worship Vishnu together with the goddess Shri, and honour both the Sanskrit Vedas and the Tamil hymns of the poet-saints called Alvars.",
+    "As a young man he studied at Kanchipuram with Yadavaprakasha, a teacher of Vedanta whose views lay between Shankara’s and the doctrine that God and the world are both different and not different. Pupil and teacher quarrelled over how to read the Upanishads. Ramanuja also revered Kanchipurna, a temple servant of low caste, and was grieved when his own wife treated the man as impure. The great leader Yamuna died, according to the legend, before they could meet. Three of Yamuna’s fingers are said to have stayed curled until Ramanuja promised to complete his unfinished tasks, one of them a commentary on the Brahma Sutras.",
+    "He later left married life, became a renouncer and led the community at the temple of Srirangam. Nine Sanskrit works carry his name. Three large ones are accepted by everybody: the Shri Bhashya on the Brahma Sutras, the Vedarthasangraha, a summary of what the Vedas mean, and a commentary on the Bhagavad Gita. Some scholars doubt the shorter ones, above all the prose prayers, because they speak of simple surrender to God in a way that the large works do not. Most still accept them.",
+    "His main target is the Advaita, or non-dual, school of Shankara. It held that only Brahman, pure consciousness without qualities, is finally real, and that the many things we see are the product of ignorance. Ramanuja asks how anyone could know this. Perception shows a cow as having a certain shape and kind. Inference and language also work with distinctions. A person who uses them to prove a reality without distinctions refutes himself, like someone who claims that his own mother never had children. Nor will it do to call all ordinary knowledge mistaken, since the claim would then be mistaken as well.",
+    "He then asks whose ignorance it is. It cannot belong to Brahman, which is by definition knowledge, and it cannot belong to individual souls, since they are supposed to arise from it. He also objects that if ignorance is real there are two realities, and if it is unreal something must have produced it. Later followers counted seven such objections. Advaita writers answered that ignorance is neither real nor unreal and cannot be described in ordinary terms. To Ramanuja that is to admit that the notion makes no sense.",
+    "In place of illusion he offers a relation. ‘The blue lotus’ names one thing through two features, and neither feature is false. A soul has a body in a similar way: it supports and directs the body, and the body has no life apart from it. Souls and matter are the body of Brahman. We can therefore say that everything is Brahman, just as a man may say ‘I am tall’ of his body, and still hold that God, souls and things differ. God’s perfection is untouched by the suffering of souls, as a soul does not become short or fat.",
+    "Freedom from rebirth comes through devotion supported by duty. The devotee does the work that scripture requires without seeking reward, reflects on the self, and holds God in mind with love until this becomes like sight. In the end the choice is God’s. The freed soul does not dissolve, but enjoys the knowledge and presence of Vishnu for ever. There are limits to Ramanuja’s openness. He defends the ritual sacrifice of animals as commanded by scripture, and he denies Shudras the right to the Vedic form of meditation, whatever the stories say of his kindness to low-caste devotees.",
+    "After him the Shri Vaishnavas divided into a northern school, whose great thinker was Vedanta Deshika, and a southern one that put more weight on the Tamil hymns and on God’s unaided grace. Madhva, in the thirteenth century, thought that Ramanuja still kept God and souls too close. His work gave temple worship and the love of a personal God a place in Vedanta argued in the same learned terms as Shankara’s, and it remains the basis of teaching in many Vishnu temples of south India."
   ],
   "importantWorks": [
     {
       "title": "Shri Bhashya (Commentary on the Brahma Sutras)",
-      "year": 1100,
-      "synopsis": "Ramanuja's masterpiece presenting Vishishtadvaita Vedanta. Its celebrated opening critique dismantles Advaita's theory of cosmic ignorance through seven sharp logical objections."
+      "year": 0,
+      "synopsis": "His largest work. A long opening section states the Advaita case and then attacks its account of perception, consciousness and ignorance. The rest reads the Brahma Sutras as teaching a personal Brahman whose body is the world of souls and matter. The excerpt is from George Thibaut’s translation (1904).",
+      "excerpt": "the instruments of knowledge acknowledged by all have only one and the same object, viz. what is marked by difference. And a person who maintains the existence of a thing devoid of difference on the ground of differences affecting that very thing simply contradicts himself without knowing what he does; he is in fact no better than a man who asserts that his own mother never had any children.",
+      "url": "https://www.gutenberg.org/ebooks/7297",
+      "text": "sri-bhashya"
     },
     {
       "title": "Summary of the Meaning of the Vedas (Vedarthasangraha)",
-      "year": 1090,
-      "synopsis": "A lucid independent treatise harmonizing Upanishadic passages around his body–soul model of God, souls and matter."
+      "year": 0,
+      "synopsis": "An independent treatise, probably his first. It argues that all the Upanishads teach one consistent doctrine: texts that speak of unity and texts that speak of difference agree once souls and matter are understood as the body of Brahman. It criticises Shankara, Bhaskara and Yadavaprakasha, and presents devotion as the means of release."
     },
     {
-      "title": "Commentary on the Bhagavad Gita (Gitabhashya)",
-      "year": 1105,
-      "synopsis": "A devotional reading of the Gita emphasizing steady loving meditation (bhakti) and surrender to grace as the highest path to liberation."
+      "title": "Commentary on the Bhagavad Gita (Gita Bhashya)",
+      "year": 0,
+      "synopsis": "A verse-by-verse commentary that reads the Gita as a guide to loving devotion. Work done without desire for its fruits and knowledge of the self prepare the way, and bhakti towards Krishna, who is Vishnu, completes it. Ramanuja also dwells on God’s own love for those who are devoted to him."
+    },
+    {
+      "title": "Lamp of Vedanta (Vedantadipa)",
+      "year": 0,
+      "synopsis": "A shorter commentary on the Brahma Sutras, traditionally attributed to Ramanuja. It gives the topic, the opposing view and the conclusion of each section without the long debates of the Shri Bhashya. Some scholars doubt that he would have abridged his own book, but the attribution is generally accepted."
+    },
+    {
+      "title": "Prose Hymn on Surrender (Sharanagati Gadya)",
+      "year": 0,
+      "synopsis": "A prayer, traditionally attributed to Ramanuja, in which the speaker takes refuge first with the goddess Shri and then with Vishnu. It asks forgiveness and offers complete surrender. Its authorship is debated because the major commentaries do not teach surrender as a path of its own. For Shri Vaishnavas it is a central devotional text."
     }
   ]
 }

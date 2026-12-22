@@ -1,0 +1,77 @@
+{
+  "slug": "vivekananda",
+  "name": "Swami Vivekananda",
+  "status": "published",
+  "era": "modern-india",
+  "birthYear": 1863,
+  "deathYear": 1902,
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "Each soul is potentially divine. The goal is to manifest this Divinity within by controlling nature, external and internal.",
+  "shortSummary": "Swami Vivekananda was a Bengali monk who brought the Vedanta philosophy of India to audiences in America and Europe. He taught that every person is divine by nature, that religion must be tested in experience, and that serving the poor is a form of worship.",
+  "avatarUrl": "/media/portraits/vivekananda-WJCiyIAlEAD6ysAAXJGq24XVT69Hpb.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q47478",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Every soul is divine already. Religion does not add anything to a person. It removes the ignorance that hides what is there, much as taking one’s hands from one’s eyes lets in light that was shining all along.",
+    "Religion rests on experience. A doctrine accepted on hearsay is only an opinion about God. Vivekananda compared religion with the sciences, which ask people to look for themselves, and said that it was better not to believe than to pretend.",
+    "There are several roads to one goal. Work, devotion, meditation and philosophical inquiry suit different temperaments. His scheme of four yogas lets each person begin from what they are, and none of the four is the only true way.",
+    "Different religions can all be true. He likened them to one light passing through glasses of different colours. Their contradictions come from circumstances and stages of growth, so the right attitude to another faith is acceptance and not mere toleration.",
+    "Work without attachment is a spiritual discipline. Taking up a lesson from the Bhagavad Gita, he advised people to act with all their energy and give up any claim to the reward. Someone who works in this way acts as a master and not as a slave.",
+    "Philosophy must reach the poor. If the same self lives in everyone, then contempt for the hungry or the uneducated is an error about reality. Food, medicine and schooling became part of a monk’s duty in the order he founded.",
+    "Strength comes before all else. He thought that Indians under foreign rule had been taught to think themselves weak. Telling people of their faults does little good, he said. They should be reminded of the power they already have.",
+    "He wanted caste reformed from within. He told audiences that he was no breaker of castes, praised the original idea behind them, and also condemned privilege and the exclusion of the poor from learning. Critics find this too gentle on the system itself."
+  ],
+  "biography": [
+    "Vivekananda was born Narendranath Datta in Calcutta on 12 January 1863, the son of a lawyer. He had a Western-style education and joined the Brahmo Samaj, a reform movement that rejected image worship and taught belief in one God. He is said to have gone about asking religious leaders whether they had seen God. In 1881 he met Ramakrishna, a temple priest and mystic at Dakshineswar, who said that he had. The young man argued with him for years and then became his closest disciple. After Ramakrishna died in 1886, a small group of his followers took monastic vows.",
+    "From 1888 he wandered across India as a penniless monk and saw both its famous shrines and its poverty. In 1893 he sailed to America for the World’s Parliament of Religions in Chicago. On 11 September he spoke in praise of toleration and of accepting all religions as true. The speech made him well known. For more than three years he lectured in the United States and England, founded the Vedanta Society of New York and taught classes that his listeners wrote down. Most of his books are edited from such talks, which is why they read like speech.",
+    "His philosophy starts from Advaita Vedanta, the non-dual teaching linked with Shankara. At bottom there is one reality, and the self in each person is that reality. Vivekananda drew practical conclusions from this. If a person’s true nature is infinite, then to call oneself a helpless sinner is a mistake. He said that where the old religions called a man an atheist for not believing in God, Vedanta calls him one for not believing in himself. He did not dismiss worship of a personal God, which he treated as a real stage on the way to the highest truth.",
+    "In Raja Yoga, published in 1896, he explained the Yoga Sutras of Patanjali as a science of the mind. He asked readers to believe nothing until they had found it out for themselves and warned them against anything secret or mysterious. As physicists study matter, he said, the yogi studies attention and thought from within. The comparison has limits, since a private vision cannot be checked by others as a laboratory result can. Scholars also point out that experience holds a different place here than in Shankara, for whom knowledge of the ultimate comes above all through scripture.",
+    "He arranged spiritual practice into four paths: selfless work, devotion, meditation and knowledge. Older texts have related lists, but his neat scheme, with each path open to anyone, belongs to the modern age. Karma Yoga, the path of work, meant most for his public life. One should act fully while giving up the wish for gain, as a parent cares for a child without sending a bill. The value of such work lies partly in what it does for the person helped and partly in how it loosens the helper’s selfishness.",
+    "He came home in 1897 to large crowds and in May of that year founded the Ramakrishna Mission, which ran relief work, schools and hospitals alongside its religious teaching. On caste his words pulled in two directions. He told the high-born that they owed the poor education before anyone else. He also said that he was no ‘mere social reformer’, that caste had a noble purpose, and that everyone should be raised to the level of the ideal Brahmin. A critic can reply that this leaves the ladder of birth standing and only praises its top rung.",
+    "His account of religious unity has drawn questions too. He spoke of all faiths as true, yet he usually described them as steps towards a goal that Vedanta states most clearly. A Christian or a Muslim may feel that this welcomes them on terms they would not choose. The scholar Paul Hacker called such thought ‘Neo-Hinduism’, meaning old words filled with Western ideas. Others reply that Indian traditions had always changed, and that Vivekananda’s sources include Ramakrishna and later Vedanta as well as books from Europe.",
+    "He travelled to the West again in 1899 and died at Belur, near Calcutta, on 4 July 1902, aged thirty-nine. His influence is easy to see in several places. The modern idea of yoga as a method open to people of any religion owes much to Raja Yoga. The Ramakrishna order continues his charitable work. Indian nationalists took courage from his call to strength, and people of very different politics still quote him, among them Hindu nationalists whose hostility to other faiths is hard to square with what he said in Chicago."
+  ],
+  "importantWorks": [
+    {
+      "title": "Addresses at the Parliament of Religions",
+      "year": 1893,
+      "synopsis": "His short speeches at Chicago in September 1893 and a longer paper on Hinduism. The opening address praises toleration and the acceptance of all religions, and the paper explains the soul, rebirth and the use of images in worship to an audience that knew little of them. The excerpt is from the reply to the welcome on 11 September.",
+      "excerpt": "Sectarianism, bigotry, and its horrible descendant, fanaticism, have long possessed this beautiful earth. They have filled the earth with violence, drenched it often and often with human blood, destroyed civilisation and sent whole nations to despair. Had it not been for these horrible demons, human society would be far more advanced than it is now.",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Addresses_at_The_Parliament_of_Religions/Response_to_Welcome"
+    },
+    {
+      "title": "Raja Yoga",
+      "year": 1896,
+      "synopsis": "Lectures given in New York on mental discipline, followed by a free translation of Patanjali’s Yoga Sutras with comments. Breath, posture and concentration are presented as means of examining the mind directly. The preface contains his summary of religion as making manifest the divine within. The excerpt comes from the introductory lecture.",
+      "excerpt": "The teachers of the science of Yoga, therefore, declare that religion is not only based upon the experience of ancient times, but that no man can be religious until he has the same perceptions himself. Yoga is the science which teaches us how to get these perceptions. It is not much use to talk about religion until one has felt it.",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Introductory"
+    },
+    {
+      "title": "Karma Yoga",
+      "year": 1896,
+      "synopsis": "Lectures from New York on work as a spiritual path. Vivekananda explains duty, character and the meaning of non-attachment, using stories from the Mahabharata and everyday life. The central lesson is to work without ceasing and without claiming the result. He holds that a person can reach freedom in this way even without belief in God.",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Karma-Yoga/The_Secret_of_Work"
+    },
+    {
+      "title": "Practical Vedanta",
+      "year": 1896,
+      "synopsis": "Four lectures given in London in November 1896. They argue that the oneness taught in the Upanishads was meant for life in the world and not only for forest hermits. The first lecture says that the essential thing is faith in oneself, because each person’s real nature is the divine self, and that this ideal lies open to all.",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_2/Practical_Vedanta_and_other_lectures/Practical_Vedanta:_Part_I"
+    },
+    {
+      "title": "Lectures from Colombo to Almora",
+      "year": 1897,
+      "synopsis": "Speeches made on his return journey through Ceylon and India in 1897. He calls on Indians to recover their confidence, spread education among the poor and take what is useful from the West without imitating it. They are the main source for his views on caste, social reform and the future of the nation.",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_3/Lectures_from_Colombo_to_Almora/The_Mission_of_the_Vedanta"
+    }
+  ]
+}

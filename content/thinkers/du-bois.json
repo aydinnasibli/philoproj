@@ -20,7 +20,12 @@
   "wikidataId": "Q158060",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "kwame-nkrumah",
+      "strength": "medium"
+    }
+  ],
   "keyTakeaways": [
     "‘The problem of the twentieth century is the problem of the color-line’ — the relation of darker to lighter peoples across the world, not only in the American South. Du Bois tied racism at home to colonial rule in Africa and Asia.",
     "Black Americans live with ‘double-consciousness’, ‘always looking at one’s self through the eyes of others’, feeling themselves both American and Negro. The aim, he wrote, was not to give up either identity but to merge the two into ‘a better and truer self’.",
@@ -29,14 +34,14 @@
     "Social problems must be studied with careful empirical method rather than assumed. The Philadelphia Negro (1899) traced the conditions of a Black neighbourhood to slavery, discrimination and economic exclusion rather than to innate traits, and is an early landmark of American sociology.",
     "Against Booker T. Washington he argued that economic progress without the vote, civil equality and higher education would only fix Black Americans in a subordinate place. He looked to an educated ‘Talented Tenth’ to lead, a view he later revised.",
     "Black Reconstruction (1935) presented Reconstruction as an experiment in democracy undone by an alliance of property and racism. It argued that white workers accepted a ‘public and psychological wage’ of whiteness in place of solidarity with Black workers.",
-    "Over a long life he moved from the hope that scientific knowledge would end prejudice to the view that racism was bound up with economic exploitation and empire. He ended as a socialist and Pan-Africanist."
+    "Over a long life he moved from the hope that scientific knowledge would end prejudice to the view that racism was bound up with economic exploitation and empire. He ended as a socialist and Pan-Africanist: in 1961 he joined the Communist Party and moved to Ghana, where he died."
   ],
   "biography": [
     "William Edward Burghardt Du Bois was born on 23 February 1868 in Great Barrington, a small town in western Massachusetts. His mother, Mary Silvina Burghardt, came from a Black family long settled in the region; his father, Alfred Du Bois, left when William was a small child. He did well at the town’s high school, graduating in 1884. His mother died in 1885, and that year, with help from churches, he went south to Fisk University in Nashville, Tennessee, where he met Southern segregation for the first time and spent summers teaching in rural schools.",
     "After his BA from Fisk in 1888 he entered Harvard College as a junior, studied philosophy with William James and George Santayana, graduated cum laude in 1890 and took an MA in history in 1891. A grant from the Slater Fund took him in 1892 to the Friedrich Wilhelm University in Berlin, where he worked with the economist Gustav von Schmoller and heard Heinrich von Treitschke and Wilhelm Dilthey. When the grant ran out in 1894 he returned without a German degree and taught classics at Wilberforce University in Ohio. In 1895 he became the first Black person to receive a Harvard PhD; his dissertation on the suppression of the African slave trade was published in 1896.",
     "In 1896 he married Nina Gomer and was hired by the University of Pennsylvania to study the Black population of Philadelphia’s Seventh Ward; The Philadelphia Negro appeared in 1899. In 1897 he helped found the American Negro Academy, where he read ‘The Conservation of Races’, and became professor of history and economics at Atlanta University, where he directed a series of empirical studies of Black life. His infant son Burghardt died there in 1899. The Souls of Black Folk (1903) included a sharp criticism of Booker T. Washington’s policy of accommodation. In 1905 he led the Niagara Movement for civil rights, and in 1910 he moved to New York as director of research and publications of the newly founded National Association for the Advancement of Colored People (NAACP) and editor of its magazine, The Crisis.",
     "He edited The Crisis until 1934, campaigning against lynching and segregation and publishing Black writers and artists. He organised a Pan-African Congress in Paris in 1919 and further congresses in the 1920s, and published Darkwater (1920). In 1934 he broke with the NAACP leadership, having argued that Black Americans should build their own economic institutions even within segregation, and returned to Atlanta University, where he wrote Black Reconstruction (1935) and Dusk of Dawn (1940) and founded the journal Phylon. From 1944 to 1948 he worked again for the NAACP, attending the Pan-African Congress in Manchester in 1945 and editing An Appeal to the World (1947), a petition to the United Nations.",
-    "In the early Cold War his peace campaigning made him a target. In 1950 he chaired the Peace Information Center and ran for the Senate in New York for the American Labor Party. Nina died that year. In 1951 he married the writer Shirley Graham and was indicted as an unregistered foreign agent; he was acquitted after a five-day trial, but he was refused a passport until 1958. In 1959 he received the Lenin Peace Prize. In 1961 he joined the Communist Party of the United States and moved to Ghana at Kwame Nkrumah’s invitation to direct an Encyclopedia Africana. He became a Ghanaian citizen in 1963 and died in Accra on 27 August 1963, aged ninety-five, on the eve of the March on Washington.",
+    "In the early Cold War his peace campaigning made him a target. In 1950 he chaired the Peace Information Center and ran for the Senate in New York for the American Labor Party. Nina died that year. In 1951 he married the writer Shirley Graham and was indicted as an unregistered foreign agent; he was acquitted after a five-day trial, but he was refused a passport until 1958. In 1959 he received the Lenin Peace Prize. His political sympathies have been criticised: in the 1930s he defended imperial Japan’s rule in Manchuria, and when Stalin died in 1953 he published a eulogy praising his calm and courage. In 1961 he joined the Communist Party of the United States and moved to Ghana at Kwame Nkrumah’s invitation to direct an Encyclopedia Africana. He became a Ghanaian citizen in 1963 and died in Accra on 27 August 1963, aged ninety-five, on the eve of the March on Washington.",
     "Du Bois’s thought began from what he called the ‘Negro problem’: how Black people could live as free citizens in a country built on their exclusion. He insisted that it be studied by history and fieldwork rather than speculation, and The Philadelphia Negro explained poverty and crime by slavery, discrimination and economic exclusion, not by race. ‘The Conservation of Races’ treated a race as a group bound by common history and ideals. The Souls of Black Folk turned to inner experience: behind ‘the veil’ of the colour line, Black Americans live with ‘double-consciousness’, seeing themselves through the eyes of a contemptuous world, yet gifted with a ‘second-sight’ into American life.",
     "Against Washington he argued that civil and political rights and higher education could not be traded for economic opportunity, and that an educated ‘Talented Tenth’ should lead. In Darkwater and the 1915 essay ‘The African Roots of War’ he traced the First World War to European rivalry for colonies and examined the modern idea of ‘whiteness’. Black Reconstruction, drawing on Marx, recast the years after the Civil War as a failed experiment in democracy, called the flight of the enslaved from the plantations a ‘general strike’ and attacked the historians who had portrayed Reconstruction as a disaster.",
     "For decades academic philosophy largely ignored Du Bois, and most historians of his day dismissed Black Reconstruction, though later historians of the period, such as Eric Foner, came to accept much of its case. Since the 1980s he has been read as a founder of the philosophy of race: Kwame Anthony Appiah’s 1985 critique of ‘The Conservation of Races’ began a long debate, and Lucius Outlaw and Robert Gooding-Williams, among others, have studied his social and political thought. His phrase about the ‘wages’ of whiteness shaped later studies of race and class, and sociologists now count the Atlanta studies among the first programmes of empirical sociology in the United States."
@@ -47,14 +52,16 @@
       "year": 1896,
       "synopsis": "His Harvard dissertation, a documentary history of the laws against the slave trade and of how weakly they were enforced. It ends by asking how far a nation can safely compromise with a recognised moral wrong.",
       "url": "https://www.gutenberg.org/ebooks/17700",
-      "excerpt": "It behooves the United States, therefore, in the interest both of scientific truth and of future social reform, carefully to study such chapters of her history as that of the suppression of the slave-trade. The most obvious question which this study suggests is: How far in a State can a recognized moral wrong safely be compromised?"
+      "excerpt": "It behooves the United States, therefore, in the interest both of scientific truth and of future social reform, carefully to study such chapters of her history as that of the suppression of the slave-trade. The most obvious question which this study suggests is: How far in a State can a recognized moral wrong safely be compromised?",
+      "text": "suppression-of-the-african-slave-trade"
     },
     {
       "title": "The Conservation of Races",
       "year": 1897,
       "synopsis": "A paper read to the American Negro Academy that defines a race by common history, traditions and ideals rather than physical traits alone, and urges Black Americans to preserve and develop their distinct contribution to civilisation. It is the starting point of modern debates on Du Bois and the concept of race.",
       "url": "https://www.gutenberg.org/ebooks/31254",
-      "excerpt": "What, then, is a race? It is a vast family of human beings, generally of common blood and language, always of common history, traditions and impulses, who are both voluntarily and involuntarily striving together for the accomplishment of certain more or less vividly conceived ideals of life."
+      "excerpt": "What, then, is a race? It is a vast family of human beings, generally of common blood and language, always of common history, traditions and impulses, who are both voluntarily and involuntarily striving together for the accomplishment of certain more or less vividly conceived ideals of life.",
+      "text": "conservation-of-races"
     },
     {
       "title": "The Philadelphia Negro",
@@ -66,16 +73,18 @@
     {
       "title": "The Souls of Black Folk",
       "year": 1903,
-      "synopsis": "Fourteen essays on Black life after emancipation, mixing history, sociology, autobiography and a study of the spirituals. It introduces the colour line, the veil and double consciousness, and challenges Booker T. Washington’s policy of accommodation.",
+      "synopsis": "Thirteen essays and a short story on Black life after emancipation, mixing history, sociology, autobiography and a study of the spirituals. It introduces the colour line, the veil and double consciousness, and challenges Booker T. Washington’s policy of accommodation.",
       "url": "https://www.gutenberg.org/ebooks/408",
-      "excerpt": "It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity. One ever feels his twoness,—an American, a Negro; two souls, two thoughts, two unreconciled strivings; two warring ideals in one dark body, whose dogged strength alone keeps it from being torn asunder. The history of the American Negro is the history of this strife,—this longing to attain self-conscious manhood, to merge his double self into a better and truer self."
+      "excerpt": "It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity. One ever feels his twoness,—an American, a Negro; two souls, two thoughts, two unreconciled strivings; two warring ideals in one dark body, whose dogged strength alone keeps it from being torn asunder. The history of the American Negro is the history of this strife,—this longing to attain self-conscious manhood, to merge his double self into a better and truer self.",
+      "text": "souls-of-black-folk"
     },
     {
       "title": "Darkwater: Voices from Within the Veil",
       "year": 1920,
       "synopsis": "Essays, poems and stories written around the First World War. Its essay ‘The Souls of White Folk’ analyses whiteness as a modern claim to own the world and links the war to European competition for colonies.",
       "url": "https://www.gutenberg.org/ebooks/15210",
-      "excerpt": "High in the tower, where I sit above the loud complaining of the human sea, I know many souls that toss and whirl and pass, but none there are that intrigue me more than the Souls of White Folk. Of them I am singularly clairvoyant. I see in and through them. I view them from unusual points of vantage. Not as a foreigner do I come, for I am native, not foreign, bone of their thought and flesh of their language."
+      "excerpt": "High in the tower, where I sit above the loud complaining of the human sea, I know many souls that toss and whirl and pass, but none there are that intrigue me more than the Souls of White Folk. Of them I am singularly clairvoyant. I see in and through them. I view them from unusual points of vantage. Not as a foreigner do I come, for I am native, not foreign, bone of their thought and flesh of their language.",
+      "text": "darkwater"
     },
     {
       "title": "Black Reconstruction in America",

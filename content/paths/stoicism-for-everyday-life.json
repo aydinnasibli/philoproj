@@ -2,9 +2,9 @@
   "slug": "stoicism-for-everyday-life",
   "title": "Stoicism for Everyday Life",
   "status": "published",
-  "description": "Four Stoics — a merchant, a statesman, a former slave and an emperor — on staying calm, doing your duty and facing loss. Ends with a Stoic day you can try.",
+  "description": "A merchant, a statesman, a man born into slavery and an emperor all lived by the same philosophy. This path introduces the Stoics on anger, time, loss and duty, and ends with a Stoic day that you can try.",
   "difficulty": "beginner",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 45,
   "tags": [
     "Stoicism",
     "Ethics",
@@ -15,40 +15,41 @@
       "type": "school",
       "school": "stoicism",
       "title": "What Stoicism is",
-      "description": "The school of the Painted Porch, in one page."
+      "description": "It is not about hiding your feelings. The Stoics held that emotions such as rage and dread rest on mistaken judgements about what is good. Start here for the whole picture, from logic to ethics."
     },
     {
       "type": "philosopher",
       "thinker": "zeno-of-citium",
       "title": "The founder",
-      "description": "A shipwrecked merchant finds philosophy in a bookshop."
+      "description": "The story goes that Zeno lost his cargo in a shipwreck, sat down in an Athenian bookshop and was won over by a book about Socrates. He later taught in a painted porch, the stoa, which gave the school its name."
     },
     {
       "type": "philosopher",
       "thinker": "seneca",
       "title": "Time and anger",
-      "description": "Seneca on the shortness of life and the madness of rage."
+      "description": "Seneca says that life is long enough if we stop giving it away. He was also very rich and served Nero, and he knew how that looked. Read him on anger, where he is at his most practical."
     },
     {
       "type": "philosopher",
       "thinker": "epictetus",
       "title": "What is up to you",
-      "description": "A former slave teaches the dichotomy of control."
+      "description": "Epictetus was born a slave and became a famous teacher. His handbook opens by dividing the world in two: what depends on us, and what does not. Try the division on something that worried you today."
     },
     {
       "type": "philosopher",
       "thinker": "marcus-aurelius",
       "title": "Notes to himself",
-      "description": "An emperor reminds himself how to live, every morning."
+      "description": "Marcus Aurelius wrote the Meditations in Greek for no one but himself, partly while on campaign. Look for how often he repeats the same few reminders, and ask why he needed to."
     },
     {
       "type": "reading",
       "title": "A Stoic day",
-      "description": "Three exercises the Stoics themselves practised.",
+      "description": "Three exercises that the Stoics themselves describe, with where to find them.",
       "content": [
-        "In the morning, rehearse the day. Marcus Aurelius told himself that he would meet with ungrateful, rude and dishonest people — and that they act from ignorance of what is good, so he need not be harmed or angered by them.",
-        "During the day, sort what happens. Epictetus asks of every worry: is this up to me? Your judgements, choices and efforts are; other people's opinions, the weather and the outcome are not. Put your energy only into the first.",
-        "At night, review. Seneca describes examining each day before sleep: what bad habit did I resist today, where did I go wrong, how can I do better? The point is not guilt but practice — philosophy as daily training."
+        "Morning: rehearse the day. Marcus Aurelius opens the second book of the Meditations by telling himself that today he will meet people who are meddling, ungrateful, arrogant and dishonest. They are like this, he says, because they do not know what is good and bad. He does know, and they are his kin, made to work together with him like two hands or two rows of teeth. (In the older translation in our library the passage comes at the very end of the First Book, as section XV.) So he can neither be harmed by them nor hate them. The point is to be ready, so that a rude message at ten o’clock does not decide how the rest of the day goes.",
+        "During the day: sort what happens. Epictetus begins his handbook with ‘things which are within our power’ and things ‘beyond our power’. In the first group he puts opinion, aim, desire and aversion; in the second, body, property, reputation and office. When something upsets you, ask which group it belongs to. If you are waiting for the result of an interview, how you prepared was up to you. The decision is not. The Stoics did not say that such results are worthless. Health and work are worth preferring. They said that your happiness should not hang on them.",
+        "Evening: look back. In his essay On Anger Seneca describes a habit he learned from the philosopher Sextius. When the lamp has been taken away and his wife, who knows the custom, has fallen silent, he goes over the whole day and hides nothing from himself. Which fault did you resist today? In what way are you better? He finds that he spoke too sharply to someone, tells himself not to do it again, and forgives himself. He adds that sleep is better afterwards.",
+        "Try one of the three for a week before adding another. Keep in mind what the exercises were for. The Stoics were not after calm for its own sake. They wanted to see clearly enough to act justly, as members of one city that takes in everyone. An exercise that made you more peaceful and less useful to other people would, by their own test, have failed."
       ]
     }
   ]
