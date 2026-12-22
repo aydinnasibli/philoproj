@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import SignInButton from "@/components/auth/SignInButton";
-import { useCallback, useEffect, useMemo, useState, useTransition } from "react";
-import { createNote, deleteNote } from "@/app/my-notes/actions";
+import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
+import { createNote, deleteNote, listNotes } from "@/app/my-notes/actions";
 import type { Note, NoteThinker } from "./types";
 import { Capture, type Draft } from "./Capture";
 import { NotePage } from "./NotePage";
@@ -41,6 +41,21 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
     window.addEventListener("popstate", fn);
     return () => window.removeEventListener("popstate", fn);
   }, []);
+
+  // Next keeps this page alive while it is hidden, and notes can change beside a book meanwhile: fetch them
+  // again when it is shown again, unless something was edited here before they arrived.
+  const latest = useRef(notes);
+  useEffect(() => { latest.current = notes; }, [notes]);
+  const shown = useRef(false);
+  useEffect(() => {
+    if (!isAuthenticated) return;
+    if (!shown.current) {
+      shown.current = true;
+      return;
+    }
+    const before = latest.current;
+    listNotes().then((fresh) => setNotes((p) => (p === before ? fresh : p)), () => {});
+  }, [isAuthenticated]);
 
   const open = useCallback((id: string) => {
     window.history.pushState(null, "", `/my-notes?note=${id}`);

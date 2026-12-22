@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState, useCallback, useEffect } from "react";
 import type { LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import { MyMapButton, MyMapStatus, useMyMap } from "@/components/map-panel/MyMap";
 import MapPanel from "@/components/map-panel/MapPanel";
 import { lastName } from "@/lib/thinker-names";
 
@@ -13,6 +14,7 @@ export default function LineageMobileView({ schools, nodes }: Props) {
     (a, b) => (a.startYear ?? Infinity) - (b.startYear ?? Infinity)
   );
 
+  const map = useMyMap(nodes);
   const [selected, setSelected] = useState<SchoolWithPhilosophers | null>(null);
 
   // Lock body scroll while panel is open
@@ -40,6 +42,10 @@ export default function LineageMobileView({ schools, nodes }: Props) {
         <p className="font-serif italic text-sm text-slate-500 dark:text-stone-400 mt-2.5 max-w-[260px] mx-auto leading-relaxed">
           Tap a tradition to explore its thinkers, ideas, and influence.
         </p>
+        <div className="mt-4 flex flex-col items-center gap-2">
+          <MyMapButton map={map} className="h-11 px-4 text-[13px]" />
+          <MyMapStatus map={map} />
+        </div>
       </div>
 
       {/* Timeline */}
@@ -53,7 +59,7 @@ export default function LineageMobileView({ schools, nodes }: Props) {
               <button
                 onClick={() => setSelected(school)}
                 aria-label={`Explore ${school.title}`}
-                className="w-full text-left flex items-start gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-500 focus-visible:ring-offset-2 rounded-xl"
+                className={`w-full text-left flex items-start gap-3 group transition-opacity duration-300 ${map.mine && !school.philosophers.some((p) => map.mine!.has(p.slug)) ? "opacity-35" : ""} focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-500 focus-visible:ring-offset-2 rounded-xl`}
               >
                 {/* Timeline node */}
                 <div className="shrink-0 flex flex-col items-center pt-[18px] w-8">

@@ -1,7 +1,7 @@
 "use server";
 
 import { auth } from "@clerk/nextjs/server";
-import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, eq, gt, inArray, isNotNull, sql } from "drizzle-orm";
 import { db, t } from "@/db";
 import { checkRateLimit, RateLimitError, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
@@ -121,4 +121,27 @@ export async function getPathProgress(pathSlug: string): Promise<{ completedStep
   const doneSet = new Set(done.map((d) => d.stepId));
   const completedSteps = path.stepIds.flatMap((id, i) => (doneSet.has(id) ? [i] : []));
   return { completedSteps };
+}
+
+/** Slugs of the thinkers the signed-in reader has opened, read or written about; null for anonymous visitors. */
+export async function getMyThinkers(): Promise<string[] | null> {
+  const { userId } = await auth();
+  if (!userId) return null;
+  await readLimit(userId, "views");
+  const [opened, read, written] = await Promise.all([
+    db
+      .select({ slug: t.philosophers.slug })
+      .from(t.philosopherViews)
+      .innerJoin(t.philosophers, eq(t.philosophers.id, t.philosopherViews.philosopherId))
+      .where(eq(t.philosopherViews.userId, userId)),
+    db
+      .selectDistinct({ slug: t.readerBooks.thinker })
+      .from(t.readerBooks)
+      .where(and(eq(t.readerBooks.userId, userId), gt(t.readerBooks.position, 0))),
+    db
+      .selectDistinct({ slug: t.notes.thinker })
+      .from(t.notes)
+      .where(and(eq(t.notes.userId, userId), isNotNull(t.notes.thinker))),
+  ]);
+  return [...new Set([...opened, ...read, ...written].flatMap((r) => (r.slug ? [r.slug] : [])))];
 }

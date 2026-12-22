@@ -118,6 +118,13 @@ function Profile({ stats }: { stats: ProfileStats }) {
           ))}
         </ul>
 
+        <Section id="year" title="Your year in philosophy">
+          <p className={`m-0 ${note}`}>The books you finished, the eras you travelled through and the thinker you kept coming back to.</p>
+          <Link href="/profile/year" className={`${ghostButton} mt-5`}>
+            Look back on your year
+          </Link>
+        </Section>
+
         <Section id="details" title="Your details">
           <DetailsForm />
         </Section>
@@ -128,14 +135,14 @@ function Profile({ stats }: { stats: ProfileStats }) {
 
         <Section id="data" title="Your data">
           <p className={`m-0 ${note}`}>
-            Download everything we keep for your account (your details, notes, dialogues and reading progress) as a
+            Download everything we keep for your account (your details, notes, dialogues, highlights and reading progress) as a
             JSON file. What we collect and why is in the <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link>.
           </p>
           <ExportButton />
         </Section>
 
         <Section id="session" title="Sign out">
-          <p className={`m-0 ${note}`}>Your notes and progress stay with your account.</p>
+          <p className={`m-0 ${note}`}>Your notes, highlights and progress stay with your account and are cleared from this browser.</p>
           <button type="button" onClick={() => signOut({ redirectUrl: "/" })} className={`${ghostButton} mt-5 cursor-pointer`}>
             Sign out
           </button>

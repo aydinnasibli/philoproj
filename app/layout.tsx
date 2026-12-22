@@ -7,6 +7,7 @@ import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Suspense } from "react";
 import NavigationSidebar from "@/components/layout/NavigationSidebar";
+import ReadingSync from "@/components/reader/ReadingSync";
 import CookieConsent from "@/components/consent/CookieConsent";
 import { Providers } from "./providers";
 import { AuthModalProvider } from "@/components/auth/AuthModal";
@@ -96,6 +97,7 @@ export default function RootLayout({
               {children}
             </main>
             <CookieConsent />
+            <ReadingSync />
             </AuthModalProvider>
           </Providers>
         </ClerkProvider>

@@ -211,6 +211,9 @@
   .tp .wp { grid-template-columns: minmax(0, 1fr); }
   .tp .wp-cover > div { width: 200px; }
 }
+.tp-record { display: flex; flex-wrap: wrap; align-items: center; column-gap: 16px; margin: 28px 0 0; padding-top: 6px; border-top: 1px solid var(--line); font-size: 13px; color: var(--meta); }
+.tp-record a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-decoration-color: rgb(var(--ink-rgb) / 0.3); text-underline-offset: 3px; }
+.tp-record a:hover { color: var(--ink); text-decoration-color: currentColor; }
 .tp .panel-note { margin: 18px 0 0; font-size: 13px; color: var(--meta); }
 .tp .rail { display: flex; flex-direction: column; gap: 16px; }
 /* The rail stays beside the reader while the tabs scroll; it scrolls on its own only if the window is too short for it. */

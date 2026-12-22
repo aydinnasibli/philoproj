@@ -11,9 +11,11 @@ import MosaicHome from "@/components/home/MosaicHome";
 import TodayThinker, { type TodayLink } from "@/components/home/TodayThinker";
 import EraStrata, { type EraStrataItem } from "@/components/home/EraStrata";
 import PathList, { type HomePath } from "@/components/home/PathList";
-import Bookshelf from "@/components/home/Bookshelf";
+import Bookshelf, { firstBooks } from "@/components/home/Bookshelf";
 import SchoolPlates from "@/components/home/SchoolPlates";
 import ContinueRow from "@/components/home/ContinueRow";
+import ForYou from "@/components/home/ForYou";
+import { suggestAfter } from "@/lib/suggest";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
 import { buildThread } from "@/lib/thread";
@@ -134,6 +136,9 @@ export default async function HomePage() {
 
   const thread = buildThread(nodes);
 
+  // What to read after each author on the shelf; the browser knows which of them the reader has read.
+  const after = Object.fromEntries([...new Set(books.map((b) => b.thinker.slug))].map((slug) => [slug, suggestAfter(nodes, books, slug)]));
+
   const born = nodes.map((n) => n.birthYear).filter(Boolean);
   const died = nodes.map((n) => n.deathYear).filter(Boolean);
   const stats = [
@@ -147,6 +152,8 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(homeJsonLd) }} />
       <MosaicHome thinkers={thinkers} stats={stats} />
       <ContinueRow books={books} faces={nodes.map((n) => ({ slug: n.slug, avatarUrl: n.avatarUrl }))} />
+
+      <ForYou books={books} after={after} />
 
       <TodayThinker thinkers={today} numeral="I" />
 
@@ -190,15 +197,15 @@ export default async function HomePage() {
           numeral="IV"
           kicker="The library"
           title="Read the books themselves"
-          links={[{ href: "/library", label: "The whole library" }]}
+          links={[{ href: "/library", label: `All ${books.length} books` }]}
           lede={
             <>
-              {books.length} complete works, from {books[0].thinker.name} to {books.at(-1)!.thinker.name}, to read here
-              chapter by chapter.
+              {books.length} books, from {books[0].thinker.name} to {books.at(-1)!.thinker.name}, to read here chapter by
+              chapter. Here are a few to begin with.
             </>
           }
         >
-          <Bookshelf books={books} />
+          <Bookshelf books={firstBooks(books)} />
         </HomeSection>
       )}
 

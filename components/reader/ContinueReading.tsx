@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { BookOpen } from "lucide-react";
+import SaveBook from "./SaveBook";
 import { bookProgress, readPlace, subscribePlace } from "./reading-place";
 
 /**
@@ -38,6 +39,7 @@ export default function ContinueReading({
           <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
           Start reading
         </Link>
+        <SaveBook thinker={thinker} text={text} />
       </div>
     );
   }
@@ -49,6 +51,7 @@ export default function ContinueReading({
           <BookOpen size={16} strokeWidth={1.6} aria-hidden="true" />
           Continue reading
         </Link>
+        <SaveBook thinker={thinker} text={text} />
         <Link className="rd-tl" href={startHref}>
           Start from the beginning
         </Link>

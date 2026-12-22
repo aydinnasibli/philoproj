@@ -14,6 +14,8 @@ export async function deleteUserData(userId: string): Promise<void> {
     db.delete(t.conversations).where(eq(t.conversations.userId, userId)),
     db.delete(t.philosopherViews).where(eq(t.philosopherViews.userId, userId)),
     db.delete(t.pathStepCompletions).where(eq(t.pathStepCompletions.userId, userId)),
+    db.delete(t.readerBooks).where(eq(t.readerBooks.userId, userId)),
+    db.delete(t.readerHighlights).where(eq(t.readerHighlights.userId, userId)),
     db.delete(t.pathCompletions).where(eq(t.pathCompletions.userId, userId)),
   ]);
 }

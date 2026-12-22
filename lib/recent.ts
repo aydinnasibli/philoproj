@@ -1,5 +1,5 @@
 /* What this browser has opened lately (thinkers and paths), kept in localStorage so the home page can offer a
- * way back in and a thinker not yet visited. Nothing leaves the browser. */
+ * way back in and a thinker not yet visited. The thinkers join the reader's account the first time they sign in. */
 
 export type RecentKind = "thinker" | "path";
 export type RecentVisit = { kind: RecentKind; slug: string; title: string; at: number };
@@ -30,6 +30,13 @@ export function recordVisit(kind: RecentKind, slug: string, title: string) {
   } catch {
     // Storage blocked: the visit simply isn't remembered.
   }
+}
+
+export function clearRecent() {
+  try {
+    localStorage.removeItem(KEY);
+    window.dispatchEvent(new Event(EVENT));
+  } catch {}
 }
 
 /** For useSyncExternalStore: changes in this tab and in others. */

@@ -53,7 +53,7 @@ export default function AboutPage() {
             where scholars disagree the entry says so instead of picking a side.
           </li>
           <li>
-            <strong>Kept up to date.</strong> Each page records when it last changed, and entries are revised when
+            <strong>Kept up to date.</strong> Each thinker page shows when it last changed, and entries are revised when
             errors are reported or the evidence changes.
           </li>
         </ul>

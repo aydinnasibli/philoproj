@@ -1,36 +1,50 @@
 "use client";
 
 import Link from "next/link";
+import { flushSync } from "react-dom";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { useAuth } from "@clerk/nextjs";
 import SignInButton from "@/components/auth/SignInButton";
-import { ALargeSmall, ArrowLeft, Copy, Highlighter, List, Maximize2, Minimize2, NotebookPen, Trash2, X } from "lucide-react";
+import { ALargeSmall, ArrowLeft, Copy, Highlighter, List, Maximize2, Minimize2, NotebookPen, PanelLeftClose, PanelLeftOpen, PanelRight, Trash2, X } from "lucide-react";
 import type { ReaderChapterRef } from "@/lib/types";
 import { readingTime } from "@/lib/reading-time";
+import type { Suggestion } from "@/lib/suggest";
 import { createNote } from "@/app/my-notes/actions";
 import BookContents from "./BookContents";
+import NotesDivider from "./NotesDivider";
+import ReadNext from "./ReadNext";
+import NotesPanel from "./NotesPanel";
+import { addToOpenNote, getNotes, getServerNotes, showSaved, subscribeNotes } from "./notes-store";
 import {
   DEFAULT_PREFS,
+  NOTES_SHARE,
   TEXT_SIZES,
+  allHighlights,
   bookProgress,
+  markDone,
   markRead,
   readHighlights,
+  readNotesShare,
   readPlace,
   readPrefs,
   saveHighlights,
+  saveNotesShare,
   savePlace,
   savePrefs,
   subscribePlace,
   type Highlight,
+  type NotesShare,
   type ReaderPrefs,
+  type ReadingPlace,
 } from "./reading-place";
 import Thumb from "@/components/layout/Thumb";
 
 /*
  * A chapter in the reader, as one quiet column on plain paper. A slim bar (contents, reading settings,
  * focus) slides away while reading down and returns on the way up. Selecting words offers to highlight
- * them, save them to My Notes or copy them. The reader's place is saved as they go, so "Continue reading"
- * brings them back here (#continue scrolls to where they stopped).
+ * them, save them to My Notes or copy them. My Notes opens beside the text (below it on a phone), with a
+ * divider to share out the room. The reader's place is saved as they go, so "Continue reading"
+ * brings them back here (#continue scrolls to where they stopped; #passage-12 to one of their highlights).
  */
 
 type Props = {
@@ -38,32 +52,42 @@ type Props = {
   book: { slug: string; title: string; translator: string; startPosition: number };
   chapters: ReaderChapterRef[];
   chapter: ReaderChapterRef;
+  /** What to read after the book (its last chapter only). */
+  after: Suggestion[];
   children: ReactNode;
 };
 
-const FOCUS_KEY = "reader-focus";
-const FOCUS_EVENT = "reader-focus";
-// Kept here too, so focus mode still works where session storage is blocked.
-let focusOn = false;
-function readFocus() {
-  try {
-    return sessionStorage.getItem(FOCUS_KEY) === "1";
-  } catch {
-    return focusOn;
-  }
+/** The highlight that brings up signing in: the third, then never again. */
+const NUDGE_AT = 3;
+
+/** An on/off choice that lasts for the visit, from chapter to chapter. */
+function visitFlag(key: string) {
+  // Kept here too, so it still works where session storage is blocked.
+  let on = false;
+  return {
+    read() {
+      try {
+        return sessionStorage.getItem(key) === "1";
+      } catch {
+        return on;
+      }
+    },
+    write(v: boolean) {
+      on = v;
+      try {
+        if (v) sessionStorage.setItem(key, "1");
+        else sessionStorage.removeItem(key);
+      } catch {}
+      window.dispatchEvent(new Event(key));
+    },
+    subscribe(onChange: () => void) {
+      window.addEventListener(key, onChange);
+      return () => window.removeEventListener(key, onChange);
+    },
+  };
 }
-function writeFocus(on: boolean) {
-  focusOn = on;
-  try {
-    if (on) sessionStorage.setItem(FOCUS_KEY, "1");
-    else sessionStorage.removeItem(FOCUS_KEY);
-  } catch {}
-  window.dispatchEvent(new Event(FOCUS_EVENT));
-}
-function subscribeFocus(onChange: () => void) {
-  window.addEventListener(FOCUS_EVENT, onChange);
-  return () => window.removeEventListener(FOCUS_EVENT, onChange);
-}
+const focusFlag = visitFlag("reader-focus");
+const notesFlag = visitFlag("reader-notes-open");
 const LEADING = { snug: 1.55, normal: 1.72, open: 1.95 } as const;
 const PAPERS = [
   { key: "page", label: "Page" },
@@ -104,9 +128,10 @@ function rangeIn(el: Element, start: number, end: number): Range | null {
 
 const focusable = (el: HTMLElement | null) => el?.querySelector<HTMLElement>("a[aria-current], button, a");
 
-export default function ChapterReader({ thinker, book, chapters, chapter, children }: Props) {
+export default function ChapterReader({ thinker, book, chapters, chapter, after, children }: Props) {
   const { isSignedIn } = useAuth();
   const position = chapter.position;
+  const source = `${book.title}, ${chapter.title}`.slice(0, 200);
   const base = `/philosophers/${thinker.slug}/read/${book.slug}`;
   const prev = chapters.find((c) => c.position === position - 1);
   const next = chapters.find((c) => c.position === position + 1);
@@ -120,13 +145,22 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
 
   const [drawer, setDrawer] = useState<null | "contents" | "highlights">(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const focus = useSyncExternalStore(subscribeFocus, readFocus, () => false);
-  const setFocus = (v: boolean | ((on: boolean) => boolean)) => writeFocus(typeof v === "function" ? v(readFocus()) : v);
+  const focus = useSyncExternalStore(focusFlag.subscribe, focusFlag.read, () => false);
+  const notesOpen = useSyncExternalStore(notesFlag.subscribe, notesFlag.read, () => false);
+  const shareRaw = useSyncExternalStore(subscribePlace, () => JSON.stringify(readNotesShare()), () => JSON.stringify(NOTES_SHARE.initial));
+  const share = JSON.parse(shareRaw) as NotesShare;
+  const writing = useSyncExternalStore(subscribeNotes, getNotes, getServerNotes).openId !== null && notesOpen;
   const [barHidden, setBarHidden] = useState(false);
   const [fraction, setFraction] = useState(0);
   const [selected, setSelected] = useState<Selected | null>(null);
   const [toast, setToast] = useState<{ text: string; kind?: "notes" | "signin" } | null>(null);
 
+  const rootRef = useRef<HTMLDivElement>(null);
+  const notesBtn = useRef<HTMLButtonElement>(null);
+  const notesTitle = useRef<HTMLHeadingElement>(null);
+  const lastY = useRef(0);
+  /** Their real place in the book while they revisit an old passage, so the visit does not move it back. */
+  const revisit = useRef<ReadingPlace | null>(null);
   const textRef = useRef<HTMLDivElement>(null);
   const tocBtn = useRef<HTMLButtonElement>(null);
   const setBtn = useRef<HTMLButtonElement>(null);
@@ -140,6 +174,12 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
     const id = setTimeout(() => setToast(null), toast.kind ? 6000 : 3200);
     return () => clearTimeout(id);
   }, [toast]);
+
+  const isLast = !next;
+  const finishChapter = useCallback(() => {
+    markRead(thinker.slug, book.slug, position);
+    if (isLast) markDone(thinker.slug, book.slug, chapters.length, book.startPosition);
+  }, [thinker.slug, book.slug, book.startPosition, position, isLast, chapters.length]);
 
   // Progress through the chapter: the hairline, the margin figure, the bar sliding away, and the saved place.
   useEffect(() => {
@@ -155,22 +195,31 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       }
       history.replaceState(history.state, "", window.location.pathname);
     }
+    const passage = window.location.hash.match(/^#passage-(\d+)$/);
+    if (passage) {
+      revisit.current = readPlace(thinker.slug, book.slug);
+      textRef.current?.querySelector(`[data-b="${passage[1]}"]`)?.scrollIntoView({ block: "center", behavior: "instant" });
+      history.replaceState(history.state, "", window.location.pathname);
+    }
     let frame = 0;
     let lastSave = 0;
-    let lastY = window.scrollY;
+    lastY.current = window.scrollY;
     const save = (f: number) => {
+      if (f > 0.97) finishChapter();
+      const kept = revisit.current;
+      if (kept && (position < kept.position || (position === kept.position && f <= kept.progress))) return;
+      revisit.current = null;
       savePlace(thinker.slug, book.slug, { position, title: chapter.title, progress: f, at: Date.now() });
-      if (f > 0.97) markRead(thinker.slug, book.slug, position);
     };
     const update = () => {
       frame = 0;
       const f = frac();
       if (hairRef.current) hairRef.current.style.transform = `scaleX(${f})`;
       setFraction(f);
-      const dy = window.scrollY - lastY;
+      const dy = window.scrollY - lastY.current;
       if (Math.abs(dy) > 6) {
         setBarHidden(dy > 0 && window.scrollY > 160);
-        lastY = window.scrollY;
+        lastY.current = window.scrollY;
       }
       const now = Date.now();
       if (now - lastSave > 800) {
@@ -193,7 +242,55 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       window.removeEventListener("pagehide", onHide);
       onHide();
     };
-  }, [thinker.slug, book.slug, position, chapter.title]);
+  }, [thinker.slug, book.slug, position, chapter.title, finishChapter]);
+
+  // A narrower column re-wraps the text above, so the line being read is put back where it was.
+  const holdPlace = useCallback((change: () => void) => {
+    const TOP = 72;
+    const line = window.scrollY > 0 ? [...(textRef.current?.querySelectorAll("[data-b]") ?? [])].find((el) => el.getBoundingClientRect().bottom > TOP) : undefined;
+    const was = line?.getBoundingClientRect();
+    const into = was ? Math.max(0, (TOP - was.top) / was.height) : 0;
+    flushSync(change);
+    if (!line || !was) return;
+    const is = line.getBoundingClientRect();
+    const by = into > 0 ? is.top + into * is.height - TOP : is.top - was.top;
+    window.scrollBy({ top: by, behavior: "instant" });
+    lastY.current = window.scrollY;
+  }, []);
+
+  const toggleFocus = useCallback(() => holdPlace(() => focusFlag.write(!focusFlag.read())), [holdPlace]);
+
+  const toggleNotes = useCallback(() => {
+    const open = !notesFlag.read();
+    holdPlace(() => {
+      setSelected(null);
+      notesFlag.write(open);
+    });
+    (open ? notesTitle : notesBtn).current?.focus({ preventScroll: true });
+  }, [holdPlace]);
+
+  // On a phone the notes sit at the bottom, where the keyboard would cover them: lift them above it.
+  useEffect(() => {
+    const vv = window.visualViewport;
+    const root = rootRef.current;
+    if (!notesOpen || !vv || !root) return;
+    const fit = () => {
+      const hidden = window.innerHeight - vv.height - vv.offsetTop;
+      // Pinch zoom also shrinks the visual viewport; only a keyboard does so at scale 1.
+      if (vv.scale === 1 && hidden > 120) {
+        root.style.setProperty("--kb", `${hidden}px`);
+        root.style.setProperty("--kb-room", `${vv.height}px`);
+        root.dataset.kb = "";
+      } else delete root.dataset.kb;
+    };
+    vv.addEventListener("resize", fit);
+    vv.addEventListener("scroll", fit);
+    return () => {
+      vv.removeEventListener("resize", fit);
+      vv.removeEventListener("scroll", fit);
+      delete root.dataset.kb;
+    };
+  }, [notesOpen]);
 
   // Focus mode hides the site's own navigation (see reader.css), and stays on from chapter to chapter.
   useEffect(() => {
@@ -252,7 +349,8 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       text,
       existing,
       x: Math.max(160, Math.min(window.innerWidth - 160, rect.left + rect.width / 2)),
-      y: below ? rect.bottom + 12 : Math.max(64, rect.top - 10),
+      // On touch screens, kept between the header and the phone's bottom navigation.
+      y: below ? Math.max(72, Math.min(window.innerHeight - 130, rect.bottom + 12)) : Math.max(64, rect.top - 10),
       below,
     });
   }, [thinker.slug, book.slug, position]);
@@ -265,11 +363,32 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       if (e.shiftKey || e.key === "Shift") setTimeout(readSelection, 0);
     };
     const onScroll = () => setSelected(null);
+    // On a phone the selection is stretched with the system's own handles, which send the page no touch events:
+    // without this the toolbar would keep only the word first pressed. A collapsed selection is left alone,
+    // since tapping the toolbar can collapse it before the click arrives.
+    let touch = false;
+    let settle = 0;
+    const onPointer = (e: PointerEvent) => {
+      touch = e.pointerType !== "mouse";
+    };
+    const onChange = () => {
+      if (!touch) return;
+      clearTimeout(settle);
+      settle = window.setTimeout(() => {
+        const sel = window.getSelection();
+        if (sel && !sel.isCollapsed && root.contains(sel.anchorNode)) readSelection();
+      }, 80);
+    };
+    root.addEventListener("pointerdown", onPointer);
+    document.addEventListener("selectionchange", onChange);
     root.addEventListener("mouseup", onUp);
     root.addEventListener("touchend", onUp);
     root.addEventListener("keyup", onKey);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
+      clearTimeout(settle);
+      root.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("selectionchange", onChange);
       root.removeEventListener("mouseup", onUp);
       root.removeEventListener("touchend", onUp);
       root.removeEventListener("keyup", onKey);
@@ -289,15 +408,34 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
     window.getSelection()?.removeAllRanges();
     setSelected(null);
     if (!asNote) {
+      // Once there is something to lose, and only then.
+      if (!isSignedIn && allHighlights().length === NUDGE_AT) {
+        say("Highlighted. Sign in to keep these on all your devices.", "signin");
+        return;
+      }
       say("Highlighted. Your highlights are listed in the contents.");
       return;
     }
+    const passage = `> ${h.text}\n\n${thinker.name}, ${book.title}, ${chapter.title}`;
+    if (writing && addToOpenNote(passage)) {
+      requestAnimationFrame(() => {
+        const field = rootRef.current?.querySelector(".rdr-notes textarea");
+        if (field) field.scrollTop = field.scrollHeight;
+      });
+      say("Added to your open note.");
+      return;
+    }
     const res = await createNote({
-      title: `${book.title}, ${chapter.title}`.slice(0, 200),
-      body: `> ${h.text}\n\n${thinker.name}, ${book.title}, ${chapter.title}`,
+      title: source,
+      body: passage,
       thinker: thinker.slug,
     }).catch(() => null);
     if (res?.ok) {
+      if (notesFlag.read()) {
+        showSaved(res.data);
+        say("Saved to My Notes. Write under it here.");
+        return;
+      }
       say("Saved to My Notes, with the book as its source.", "notes");
       return;
     }
@@ -327,7 +465,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
     setSelected(null);
   };
 
-  // Keys: F toggles focus mode; Escape closes what is open, then leaves focus mode.
+  // Keys: F toggles focus mode, N the notes; Escape closes what is open, then leaves focus mode.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
@@ -340,14 +478,18 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
         } else if (drawer) {
           setDrawer(null);
           tocBtn.current?.focus();
-        } else if (focus) setFocus(false);
+        } else if (focus) toggleFocus();
       } else if ((e.key === "f" || e.key === "F") && !e.metaKey && !e.ctrlKey && !e.altKey) {
-        setFocus((v) => !v);
+        toggleFocus();
+      } else if ((e.key === "n" || e.key === "N") && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        // Otherwise the letter lands in a field that opening moves to.
+        e.preventDefault();
+        toggleNotes();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [selected, settingsOpen, drawer, focus]);
+  }, [selected, settingsOpen, drawer, focus, toggleFocus, toggleNotes]);
 
   // The settings close on a press outside them.
   useEffect(() => {
@@ -378,15 +520,22 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
     return true;
   };
 
-  const style = { "--rd-size": `${TEXT_SIZES[prefs.size]}px`, "--rd-leading": LEADING[prefs.leading] } as CSSProperties;
+  const style = { "--rd-size": `${TEXT_SIZES[prefs.size]}px`, "--rd-leading": LEADING[prefs.leading], "--notes-w": share.w, "--notes-h": share.h } as CSSProperties;
   const whole = bookProgress({ position, title: chapter.title, progress: fraction, at: 0 }, chapters.map((c) => c.wordCount), book.startPosition);
   const sorted = [...highlights].sort((a, b) => a.position - b.position || a.block - b.block || a.start - b.start);
   const chapterTitle = (pos: number) => chapters.find((c) => c.position === pos)?.title ?? "";
 
   return (
-    <div className="tp rdr" data-paper={prefs.paper} data-face={prefs.face} data-width={prefs.width} style={style}>
+    <div ref={rootRef} className="tp rdr" data-notes={notesOpen ? "" : undefined} data-paper={prefs.paper} data-face={prefs.face} data-width={prefs.width} style={style}>
       <div className="rdr-bar" data-hidden={barHidden && !drawer && !settingsOpen ? "" : undefined}>
         <div className="l">
+          {/* Focus mode under a plainer name: with notes open, the sidebar is what stands in the way. */}
+          {notesOpen && (
+            <button type="button" className="rdr-ctl sb" aria-label={focus ? "Show sidebar" : "Hide sidebar"} title={`${focus ? "Show" : "Hide"} sidebar (F)`} onClick={toggleFocus}>
+              {focus ? <PanelLeftOpen size={18} strokeWidth={1.4} aria-hidden="true" /> : <PanelLeftClose size={18} strokeWidth={1.4} aria-hidden="true" />}
+              <span className="lb">{focus ? "Show sidebar" : "Hide sidebar"}</span>
+            </button>
+          )}
           <button ref={tocBtn} type="button" className="rdr-ctl" aria-expanded={drawer !== null} aria-controls="rdr-drawer" onClick={() => setDrawer(drawer ? null : "contents")}>
             <List size={19} strokeWidth={1.4} aria-hidden="true" />
             <span className="lb">Contents</span>
@@ -404,7 +553,11 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
           <button ref={setBtn} type="button" className="rdr-ctl" aria-expanded={settingsOpen} aria-controls="rdr-settings" aria-label="Reading settings" onClick={() => setSettingsOpen((v) => !v)}>
             <ALargeSmall size={20} strokeWidth={1.4} aria-hidden="true" />
           </button>
-          <button type="button" className="rdr-ctl" aria-pressed={focus} title="Focus mode (F)" onClick={() => setFocus((v) => !v)}>
+          <button ref={notesBtn} type="button" className="rdr-ctl" aria-expanded={notesOpen} aria-controls="rdr-notes" aria-label="Notes" title="Notes beside the book (N)" onClick={toggleNotes}>
+            <PanelRight size={18} strokeWidth={1.4} aria-hidden="true" />
+            <span className="lb">Notes</span>
+          </button>
+          <button type="button" className="rdr-ctl foc" aria-pressed={focus} title="Focus mode (F)" onClick={toggleFocus}>
             {focus ? <Minimize2 size={18} strokeWidth={1.4} aria-hidden="true" /> : <Maximize2 size={18} strokeWidth={1.4} aria-hidden="true" />}
             <span className="lb">{focus ? "Leave focus" : "Focus"}</span>
           </button>
@@ -486,7 +639,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
       <nav className="rdr-end" aria-label="Chapters">
         <p className="fin">End of {chapter.title}</p>
         {next ? (
-          <Link className="nx" href={`${base}/${next.position}`} onClick={() => markRead(thinker.slug, book.slug, position)}>
+          <Link className="nx" href={`${base}/${next.position}`} onClick={finishChapter}>
             <small>Next chapter</small>
             <b>{next.title}</b>
             <span>
@@ -495,7 +648,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
             </span>
           </Link>
         ) : (
-          <Link className="nx" href="/library" onClick={() => markRead(thinker.slug, book.slug, position)}>
+          <Link className="nx" href="/library" onClick={finishChapter}>
             <small>The end of the book</small>
             <b>Back to the Library</b>
             <span>You have reached the end of {book.title}.</span>
@@ -511,6 +664,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
           )}
           <Link href={base}>Contents of {book.title}</Link>
         </div>
+        {after.length > 0 && <ReadNext title={book.title} suggestions={after} />}
       </nav>
 
       <div className="rdr-margin" aria-hidden="true">
@@ -524,6 +678,15 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
           {position} / {chapters.length}
         </span>
       </div>
+
+      {notesOpen && (
+        <div className="rdr-side">
+          <aside id="rdr-notes" className="rdr-notes ph-no-capture" aria-label="My Notes">
+            <NotesDivider rootRef={rootRef} share={share} onShare={saveNotesShare} onMove={holdPlace} />
+            <NotesPanel thinker={thinker} source={source} titleRef={notesTitle} onClose={toggleNotes} />
+          </aside>
+        </div>
+      )}
 
       <div className="rdr-scrim" data-open={drawer ? "" : undefined} onClick={() => setDrawer(null)} aria-hidden="true" />
       <aside ref={drawerRef} id="rdr-drawer" className="rdr-drawer" data-open={drawer ? "" : undefined} aria-label={`${book.title}: contents and highlights`} inert={!drawer}>
@@ -599,7 +762,7 @@ export default function ChapterReader({ thinker, book, chapters, chapter, childr
               </button>
               <button type="button" onClick={() => keep(true)}>
                 <NotebookPen size={16} strokeWidth={1.5} aria-hidden="true" />
-                Save to My Notes
+                {writing ? "Add to open note" : "Save to My Notes"}
               </button>
             </>
           )}

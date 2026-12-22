@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, social, webPage } from "@/lib/seo";
 import { safeJsonLd } from "@/lib/json-ld";
-import { getChapterParams, getReaderChapter, getReaderText } from "@/lib/content";
+import { getLibrary, getLineageNodes, getChapterParams, getReaderChapter, getReaderText } from "@/lib/content";
+import { suggestAfter } from "@/lib/suggest";
 import ChapterText from "@/components/reader/ChapterText";
 import ChapterReader from "@/components/reader/ChapterReader";
 import "@/components/profile/thinker-page.css";
@@ -42,10 +43,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+async function suggestions(slug: string, text: string) {
+  const [nodes, books] = await Promise.all([getLineageNodes(), getLibrary()]);
+  return suggestAfter(nodes, books, slug).filter((s) => !(s.thinker.slug === slug && s.slug === text));
+}
+
 export default async function ChapterPage({ params }: Props) {
   const { slug, text, chapter } = await params;
   const [book, ch] = await Promise.all([getReaderText(slug, text), getReaderChapter(slug, text, toPosition(chapter))]);
   if (!book || !ch) notFound();
+  const after = ch.position === book.chapters.length ? await suggestions(slug, text) : [];
 
   const bookPath = `/philosophers/${slug}/read/${text}`;
   const path = `${bookPath}/${ch.position}`;
@@ -82,6 +89,7 @@ export default async function ChapterPage({ params }: Props) {
       book={{ slug: text, title: book.title, translator: book.translator, startPosition: book.startPosition }}
       chapters={book.chapters}
       chapter={{ position: ch.position, part: ch.part, title: ch.title, wordCount: ch.wordCount }}
+      after={after}
     >
       <ChapterText body={ch.body} />
     </ChapterReader>

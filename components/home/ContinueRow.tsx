@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
-import { readPlace, subscribePlace } from "@/components/reader/reading-place";
+import type { ReadingPlace } from "@/components/reader/reading-place";
+import { bookId, useReading } from "@/components/reader/use-reading";
 import { readRecent, recentSnapshot, subscribeRecent } from "@/lib/recent";
 import type { LibraryBook } from "@/lib/types";
 import { eyebrow, muted, smallCaps } from "./parts";
@@ -10,41 +11,19 @@ import Thumb from "@/components/layout/Thumb";
 
 type Face = { slug: string; avatarUrl: string };
 
-function subscribe(onChange: () => void) {
-  const a = subscribePlace(onChange);
-  const b = subscribeRecent(onChange);
-  return () => {
-    a();
-    b();
-  };
-}
-
-/** Every saved reading place, as one string so the snapshot stays stable between renders. */
-function snapshot() {
-  try {
-    const places: string[] = [];
-    for (let i = 0; i < localStorage.length; i++) {
-      const k = localStorage.key(i);
-      if (k?.startsWith("reader:")) places.push(`${k}=${localStorage.getItem(k)}`);
-    }
-    return `${places.sort().join("|")}#${recentSnapshot()}`;
-  } catch {
-    return "";
-  }
-}
-
 /* For a reader who has been here before: the book they were reading, the last thinker they opened and the last
  * path they followed, all from this browser. A first visit shows nothing. */
 export default function ContinueRow({ books, faces }: { books: LibraryBook[]; faces: Face[] }) {
-  const snap = useSyncExternalStore(subscribe, snapshot, () => "");
-  if (!snap) return null;
+  const recentRaw = useSyncExternalStore(subscribeRecent, recentSnapshot, () => "");
+  const states = useReading(books);
 
-  let reading: { book: LibraryBook; place: NonNullable<ReturnType<typeof readPlace>> } | null = null;
+  let reading: { book: LibraryBook; place: ReadingPlace } | null = null;
   for (const book of books) {
-    const place = readPlace(book.thinker.slug, book.slug);
-    if (place && place.position >= 1 && (!reading || place.at > reading.place.at)) reading = { book, place };
+    const state = states.get(bookId(book));
+    const place = state?.place;
+    if (place && !state.finished && (!reading || place.at > reading.place.at)) reading = { book, place };
   }
-  const recent = readRecent();
+  const recent = recentRaw ? readRecent() : [];
   const thinker = recent.find((v) => v.kind === "thinker");
   const path = recent.find((v) => v.kind === "path");
   if (!reading && !thinker && !path) return null;

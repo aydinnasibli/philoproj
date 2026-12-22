@@ -100,6 +100,8 @@ function Glyph({ dashed }: { dashed: boolean }) {
   );
 }
 
+const CHANGED = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 const sourceName = (url: string) => {
   const host = new URL(url).hostname.replace(/^www\./, "");
   return host === "commons.wikimedia.org" || host === "upload.wikimedia.org" ? "Wikimedia Commons" : host;
@@ -112,6 +114,32 @@ function PortraitCreditLine({ credit }: { credit: PortraitCredit }) {
       Portrait: {credit.author},{" "}
       {credit.licenseUrl ? <a href={credit.licenseUrl} rel="license noopener" target="_blank">{credit.license}</a> : credit.license}, via{" "}
       <a href={credit.source} rel="noopener" target="_blank">{sourceName(credit.source)}</a>
+    </p>
+  );
+}
+
+/** What the entry was checked against, and when it last changed. */
+function EntryRecord({ p }: { p: FullPhilosopher }) {
+  const records = [
+    ["Wikipedia", p.wikipediaUrl],
+    ["Wikidata", p.wikidataId && `https://www.wikidata.org/wiki/${p.wikidataId}`],
+  ].filter(([, url]) => url);
+  return (
+    <p className="tp-record">
+      {records.length > 0 && (
+        <>
+          Checked against:
+          {records.map(([name, url]) => (
+            <a key={name} href={url} target="_blank" rel="noopener">
+              {name}
+              <span className="sr-only"> on {p.name} (opens in a new tab)</span>
+            </a>
+          ))}
+        </>
+      )}
+      <span>
+        Last changed <time dateTime={p.updatedAt}>{CHANGED.format(new Date(p.updatedAt))}</time>
+      </span>
     </p>
   );
 }
@@ -385,6 +413,7 @@ export default async function PhilosopherPage({ params }: Props) {
                 {t.content}
               </section>
             ))}
+            <EntryRecord p={p} />
           </div>
           <aside className="rail" aria-label="Ask and explore">
             {!isLiving(p) && (

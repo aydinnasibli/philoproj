@@ -3,13 +3,15 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { lastName } from "@/lib/thinker-names";
 import { eyebrow, ghostButton, smallCaps, solidButton } from "./parts";
 
 /* The home page: one great face made of every philosopher's portrait. Each tile is a portrait, picked
  * for how light or dark it is and washed with the colour of that spot on the face. A lens under the
  * pointer swells the tiles so their faces can be seen. Every few seconds the tiles turn over and set
- * themselves into the next face. Drawn on one canvas. */
+ * themselves into the next face. Until every tile has loaded the face is its plain portrait, which then
+ * turns over into the mosaic. Drawn on one canvas. */
 
 export type MosaicThinker = { slug: string; name: string; avatarUrl: string; hookQuote: string };
 
@@ -32,10 +34,11 @@ const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 
 type Cell = { tile: number; col: string; delay: number };
 
-function loadImage(src: string): Promise<HTMLImageElement | null> {
+function loadImage(src: string, priority: "high" | "low"): Promise<HTMLImageElement | null> {
   return new Promise((resolve) => {
     const im = new Image();
     im.decoding = "async";
+    im.fetchPriority = priority;
     im.onload = () => resolve(im);
     im.onerror = () => resolve(null);
     im.src = src;
@@ -64,6 +67,8 @@ export default function MosaicHome({
   const [fi, setFi] = useState(0);
   const face = faces[fi] ?? faces[0];
   const tiles = thinkers.filter((t) => t.avatarUrl);
+  // In the HTML, so the first portrait is on its way before this script runs.
+  if (faces[0]) preload(img(faces[0].t.avatarUrl, 640), { as: "image", fetchPriority: "high" });
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -125,21 +130,38 @@ export default function MosaicHome({
       }
     };
 
+    // ── The plain portrait, shown while the tiles load ──
+    const target = (f: (typeof faces)[number]) => {
+      const loading = targets.get(f.slug) ?? loadImage(img(f.t.avatarUrl, 640), "high");
+      targets.set(f.slug, loading);
+      return loading;
+    };
+    /** The head-and-shoulders part of a portrait, in its own pixels. */
+    const crop = (im: HTMLImageElement, [bl, bt, bw]: [number, number, number]) => {
+      const w = im.naturalWidth * bw;
+      return { x: im.naturalWidth * bl, y: im.naturalHeight * bt, w, h: Math.min(w * 1.25, im.naturalHeight * (1 - bt)) };
+    };
+    let plain: { im: HTMLImageElement; part: ReturnType<typeof crop>; since: number } | null = null;
+    const showPlain = async () => {
+      const k = index;
+      const im = await target(faces[k]);
+      if (!alive || !im || cur || index !== k) return;
+      size();
+      plain = { im, part: crop(im, faces[k].box), since: performance.now() };
+    };
+
     // ── A face becomes a grid of cells; each takes the portrait closest to its brightness ──
     const grid = async (k: number): Promise<Cell[] | null> => {
       const f = faces[k];
-      if (!targets.has(f.slug)) targets.set(f.slug, loadImage(img(f.t.avatarUrl, 640)));
-      const im = await targets.get(f.slug)!;
+      const im = await target(f);
       if (!im || !cols || !rows) return null;
       const g = document.createElement("canvas");
       g.width = cols;
       g.height = rows;
       const gctx = g.getContext("2d", { willReadFrequently: true });
       if (!gctx) return null;
-      const [bl, bt, bw] = f.box;
-      const sw = im.naturalWidth * bw;
-      const sh = Math.min(sw * 1.25, im.naturalHeight * (1 - bt));
-      gctx.drawImage(im, im.naturalWidth * bl, im.naturalHeight * bt, sw, sh, 0, 0, cols, rows);
+      const part = crop(im, f.box);
+      gctx.drawImage(im, part.x, part.y, part.w, part.h, 0, 0, cols, rows);
       const d = gctx.getImageData(0, 0, cols, rows).data;
       const out: Cell[] = [];
       const cx = cols / 2, cy = rows * 0.4;
@@ -162,10 +184,11 @@ export default function MosaicHome({
       index = (k + faces.length) % faces.length;
       setFi(index);
       window.clearTimeout(timer);
-      if (!ready) return;
+      if (!ready) return void showPlain();
       size();
       const g = await grid(index);
       if (!alive || !g) return;
+      if (cur) plain = null;
       prev = cur;
       cur = g;
       t0 = performance.now();
@@ -173,9 +196,10 @@ export default function MosaicHome({
     };
     pickRef.current = (k: number) => void pick(k);
 
+    void showPlain();
     Promise.all(
       tiles.map(async (t, i) => {
-        const im = await loadImage(img(t.avatarUrl, 96));
+        const im = await loadImage(img(t.avatarUrl, 96), "low");
         if (!im || !actx) return;
         const x = (i % 10) * TW, y = Math.floor(i / 10) * TH;
         // Cover the tile, keeping the top of the picture (where the face usually is).
@@ -205,10 +229,18 @@ export default function MosaicHome({
     };
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
-      if (!cur) return;
+      if (!cur && !plain) return;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
       const ch = cell * 1.25, el = now - t0;
+      if (!cur) {
+        if (!plain) return;
+        const { x, y, w, h } = plain.part;
+        ctx.globalAlpha = reduce ? 1 : clamp((now - plain.since) / 300, 0, 1);
+        ctx.drawImage(plain.im, x, y, w, h, ox, oy, cols * cell - 1, rows * ch - 1);
+        ctx.globalAlpha = 1;
+        return;
+      }
       const R = Math.max(110, cell * 9);
       lensK += ((mx > -1e3 ? 1 : 0) - lensK) * 0.12;
       const near: [number, number][] = [];
@@ -217,12 +249,19 @@ export default function MosaicHome({
         const d = Math.hypot(x + cell / 2 - mx, y + ch / 2 - my);
         if (lensK > 0.02 && d < R) { near.push([k, d]); continue; }
         // Turning over: the old tile folds away, the new one opens.
-        const p = reduce || !prev ? 1 : clamp((el - cur[k].delay) / 420, 0, 1);
+        const p = reduce || !(prev || plain) ? 1 : clamp((el - cur[k].delay) / 420, 0, 1);
         if (p < 0.5 && prev && prev[k]) {
           const s = 1 - p * 2;
           drawTile(prev[k], x, y + (ch * (1 - s)) / 2, cell - 1, ch * s - 1);
+        } else if (p < 0.5 && plain) {
+          const s = 1 - p * 2;
+          const { part } = plain;
+          const pw = part.w / cols, ph = part.h / rows;
+          ctx.globalAlpha = 1;
+          // Untouched cells keep the hairline between them covered, so the portrait stays whole until each one turns.
+          ctx.drawImage(plain.im, part.x + (k % cols) * pw, part.y + Math.floor(k / cols) * ph, pw, ph, x, y + (ch * (1 - s)) / 2, p ? cell - 1 : cell, p ? Math.max(0, ch * s - 1) : ch);
         } else {
-          const s = prev ? (p - 0.5) * 2 : 1;
+          const s = prev || plain ? (p - 0.5) * 2 : 1;
           drawTile(cur[k], x, y + (ch * (1 - s)) / 2, cell - 1, ch * s - 1);
         }
       }
@@ -282,7 +321,7 @@ export default function MosaicHome({
       const i = tileAt(e.clientX - b.left, e.clientY - b.top);
       if (i >= 0 && (e as PointerEvent).pointerType !== "touch") router.push(`/philosophers/${tiles[i].slug}`);
     };
-    const onResize = () => { if (ready) void pick(index); };
+    const onResize = () => { if (ready) void pick(index); else size(); };
     canvas.addEventListener("pointermove", onMove);
     canvas.addEventListener("pointerleave", onLeave);
     canvas.addEventListener("pointerdown", onDown);
@@ -340,15 +379,19 @@ export default function MosaicHome({
 
       {/* Title above, name below, in one column so they can never overlap; where they don't fit, the quote, then
           the description, then the counts give way. */}
-      <div ref={colRef} className="group/col pointer-events-none absolute inset-y-0 left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] flex flex-col justify-between gap-6 pt-[clamp(1.25rem,7vh,5rem)] pb-[clamp(1.25rem,7vh,4rem)] spread:right-auto spread:w-[min(34rem,40vw)]">
+      <div ref={colRef} className="group/col pointer-events-none absolute inset-y-0 left-[clamp(1.25rem,4vw,4rem)] right-[clamp(1.25rem,4vw,4rem)] flex flex-col justify-between gap-6 pt-[clamp(1.25rem,7vh,5rem)] pb-[clamp(1.25rem,7vh,4rem)] not-spread:[@media(max-height:700px)]:py-5 spread:right-auto spread:w-[min(34rem,40vw)]">
         <div ref={headRef}>
+          {/* Short phones give up the brand line (the header has it), then the face buttons, to keep the portrait clear of the text. */}
           {/* The brand line sits inside the h1 so the page's main heading names the site, with no change to the look. */}
           <h1 className="m-0">
-            <span className={`block ${eyebrow}`}>Nousophia</span>
-            <span className="mt-[clamp(0.75rem,1.6vh,1.25rem)] block font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
+            <span className={`block ${eyebrow} not-spread:[@media(max-height:700px)]:sr-only`}>Nousophia</span>
+            <span className="mt-[clamp(0.75rem,1.6vh,1.25rem)] not-spread:[@media(max-height:700px)]:mt-0 block font-serif italic font-medium text-[clamp(2.3rem,min(5vw,9.5vh),5.4rem)] leading-[0.94] tracking-[-0.03em]">
               Every face here is made of all the others
             </span>
           </h1>
+          <p className="spread:hidden group-data-nodesc/col:hidden mt-3 mb-0 max-w-[60ch] text-balance font-serif text-[17px] leading-[1.45] text-zinc-700 dark:text-stone-300">
+            A map of the world’s philosophy: who taught whom, and what they argued about.
+          </p>
           <p className="not-spread:hidden group-data-nodesc/col:hidden mt-5 mb-0 max-w-[34ch] font-serif text-[clamp(17px,1.35vw,21px)] leading-[1.5] text-zinc-700 dark:text-stone-300">
             A map of the world’s philosophy: who taught whom, and what they argued about. This is {call}, set with the
             portraits of {tiles.length} philosophers. Move over the face to look closer.
@@ -380,7 +423,7 @@ export default function MosaicHome({
               Walk the network
             </Link>
           </div>
-          <div className="mt-5 flex gap-1.5" role="group" aria-label="Choose a face">
+          <div className="mt-5 flex gap-1.5 not-spread:[@media(max-height:600px)]:hidden" role="group" aria-label="Choose a face">
             {faces.map((f, i) => (
               <button
                 key={f.slug}

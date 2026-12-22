@@ -1,16 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useState } from "react";
+import { useAuth } from "@clerk/nextjs";
 import type { LibraryBook } from "@/lib/types";
 import { readingTime } from "@/lib/reading-time";
 import { eyebrow, muted, yearLabel } from "@/components/home/parts";
-import { bookProgress, readPlace, subscribePlace, type ReadingPlace } from "@/components/reader/reading-place";
+import { bookId, useReading, type BookState } from "@/components/reader/use-reading";
 import BookCover from "./BookCover";
 import Thumb from "@/components/layout/Thumb";
 
 /*
- * The Library: the books a reader has started ("On your desk"), then every book as a cover, filtered by
+ * The Library: the reader's own shelf (books started, "On your desk"; saved for later; finished), then every book as a cover, filtered by
  * how long the reader has and grouped by era (or in one grid when sorted another way).
  */
 
@@ -64,24 +65,22 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
   const [length, setLength] = useState<LengthKey>("all");
   const [sort, setSort] = useState<Sort>("old");
 
-  // Every book's saved place, as one string so the snapshot stays stable between renders.
-  const raw = useSyncExternalStore(
-    subscribePlace,
-    () => JSON.stringify(books.map((b) => readPlace(b.thinker.slug, b.slug))),
-    () => "[]",
-  );
-  const places = useMemo(() => {
-    const list = JSON.parse(raw) as (ReadingPlace | null)[];
-    return new Map(books.map((b, i) => [b.slug, list[i] ?? null]));
-  }, [raw, books]);
-  const progress = (b: LibraryBook) => bookProgress(places.get(b.slug) ?? null, b.chapterWords, b.startPosition);
+  const reading = useReading(books);
+  const { isSignedIn } = useAuth();
+  const progress = (b: LibraryBook) => reading.get(bookId(b))?.progress ?? 0;
+  const latest = (at: (r: BookState) => number) => (a: LibraryBook, b: LibraryBook) => at(reading.get(bookId(b))!) - at(reading.get(bookId(a))!);
+  const having = (test: (r: BookState) => boolean) => books.filter((b) => reading.has(bookId(b)) && test(reading.get(bookId(b))!));
 
-  const desk = books
-    .filter((b) => {
-      const p = places.get(b.slug);
-      return p && p.position >= 1 && p.position <= b.chapterWords.length && progress(b) < 0.995;
-    })
-    .sort((a, b) => (places.get(b.slug)?.at ?? 0) - (places.get(a.slug)?.at ?? 0));
+  // A finished book opened again goes back on the desk.
+  const desk = having((r) => !!r.place && r.progress < 0.995 && (!r.doneAt || r.place.at > r.doneAt)).sort(latest((r) => r.place!.at));
+  const onDesk = new Set(desk);
+  const finished = having((r) => r.finished).filter((b) => !onDesk.has(b)).sort(latest((r) => r.doneAt || r.place!.at));
+  // Starting a book takes it off "Want to read" without the reader having to. The shelf belongs to an account.
+  const wanted = isSignedIn ? having((r) => r.saved && !r.finished).filter((b) => !onDesk.has(b)).sort(latest((r) => r.savedAt)) : [];
+  const numerals = ["I", "II", "III", "IV"];
+  const deskNumeral = desk.length ? numerals.shift()! : "";
+  const wantedNumeral = wanted.length ? numerals.shift()! : "";
+  const finishedNumeral = finished.length ? numerals.shift()! : "";
 
   const fits = LENGTHS.find((l) => l.key === length)!.fits;
   const shown = books.filter((b) => fits(b.wordCount));
@@ -118,13 +117,13 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
     <>
       {desk.length > 0 && (
         <section aria-labelledby="desk-title" className="mt-[clamp(2.5rem,5vw,4rem)]">
-          <SectionHead numeral="I" title="On your desk" id="desk-title" />
+          <SectionHead numeral={deskNumeral} title="On your desk" id="desk-title" />
           <ul className="m-0 p-0 list-none grid gap-4 grid-cols-[repeat(auto-fill,minmax(min(100%,380px),1fr))]">
             {desk.map((b) => {
-              const p = places.get(b.slug)!;
+              const p = reading.get(bookId(b))!.place!;
               const f = progress(b);
               return (
-                <li key={b.slug} className="min-w-0">
+                <li key={bookId(b)} className="min-w-0">
                   <Link
                     href={`${bookHref(b)}/${p.position}#continue`}
                     className={`grid grid-cols-[88px_minmax(0,1fr)] gap-[18px] p-3.5 rounded-[3px] no-underline bg-stone-50/78 dark:bg-stone-900/78 border border-zinc-950/10 dark:border-stone-100/12 transition-colors duration-200 hover:border-zinc-950/25 dark:hover:border-stone-100/28 ${focusRing}`}
@@ -153,8 +152,22 @@ export default function LibraryCatalogue({ books }: { books: LibraryBook[] }) {
         </section>
       )}
 
+      {wanted.length > 0 && (
+        <section aria-labelledby="wanted-title" className="mt-[clamp(2.5rem,5vw,4rem)]">
+          <SectionHead numeral={wantedNumeral} title="Want to read" id="wanted-title" />
+          <ul className={grid}>{wanted.map(cover)}</ul>
+        </section>
+      )}
+
+      {finished.length > 0 && (
+        <section aria-labelledby="finished-title" className="mt-[clamp(2.5rem,5vw,4rem)]">
+          <SectionHead numeral={finishedNumeral} title="Finished" id="finished-title" />
+          <ul className={grid}>{finished.map(cover)}</ul>
+        </section>
+      )}
+
       <section aria-labelledby="catalogue-title" className="mt-[clamp(3rem,6vw,5rem)]">
-        <SectionHead numeral={desk.length > 0 ? "II" : "I"} title="The catalogue" id="catalogue-title" />
+        <SectionHead numeral={numerals[0]} title="The catalogue" id="catalogue-title" />
         <div className="flex flex-wrap items-center gap-x-7 gap-y-1 border-b border-zinc-950/9 dark:border-stone-100/10">
           <span id="length-label" className="font-serif italic text-[1.15rem] text-zinc-700 dark:text-stone-300 mr-1">
             How long do you have?

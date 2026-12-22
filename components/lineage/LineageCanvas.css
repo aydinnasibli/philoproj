@@ -26,6 +26,10 @@
 .dark [data-node][data-hovered] [data-lc-title],
 .dark [data-node][data-selected] [data-lc-title] { color: var(--color-stone-100); }
 
+/* "My map": thinkers not on the reader's map step back until pointed at. */
+[data-not-mine]                              { opacity: 0.18; }
+[data-not-mine]:is(:hover, :focus-visible)  { opacity: 1; }
+
 /* ── Inheritance lines ── solid when the parent school was still alive, dotted when it was taken up later */
 [data-edge] {
   fill: none;

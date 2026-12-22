@@ -53,7 +53,7 @@ export default function CookieConsent() {
       aria-label="Cookie consent"
       className="fixed inset-x-3 z-[60] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-4 md:left-auto md:right-4 md:flex md:max-w-[34rem] md:items-center md:gap-4 md:py-2.5 md:pr-2.5 md:pl-4 bg-stone-50 dark:bg-stone-900 border border-zinc-950/10 dark:border-stone-100/10 shadow-lg rounded-sm p-4"
     >
-      <p className="font-sans text-sm leading-relaxed md:leading-snug md:text-[13px] text-zinc-800 dark:text-stone-300 m-0">
+      <p className="font-sans text-[13px] leading-snug text-zinc-800 dark:text-stone-300 m-0">
         May we use analytics cookies? They tell us which pages are read and let us replay visits to fix what
         breaks. Your notes and dialogues are never recorded, and the site works the same if you decline.{" "}
         <Link href="/privacy#analytics" className="underline underline-offset-2">Privacy policy</Link>

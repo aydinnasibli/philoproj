@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, X } from "lucide-react";
 import type { InfluenceLink, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import { MyMapButton, MyMapStatus, useMyMap } from "@/components/map-panel/MyMap";
 import MapPanel from "@/components/map-panel/MapPanel";
 import { useIsMobile } from "@/lib/hooks/useIsMobile";
 import { lastName, shortName } from "@/lib/thinker-names";
@@ -30,6 +31,9 @@ const EASE_MS = 140;
 const RIBBON_ALPHA: Record<Strength, number> = { strong: 0.5, medium: 0.36, weak: 0.24 };
 /** A ribbon's width where it leaves the thinker in front, in px; it narrows to a point. */
 const RIBBON_WIDTH: Record<Strength, number> = { strong: 3.6, medium: 2.6, weak: 1.8 };
+/** With "My map" on, how much of a thinker who is not on it still shows; more for the one in front. */
+const NOT_MINE = 0.16;
+const NOT_MINE_FRONT = 0.45;
 const RIBBON_STEPS = 44;
 const LINK_GROW_MS = 650;
 /** How far a ribbon to a thinker who has faded out or left the screen reaches, in px. */
@@ -119,6 +123,8 @@ const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v
 type Engine = {
   travelTo: (i: number, instant?: boolean) => void;
   travelBy: (d: number) => void;
+  /** Something it draws from has changed. */
+  redraw: () => void;
 };
 
 export default function SpiralNetwork({ nodes, schools }: Props) {
@@ -133,6 +139,13 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
   const railRef = useRef<HTMLDivElement>(null);
   const engine = useRef<Engine | null>(null);
   const panelOpenRef = useRef(false);
+
+  const map = useMyMap(nodes);
+  const mineRef = useRef(map.mine);
+  useEffect(() => {
+    mineRef.current = map.mine;
+    engine.current?.redraw();
+  }, [map.mine]);
 
   const [front, setFront] = useState(N - 1);
   const [selected, setSelected] = useState<string | null>(null);
@@ -335,6 +348,8 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       const focus = hover >= 0 ? hover : f;
       const related = new Set<number>([focus, ...links[focus].map((l) => l.to)]);
       const dimOthers = hover >= 0;
+      const mine = mineRef.current;
+      const own = (i: number) => (!mine || mine.has(nodes[i].slug) ? 1 : i === f ? NOT_MINE_FRONT : NOT_MINE);
 
       // The focus's connections, as ribbons of ink. Each leaves the portrait's rim at its own spot,
       // hair-thin, then those to older thinkers draw together toward the centre and fan out again,
@@ -408,6 +423,9 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         if (x < -80 || y < -80 || x > W + 80 || y > H + 80) continue;
         const near = related.has(i);
         if (dimOthers && !near) a *= 0.28;
+        // The paper behind a thinker keeps its strength, so the thread never runs through a faint face.
+        const ground = a;
+        a *= own(i);
         ctx.globalAlpha = a;
         if (m < 1.6) {
           ctx.fillStyle = ink;
@@ -417,10 +435,12 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
           ctx.fill();
           continue;
         }
+        ctx.globalAlpha = ground;
         ctx.fillStyle = paper;
         ctx.beginPath();
         ctx.arc(x, y, m + 1.5, 0, Math.PI * 2);
         ctx.fill();
+        ctx.globalAlpha = a;
         const face = faces[i];
         if (face) {
           ctx.save();
@@ -465,6 +485,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         const fs = phi * rho;
         const near = related.has(i);
         if (fs < (near ? 7.5 : 10.5)) continue;
+        a *= own(i);
         if (dimOthers && !near) a *= 0.28;
         const ang = Math.atan2(py[i] - cy, px[i] - cx);
         const left = Math.cos(ang) < 0;
@@ -540,7 +561,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       dirty = true;
     };
     const travelBy = (d: number) => travelTo(target + d);
-    engine.current = { travelTo, travelBy };
+    engine.current = { travelTo, travelBy, redraw: () => { dirty = true; } };
 
     // ── Input ──
     const firstMove = () => setMoved(true);
@@ -751,7 +772,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         {/* On phones "Back to today" takes the intro's place, so the intro yields whenever it shows,
             not only once you have scrolled: a link straight to a thinker shows both at once. */}
         <p
-          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"} ${atToday ? "" : "max-md:opacity-0"}`}
+          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"} ${atToday ? "" : "max-md:opacity-0"} ${map.status === "off" ? "" : "max-md:hidden"}`}
         >
           <span className="touch:hidden">Scroll</span><span className="hidden touch:inline">Swipe</span> to travel back through all {N} thinkers, newest first. Choose anyone to read about them.
         </p>
@@ -764,6 +785,11 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
             Back to today
           </button>
         )}
+        </div>
+        <div className="mt-3 flex flex-col items-start gap-2">
+          <MyMapButton map={map} className="pointer-events-auto h-11 px-4 text-[13px]" />
+          {/* On phones it takes the intro's place as plain text: a card would cover the spiral or the caption. */}
+          <MyMapStatus map={map} className="pointer-events-auto max-md:border-0 max-md:bg-transparent max-md:p-0 max-md:shadow-none dark:max-md:bg-transparent" />
         </div>
       </div>
 

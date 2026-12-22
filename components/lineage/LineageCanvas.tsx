@@ -6,6 +6,7 @@ import { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo, typ
 import dynamic from "next/dynamic";
 import { BookOpen, ChevronLeft, ChevronRight, Sparkle, Split } from "lucide-react";
 import type { EraBand, LineageNode, SchoolWithPhilosophers } from "@/lib/types";
+import { MyMapButton, MyMapStatus, useMyMap } from "@/components/map-panel/MyMap";
 import MapPanel, { MAP_PANEL_W } from "@/components/map-panel/MapPanel";
 import ReadingOrderPanel from "./ReadingOrderPanel";
 import { getViewedPhilosopherIds } from "@/app/progress/actions";
@@ -256,6 +257,7 @@ export default function LineageCanvas({ schools, nodes, eras }: Props) {
   const [viewed,         setViewed]         = useState<Set<string> | null>(null);
   const [compareA,       setCompareA]       = useState<string | null>(null);
   const [compareB,       setCompareB]       = useState<string | null>(null);
+  const map = useMyMap(nodes);
   const [showQuiz,       setShowQuiz]       = useState(false);
   const [draggingNodeId, setDraggingNodeId] = useState<string | null>(null);
   const [measureTick,    setMeasureTick]    = useState(0);
@@ -740,6 +742,7 @@ export default function LineageCanvas({ schools, nodes, eras }: Props) {
       isMarked = compareA === schoolId || compareB === schoolId;
       isDimmed = (compareA !== null || compareB !== null) && !isMarked;
     }
+    if (map.mine && !isMarked && !schoolMap.get(schoolId)?.philosophers.some((p) => map.mine!.has(p.slug))) isDimmed = true;
     return { isDimmed, isMarked };
   };
 
@@ -1047,6 +1050,7 @@ export default function LineageCanvas({ schools, nodes, eras }: Props) {
                   aria-label={`${b.name}${b.years ? `, ${b.years}` : ""}`}
                   style={{ left: b.dx - 11 }}
                   className="group/bead absolute -top-[11px] w-[22px] h-[22px] rounded-full ring-2 ring-stone-100 dark:ring-stone-900 bg-zinc-800 dark:bg-stone-700 grid place-items-center font-serif italic text-[11px] text-stone-50 cursor-pointer transition-transform duration-200 hover:scale-[1.35] hover:z-40 focus-visible:scale-[1.35] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-600"
+                  data-not-mine={map.mine && !map.mine.has(b.slug) ? "" : undefined}
                 >
                   <span className="absolute inset-0 rounded-full overflow-hidden grid place-items-center">
                     {b.avatarUrl
@@ -1093,6 +1097,10 @@ export default function LineageCanvas({ schools, nodes, eras }: Props) {
           <Sparkle size={15} strokeWidth={1.6} aria-hidden="true" />
           Find my school
         </button>
+        <div className="relative">
+          <MyMapButton map={map} className="touch-target h-11 px-[18px] text-[12.5px] tracking-[0.04em]" labelClass="max-lg:sr-only" />
+          {!showRibbon && <MyMapStatus map={map} className="absolute left-0 top-full mt-2 max-lg:left-auto max-lg:right-0" />}
+        </div>
       </div>
 
       {/* Mode ribbon: what to click next */}

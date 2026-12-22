@@ -50,6 +50,13 @@
       "when": 1797853092656,
       "tag": "0006_pale_red_ghost",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797948019991,
+      "tag": "0007_reader_sync",
+      "breakpoints": true
     }
   ]
 }

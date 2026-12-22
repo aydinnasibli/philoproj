@@ -52,6 +52,8 @@ export type ImportantWork = { title: string; year: number; synopsis: string; exc
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
 export type Marginalium = { id: string; text: string; createdAt: number };
 export type CustomTag = { name: string; color: string };
+/** How the reader likes a book set. The app checks the values when it reads them (see reading-place.ts). */
+export type ReaderSettings = Record<string, string | number>;
 
 /* ══════════════════════════════════════════════════════════════════════
    Content (managed in /admin)
@@ -315,7 +317,56 @@ export const userPrefs = pgTable("user_prefs", {
   flatCards: boolean().notNull().default(false),
   wcGoal: integer().notNull().default(200),
   customTags: jsonb().$type<CustomTag[]>().notNull().default([]),
+  reader: jsonb().$type<ReaderSettings>(),
+  readerAt: timestamp({ withTimezone: true }),
 });
+
+/**
+ * One reader and one book: where they stopped, the chapters read, and its place on their shelf. The book is
+ * named by slugs, not a foreign key, so a content push that rewrites a book never takes the reading with it.
+ * Each group of columns carries its own time, so two devices merge without undoing each other.
+ */
+export const readerBooks = pgTable(
+  "reader_books",
+  {
+    userId: text().notNull(),
+    thinker: text().notNull(),
+    book: text().notNull(),
+    /** 0 while the book is only on the shelf. */
+    position: integer().notNull().default(0),
+    chapterTitle: text().notNull().default(""),
+    progress: real().notNull().default(0),
+    placeAt: timestamp({ withTimezone: true }),
+    chaptersRead: jsonb().$type<number[]>().notNull().default([]),
+    /** On the "Want to read" shelf. */
+    saved: boolean().notNull().default(false),
+    savedAt: timestamp({ withTimezone: true }),
+    finishedAt: timestamp({ withTimezone: true }),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.thinker, t.book] })],
+);
+
+export const readerHighlights = pgTable(
+  "reader_highlights",
+  {
+    userId: text().notNull(),
+    /** Made in the browser from where the highlight is and when it was made. */
+    id: text().notNull(),
+    thinker: text().notNull(),
+    book: text().notNull(),
+    position: integer().notNull(),
+    block: integer().notNull(),
+    rangeStart: integer().notNull(),
+    rangeEnd: integer().notNull(),
+    /** Emptied when the highlight is removed. */
+    text: text().notNull(),
+    note: boolean().notNull().default(false),
+    createdAt: createdAt(),
+    /** Kept as a marker, so another device drops the highlight instead of sending it back. */
+    deletedAt: timestamp({ withTimezone: true }),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.id] })],
+);
 
 export const conversations = pgTable(
   "conversations",

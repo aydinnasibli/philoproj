@@ -1,7 +1,7 @@
 "use server";
 
 import { clerkClient } from "@clerk/nextjs/server";
-import { asc, eq, inArray } from "drizzle-orm";
+import { and, asc, eq, inArray, isNull } from "drizzle-orm";
 import { db, t } from "@/db";
 import { checkRateLimit } from "@/lib/rateLimit";
 import { requireUser } from "@/lib/server-utils";
@@ -19,7 +19,7 @@ export async function exportMyData(): Promise<{ ok: true; json: string } | { ok:
     return { ok: false, error: "Too many downloads. Try again in an hour." };
   }
 
-  const [account, notes, prefs, conversations, views, steps, paths] = await Promise.all([
+  const [account, notes, prefs, conversations, views, steps, paths, books, highlights] = await Promise.all([
     db.select().from(t.users).where(eq(t.users.id, userId)),
     db.select().from(t.notes).where(eq(t.notes.userId, userId)).orderBy(asc(t.notes.createdAt)),
     db.select().from(t.userPrefs).where(eq(t.userPrefs.userId, userId)),
@@ -35,6 +35,12 @@ export async function exportMyData(): Promise<{ ok: true; json: string } | { ok:
       .from(t.pathCompletions)
       .innerJoin(t.learningPaths, eq(t.learningPaths.id, t.pathCompletions.pathId))
       .where(eq(t.pathCompletions.userId, userId)),
+    db.select().from(t.readerBooks).where(eq(t.readerBooks.userId, userId)),
+    db
+      .select()
+      .from(t.readerHighlights)
+      .where(and(eq(t.readerHighlights.userId, userId), isNull(t.readerHighlights.deletedAt)))
+      .orderBy(asc(t.readerHighlights.createdAt)),
   ]);
 
   const messages = conversations.length
@@ -57,6 +63,8 @@ export async function exportMyData(): Promise<{ ok: true; json: string } | { ok:
     thinkersOpened: views,
     pathStepsCompleted: steps,
     pathsCompleted: paths,
+    books,
+    highlights,
   };
   return { ok: true, json: JSON.stringify(data, null, 2) };
 }

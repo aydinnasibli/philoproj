@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage kicker="Privacy" title="Privacy policy" updated="2026-12-21">
+    <LegalPage kicker="Privacy" title="Privacy policy" updated="2026-12-22">
       <p>
         Nousophia is a map of the world&rsquo;s philosophy that you can read without an account. This page says what
         we collect, why, who else handles it, and how to have it removed. If anything here is unclear, write to <Mail />.
@@ -27,7 +27,8 @@ export default function PrivacyPage() {
         You can browse every thinker, school, path and book without signing in. While you do, this browser keeps a few
         things in its own storage, and they never reach our servers: where you left off in each book, your highlights
         and reading settings, the thinkers you opened recently, and whether you have seen the introduction. Clearing
-        your browser&rsquo;s site data removes them.
+        your browser&rsquo;s site data removes them. If you later sign in, the books, highlights, settings and thinkers
+        kept in that browser are added to your account.
       </p>
 
       <h2 id="analytics">Analytics and cookies</h2>
@@ -68,6 +69,10 @@ export default function PrivacyPage() {
       <p>With an account, we also store, linked to it:</p>
       <ul>
         <li>the notes you write and how you tag and file them, and your notes settings;</li>
+        <li>
+          where you are in each book, the chapters and books you have finished, the passages you highlight, the books you
+          save for later and your reading settings, so they are the same on all your devices;
+        </li>
         <li>which thinkers you have opened and how often, so the site can show your progress;</li>
         <li>the steps and paths you have completed;</li>
         <li>your conversations in the dialogue (see below).</li>
@@ -87,7 +92,7 @@ export default function PrivacyPage() {
       <p>We rely on these services. Each handles data only to provide its part of the site:</p>
       <ul>
         <li><strong>Vercel</strong> hosts the site; its servers see requests, including your IP address, and keep short logs.</li>
-        <li><strong>Neon</strong> hosts our database: your account copy, notes, progress and conversations.</li>
+        <li><strong>Neon</strong> hosts our database: your account copy, notes, highlights, progress and conversations.</li>
         <li><strong>Clerk</strong> runs sign-in and accounts.</li>
         <li><strong>OpenAI</strong> writes the replies in the dialogue.</li>
         <li><strong>PostHog</strong> provides analytics and error reports.</li>
@@ -100,8 +105,8 @@ export default function PrivacyPage() {
 
       <h2>How long we keep it</h2>
       <p>
-        We keep your account data, notes, progress and conversations for as long as you have an account. Deleting a
-        note deletes it. When your account is deleted, everything linked to it is deleted from our database as well.
+        We keep your account data, notes, highlights, progress and conversations for as long as you have an account.
+        Deleting a note or a highlight deletes its text. When your account is deleted, everything linked to it is deleted from our database as well.
         Analytics data is kept by PostHog under its own retention limits.
       </p>
 
