@@ -7,7 +7,7 @@
   "deathYear": -490,
   "circa": "both",
   "coreBranch": "Mathematics",
-  "hookQuote": "Stop! don’t hit it! It is the soul of a friend! I knew it when I heard its voice.",
+  "hookQuote": "Stop! don’t beat it! For it is the soul of a friend that I recognised when I heard its voice.",
   "shortSummary": "Pythagoras of Samos founded a community at Croton in southern Italy around 530 BC that joined a strict way of life with teaching on the soul’s rebirth. His followers made number the key to the cosmos, though how much of that was his own is uncertain.",
   "avatarUrl": "/media/portraits/pythagoras-7543SiSWs0AKsmIS8CEe8mpOP8mLqZ.jpg",
   "portraitCredit": {
@@ -23,15 +23,18 @@
   "influenced": [
     {
       "thinker": "empedocles",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Empedocles took over the belief, taught by Pythagoras and his followers in southern Italy, that souls pass from one living body to another, and built on it his own story of exiled spirits reborn as humans, animals and plants."
     },
     {
       "thinker": "parmenides",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "A late report says that Ameinias, a Pythagorean, turned Parmenides to the philosophical life, which would make the link one through Pythagoras’ followers. Little in Parmenides’ own poem is clearly Pythagorean."
     },
     {
       "thinker": "plato",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Plato names Pythagoras once, as the founder of a way of life. Pythagorean teaching reached him mainly through later followers such as Philolaus, whose principles of limit and the unlimited he reworked in the Philebus."
     }
   ],
   "keyTakeaways": [
@@ -48,7 +51,7 @@
     "Pythagoras was born on the island of Samos, off the coast of Ionia, about 570 BC; Heraclitus names his father as Mnesarchus, whom later writers call a gem-engraver. He wrote nothing, and the full biographies we have, by Diogenes Laertius, Porphyry and Iamblichus, were written seven or eight centuries after his death and portray a semi-divine sage. The earliest evidence is a handful of remarks by near-contemporaries: Xenophanes mocked him, Heraclitus named him among those whose great learning had not taught them understanding, Empedocles praised his knowledge, and Herodotus mentioned him in passing. Because his followers credited their own ideas to the master, what Pythagoras himself taught is one of the hardest questions in ancient philosophy.",
     "Later writers say he studied with Pherecydes of Syros and travelled to Egypt and Babylon; none of this can be checked. According to the early biographical tradition he left Samos at about the age of forty, when the tyranny of Polycrates, who seized power around 535 BC, became unbearable. Around 530 BC he settled at Croton, a Greek city in the south of Italy, where he soon won a large following. He and his associates came to hold great political influence in Croton and in neighbouring cities.",
     "His followers formed a society bound by a way of life. Some of its rules were moral, others ritual taboos handed down as akousmata, ‘things heard’: not to stir the fire with a sword, not to wear the image of a god on a ring, not to eat beans, a rule Aristotle attributes to Pythagoras himself though Aristoxenus denied it. The historian Timaeus said that Pythagoras was the first to declare that friends hold their property in common, and later writers describe novices keeping years of silence. Plato, who names him only once, says that Pythagoras established a way of life and was ‘so greatly beloved for his wisdom’ that his followers were still celebrated in Plato’s own day.",
-    "At the centre of the teaching was the soul. According to Aristotle’s pupil Dicaearchus, the doctrines best known to everyone were that the soul is immortal and that it passes into other kinds of living things. Xenophanes’ satire is the earliest evidence: seeing a dog being beaten, Pythagoras is said to have cried, ‘Stop! don’t hit it! It is the soul of a friend! I knew it when I heard its voice.’ Heraclides of Pontus later told that Pythagoras remembered earlier lives, among them that of Euphorbus, a Trojan wounded by Menelaus. Wonder-stories gathered round him early. Aristotle, in a lost work on the Pythagoreans, reported tales that he had a golden thigh, that a river greeted him and that he was seen in Metapontum and Croton at the same hour; Iamblichus adds that he showed the golden thigh to Abaris, a priest of the Hyperborean Apollo.",
+    "At the centre of the teaching was the soul. According to Aristotle’s pupil Dicaearchus, the doctrines best known to everyone were that the soul is immortal and that it passes into other kinds of living things. Xenophanes’ satire is the earliest evidence: seeing a dog being beaten, Pythagoras is said to have cried, ‘Stop! don’t beat it! For it is the soul of a friend that I recognised when I heard its voice.’ Heraclides of Pontus later told that Pythagoras remembered earlier lives, among them that of Euphorbus, a Trojan wounded by Menelaus. Wonder-stories gathered round him early. Aristotle, in a lost work on the Pythagoreans, reported tales that he had a golden thigh, that a river greeted him and that he was seen in Metapontum and Croton at the same hour; Iamblichus adds that he showed the golden thigh to Abaris, a priest of the Hyperborean Apollo.",
     "Pythagoras is most famous for mathematics, but here the evidence is weakest. The theorem about right-angled triangles that bears his name was known in Babylon more than a thousand years earlier, the link with Pythagoras rests on late sources, and there is no early evidence that he proved it. The discovery that the main musical concords correspond to simple ratios of whole numbers — 2:1 for the octave, 3:2 for the fifth, 4:3 for the fourth — is Pythagorean, but the tale of Pythagoras hearing it in the hammers of a smithy is a later legend, and the ratios are first securely attested in Philolaus. What Pythagoras himself seems to have done is to give numbers a religious and cosmic meaning, as in the saying that the oracle at Delphi is the tetractys, the numbers one to four that add up to ten, linked with the music the Sirens sing.",
     "Aristotle never claims to know Pythagoras’ own views. He writes instead of the ‘so-called Pythagoreans’ of the fifth century, who were ‘led to suppose that the principles of mathematics are the principles of all things’ and that the whole heaven is harmony and number — a doctrine that belongs to Philolaus and his contemporaries more than to the founder. The society’s power provoked a reaction. Around 510 BC Cylon, a wealthy citizen of Croton whom Pythagoras had refused to admit, turned the city against him and his followers, and Pythagoras withdrew to Metapontum, where he died, by the usual reckoning around 490 BC; later writers tell several conflicting stories of his death. In the middle of the fifth century Pythagorean meeting places across southern Italy were attacked and burned, and the survivors scattered to mainland Greece.",
     "Through Philolaus and Archytas of Tarentum, Plato’s friend, Pythagorean ideas reached Plato, whose myths of the soul in the Phaedo, Gorgias and Republic and whose mathematical cosmology in the Timaeus owe much to them. From the first century BC the Neopythagoreans, and after them the Neoplatonists Porphyry and Iamblichus, made Pythagoras the founder of all true philosophy, and texts such as the Golden Verses circulated under his name. The conviction that the world has a mathematical order kept his name alive in the scientific revolution: Copernicus cited the Pythagorean Philolaus as holding that the earth moves, and Kepler sought musical ratios in the motions of the planets in his Harmony of the World (1619)."
@@ -81,6 +84,43 @@
       "synopsis": "Written by the Neoplatonist Iamblichus, who died about AD 325, it presents Pythagoras as a divine teacher and gathers the fullest set of stories about him, from the golden thigh to the discovery of musical ratios in a smithy, alongside older material on the society’s rules.",
       "excerpt": "The report, also, is very much disseminated, that he showed his golden thigh to the Hyperborean Abaris, who said that he resembled the Apollo among the Hyperboreans, and of whom Abaris was the priest; and that he did this in order that Abaris might apprehend this to be true, and that he was not deceived in his opinion.",
       "url": "https://www.gutenberg.org/ebooks/63300"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life at Samos and Croton, and that he wrote nothing",
+      "citation": "Carl Huffman, ‘Pythagoras’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "supports": "The joke about the beaten dog and a friend’s soul",
+      "citation": "Xenophanes, fragment 7, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "Plato remembered him as the founder of a way of life",
+      "citation": "Carl Huffman, ‘Pythagoras’, Stanford Encyclopedia of Philosophy, section 4.3, citing Plato, Republic 600a",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "supports": "The Pythagoreans took the principles of mathematics as those of all things",
+      "citation": "Aristotle, Metaphysics, Book I, chapter 5, 985b, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+    },
+    {
+      "supports": "The smithy story about musical ratios is a legend",
+      "citation": "Carl Huffman, ‘Pythagoras’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "supports": "He probably did not prove the theorem that bears his name",
+      "citation": "Carl Huffman, ‘Pythagoras’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
+    },
+    {
+      "supports": "The golden thigh, and being seen in two cities at once",
+      "citation": "Carl Huffman, ‘Pythagoras’, Stanford Encyclopedia of Philosophy, section 4.2, reporting Aristotle",
+      "url": "https://plato.stanford.edu/entries/pythagoras/"
     }
   ]
 }

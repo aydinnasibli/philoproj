@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "marx",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Marx accepted Feuerbach’s claim that people made God in their own image and so lost touch with their own powers. He objected that Feuerbach never explained why: for Marx religious alienation answers to alienation in material life and ends only when that does."
     }
   ],
   "keyTakeaways": [
@@ -84,6 +85,52 @@
       "title": "Lectures on the Essence of Religion",
       "year": 1851,
       "synopsis": "Thirty lectures given in Heidelberg town hall in 1848–49, his fullest statement of the later view that religion arises from dependence on nature and from human wishes, and that its study should turn people from the hereafter to this world."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His theological studies at Heidelberg and the turn to Hegel’s school",
+      "citation": "Todd Gooch, ‘Ludwig Andreas Feuerbach’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    },
+    {
+      "supports": "The opening quotation about religion as a dream",
+      "citation": "The Essence of Christianity, Preface to the Second Edition",
+      "text": "essence-of-christianity",
+      "chapter": 1
+    },
+    {
+      "supports": "The true sense of theology is anthropology",
+      "citation": "The Essence of Christianity, Preface to the Second Edition",
+      "text": "essence-of-christianity",
+      "chapter": 1
+    },
+    {
+      "supports": "What sets humans apart is consciousness of their own species",
+      "citation": "The Essence of Christianity, chapter 1, section 1",
+      "text": "essence-of-christianity",
+      "chapter": 2
+    },
+    {
+      "supports": "The more is given to God, the poorer human beings become",
+      "citation": "The Essence of Christianity, chapter 1, section 2",
+      "text": "essence-of-christianity",
+      "chapter": 3
+    },
+    {
+      "supports": "Hegel’s philosophy repeats the alienation found in theology",
+      "citation": "Todd Gooch, ‘Ludwig Andreas Feuerbach’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    },
+    {
+      "supports": "His later view that religion grows from dependence on nature",
+      "citation": "Todd Gooch, ‘Ludwig Andreas Feuerbach’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    },
+    {
+      "supports": "His first book ended his hopes of an academic career",
+      "citation": "Todd Gooch, ‘Ludwig Andreas Feuerbach’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
     }
   ]
 }

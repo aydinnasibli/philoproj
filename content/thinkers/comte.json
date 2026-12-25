@@ -22,11 +22,14 @@
   "influenced": [
     {
       "thinker": "brentano",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Brentano examined Comte’s scheme of historical stages and rejected its single line of advance: philosophy, he held, goes through repeated cycles of progress and decline, and modern philosophy did not need a theological and a metaphysical phase before becoming scientific."
     },
     {
       "thinker": "mill",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mill took from Comte a method for studying history and society: draw generalisations from the record first, then test them against known general principles. He had largely worked out his own theory of induction before reading Comte’s Course."
     }
   ],
   "keyTakeaways": [
@@ -86,6 +89,52 @@
       "synopsis": "A short exposition of the Religion of Humanity, written as a dialogue between a priest of Humanity and a woman. Richard Congreve’s English translation appeared in 1858.",
       "url": "https://archive.org/details/catechismofposit00comt",
       "excerpt": "In the name of the Past and of the Future, the servants of Humanity — both its philosophical and its practical servants — come forward to claim as their due the general direction of this world. Their object is to constitute at length a real Providence in all departments, — moral, intellectual, and material. Consequently they exclude once for all from political supremacy all the different servants of God — Catholic, Protestant, or Deist — as being at once behind-hand and a cause of disturbance."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Montpellier in 1798 and his time at the École Polytechnique",
+      "citation": "Michel Bourdeau, ‘Auguste Comte’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+      "supports": "The opening quotation about love, order and progress",
+      "citation": "A General View of Positivism, chapter 6",
+      "text": "general-view-of-positivism",
+      "chapter": 16
+    },
+    {
+      "supports": "The law of three stages",
+      "citation": "A General View of Positivism, chapter 1",
+      "text": "general-view-of-positivism",
+      "chapter": 4
+    },
+    {
+      "supports": "Positive knowledge looks for laws, not first causes",
+      "citation": "A General View of Positivism, chapter 1",
+      "text": "general-view-of-positivism",
+      "chapter": 4
+    },
+    {
+      "supports": "Each science depends on the one before it but cannot be reduced to it",
+      "citation": "Michel Bourdeau, ‘Auguste Comte’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+      "supports": "Humanity as the object of the new religion",
+      "citation": "A General View of Positivism, chapter 6",
+      "text": "general-view-of-positivism",
+      "chapter": 16
+    },
+    {
+      "supports": "He coined the words ‘sociology’ and ‘altruism’",
+      "citation": "Michel Bourdeau, ‘Auguste Comte’, Stanford Encyclopedia of Philosophy, section 5.4",
+      "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+      "supports": "The mind cannot observe itself in the act of thinking",
+      "citation": "Eric Schwitzgebel, ‘Introspection’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/introspection/"
     }
   ]
 }

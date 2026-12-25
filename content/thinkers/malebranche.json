@@ -22,23 +22,28 @@
   "influenced": [
     {
       "thinker": "berkeley",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Berkeley shared Malebranche’s view that bodies have no causal power and that events in nature are only occasions or signs for what God does. He differed in denying that matter exists at all, and in letting human minds act for themselves."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume’s Treatise cites Malebranche’s chapter on causes and agrees that we never perceive power in bodies. Malebranche concluded that God does everything; Hume replied that we have no idea of power in God either, and traced it to habit."
     },
     {
       "thinker": "leibniz",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Leibniz agreed with Malebranche that created things do not strictly act on one another. He objected that calling on God to produce every effect means a perpetual miracle, and proposed instead a harmony arranged from the start."
     },
     {
       "thinker": "mary-astell",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Astell debated Malebranche’s ideas in letters with his English follower John Norris, objecting that if God causes every sensation, material things are created for nothing. She still urged women to read Malebranche in place of idle novels."
     },
     {
       "thinker": "rousseau",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Rousseau read Malebranche as a young man. The historian Patrick Riley argues that the ‘general will’ began as a theological idea, used by Malebranche for the way God acts through general laws, before Rousseau gave it to the citizens of a state."
     }
   ],
   "keyTakeaways": [
@@ -91,6 +96,48 @@
       "title": "Dialogue between a Christian Philosopher and a Chinese Philosopher on the Existence and Nature of God",
       "year": 1708,
       "synopsis": "Written with the support of the apostolic vicar in China, it sets his conception of God as infinite being against Chinese philosophical ideas as reported by missionaries."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, the Oratory, his reading of Descartes and the quarrel with Arnauld",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
+    },
+    {
+      "supports": "‘We see all things in God’",
+      "citation": "The Search after Truth, Book III, Part 2, chapter 6, translated by T. Taylor (second edition, 1700)",
+      "url": "https://archive.org/details/fathermalebranch00male"
+    },
+    {
+      "supports": "We see bodies through ideas that exist in God, since our own minds are finite",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
+    },
+    {
+      "supports": "A true cause has a necessary connection with its effect, and only God’s will has one",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
+    },
+    {
+      "supports": "Creatures are only occasional causes",
+      "citation": "Sukjae Lee, ‘Occasionalism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/occasionalism/"
+    },
+    {
+      "supports": "Evils follow from the simple laws by which God acts",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
+    },
+    {
+      "supports": "We know our own soul only confusedly, not through a clear idea",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
+    },
+    {
+      "supports": "Virtue is the love of an unchanging order in God",
+      "citation": "Tad Schmaltz, ‘Nicolas Malebranche’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/malebranche/"
     }
   ]
 }

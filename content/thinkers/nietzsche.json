@@ -26,27 +26,33 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Adorno took from Nietzsche the view that reason works as a tool for dominating nature and other people. Against Nietzsche he argued that this comes from social conditions that could be changed, not from human nature."
     },
     {
       "thinker": "camus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In the early essays of Nuptials, Camus follows Nietzsche’s reading of the myth of Pandora’s box: hope is no comfort but a harm, because hoping for a life after death leads people to undervalue the life they have."
     },
     {
       "thinker": "derrida",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Derrida disputed Heidegger’s verdict that Nietzsche still belonged to the ‘metaphysics of presence’. For Nietzsche, Derrida argued, reading and writing were ‘originary’ activities, which places him at the closure of that tradition."
     },
     {
       "thinker": "foucault",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Foucault chose the word ‘genealogy’ for his historical method with Nietzsche’s genealogy of morals in mind. It traces ways of thinking back to tangled and unglamorous beginnings, and so shows that they arose by chance, not by rational necessity."
     },
     {
       "thinker": "heidegger",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Heidegger read Nietzsche’s will to power and eternal recurrence as the clearest statement of the technological age, in which everything we meet appears as something to be rearranged and put to new uses."
     },
     {
       "thinker": "jaspers",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Jaspers took from Nietzsche the habit of reading philosophical claims as signs of an underlying cast of mind, not as statements to be proved, and with it a distrust of any claim to possess absolute truth."
     },
     {
       "thinker": "sartre",
@@ -54,11 +60,13 @@
     },
     {
       "thinker": "nishitani-keiji",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nishitani held that modern people must listen to Nietzsche’s madman and stop running from the experience of nihilism. Whether the God who has died can be reborn as ‘absolute nothingness’ is, for him, still an open question."
     },
     {
       "thinker": "watsuji-tetsuro",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Watsuji wrote his first graduation thesis on Nietzsche. The philosophy faculty, hostile to work on a ‘poet-philosopher’, turned it down, so he had to write another, on Schopenhauer."
     }
   ],
   "keyTakeaways": [
@@ -160,6 +168,55 @@
       "excerpt": "As it is my intention within a very short time to confront my fellow-men with the very greatest demand that has ever yet been made upon them, it seems to me above all necessary to declare here who and what I am. As a matter of fact, this ought to be pretty well known already, for I have not \"held my tongue\" about myself. But the disparity which obtains between the greatness of my task and the smallness of my contemporaries, is revealed by the fact that people have neither heard me nor yet seen me.",
       "url": "https://www.gutenberg.org/ebooks/52190",
       "text": "ecce-homo"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 1844 and childhood in Röcken and Naumburg, and his chair at Basel",
+      "citation": "Robert Wicks, ‘Nietzsche’s Life and Works’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+    },
+    {
+      "supports": "The opening quotation, and the ‘death of God’",
+      "citation": "The Gay Science, Book III, §125",
+      "text": "joyful-wisdom",
+      "chapter": 7
+    },
+    {
+      "supports": "The slave revolt in morals and the resentment behind it",
+      "citation": "On the Genealogy of Morality, First Essay, §10",
+      "text": "genealogy-of-morals",
+      "chapter": 2
+    },
+    {
+      "supports": "Life is will to power, and self-preservation only one of its results",
+      "citation": "Beyond Good and Evil, Part I, §13",
+      "text": "beyond-good-and-evil",
+      "chapter": 2
+    },
+    {
+      "supports": "Eternal recurrence as a test of whether you could will your life again",
+      "citation": "The Gay Science, Book IV, §341",
+      "text": "joyful-wisdom",
+      "chapter": 10
+    },
+    {
+      "supports": "The overman taught by Zarathustra",
+      "citation": "Thus Spoke Zarathustra, Zarathustra’s Prologue, §3",
+      "text": "thus-spake-zarathustra",
+      "chapter": 2
+    },
+    {
+      "supports": "Knowledge is always from a perspective",
+      "citation": "On the Genealogy of Morality, Third Essay, §12",
+      "text": "genealogy-of-morals",
+      "chapter": 6
+    },
+    {
+      "supports": "The Apollonian and the Dionysian in art",
+      "citation": "The Birth of Tragedy, §1",
+      "text": "birth-of-tragedy",
+      "chapter": 4
     }
   ]
 }

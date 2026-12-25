@@ -21,17 +21,20 @@
   "taught": [
     {
       "thinker": "quine",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Quine wrote his Harvard doctoral dissertation on Whitehead and Russell’s Principia Mathematica. He published a revised version of it in 1934 as A System of Logistic."
     },
     {
       "thinker": "russell",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In Our Knowledge of the External World Russell credited Whitehead with the definition of points used there, and with the idea that the world of physics is something we construct, not something we infer."
     }
   ],
   "influenced": [
     {
       "thinker": "carnap",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Whitehead and Russell’s Principia Mathematica was one of the works from which Carnap learned to define structures by purely logical means, as Frege and Dedekind had also done."
     }
   ],
   "keyTakeaways": [
@@ -100,6 +103,35 @@
       "title": "Adventures of Ideas",
       "year": 1933,
       "synopsis": "A more accessible companion to Process and Reality, tracing how ideas such as human freedom and the victory of persuasion over force have shaped Western civilisation, and ending with his account of truth, beauty, adventure and peace."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Ramsgate in 1861",
+      "citation": "Gary L. Herstein, ‘Alfred North Whitehead’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/whitehead/"
+    },
+    {
+      "supports": "What a thing is consists in how it becomes",
+      "citation": "Ronald Desmet and Andrew David Irvine, ‘Alfred North Whitehead’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/whitehead/"
+    },
+    {
+      "supports": "The fallacy of misplaced concreteness",
+      "citation": "Science and the Modern World, chapter 3",
+      "text": "science-and-the-modern-world",
+      "chapter": 4
+    },
+    {
+      "supports": "His rejection of the ‘bifurcation of nature’",
+      "citation": "The Concept of Nature, chapter 2",
+      "text": "concept-of-nature",
+      "chapter": 3
+    },
+    {
+      "supports": "God is not all-powerful but ‘the fellow-sufferer who understands’",
+      "citation": "Ronald Desmet and Andrew David Irvine, ‘Alfred North Whitehead’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/whitehead/"
     }
   ]
 }

@@ -57,5 +57,52 @@
       "year": 0,
       "synopsis": "Collections of Sanskrit maxims on conduct, friendship, learning and worldly caution, handed down under Chanakya’s name in several differing versions. They gather popular verses from many sources and cannot be shown to come from the author of the Arthashastra. They remain widely read in India, and many sayings credited to Chanakya come from them."
     }
+  ],
+  "sources": [
+    {
+      "supports": "Whether the minister Chanakya wrote the book is doubtful",
+      "citation": "A. B. Keith, ‘A History of Sanskrit Literature’, chapter on politics, section on the authenticity of the Arthashastra",
+      "url": "https://archive.org/details/in.ernet.dli.2015.23671"
+    },
+    {
+      "supports": "A closing verse credits the man who took the land back from the Nanda king",
+      "citation": "Kautilya, ‘Arthashastra’, book 15, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_XV"
+    },
+    {
+      "supports": "A king’s happiness lies in that of his subjects (the opening quotation)",
+      "citation": "Kautilya, ‘Arthashastra’, book 1, chapter 19, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_I"
+    },
+    {
+      "supports": "Wealth comes first, because the other aims of life depend on it",
+      "citation": "Kautilya, ‘Arthashastra’, book 1, chapter 7, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_I"
+    },
+    {
+      "supports": "Punishment must be neither too harsh nor too mild",
+      "citation": "Kautilya, ‘Arthashastra’, book 1, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_I"
+    },
+    {
+      "supports": "The seven elements of a state",
+      "citation": "Kautilya, ‘Arthashastra’, book 6, chapter 1, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_VI"
+    },
+    {
+      "supports": "The neighbour is the enemy, and the neighbour’s neighbour a friend",
+      "citation": "Kautilya, ‘Arthashastra’, book 6, chapter 2, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_VI"
+    },
+    {
+      "supports": "Peace is better than war when both bring equal gains",
+      "citation": "Kautilya, ‘Arthashastra’, book 7, chapter 2, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_VII"
+    },
+    {
+      "supports": "Some forty ways of embezzling public money",
+      "citation": "Kautilya, ‘Arthashastra’, book 2, translated by R. Shamasastry, 1915",
+      "url": "https://en.wikisource.org/wiki/Arthashastra/Book_II"
+    }
   ]
 }

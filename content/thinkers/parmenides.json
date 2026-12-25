@@ -23,37 +23,45 @@
   "taught": [
     {
       "thinker": "zeno-of-elea",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Zeno, Parmenides’ younger associate, wrote his book to defend him. Plato has him explain that he turned the ridicule back on its authors by showing that belief in many things leads to worse absurdities than belief in one."
     }
   ],
   "influenced": [
     {
       "thinker": "anaxagoras",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Anaxagoras accepted Parmenides’ argument that nothing can come from what is not. To keep change possible, he said that things never begin or end but are only mixed together and separated out."
     },
     {
       "thinker": "aristotle",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Aristotle opens his Physics by answering Parmenides. He says the argument that all is one and unmoving starts from false premises and does not follow, and then gives his own account of how things can change."
     },
     {
       "thinker": "democritus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Democritus and his teacher Leucippus met Parmenides’ ban on something coming from nothing with atoms that never begin or end. Against him, they said that empty space, a kind of ‘what is not’, exists."
     },
     {
       "thinker": "empedocles",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Empedocles agreed with Parmenides that what is cannot begin or perish, but gave these features to four roots and two forces instead of a single being, so that their mixing could explain the changing world."
     },
     {
       "thinker": "gorgias",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gorgias turned Parmenides’ way of arguing against him. In On What Is Not he claimed that nothing meets the conditions Parmenides had set for what is, and so questioned the certainty Parmenides had looked for."
     },
     {
       "thinker": "heidegger",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heidegger read Parmenides as a thinker from before metaphysics, for whom truth meant things coming out of concealment. He lectured on him and wrote an essay on the lines about thinking and being."
     },
     {
       "thinker": "plato",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Plato honoured Parmenides and argued with him. In the Sophist a visitor from Elea says he must test the teaching of his ‘father’ Parmenides and show that what is not in some sense is, so that false statements become possible."
     }
   ],
   "keyTakeaways": [
@@ -81,6 +89,48 @@
       "year": 0,
       "synopsis": "A hexameter poem in which a goddess reveals the Way of Truth — what is cannot come to be, perish, divide or move — and then a cosmology she calls the opinions of mortals. About 160 of perhaps 800 lines survive, mostly through Simplicius; the title is probably a later one.",
       "excerpt": "Come now, I will tell thee—and do thou hearken to my saying and carry it away—the only two ways of search that can be thought of. The first, namely, that It is, and that it is impossible for it not to be, is the way of belief, for truth is its companion. The other, namely, that It is not, and that it must needs not be,—that, I tell thee, is a path that none can learn of at all. For thou canst not know what is not—that is impossible—nor utter it; for it is the same thing that can be thought and that can be.",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, and the visit to Athens that his dates depend on",
+      "citation": "John Palmer, ‘Parmenides’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/parmenides/"
+    },
+    {
+      "supports": "Xenophanes, and Ameinias the Pythagorean, as his teachers",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 21, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Only two roads of inquiry: that it is, and that it is not",
+      "citation": "Parmenides, fragments 4 and 5, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    },
+    {
+      "supports": "The same thing can be thought and can be",
+      "citation": "Parmenides, fragment 5, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    },
+    {
+      "supports": "What is resembles a rounded sphere, complete on every side",
+      "citation": "Parmenides, fragment 8, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    },
+    {
+      "supports": "Judge by argument, not by the eye and ear",
+      "citation": "Parmenides, fragment 1 in Burnet’s arrangement (Diels–Kranz B7), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    },
+    {
+      "supports": "The opinions of mortals, built on two forms",
+      "citation": "Parmenides, fragment 8, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
+    },
+    {
+      "supports": "The moon shines with borrowed light",
+      "citation": "Parmenides, fragments 14 and 15, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter IV",
       "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea"
     }
   ]

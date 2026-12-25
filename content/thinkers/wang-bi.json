@@ -25,7 +25,8 @@
   "influenced": [
     {
       "thinker": "zhu-xi",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Zhu Xi set his reading of the Book of Changes against interpreters such as Wang Bi. Wang Bi had looked in it for principles of human affairs; Zhu Xi replied that it was first a manual of divination, whose meaning lay in the images of the hexagrams."
     }
   ],
   "keyTakeaways": [
@@ -73,6 +74,43 @@
       "title": "Resolving Doubts about the Analects (Lunyu shiyi)",
       "year": 0,
       "synopsis": "A lost work on difficult passages in the sayings of Confucius, known from about fifty quotations in later commentaries. The fragments present Confucius as a sage who embodied the nameless Dao and taught by example. They show that Wang Bi did not regard Confucian and Daoist classics as opposed."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His early death and the works he had already written",
+      "citation": "Alan Chan, ‘Neo-Daoism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/neo-daoism/"
+    },
+    {
+      "supports": "Words explain images and images express ideas (the opening quotation, in another translation)",
+      "citation": "Tze-Ki Hon, ‘Chinese Philosophy of Change (Yijing)’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/chinese-change/"
+    },
+    {
+      "supports": "He borrows Zhuangzi’s fish trap and rabbit snare",
+      "citation": "Tze-Ki Hon, ‘Chinese Philosophy of Change (Yijing)’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/chinese-change/"
+    },
+    {
+      "supports": "The source of all beings cannot itself be a being",
+      "citation": "Alan Chan, ‘Neo-Daoism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/neo-daoism/"
+    },
+    {
+      "supports": "One is not a number but what makes numbers possible",
+      "citation": "Alan Chan, ‘Neo-Daoism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/neo-daoism/"
+    },
+    {
+      "supports": "A hexagram’s meaning is found in one line",
+      "citation": "Alan Chan, ‘Neo-Daoism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/neo-daoism/"
+    },
+    {
+      "supports": "The sage has emotions but is not ruled by them",
+      "citation": "Alan Chan, ‘Neo-Daoism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/neo-daoism/"
     }
   ]
 }

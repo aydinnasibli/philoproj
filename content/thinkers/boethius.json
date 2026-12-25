@@ -23,23 +23,28 @@
   "influenced": [
     {
       "thinker": "abelard",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Abelard learned logic largely from Boethius’ translations, commentaries and textbooks. He then took Boethius’ test for a universal, something wholly present in many things at once, and argued that nothing in the world could pass it."
     },
     {
       "thinker": "anselm",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Boethius’ short theological treatises showed early medieval writers how to apply logic to Christian doctrine. Anselm knew them, although he looked more to Augustine than to Boethius."
     },
     {
       "thinker": "aquinas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Aquinas wrote commentaries on two of Boethius’ theological treatises, On the Trinity and the one known as On the Hebdomads. His account of the highest good in the Summa Theologiae also builds on the Consolation of Philosophy."
     },
     {
       "thinker": "christine-de-pizan",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Christine modelled her Vision on the Consolation of Philosophy: there Lady Philosophy comforts her as she had comforted Boethius. Christine turned the message towards gifted women who were rarely allowed to study philosophy."
     },
     {
       "thinker": "eriugena",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Boethius was one of the Latin authorities Eriugena drew on, alongside Cicero, Augustine and Macrobius. His larger debt was to Greek Christian writers, whose Platonism he used to build his own picture of the universe."
     }
   ],
   "keyTakeaways": [
@@ -103,6 +108,52 @@
       "title": "Fundamentals of Arithmetic",
       "year": 0,
       "synopsis": "A Latin adaptation of the Introduction to Arithmetic of Nicomachus of Gerasa, dedicated to Symmachus, and one of his earliest works. With its companion on music it was a standard school text in the Middle Ages, and its preface names the quadrivium."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth into a noble Roman family about 475–7 and life under Theoderic",
+      "citation": "John Marenbon, ‘Anicius Manlius Severinus Boethius’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/boethius/"
+    },
+    {
+      "supports": "His imprisonment and execution for treason and magic",
+      "citation": "John Marenbon, ‘Anicius Manlius Severinus Boethius’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/boethius/"
+    },
+    {
+      "supports": "The opening quotation, and how Fortune’s gifts depend on our own judgement",
+      "citation": "The Consolation of Philosophy, Book II, prose 4",
+      "text": "consolation-of-philosophy",
+      "chapter": 4
+    },
+    {
+      "supports": "Eternity means having the whole of an endless life at once",
+      "citation": "The Consolation of Philosophy, Book V, prose 6",
+      "text": "consolation-of-philosophy",
+      "chapter": 8
+    },
+    {
+      "supports": "Everyone who is happy is a god by participation",
+      "citation": "The Consolation of Philosophy, Book III, prose 10",
+      "text": "consolation-of-philosophy",
+      "chapter": 6
+    },
+    {
+      "supports": "The wicked are better off punished than let go free",
+      "citation": "The Consolation of Philosophy, Book IV, prose 4",
+      "text": "consolation-of-philosophy",
+      "chapter": 7
+    },
+    {
+      "supports": "His definition of a person",
+      "citation": "Against Eutyches and Nestorius III, in The Theological Tractates, translated by H. F. Stewart and E. K. Rand",
+      "url": "https://www.gutenberg.org/ebooks/13316"
+    },
+    {
+      "supports": "How long the Latin West relied on his translations of Aristotle",
+      "citation": "John Marenbon, ‘Anicius Manlius Severinus Boethius’, Stanford Encyclopedia of Philosophy, section 8",
+      "url": "https://plato.stanford.edu/entries/boethius/"
     }
   ]
 }

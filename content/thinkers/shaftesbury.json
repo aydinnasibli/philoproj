@@ -22,19 +22,23 @@
   "influenced": [
     {
       "thinker": "adam-smith",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Theory of Moral Sentiments, Smith counted Shaftesbury among those who define virtue as propriety, here a proper balance of the affections. He thought this incomplete, since propriety is only one ingredient of a virtuous act."
     },
     {
       "thinker": "diderot",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Diderot made a very free French translation of Shaftesbury’s Inquiry concerning Virtue, or Merit, published with his own commentary in 1745, and turned its theory of a moral sense into something closer to an aesthetics of nature."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume followed Shaftesbury in holding that feeling, not reason alone, moves us to act and grounds morality. But where Shaftesbury looked mainly at how people judge their own lives, Hume concentrated on how we judge the character of others."
     },
     {
       "thinker": "kant",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In the 1760s Kant said he would develop the work of Shaftesbury, Hutcheson and Hume, who had come farthest in finding the first principles of morality. He later rejected their approach and based morality on reason instead of feeling."
     }
   ],
   "keyTakeaways": [
@@ -91,6 +95,38 @@
       "year": 1711,
       "synopsis": "Three volumes collecting the revised Inquiry and the essays above, with new Miscellaneous Reflections in which the author comments on his own treatises. The second edition of 1714 added engravings designed under his direction, and the collection was much read across Europe in the eighteenth century.",
       "url": "https://archive.org/details/characteristicks01shafiala"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His dates, his grandfather and his education under Locke",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
+    },
+    {
+      "supports": "The opening quotation against systems",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
+    },
+    {
+      "supports": "The sense of right and wrong is as natural as affection itself",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
+    },
+    {
+      "supports": "Human beings are naturally sociable",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 5.4",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
+    },
+    {
+      "supports": "Doing right only for reward is not virtue",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
+    },
+    {
+      "supports": "‘All Politeness is owing to Liberty’",
+      "citation": "Michael B. Gill, ‘Lord Shaftesbury’, Stanford Encyclopedia of Philosophy, section 5.2",
+      "url": "https://plato.stanford.edu/entries/shaftesbury/"
     }
   ]
 }

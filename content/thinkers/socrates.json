@@ -22,49 +22,60 @@
   "taught": [
     {
       "thinker": "antisthenes",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Antisthenes gave up rhetoric for Socrates and walked five miles into Athens each day to hear him. He copied Socrates’ toughness and indifference to feeling, and held that virtue needs nothing more than ‘the strength of a Socrates’."
     },
     {
       "thinker": "aristippus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aristippus came to Athens because of Socrates’ fame and joined his circle, but broke with his practice by charging fees. In Xenophon’s account Socrates presses him to train himself in self-control, while Aristippus defends an easier life."
     },
     {
       "thinker": "plato",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Plato made Socrates the main speaker of nearly all his dialogues. Aristotle says that Socrates looked for definitions of the virtues, and that the Platonists went further by giving what is defined a separate existence, as Forms."
     }
   ],
   "influenced": [
     {
       "thinker": "arendt",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Arendt built her account of thinking on Socrates’ remark that it is better to disagree with the multitude than to be out of harmony with oneself. She took thinking to be an inner conversation, and traced conscience to it."
     },
     {
       "thinker": "chrysippus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Chrysippus appears to have kept Socrates’ argument that every virtue comes down to knowledge of good and evil. He defined prudence, for example, as knowing which things to choose."
     },
     {
       "thinker": "cicero",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Cicero credited Socrates with bringing philosophy down from the heavens to questions of how to live. In the Tusculan Disputations he copied his method: someone states a view, and Cicero argues against it to get nearer the truth."
     },
     {
       "thinker": "epictetus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Epictetus told his students to live as people trying to become a Socrates. He pointed to Socrates’ calm before death as proof that death is not terrible in itself, and that only our opinion makes it so."
     },
     {
       "thinker": "kierkegaard",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Kierkegaard regarded Socrates as his hero and wrote his dissertation on Socratic irony. In Philosophical Fragments he contrasts the Socratic view, that truth is recollected from within, with a truth that only a divine teacher can give."
     },
     {
       "thinker": "montaigne",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Montaigne called Socrates the ‘master of masters’ and his soul the most perfect he knew of. He admired him for drawing his arguments from everyday life, for facing death calmly, and for studying himself until he saw how little he was."
     },
     {
       "thinker": "popper",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "For Popper, Socrates embodied the critical spirit of the first ‘open society’, democratic Athens, a spirit he accused Plato of betraying. He wanted social reformers to know, like Socrates, how little they know, and to learn from their mistakes."
     },
     {
       "thinker": "zeno-of-citium",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Zeno is said to have turned to philosophy after reading Xenophon’s memoir of Socrates in an Athenian bookshop and asking where such men could be found. The Stoics who followed him claimed to be true heirs of Socrates."
     }
   ],
   "keyTakeaways": [
@@ -140,6 +151,43 @@
       "excerpt": "Capable of reasonably setting forth and defining moral questions, he was also able to test others, and where they erred, to cross-examine and convict them, and so to impel and guide them in the path of virtue and noble manhood. With these characteristics, he seemed to be the very impersonation of human perfection and happiness.",
       "url": "https://www.gutenberg.org/ebooks/1177",
       "text": "memorabilia"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life in Athens, and why all we know comes from others",
+      "citation": "Debra Nails and S. Sara Monoson, ‘Socrates’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+      "supports": "The opening quotation: the unexamined life is not worth living",
+      "citation": "Plato, Apology 38a, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/apology.html"
+    },
+    {
+      "supports": "His only wisdom was not thinking he knew what he did not know",
+      "citation": "Plato, Apology 21d, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/apology.html"
+    },
+    {
+      "supports": "The care of the soul comes before money and reputation",
+      "citation": "Plato, Apology 29d–e, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/apology.html"
+    },
+    {
+      "supports": "One must never return wrong for wrong",
+      "citation": "Plato, Crito 49c–d, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/crito.html"
+    },
+    {
+      "supports": "It is better to suffer injustice than to commit it",
+      "citation": "Plato, Gorgias 469b–c, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/gorgias.html"
+    },
+    {
+      "supports": "He was the first to seek universal definitions in ethics",
+      "citation": "Aristotle, Metaphysics, Book XIII, chapter 4, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.13.xiii.html"
     }
   ]
 }

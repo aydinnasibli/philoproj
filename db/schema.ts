@@ -47,6 +47,11 @@ const updatedAt = () =>
  */
 /** Who made a portrait and under what license, shown under it on the thinker page. */
 export type PortraitCredit = { author: string; license: string; licenseUrl?: string; source: string };
+/**
+ * What a claim on the thinker page rests on. `supports` says which claim; `citation` names the source in full.
+ * `text` (with `chapter`) points at one of the thinker's books in the app; `url` at a page elsewhere.
+ */
+export type Source = { supports: string; citation: string; url?: string; text?: string; chapter?: number };
 export type ImportantWork = { title: string; year: number; synopsis: string; excerpt?: string; url?: string; text?: string };
 /** No longer read: these now live on the works (see ImportantWork). Kept until the column is dropped. */
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
@@ -104,6 +109,7 @@ export const philosophers = pgTable(
     wikipediaUrl: text().notNull().default(""),
     importantWorks: jsonb().$type<ImportantWork[]>().notNull().default([]),
     keyTakeaways: jsonb().$type<string[]>().notNull().default([]),
+    sources: jsonb().$type<Source[]>().notNull().default([]),
     /** Deprecated: moved into `importantWorks` (excerpt + url). The site no longer reads it; drop once the new code is live. */
     primarySources: jsonb().$type<PrimarySource[]>().notNull().default([]),
     createdAt: createdAt(),
@@ -179,6 +185,8 @@ export const philosopherLinks = pgTable(
     strength: linkStrength().notNull().default("strong"),
     /** "critic": the later thinker argued against the earlier one; "disputed": scholars doubt the link. */
     nature: text().$type<LinkNature>().notNull().default(""),
+    /** What passed from one to the other, in a sentence; empty until written. */
+    note: text().notNull().default(""),
   },
   (t) => [
     primaryKey({ columns: [t.sourceId, t.targetId, t.type] }),

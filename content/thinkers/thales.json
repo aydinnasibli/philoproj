@@ -22,18 +22,21 @@
   "taught": [
     {
       "thinker": "anaximander",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Anaximander kept Thales’ question of what everything comes from but rejected water as the answer, since one of the opposites could not be the source of the rest. Theophrastus called him Thales’ associate; the claim that he was a pupil comes from later writers."
     }
   ],
   "influenced": [
     {
       "thinker": "anaximenes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Anaximenes, a younger citizen of Thales’ own city, also traced all things to one familiar stuff, but chose air instead of water and explained how it turns into everything else."
     },
     {
       "thinker": "pythagoras",
       "strength": "weak",
-      "nature": "disputed"
+      "nature": "disputed",
+      "note": "Iamblichus, writing some eight centuries later, says the young Pythagoras studied with the aged Thales, who urged him to go to Egypt. No early source mentions a meeting, so the link is doubtful."
     }
   ],
   "keyTakeaways": [
@@ -90,6 +93,48 @@
       "synopsis": "The fullest ancient life, written probably in the third century AD, more than seven centuries after his death: a gathering of dates, sayings, letters and anecdotes from many earlier writers, of very uneven reliability.",
       "excerpt": "He asserted water to be the principle of all things, and that the world had life, and was full of dæmons: they say, too, that he was the original definer of the seasons of the year, and that it was he who divided the year into three hundred and sixty-five days. And he never had any teacher except during the time that he went to Egypt, and associated with the priests. Hieronymus also says that he measured the Pyramids: watching their shadow, and calculating when they were of the same size as that was.",
       "url": "https://www.gutenberg.org/ebooks/57342"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His family, and his death at seventy-eight in the 58th Olympiad",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book I, 22 and 38, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I"
+    },
+    {
+      "supports": "He cannot have known the true cause of eclipses",
+      "citation": "John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 3",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "The eclipse that stopped a battle, and his advice to the Ionian cities",
+      "citation": "Herodotus, Histories, Book I, chapters 74 and 170, translated by G. C. Macaulay",
+      "url": "https://www.gutenberg.org/ebooks/2707"
+    },
+    {
+      "supports": "Water is the origin of all things",
+      "citation": "Aristotle, Metaphysics, Book I, chapter 3, 983b, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+    },
+    {
+      "supports": "The earth floats on water like wood, and Aristotle’s objection",
+      "citation": "Aristotle, On the Heavens, Book II, chapter 13, 294a, translated by J. L. Stocks",
+      "url": "http://classics.mit.edu/Aristotle/heavens.2.ii.html"
+    },
+    {
+      "supports": "‘All things are full of gods’, and the soul in the magnet",
+      "citation": "Aristotle, On the Soul, Book I, chapter 5, 411a (the magnet: chapter 2, 405a), translated by J. A. Smith",
+      "url": "http://classics.mit.edu/Aristotle/soul.1.i.html"
+    },
+    {
+      "supports": "The story of the pyramids measured by their shadows",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book I, 27, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I"
+    },
+    {
+      "supports": "The olive presses, and philosophers who could be rich",
+      "citation": "Aristotle, Politics, Book I, chapter 11, 1259a, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Aristotle/politics.1.one.html"
     }
   ]
 }

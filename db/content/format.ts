@@ -32,7 +32,12 @@ export const eraFile = z.strictObject({
   description: z.string().max(5000),
 });
 
-const taughtLink = z.strictObject({ thinker: slug, strength });
+const taughtLink = z.strictObject({
+  thinker: slug,
+  strength,
+  /** What passed from one to the other, in a sentence. */
+  note: z.string().trim().min(1).max(400).optional(),
+});
 const influenceLink = taughtLink.extend({
   /** "critic": they argued against this thinker; "disputed": scholars doubt the link. */
   nature: z.enum(["critic", "disputed"]).optional(),
@@ -64,6 +69,18 @@ const portraitCredit = z.strictObject({
   source: url,
 });
 
+/** What a claim on the page rests on: list a source only when the claim was checked against it. */
+export const sourceFile = z.strictObject({
+  /** The claim, in a few words. */
+  supports: z.string().trim().min(1).max(200),
+  /** The source in full: author, title, and the place in it. */
+  citation: z.string().trim().min(1).max(400),
+  url: url.optional(),
+  /** One of this thinker's books in content/books/, and the chapter (1-based) the claim rests on. */
+  text: slug.optional(),
+  chapter: z.number().int().min(1).optional(),
+});
+
 export const thinkerFile = z.strictObject({
   slug,
   name: z.string().trim().min(1).max(200),
@@ -93,6 +110,7 @@ export const thinkerFile = z.strictObject({
   keyTakeaways: z.array(z.string().trim().min(1).max(500)).max(30),
   biography: paragraphs(50_000),
   importantWorks: z.array(workFile).max(50),
+  sources: z.array(sourceFile).max(20).optional(),
 });
 
 export const schoolFile = z.strictObject({
@@ -214,11 +232,14 @@ function withoutEmpty<T extends { wikidataId?: string; wikipediaUrl?: string }>(
 export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Content[K][number] {
   if (kind === "thinkers") {
     const p = item as ThinkerFile;
+    // One key order, so a file with a note added anywhere compares equal to the database.
+    const link = <L extends ThinkerFile["influenced"][number]>(l: L) =>
+      ({ thinker: l.thinker, strength: l.strength, ...(l.nature && { nature: l.nature }), ...(l.note && { note: l.note }) });
     const byThinker = (a: { thinker: string }, b: { thinker: string }) => a.thinker.localeCompare(b.thinker);
     return {
       ...withoutEmpty(p),
-      taught: [...p.taught].sort(byThinker),
-      influenced: [...p.influenced].sort(byThinker),
+      taught: [...p.taught].sort(byThinker).map(link),
+      influenced: [...p.influenced].sort(byThinker).map(link),
       // jsonb reorders keys, so rebuild in a fixed order for pull → push to compare equal.
       ...(p.portraitCredit && {
         portraitCredit: {
@@ -236,6 +257,15 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
         ...(w.url ? { url: w.url } : {}),
         ...(w.text ? { text: w.text } : {}),
       })),
+      ...(p.sources?.length && {
+        sources: p.sources.map((s) => ({
+          supports: s.supports,
+          citation: s.citation,
+          ...(s.url ? { url: s.url } : {}),
+          ...(s.text ? { text: s.text } : {}),
+          ...(s.chapter ? { chapter: s.chapter } : {}),
+        })),
+      }),
     } satisfies ThinkerFile as Content[K][number];
   }
   if (kind === "schools") {

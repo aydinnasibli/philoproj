@@ -22,28 +22,34 @@
   "influenced": [
     {
       "thinker": "leibniz",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "The young Leibniz praised Hobbes for saying that everything the mind does is a computation, an idea he kept in his own plans for a calculus of reasoning. He rejected Hobbes’s materialism and sought an account of freedom that would escape his necessitarianism."
     },
     {
       "thinker": "locke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Locke’s early tracts on government gave the magistrate nearly the power Hobbes had asked for. In the Second Treatise he turned away, and complained that Hobbes’s followers had confused the state of nature, which has a moral law, with a state of war."
     },
     {
       "thinker": "margaret-cavendish",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Cavendish opened her Philosophical Letters by taking Leviathan apart passage by passage. Against Hobbes’s claim that objects cause perception by pressing on the senses, she held that the perceiving body moves itself and forms its own copy of the object."
     },
     {
       "thinker": "montesquieu",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Spirit of Laws Montesquieu rejected Hobbes’s picture of natural man. He thought people before society would be timid and peaceful, and that Hobbes had read back into nature motives for attack that only society creates."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rousseau kept Hobbes’s idea of an absolute, undivided sovereign but gave that power to the people themselves, refusing to let a ruler stand in for them. He also denied that people in the state of nature are wicked, as he took Hobbes to say."
     },
     {
       "thinker": "spinoza",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Spinoza took over Hobbes’s question of how natural right becomes political power and, like him, argued that Moses did not write the whole Pentateuch."
     }
   ],
   "keyTakeaways": [
@@ -117,6 +123,55 @@
       "synopsis": "His first publication, an English translation made from the Greek, with an introduction praising Thucydides as the most political of historians. Hobbes later wrote that Thucydides had shown him how foolish democracy is.",
       "url": "https://archive.org/details/historygrecianw00hobbgoog",
       "excerpt": "But Thucydides is one, who, though he never digress to read a lecture, moral or political, upon his own text, nor enter into men’s hearts, further than the actions themselves evidently guide him, is yet accounted the most politic historiographer that ever wrote."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, from Malmesbury in 1588 to Hardwick Hall in 1679",
+      "citation": "Stewart Duncan, ‘Thomas Hobbes’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/hobbes/"
+    },
+    {
+      "supports": "Without a common power life is a war of every man against every man",
+      "citation": "Leviathan, Part I, chapter 13",
+      "text": "leviathan",
+      "chapter": 14
+    },
+    {
+      "supports": "‘Covenants, without the Sword, are but Words’",
+      "citation": "Leviathan, Part II, chapter 17",
+      "text": "leviathan",
+      "chapter": 18
+    },
+    {
+      "supports": "The sovereign makes no covenant with the subjects and so cannot break it",
+      "citation": "Leviathan, Part II, chapter 18",
+      "text": "leviathan",
+      "chapter": 19
+    },
+    {
+      "supports": "Obligation lasts only as long as the sovereign can protect",
+      "citation": "Leviathan, Part II, chapter 21",
+      "text": "leviathan",
+      "chapter": 22
+    },
+    {
+      "supports": "Liberty and necessity are compatible",
+      "citation": "Leviathan, Part II, chapter 21",
+      "text": "leviathan",
+      "chapter": 22
+    },
+    {
+      "supports": "Reason is the ‘Adding and Substracting’ of names",
+      "citation": "Leviathan, Part I, chapter 5",
+      "text": "leviathan",
+      "chapter": 6
+    },
+    {
+      "supports": "Everything that exists is body",
+      "citation": "Leviathan, Part IV, chapter 46",
+      "text": "leviathan",
+      "chapter": 50
     }
   ]
 }

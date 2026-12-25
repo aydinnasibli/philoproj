@@ -21,37 +21,45 @@
   "taught": [
     {
       "thinker": "du-bois",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Du Bois took philosophy courses with James at Harvard. He later drew on James’s ‘The Dilemma of Determinism’, which defends a will that is not fixed in advance, when he argued that a science of society must leave room for chance."
     }
   ],
   "influenced": [
     {
       "thinker": "bergson",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In Time and Free Will Bergson used James’s finding that in making an effort we feel the movements of our muscles, not a force being spent. It helped him argue that a stronger effort is a change in the quality of experience, not more of one thing."
     },
     {
       "thinker": "dewey",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dewey taught from James’s Principles of Psychology. Its biological view of the mind showed him how to explain the conscious self without an Absolute, and he later said that it had worked like a ferment on his old beliefs."
     },
     {
       "thinker": "husserl",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Husserl took into his phenomenology James’s idea that what we attend to is surrounded by a ‘fringe’ or ‘halo’ of consciousness."
     },
     {
       "thinker": "kitaro-nishida",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nishida’s early idea of ‘pure experience’ owes much to James, and he borrowed the phrase ‘field of consciousness’ from him. He changed both: for Nishida pure experience comes before any individual self, and is not one person’s possession."
     },
     {
       "thinker": "russell",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Russell at first criticised James’s view that mind and matter are made of one neutral stuff, then adopted it. In The Analysis of Mind he set out to work it out in detail for the facts of psychology."
     },
     {
       "thinker": "whitehead",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Whitehead cited James’s remark that experience grows by ‘buds or drops’ in support of his own view that reality is made of single, indivisible events of experience. James’s radical empiricism also inspired his new analysis of perception."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wittgenstein read James’s Principles of Psychology and, according to the philosopher Russell Goodman, learned from it about ‘the absence of the will act’."
     }
   ],
   "keyTakeaways": [
@@ -134,6 +142,55 @@
       "synopsis": "Essays from 1904–05 collected after his death by Ralph Barton Perry, including ‘Does “Consciousness” Exist?’ and ‘A World of Pure Experience’. They argue that relations are given in experience and that mind and matter are arrangements of a single neutral ‘pure experience’.",
       "url": "https://www.gutenberg.org/ebooks/32547",
       "excerpt": "My thesis is that if we start with the supposition that there is only one primal stuff or material in the world, a stuff of which everything is composed, and if we call that stuff 'pure experience,' then knowing can easily be explained as a particular sort of relation towards one another into which portions of pure experience may enter. The relation itself is a part of pure experience; one of its 'terms' becomes the subject or bearer of the knowledge, the knower, the other becomes the object known."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in New York in 1842 and schooling there and in Europe",
+      "citation": "Russell Goodman, ‘William James’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/james/"
+    },
+    {
+      "supports": "The opening quotation about life being worth living",
+      "citation": "‘Is Life Worth Living?’, in The Will to Believe",
+      "text": "will-to-believe",
+      "chapter": 2
+    },
+    {
+      "supports": "The pragmatic method settles disputes that would never end",
+      "citation": "Pragmatism, Lecture II",
+      "text": "pragmatism",
+      "chapter": 3
+    },
+    {
+      "supports": "Truth happens to an idea",
+      "citation": "Pragmatism, Lecture VI",
+      "text": "pragmatism",
+      "chapter": 7
+    },
+    {
+      "supports": "Consciousness flows like a stream",
+      "citation": "The Principles of Psychology, chapter 9",
+      "text": "principles-of-psychology",
+      "chapter": 13
+    },
+    {
+      "supports": "We are sorry because we cry",
+      "citation": "The Principles of Psychology, chapter 25",
+      "text": "principles-of-psychology",
+      "chapter": 55
+    },
+    {
+      "supports": "The right to believe where evidence cannot decide",
+      "citation": "‘The Will to Believe’, section IV",
+      "text": "will-to-believe",
+      "chapter": 1
+    },
+    {
+      "supports": "Religion studied in the experience of individuals",
+      "citation": "The Varieties of Religious Experience, Lecture II",
+      "text": "varieties-of-religious-experience",
+      "chapter": 3
     }
   ]
 }

@@ -23,15 +23,18 @@
   "influenced": [
     {
       "thinker": "aristotle",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Aristotle praised Anaxagoras for making mind the cause of order in nature. In On the Soul he took over his claim that mind must be unmixed, arguing that otherwise it could not think everything."
     },
     {
       "thinker": "plato",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Plato took from Anaxagoras the idea that a mind orders the world, but complained in the Phaedo that he then explained things by air and water. In the Timaeus Plato gives a cosmic mind that aims at what is best."
     },
     {
       "thinker": "socrates",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Plato’s Phaedo, Socrates says that as a young man he hoped Anaxagoras’ book would show why everything is for the best. Finding only physical causes, he looked for another way of inquiring. How much of this is history is uncertain."
     }
   ],
   "keyTakeaways": [
@@ -61,6 +64,48 @@
       "synopsis": "About twenty-two fragments of his single book, which opened ‘All things were together’, quoted mainly by Simplicius. They set out the original mixture, the principle that everything contains a portion of everything, and Mind as the unmixed cause of the cosmic rotation.",
       "excerpt": "All other things partake in a portion of everything, while Nous is infinite and self-ruled, and is mixed with nothing, but is alone itself by itself. For if it were not by itself, but were mixed with anything else, it would partake in all things if it were mixed with any; for in everything there is a portion of everything, as has been said by me in what goes before, and the things mixed with it would hinder it, so that it would have power over nothing in the same way that it has now being alone by itself.",
       "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life and dates, and that he was the first philosopher settled in Athens",
+      "citation": "John Sisko and Patricia Curd, ‘Anaxagoras’, Stanford Encyclopedia of Philosophy, introduction and section 1",
+      "url": "https://plato.stanford.edu/entries/anaxagoras/"
+    },
+    {
+      "supports": "A portion of everything in everything except Mind",
+      "citation": "Anaxagoras, fragment 11, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VI",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    },
+    {
+      "supports": "Nothing comes into being or passes away; things mingle and separate",
+      "citation": "Anaxagoras, fragment 17, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VI",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    },
+    {
+      "supports": "Hair and flesh cannot come from what is not hair or flesh",
+      "citation": "Anaxagoras, fragment 10, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VI",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    },
+    {
+      "supports": "Mind is unmixed and self-ruled, and set the rotation going",
+      "citation": "Anaxagoras, fragment 12, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VI",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai"
+    },
+    {
+      "supports": "He was the first Greek to explain eclipses correctly",
+      "citation": "John Sisko and Patricia Curd, ‘Anaxagoras’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/anaxagoras/"
+    },
+    {
+      "supports": "Socrates’ disappointment that Mind explained so little",
+      "citation": "Plato, Phaedo 97b–99c, discussed in John Sisko and Patricia Curd, ‘Anaxagoras’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/anaxagoras/"
+    },
+    {
+      "supports": "Diogenes calls him the first to set mind above matter",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book II, 6, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
     }
   ]
 }

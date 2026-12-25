@@ -25,11 +25,13 @@
   "influenced": [
     {
       "thinker": "kukai",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Kūkai placed the Huayan teaching, which Fazang had set in order, ninth among ten stages of mind, just below his own esoteric Buddhism. He kept its idea that all things interpenetrate, but held that it lacked direct experience."
     },
     {
       "thinker": "zhu-xi",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Zhu Xi’s account of one pattern (li) present in every thing resembles the picture of Indra’s net in Fazang’s Huayan school. Scholars find traces of that school’s thinking in the system Zhu Xi built."
     }
   ],
   "keyTakeaways": [
@@ -87,6 +89,43 @@
       "title": "Reflections on Returning to the Source",
       "year": 0,
       "synopsis": "A late and compact guide to contemplation, traditionally given to Fazang although his authorship has been questioned. It moves from the one pure and perfect source of all things to its two functions and its various aspects, and ends with exercises in stilling the mind and in clear insight."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His family’s Sogdian origin",
+      "citation": "Norman Harry Rothschild, ‘Fazang’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/fazang/"
+    },
+    {
+      "supports": "The first thought of enlightenment is already complete (the opening quotation)",
+      "citation": "Fazang, translated by Wright, quoted in Norman Harry Rothschild, ‘Fazang’, Internet Encyclopedia of Philosophy, section 2b",
+      "url": "https://iep.utm.edu/fazang/"
+    },
+    {
+      "supports": "The ten mirrors that showed how Indra’s net works",
+      "citation": "Norman Harry Rothschild, ‘Fazang’, Internet Encyclopedia of Philosophy, section 2c",
+      "url": "https://iep.utm.edu/fazang/"
+    },
+    {
+      "supports": "Buddhist teachings sorted into five levels",
+      "citation": "Norman Harry Rothschild, ‘Fazang’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/fazang/"
+    },
+    {
+      "supports": "A rafter and the building depend on each other",
+      "citation": "Bryan Van Norden and Nicholaos Jones, ‘Huayan Buddhism’, Stanford Encyclopedia of Philosophy, section 1.3",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+    },
+    {
+      "supports": "The golden lion has no existence apart from its gold",
+      "citation": "Bryan Van Norden and Nicholaos Jones, ‘Huayan Buddhism’, Stanford Encyclopedia of Philosophy, section 1.3",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+    },
+    {
+      "supports": "Counting ten coins as a picture of how things contain one another",
+      "citation": "Bryan Van Norden and Nicholaos Jones, ‘Huayan Buddhism’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
     }
   ]
 }

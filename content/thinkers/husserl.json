@@ -21,11 +21,13 @@
   "taught": [
     {
       "thinker": "heidegger",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Heidegger rejected Husserl’s starting point, the bracketing of our belief in the world, because it leaves only structures of consciousness to study. Phenomenology, he argued, should begin with our involvement in the world."
     },
     {
       "thinker": "levinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Levinas wrote his thesis on Husserl’s theory of intuition. What he brought out in Husserl was that all human experience has meaning from the start and can be described by phenomenology."
     },
     {
       "thinker": "marcuse",
@@ -35,39 +37,51 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Adorno’s book Against Epistemology, from the 1950s, is a criticism of Husserl’s phenomenology from a materialist point of view."
     },
     {
       "thinker": "de-beauvoir",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Beauvoir learned from Husserl that consciousness is intentional, that is, directed at the world, and began The Ethics of Ambiguity from there: consciousness both discloses meanings in the world and desires them, and can never become complete or at one with itself."
     },
     {
       "thinker": "derrida",
-      "strength": "strong"
+      "strength": "strong",
+      "nature": "critic",
+      "note": "In Voice and Phenomenon (1967) Derrida criticised Husserl’s principle that evidence rests on intuition, not on signs. He saw in it a demand for a pure presence untouched by language."
     },
     {
       "thinker": "gadamer",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "In Truth and Method Gadamer criticised Husserl’s phenomenology, along with Dilthey’s theory of interpretation, for relying too much on method and on the model of science."
     },
     {
       "thinker": "jaspers",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "As a psychiatrist Jaspers used Husserl’s descriptive psychology in the enlarged edition of his General Psychopathology: he tried to describe the inner experiences of mentally ill people, such as their delusions, moods and sense of self."
     },
     {
       "thinker": "kitaro-nishida",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the years after his first book, Nishida wrote essays that reworked ideas from Western philosophers, Husserl among them though less than others, into a theory of consciousness and the will."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Merleau-Ponty took over Husserl’s distinction between the intentionality of deliberate judgements and decisions and an ‘operative’ kind, which gives the world and our life their unity before we make any judgement."
     },
     {
       "thinker": "ryle",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Following Husserl’s work, Ryle used category mistakes, such as ‘Saturday is in bed’, to tell apart the basic kinds of thing there are. He thought that drawing such distinctions was philosophy’s main task."
     },
     {
       "thinker": "sartre",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Sartre took from Husserl the idea that consciousness is always directed at something. In Transcendence of the Ego he turned it against Husserl’s own ‘transcendental ego’ and the idealism of his later work."
     }
   ],
   "keyTakeaways": [
@@ -130,6 +144,38 @@
       "title": "The Crisis of European Sciences and Transcendental Phenomenology",
       "year": 1936,
       "synopsis": "His last work, left unfinished; only the first two parts were published in his lifetime. It argues that the mathematisation of nature since Galileo cut the sciences off from the lifeworld that gives them meaning, reads modern philosophy from Descartes to Kant as a struggle over this, and presents phenomenology as the remedy."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Moravia in 1859 and his early studies",
+      "citation": "Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "supports": "The opening quotation: back to the ‘things themselves’",
+      "citation": "Logical Investigations, quoted in Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "supports": "Brentano’s lectures of 1884–86 turned him to philosophy",
+      "citation": "Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "supports": "The epoché suspends belief in the world without denying it",
+      "citation": "Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "supports": "Each moment of experience holds the just-past and anticipates what comes",
+      "citation": "Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "supports": "Since Galileo, science has mistaken its mathematical method for reality itself",
+      "citation": "Dan Zahavi, ‘Edmund Husserl’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/husserl/"
     }
   ]
 }

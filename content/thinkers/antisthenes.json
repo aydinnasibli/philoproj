@@ -23,13 +23,15 @@
   "taught": [
     {
       "thinker": "diogenes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the ancient story Diogenes wore Antisthenes down until he accepted him as a pupil, then took up a simple life. Diogenes shares his teacher’s asceticism, but their dates make it doubtful that the two ever met."
     }
   ],
   "influenced": [
     {
       "thinker": "zeno-of-citium",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ancient writers traced Zeno’s hardiness back to Antisthenes through the Cynics Diogenes and Crates. Antisthenes’ claim that virtue is enough for happiness became central to Stoic ethics, though some scholars think this line of descent was invented later."
     }
   ],
   "keyTakeaways": [
@@ -67,6 +69,43 @@
       "synopsis": "Xenophon’s account of a dinner party attended by Socrates and his friends, in which Antisthenes explains why, with little money, he counts himself rich. It is the fullest portrait of him by someone who knew him.",
       "excerpt": "Because (he answered) I hold to the belief, sirs, that wealth and poverty do not lie in a man's estate, but in men's souls. Even in private life how many scores of people have I seen, who, although they roll in wealth, yet deem themselves so poor, there is nothing they will shrink from, neither toil nor danger, in order to add a little to their store.",
       "url": "https://www.gutenberg.org/ebooks/1181"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth, and his turn from Gorgias’ rhetoric to Socrates",
+      "citation": "Julie Piering, ‘Antisthenes’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/antisthenes/"
+    },
+    {
+      "supports": "The opening quotation: virtue is a weapon that cannot be taken away",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 12, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "Virtue is enough for happiness and is an affair of deeds",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 11, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "Hard effort is a good, as Heracles and Cyrus show",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 2, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "Wealth and poverty lie in the soul",
+      "citation": "Xenophon, Symposium, chapter IV, translated by H. G. Dakyns",
+      "url": "https://www.gutenberg.org/ebooks/1181"
+    },
+    {
+      "supports": "Each thing has only its own account, so nobody can contradict anybody",
+      "citation": "Aristotle, Metaphysics, Book V, chapter 29, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.5.v.html"
+    },
+    {
+      "supports": "Modern doubts that he was the first Cynic",
+      "citation": "Julie Piering, ‘Antisthenes’, Internet Encyclopedia of Philosophy, section 3",
+      "url": "https://iep.utm.edu/antisthenes/"
     }
   ]
 }

@@ -1,5 +1,6 @@
 import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
+import { bookInPath, canRead } from "@/lib/book-rights";
 
 const isAdminPage = createRouteMatcher(["/admin(.*)"]);
 const isAdminApi = createRouteMatcher(["/api/admin(.*)"]);
@@ -85,7 +86,12 @@ export default clerkMiddleware(async (auth, req) => {
     }
   }
 
-  const response = NextResponse.next();
+  // Books still in copyright where the reader is. Vercel sets the country header itself, so it can't be faked.
+  const book = bookInPath(req.nextUrl.pathname);
+  const blocked = book !== null && !canRead(book, req.headers.get("x-vercel-ip-country"));
+  const response = blocked
+    ? NextResponse.rewrite(new URL("/book-unavailable", req.url), { status: 451 })
+    : NextResponse.next();
   response.headers.set("Content-Security-Policy", csp);
   return response;
 });

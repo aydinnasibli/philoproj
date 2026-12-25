@@ -185,6 +185,12 @@ export function readBooks(content: Content): Book[] {
 
   const owner = new Map(books.map((b) => [b.slug, b.thinker]));
   for (const p of content.thinkers) {
+    for (const s of p.sources ?? []) {
+      if (!s.text) continue;
+      const book = books.find((b) => b.slug === s.text);
+      if (book?.thinker !== p.slug) problems.push(`content/thinkers/${p.slug}.json: source "${s.supports}": no book "${s.text}" of this thinker`);
+      else if (s.chapter && s.chapter > book.chapters.length) problems.push(`content/thinkers/${p.slug}.json: source "${s.supports}": "${s.text}" has no chapter ${s.chapter}`);
+    }
     for (const w of p.importantWorks) {
       if (!w.text) continue;
       const of = owner.get(w.text);

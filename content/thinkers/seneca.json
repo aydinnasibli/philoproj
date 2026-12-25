@@ -24,15 +24,18 @@
   "influenced": [
     {
       "thinker": "descartes",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In 1645 Descartes chose Seneca’s On the Happy Life as the text for his letters on ethics to Princess Elisabeth. He found it unclear in places, and used it to work out his own view that happiness is the contentment that comes from possessing the highest good."
     },
     {
       "thinker": "erasmus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Erasmus edited Seneca’s works in 1515 and again in 1529. In Praise of Folly he has Folly mock Seneca’s ideal of a wise man without emotions, who would be no human being but a stony likeness of one."
     },
     {
       "thinker": "montaigne",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Montaigne named Seneca and Plutarch as the only solid authors he really settled down to read, and said he drew on them constantly. When he wanted to arm himself against the fear of death, he admits, he borrowed from Seneca."
     }
   ],
   "keyTakeaways": [
@@ -117,6 +120,53 @@
       "synopsis": "124 letters in twenty books to his younger friend Lucilius, then procurator of Sicily, written in his last years. Each takes a practical theme — time, friendship, reading, fear, illness, slavery, death — and together they form a course in living by Stoic principles.",
       "excerpt": "What man can you show me who places any value on his time, who reckons the worth of each day, who understands that he is dying daily? For we are mistaken when we look forward to death; the major portion of death has already passed. Whatever years lie behind us are in death’s hands. Therefore, Lucilius, do as you write me that you are doing: hold every hour in your grasp. Lay hold of to-day’s task, and you will not need to depend so much upon to-morrow’s. While we are postponing, life speeds by.",
       "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: exile to Corsica, tutor and adviser to Nero, forced suicide in 65",
+      "citation": "Katja Vogt, ‘Seneca’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/seneca/"
+    },
+    {
+      "supports": "‘We suffer more often in imagination than in reality’",
+      "citation": "Seneca, Moral Letters to Lucilius, Letter 13, section 4, translated by Richard M. Gummere",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13"
+    },
+    {
+      "supports": "Life is long enough, but we waste it",
+      "citation": "Seneca, On the Shortness of Life, section 1, translated by Aubrey Stewart",
+      "text": "minor-dialogues",
+      "chapter": 16
+    },
+    {
+      "supports": "Anger needs the mind’s consent: the first shock of an injury is not yet anger",
+      "citation": "Seneca, On Anger, Book II, section 3, translated by Aubrey Stewart",
+      "text": "minor-dialogues",
+      "chapter": 5
+    },
+    {
+      "supports": "A review of the day at bedtime, learned from Sextius",
+      "citation": "Seneca, On Anger, Book III, section 36, translated by Aubrey Stewart",
+      "text": "minor-dialogues",
+      "chapter": 8
+    },
+    {
+      "supports": "God tests good people as a strict father trains his children",
+      "citation": "Seneca, On Providence, section 1, translated by Aubrey Stewart",
+      "text": "minor-dialogues",
+      "chapter": 2
+    },
+    {
+      "supports": "He claims to be making progress, not to be wise",
+      "citation": "Seneca, On the Happy Life, section 18, translated by Aubrey Stewart",
+      "text": "minor-dialogues",
+      "chapter": 12
+    },
+    {
+      "supports": "Slaves are fellow human beings, under the same fortune as their masters",
+      "citation": "Seneca, Moral Letters to Lucilius, Letter 47, section 1, translated by Richard M. Gummere",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
     }
   ]
 }

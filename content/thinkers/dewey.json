@@ -21,17 +21,20 @@
   "taught": [
     {
       "thinker": "ambedkar",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Ambedkar called Dewey ‘my teacher’. In Annihilation of Caste he used Dewey’s argument that a society should not hand down its whole past, but only what makes for a better future, to urge Hindus to give up part of their social heritage."
     }
   ],
   "influenced": [
     {
       "thinker": "quine",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Reading Dewey’s Experience and Nature, as he prepared his Dewey Lectures of 1968, was part of what led Quine to call his own philosophy ‘naturalism’."
     },
     {
       "thinker": "kwasi-wiredu",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wiredu’s view of modernisation is a plain pragmatism that owes much to Dewey. It leads him to criticise the parts of tradition that pull a society backwards or keep its culture from changing."
     }
   ],
   "keyTakeaways": [
@@ -121,6 +124,49 @@
       "title": "Logic: The Theory of Inquiry",
       "year": 1938,
       "synopsis": "His fullest account of inquiry as the controlled transformation of an unsettled situation into a settled one. Logical forms arise within inquiry rather than being fixed in advance, and ‘warranted assertibility’ replaces truth as the aim; Dewey acknowledged a debt to Peirce."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Burlington, Vermont, his family and his schooling",
+      "citation": "David Hildebrand, ‘John Dewey’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/dewey/"
+    },
+    {
+      "supports": "The opening quotation: democracy as a way of living together",
+      "citation": "Democracy and Education, chapter 7",
+      "text": "democracy-and-education",
+      "chapter": 7
+    },
+    {
+      "supports": "Education is the continual reconstruction of experience",
+      "citation": "Democracy and Education, chapter 6",
+      "text": "democracy-and-education",
+      "chapter": 6
+    },
+    {
+      "supports": "Reflective thinking begins in doubt and goes on to active inquiry",
+      "citation": "How We Think, chapter 1",
+      "text": "how-we-think",
+      "chapter": 2
+    },
+    {
+      "supports": "His rejection of the ‘spectator’ view of knowledge",
+      "citation": "Reconstruction in Philosophy, chapter 5",
+      "text": "reconstruction-in-philosophy",
+      "chapter": 6
+    },
+    {
+      "supports": "Moral deliberation is a dramatic rehearsal in imagination",
+      "citation": "Human Nature and Conduct, Part III, section 3",
+      "text": "human-nature-and-conduct",
+      "chapter": 17
+    },
+    {
+      "supports": "Growth itself is the moral aim",
+      "citation": "Reconstruction in Philosophy, chapter 7",
+      "text": "reconstruction-in-philosophy",
+      "chapter": 8
     }
   ]
 }

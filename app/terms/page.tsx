@@ -15,9 +15,9 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage kicker="Terms" title="Terms of use" updated="2026-12-21">
+    <LegalPage kicker="Terms" title="Terms of use" updated="2026-12-24">
       <p>
-        These terms apply when you use Nousophia (nousophia.com). By using the site you agree to them. If you don&rsquo;t,
+        These terms apply when you use Nousophia (nousophia.com), which is run by Aydin Nasibli. By using the site you agree to them. If you don&rsquo;t,
         please don&rsquo;t use it. How we handle your data is set out in the <Link href="/privacy">privacy policy</Link>.
       </p>
 
@@ -73,8 +73,10 @@ export default function TermsPage() {
 
       <h2>The content and the texts</h2>
       <p>
-        The books in the library come from Project Gutenberg and are in the public domain in the United States; if you
-        live elsewhere, check the copyright law there before reusing them. The rest of the site (the entries, summaries, maps,
+        The books in the library come from Project Gutenberg and Wikisource and are in the public domain in the United
+        States. Neither project endorses Nousophia. In many other countries a book is protected for longer, often until
+        70 years after the death of its author or translator, so some books cannot be opened there. Check the copyright
+        law where you live before reusing any of them. The rest of the site (the entries, summaries, maps,
         paths, design and code) belongs to Nousophia. You are welcome to quote short passages with a link back; please
         ask before reproducing more. Portraits and other images belong to their owners and are used under their own
         terms. If you believe something on the site infringes your rights, write to <Mail /> and we will look at it

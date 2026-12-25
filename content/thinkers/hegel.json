@@ -21,86 +21,109 @@
   "taught": [
     {
       "thinker": "feuerbach",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Feuerbach heard nearly all of Hegel’s Berlin lectures in two years and at first defended his system. He then turned it upside down: Hegel’s absolute spirit, he argued, is really human nature mistaken for something above human beings."
     }
   ],
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Adorno learned from Hegel that philosophy belongs to a particular society and time, and that thought moves by criticising its own concepts. He rejected Hegel’s idea of an absolute spirit in which every opposition is finally resolved."
     },
     {
       "thinker": "de-beauvoir",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In The Second Sex Beauvoir uses Hegel’s struggle of master and slave to explain how men make woman the ‘Other’. She adds a difference: women, unlike Hegel’s slave, cannot trace the origin of their condition or appeal to a shared history."
     },
     {
       "thinker": "derrida",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Derrida studied Hegel with Jean Hyppolite and returned to him in Glas. He saw him in two ways: as the thinker who summed up a philosophy of full presence, and as the one who began to think difference that cannot be removed."
     },
     {
       "thinker": "dewey",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Hegel’s joining of mind and matter, individual and culture, came to the young Dewey as a release from painful divisions. Dewey later dropped Hegel’s logic, but kept the aim of treating experience as one connected, social whole."
     },
     {
       "thinker": "du-bois",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Du Bois met Hegel’s work as a student at Harvard. Some scholars trace his ‘double consciousness’, the sense of seeing oneself through others’ eyes, to the divided ‘unhappy consciousness’ in Hegel’s Phenomenology; others explain it differently."
     },
     {
       "thinker": "fanon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Black Skin, White Masks Fanon tests Hegel’s account of recognition against colonial life. He rejects recognition granted on the coloniser’s terms, but keeps Hegel’s thought that a struggle risking life can destroy the old relation."
     },
     {
       "thinker": "foucault",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Foucault came to Hegel through his teacher Jean Hyppolite. In The Order of Things he set Hegel’s view of history, as a return to our origin that makes us whole, against Nietzsche and Heidegger, who rejected any such fulfilment."
     },
     {
       "thinker": "gadamer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gadamer valued Hegel’s attempt to get beyond the split between subject and object, and his revival of ancient dialectic. He denied that reflection can ever complete itself: our own place in history never becomes fully clear to us."
     },
     {
       "thinker": "habermas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Habermas once shared Hegel’s view that religion was destined to be absorbed into something higher as the modern world developed. He later gave this up, and came to treat religious traditions as a source from which philosophy can still draw."
     },
     {
       "thinker": "heidegger",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heidegger provisionally accepted Hegel’s verdict that art is no longer the highest way in which truth appears to us, but hoped that art could regain that role. He also saw Hegel’s absolute reason as the outlook of modern technology."
     },
     {
       "thinker": "kierkegaard",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Kierkegaard agreed with Hegel that the self is spirit and must become itself, but denied that its tensions are ever settled in a higher unity while we live. Recent scholars add that many of his attacks were aimed at Danish followers of Hegel."
     },
     {
       "thinker": "kitaro-nishida",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nishida studied Hegel as a student and later adapted his ‘concrete universal’, describing individuals as ways in which the universal determines itself. He used Hegel’s language of dialectic, but denied that opposites merge in a higher unity."
     },
     {
       "thinker": "marcuse",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In Reason and Revolution Marcuse defended Hegel against the charge of serving the Prussian state. He took from Hegel and Marx a ‘negative thinking’ that exposes the contradictions of existing society so that they can be overcome."
     },
     {
       "thinker": "marx",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Marx called himself Hegel’s pupil and credited him with first setting out the general form of dialectic. But he said that Hegel had it standing on its head: for Marx, ideas reflect the material world and do not create it."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Merleau-Ponty heard Alexandre Kojève’s lectures on Hegel. He later tried to turn Hegel’s dialectic into what he called a ‘hyperdialectic’, one that would leave room for chance, individuality and plurality instead of dissolving them."
     },
     {
       "thinker": "peirce",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Peirce thought Hegel’s logic poor, yet came to see his own philosophy as a revival of Hegel ‘in a strange costume’. He parted from him by denying that Hegel’s third category, taken alone, is enough to make up the world."
     },
     {
       "thinker": "russell",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Russell was taught idealism at Cambridge and rebelled against Hegel, along with Kant, in 1898. He argued that the idealist view of relations, on which they express the nature of the things related, cannot make sense of mathematics."
     },
     {
       "thinker": "sartre",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Sartre reworked Hegel’s struggle of master and slave in Being and Nothingness: each person’s look turns the other into an object. Unlike Hegel, he offered no stage at which the two come to recognise each other as equals."
     },
     {
       "thinker": "schelling",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Schelling, once Hegel’s friend and ally, spent his later years attacking his system in lectures. He argued that Hegel’s logic shows only thought reflecting on itself, and cannot explain why there is an actual world at all."
     }
   ],
   "keyTakeaways": [
@@ -171,6 +194,50 @@
       "synopsis": "Edited by Eduard Gans from the Berlin lectures and published in 1837. World history is read as the progress of the consciousness of freedom, moving from the ancient East through Greece and Rome to the Christian and modern world.",
       "excerpt": "The History of the world is none other than the progress of the consciousness of Freedom; a progress whose development according to the necessity of its nature, it is our business to investigate. The general statement given above, of the various grades in the consciousness of Freedom—and which we applied in the first instance to the fact that the Eastern nations knew only that one is free; the Greek and Roman world only that some are free; while we know that all men absolutely (man as man) are free—supplies us with the natural division of Universal History, and suggests the mode of its discussion.",
       "url": "https://archive.org/details/philohistor00hegeuoft"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Stuttgart, studies and friends at Tübingen",
+      "citation": "Paul Redding, ‘Georg Wilhelm Friedrich Hegel’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/hegel/"
+    },
+    {
+      "supports": "The opening quote, and philosophy as ‘its time apprehended in thoughts’",
+      "citation": "Elements of the Philosophy of Right, Preface",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/pr/preface.htm"
+    },
+    {
+      "supports": "‘The truth is the whole’; the Absolute is a result",
+      "citation": "Phenomenology of Spirit, Preface, paragraph 20",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm"
+    },
+    {
+      "supports": "Reality grasped ‘not as Substance but as Subject as well’",
+      "citation": "Phenomenology of Spirit, Preface, paragraph 17",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm"
+    },
+    {
+      "supports": "One-sided concepts pass into their opposites",
+      "citation": "Encyclopaedia Logic, section 81",
+      "text": "logic",
+      "chapter": 7
+    },
+    {
+      "supports": "In the struggle for recognition only one side is recognised",
+      "citation": "Phenomenology of Spirit, chapter IV A, paragraph 185",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm"
+    },
+    {
+      "supports": "History as progress in the consciousness of freedom",
+      "citation": "Lectures on the Philosophy of History, Introduction",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hi/history3.htm"
+    },
+    {
+      "supports": "Art in its highest possibilities is ‘a thing of the past’",
+      "citation": "Lectures on Aesthetics, Introduction",
+      "text": "introduction-to-the-philosophy-of-fine-art",
+      "chapter": 1
     }
   ]
 }

@@ -21,29 +21,35 @@
   "taught": [
     {
       "thinker": "wittgenstein",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Wittgenstein later recalled that, in his early work, he thought philosophy should analyse every proposition completely. The model he had vaguely in mind was Russell’s definition of the word ‘the’."
     }
   ],
   "influenced": [
     {
       "thinker": "ayer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "At sixteen Ayer read Russell’s Sceptical Essays and took as his lifelong motto Russell’s argument that we should not believe a claim when there is no reason to think it true."
     },
     {
       "thinker": "carnap",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Early in 1922 Carnap read Russell’s Our Knowledge of the External World and found the method he needed: the concepts of science could be constructed by grouping experiences together, not reached by analysing them."
     },
     {
       "thinker": "moore",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Moore took up Russell’s new logic but criticised its account of implication, which made it depend only on whether statements are true or false. He brought in the term ‘entailment’ for what holds when one statement really implies another."
     },
     {
       "thinker": "quine",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Quine used Russell’s theory of descriptions to decide what a theory says there is. Phrases such as ‘the so-and-so’ are first analysed away in Russell’s manner, and names are then replaced by predicates."
     },
     {
       "thinker": "ryle",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ryle took Russell’s theory of descriptions as a model for his own work: finding the logical form of expressions whose grammar misleads us."
     }
   ],
   "keyTakeaways": [
@@ -149,6 +155,42 @@
       "title": "A History of Western Philosophy",
       "year": 1945,
       "synopsis": "A lively and opinionated survey from the Presocratics to his own day, setting each philosopher in his social and political circumstances. It became one of his best-selling books."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Ravenscroft in 1872 and the early death of his parents",
+      "citation": "Andrew David Irvine, ‘Bertrand Russell’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/russell/"
+    },
+    {
+      "supports": "The opening quotation",
+      "citation": "Russell, quoted in Andrew David Irvine, ‘Bertrand Russell’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/russell/"
+    },
+    {
+      "supports": "The theory of descriptions: claims about ‘the present King of France’ are false",
+      "citation": "‘On Denoting’ (1905)",
+      "text": "on-denoting",
+      "chapter": 1
+    },
+    {
+      "supports": "What we can understand must be made up of things we are acquainted with",
+      "citation": "The Problems of Philosophy, chapter 5",
+      "text": "problems-of-philosophy",
+      "chapter": 6
+    },
+    {
+      "supports": "Mind and matter are made of a stuff that is neither",
+      "citation": "The Analysis of Mind, Lecture I",
+      "text": "analysis-of-mind",
+      "chapter": 2
+    },
+    {
+      "supports": "Philosophy is valuable for its questions, not for definite answers",
+      "citation": "The Problems of Philosophy, chapter 15",
+      "text": "problems-of-philosophy",
+      "chapter": 16
     }
   ]
 }

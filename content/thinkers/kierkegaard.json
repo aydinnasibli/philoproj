@@ -25,27 +25,35 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Adorno wrote his postdoctoral thesis, published in 1933, on Kierkegaard. He argued against reading ‘existence’ as something purely individual: Kierkegaard’s inwardness, he claimed, carries the marks of its society, as his images of the bourgeois living room show."
     },
     {
       "thinker": "camus",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Camus agreed with Kierkegaard that human life is absurd, but in The Myth of Sisyphus he accused him of running from that insight: instead of living with the absurd, Kierkegaard turns it into an attribute of God and takes refuge in faith."
     },
     {
       "thinker": "heidegger",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Heidegger took the idea of ‘repetition’ from Kierkegaard: a person takes over possibilities handed down by their world and makes them their own. His account of ‘falling’, in which people lose themselves in everyday concerns, also draws on him."
     },
     {
       "thinker": "jaspers",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Jaspers followed Kierkegaard in treating philosophy as a passionate activity in which a person’s own integrity is at stake. He rejected Kierkegaard’s stress on a silent inner life, which he thought failed to show how someone can live authentically."
     },
     {
       "thinker": "sartre",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Sartre used Kierkegaard’s reading of Abraham to explain what he meant by anguish. Told by an angel to sacrifice his son, Abraham must decide for himself whether the voice is really an angel and whether he is the one addressed."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Wittgenstein, who admired Kierkegaard, took up his description of faith as a passion. Religion, in this view, is less a set of doctrines to accept than something that must change how a person lives."
     }
   ],
   "keyTakeaways": [
@@ -122,6 +130,51 @@
       "excerpt": "What is a poet? An unhappy man who conceals profound anguish in his heart, but whose lips are so fashioned that when sighs and groans pass over them they sound like beautiful music.",
       "url": "https://www.gutenberg.org/ebooks/60333",
       "text": "selections"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Copenhagen in 1813, the youngest of seven",
+      "citation": "John Lippitt and C. Stephen Evans, ‘Søren Kierkegaard’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+      "supports": "The opening quotation about an age without passion",
+      "citation": "Either/Or, Part I, ‘Diapsalmata’",
+      "text": "selections",
+      "chapter": 2
+    },
+    {
+      "supports": "Becoming a self takes inwardness, not detached knowledge",
+      "citation": "John Lippitt and C. Stephen Evans, ‘Søren Kierkegaard’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+      "supports": "Passing between the spheres of existence is not automatic",
+      "citation": "John Lippitt and C. Stephen Evans, ‘Søren Kierkegaard’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+      "supports": "Faith gives the finite world back by virtue of the absurd",
+      "citation": "Fear and Trembling, ‘Preliminary Expectoration’",
+      "text": "selections",
+      "chapter": 12
+    },
+    {
+      "supports": "Anxiety is the dizziness of freedom",
+      "citation": "John Lippitt and C. Stephen Evans, ‘Søren Kierkegaard’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+      "supports": "The self is free of despair only in relation to another",
+      "citation": "John Lippitt and C. Stephen Evans, ‘Søren Kierkegaard’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+      "supports": "The irony of a world where everyone counts as a Christian",
+      "citation": "The Moment, ‘A Panegyric on the Human Race’",
+      "text": "selections",
+      "chapter": 21
     }
   ]
 }

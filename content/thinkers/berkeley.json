@@ -22,28 +22,34 @@
   "influenced": [
     {
       "thinker": "ayer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Language, Truth and Logic, Ayer traced his own views back through Russell and Wittgenstein to the empiricism of Berkeley and Hume. He kept Berkeley’s account of physical things in terms of experience, but dropped the God that supported it."
     },
     {
       "thinker": "hume",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In the Treatise, Hume took over Berkeley’s claim that a general idea is only a particular one attached to a word that can call up others like it. In the first Enquiry he called Berkeley’s writings the best lessons in scepticism, though Berkeley had meant to refute sceptics."
     },
     {
       "thinker": "kant",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Kant insisted in the Prolegomena that his idealism was not Berkeley’s. Berkeley, he said, treated space as something learned from experience, while Kant held that space and time are forms our own minds bring to all experience."
     },
     {
       "thinker": "mill",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Mill defined matter as a lasting possibility of sensation: to say an unseen object exists is to say what we would perceive in the right conditions. He remarked that in this sense, and no other, he believed in matter, as did all followers of Berkeley."
     },
     {
       "thinker": "schopenhauer",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Schopenhauer credited Berkeley with being the first to state clearly that the world exists only as an idea for a subject, which is the opening claim of his own main work. He called this a lasting service to philosophy, whatever became of the rest of Berkeley’s teaching, and faulted Kant for neglecting it."
     },
     {
       "thinker": "thomas-reid",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Reid wrote that he once accepted Berkeley’s whole system along with the theory of ideas. Its consequences then made him question the premise both shared with Locke, that the mind perceives only its own ideas, and he argued against that theory."
     }
   ],
   "keyTakeaways": [
@@ -117,6 +123,54 @@
       "synopsis": "A chain of reflections that begins with the medicinal virtues of tar-water and rises, through chemistry and Neoplatonic speculation about fire and the soul of the world, to God and the Trinity. It was his best-selling work in his lifetime.",
       "url": "https://archive.org/details/worksofberkeley03berkuoft",
       "excerpt": "Truth is the cry of all, but the game of a few. Certainly, where it is the chief passion, it doth not give way to vulgar cares and views; nor is it contented with a little ardour in the early time of life; active, perhaps, to pursue, but not so fit to weigh and revise. He that would make a real progress in knowledge must dedicate his age as well as youth, the later growth as well as first fruits, at the altar of Truth."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth, schooling and start at Trinity College",
+      "citation": "Lisa Downing, ‘George Berkeley’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/berkeley/"
+    },
+    {
+      "supports": "The opening quotation: ‘Their esse is percipi’",
+      "citation": "A Treatise concerning the Principles of Human Knowledge, Part I, section 3",
+      "text": "principles-of-human-knowledge",
+      "chapter": 4
+    },
+    {
+      "supports": "An idea can be like nothing but an idea",
+      "citation": "A Treatise concerning the Principles of Human Knowledge, Part I, section 8",
+      "text": "principles-of-human-knowledge",
+      "chapter": 4
+    },
+    {
+      "supports": "Shape and motion cannot be conceived without colour or some other sensible quality",
+      "citation": "A Treatise concerning the Principles of Human Knowledge, Part I, section 10",
+      "text": "principles-of-human-knowledge",
+      "chapter": 4
+    },
+    {
+      "supports": "There is no abstract idea of a triangle",
+      "citation": "A Treatise concerning the Principles of Human Knowledge, Introduction, section 13",
+      "text": "principles-of-human-knowledge",
+      "chapter": 3
+    },
+    {
+      "supports": "The laws of nature are God’s regular ways of producing ideas in us",
+      "citation": "A Treatise concerning the Principles of Human Knowledge, Part I, section 30",
+      "text": "principles-of-human-knowledge",
+      "chapter": 4
+    },
+    {
+      "supports": "Visible things work as a language of nature",
+      "citation": "An Essay towards a New Theory of Vision, section 147",
+      "text": "new-theory-of-vision",
+      "chapter": 3
+    },
+    {
+      "supports": "The Analyst attacked the foundations of Newton’s calculus",
+      "citation": "Lisa Downing, ‘George Berkeley’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/berkeley/"
     }
   ]
 }

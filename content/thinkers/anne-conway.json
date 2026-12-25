@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "leibniz",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Leibniz owned a copy of Conway’s Principles, probably given to him by their friend van Helmont, and approved of it. He saw a likeness between her world of living creatures and his own. How much he took from her, if anything, is uncertain."
     }
   ],
   "keyTakeaways": [
@@ -55,6 +56,48 @@
       "title": "The Conway Letters",
       "year": 1930,
       "synopsis": "Her correspondence with Henry More and members of her family and circle, edited by Marjorie Hope Nicolson in 1930 and revised by Sarah Hutton in 1992. It records her philosophical training in Cartesianism, her illness, and her later turn to the Kabbalah and Quakerism."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her life and her studies by letter with Henry More",
+      "citation": "Sarah Hutton, ‘Lady Anne Conway’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/conway/"
+    },
+    {
+      "supports": "Body is condensed spirit, and spirit is volatile body",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 8, section 5 (translation of 1692)",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "Lifeless matter cannot exist, since everything in God is living",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 7, section 2",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "Christ is the middle nature between God and creatures",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 5",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "Her philosophy is opposed to Descartes, Hobbes and Spinoza",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 9",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "A horse may in time become human",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 6, section 6",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "Suffering heals, and all punishment tends to restoration",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 6, section 10",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
+    },
+    {
+      "supports": "The smallest creature contains infinitely many others",
+      "citation": "The Principles of the Most Ancient and Modern Philosophy, chapter 3, section 5",
+      "url": "https://digital.library.upenn.edu/women/conway/principles/principles.html"
     }
   ]
 }

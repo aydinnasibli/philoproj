@@ -17,23 +17,28 @@
   "influenced": [
     {
       "thinker": "aquinas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Aquinas was the first to see that the Book of Causes, which passed for a work of Aristotle, was drawn from Proclus’ Elements of Theology. He could compare the two because William of Moerbeke had translated the Elements in 1268."
     },
     {
       "thinker": "eriugena",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Eriugena almost certainly never read Proclus himself. Ideas from Proclus, such as that it is truer to deny things of God than to affirm them, reached him through the Christian writer known as Dionysius, whom he translated."
     },
     {
       "thinker": "hegel",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Hegel thought Proclus the best of the Neoplatonists because he worked out his threefold pattern in detail: each of its three parts contains all three again, so that together they form a whole. He lectured on this at length."
     },
     {
       "thinker": "meister-eckhart",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Proclus’ ideas came to Eckhart as part of a Christian Platonism already marked by them and by the Book of Causes, an Arabic reworking of Proclus’ Elements of Theology. Eckhart joined this to the Aristotelianism of the universities."
     },
     {
       "thinker": "nicholas-of-cusa",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nicholas of Cusa was introduced to Proclus’ commentary on Plato’s Parmenides in Cologne by Heimerich of Campo, and went on to study Proclus closely in translation. His own Platonism has some of its main roots there."
     }
   ],
   "keyTakeaways": [
@@ -95,6 +100,48 @@
       "title": "On Providence, Fate and What Depends on Us",
       "year": 0,
       "synopsis": "One of three short treatises, with Ten Problems Concerning Providence and On the Existence of Evils, that survive mainly in Moerbeke’s Latin. It distinguishes providence, which belongs to the gods, from fate, which governs bodies, and argues that the rational soul remains free."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Constantinople, his family from Lycia and his early studies",
+      "citation": "Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "Almost fifty years as head of the Platonic school at Athens",
+      "citation": "Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "The opening quotation: whatever is many shares in the one",
+      "citation": "Elements of Theology, Proposition 1, translated by Thomas Taylor (1816)",
+      "url": "https://archive.org/details/taylor-theology-of-plato-en-t.-2-1816"
+    },
+    {
+      "supports": "Every effect stays in its cause, goes out from it and turns back to it",
+      "citation": "Elements of Theology, Proposition 35, quoted in Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "The henads, or unities, stand between the One and the many and are the gods",
+      "citation": "Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "Evil has no existence of its own, only a parasitic one",
+      "citation": "On the Existence of Evils 50, discussed in Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 3.4",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "The soul descends completely, so it needs ritual as well as reason to return",
+      "citation": "Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 3.6",
+      "url": "https://plato.stanford.edu/entries/proclus/"
+    },
+    {
+      "supports": "Geometry studies what the soul projects into the imagination",
+      "citation": "Christoph Helmig and Carlos Steel, ‘Proclus’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/proclus/"
     }
   ]
 }

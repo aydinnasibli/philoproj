@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "hegel",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hegel read Rameau’s Nephew in Goethe’s German translation of 1805. He quoted it in the Phenomenology of Spirit two years later, using the nephew’s mocking, contradictory talk to show a mind at odds with itself and its society."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Marx named Diderot as his favourite prose writer. In 1869 he sent Engels a copy of Rameau’s Nephew, calling it an unsurpassed masterpiece, and quoted at length what Hegel had said about the divided mind it portrays."
     }
   ],
   "keyTakeaways": [
@@ -95,6 +97,38 @@
       "title": "Jacques the Fatalist",
       "year": 1796,
       "synopsis": "A comic novel, influenced by Sterne’s Tristram Shandy, in which a servant who believes that everything is ‘written up above’ travels with his master while the narrator interrupts and teases the reader. It plays out the problem of determinism and freedom; published in book form in 1796."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Langres, a cutler’s son",
+      "citation": "Charles T. Wolfe and J. B. Shank, ‘Denis Diderot’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/diderot/"
+    },
+    {
+      "supports": "The opening quotation about doubt (in another translation)",
+      "citation": "Philosophical Thoughts, section 31, in Diderot’s Early Philosophical Works, translated by Margaret Jourdain (1916)",
+      "url": "https://archive.org/details/diderotsearlyphi005696mbp"
+    },
+    {
+      "supports": "Only strong passions raise the soul to great things",
+      "citation": "Philosophical Thoughts, section 1, in Diderot’s Early Philosophical Works, translated by Margaret Jourdain (1916)",
+      "url": "https://archive.org/details/diderotsearlyphi005696mbp"
+    },
+    {
+      "supports": "Ideas of morality depend on the senses we have",
+      "citation": "Letter on the Blind, in Diderot’s Early Philosophical Works, translated by Margaret Jourdain (1916)",
+      "url": "https://archive.org/details/diderotsearlyphi005696mbp"
+    },
+    {
+      "supports": "Sensitivity belongs to matter itself",
+      "citation": "Charles T. Wolfe and J. B. Shank, ‘Denis Diderot’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/diderot/"
+    },
+    {
+      "supports": "The Encyclopédie was meant to ‘change the common way of thinking’",
+      "citation": "Charles T. Wolfe and J. B. Shank, ‘Denis Diderot’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/diderot/"
     }
   ]
 }

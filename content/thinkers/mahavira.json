@@ -27,7 +27,9 @@
   "influenced": [
     {
       "thinker": "patanjali",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Patanjali’s five restraints match the vows kept by followers of Mahavira. Jain, Buddhist and Hindu forms of meditation were already drawing on one shared stock of terms, so direct borrowing cannot be shown."
     }
   ],
   "keyTakeaways": [
@@ -71,6 +73,38 @@
       "synopsis": "Thirty-six lectures of sermons, dialogues and verse, which Shvetambara tradition links with Mahavira’s last teaching. Scholars see a collection made over several generations, perhaps from the second century BC. It praises self-conquest above victory in war and explains karma, conduct and release. In the excerpt, translated by Hermann Jacobi (1895), King Nami explains why he is giving up his throne.",
       "excerpt": "Though a man should conquer thousands and thousands of valiant (foes), greater will be his victory if he conquers nobody but himself. Fight with your Self; why fight with external foes? He who conquers himself through himself, will obtain happiness. The five senses, anger, pride, delusion, and greed—difficult to conquer is one’s self; but when that is conquered, everything is conquered.",
       "url": "https://archive.org/details/mlbd.gainasutraspart20000vol-45.unse"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His traditional dates, and his place as the last Jina of this age",
+      "citation": "Marie-Hélène Gorisse, ‘Jaina Philosophy’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+    },
+    {
+      "supports": "No living creature should be harmed (the opening quotation)",
+      "citation": "Acaranga Sutra I.4.1, translated by Hermann Jacobi, Jaina Sutras, Part I, 1884",
+      "url": "https://www.sacred-texts.com/jai/sbe22/sbe2220.htm"
+    },
+    {
+      "supports": "Karma is a kind of matter that draws souls back into bodies",
+      "citation": "Mark Owen Webb, ‘Jain Philosophy’, Internet Encyclopedia of Philosophy, introduction",
+      "url": "https://iep.utm.edu/jain/"
+    },
+    {
+      "supports": "Penance can stop new karma from flowing in",
+      "citation": "Marie-Hélène Gorisse, ‘Jaina Philosophy’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+    },
+    {
+      "supports": "The five vows",
+      "citation": "Mark Owen Webb, ‘Jain Philosophy’, Internet Encyclopedia of Philosophy, section 3",
+      "url": "https://iep.utm.edu/jain/"
+    },
+    {
+      "supports": "He was a contemporary of the Buddha",
+      "citation": "Mark Owen Webb, ‘Jain Philosophy’, Internet Encyclopedia of Philosophy, introduction",
+      "url": "https://iep.utm.edu/jain/"
     }
   ]
 }

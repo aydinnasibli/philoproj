@@ -25,79 +25,99 @@
   "influenced": [
     {
       "thinker": "abelard",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "When Abelard was tried for heresy at Soissons in 1121, he defended his account of the Trinity by pointing to a sentence in Augustine’s On the Trinity. He also wrote a short dialogue with himself, modelled on Augustine’s Soliloquies."
     },
     {
       "thinker": "anselm",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Anselm said that his Monologion contained nothing at odds with Augustine, and told doubtful readers to study Augustine’s On the Trinity before judging it. Yet he argued in his own way, from reason alone, without quoting authorities."
     },
     {
       "thinker": "aquinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aquinas used Augustine as an authority but often reread him through Aristotle. Augustine said the mind needs God’s light to know truth; Aquinas took this light to be a power of understanding that God gives each of us from the start."
     },
     {
       "thinker": "arendt",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Arendt wrote her doctoral thesis on the idea of love in Augustine. From him she later took the thought that every human being is a new beginning, and made it the root of political freedom: to act is to start something new."
     },
     {
       "thinker": "boethius",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Opening his own On the Trinity, Boethius asked readers to judge what had grown from the ideas Augustine planted in him. He took over Augustine’s view that God does not have goodness or greatness but is them."
     },
     {
       "thinker": "bonaventure",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In The Journey of the Mind to God, Bonaventure followed the path Augustine had marked out, from the outer world into the mind and from the mind up to God. He also defended Augustine’s view that certain knowledge needs God’s light."
     },
     {
       "thinker": "camus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Camus wrote his student dissertation on how Plotinus and his followers shaped Augustine’s thought. Augustine, a fellow North African who examined his own life in writing, went on mattering to him, though Camus’ philosophy did without God."
     },
     {
       "thinker": "christine-de-pizan",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Christine’s title The City of Ladies probably plays on Augustine’s City of God, then widely read in a French translation. In another of her books, The Book of the Three Virtues, he is among the authors she cites most."
     },
     {
       "thinker": "descartes",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Descartes’ ‘I think, therefore I am’ resembles Augustine’s reply to the sceptics, that even someone who is mistaken must exist, and was probably prompted by it. Augustine used the point in passing; Descartes made it the foundation of a system."
     },
     {
       "thinker": "duns-scotus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Scotus rejected the theory, drawn from Augustine, that the mind needs special light from God to be certain of anything. He kept Augustine’s language but gave it a new sense: God’s light makes things intelligible rather than acting on us."
     },
     {
       "thinker": "eriugena",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Eriugena took from Augustine the saying that true philosophy is true religion. In the dispute over predestination he claimed only to explain Augustine’s texts, but used them to argue that God condemns no one to evil in advance."
     },
     {
       "thinker": "malebranche",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Malebranche built his doctrine that we see all things in God on Augustine’s claim that we see God whenever we know an eternal truth. He used it against Descartes’ view that such truths depend on God’s free choice."
     },
     {
       "thinker": "meister-eckhart",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Eckhart often quoted Augustine in his sermons. In one on the birth of God’s Son he cites Augustine as saying that this birth never stops, then adds his own question: what good is it to me unless it also takes place in my soul?"
     },
     {
       "thinker": "nicholas-of-cusa",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nicholas of Cusa read Augustine as teaching that we come closest to God by understanding how little we know. He drew on him in his Defence of Learned Ignorance, and in sermons treated such ignorance as humility."
     },
     {
       "thinker": "pascal",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Pascal took from Augustine his picture of human nature as corrupted by Adam’s fall and unable to heal itself. Recovery, faith included, is God’s gift and cannot be earned; Pascal defended this against those who gave free will a larger part."
     },
     {
       "thinker": "roger-bacon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bacon’s theory of signs combined Augustine’s work on signs with Aristotle’s logic. He also took from Augustine, among others, the idea that God’s light in the mind lies behind the wisdom passed down through the ages."
     },
     {
       "thinker": "thomas-more",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In 1501 More lectured in London on Augustine’s City of God, treating it as history and philosophy more than theology. He quoted Augustine more than any other author, but insisted that even Augustine could be wrong."
     },
     {
       "thinker": "william-of-ockham",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ockham cited Augustine’s On the Trinity for the idea that we think in inner words that belong to no spoken language. He also quoted it at length when explaining how the mind forms general images from particular things it has seen."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Wittgenstein opened the Philosophical Investigations with Augustine’s account of how he learned to speak. He saw in it a tempting picture, that words are names for objects, and argued that this covers only a small part of what language does."
     }
   ],
   "keyTakeaways": [
@@ -155,6 +175,53 @@
       "excerpt": "Accordingly, two cities have been formed by two loves: the earthly by the love of self, even to the contempt of God; the heavenly by the love of God, even to the contempt of self. The former, in a word, glories in itself, the latter in the Lord. For the one seeks glory from men; but the greatest glory of the other is God, the witness of conscience. The one lifts up its head in its own glory; the other says to its God, \"Thou art my glory, and the lifter up of mine head.\"",
       "url": "https://www.gutenberg.org/ebooks/45304",
       "text": "city-of-god"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Thagaste, his family and his schooling",
+      "citation": "Christian Tornau, ‘Augustine of Hippo’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+      "supports": "The opening quotation: the heart is restless until it rests in God",
+      "citation": "Confessions I.1, translated by E. B. Pusey",
+      "text": "confessions",
+      "chapter": 1
+    },
+    {
+      "supports": "Evil is not a substance, and moral evil comes from the will turning away from God",
+      "citation": "Confessions VII.16, translated by E. B. Pusey",
+      "text": "confessions",
+      "chapter": 7
+    },
+    {
+      "supports": "Past and future exist only in the mind, as memory and expectation",
+      "citation": "Confessions XI.20, translated by E. B. Pusey",
+      "text": "confessions",
+      "chapter": 12
+    },
+    {
+      "supports": "‘If I am deceived, I am’: his answer to the sceptics",
+      "citation": "The City of God XI.26, translated by Marcus Dods",
+      "text": "city-of-god",
+      "chapter": 28
+    },
+    {
+      "supports": "Two loves make two cities",
+      "citation": "The City of God XIV.28, translated by Marcus Dods",
+      "text": "city-of-god",
+      "chapter": 35
+    },
+    {
+      "supports": "Belief comes first and understanding should follow",
+      "citation": "Christian Tornau, ‘Augustine of Hippo’, Stanford Encyclopedia of Philosophy, section 5.3",
+      "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+      "supports": "Even the first step towards faith is a gift of God’s grace",
+      "citation": "Christian Tornau, ‘Augustine of Hippo’, Stanford Encyclopedia of Philosophy, section 7.6",
+      "url": "https://plato.stanford.edu/entries/augustine/"
     }
   ]
 }

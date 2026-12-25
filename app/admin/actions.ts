@@ -161,15 +161,18 @@ export async function savePhilosopher(input: PhilosopherInput): Promise<ActionRe
       previousSlug = prev.slug;
     }
 
-    // The form does not show what a link is like (a critic, a doubted link), so it is carried over.
-    const natures = existingId
+    // The form does not show what a link is like (a critic, a doubted link) or its note, so they are carried over.
+    const previous = existingId
       ? await db
           .select()
           .from(t.philosopherLinks)
           .where(or(eq(t.philosopherLinks.sourceId, id), eq(t.philosopherLinks.targetId, id)))
       : [];
-    const natureOf = new Map(natures.map((l) => [`${l.sourceId}:${l.targetId}:${l.type}`, l.nature]));
-    const kept = links.map((l) => ({ ...l, nature: natureOf.get(`${l.sourceId}:${l.targetId}:${l.type}`) ?? ("" as const) }));
+    const before = new Map(previous.map((l) => [`${l.sourceId}:${l.targetId}:${l.type}`, l]));
+    const kept = links.map((l) => {
+      const old = before.get(`${l.sourceId}:${l.targetId}:${l.type}`);
+      return { ...l, nature: old?.nature ?? ("" as const), note: old?.note ?? "" };
+    });
 
     await runBatch([
       existingId

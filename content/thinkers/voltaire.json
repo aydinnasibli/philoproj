@@ -26,23 +26,28 @@
   "influenced": [
     {
       "thinker": "condorcet",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Condorcet visited Voltaire at Ferney with d’Alembert in 1770, wrote to him until his death and treated him as a master in the fight against injustice, though he told him plainly when he thought him wrong. He later wrote Voltaire’s biography."
     },
     {
       "thinker": "diderot",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Voltaire’s book on Newton described an operation that gave sight to a boy born blind, and first stirred French interest in what such a person would see. Diderot took up the question in his Letter on the Blind of 1749, which won him Voltaire’s praise."
     },
     {
       "thinker": "du-chatelet",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Voltaire and Du Châtelet lived and worked together at Cirey from 1734 and campaigned side by side for Newton’s physics. She helped with the technical parts of his book on Newton and reviewed it in print, then sought a metaphysical basis for that physics."
     },
     {
       "thinker": "nietzsche",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nietzsche published Human, All Too Human in 1878, the hundredth anniversary of Voltaire’s death, and put Voltaire’s name on it. In Ecce Homo he called this a step towards himself, since Voltaire was, like him, an aristocrat of the intellect."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In his Confessions, Rousseau says that reading Voltaire made him want to write elegantly and imitate his style, and that the Philosophical Letters, Voltaire’s book on England, gave him a liking for study that never left him."
     }
   ],
   "keyTakeaways": [
@@ -111,6 +116,53 @@
       "synopsis": "Short, often ironic alphabetical articles on religion, morals and metaphysics, conceived at Potsdam in 1752 and published anonymously as a pocket dictionary. It attacks dogma, fanaticism and scriptural literalism, and was condemned in Geneva and Paris.",
       "url": "https://www.gutenberg.org/ebooks/18569",
       "text": "philosophical-dictionary"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 1694 and his family",
+      "citation": "J. B. Shank, ‘Voltaire’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/voltaire/"
+    },
+    {
+      "supports": "The opening quotation: ‘If God did not exist…’",
+      "citation": "Voltaire, Epistle to the Author of the Book ‘The Three Impostors’, Voltaire Society of America, Whitman College",
+      "url": "https://www.whitman.edu/VSA/trois.imposteurs.html"
+    },
+    {
+      "supports": "We are all fallible, so we should pardon one another",
+      "citation": "Philosophical Dictionary, ‘Tolerance’",
+      "text": "philosophical-dictionary",
+      "chapter": 93
+    },
+    {
+      "supports": "‘We must cultivate our garden’",
+      "citation": "Candide, chapter 30",
+      "text": "candide",
+      "chapter": 31
+    },
+    {
+      "supports": "No theory that all is well can explain away the Lisbon earthquake",
+      "citation": "Poem on the Lisbon Disaster",
+      "text": "on-toleration",
+      "chapter": 13
+    },
+    {
+      "supports": "Many religions side by side keep England free and at peace",
+      "citation": "Letters Concerning the English Nation, Letter VI",
+      "text": "letters-on-england",
+      "chapter": 7
+    },
+    {
+      "supports": "Locke studied the soul by observation, where others wrote romances",
+      "citation": "Letters Concerning the English Nation, Letter XIII",
+      "text": "letters-on-england",
+      "chapter": 14
+    },
+    {
+      "supports": "He and Du Châtelet campaigned for Newton from Cirey",
+      "citation": "J. B. Shank, ‘Voltaire’, Stanford Encyclopedia of Philosophy, section 1.4",
+      "url": "https://plato.stanford.edu/entries/voltaire/"
     }
   ]
 }

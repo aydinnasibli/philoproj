@@ -10,6 +10,7 @@ An interactive map of the world’s philosophy (thinkers, schools, lineages, and
 - `.env.local` is pulled from Vercel **production** (see README), so `db:migrate`, `db:studio` and `content:*` work on the database named there.
 - `content/` holds eras, thinkers, schools, paths (one JSON per slug) and books; format in `content/README.md`, limits in `db/content/format.ts`. The site reads the database, not these files: a push shows on the deployed site only after the next deploy. Thinkers, schools and paths appear only when `published`.
 - Routes are in `app/` (`/admin` edits content), components in `components/<area>/`. Public reads go in `lib/content.ts` (`use cache` + tags from `lib/content-tags.ts`); admin actions call `requireAdmin()` and `updateTag()`.
+- `lib/book-rights.ts` lists books still in copyright outside the US; `proxy.ts` answers 451 for them by country. Add new books there when a contributor died in 1926 or later.
 - `proxy.ts` handles route protection and the CSP (add any new external origin there). PostHog is proxied through `/ingest`.
 - Neon's HTTP driver has no interactive transactions: use `db.batch([...])`.
 - Env vars (checked in `lib/env.ts`, listed in `.env.example`): `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`, `CLERK_WEBHOOK_SIGNING_SECRET`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `BLOB_READ_WRITE_TOKEN`, `NEXT_PUBLIC_POSTHOG_KEY`, `NEXT_PUBLIC_POSTHOG_HOST`, `OPENAI_API_KEY`, `OPENAI_MODEL`, `NEXT_PUBLIC_SITE_URL`.

@@ -35,7 +35,7 @@
     "Mary Astell was born in Newcastle upon Tyne on 12 November 1666, the daughter of Peter Astell, a coal merchant, and Mary Errington. Her family was Royalist and loyal to the Church of England. As a girl she had no formal schooling; according to the main biographical tradition she was taught by her uncle Ralph Astell, a Cambridge-educated clergyman, and scholars have linked what he taught her to the Cambridge Platonists. Her uncle died in 1677 and her father in 1678, leaving the family with reduced means. Much about her early years is known only in outline.",
     "In the late 1680s, in her early twenties, she moved to London and settled in Chelsea, where she lived for most of the rest of her life. At first she was poor, and she appealed for help to William Sancroft, Archbishop of Canterbury, to whom she presented a manuscript collection of her poems in 1689. In Chelsea she found friends and patrons among a circle of wealthy and devout women, among them Lady Catherine Jones, Lady Elizabeth Hastings and Lady Ann Coventry. In September 1693 she wrote to John Norris, rector of Bemerton and the leading English follower of Malebranche, with a philosophical objection to one of his sermons. Their exchange was published in 1695 as Letters Concerning the Love of God.",
     "Her first book, A Serious Proposal to the Ladies, appeared anonymously in 1694 as the work of ‘a Lover of her Sex’ and went through several editions; a second part followed in 1697. An anecdote recorded by George Ballard in 1752 says that a great lady, variously identified as Princess Anne or Lady Elizabeth Hastings, was ready to fund the proposed college until Bishop Gilbert Burnet warned her that it would look like a nunnery; the story cannot be confirmed. In 1696 Damaris Masham attacked the Letters in A Discourse Concerning the Love of God. An Essay in Defence of the Female Sex of the same year was long attributed to Astell, but is now usually given to Judith Drake.",
-    "Some Reflections upon Marriage (1700) was prompted by the case of Hortense Mancini, Duchess of Mazarin, who had fled her husband and lived in Chelsea until her death in 1699. A third edition of 1706 added a preface answering critics, which contains her best-known lines. In 1704 she published three Tory pamphlets against the Dissenters and their Whig allies, including An Impartial Enquiry into the Causes of Rebellion and Civil War, and in 1705 a long treatise of philosophical theology, The Christian Religion, as Profess’d by a Daughter of the Church of England. Bart’lemy Fair, an attack on Shaftesbury’s Letter Concerning Enthusiasm, followed in 1709. That year the Tatler mocked her as ‘Madonella’, and with her patrons’ support she helped to found a charity school for girls in Chelsea. In 1724 she wrote a preface for Lady Mary Wortley Montagu’s letters from Turkey. She died in Chelsea on 11 May 1731, not long after a mastectomy for breast cancer, and was buried there.",
+    "Some Reflections upon Marriage (1700) was prompted by the case of Hortense Mancini, Duchess of Mazarin, who had fled her husband and lived in Chelsea until her death in 1699. A third edition of 1706 added a preface answering critics, which contains her best-known lines. In 1704 she published three Tory pamphlets against the Dissenters and their Whig allies, including An Impartial Enquiry into the Causes of Rebellion and Civil War, and in 1705 a long treatise of philosophical theology, The Christian Religion, as Profess’d by a Daughter of the Church of England. Bart’lemy Fair, an attack on Shaftesbury’s Letter Concerning Enthusiasm, followed in 1709. That year the Tatler mocked her as ‘Madonella’, and with her patrons’ support she helped to found a charity school for girls in Chelsea. In 1724 she wrote a preface for Lady Mary Wortley Montagu’s letters from Turkey. She died in Chelsea in May 1731, not long after a mastectomy for breast cancer, and was buried there.",
     "Astell’s thought starts from Descartes’ distinction between mind and body. The mind, not the body, is the self; minds have no sex, and women have the same rational souls and the same duty to perfect them as men. If women seem vain or trivial, the cause is an education that trains them for display and keeps them from serious study. Her remedy in the first part of the Proposal was a residential community for women, devoted to learning and devotion but without irrevocable vows. The second part, influenced by Descartes and the Port-Royal Logic of Arnauld and Nicole, teaches a method of thinking that needs no learned languages, together with an account of how the will can govern the passions.",
     "In Some Reflections upon Marriage she described marriage as an institution in which a wife accepts the rule of a man for life, often for the sake of money or rank. She accepted that a wife must obey, but insisted that this subordination was a matter of social order and gave no evidence of women’s natural inferiority. In the 1706 preface she turned on the Whig defenders of the Revolution of 1688, Locke among them: if absolute sovereignty is not necessary in a state, she asked, why is it necessary in a family? In The Christian Religion she set out a rational Anglican theology, argued that the soul is immaterial, criticised Locke’s suggestion that matter might think, and answered Masham.",
     "Astell was well known in her lifetime and was praised in Ballard’s Memoirs of Several Ladies of Great Britain (1752), but she was largely forgotten in the nineteenth century. Florence Smith’s study of 1916 and Ruth Perry’s biography The Celebrated Mary Astell (1986) began a revival, and she is now read as one of the first English writers to make a sustained philosophical case for women’s education. Scholars continue to debate how her feminism fits with her Toryism and her attacks on Locke. Comparisons with Mary Wollstonecraft are common, but there is no clear evidence that Wollstonecraft read her."
@@ -83,6 +83,53 @@
       "title": "Bart’lemy Fair: or, An Enquiry after Wit",
       "year": 1709,
       "synopsis": "A satirical reply to Shaftesbury’s Letter Concerning Enthusiasm, which had recommended ridicule as a test of religious zeal. Astell defends serious religion and argues that mockery of this kind undermines both faith and morality."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her birth in Newcastle, her Royalist family and her death in Chelsea",
+      "citation": "Jacqueline Broad, ‘Mary Astell’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/mary-astell/"
+    },
+    {
+      "supports": "The opening quotation: ‘If all Men are born free…’",
+      "citation": "Some Reflections upon Marriage, preface added in 1706 (printed as the Appendix in this edition)",
+      "text": "reflections-upon-marriage",
+      "chapter": 4
+    },
+    {
+      "supports": "If absolute power is wrong in a kingdom, it cannot be right in a family",
+      "citation": "Some Reflections upon Marriage, preface added in 1706 (printed as the Appendix in this edition)",
+      "text": "reflections-upon-marriage",
+      "chapter": 4
+    },
+    {
+      "supports": "Women’s failings come from a poor upbringing, not from nature",
+      "citation": "A Serious Proposal to the Ladies, Part I",
+      "text": "serious-proposal-to-the-ladies",
+      "chapter": 1
+    },
+    {
+      "supports": "Her plan for a ‘Religious Retirement’ for women",
+      "citation": "A Serious Proposal to the Ladies, Part I",
+      "text": "serious-proposal-to-the-ladies",
+      "chapter": 1
+    },
+    {
+      "supports": "Judge only of what is clearly understood",
+      "citation": "A Serious Proposal to the Ladies, Part II, Chapter III",
+      "text": "serious-proposal-to-the-ladies",
+      "chapter": 8
+    },
+    {
+      "supports": "Desire belongs to God, benevolence to other people",
+      "citation": "Alice Sowaal, ‘Mary Astell’, Stanford Encyclopedia of Philosophy, section 1.3",
+      "url": "https://plato.stanford.edu/entries/astell/"
+    },
+    {
+      "supports": "She rejected the occasionalism that Norris defended",
+      "citation": "Alice Sowaal, ‘Mary Astell’, Stanford Encyclopedia of Philosophy, section 1.3.1",
+      "url": "https://plato.stanford.edu/entries/astell/"
     }
   ]
 }

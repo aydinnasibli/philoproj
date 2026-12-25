@@ -64,6 +64,13 @@
       "when": 1797972819141,
       "tag": "0008_thinker_details",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1798142036398,
+      "tag": "0009_sources",
+      "breakpoints": true
     }
   ]
 }

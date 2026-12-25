@@ -21,59 +21,72 @@
   "taught": [
     {
       "thinker": "shaftesbury",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Locke directed the young Shaftesbury’s education, and they stayed friends for life. Shaftesbury nevertheless rejected his teacher’s attack on innate ideas, holding that a sense of right and beauty belongs to human nature."
     }
   ],
   "influenced": [
     {
       "thinker": "berkeley",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Berkeley kept Locke’s view that we perceive ideas and turned it against matter. He denied that we can form abstract general ideas as Locke described, and argued that shape and motion depend on the mind just as much as colour and taste do."
     },
     {
       "thinker": "burke",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his Philosophical Enquiry into the sublime and beautiful Burke worked with Locke’s Essay beside him. He adopted Locke’s distinction between wit and judgement, but disputed his views that relief from pain is a pleasure and that darkness is not naturally frightening."
     },
     {
       "thinker": "condorcet",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his history of human progress Condorcet praised Locke for breaking ideas down into simpler ones and for marking the limits of what we can know. He believed that this method had since been adopted by philosophers in every field."
     },
     {
       "thinker": "diderot",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Diderot accepted from Locke that knowledge comes through the senses, and carried the idea further. In his Letter on the Blind he asked how a person lacking one sense would think, and from there moved towards a materialist view of nature."
     },
     {
       "thinker": "hume",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Hume counted Locke among those who had begun to put the study of human nature on a new footing, by experience. He took over the rule that ideas come from experience, but separated ideas from the livelier impressions they copy."
     },
     {
       "thinker": "leibniz",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Leibniz answered Locke’s Essay with a book-length commentary, the New Essays. Against the mind as a blank tablet he defended innate ideas, and against Locke’s suggestion that matter might think he held that the soul is immaterial."
     },
     {
       "thinker": "montesquieu",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Montesquieu studied Locke’s political writings during his stay in England from 1729 to 1731. They helped him to work out the principles of a free government, which he set before European readers in The Spirit of the Laws."
     },
     {
       "thinker": "rawls",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rawls took from Locke, along with Rousseau and Kant, the idea of justifying a political order by what free and equal people would agree to. He made the agreement hypothetical and used it to choose principles of justice, not to found a government."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rousseau borrowed Locke’s maxim that there is no injury where there is no property, using it to tell how property brought conflict. In Emile he rejected Locke’s advice to reason with children, who he thought should first be allowed to be children."
     },
     {
       "thinker": "thomas-reid",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Reid blamed Locke for the doctrine that we perceive only ideas, which he thought led to scepticism. He also attacked Locke’s account of personal identity: remembering a past act is evidence that I did it, not what makes me the same person."
     },
     {
       "thinker": "voltaire",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Voltaire gave Locke a chapter of his Letters on England and presented him to French readers as the first to describe the mind by observation. He favoured this over the innate ideas and grand theories of Descartes and Malebranche."
     },
     {
       "thinker": "wollstonecraft",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wollstonecraft followed Locke in holding that morality is learned through early habits, and quoted him against crushing a child’s spirit by harshness. Unlike him she preferred schools to home teaching, and claimed the same education for girls."
     }
   ],
   "keyTakeaways": [
@@ -134,6 +147,55 @@
       "synopsis": "Published anonymously. Read from the Gospels themselves, the faith required of a Christian is simple: to believe that Jesus is the Messiah and to live a good life. Attacked by the clergyman John Edwards, Locke defended it in two Vindications.",
       "excerpt": "There are works to follow belonging to repentance, as well as sorrow for what is past. These two, faith and repentance, i. e. believing Jesus to be the Messiah, and a good life, are the indispensable conditions of the new covenant, to be performed by all those who would obtain eternal life.",
       "url": "https://archive.org/details/thereasonablenes00lockuoft"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, medicine, politics with Lord Ashley, exile and last years",
+      "citation": "William Uzgalis, ‘John Locke’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/locke/"
+    },
+    {
+      "supports": "‘No man’s knowledge here can go beyond his experience’",
+      "citation": "An Essay Concerning Human Understanding, Book II, chapter 1, section 19",
+      "text": "essay-concerning-human-understanding",
+      "chapter": 6
+    },
+    {
+      "supports": "The mind starts as ‘white paper’, furnished by sensation and reflection",
+      "citation": "An Essay Concerning Human Understanding, Book II, chapter 1, section 2",
+      "text": "essay-concerning-human-understanding",
+      "chapter": 6
+    },
+    {
+      "supports": "Secondary qualities are only powers in bodies to cause sensations",
+      "citation": "An Essay Concerning Human Understanding, Book II, chapter 8, section 14",
+      "text": "essay-concerning-human-understanding",
+      "chapter": 13
+    },
+    {
+      "supports": "Personal identity lies in consciousness",
+      "citation": "An Essay Concerning Human Understanding, Book II, chapter 27",
+      "text": "essay-concerning-human-understanding",
+      "chapter": 33
+    },
+    {
+      "supports": "The law of nature forbids harming others",
+      "citation": "Second Treatise of Government, chapter 2, section 6",
+      "text": "second-treatise-of-government",
+      "chapter": 3
+    },
+    {
+      "supports": "Labour makes property",
+      "citation": "Second Treatise of Government, chapter 5, section 27",
+      "text": "second-treatise-of-government",
+      "chapter": 6
+    },
+    {
+      "supports": "The care of souls is not the magistrate’s business",
+      "citation": "A Letter Concerning Toleration",
+      "text": "a-letter-concerning-toleration",
+      "chapter": 1
     }
   ]
 }

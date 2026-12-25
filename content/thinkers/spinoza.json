@@ -27,7 +27,8 @@
   "influenced": [
     {
       "thinker": "feuerbach",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Feuerbach’s first book followed Spinoza’s idea of God as one with everything, and his later criticism of religion claimed the same standpoint as the Theological-Political Treatise."
     },
     {
       "thinker": "fichte",
@@ -35,16 +36,19 @@
     },
     {
       "thinker": "hegel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Hegel took Spinoza’s one substance as the point where philosophy has to begin, but objected that it is fixed and lifeless: the whole must be grasped as a subject that develops, not only as a substance."
     },
     {
       "thinker": "jaspers",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Jaspers came to philosophy as a student by reading Spinoza’s Ethics, alongside Kant’s Critique of Pure Reason."
     },
     {
       "thinker": "leibniz",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "They met in November 1676 and talked about the still unpublished Ethics. Leibniz went on to define his own system partly against Spinoza, whose necessitarianism he saw as a threat."
     },
     {
       "thinker": "nietzsche",
@@ -52,7 +56,8 @@
     },
     {
       "thinker": "schelling",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "The Pantheism controversy made Spinoza’s monism a live question for Schelling. He wanted its unity of mind and nature without its fatalism, which he thought made human freedom to do good and evil incomprehensible."
     }
   ],
   "keyTakeaways": [
@@ -120,6 +125,72 @@
       "synopsis": "His last work, unfinished at his death: a realistic study, based on human nature as it is, of how monarchies and aristocracies can be made stable; the chapters on democracy were barely begun.",
       "excerpt": "And that I might investigate the subject-matter of this science with the same freedom of spirit as we generally use in mathematics, I have laboured carefully, not to mock, lament, or execrate, but to understand human actions; and to this end I have looked upon passions, such as love, hatred, anger, envy, ambition, pity, and the other perturbations of the mind, not in the light of vices of human nature, but as properties, just as pertinent to it, as are heat, cold, storm, thunder, and the like to the nature of the atmosphere, which phenomena, though inconvenient, are yet necessary, and have fixed causes …",
       "url": "https://archive.org/details/chiefworksofbene01spin"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, the ban of 1656 and the books he published",
+      "citation": "Steven Nadler, ‘Baruch Spinoza’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "supports": "There is only one substance, God",
+      "citation": "Ethics, Part I, Proposition 14",
+      "text": "ethics",
+      "chapter": 1
+    },
+    {
+      "supports": "Nature does not work towards ends",
+      "citation": "Ethics, Part I, Appendix",
+      "text": "ethics",
+      "chapter": 2
+    },
+    {
+      "supports": "Mind and body are one thing conceived in two ways",
+      "citation": "Ethics, Part II, Proposition 7",
+      "text": "ethics",
+      "chapter": 3
+    },
+    {
+      "supports": "Each thing strives to persist in its being",
+      "citation": "Ethics, Part III, Propositions 6–7",
+      "text": "ethics",
+      "chapter": 5
+    },
+    {
+      "supports": "‘A free man thinks of death least of all things’",
+      "citation": "Ethics, Part IV, Proposition 67",
+      "text": "ethics",
+      "chapter": 8
+    },
+    {
+      "supports": "Understanding a passion frees us from it, and blessedness is virtue itself",
+      "citation": "Ethics, Part V, Propositions 3 and 42",
+      "text": "ethics",
+      "chapter": 9
+    },
+    {
+      "supports": "Scripture is to be interpreted as nature is studied",
+      "citation": "Theological-Political Treatise, chapter 7",
+      "text": "theologico-political-treatise",
+      "chapter": 9
+    },
+    {
+      "supports": "Scripture teaches obedience, not philosophy",
+      "citation": "Theological-Political Treatise, chapter 13",
+      "text": "theologico-political-treatise",
+      "chapter": 16
+    },
+    {
+      "supports": "‘The true aim of government is liberty’",
+      "citation": "Theological-Political Treatise, chapter 20",
+      "text": "theologico-political-treatise",
+      "chapter": 24
+    },
+    {
+      "supports": "Who is left out of his democracy, and his debt to Machiavelli",
+      "citation": "Justin Steinberg, ‘Spinoza’s Political Philosophy’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/spinoza-political/"
     }
   ]
 }

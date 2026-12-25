@@ -24,15 +24,18 @@
   "influenced": [
     {
       "thinker": "chrysippus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Chrysippus studied with Zeno’s successor Cleanthes and later headed the school Zeno had founded. He kept Zeno’s doctrines, such as the division of philosophy into logic, physics and ethics and the two principles of matter and reason, and built them into a system."
     },
     {
       "thinker": "epictetus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Four centuries after Zeno, Epictetus still read his works and took the essentials of his own teaching from the early Stoics. He also held Zeno up as an example, telling students to ask how Socrates or Zeno would behave when they had to meet an important person."
     },
     {
       "thinker": "seneca",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Seneca counted himself a member of Zeno’s school but refused to be bound by one man’s rules. In On Anger he uses Zeno’s saying that even a wise man’s mind keeps a scar after the wound has healed, to explain that the wise still feel faint shadows of passion."
     }
   ],
   "keyTakeaways": [
@@ -75,6 +78,43 @@
       "year": 0,
       "synopsis": "The main source for Zeno, written probably in the third century AD: his life and sayings, the list of his works, the Athenian decree in his honour, and a long summary of Stoic doctrine that often names him. It rests on earlier writers whose works are lost.",
       "excerpt": "This is why Zeno was the first (in his treatise On the Nature of Man) to designate as the end “life in agreement with nature” (or living agreeably to nature), which is the same as a virtuous life, virtue being the goal towards which nature guides us. So too Cleanthes in his treatise On Pleasure, as also Posidonius, and Hecato in his work On Ends. Again, living virtuously is equivalent to living in accordance with experience of the actual course of nature, as Chrysippus says in the first book of his De finibus; for our individual natures are parts of the nature of the whole universe.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "He founded the Stoic school around 300 BC, after studying with the Cynic Crates",
+      "citation": "Marion Durand, Simon Shogry and Dirk Baltzly, ‘Stoicism’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "supports": "‘I made a prosperous voyage when I suffered shipwreck’",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 4, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "The end of life is ‘life in agreement with nature’",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 87, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "Passion is an irrational movement in the soul, or impulse in excess",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 110, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "From impression to knowledge, shown with an open palm and a closed fist",
+      "citation": "Cicero, Academic Questions, Book II, section 145, translated by C. D. Yonge",
+      "url": "https://www.gutenberg.org/ebooks/29247"
+    },
+    {
+      "supports": "Passive matter and the active reason in it, which is God",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 134, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "His Republic had no temples, law courts or money",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 33, translated by R. D. Hicks",
       "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
     }
   ]

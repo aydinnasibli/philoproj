@@ -23,109 +23,135 @@
   "taught": [
     {
       "thinker": "aristotle",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aristotle came to Plato’s Academy at about seventeen and stayed until Plato died. In his Ethics he argues against the Forms ‘introduced by friends of our own’, saying that a philosopher must put truth before friendship."
     }
   ],
   "influenced": [
     {
       "thinker": "al-farabi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Al-Farabi modelled the ruler of his excellent city on Plato’s philosopher-ruler, chosen for intelligence and wisdom. He also wrote a summary of the Laws, though he may have known both books only through partial Arabic versions."
     },
     {
       "thinker": "al-kindi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In a work on recollection al-Kindi follows Plato: we do not learn the forms that only the mind can grasp, but remember them from before the soul entered the body. He probably knew the idea from an Arabic version of the Phaedo."
     },
     {
       "thinker": "anne-conway",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Conway studied philosophy with the Cambridge Platonist Henry More, and her own system is Platonist in type. Her account of creatures rising or sinking according to their goodness echoes what Plato’s Phaedo says of the soul after death."
     },
     {
       "thinker": "augustine",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Reading ‘books of the Platonists’ in Latin taught Augustine to look for a truth that is not bodily. He put Plato above all other pagan philosophers, and placed the Platonic Forms in the mind of God, as patterns for created things."
     },
     {
       "thinker": "boethius",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Boethius planned to translate all of Plato into Latin but was executed first. His Consolation of Philosophy borrows its great prayer from the Timaeus, and takes from the Gorgias the claim that wrongdoers are unhappier than their victims."
     },
     {
       "thinker": "cicero",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Cicero thought Plato the greatest of philosophers and took over his dialogue form, bringing it into Latin. In his own Republic he replaced Plato’s imaginary city with the actual history and constitution of Rome."
     },
     {
       "thinker": "emerson",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Emerson made Plato the philosopher among his Representative Men and wrote that ‘Plato is philosophy, and philosophy, Plato’. He praised him for joining an Eastern sense of unity to a European love of definition and detail."
     },
     {
       "thinker": "erasmus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Erasmus repeated Plato’s view that the best ruler must be a philosopher, but by this he meant someone who sees past appearances and follows what is good. He held that only Christ’s teaching, not Plato’s, was certain."
     },
     {
       "thinker": "gadamer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gadamer wrote both his doctoral thesis and his next dissertation on Plato. He looked for Plato’s thought in the give and take of the dialogues, not in a hidden doctrine, and made this open questioning his model for all understanding."
     },
     {
       "thinker": "levinas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Levinas took up Plato’s idea of a Good ‘beyond being’ to support his view that goodness cannot be explained by what exists. For him it shows itself when one person answers to another’s need."
     },
     {
       "thinker": "mill",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Mill read Plato’s dialogues in boyhood and said their method of questioning became part of his own mind. What he valued was this training in clearing up confused ideas, not the doctrines usually called Platonist."
     },
     {
       "thinker": "murdoch",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Murdoch, who called herself ‘a kind of Platonist’, took from Plato the Good as a light by which we see the goodness of particular things. She did not accept that Forms are more real than individuals or belong to another world."
     },
     {
       "thinker": "nicholas-of-cusa",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nicholas drew his idea of ‘learned ignorance’, knowing that one does not know, partly from the Socrates of Plato’s dialogues. He also met Plato through Proclus, whose commentary on the Parmenides he came to know in Cologne."
     },
     {
       "thinker": "plotinus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Plotinus treated Plato’s dialogues as holding a complete system that needed only to be drawn out. He identified his highest principle, the One, with both the One of the Parmenides and the Form of the Good in the Republic."
     },
     {
       "thinker": "porphyry",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In his history of philosophy Porphyry made Plato the point at which the full truth was revealed. He commented on the Timaeus, and argued that Plato and Aristotle agree on what matters most, a view later Neoplatonists adopted."
     },
     {
       "thinker": "proclus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Proclus wrote long commentaries on Plato’s dialogues, five of which survive. He read the Parmenides as the most theological of them, and built from it and other passages a systematic account of the gods, the Platonic Theology."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rousseau called Plato’s Republic the finest treatise on education ever written, and took it as his picture of public education. In Emile he set out the other kind, a private upbringing, because he thought true public education no longer possible."
     },
     {
       "thinker": "schelling",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "As a student in Tübingen Schelling filled notebooks on Plato and in 1794 wrote a commentary on the Timaeus. A recent study finds him reusing, throughout his early works, the Philebus’ scheme of limit, the unlimited, their mixture and its cause."
     },
     {
       "thinker": "schopenhauer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Schopenhauer placed Platonic Ideas between the will and the everyday world: they are the timeless patterns of which individual things are copies in space and time. He thought Plato and Kant agreed at bottom that such things are mere appearance."
     },
     {
       "thinker": "shaftesbury",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Shaftesbury took Plato’s Socratic dialogues as a model for his own writing, because they show characters alive and so teach readers to know themselves. He also drew on Platonic sources for his view of beauty as harmony with a supreme beauty."
     },
     {
       "thinker": "simone-weil",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Weil came to see Plato as a mystic. Through him she based justice not on reason, as Kant had, but on a desire for the Good that she believed every human being has, even those who forget or deny it."
     },
     {
       "thinker": "thomas-more",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "As a youth More wrote a dialogue defending the shared property of Plato’s Republic. His Utopia is full of allusions to Plato: it imagines a country without private property, and debates Plato’s claim that philosophers should be kings."
     },
     {
       "thinker": "vico",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Vico turned from scholastic philosophy to Plato as a young tutor, and named him among the four authors who mattered most to him. His ‘ideal eternal history’, a perfect course that every nation follows in its own way, loosely resembles a Platonic ideal."
     },
     {
       "thinker": "whitehead",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Whitehead claimed that Plato’s philosophy was close to his own ‘philosophy of organism’. His ‘eternal objects’, the pure possibilities that events make actual, include what he called ‘the mathematical Platonic forms’."
     },
     {
       "thinker": "suhrawardi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Suhrawardi claimed ‘the inspired and illumined Plato’ as master of his science of lights. He took the Platonic Forms into his system as eternal lights, each governing a kind of thing. Some of what he quoted as Plato was in fact by Plotinus."
     }
   ],
   "keyTakeaways": [
@@ -323,6 +349,55 @@
       "excerpt": "And when I call the rulers servants or ministers of the law, I give them this name not for the sake of novelty, but because I certainly believe that upon such service or ministry depends the well- or ill-being of the state. For that state in which the law is subject and has no authority, I perceive to be on the highway to ruin; but I see that the state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation, and every blessing which the Gods can confer.",
       "url": "https://www.gutenberg.org/ebooks/1750",
       "text": "laws"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life and the dates of his birth and death",
+      "citation": "Thomas Brickhouse and Nicholas D. Smith, ‘Plato’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/plato/"
+    },
+    {
+      "supports": "The opening quotation: philosophy begins in wonder",
+      "citation": "Theaetetus 155d, translated by Benjamin Jowett",
+      "text": "theaetetus",
+      "chapter": 5
+    },
+    {
+      "supports": "Beauty itself is eternal and unchanging, and love climbs towards it",
+      "citation": "Symposium 211a–c, translated by Benjamin Jowett",
+      "text": "symposium",
+      "chapter": 4
+    },
+    {
+      "supports": "Justice is an inner order in which each part of the soul does its own work",
+      "citation": "Republic, Book IV, 443d, translated by Benjamin Jowett",
+      "text": "republic",
+      "chapter": 15
+    },
+    {
+      "supports": "Cities will have no rest from evils until philosophers rule",
+      "citation": "Republic, Book V, 473d, translated by Benjamin Jowett",
+      "text": "republic",
+      "chapter": 17
+    },
+    {
+      "supports": "Education is not putting sight into blind eyes",
+      "citation": "Republic, Book VII, 518b–c, translated by Benjamin Jowett",
+      "text": "republic",
+      "chapter": 19
+    },
+    {
+      "supports": "Learning is recollection",
+      "citation": "Meno 81d, translated by Benjamin Jowett",
+      "text": "meno",
+      "chapter": 3
+    },
+    {
+      "supports": "True opinion becomes knowledge when ‘fastened by the tie of the cause’",
+      "citation": "Meno 98a, translated by Benjamin Jowett",
+      "text": "meno",
+      "chapter": 4
     }
   ]
 }

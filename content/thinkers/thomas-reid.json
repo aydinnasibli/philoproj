@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "moore",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Reid held that beliefs shared by all, often built into the structure of ordinary language, can be used to test philosophical theories. Moore took up this way of defending common sense, though unlike Reid he never made it into a system."
     },
     {
       "thinker": "peirce",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Peirce studied mathematics at Harvard, not philosophy, but he knew Reid’s work thoroughly. The ‘common-sensism’ on which he first based his pragmatism came largely from the Scottish philosophy of common sense that Reid represents."
     }
   ],
   "keyTakeaways": [
@@ -77,6 +79,43 @@
       "title": "An Essay on Quantity",
       "year": 1748,
       "synopsis": "Reid’s first publication, in the Philosophical Transactions of the Royal Society. Prompted by Francis Hutcheson’s use of mathematical ratios to measure virtue and merit, it argues that only things capable of real measurement are proper subjects of mathematics."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Strachan in 1710, a minister’s son",
+      "citation": "Dugald Stewart, ‘Account of the Life and Writings of Thomas Reid’, in The Works of Thomas Reid, volume 1",
+      "url": "https://archive.org/details/worksofthomasrei01reid_0"
+    },
+    {
+      "supports": "The opening quotation about the ‘dawn of light’",
+      "citation": "An Inquiry into the Human Mind on the Principles of Common Sense, chapter 1, section 4",
+      "url": "https://archive.org/details/worksofthomasrei01reid_0"
+    },
+    {
+      "supports": "Principles of common sense are taken for granted by everyone in daily life",
+      "citation": "An Inquiry into the Human Mind on the Principles of Common Sense, chapter 2, section 6",
+      "url": "https://archive.org/details/worksofthomasrei01reid_0"
+    },
+    {
+      "supports": "Reason and perception have an equal claim to trust",
+      "citation": "An Inquiry into the Human Mind on the Principles of Common Sense, chapter 6, section 20",
+      "url": "https://archive.org/details/worksofthomasrei01reid_0"
+    },
+    {
+      "supports": "We are disposed to tell the truth and to believe what others tell us",
+      "citation": "An Inquiry into the Human Mind on the Principles of Common Sense, chapter 6, section 24",
+      "url": "https://archive.org/details/worksofthomasrei01reid_0"
+    },
+    {
+      "supports": "Sensations are natural signs of the qualities of things",
+      "citation": "Ryan Nichols and Gideon Yaffe, ‘Thomas Reid’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/reid/"
+    },
+    {
+      "supports": "The brave officer: identity cannot consist in memory",
+      "citation": "Jessica Gordon-Roth, ‘Locke on Personal Identity’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
     }
   ]
 }

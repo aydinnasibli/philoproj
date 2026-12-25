@@ -24,24 +24,29 @@
     {
       "thinker": "carneades",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Carneades studied Chrysippus’ books closely in order to attack them, above all the claim that some impressions guarantee their own truth. He joked that without Chrysippus he would not have existed, adapting a line the Stoics used about their school."
     },
     {
       "thinker": "cicero",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Cicero used and tested Chrysippus’ arguments in several works. In On Duties he adopts his comparison of life to a foot race: strive as hard as you can to win, but never trip or push another runner."
     },
     {
       "thinker": "epictetus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Epictetus read Chrysippus’ treatises and quoted him approvingly on accepting illness if it is fated. He also warned his students that explaining Chrysippus’ books is not progress unless their conduct changes too."
     },
     {
       "thinker": "seneca",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In On Benefits Seneca borrows Chrysippus’ image of giving and receiving as a game of catch, which needs skill on both sides. He complains, though, that Chrysippus filled his own book on the subject with myths about the Graces and said little about our duties."
     },
     {
       "thinker": "sextus-empiricus",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Sextus turned Chrysippus’ own example against the Stoics. Chrysippus had said that a hunting dog which rules out two paths and takes the third follows a form of argument; Sextus uses this to deny that human reason is more trustworthy than an animal’s."
     }
   ],
   "keyTakeaways": [
@@ -98,6 +103,43 @@
       "title": "On the Republic",
       "year": 0,
       "synopsis": "Following Zeno’s Republic, a description of a community of the wise. Critics quoted from it his claim that some practices generally thought abhorrent, incest among them, are not wrong by nature, a source of lasting scandal for the school."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Third head of the Stoic school, and the one who made its teaching a system",
+      "citation": "Marion Durand, Simon Shogry and Dirk Baltzly, ‘Stoicism’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "supports": "‘The foot also, if it had intelligence, would move to go into the mud’",
+      "citation": "Epictetus, Discourses, Book II, chapter 6, section 10, translated by George Long",
+      "url": "https://www.gutenberg.org/ebooks/10661"
+    },
+    {
+      "supports": "Fate and responsibility: the cylinder that rolls by its own nature",
+      "citation": "Marion Durand, Simon Shogry and Dirk Baltzly, ‘Stoicism’, Stanford Encyclopedia of Philosophy, section 2.8, quoting Cicero, On Fate",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "supports": "The five ‘indemonstrable’ forms of a logic of whole propositions",
+      "citation": "Marion Durand, Simon Shogry and Dirk Baltzly, ‘Stoicism’, Stanford Encyclopedia of Philosophy, section 3.4",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "supports": "Emotions are judgements",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 111, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "An animal’s first impulse is to preserve itself",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 85, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+    },
+    {
+      "supports": "To live virtuously is to live by experience of what happens by nature",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book VII, section 87, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
     }
   ]
 }

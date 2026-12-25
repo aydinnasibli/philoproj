@@ -21,7 +21,8 @@
   "taught": [
     {
       "thinker": "dewey",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Dewey studied logic under Peirce but dropped it as too mathematical; he valued him only later. In an essay on Peirce’s pragmatism he praised the idea that truth rests on agreement among all who investigate with methods open to everyone."
     }
   ],
   "influenced": [
@@ -31,7 +32,8 @@
     },
     {
       "thinker": "william-james",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "James took the principle of pragmatism from Peirce’s 1878 article: the meaning of a thought lies in the conduct it leads to. He revived it in a lecture of 1898, when it had gone unnoticed for twenty years, and applied it to religion."
     }
   ],
   "keyTakeaways": [
@@ -113,6 +115,52 @@
       "synopsis": "The first book of Peirce’s essays, put together by Morris R. Cohen nine years after his death. It has the papers that began pragmatism, and the later ones on chance, law and evolution by love.",
       "url": "https://www.gutenberg.org/ebooks/65274",
       "text": "chance-love-and-logic"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 1839 and death in 1914",
+      "citation": "Robert Burch, ‘Charles Sanders Peirce’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/peirce/"
+    },
+    {
+      "supports": "The opening quotation, and the case against Descartes’s doubt",
+      "citation": "‘Some Consequences of Four Incapacities’ (1868)",
+      "text": "some-consequences-of-four-incapacities",
+      "chapter": 1
+    },
+    {
+      "supports": "The pragmatic maxim",
+      "citation": "‘How to Make Our Ideas Clear’ (1878), section II",
+      "text": "how-to-make-our-ideas-clear",
+      "chapter": 1
+    },
+    {
+      "supports": "Inquiry is a struggle from doubt to belief",
+      "citation": "‘The Fixation of Belief’ (1877), section IV",
+      "text": "fixation-of-belief",
+      "chapter": 1
+    },
+    {
+      "supports": "Truth is the opinion inquiry is fated to reach",
+      "citation": "‘How to Make Our Ideas Clear’ (1878), section IV",
+      "text": "how-to-make-our-ideas-clear",
+      "chapter": 1
+    },
+    {
+      "supports": "‘Do not block the way of inquiry’, and the place of abduction",
+      "citation": "Robert Burch, ‘Charles Sanders Peirce’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/peirce/"
+    },
+    {
+      "supports": "Icons, indices and symbols",
+      "citation": "Robert Burch, ‘Charles Sanders Peirce’, Stanford Encyclopedia of Philosophy, section 11",
+      "url": "https://plato.stanford.edu/entries/peirce/"
+    },
+    {
+      "supports": "The three categories",
+      "citation": "Robert Burch, ‘Charles Sanders Peirce’, Stanford Encyclopedia of Philosophy, section 9",
+      "url": "https://plato.stanford.edu/entries/peirce/"
     }
   ]
 }

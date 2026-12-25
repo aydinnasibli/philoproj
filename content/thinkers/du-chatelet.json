@@ -25,7 +25,8 @@
   "influenced": [
     {
       "thinker": "kant",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Kant’s first published work, on how to measure ‘living force’, discussed Du Châtelet’s public dispute with Mairan on the same question, as she set it out in the 1742 edition of her book on physics."
     }
   ],
   "keyTakeaways": [
@@ -77,6 +78,43 @@
       "title": "Preface to the Translation of Mandeville’s Fable of the Bees",
       "year": 1735,
       "synopsis": "Written for her partial translation of Mandeville in the mid-1730s and unpublished until the twentieth century. It reflects on translation and on her own vocation and argues that women are excluded from the sciences by lack of education, not lack of talent."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her birth, marriage, and life at Cirey with Voltaire",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "Contradiction and sufficient reason are the two first principles of knowledge",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "She sought a metaphysical basis for Newton’s physics",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "Her translation of Newton’s Principia is still the leading French version",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "Her public dispute with Mairan over living force",
+      "citation": "Julie Candler Hayes, review of Andrew Janiak’s The Enlightenment’s Most Dangerous Woman, Notre Dame Philosophical Reviews",
+      "url": "https://ndpr.nd.edu/reviews/the-enlightenments-most-dangerous-woman-emilie-du-chatelet-and-the-making-of-modern-philosophy/"
+    },
+    {
+      "supports": "Hypotheses have a proper place in physics, if they are not mistaken for truths",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "The ultimate beings behind extended matter are simple and unextended",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
     }
   ]
 }

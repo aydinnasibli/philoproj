@@ -100,5 +100,47 @@
       "year": 1940,
       "synopsis": "An autobiography subtitled ‘An Essay Toward an Autobiography of a Race Concept’, tracing how his own ideas of race, science and political action changed between the 1890s and the 1930s."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Great Barrington in 1868 and his schooling",
+      "citation": "Robert Gooding-Williams, ‘W.E.B. Du Bois’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/dubois/"
+    },
+    {
+      "supports": "The opening quotation, on the colour line across the world",
+      "citation": "The Souls of Black Folk, chapter 2",
+      "text": "souls-of-black-folk",
+      "chapter": 3
+    },
+    {
+      "supports": "Double-consciousness: seeing oneself through the eyes of others",
+      "citation": "The Souls of Black Folk, chapter 1",
+      "text": "souls-of-black-folk",
+      "chapter": 2
+    },
+    {
+      "supports": "A race is bound by common history, traditions and strivings",
+      "citation": "The Conservation of Races",
+      "text": "conservation-of-races",
+      "chapter": 2
+    },
+    {
+      "supports": "What Booker T. Washington’s policy asked Black Americans to give up",
+      "citation": "The Souls of Black Folk, chapter 3",
+      "text": "souls-of-black-folk",
+      "chapter": 4
+    },
+    {
+      "supports": "The ‘public and psychological wage’ of whiteness",
+      "citation": "Robert Gooding-Williams, ‘W.E.B. Du Bois’, Stanford Encyclopedia of Philosophy, section 2.2.4.3",
+      "url": "https://plato.stanford.edu/entries/dubois/"
+    },
+    {
+      "supports": "Whiteness as a modern idea",
+      "citation": "Darkwater, chapter 2, ‘The Souls of White Folk’",
+      "text": "darkwater",
+      "chapter": 4
+    }
   ]
 }

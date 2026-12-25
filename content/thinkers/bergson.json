@@ -22,19 +22,25 @@
   "influenced": [
     {
       "thinker": "levinas",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Bergson put lived time before the time of clocks. In Yael Lin’s reading, Levinas’s criticism is that Bergson, like Heidegger, still looks at time from the side of the subject."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Merleau-Ponty rejected Bergson’s idea that intuition can know a thing by coinciding with it from within. In The Visible and the Invisible he argued that there is always some distance, even in what we grasp immediately."
     },
     {
       "thinker": "sartre",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Sartre said that it was Bergson’s Time and Free Will, a book on consciousness and freedom, that drew him to philosophy."
     },
     {
       "thinker": "whitehead",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bergson’s radical empiricism, with that of William James, led Whitehead to a new account of perception. Against Hume, he held that beneath the data of the senses we also perceive directly how things cause one another."
     }
   ],
   "keyTakeaways": [
@@ -104,6 +110,53 @@
       "title": "The Two Sources of Morality and Religion",
       "year": 1932,
       "synopsis": "His last major book, distinguishing closed from open morality and static from dynamic religion. Social obligation and myth-making protect the group, while the mystics open a love that extends to all humanity; it ends by describing the universe as a machine for making gods."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Paris in 1859 and his parents’ origins",
+      "citation": "Leonard Lawlor and Valentine Moulard-Leonard, ‘Henri Bergson’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/bergson/"
+    },
+    {
+      "supports": "The opening quotation",
+      "citation": "Creative Evolution, chapter 1",
+      "text": "creative-evolution",
+      "chapter": 2
+    },
+    {
+      "supports": "In lived time past and present melt together like the notes of a melody",
+      "citation": "Time and Free Will, chapter 2",
+      "text": "time-and-free-will",
+      "chapter": 5
+    },
+    {
+      "supports": "A free act expresses the whole self",
+      "citation": "Time and Free Will, chapter 3",
+      "text": "time-and-free-will",
+      "chapter": 7
+    },
+    {
+      "supports": "Evolution is the work of a vital impetus that divides into diverging lines",
+      "citation": "Creative Evolution, chapter 1",
+      "text": "creative-evolution",
+      "chapter": 5
+    },
+    {
+      "supports": "Intelligence works like a cinematograph, taking snapshots of change",
+      "citation": "Creative Evolution, chapter 4",
+      "text": "creative-evolution",
+      "chapter": 15
+    },
+    {
+      "supports": "Pure memory, the survival of the personal past, differs from habit",
+      "citation": "Leonard Lawlor and Valentine Moulard-Leonard, ‘Henri Bergson’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/bergson/"
+    },
+    {
+      "supports": "The closed and the open morality",
+      "citation": "Leonard Lawlor and Valentine Moulard-Leonard, ‘Henri Bergson’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/bergson/"
     }
   ]
 }

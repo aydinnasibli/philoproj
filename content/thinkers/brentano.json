@@ -21,13 +21,15 @@
   "taught": [
     {
       "thinker": "husserl",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Husserl gave up mathematics for philosophy after hearing Brentano lecture in Vienna in 1884–86. Brentano already taught that consciousness is always of something; Husserl kept the idea but denied that psychology could be the foundation of logic."
     }
   ],
   "influenced": [
     {
       "thinker": "heidegger",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "At seventeen Heidegger read Brentano’s book on the many senses of ‘being’ in Aristotle. It left him asking which sense is the basic one, and that question of the meaning of being became the central one of Being and Time."
     },
     {
       "thinker": "moore",
@@ -91,6 +93,50 @@
       "title": "The True and the Evident",
       "year": 1930,
       "synopsis": "A posthumous collection, edited by Oskar Kraus, of lectures, essays and letters from 1889 onwards. It traces his move away from a correspondence theory of truth towards one based on evident judgement, and sets out his late reism."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 1838 into a literary Catholic family",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "supports": "The opening quotation about the method of philosophy",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "supports": "Every mental act is directed at an object",
+      "citation": "The Origin of the Knowledge of Right and Wrong, section 19",
+      "text": "origin-of-the-knowledge-of-right-and-wrong",
+      "chapter": 2
+    },
+    {
+      "supports": "Three basic classes of mental phenomena",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "supports": "Each mental act is aware of itself in passing",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "supports": "The good is what is loved with a right love",
+      "citation": "The Origin of the Knowledge of Right and Wrong, section 23",
+      "text": "origin-of-the-knowledge-of-right-and-wrong",
+      "chapter": 2
+    },
+    {
+      "supports": "Philosophy moves through repeated four-phase cycles",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "supports": "His late view that only individual things exist",
+      "citation": "Wolfgang Huemer, ‘Franz Brentano’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/brentano/"
     }
   ]
 }

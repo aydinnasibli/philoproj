@@ -27,7 +27,8 @@
   "taught": [
     {
       "thinker": "han-feizi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Han Fei is traditionally counted among Xunzi’s pupils. Xunzi accepted that most rulers would need punishments, though he put moral example first. Han Fei built his whole theory of government on strict rewards and punishments."
     }
   ],
   "influenced": [],
@@ -78,6 +79,48 @@
       "synopsis": "The essay against Mencius that made Xunzi famous and later unpopular. It argues that inborn desire leads to strife and that goodness comes from deliberate effort. Some scholars doubt that Xunzi wrote all of it. The excerpt is from James Legge’s translation, printed in the introduction to his edition of Mencius.",
       "excerpt": "To illustrate.—A crooked stick must be submitted to the pressing-frame to soften and bend it, and then it becomes straight; a blunt knife must be submitted to the grindstone and whetstone, and then it becomes sharp: so, the nature of man, being evil, must be submitted to teachers and laws, and then it becomes correct; it must be submitted to propriety and righteousness, and then it comes under government.",
       "url": "https://archive.org/details/prologomenatochi00leggiala"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His name and reputation, and how uncertain his dates are",
+      "citation": "Paul R. Goldin, ‘Xunzi’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    {
+      "supports": "Liu Xiang edited the book, discarding 290 bundles as duplicates",
+      "citation": "Paul R. Goldin, ‘Xunzi’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    {
+      "supports": "Human nature is bad and goodness is made by effort (the opening quotation)",
+      "citation": "Xunzi, chapter 23, translated by James Legge, in ‘The Chinese Classics’, volume 2",
+      "url": "https://archive.org/details/chineseclassics02leggiala"
+    },
+    {
+      "supports": "Ritual began as an answer to unlimited desire",
+      "citation": "Paul R. Goldin, ‘Xunzi’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    {
+      "supports": "Heaven keeps a constant course and is not to blame for misfortune",
+      "citation": "Paul R. Goldin, ‘Xunzi’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    {
+      "supports": "Rain may fall whether or not people pray for it",
+      "citation": "David Elstein, ‘Xunzi’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/xunzi/"
+    },
+    {
+      "supports": "Names are fixed by agreement",
+      "citation": "David Elstein, ‘Xunzi’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/xunzi/"
+    },
+    {
+      "supports": "Music defended against the Mohists",
+      "citation": "Paul R. Goldin, ‘Xunzi’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
     }
   ]
 }

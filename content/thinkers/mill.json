@@ -25,27 +25,35 @@
   "influenced": [
     {
       "thinker": "brentano",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Brentano found Mill’s reply to Alexander Bain persuasive: believing something is not just having an idea that moves us to act. He too held that judging differs in its own nature from merely having something in mind. The two also exchanged letters about judgement."
     },
     {
       "thinker": "harriet-taylor-mill",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mill reported that he already believed firmly in the equality of the sexes when he met Harriet Taylor, and that this was what first interested her in him. He added that it was she who taught him what women’s legal disabilities meant in practice."
     },
     {
       "thinker": "isaiah-berlin",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Berlin gave Mill’s ‘experiments of living’ a basis in the plurality of values: because genuine values conflict, people have to choose between ways of life, and society should leave them the freedom to do so. In 1959 he gave a lecture on Mill and the ends of life."
     },
     {
       "thinker": "rawls",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Rawls built his theory of justice as an alternative to the utilitarianism of Bentham and Mill. He nonetheless took Mill’s The Subjection of Women to have shown that a decent liberal view of justice must include equal justice for women."
     },
     {
       "thinker": "russell",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Russell examined Mill’s claim that the law of causation is learned by simply counting favourable cases. He replied that such counting can make a conclusion probable at most, and that reasoning from observed to unobserved cases needs a principle experience cannot supply."
     },
     {
       "thinker": "william-james",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "James dedicated Pragmatism to Mill’s memory. He said he had first learned from Mill the open-mindedness he thought pragmatism needs, and liked to imagine him as the movement’s leader had he still been living."
     }
   ],
   "keyTakeaways": [
@@ -130,6 +138,55 @@
       "url": "https://www.gutenberg.org/ebooks/10378",
       "excerpt": "In this frame of mind it occurred to me to put the question directly to myself: “Suppose that all your objects in life were realized; that all the changes in institutions and opinions which you are looking forward to, could be completely effected at this very instant: would this be a great joy and happiness to you?” And an irrepressible self-consciousness distinctly answered, “No!” At this my heart sank within me: the whole foundation on which my life was constructed fell down.",
       "text": "autobiography"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Pentonville in 1806",
+      "citation": "Christopher Macleod, ‘John Stuart Mill’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mill/"
+    },
+    {
+      "supports": "The opening quotation about individual sovereignty",
+      "citation": "On Liberty, chapter 1",
+      "text": "on-liberty",
+      "chapter": 1
+    },
+    {
+      "supports": "Society may use force only to prevent harm to others",
+      "citation": "On Liberty, chapter 1",
+      "text": "on-liberty",
+      "chapter": 1
+    },
+    {
+      "supports": "An unchallenged belief becomes a dead dogma",
+      "citation": "On Liberty, chapter 2",
+      "text": "on-liberty",
+      "chapter": 2
+    },
+    {
+      "supports": "The Greatest Happiness Principle",
+      "citation": "Utilitarianism, chapter 2",
+      "text": "utilitarianism",
+      "chapter": 2
+    },
+    {
+      "supports": "Some pleasures are better in quality than others",
+      "citation": "Utilitarianism, chapter 2",
+      "text": "utilitarianism",
+      "chapter": 2
+    },
+    {
+      "supports": "The subordination of women is wrong and holds back progress",
+      "citation": "The Subjection of Women, chapter 1",
+      "text": "subjection-of-women",
+      "chapter": 1
+    },
+    {
+      "supports": "Even the axioms of geometry rest on experience",
+      "citation": "A System of Logic, Book II, chapter 5, section 4",
+      "text": "system-of-logic",
+      "chapter": 17
     }
   ]
 }

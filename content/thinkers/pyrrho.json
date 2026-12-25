@@ -23,15 +23,18 @@
   "influenced": [
     {
       "thinker": "epicurus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Pyrrho wrote nothing, and the link rests on a late report by Diogenes Laertius: Epicurus admired Pyrrho’s way of life and often asked Nausiphanes about him. What Epicurus admired was the conduct; he did not adopt Pyrrho’s mistrust of the senses."
     },
     {
       "thinker": "montaigne",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Montaigne retells the story of Pyrrho at sea, pointing frightened passengers to a pig that stayed calm in the storm. He uses it to ask what our reason is worth if it costs us the peace of mind we would have without it."
     },
     {
       "thinker": "sextus-empiricus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Sextus says his school is called Pyrrhonean because Pyrrho seemed a more prominent example of scepticism than anyone earlier. Like Pyrrho he aims at freedom from disturbance, but he reaches it by setting opposed arguments of equal strength against each other."
     }
   ],
   "keyTakeaways": [
@@ -82,6 +85,43 @@
       "synopsis": "The fullest ancient life of Pyrrho, compiled several centuries after his death from earlier sources such as Antigonus of Carystus and Timon. It gathers the anecdotes of his life and character and follows them with a long summary of later Pyrrhonist arguments.",
       "excerpt": "Afterwards he joined Anaxarchus, whom he accompanied on his travels everywhere so that he even forgathered with the Indian Gymnosophists and with the Magi. This led him to adopt a most noble philosophy, to quote Ascanius of Abdera, taking the form of agnosticism and suspension of judgement. He denied that anything was honourable or dishonourable, just or unjust. [ 90 ] And so, universally, he held that there is nothing really existent, but custom and convention govern human action; for no single thing is in itself any more this than that.",
       "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His dates, and his journey with Alexander",
+      "citation": "Richard Bett, ‘Pyrrho’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "supports": "It is not easy to strip oneself of human weakness: his answer when a dog frightened him",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book IX, section 66, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Nothing is honourable or just by nature; custom and convention govern action",
+      "citation": "Diogenes Laertius, Lives of Eminent Philosophers, Book IX, section 61, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Each thing ‘no more is than is not’, as Timon and Aristocles report his view",
+      "citation": "Richard Bett, ‘Pyrrho’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "supports": "The result is speechlessness and then freedom from disturbance",
+      "citation": "Richard Bett, ‘Pyrrho’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "supports": "Whether he meant that things have no fixed nature or that we cannot know it",
+      "citation": "Richard Bett, ‘Pyrrho’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "supports": "Whether his meeting with Indian ascetics shaped his philosophy is unclear",
+      "citation": "Richard Bett, ‘Pyrrho’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
     }
   ]
 }

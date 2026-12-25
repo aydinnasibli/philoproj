@@ -22,128 +22,161 @@
   "influenced": [
     {
       "thinker": "abelard",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Abelard took from Aristotle’s On Interpretation the definition of a universal as what can be said of many things. He concluded that only words fit it, so nothing outside language is universal."
     },
     {
       "thinker": "al-farabi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Al-Farabi was called ‘the second master’, Aristotle being the first. He followed Aristotle in teaching that the world had no beginning, a view that Muslim theologians, who held that God created it in time, could not accept."
     },
     {
       "thinker": "al-ghazali",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his autobiography al-Ghazali credits Aristotle with drawing up the rules of logic and putting the sciences in order. He still counts him an unbeliever, along with the Muslim philosophers who adopted his system."
     },
     {
       "thinker": "al-kindi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Al-Kindi wrote a survey of Aristotle’s books and used the Categories to argue that the soul is immaterial. On the eternity of the world he parted from Aristotle, drawing on the Christian critic John Philoponus."
     },
     {
       "thinker": "anscombe",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In Intention, Anscombe turned to Aristotle’s account of practical reasoning to show how the reasons for an action form an order of means and ends. Her essay ‘Modern Moral Philosophy’ also looked back to him for ideas of virtue and flourishing."
     },
     {
       "thinker": "aquinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aquinas wrote commentaries on Aristotle’s main works and adopted his view that virtues are formed by repeated action. He asked more of a virtue than usual, holding that it can never lead to an immoral act."
     },
     {
       "thinker": "arendt",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Arendt took up Aristotle’s division between the household and the city. Labour and economic need belong, she argued, to the private side, and she criticised Marx for giving them the highest place."
     },
     {
       "thinker": "austin",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Austin was trained as a classicist and came to philosophy through Aristotle, whom he later taught at Oxford. He wrote on the word eudaimonia in Aristotle’s ethics, and the Nicomachean Ethics was discussed at his Saturday morning meetings."
     },
     {
       "thinker": "averroes",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Averroes wrote commentaries on nearly all of Aristotle’s works and became known as ‘the Commentator’. He sided with Aristotle in holding that the world has always existed, and tried to show how an eternal world can still have a First Cause."
     },
     {
       "thinker": "avicenna",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Avicenna called Aristotle ‘the First Teacher’ and arranged The Cure largely after his treatises. He read the Metaphysics through late ancient commentators and Neoplatonic texts, and gave its material a new order of his own."
     },
     {
       "thinker": "boethius",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Boethius put Aristotle’s logical works into Latin and explained them, writing two separate commentaries on On Interpretation. He had planned to do the same for all of Plato and Aristotle, but was executed first."
     },
     {
       "thinker": "bonaventure",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bonaventure learned Aristotle’s basic terms, such as potency and act, from his teachers in Paris more than from close study of the texts. He used them freely, but attacked the doctrine that the world is eternal."
     },
     {
       "thinker": "brentano",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Brentano studied with the Aristotle scholar Trendelenburg and took his doctorate with a thesis on the meaning of being in Aristotle. A book on Aristotle’s psychology followed in 1867, before his own Psychology from an Empirical Standpoint."
     },
     {
       "thinker": "christine-de-pizan",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Aristotle’s case for keeping women out of public life was a commonplace of medieval political writing. Christine de Pizan argued against it, giving the princess a public task as a kind of mediator in the realm."
     },
     {
       "thinker": "cicero",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In the Tusculan Disputations Cicero names Aristotle as his model for joining philosophy to the art of speaking. He says elsewhere that Aristotle’s dialogues, now lost, also influenced the way he wrote his own."
     },
     {
       "thinker": "duns-scotus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Duns Scotus wrote on Aristotle’s logic, On the Soul and the Metaphysics. From him he took the account of change in which matter persists while a substantial form makes it one particular thing."
     },
     {
       "thinker": "foot",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Foot helped to bring Aristotle’s ethics of virtue back into modern philosophy, though she did not call herself a virtue ethicist. In Natural Goodness she ties good reasoning about action to what human beings, as a species, need."
     },
     {
       "thinker": "francis-bacon",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Bacon’s New Organon was named after Aristotle’s logical works, which it was meant to replace. Bacon charged Aristotle with spoiling the study of nature by forcing it into the categories of logic."
     },
     {
       "thinker": "gadamer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gadamer took phronesis, the practical wisdom of Aristotle’s Ethics, as a model for interpretation. To understand a text, on his view, is not to apply a set of rules but to see what matters in a particular case."
     },
     {
       "thinker": "grotius",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In The Rights of War and Peace, Grotius sorts the kinds of right by a division he credits to Aristotle, between what is right by nature and what is right because it has been willed."
     },
     {
       "thinker": "hegel",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the Science of Logic Hegel takes over the three-term pattern of Aristotle’s syllogism. He reads its terms as moments of a single concept: the universal, the particular and the singular."
     },
     {
       "thinker": "heidegger",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "At seventeen Heidegger read Brentano’s book on the many senses of being in Aristotle, and asked which sense was the basic one. That question became the leading question of Being and Time."
     },
     {
       "thinker": "maimonides",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Maimonides held in the Guide that Aristotle was right about everything below the moon, but not about what lies above it. He preferred the teaching of Moses, that God created the world, to Aristotle’s eternal universe."
     },
     {
       "thinker": "marx",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Capital Marx credits Aristotle as the first to analyse the form of value, in his remark that beds can be exchanged for a house. Aristotle could not see that labour made them equal, Marx says, because Greek society rested on slavery."
     },
     {
       "thinker": "montesquieu",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Montesquieu gave a chapter of The Spirit of Laws to Aristotle’s treatment of monarchy. He objected that Aristotle sorted its five kinds by accidents such as the ruler’s virtue or vice, and not by the constitution."
     },
     {
       "thinker": "plotinus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Plotinus answered Aristotle’s objections to Plato while absorbing much of his thought. He kept the distinction between a substance and its qualities, but saw the substances we perceive as only loose combinations of qualities and matter."
     },
     {
       "thinker": "porphyry",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Porphyry, a Platonist, wrote two commentaries on Aristotle’s Categories and argued that Aristotle and Plato agreed on the main points. After him, Neoplatonists studied Aristotle first, as preparation for Plato."
     },
     {
       "thinker": "proclus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Proclus learned Aristotle’s logical works by heart as a student and later summed up his theory of motion in the Elements of Physics. He was no peacemaker between the two schools, and defended Plato against Aristotle’s criticisms."
     },
     {
       "thinker": "roger-bacon",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Roger Bacon was among the first masters to lecture in Paris on Aristotle’s natural philosophy and metaphysics. His later idea of an experimental science starts from what Aristotle says about experience, joined to Ibn al-Haytham’s optics."
     },
     {
       "thinker": "ryle",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Ryle used Aristotle as an example of how philosophers really work. When Aristotle examined pleasure, Ryle says, he did not inspect some abstract entity but asked what we mean when we say that someone enjoyed a concert."
     },
     {
       "thinker": "william-of-ockham",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Ockham wrote commentaries on Aristotle’s logic and Physics, and his own Summa of Logic goes through the same subjects in the same order. He cut the ten categories down to two real kinds of thing, substances and qualities."
     }
   ],
   "keyTakeaways": [
@@ -226,6 +259,52 @@
       "excerpt": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play; in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions. By 'language embellished,' I mean language into which rhythm, 'harmony,' and song enter. By 'the several kinds in separate parts,' I mean, that some parts are rendered through the medium of verse alone, others again with the aid of song.",
       "url": "https://www.gutenberg.org/ebooks/1974",
       "text": "poetics"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Stagira and his years at Plato’s Academy",
+      "citation": "Christopher Shields, ‘Aristotle’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+      "supports": "The opening quotation: all men by nature desire to know",
+      "citation": "Metaphysics I.1, 980a21, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+    },
+    {
+      "supports": "Individual things are the primary substances, on which everything else depends",
+      "citation": "Categories 5, 2a–b, translated by E. M. Edghill",
+      "text": "categories",
+      "chapter": 1
+    },
+    {
+      "supports": "Causes fall into four kinds, matter and form among them",
+      "citation": "Physics II.3, 194b–195a, translated by R. P. Hardie and R. K. Gaye",
+      "url": "http://classics.mit.edu/Aristotle/physics.2.ii.html"
+    },
+    {
+      "supports": "Happiness is activity of the soul in accordance with excellence, over a whole life",
+      "citation": "Nicomachean Ethics I.7, 1098a, translated by D. P. Chase",
+      "text": "nicomachean-ethics",
+      "chapter": 2
+    },
+    {
+      "supports": "We become just and brave by doing just and brave acts",
+      "citation": "Nicomachean Ethics II.1, 1103a–b, translated by D. P. Chase",
+      "text": "nicomachean-ethics",
+      "chapter": 3
+    },
+    {
+      "supports": "Human beings are by nature political animals",
+      "citation": "Politics I.2, 1253a, translated by William Ellis",
+      "text": "politics",
+      "chapter": 2
+    },
+    {
+      "supports": "The soul is the form of a living body",
+      "citation": "On the Soul II.1, 412a, translated by J. A. Smith",
+      "url": "http://classics.mit.edu/Aristotle/soul.2.ii.html"
     }
   ]
 }

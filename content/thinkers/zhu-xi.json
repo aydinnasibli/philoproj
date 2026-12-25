@@ -31,11 +31,13 @@
     {
       "thinker": "wang-yangming",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Wang Yangming rejected Zhu Xi’s way of learning by examining things one after another, because it turned attention outward and scattered it. He had once studied bamboo for days to find its pattern, and only made himself ill."
     },
     {
       "thinker": "yi-hwang",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Yi Hwang explained Zhu Xi’s main teachings through a set of diagrams, three of them his own. He added his own analysis, which gives most attention to the mind."
     }
   ],
   "keyTakeaways": [
@@ -73,6 +75,48 @@
       "year": 1270,
       "synopsis": "His discussions with students, recorded by many hands and arranged by topic in 140 chapters in 1270. Ranging from cosmology to reading methods and politics, they show his thought at work in question and answer. In J. Percy Bruce’s 1922 translation of selections, used for the excerpt, li is rendered ‘Law’ and qi ‘Ether’.",
       "excerpt": "Ch’ien Chih asked: Is Law itself opaque and impure, according to the varying degrees of opacity and impurity in the Ether of the Universe? Answer. Law in itself never varies. It is the Ether alone that varies in this way. Question. If the etherial element varies in this way and Law does not, will it not follow that Law and Ether are separate? Answer. Although Ether is produced by Law, nevertheless, after it has been produced, Law cannot control it. Law has its dwelling-place, as it were, in the etherial element, from which the continuous stream of daily activity proceeds; but the Ether is strong while Law is weak."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Birth in Fujian in 1130",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/zhu-xi/"
+    },
+    {
+      "supports": "Good nature is like water, flavoured by physical nature (the opening quotation)",
+      "citation": "Zhu Xi, ‘The Philosophy of Human Nature’, translated by J. Percy Bruce, 1922",
+      "url": "https://archive.org/details/philosophyofhuma00chuh"
+    },
+    {
+      "supports": "His edition of the Four Books became the basis of the state examinations",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/zhu-xi/"
+    },
+    {
+      "supports": "Each person’s character depends on their share of qi",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/zhu-xi/"
+    },
+    {
+      "supports": "Investigating things includes reading and study",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/zhu-xi/"
+    },
+    {
+      "supports": "Reverence goes together with the search for pattern",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/zhu-xi/"
+    },
+    {
+      "supports": "Li and qi joined in one system",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/zhu-xi/"
+    },
+    {
+      "supports": "His disagreement with Lu Jiuyuan over study",
+      "citation": "Kirill Thompson, ‘Zhu Xi’, Internet Encyclopedia of Philosophy, section 5",
+      "url": "https://iep.utm.edu/zhu-xi/"
     }
   ]
 }

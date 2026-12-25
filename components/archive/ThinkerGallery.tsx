@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/layout/IntentLink";
 import { ArrowRight, ChevronDown, LayoutGrid, List, Search, X } from "lucide-react";
 import type { ThinkerIndexItem } from "@/lib/types";
 import { found } from "@/lib/find";

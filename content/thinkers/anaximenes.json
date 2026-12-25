@@ -23,19 +23,23 @@
   "influenced": [
     {
       "thinker": "anaxagoras",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Anaxagoras kept Anaximenes’ flat earth riding on air. Theophrastus linked him with ‘the philosophy of Anaximenes’, which later writers turned into teacher and pupil, though Anaximenes was probably dead before Anaxagoras was born."
     },
     {
       "thinker": "democritus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Democritus gave the same reason as Anaximenes for why the earth stays put: it is flat and covers the air below like a lid. The historian John Burnet held that his school took much of its picture of the world from the Milesians."
     },
     {
       "thinker": "heraclitus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heraclitus took up the idea, set out by Anaximenes, that the basic stuffs turn into one another in a fixed order. He put fire in place of air and probably did not explain the changes by thinning and thickening."
     },
     {
       "thinker": "xenophanes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Xenophanes knew the Milesians’ natural explanations, those of Anaximenes among them, and set out to improve on them. Where Anaximenes had started from air, he made earth and water basic and explained much of the sky by clouds."
     }
   ],
   "keyTakeaways": [
@@ -63,6 +67,43 @@
       "title": "On Nature (lost)",
       "year": 0,
       "synopsis": "A book in plain Ionic prose, among the earliest Greek prose writings, setting out the theory that all things come from air by thinning and thickening, with a cosmology and explanations of natural phenomena. It is lost; ‘On Nature’ is a later conventional title, and its contents are known through Theophrastus’ reports and at most one surviving sentence."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His place as the third of the Milesian philosophers",
+      "citation": "Daniel W. Graham, ‘Anaximenes’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/anaximenes/"
+    },
+    {
+      "supports": "His dates, reported from Apollodorus",
+      "citation": "John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 23",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "The one underlying stuff is infinite, and it is air",
+      "citation": "Theophrastus, Opinions of the Physicists, fragment 2; translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 24",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "As our soul holds us together, so air surrounds the world",
+      "citation": "Aëtius, Opinions of the Philosophers, Book I, chapter 3; translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 24",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "Warm and cold breath as evidence for his theory",
+      "citation": "Daniel W. Graham, ‘Anaximenes’, Internet Encyclopedia of Philosophy, on the doctrine of change",
+      "url": "https://iep.utm.edu/anaximenes/"
+    },
+    {
+      "supports": "The flat earth rests on the air beneath it like a lid",
+      "citation": "Aristotle, On the Heavens, Book II, chapter 13, 294b, translated by J. L. Stocks",
+      "url": "http://classics.mit.edu/Aristotle/heavens.2.ii.html"
+    },
+    {
+      "supports": "His plain Ionic prose",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book II, 3, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
     }
   ]
 }

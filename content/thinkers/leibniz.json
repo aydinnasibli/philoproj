@@ -25,27 +25,33 @@
   "influenced": [
     {
       "thinker": "du-chatelet",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Du Châtelet used Leibniz to give Newton’s physics a foundation in metaphysics. Her Foundations of Physics starts from his principles of contradiction and sufficient reason, partly in Christian Wolff’s version, and sides with him on how to measure force."
     },
     {
       "thinker": "frege",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Frege presented his logical notation of 1879 as a first step towards Leibniz’s dream of a universal language for exact thought. He thought the whole plan too vast for one person, and began with a script for the contents of arithmetic."
     },
     {
       "thinker": "kant",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Kant was trained in a philosophy descended from Leibniz and later made it a chief target. He charged Leibniz with treating appearances as things in themselves, and with using pure reason to claim knowledge of a world beyond experience."
     },
     {
       "thinker": "russell",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Russell wrote a book on Leibniz in 1900 and saw modern mathematical logic as the fulfilment of his hopes. He also borrowed the picture of minds that each view the world from their own standpoint, to explain how private views make up one space."
     },
     {
       "thinker": "walter-benjamin",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his book on the German mourning play Benjamin called the idea a monad. As each of Leibniz’s monads reflects the whole universe, so for Benjamin a single idea, closely studied, holds a picture of the world."
     },
     {
       "thinker": "whitehead",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Whitehead took from Leibniz the notion that each thing mirrors the universe from its own perspective. He replaced the enduring, windowless monads with events in space and time, each of which gathers aspects of other events into itself."
     }
   ],
   "keyTakeaways": [
@@ -107,6 +113,53 @@
       "synopsis": "Ten papers exchanged in 1715–16 with Samuel Clarke, Newton’s defender, and published by Clarke in 1717: Leibniz argues that space and time are relations, not absolute realities, and challenges the Newtonians’ account of how God relates to the world.",
       "excerpt": "But since Space consists of Parts, it is not a thing which can belong to God. As for my Own Opinion, I have said more than once, that I hold Space to be something merely relative, as Time is; that I hold it to be an Order of Coexistences, as Time is an Order of Successions.",
       "url": "https://archive.org/details/b30520022"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, from Leipzig and Paris to the court of Hanover",
+      "citation": "Brandon C. Look, ‘Gottfried Wilhelm Leibniz’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/leibniz/"
+    },
+    {
+      "supports": "‘The Monads have no windows, through which anything could come in or go out’",
+      "citation": "Monadology, section 7, translated by Robert Latta",
+      "url": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)"
+    },
+    {
+      "supports": "Nothing is so without a sufficient reason",
+      "citation": "Monadology, sections 31 and 32, translated by Robert Latta",
+      "url": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)"
+    },
+    {
+      "supports": "Each simple substance mirrors the whole universe",
+      "citation": "Monadology, section 56, translated by Robert Latta",
+      "url": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)"
+    },
+    {
+      "supports": "The concept of an individual such as Alexander contains all that is true of him",
+      "citation": "Brandon C. Look, ‘Gottfried Wilhelm Leibniz’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/leibniz/"
+    },
+    {
+      "supports": "This is the best of all possible worlds",
+      "citation": "Thomas Feeney, ‘Leibniz on the Problem of Evil’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/leibniz-evil/"
+    },
+    {
+      "supports": "Space is a system of relations between bodies, against Clarke and Newton",
+      "citation": "Jeffrey K. McDonough, ‘Leibniz’s Philosophy of Physics’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/leibniz-physics/"
+    },
+    {
+      "supports": "Innate ideas are dispositions, like veins in marble",
+      "citation": "Brandon C. Look, ‘Gottfried Wilhelm Leibniz’, Stanford Encyclopedia of Philosophy, section 6.3",
+      "url": "https://plato.stanford.edu/entries/leibniz/"
+    },
+    {
+      "supports": "A language of symbols that would make reasoning exact",
+      "citation": "Mark Kulstad and Laurence Carlin, ‘Leibniz’s Philosophy of Mind’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/leibniz-mind/"
     }
   ]
 }

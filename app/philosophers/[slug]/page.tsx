@@ -121,7 +121,7 @@ function PortraitCreditLine({ credit }: { credit: PortraitCredit }) {
   );
 }
 
-/** What the entry was checked against, and when it last changed. */
+/** Who edits the entry, what it was checked against, and when it last changed. */
 function EntryRecord({ p }: { p: FullPhilosopher }) {
   const records = [
     ["Wikipedia", p.wikipediaUrl],
@@ -129,6 +129,7 @@ function EntryRecord({ p }: { p: FullPhilosopher }) {
   ].filter(([, url]) => url);
   return (
     <p className="tp-record">
+      <Link href="/about#editorial-policy">Edited by Nousophia</Link>
       {records.length > 0 && (
         <>
           Checked against:
@@ -288,8 +289,54 @@ export default async function PhilosopherPage({ params }: Props) {
               ),
             }))}
           />
-          {readable && <p className="panel-note">The texts to read here are public-domain editions from Project Gutenberg and Wikisource.</p>}
+          {readable && <p className="panel-note">The texts to read here come from Project Gutenberg and Wikisource and are in the public domain in the United States.</p>}
         </>
+      ),
+    });
+  }
+
+  const explained = [...before, ...after].filter((b) => b.person.note);
+  if (explained.length) {
+    sections.push({
+      id: "influences",
+      label: "Influences",
+      count: explained.length,
+      content: (
+        <ul className="tp-links">
+          {explained.map((b) => (
+            <li key={b.person._id}>
+              <Link href={`/philosophers/${b.person.slug}`}>{b.person.name}</Link>
+              <span className="rel">{relation(b)}</span>
+              <p>{b.person.note}</p>
+            </li>
+          ))}
+        </ul>
+      ),
+    });
+  }
+  if (p.sources.length) {
+    sections.push({
+      id: "sources",
+      label: "Sources",
+      count: p.sources.length,
+      content: (
+        <ul className="tp-sources">
+          {p.sources.map((s) => (
+            <li key={`${s.supports} ${s.citation}`}>
+              <span>{s.supports}</span>
+              {s.href ? (
+                <Link href={s.href}>{s.citation}</Link>
+              ) : s.url ? (
+                <a href={s.url} target="_blank" rel="noopener">
+                  {s.citation}
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              ) : (
+                <cite>{s.citation}</cite>
+              )}
+            </li>
+          ))}
+        </ul>
       ),
     });
   }
@@ -311,6 +358,12 @@ export default async function PhilosopherPage({ params }: Props) {
       author: { "@id": ORG_ID },
       mainEntity: { "@id": `${absUrl(path)}#person` },
       breadcrumb: { "@id": `${absUrl(path)}#breadcrumb` },
+      ...(p.sources.length > 0 && {
+        citation: p.sources.map((s) => {
+          const url = s.href ? absUrl(s.href) : s.url;
+          return { "@type": "CreativeWork", name: s.citation, ...(url && { url }) };
+        }),
+      }),
     }),
     {
       "@type": "Person",

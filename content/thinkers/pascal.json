@@ -26,20 +26,24 @@
     },
     {
       "thinker": "leibniz",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Paris in the 1670s Leibniz was given Pascal’s unpublished mathematical papers and took detailed notes on them. By his own account, reading them gave him the first idea of what became his differential calculus."
     },
     {
       "thinker": "nietzsche",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nietzsche said he loved Pascal, and saw him as Christianity’s most telling victim: a powerful mind taught to distrust and slowly destroy its own reason. Pascal became his chief example of what faith can cost a thinker."
     },
     {
       "thinker": "voltaire",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Voltaire admired the style of the Provincial Letters but argued against the Pensées. People, he answered, are neither as wicked nor as wretched as Pascal claims, and talk of a wager is out of place on so serious a subject as God."
     },
     {
       "thinker": "william-james",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "James discussed Pascal’s wager in ‘The Will to Believe’. He found it unpersuasive for anyone not already drawn to the faith on offer, but kept the thought that when evidence cannot settle a pressing choice, our feelings may rightly decide it."
     }
   ],
   "keyTakeaways": [
@@ -103,6 +107,54 @@
       "title": "Memorial",
       "year": 1654,
       "synopsis": "A brief record of his religious experience on the night of 23 November 1654, sewn into his coat and found after his death. Its contrast between the God of the Bible and the God ‘of the philosophers and scholars’ is a key to his later thought."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, his letters to Fermat on chance and the night of 1654",
+      "citation": "Desmond Clarke and William Wood, ‘Blaise Pascal’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/pascal/"
+    },
+    {
+      "supports": "‘The heart has its reasons, which reason does not know’",
+      "citation": "Pensées, section IV, fragment 277 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 6
+    },
+    {
+      "supports": "We know first principles by the heart",
+      "citation": "Pensées, section IV, fragment 282 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 6
+    },
+    {
+      "supports": "Man is ‘a thinking reed’, and his dignity lies in thought",
+      "citation": "Pensées, section VI, fragment 347 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 8
+    },
+    {
+      "supports": "The wager: ‘If you gain, you gain all’",
+      "citation": "Pensées, section III, fragment 233 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 5
+    },
+    {
+      "supports": "Diversion, and the inability to stay quietly in one’s chamber",
+      "citation": "Pensées, section II, fragment 139 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 4
+    },
+    {
+      "supports": "God gives enough light to those who seek him and enough obscurity to those who do not",
+      "citation": "Pensées, section VII, fragment 430 (Brunschvicg numbering)",
+      "text": "pensees",
+      "chapter": 9
+    },
+    {
+      "supports": "The Puy de Dôme experiment on the weight of the air",
+      "citation": "David Simpson, ‘Blaise Pascal’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/pascal-b/"
     }
   ]
 }

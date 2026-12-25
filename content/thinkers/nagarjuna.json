@@ -26,24 +26,29 @@
   "influenced": [
     {
       "thinker": "dogen",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In ‘Buddha Nature’, Dōgen retold a story in which Nagarjuna, while teaching, appeared to his listeners as a full moon. For Dōgen, whose Zen lineage counted Nagarjuna as its fourteenth ancestor, the tale shows how the buddha nature is seen."
     },
     {
       "thinker": "shankara",
       "strength": "weak",
-      "nature": "disputed"
+      "nature": "disputed",
+      "note": "Surendranath Dasgupta judged that Shankara borrowed his style of critical argument from Buddhists, and that his Brahman comes close to Nagarjuna’s emptiness. How far this holds is disputed: Shankara himself rejected Madhyamaka as nihilistic."
     },
     {
       "thinker": "vasubandhu",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Vasubandhu argued against the followers of Nagarjuna’s school over how to read the Mahayana scriptures. He thought that taking their talk of emptiness literally risked nihilism, and that they needed interpreting."
     },
     {
       "thinker": "fazang",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Fazang took from Nagarjuna’s school the claim that everything is empty. In his ranking of Buddhist teachings he placed that school on the second of five levels, above those who analysed things into real elements."
     },
     {
       "thinker": "wonhyo",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wŏnhyo studied the treatises of Nagarjuna’s Madhyamaka school and set out to reconcile them with the rival Yogacara. He matched the Madhyamaka stress on emptiness with one of the two sides of what he called the One Mind."
     },
     {
       "thinker": "nishitani-keiji",
@@ -51,11 +56,13 @@
     },
     {
       "thinker": "jayarashi-bhatta",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Jayarashi took over a way of arguing that Nagarjuna’s school had developed earlier: list what follows from an opponent’s thesis and show that each result is unacceptable. He used it without being a Buddhist, as a follower of the materialist Charvaka tradition."
     },
     {
       "thinker": "huineng",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nagarjuna’s criticism of claims about being and nonbeing prepared the way for the Chan school’s idea of nonduality. The Platform Sutra, ascribed to Huineng, applies that idea to practice: meditation and wisdom are not two things."
     }
   ],
   "keyTakeaways": [
@@ -92,6 +99,38 @@
       "title": "Precious Garland (Ratnāvalī)",
       "year": 0,
       "synopsis": "Verses of advice addressed to a king, probably of the Satavahana dynasty. Besides setting out emptiness, it explains the path to a good rebirth and to liberation, and urges generosity, justice and care for the poor in government."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "How little is known about his life",
+      "citation": "Jan Westerhoff, ‘Nāgārjuna’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/nagarjuna/"
+    },
+    {
+      "supports": "Nirvana and samsara do not differ (the opening quotation)",
+      "citation": "Nagarjuna, Fundamental Verses 25.19, translated by Theodore Stcherbatsky, ‘The Conception of Buddhist Nirvana’, 1927",
+      "url": "https://archive.org/details/TH.STCHERBATSKYTheConceptionOfBuddhistNirvanaCANDRAKIRTIPRASNNAPADAMADHYAMAKAVRTTICHAPTERIXXV_201806"
+    },
+    {
+      "supports": "Emptiness is what makes the Four Noble Truths possible",
+      "citation": "Dan Arnold, ‘Madhyamaka Buddhist Philosophy’, Internet Encyclopedia of Philosophy, section 2c",
+      "url": "https://iep.utm.edu/madhyamaka-buddhist-philosophy/"
+    },
+    {
+      "supports": "The ultimate truth is taught only by way of the conventional",
+      "citation": "Dan Arnold, ‘Madhyamaka Buddhist Philosophy’, Internet Encyclopedia of Philosophy, section 5",
+      "url": "https://iep.utm.edu/madhyamaka-buddhist-philosophy/"
+    },
+    {
+      "supports": "Four ways a thing might arise, all rejected",
+      "citation": "Dan Arnold, ‘Madhyamaka Buddhist Philosophy’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/madhyamaka-buddhist-philosophy/"
+    },
+    {
+      "supports": "His view is not that nothing exists",
+      "citation": "Jan Westerhoff, ‘Nāgārjuna’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/nagarjuna/"
     }
   ]
 }

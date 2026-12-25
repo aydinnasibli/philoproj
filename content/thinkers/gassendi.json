@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "locke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Locke may have read Gassendi and almost certainly read his follower Bernier. His denial of innate ideas, his tracing of ideas to the senses and his acceptance of merely probable natural knowledge probably owe something to Gassendi, though other sources held similar views."
     }
   ],
   "keyTakeaways": [
@@ -85,6 +86,43 @@
       "title": "Syntagma Philosophicum",
       "year": 1658,
       "synopsis": "The Syntagma philosophicum, published posthumously in his collected works, sets out his whole system — logic, physics and ethics — as a Christianised Epicureanism built on the senses and on atoms and void. It was the main source of his later influence."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, from Champtercier to the Mersenne circle and Paris",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
+    },
+    {
+      "supports": "Existence could be inferred from any action, not only from thinking",
+      "citation": "Fifth Objections, against Meditation II, in The Philosophical Works of Descartes, translated by Elizabeth Haldane and G. R. T. Ross, volume 2",
+      "url": "https://archive.org/details/ThePhilosophicalWorksOfDescartesVolII"
+    },
+    {
+      "supports": "The senses are the source of all knowledge, and essences are beyond us",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, on his theory of knowledge",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
+    },
+    {
+      "supports": "Reasoning from visible signs to hidden atoms gives a probable hypothesis",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, on his theory of knowledge",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
+    },
+    {
+      "supports": "God gives the atoms their power to move",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, on his atomism",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
+    },
+    {
+      "supports": "He observed the transit of Mercury in 1631 as Kepler had predicted",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, section 10",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
+    },
+    {
+      "supports": "The highest pleasure is tranquillity, joined with Christian virtue",
+      "citation": "Saul Fisher, ‘Pierre Gassendi’, Stanford Encyclopedia of Philosophy, on his ethics",
+      "url": "https://plato.stanford.edu/entries/gassendi/"
     }
   ]
 }

@@ -76,5 +76,42 @@
       "excerpt": "There was a woman at Alexandria named Hypatia, daughter of the philosopher Theon, who made such attainments in literature and science, as to far surpass all the philosophers of her own time. Having succeeded to the school of Plato and Plotinus, she explained the principles of philosophy to her auditors, many of whom came from a distance to receive her instructions. On account of the self-possession and ease of manner, which she had acquired in consequence of the cultivation of her mind, she not unfrequently appeared in public in presence of the magistrates. Neither did she feel abashed in coming to an assembly of men. For all men on account of her extraordinary dignity and virtue admired her the more.",
       "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Socrates/Book_VII/Chapter_15"
     }
+  ],
+  "sources": [
+    {
+      "supports": "She followed Plato and Plotinus, and students came from far away to hear her",
+      "citation": "Socrates Scholasticus, Ecclesiastical History VII.15 (Nicene and Post-Nicene Fathers, series 2, volume 2)",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Socrates/Book_VII/Chapter_15"
+    },
+    {
+      "supports": "Her ease in public before magistrates and assemblies of men",
+      "citation": "Socrates Scholasticus, Ecclesiastical History VII.15 (Nicene and Post-Nicene Fathers, series 2, volume 2)",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Socrates/Book_VII/Chapter_15"
+    },
+    {
+      "supports": "Her murder in 415, which Socrates blamed on ‘political jealousy’",
+      "citation": "Socrates Scholasticus, Ecclesiastical History VII.15 (Nicene and Post-Nicene Fathers, series 2, volume 2)",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Socrates/Book_VII/Chapter_15"
+    },
+    {
+      "supports": "She worked with her father Theon on classic texts; no original discovery can be credited to her",
+      "citation": "J. J. O’Connor and E. F. Robertson, ‘Hypatia of Alexandria’, MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
+    },
+    {
+      "supports": "The three lost works listed in the Suda, and Theon’s mention of his daughter in the Almagest commentary",
+      "citation": "Fenny Smith, ‘Hypatia: Sifting the Myths’, Gresham College lecture",
+      "url": "https://www.gresham.ac.uk/watch-now/hypatia-sifting-myths"
+    },
+    {
+      "supports": "Her Christian pupil Synesius, later a bishop, and his letters to her",
+      "citation": "J. J. O’Connor and E. F. Robertson, ‘Hypatia of Alexandria’, MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
+    },
+    {
+      "supports": "Synesius’ letter calling her ‘mother, sister, teacher’",
+      "citation": "Synesius, Letter 16, quoted in ‘Hypatia’, Encyclopaedia Romana, University of Chicago",
+      "url": "http://penelope.uchicago.edu/encyclopaedia_romana/greece/paganism/hypatia.html"
+    }
   ]
 }

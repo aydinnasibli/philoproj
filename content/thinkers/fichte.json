@@ -21,21 +21,25 @@
   "taught": [
     {
       "thinker": "schopenhauer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Schopenhauer attended Fichte’s lectures in Berlin and came to despise his system. He argued that Fichte, by deriving the world from the subject, wrongly treated the subject as a cause, repeating the mistake of those who begin with the object."
     }
   ],
   "influenced": [
     {
       "thinker": "hegel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Fichte based the idea of legal right on free people recognising one another. Hegel took up this idea of recognition, made it a condition of being self-conscious at all, and extended it from law to other social ties such as the family."
     },
     {
       "thinker": "kitaro-nishida",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In one stage of his work Nishida, drawing on Fichte and Schopenhauer, held that ‘absolute will’ is the highest form of self-awareness and the source of moral decisions and of art. He later moved on to his idea of ‘place’."
     },
     {
       "thinker": "schelling",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Schelling’s first writings took over Fichte’s language of an absolute I that opposes a not-I to itself. He soon doubted that the absolute could be an I, and his philosophy of nature gave nature a productive life of its own."
     }
   ],
   "keyTakeaways": [
@@ -101,6 +105,48 @@
       "year": 1808,
       "synopsis": "Fourteen lectures given in Berlin in the winter of 1807–08, under French occupation. Fichte calls for a new national education, building on Pestalozzi, to form a free and moral people, and argues that the Germans, having kept a living original language, have a special part in the progress of humanity.",
       "url": "https://en.wikisource.org/wiki/Addresses_to_the_German_Nation"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Rammenau, Saxony",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "His death from an infection caught from his wife",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "The opening quote: our vocation is to act on what we know",
+      "citation": "The Vocation of Man, Book III, in Fichte’s Popular Works",
+      "url": "https://archive.org/details/vocationmantrby00fichgoog"
+    },
+    {
+      "supports": "The I is an act that posits itself, not a thing",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "Idealism and dogmatism cannot refute each other",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "The unexplained ‘check’ that limits the I",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "We become individuals only when another free being summons us",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 4.4",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "supports": "Right is kept separate from morality",
+      "citation": "Dan Breazeale, ‘Johann Gottlieb Fichte’, Stanford Encyclopedia of Philosophy, section 4.4",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
     }
   ]
 }

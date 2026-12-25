@@ -23,11 +23,13 @@
   "influenced": [
     {
       "thinker": "epictetus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Epictetus holds up Diogenes to his students as a truly free man, because he had thrown off everything by which another person could take hold of him. He also pictures him as a scout sent ahead of us, who reports back that death is no evil."
     },
     {
       "thinker": "zeno-of-citium",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "The Cynic way of life reached Zeno through his teacher Crates, a follower of Diogenes. Zeno kept its plain living but was too modest for Cynic shamelessness, and his school came to call Cynicism a short cut to virtue."
     }
   ],
   "keyTakeaways": [
@@ -55,6 +57,38 @@
       "year": 0,
       "synopsis": "Written probably in the third century AD, it is the main source for Diogenes: his longest life gathers his sayings, anecdotes and doctrines and the conflicting reports of his exile, slavery and death, alongside lives of Antisthenes, Crates and other Cynics.",
       "excerpt": "Nothing in life, however, he maintained, has any chance of succeeding without strenuous practice; and this is capable of overcoming anything. Accordingly, instead of useless toils men should choose such as nature recommends, whereby they might have lived happily. Yet such is their madness that they choose to be miserable. For even the despising of pleasure is itself most pleasurable, when we are habituated to it; and just as those accustomed to a life of pleasure feel disgust when they pass over to the opposite experience, so those whose training has been of the opposite kind derive more pleasure from despising pleasure than from the pleasures themselves.",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His exile from Sinope after the defacing of its coinage",
+      "citation": "Julie Piering, ‘Diogenes of Sinope’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/diogenes-of-sinope/"
+    },
+    {
+      "supports": "The opening quotation: ‘I am a citizen of the world’",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 63, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "World citizenship as a refusal to be defined by his city",
+      "citation": "Pauline Kleingeld and Eric Brown, ‘Cosmopolitanism’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+    },
+    {
+      "supports": "Courage against fortune, nature against convention, reason against passion",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 38, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "Nothing succeeds without training, and despising pleasure becomes a pleasure",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 71, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+    },
+    {
+      "supports": "Freedom of speech is the most beautiful thing in the world",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI, 69, translated by R. D. Hicks",
       "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
     }
   ]

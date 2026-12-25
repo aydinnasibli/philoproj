@@ -29,7 +29,8 @@
   "influenced": [
     {
       "thinker": "wang-bi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wang Bi took up the Zhuangzi’s idea of ‘forgetting’ and made it a rule for reading: the words of a classic have to be let go before its meaning can be reached. He applied this to the Laozi and the Book of Changes."
     }
   ],
   "keyTakeaways": [
@@ -58,6 +59,48 @@
       "excerpt": "Chuang Tzŭ went on fishing, and without turning his head said, “I have heard that in Ch’u there is a sacred tortoise which has been dead now some three thousand years. And that the prince keeps this tortoise carefully enclosed in a chest on the altar of his ancestral temple. Now would this tortoise rather be dead and have its remains venerated, or be alive and wagging its tail in the mud?” “It would rather be alive,” replied the two officials, “and wagging its tail in the mud.” “Begone!” cried Chuang Tzŭ. “I too will wag my tail in the mud.”",
       "url": "https://www.gutenberg.org/ebooks/59709",
       "text": "zhuangzi"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "What little is recorded of his life, and doubts about it",
+      "citation": "Steve Coutinho, ‘Zhuangzi’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/zhuangzi-chuang-tzu-chinese-philosopher/"
+    },
+    {
+      "supports": "The seven Inner Chapters are generally held to be closest to him",
+      "citation": "Steve Coutinho, ‘Zhuangzi’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/zhuangzi-chuang-tzu-chinese-philosopher/"
+    },
+    {
+      "supports": "The butterfly dream (the opening quotation)",
+      "citation": "Zhuangzi, chapter 2, translated by Herbert A. Giles",
+      "text": "zhuangzi",
+      "chapter": 3
+    },
+    {
+      "supports": "The pivot of the Way, from which opposed judgements can both be seen",
+      "citation": "Zhuangzi, chapter 2, translated by Herbert A. Giles",
+      "text": "zhuangzi",
+      "chapter": 3
+    },
+    {
+      "supports": "The cook whose blade stays sharp for nineteen years",
+      "citation": "Zhuangzi, chapter 3, translated by Herbert A. Giles",
+      "text": "zhuangzi",
+      "chapter": 4
+    },
+    {
+      "supports": "He refuses office with the story of the tortoise",
+      "citation": "Zhuangzi, chapter 17, translated by Herbert A. Giles",
+      "text": "zhuangzi",
+      "chapter": 18
+    },
+    {
+      "supports": "Words can be forgotten once their meaning is grasped, like a fish trap",
+      "citation": "Zhuangzi, chapter 26, translated by Herbert A. Giles",
+      "text": "zhuangzi",
+      "chapter": 27
     }
   ]
 }

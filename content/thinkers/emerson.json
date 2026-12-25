@@ -22,19 +22,23 @@
   "influenced": [
     {
       "thinker": "dewey",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In Democracy and Education Dewey quotes Emerson’s ‘Respect the child’ as the best statement of the respect that immaturity deserves, and agrees that it makes heavier demands on teachers instead of leaving children to their whims."
     },
     {
       "thinker": "nietzsche",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nietzsche read Emerson’s essays in German and copied out passages from ‘History’ and ‘Self-Reliance’. Emerson’s thoughts on overflowing heroes, on friendship as a contest and on gaining control by giving it up recur in his own books."
     },
     {
       "thinker": "thoreau",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Thoreau first read Emerson’s Nature in 1837 and became his friend that year. He shared Emerson’s sense of nature as sacred but resisted treating natural things as symbols of a higher reality: for Thoreau the meaning lies in the physical world itself."
     },
     {
       "thinker": "william-james",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In The Varieties of Religious Experience James used Emerson’s Divinity School Address, with its faith in a moral order rather than a personal God, to argue that religion must be defined broadly enough to include creeds without a deity."
     }
   ],
   "keyTakeaways": [
@@ -110,6 +114,55 @@
       "url": "https://www.gutenberg.org/ebooks/39827",
       "excerpt": "If we must accept Fate, we are not less compelled to affirm liberty, the significance of the individual, the grandeur of duty, the power of character. This is true, and that other is true. But our geometry cannot span these extreme points, and reconcile them. What to do? By obeying each thought frankly, by harping, or, if you will, pounding on each string, we learn at last its power.",
       "text": "conduct-of-life"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Boston in 1803, the son of a minister",
+      "citation": "Vince Brewton, ‘Ralph Waldo Emerson’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/emerson/"
+    },
+    {
+      "supports": "The opening quotation about trusting oneself",
+      "citation": "‘Self-Reliance’, in Essays: First Series",
+      "text": "essays-first-series",
+      "chapter": 2
+    },
+    {
+      "supports": "Every generation should have its own original relation to the universe",
+      "citation": "Nature, Introduction",
+      "text": "nature",
+      "chapter": 1
+    },
+    {
+      "supports": "Consistency for its own sake is no virtue",
+      "citation": "‘Self-Reliance’, in Essays: First Series",
+      "text": "essays-first-series",
+      "chapter": 2
+    },
+    {
+      "supports": "Behind individual minds lies one Over-Soul",
+      "citation": "‘The Over-Soul’, in Essays: First Series",
+      "text": "essays-first-series",
+      "chapter": 9
+    },
+    {
+      "supports": "Natural facts are symbols of spiritual facts",
+      "citation": "Nature, chapter 4, ‘Language’",
+      "text": "nature",
+      "chapter": 1
+    },
+    {
+      "supports": "Every truth can be surpassed by a larger one",
+      "citation": "‘Circles’, in Essays: First Series",
+      "text": "essays-first-series",
+      "chapter": 10
+    },
+    {
+      "supports": "Thought is a power over fate",
+      "citation": "‘Fate’, in The Conduct of Life",
+      "text": "conduct-of-life",
+      "chapter": 1
     }
   ]
 }

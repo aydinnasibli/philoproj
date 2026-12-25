@@ -22,32 +22,39 @@
   "influenced": [
     {
       "thinker": "adam-smith",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In an essay on the origin of languages, Smith took up a puzzle Rousseau had raised in the Discourse on Inequality: how people first came to sort things into kinds. Smith answered that one name was gradually extended to all the objects that resembled each other."
     },
     {
       "thinker": "fichte",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Fichte gave the last of his 1794 lectures on the scholar’s vocation to Rousseau’s claim that culture corrupts us. He answered that the happy natural state Rousseau placed in the past lies ahead, as a goal to be reached by effort and learning."
     },
     {
       "thinker": "hegel",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the Philosophy of Right, Hegel praised Rousseau for making the will the principle of the state. He objected that Rousseau started from the wills of individuals, so that the general will became only what those wills had in common."
     },
     {
       "thinker": "kant",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Kant’s idea of a community in which everyone both makes and obeys the moral law recalls Rousseau’s general will. Where Rousseau meant the shared will of one particular society, Kant extended the idea of lawmaking to all rational beings."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In On the Jewish Question, Marx quoted Rousseau’s lawgiver, who must turn independent individuals into parts of a larger whole. He called this a true picture of the abstract citizen, and argued that real freedom needs more than political rights."
     },
     {
       "thinker": "rawls",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rawls said that A Theory of Justice carries the social contract of Locke, Rousseau and Kant to a more abstract level. His contract does not set up a particular government; it is an agreement on principles of justice for society’s basic structure."
     },
     {
       "thinker": "wollstonecraft",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Wollstonecraft admired Rousseau but attacked his plan in Emile for educating Sophie to please men. When he warned that women educated like men would lose their power over them, she replied that she wanted women to have power over themselves."
     }
   ],
   "keyTakeaways": [
@@ -131,6 +138,55 @@
       "year": 1782,
       "synopsis": "Ten meditative ‘walks’ written in his last two years and left unfinished, on solitude, memory, botany and the happiness of simply feeling one’s own existence, as he had on the Île de Saint-Pierre.",
       "url": "https://en.wikisource.org/wiki/Index:Rousseau_-_The_Reveries_of_a_Solitary_Walker.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Geneva, his father’s trade and his mother’s death",
+      "citation": "Christopher Bertram, ‘Jean Jacques Rousseau’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    },
+    {
+      "supports": "The opening quotation: ‘Man is born free’",
+      "citation": "The Social Contract, Book I, chapter 1",
+      "text": "social-contract",
+      "chapter": 2
+    },
+    {
+      "supports": "Human beings are naturally good, and society has corrupted them",
+      "citation": "Discourse on the Origin of Inequality, Appendix (Rousseau’s notes)",
+      "text": "discourse-on-inequality",
+      "chapter": 8
+    },
+    {
+      "supports": "In society people live in the opinion of others",
+      "citation": "Discourse on the Origin of Inequality, Second Part",
+      "text": "discourse-on-inequality",
+      "chapter": 7
+    },
+    {
+      "supports": "A just compact leaves each person as free as before",
+      "citation": "The Social Contract, Book I, chapter 6",
+      "text": "social-contract",
+      "chapter": 7
+    },
+    {
+      "supports": "The general will differs from the will of all",
+      "citation": "The Social Contract, Book II, chapter 3",
+      "text": "social-contract",
+      "chapter": 13
+    },
+    {
+      "supports": "Sovereignty cannot be represented",
+      "citation": "The Social Contract, Book III, chapter 15",
+      "text": "social-contract",
+      "chapter": 37
+    },
+    {
+      "supports": "The arts and sciences hide servitude under ornament",
+      "citation": "Discourse on the Arts and Sciences, First Part",
+      "text": "discourse-on-the-arts-and-sciences",
+      "chapter": 3
     }
   ]
 }

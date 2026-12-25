@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin", "/api", "/my-notes", "/dialogue"],
+      // `_rsc` addresses are Next.js preloads of pages crawlers already get as HTML.
+      disallow: ["/admin", "/api", "/my-notes", "/dialogue", "/*?_rsc=", "/*&_rsc="],
     },
     sitemap: `${BASE}/sitemap.xml`,
   };

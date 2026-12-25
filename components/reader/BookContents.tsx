@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/layout/IntentLink";
 import { useSyncExternalStore } from "react";
 import type { ReaderChapterRef } from "@/lib/types";
 import { readingTime } from "@/lib/reading-time";

@@ -23,20 +23,24 @@
   "influenced": [
     {
       "thinker": "empedocles",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Empedocles knew Xenophanes’ claim that the earth reaches down without limit, and rejected it in his own poem. A later biographer, Hermippus, also made him an imitator of Xenophanes’ verse, which cannot be confirmed."
     },
     {
       "thinker": "heraclitus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heraclitus names Xenophanes among those whose wide learning had not taught them understanding. He may still have drawn on Xenophanes’ god, who moves all things by thought, for his own idea of an intelligence steering the world."
     },
     {
       "thinker": "parmenides",
       "strength": "medium",
-      "nature": "disputed"
+      "nature": "disputed",
+      "note": "Aristotle repeats a report that Parmenides was Xenophanes’ pupil, and Diogenes Laertius says that he heard Xenophanes but did not follow him. The two are linked mainly by a remark in Plato and by some likeness between Xenophanes’ unmoving god and Parmenides’ unchanging being."
     },
     {
       "thinker": "popper",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Popper read Xenophanes’ lines on seeking and on the limits of certainty as the first statement of his own view that knowledge grows by guesses that are then criticised. How far Xenophanes meant this is debated."
     }
   ],
   "keyTakeaways": [
@@ -90,6 +94,48 @@
       "title": "The Colonisation of Elea",
       "year": 0,
       "synopsis": "A lost poem on the settlement of Elea in southern Italy, the city later associated with Parmenides and Zeno; Diogenes Laertius gives the two foundation poems together two thousand lines."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His father, his exile and the places he lived",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 18–20, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Sixty-seven years of wandering, still composing at ninety-two",
+      "citation": "Xenophanes, fragment 8, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "People make gods in their own image",
+      "citation": "Xenophanes, fragments 14–16, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "One god, unlike mortals in form and thought",
+      "citation": "Xenophanes, fragments 23–26, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "By seeking, people find in time what is better",
+      "citation": "Xenophanes, fragment 18, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "No one has certain knowledge about the gods",
+      "citation": "Xenophanes, fragment 34, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter II, section 57",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
+    },
+    {
+      "supports": "Fossils, and alternating ages of flood and drought",
+      "citation": "James Lesher, ‘Xenophanes’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/xenophanes/"
+    },
+    {
+      "supports": "Plato’s remark on an Eleatic tribe made him seem its founder",
+      "citation": "James Lesher, ‘Xenophanes’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/xenophanes/"
     }
   ]
 }

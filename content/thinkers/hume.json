@@ -22,39 +22,48 @@
   "influenced": [
     {
       "thinker": "adam-smith",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Smith accepted Hume’s explanation of why useful things please us, and agreed that virtues tend to be useful. But he denied that usefulness is why we approve of virtue in the first place, and gave that role to our sense that an act is fitting."
     },
     {
       "thinker": "ayer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In Language, Truth and Logic, Ayer took over Hume’s division of all genuine statements into two kinds, those about relations of ideas and those about matters of fact, and followed Hume’s account of causation."
     },
     {
       "thinker": "bentham",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bentham said that when he read in Hume’s Treatise that virtue comes down to utility, he ‘felt as if scales had fallen’ from his eyes. He took the word ‘utility’ from Hume and made the idea a tool for judging and reforming laws."
     },
     {
       "thinker": "comte",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Comte called Hume his main forerunner in philosophy. Mill, writing on Comte, found the rule that we can know only events and their regular order, not hidden causes, already stated in full by Hume, who went further and denied there were any other causes."
     },
     {
       "thinker": "kant",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Kant wrote that Hume’s doubts about cause and effect first woke him from his ‘dogmatic slumber’ and turned his work in a new direction. He did not accept Hume’s conclusions, which he thought came from seeing only part of a larger problem."
     },
     {
       "thinker": "mill",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In A System of Logic, Mill defended Hume’s rule about miracles, taking it to mean only that we should not believe what contradicts a complete induction. He added that the rule cannot settle the matter for someone who already believes in a power able to work miracles."
     },
     {
       "thinker": "popper",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Popper accepted Hume’s argument that no number of observations can prove a general law. He denied that this leads to scepticism, because he thought science does not rely on induction at all: it proposes theories and tries to refute them."
     },
     {
       "thinker": "rawls",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Rawls took from Hume the ‘circumstances of justice’, the conditions that make rules of justice possible and necessary, above all moderate scarcity and conflicting interests. He said that his own summary added nothing essential to Hume’s account."
     },
     {
       "thinker": "russell",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Russell repeated Hume’s argument that habit explains why we expect past patterns to continue but gives no logical ground for expecting it. He thought Hume had stopped too soon, and asked what principle could justify such inferences."
     }
   ],
   "keyTakeaways": [
@@ -137,6 +146,55 @@
       "excerpt": "This world, for aught he knows, is very faulty and imperfect, compared to a superior standard; and was only the first rude essay of some infant deity, who afterwards abandoned it, ashamed of his lame performance: it is the work only of some dependent, inferior deity; and is the object of derision to his superiors: it is the production of old age and dotage in some superannuated deity; and ever since his death, has run on at adventures, from the first impulse and active force which it received from him.",
       "url": "https://www.gutenberg.org/ebooks/4583",
       "text": "dialogues-concerning-natural-religion"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His upbringing and early entry to the University of Edinburgh",
+      "citation": "Hsueh Qu and Elizabeth S. Radcliffe, ‘David Hume’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/hume/"
+    },
+    {
+      "supports": "The opening quotation: reason is the slave of the passions",
+      "citation": "A Treatise of Human Nature, Book 2, Part 3, section 3",
+      "text": "treatise-of-human-nature",
+      "chapter": 64
+    },
+    {
+      "supports": "The self is only a bundle of perceptions",
+      "citation": "A Treatise of Human Nature, Book 1, Part 4, section 6",
+      "text": "treatise-of-human-nature",
+      "chapter": 36
+    },
+    {
+      "supports": "No argument can prove that the future will resemble the past",
+      "citation": "An Enquiry concerning Human Understanding, section 4",
+      "text": "enquiry-concerning-human-understanding",
+      "chapter": 4
+    },
+    {
+      "supports": "Test a philosophical term by asking what impression it comes from",
+      "citation": "An Enquiry concerning Human Understanding, section 2",
+      "text": "enquiry-concerning-human-understanding",
+      "chapter": 2
+    },
+    {
+      "supports": "When testimony could establish a miracle",
+      "citation": "An Enquiry concerning Human Understanding, section 10",
+      "text": "enquiry-concerning-human-understanding",
+      "chapter": 10
+    },
+    {
+      "supports": "Moralists pass from ‘is’ to ‘ought’ without explaining how",
+      "citation": "A Treatise of Human Nature, Book 3, Part 1, section 1",
+      "text": "treatise-of-human-nature",
+      "chapter": 72
+    },
+    {
+      "supports": "We approve of qualities useful or agreeable to their owner or to others",
+      "citation": "An Enquiry concerning the Principles of Morals, section 9",
+      "text": "enquiry-concerning-the-principles-of-morals",
+      "chapter": 9
     }
   ]
 }

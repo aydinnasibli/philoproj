@@ -22,12 +22,14 @@
   "influenced": [
     {
       "thinker": "arendt",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Burke preferred the inherited rights of a nation’s members to abstract rights of man. Arendt cited him on this and wrote that experience in her own time seemed to have proved the practical soundness of his view."
     },
     {
       "thinker": "wollstonecraft",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Wollstonecraft’s A Vindication of the Rights of Men answered Burke’s attack on the preacher Richard Price. Against his reverence for custom, she argued that people are born with rights as rational creatures, which no length of tradition can cancel."
     }
   ],
   "keyTakeaways": [
@@ -111,6 +113,49 @@
       "synopsis": "Public letters opposing peace negotiations with the French Directory, which Burke treated as an armed doctrine bent on overturning the European order. The first two appeared in 1796; the others were published after his death.",
       "url": "https://www.gutenberg.org/ebooks/15701",
       "excerpt": "Manners are of more importance than laws. Upon them, in a great measure, the laws depend. The law touches us but here and there, and now and then. Manners are what vex or soothe, corrupt or purify, exalt or debase, barbarize or refine us, by a constant, steady, uniform, insensible operation, like that of the air we breathe in. They give their whole form and color to our lives. According to their quality, they aid morals, they supply them, or they totally destroy them."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His Dublin birth, family and schooling",
+      "citation": "Ian Harris, ‘Edmund Burke’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/burke/"
+    },
+    {
+      "supports": "The opening quote: a state must be able to change",
+      "citation": "Reflections on the Revolution in France (1790)",
+      "text": "reflections-on-the-revolution-in-france",
+      "chapter": 2
+    },
+    {
+      "supports": "Political judgement starts from circumstances",
+      "citation": "Reflections on the Revolution in France (1790)",
+      "text": "reflections-on-the-revolution-in-france",
+      "chapter": 2
+    },
+    {
+      "supports": "Society as a partnership across generations",
+      "citation": "Reflections on the Revolution in France (1790)",
+      "text": "reflections-on-the-revolution-in-france",
+      "chapter": 6
+    },
+    {
+      "supports": "‘Prejudice’ carries wisdom and makes virtue a habit",
+      "citation": "Reflections on the Revolution in France (1790)",
+      "text": "reflections-on-the-revolution-in-france",
+      "chapter": 6
+    },
+    {
+      "supports": "What suggests pain or danger is a source of the sublime",
+      "citation": "A Philosophical Enquiry into the Sublime and Beautiful, Part I, section VII",
+      "text": "sublime-and-beautiful",
+      "chapter": 3
+    },
+    {
+      "supports": "Party as an association bound by shared principle",
+      "citation": "Thoughts on the Cause of the Present Discontents (1770)",
+      "text": "thoughts-on-the-present-discontents",
+      "chapter": 5
     }
   ]
 }

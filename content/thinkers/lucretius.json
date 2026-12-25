@@ -23,27 +23,33 @@
   "influenced": [
     {
       "thinker": "diderot",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Diderot was a close follower of Lucretius: he too saw the living world as shifting and temporary, was fascinated by monsters, and denied that thought or feeling can be explained apart from the body."
     },
     {
       "thinker": "gassendi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gassendi pieced together his Christian version of atomism from Lucretius’ poem and the biography of Epicurus by Diogenes Laertius. He repeated Lucretius’ starting point that nothing comes from nothing, but left out the swerve and made God the author of the atoms."
     },
     {
       "thinker": "giordano-bruno",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Bruno drew on Lucretius for his infinite universe with countless other worlds. He would not accept solid atoms moving in empty space, because that made nature a mere mechanism."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his doctoral dissertation of 1841, on Democritus and Epicurus, Marx used Lucretius as his best ancient guide. He took from the poem the point that the swerve breaks the ‘bonds of fate’, and defended it against Cicero’s ridicule."
     },
     {
       "thinker": "montaigne",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Montaigne read Lucretius closely, quoted about a sixteenth of the whole poem in his Essays and had lines from it carved on the beams of his library. Its third book, against the fear of death, supplies arguments for ‘That to Study Philosophy Is to Learn to Die’."
     },
     {
       "thinker": "seneca",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In On Peace of Mind Seneca quotes Lucretius’ line about people who try to run away from themselves, and develops it: restless travel does not help, because the trouble lies in us and not in the places. He could use the Epicurean poet without sharing his school."
     }
   ],
   "keyTakeaways": [
@@ -73,6 +79,49 @@
       "excerpt": "Therefore death to us Is nothing, nor concerns us in the least, Since nature of mind is mortal evermore. And just as in the ages gone before We felt no touch of ill, when all sides round To battle came the Carthaginian host, And the times, shaken by tumultuous war, Under the aery coasts of arching heaven Shuddered and trembled, and all humankind Doubted to which the empery should fall By land and sea, thus when we are no more, When comes that sundering of our body and soul Through which we're fashioned to a single state, Verily naught to us, us then no more, Can come to pass, naught move our senses then …",
       "url": "https://www.gutenberg.org/ebooks/785",
       "text": "on-the-nature-of-things"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Jerome’s story that he went mad and killed himself does not fit how the poem was first received",
+      "citation": "Simon Trépanier, ‘Lucretius’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/lucretius/"
+    },
+    {
+      "supports": "Religion has led to crimes such as the sacrifice of Agamemnon’s daughter",
+      "citation": "On the Nature of Things, Book I, line 101, translated by William Ellery Leonard",
+      "text": "on-the-nature-of-things",
+      "chapter": 1
+    },
+    {
+      "supports": "Nothing comes into being from nothing",
+      "citation": "On the Nature of Things, Book I, line 150",
+      "text": "on-the-nature-of-things",
+      "chapter": 1
+    },
+    {
+      "supports": "Atoms swerve slightly at no fixed time or place",
+      "citation": "On the Nature of Things, Book II, lines 216–224",
+      "text": "on-the-nature-of-things",
+      "chapter": 2
+    },
+    {
+      "supports": "There are other worlds with other living kinds",
+      "citation": "On the Nature of Things, Book II, lines 1067–1076",
+      "text": "on-the-nature-of-things",
+      "chapter": 3
+    },
+    {
+      "supports": "Death is nothing to us",
+      "citation": "On the Nature of Things, Book III, lines 830–831",
+      "text": "on-the-nature-of-things",
+      "chapter": 4
+    },
+    {
+      "supports": "Whoever says nothing can be known cannot know even that",
+      "citation": "On the Nature of Things, Book IV, lines 469–470",
+      "text": "on-the-nature-of-things",
+      "chapter": 5
     }
   ]
 }

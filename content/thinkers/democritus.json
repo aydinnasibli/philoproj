@@ -24,31 +24,38 @@
   "influenced": [
     {
       "thinker": "aristotle",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Aristotle praised Democritus for examining change more thoroughly than any earlier thinker and wrote a book about him. He objected that Democritus explained nature by necessity alone and ignored what things are for."
     },
     {
       "thinker": "epicurus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Epicurus learned atomism through Nausiphanes, a follower of Democritus, and kept its outline of atoms moving in void. He changed it by insisting that the senses can be trusted, and ancient writers credit him with adding a slight swerve to the atoms’ paths."
     },
     {
       "thinker": "francis-bacon",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bacon preferred Democritus to Plato and Aristotle on physical causes, because he explained nature without mixing in purposes. He praised the school of Democritus for taking nature apart instead of dealing in abstractions."
     },
     {
       "thinker": "gassendi",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Gassendi’s physics of atoms and empty space followed Epicurus first of all, but it also drew on Democritus. Unlike the ancient atomists, he held that God creates the atoms and can destroy them."
     },
     {
       "thinker": "lucretius",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Lucretius cites Democritus by name with respect, as an honoured sage, and favours his account of how the heavens move. He rejects Democritus’ view that atoms of soul and body alternate one by one through our limbs."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Marx wrote his doctoral dissertation of 1841 on how Democritus and Epicurus differ. He argued that Democritus treated the atom as a mere hypothesis and all motion as blind necessity, while Epicurus’ swerve breaks the bonds of fate."
     },
     {
       "thinker": "pyrrho",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Pyrrho is reported to have admired Democritus above all, and his companion Anaxarchus belonged to the Democritean tradition. What he took is uncertain: perhaps the ideal of a calm mind, perhaps also doubts about whether we can know anything."
     }
   ],
   "keyTakeaways": [
@@ -101,6 +108,43 @@
       "title": "Great World-System",
       "year": 0,
       "synopsis": "Lost. An account of how worlds form from atoms in the void, listed among Democritus’ works by Thrasyllus but attributed by Theophrastus and his followers to Leucippus. It stands for the joint cosmology of the two atomists."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Born about 460 BC, a citizen of Abdera, and an associate or pupil of Leucippus",
+      "citation": "Sylvia Berryman, ‘Democritus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+    },
+    {
+      "supports": "The opening quotation: opinion says hot or cold, reality is atoms and empty space",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 72, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Sweet, bitter, hot, cold and colour exist only by convention",
+      "citation": "Democritus, fragment B9, quoted in Sylvia Berryman, ‘Democritus’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+    },
+    {
+      "supports": "Empty space, ‘what is not’, exists",
+      "citation": "Sylvia Berryman, ‘Democritus’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/democritus/"
+    },
+    {
+      "supports": "Countless worlds form and perish in a whirl, by necessity",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 44–45, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Aristotle’s objection that he left out purposes",
+      "citation": "Aristotle, On the Generation of Animals, Book V, chapter 8, translated by Arthur Platt",
+      "url": "https://en.wikisource.org/wiki/On_the_Generation_of_Animals/Book_V"
+    },
+    {
+      "supports": "The goal of life is a calm and steady state of soul",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 45, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
     }
   ]
 }

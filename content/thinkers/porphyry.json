@@ -23,19 +23,23 @@
   "influenced": [
     {
       "thinker": "abelard",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Abelard wrote commentaries on the Isagoge, Porphyry’s introduction to Aristotle’s logic. Porphyry had left open whether genera and species really exist; Abelard answered that nothing but words can be universal."
     },
     {
       "thinker": "augustine",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Augustine probably read Porphyry among the ‘books of the Platonists’ in 386. In The City of God he praised Porphyry’s learning but attacked him for allowing that magical rites could cleanse any part of the soul."
     },
     {
       "thinker": "boethius",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Boethius translated Porphyry’s Isagoge into Latin and wrote two commentaries on it. He also followed Porphyry as his main guide to Aristotle’s logic, even though later Greek commentaries were available to him."
     },
     {
       "thinker": "proclus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Proclus discussed Porphyry’s reading of Plato in his commentary on the Timaeus, sometimes to reject it. He also gave ritual a far larger part in saving the soul than Porphyry had been willing to allow."
     }
   ],
   "keyTakeaways": [
@@ -54,7 +58,7 @@
     "In 268 Porphyry fell into a deep melancholy and thought of taking his own life. Plotinus, he says, saw this, told him the impulse came not from reason but from a melancholic illness, and urged him to go away. He went to Sicily, and was still there when Plotinus died in 270. The stay seems to have been long and productive: the ancient commentators say he wrote the Isagoge there, and Eusebius suggests the same of Against the Christians. Stays in Carthage and in Tyre are also attested, and he later returned to Rome. There is no evidence that he formally succeeded Plotinus as head of a school. Iamblichus, later the leading Neoplatonist in Syria, may have studied with him.",
     "Late in life he married Marcella, the widow of a friend and mother of seven children, explaining that he chose her for her love of philosophy. After ten months he left her on a journey he describes as undertaken for ‘the need of the Hellenes’, and wrote to her the Letter to Marcella, an exhortation to the philosophical life. Around 301 he published his edition of Plotinus’ fifty-four treatises, arranged in six groups of nine — the Enneads — with the Life as a preface. He probably died around 305; neither the date nor the place is certain. Only a small part of his large output survives.",
     "His most lasting work was in logic. The Isagoge, a short introduction to Aristotle’s Categories written for a Roman pupil named Chrysaorius, explains five terms — genus, species, difference, property and accident — needed for definition and division. In it he sets aside, as too deep for a beginner, the questions whether genera and species really exist or are mere thoughts, whether they are bodily or incorporeal, and whether they exist apart from sensible things. In his commentaries he read the Categories as dealing with words insofar as they signify things. This let a Platonist accept Aristotle’s logic without his metaphysics, against Plotinus’ own criticism of the categories, and Porphyry’s view prevailed: Aristotle’s logical works became the first stage of the Neoplatonist curriculum.",
-    "In metaphysics and ethics he followed Plotinus. His Sententiae, short propositions leading towards the intelligible world, set out a graded scale of virtues by which the soul is freed from the body and returns to Intellect. On Abstinence, four books addressed to his friend Firmus Castricius, argues that a philosopher should not eat meat and that animals, having reason, are owed justice. He questioned the value of ritual: his Letter to Anebo raised doubts about theurgy that Iamblichus answered in On the Mysteries, and Augustine reports that Porphyry held that theurgy could cleanse only the lower soul, not the intellect. His Against the Christians, in fifteen books according to ancient reports, attacked the Gospels and the Book of Daniel, arguing that its prophecies were written after the events, in the reign of Antiochus IV Epiphanes.",
+    "In metaphysics and ethics he followed Plotinus. His Sententiae, short propositions leading towards the intelligible world, set out a graded scale of virtues by which the soul is freed from the body and returns to Intellect. On Abstinence, four books addressed to his friend Firmus Castricius, argues that a philosopher should not eat meat and that animals, having reason, are owed justice. Scholars disagree about whether he fully held this view of animal reason himself or was partly turning the Stoics’ own principles against them. He questioned the value of ritual: his Letter to Anebo raised doubts about theurgy that Iamblichus answered in On the Mysteries, and Augustine reports that Porphyry held that theurgy could cleanse only the lower soul, not the intellect. His Against the Christians, in fifteen books according to ancient reports, attacked the Gospels and the Book of Daniel, arguing that its prophecies were written after the events, in the reign of Antiochus IV Epiphanes.",
     "Christian emperors ordered Against the Christians destroyed, Constantine first and Theodosius II in 448, and it survives only in fragments quoted by its opponents. Yet Augustine, who engaged him at length in The City of God, called him the most learned of the philosophers, and Porphyry’s writings shaped Latin Neoplatonism. Boethius translated the Isagoge into Latin and wrote two commentaries on it, and in that form it opened the study of logic in the medieval schools; the problem of universals argued over by Abelard and his successors starts from its questions. Translated into Syriac, Armenian and Arabic, it held the same place in the East. The ‘Porphyrian tree’, a diagram dividing substance down to the individual, is a later illustration of his text. Pierre Hadot’s attribution to him of an anonymous commentary on Plato’s Parmenides, if correct, shows him departing significantly from Plotinus’ metaphysics."
   ],
   "importantWorks": [
@@ -105,6 +109,50 @@
       "year": 0,
       "synopsis": "A letter written late in life to his wife while he was away, urging her to persevere in the philosophical life. God is honoured by virtue and a purified mind rather than by sacrifices, and the wise man is the true priest.",
       "url": "https://archive.org/details/cu31924029006141"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His origins in Tyre and his Semitic name, Malchos",
+      "citation": "Riccardo Chiaradonna and Eyjólfur Emilsson, ‘Porphyry’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/porphyry/"
+    },
+    {
+      "supports": "The opening quotation about Plotinus, here in a different translation",
+      "citation": "Porphyry, Life of Plotinus 1, translated by Kenneth Sylvan Guthrie",
+      "url": "https://www.gutenberg.org/ebooks/42930"
+    },
+    {
+      "supports": "The three questions about genera and species that he raised but did not answer",
+      "citation": "Riccardo Chiaradonna and Eyjólfur Emilsson, ‘Porphyry’, Stanford Encyclopedia of Philosophy, section 3.4.4",
+      "url": "https://plato.stanford.edu/entries/porphyry/"
+    },
+    {
+      "supports": "Aristotle’s Categories is about words as they signify things",
+      "citation": "Riccardo Chiaradonna and Eyjólfur Emilsson, ‘Porphyry’, Stanford Encyclopedia of Philosophy, section 3.4.2",
+      "url": "https://plato.stanford.edu/entries/porphyry/"
+    },
+    {
+      "supports": "The virtues form a scale, from moderating the passions up to contemplation",
+      "citation": "Sententiae (Auxiliaries to the Perception of Intelligible Natures), section 34 in Thomas Taylor’s translation",
+      "text": "select-works",
+      "chapter": 11
+    },
+    {
+      "supports": "Animals have reason, so justice should extend to them",
+      "citation": "On Abstinence from Animal Food III.1, translated by Thomas Taylor",
+      "text": "select-works",
+      "chapter": 6
+    },
+    {
+      "supports": "The Book of Daniel was written after the events it foretells",
+      "citation": "Riccardo Chiaradonna and Eyjólfur Emilsson, ‘Porphyry’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/porphyry/"
+    },
+    {
+      "supports": "Ritual can purify only the lower part of the soul; the intellect needs philosophy",
+      "citation": "Riccardo Chiaradonna and Eyjólfur Emilsson, ‘Porphyry’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/porphyry/"
     }
   ]
 }

@@ -27,11 +27,13 @@
   "influenced": [
     {
       "thinker": "meister-eckhart",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Eckhart knew Eriugena’s Periphyseon and was sympathetic to it. The book had been condemned a century earlier for making God and creation the same, so its influence on Christian Platonists of his time was half hidden."
     },
     {
       "thinker": "nicholas-of-cusa",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nicholas owned a copy of Eriugena’s Periphyseon and was in sympathy with it. Like Eriugena he tied God and creatures closely together, but he expressed the bond through new metaphors of his own."
     }
   ],
   "keyTakeaways": [
@@ -83,6 +85,43 @@
       "title": "Annotations on Martianus Capella",
       "year": 0,
       "synopsis": "Glosses on The Marriage of Philology and Mercury, the late-antique textbook of the seven liberal arts, from his teaching at court. They show his view of the arts as a way to wisdom, summed up in the gloss that no one enters heaven except through philosophy."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His time at the court of Charles the Bald",
+      "citation": "Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "The opening quotation, which he took over from Augustine",
+      "citation": "On Divine Predestination, quoted in Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "His book on predestination condemned by councils in 855 and 859",
+      "citation": "Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "Nature is divided four ways, and includes God as well as the world",
+      "citation": "Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 1.4",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "God is called ‘nothing’ because he surpasses all being",
+      "citation": "Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 3.7",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "Denials about God are truer than affirmations, an idea taken from Dionysius",
+      "citation": "Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+    },
+    {
+      "supports": "Appealing to an authority really means appealing to right reason",
+      "citation": "Periphyseon, Book I, cited in Dermot Moran and Adrian Guiu, ‘John Scottus Eriugena’, Stanford Encyclopedia of Philosophy, section introduction",
+      "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
     }
   ]
 }

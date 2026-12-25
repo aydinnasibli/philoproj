@@ -30,31 +30,38 @@
   "influenced": [
     {
       "thinker": "dignaga",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Dignaga opened his main work on logic by bowing to the Buddha as the means of knowledge in human form. He then set out what counts as valid knowledge in his own system, with perception and inference as its only sources."
     },
     {
       "thinker": "dogen",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dōgen began his essay ‘Buddha Nature’ with a saying ascribed to the Buddha, that all living beings have the buddha nature. He read the words in a new way: everything that exists is itself the buddha nature."
     },
     {
       "thinker": "nagarjuna",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nagarjuna stressed that the Buddha taught two kinds of truth, one for everyday life and one about the highest goal. He extended the Buddha’s denial of a lasting self to all things, arguing that nothing has an independent nature."
     },
     {
       "thinker": "patanjali",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Patanjali’s Yoga Sutras share much of their vocabulary and many ideas with texts that preserve the Buddha’s teaching. The book also contains replies to Buddhist views, so it both draws on that tradition and argues with it."
     },
     {
       "thinker": "schopenhauer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Schopenhauer closed ‘The World as Will and Idea’ by comparing the state in which the will has denied itself with a Buddhist idea of wisdom beyond knowledge. Scholars disagree about how far the Buddha’s teaching shaped his views."
     },
     {
       "thinker": "vasubandhu",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Vasubandhu wrote a long defence of the Buddha’s teaching that there is no self. He argued that a person is only the five groups of bodily and mental events, against Buddhists who believed in something more."
     },
     {
       "thinker": "ambedkar",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Ambedkar retold the Buddha’s life and teaching in ‘The Buddha and His Dhamma’. He doubted that the four truths about suffering were part of the original message, and presented the Buddha’s teaching as social: right relations between people."
     }
   ],
   "keyTakeaways": [
@@ -97,6 +104,46 @@
       "excerpt": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts. If a man speaks or acts with an evil thought, pain follows him, as the wheel follows the foot of the ox that draws the carriage.",
       "url": "https://www.gutenberg.org/ebooks/2017",
       "text": "dhammapada"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His age at death, and the disagreement about his dates",
+      "citation": "Mark Siderits, ‘Buddha’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+      "supports": "Hatred ends through love, not through hatred (the opening quotation)",
+      "citation": "Dhammapada, chapter 1, verse 5, translated by F. Max Müller",
+      "text": "dhammapada",
+      "chapter": 1
+    },
+    {
+      "supports": "The four truths about suffering",
+      "citation": "Mark Siderits, ‘Buddha’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+      "supports": "The eightfold way that ends pain",
+      "citation": "Dhammapada, chapter 14, verse 191, translated by F. Max Müller",
+      "text": "dhammapada",
+      "chapter": 14
+    },
+    {
+      "supports": "None of the parts of a person is a self",
+      "citation": "Mark Siderits, ‘Buddha’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+      "supports": "Suffering follows an evil thought as a wheel follows the ox",
+      "citation": "Dhammapada, chapter 1, verse 1, translated by F. Max Müller",
+      "text": "dhammapada",
+      "chapter": 1
+    },
+    {
+      "supports": "His talks were passed on by word of mouth before they were written down",
+      "citation": "Mark Siderits, ‘Buddha’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/buddha/"
     }
   ]
 }

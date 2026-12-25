@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "austin",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Austin’s way of working plausibly owes something to Moore, who settled general questions by looking closely at particular judgements. For Moore ‘I know that I have hands’ was more secure than any general claim about knowing reality."
     },
     {
       "thinker": "ayer",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Ayer read Moore’s Principia Ethica while still at school. What stayed with him above all was its account of the ‘naturalistic fallacy’, the mistake of defining goodness as some other property."
     },
     {
       "thinker": "murdoch",
@@ -34,11 +36,14 @@
     },
     {
       "thinker": "ryle",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Ryle acknowledged a debt to Moore’s stress on common sense, and so on ordinary language."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Wittgenstein’s last writings, on certainty, answer Moore’s argument that he could prove the external world by holding up his hands. Wittgenstein did not side with the sceptic, but questioned whether Moore could be said to know he had two hands."
     }
   ],
   "keyTakeaways": [
@@ -98,6 +103,42 @@
       "title": "Some Main Problems of Philosophy",
       "year": 1953,
       "synopsis": "Lectures given at Morley College in 1910–11 and published more than forty years later. They set out his views on common-sense belief, sense data, propositions, truth and universals, and show the agenda of his work in its fullest early form."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His London childhood and his studies at Trinity College, Cambridge",
+      "citation": "Tom Baldwin, ‘George Edward Moore’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/moore/"
+    },
+    {
+      "supports": "The opening quotation: ‘good’ cannot be defined",
+      "citation": "Principia Ethica, chapter 1, §6",
+      "text": "principia-ethica",
+      "chapter": 2
+    },
+    {
+      "supports": "The ‘naturalistic fallacy’",
+      "citation": "Principia Ethica, chapter 1, §10",
+      "text": "principia-ethica",
+      "chapter": 2
+    },
+    {
+      "supports": "The value of a whole is not the sum of the values of its parts",
+      "citation": "Principia Ethica, chapter 1, §18",
+      "text": "principia-ethica",
+      "chapter": 3
+    },
+    {
+      "supports": "Friendship and beauty are the most valuable things we know",
+      "citation": "Principia Ethica, chapter 6, §113",
+      "text": "principia-ethica",
+      "chapter": 12
+    },
+    {
+      "supports": "The proof of an external world by holding up his hands",
+      "citation": "Tom Baldwin, ‘George Edward Moore’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/moore/"
     }
   ]
 }

@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "comte",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Comte called Condorcet his chief predecessor for trying to draw principles of politics from the general course of human history. He judged the attempt a failure, saying that Condorcet lacked a true sense of the continuity of human history."
     },
     {
       "thinker": "mill",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "As a young man Mill read and reread Condorcet’s Life of Turgot. Its account of why Turgot kept clear of all sects made him stop calling himself and his friends Utilitarians, and give up speaking as the member of a school."
     }
   ],
   "keyTakeaways": [
@@ -83,6 +85,45 @@
       "title": "Life of Turgot",
       "year": 1786,
       "synopsis": "A biography and defence of his friend and mentor, setting out Turgot’s programme of free trade, fiscal reform and reasoned government. John Stuart Mill later recalled in his Autobiography the strong impression it made on him."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth and family",
+      "citation": "Joan Landes, ‘The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/histfem-condorcet/"
+    },
+    {
+      "supports": "His arrest and unexplained death in prison",
+      "citation": "Joan Landes, ‘The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/histfem-condorcet/"
+    },
+    {
+      "supports": "The opening quote: rights belong to all or to none",
+      "citation": "On the Admission of Women to the Rights of Citizenship (1790)",
+      "text": "on-the-admission-of-women",
+      "chapter": 2
+    },
+    {
+      "supports": "Rights rest on being rational, sentient and moral",
+      "citation": "On the Admission of Women to the Rights of Citizenship (1790)",
+      "text": "on-the-admission-of-women",
+      "chapter": 2
+    },
+    {
+      "supports": "Human perfectibility has no limit but the life of the planet",
+      "citation": "Outlines of an Historical View of the Progress of the Human Mind (English translation of the Sketch), Introduction",
+      "url": "https://archive.org/details/outlinesofhistor00con"
+    },
+    {
+      "supports": "The jury theorem",
+      "citation": "Eric Pacuit, ‘Voting Methods’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/voting-methods/"
+    },
+    {
+      "supports": "His 1781 book against slavery and its effect",
+      "citation": "Joan Landes, ‘The History of Feminism: Marie-Jean-Antoine-Nicolas de Caritat, Marquis de Condorcet’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/histfem-condorcet/"
     }
   ]
 }

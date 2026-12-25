@@ -25,11 +25,13 @@
   "influenced": [
     {
       "thinker": "nietzsche",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nietzsche called Schopenhauer his ‘great teacher’ but broke with him over morality. Schopenhauer had treated pity and self-denial as good in themselves; Nietzsche came to see in those instincts a will turning against life."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "The Tractatus remark ‘The world is my world’ echoes Schopenhauer’s ‘The world is my idea’. Wittgenstein’s interest in solipsism, and in how the will stands to the world as a matter of ethics, may also have come from Schopenhauer."
     }
   ],
   "keyTakeaways": [
@@ -149,6 +151,55 @@
       "excerpt": "Envy builds the wall between _Thee_ and _Me_ thicker and stronger; Sympathy makes it slight and transparent.",
       "url": "https://www.gutenberg.org/ebooks/10739",
       "text": "on-human-nature"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Danzig in 1788 and the family’s move to Hamburg",
+      "citation": "Robert Wicks, ‘Arthur Schopenhauer’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/schopenhauer/"
+    },
+    {
+      "supports": "The opening quotation, and the world as representation for a subject",
+      "citation": "The World as Will and Representation, volume I, Book I, §1",
+      "text": "world-as-will-and-idea",
+      "chapter": 3
+    },
+    {
+      "supports": "We know our own body from within, as will",
+      "citation": "The World as Will and Representation, volume I, Book II, §19",
+      "text": "world-as-will-and-idea",
+      "chapter": 8
+    },
+    {
+      "supports": "Life swings between pain and boredom",
+      "citation": "The World as Will and Representation, volume I, Book IV, §57",
+      "text": "world-as-will-and-idea",
+      "chapter": 19
+    },
+    {
+      "supports": "In contemplation we become a will-less subject of knowledge",
+      "citation": "The World as Will and Representation, volume I, Book III, §34",
+      "text": "world-as-will-and-idea",
+      "chapter": 12
+    },
+    {
+      "supports": "Music copies the will itself, not the Ideas",
+      "citation": "The World as Will and Representation, volume I, Book III, §52",
+      "text": "world-as-will-and-idea",
+      "chapter": 16
+    },
+    {
+      "supports": "Goodness towards others rests on compassion",
+      "citation": "The World as Will and Representation, volume I, Book IV, §67",
+      "text": "world-as-will-and-idea",
+      "chapter": 22
+    },
+    {
+      "supports": "The denial of the will to live",
+      "citation": "The World as Will and Representation, volume I, Book IV, §54",
+      "text": "world-as-will-and-idea",
+      "chapter": 17
     }
   ]
 }

@@ -22,12 +22,14 @@
   "influenced": [
     {
       "thinker": "abhinavagupta",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Abhinavagupta’s Trika school in Kashmir kept the twenty-five principles that Ishvarakrishna’s Samkhya had listed. It put further ones above them, so that self and nature were no longer the last word but came from one higher reality."
     },
     {
       "thinker": "shankara",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Shankara argued against the Samkhya that Ishvarakrishna set out in verse. He denied that unconscious nature could have produced an ordered world by itself: we never see a thing without intelligence make something useful unguided."
     }
   ],
   "keyTakeaways": [
@@ -56,6 +58,43 @@
       "year": 350,
       "synopsis": "About seventy verses, his only known work, covering knowledge, causation, nature, the self and release. The date is approximate. The excerpt, verses 59 to 62, was translated by John Davies in Hindu Philosophy (1881). Davies writes ‘Soul’ for purusha, the conscious self, and ‘Nature’ for prakriti, and the words in brackets are his additions.",
       "excerpt": "As a dancer, having exhibited herself on the stage ceases to dance, so does Nature (Prakriti) cease (to produce) when she has made herself manifest to soul. Generous Nature, endowed with modes, causes by manifold means, without benefit to herself, the benefit of Soul, which is devoid of modes, and makes no return. Nothing is more modest than Nature; that is my judgment. Saying ‘I have been seen,’ she does not expose herself again to the view of Soul. Wherefore not any Soul is bound, or is liberated, or migrates. It is Nature, which has many receptacles (or bodily forms of being), which is bound, or is liberated, or migrates.",
+      "url": "https://archive.org/details/hinduphilosophys00davi"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Nothing is known of the man, and his date is a guess",
+      "citation": "Ferenc Ruzsa, ‘Sāṅkhya’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+      "supports": "Nature withdraws once she has been seen (the opening quotation)",
+      "citation": "Samkhyakarika, verse 61, translated by John Davies, ‘Hindu Philosophy’",
+      "url": "https://archive.org/details/hinduphilosophys00davi"
+    },
+    {
+      "supports": "Reality consists of one Nature and many persons",
+      "citation": "Ferenc Ruzsa, ‘Sāṅkhya’, Internet Encyclopedia of Philosophy, introduction",
+      "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+      "supports": "The three strands work together like the parts of a lamp",
+      "citation": "Ferenc Ruzsa, ‘Sāṅkhya’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+      "supports": "Self and nature are like a lame man and a blind man",
+      "citation": "Ferenc Ruzsa, ‘Sāṅkhya’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+      "supports": "Vedic sacrifice is impure and its rewards run out",
+      "citation": "Ferenc Ruzsa, ‘Sāṅkhya’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+      "supports": "Nature stops her display as a dancer does",
+      "citation": "Samkhyakarika, verse 59, translated by John Davies, ‘Hindu Philosophy’",
       "url": "https://archive.org/details/hinduphilosophys00davi"
     }
   ]

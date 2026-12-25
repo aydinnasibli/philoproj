@@ -22,23 +22,28 @@
   "influenced": [
     {
       "thinker": "gassendi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gassendi rebuilt his account of nature on Epicurus’ atoms and void and his ethics on Epicurus’ goal of tranquillity. He changed both to fit Christian belief: God creates the atoms, and human beings also have an immaterial soul."
     },
     {
       "thinker": "lucretius",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Lucretius put Epicurus’ teaching into Latin verse some two centuries later, keeping closely to the doctrine; his physics probably follows Epicurus’ long work On Nature, of which only fragments survive."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Marx wrote his doctoral dissertation of 1841 on how Epicurus’ atomism differs from that of Democritus. He defended the swerve of the atom, which Cicero had mocked, and praised Epicurus as the great enlightener of the Greeks for refusing to treat the heavens as divine."
     },
     {
       "thinker": "nietzsche",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Dawn of Day Nietzsche credits Epicurus with trying to uproot the belief in punishment after death, a belief Christianity then took over, and says that Epicurus has now won after all. He was not uncritical: The Antichrist calls Epicurus a ‘décadent’ ruled by the fear of pain."
     },
     {
       "thinker": "seneca",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Seneca was a Stoic, yet he quoted Epicurus again and again in his early letters to Lucilius, on poverty, freedom and the use of philosophy. He said he entered the rival camp as a scout, not a deserter, and that a true saying belongs to everyone."
     }
   ],
   "keyTakeaways": [
@@ -95,6 +100,48 @@
       "title": "On Nature",
       "year": 0,
       "synopsis": "His major work, thirty-seven books of lectures on physics and related questions. It was lost in antiquity; charred fragments of several books have been recovered from the papyrus library of a villa at Herculaneum, buried by Vesuvius in AD 79."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Born in 341 BC, raised in Samos, and in Athens at eighteen",
+      "citation": "David Konstan, ‘Epicurus’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "supports": "Death is nothing to us",
+      "citation": "Letter to Menoeceus, section 125",
+      "text": "letter-to-menoeceus",
+      "chapter": 1
+    },
+    {
+      "supports": "Pleasure means the absence of pain in the body and of trouble in the soul",
+      "citation": "Letter to Menoeceus, section 131",
+      "text": "letter-to-menoeceus",
+      "chapter": 1
+    },
+    {
+      "supports": "Desires are natural and necessary, natural only, or groundless",
+      "citation": "Letter to Menoeceus, section 127",
+      "text": "letter-to-menoeceus",
+      "chapter": 1
+    },
+    {
+      "supports": "Prudence is the greatest good, and a pleasant life cannot be separated from virtue",
+      "citation": "Letter to Menoeceus, section 132",
+      "text": "letter-to-menoeceus",
+      "chapter": 1
+    },
+    {
+      "supports": "Everything consists of bodies and void",
+      "citation": "Letter to Herodotus, sections 39–40",
+      "text": "letter-to-herodotus",
+      "chapter": 1
+    },
+    {
+      "supports": "Justice is an agreement neither to harm nor to be harmed",
+      "citation": "Principal Doctrines 33, in Diogenes Laertius, Lives of Eminent Philosophers, Book X, section 150, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
     }
   ]
 }

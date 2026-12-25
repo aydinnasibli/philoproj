@@ -82,5 +82,49 @@
       "year": 0,
       "synopsis": "The correspondence that followed the Historia Calamitatum, in which Heloise writes of her undiminished love and Abelard urges her towards the religious life, ending in his rule for the nuns of the Paraclete. Its authenticity was once doubted but is now widely accepted."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His noble birth at Le Pallet and the inheritance he gave up for philosophy",
+      "citation": "Peter King and Andrew Arlig, ‘Peter Abelard’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/abelard/"
+    },
+    {
+      "supports": "How he forced William of Champeaux to give up his view of universals",
+      "citation": "Historia Calamitatum, chapter II, translated by Henry Adams Bellows",
+      "text": "historia-calamitatum",
+      "chapter": 4
+    },
+    {
+      "supports": "Being made to burn his own book at the council of 1121",
+      "citation": "Historia Calamitatum, chapter X, translated by Henry Adams Bellows",
+      "text": "historia-calamitatum",
+      "chapter": 12
+    },
+    {
+      "supports": "The opening quotation, on doubt as the way to truth",
+      "citation": "Sic et Non, prologue, translated by James Harvey Robinson (Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/source/1120abelard.asp"
+    },
+    {
+      "supports": "Universality belongs to words and not to things",
+      "citation": "Peter King and Andrew Arlig, ‘Peter Abelard’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/abelard/"
+    },
+    {
+      "supports": "Actions are neither good nor bad in themselves; the intention counts",
+      "citation": "Peter King and Andrew Arlig, ‘Peter Abelard’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/abelard/"
+    },
+    {
+      "supports": "Consent, not desire, is what makes someone guilty",
+      "citation": "Kevin Guilfoy, ‘Peter Abelard’, Internet Encyclopedia of Philosophy, section 6",
+      "url": "https://iep.utm.edu/abelard/"
+    },
+    {
+      "supports": "What a sentence says, its ‘dictum’, is not itself a thing",
+      "citation": "Peter King and Andrew Arlig, ‘Peter Abelard’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/abelard/"
+    }
   ]
 }

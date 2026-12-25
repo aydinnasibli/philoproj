@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "gandhi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Thoreau’s rule that a person should not cooperate with a state that does wrong was one inspiration for Gandhi’s nonviolent resistance. Gandhi put ‘Civil Disobedience’ and ‘Life Without Principle’ on the reading list at the end of Hind Swaraj."
     }
   ],
   "keyTakeaways": [
@@ -87,6 +88,55 @@
       "url": "https://www.gutenberg.org/ebooks/42500",
       "excerpt": "I stand in awe of my body, this matter to which I am bound has become so strange to me. I fear not spirits, ghosts, of which I am one,—that my body might,—but I fear bodies, I tremble to meet them. What is this Titan that has possession of me? Talk of mysteries!—Think of our life in nature,—daily to be shown matter, to come in contact with it,—rocks, trees, wind on our cheeks! the solid earth! the actual world! the common sense! Contact! Contact! Who are we? where are we?",
       "text": "maine-woods"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth and death in Concord, and his friendship with Emerson",
+      "citation": "Rick Anthony Furtak, ‘Henry David Thoreau’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/thoreau/"
+    },
+    {
+      "supports": "The opening quotation about quiet desperation",
+      "citation": "Walden, ‘Economy’",
+      "text": "walden",
+      "chapter": 1
+    },
+    {
+      "supports": "Philosophy is a way of living",
+      "citation": "Walden, ‘Economy’",
+      "text": "walden",
+      "chapter": 1
+    },
+    {
+      "supports": "The cost of a thing is measured in life",
+      "citation": "Walden, ‘Economy’",
+      "text": "walden",
+      "chapter": 2
+    },
+    {
+      "supports": "Why he went to live deliberately at Walden Pond",
+      "citation": "Walden, ‘Where I Lived, and What I Lived For’",
+      "text": "walden",
+      "chapter": 4
+    },
+    {
+      "supports": "Conscience comes before law",
+      "citation": "Civil Disobedience",
+      "text": "civil-disobedience",
+      "chapter": 1
+    },
+    {
+      "supports": "Under an unjust government a just person belongs in prison",
+      "citation": "Civil Disobedience",
+      "text": "civil-disobedience",
+      "chapter": 1
+    },
+    {
+      "supports": "Refusing to pay taxes can be a peaceable revolution",
+      "citation": "Civil Disobedience",
+      "text": "civil-disobedience",
+      "chapter": 1
     }
   ]
 }

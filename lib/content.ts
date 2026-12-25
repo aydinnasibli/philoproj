@@ -300,6 +300,7 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     deathYear: linkSource.deathYear,
     circa: linkSource.circa,
     nature: t.philosopherLinks.nature,
+    note: t.philosopherLinks.note,
   };
   /** Published thinkers linked to this one: `incoming` = they → this one, `outgoing` = this one → them. */
   const linked = (type: "mentorship" | "influence", direction: "incoming" | "outgoing") =>
@@ -349,6 +350,7 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
     deathYear: r.deathYear ?? undefined,
     circa: r.circa,
     nature: r.nature,
+    note: r.note,
   });
 
   return {
@@ -381,6 +383,12 @@ export async function getPhilosopherBySlug(slug: string): Promise<FullPhilosophe
       };
     }),
     keyTakeaways: philosopher.keyTakeaways,
+    sources: philosopher.sources.map((s) => ({
+      supports: s.supports,
+      citation: s.citation,
+      url: s.url ?? "",
+      href: s.text && textBySlug.has(s.text) ? `/philosophers/${philosopher.slug}/read/${s.text}${s.chapter ? `/${s.chapter}` : ""}` : "",
+    })),
     eraTitle: p.eraTitle ?? "",
     eraSlug: p.eraSlug ?? "",
     eraId: p.eraId ?? "",

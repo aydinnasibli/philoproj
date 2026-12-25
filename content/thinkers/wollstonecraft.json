@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "de-beauvoir",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Second Sex, Beauvoir gives Wollstonecraft a place in her history of feminism. She names her with Sappho, Christine de Pizan and Olympe de Gouges among the few, isolated women who stood up to male domination in earlier times."
     }
   ],
   "keyTakeaways": [
@@ -99,6 +100,48 @@
       "excerpt": "The wrongs of woman, like the wrongs of the oppressed part of mankind, may be deemed necessary by their oppressors: but surely there are a few, who will dare to advance before the improvement of the age, and grant that my sketches are not the abortion of a distempered fancy, or the strong delineations of a wounded heart. In writing this novel, I have rather endeavoured to pourtray passions than manners. In many instances I could have made the incidents more dramatic, would I have sacrificed my main object, the desire of exhibiting the misery and oppression, peculiar to women, that arise out of the partial laws and customs of society.",
       "url": "https://www.gutenberg.org/ebooks/134",
       "text": "wrongs-of-woman"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her birth in Spitalfields",
+      "citation": "Sylvana Tomaselli, ‘Mary Wollstonecraft’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    },
+    {
+      "supports": "The opening quote: power over themselves, not over men",
+      "citation": "A Vindication of the Rights of Woman, chapter 4",
+      "text": "vindication-of-the-rights-of-woman",
+      "chapter": 6
+    },
+    {
+      "supports": "Virtue has one standard for both sexes",
+      "citation": "A Vindication of the Rights of Woman, chapter 2",
+      "text": "vindication-of-the-rights-of-woman",
+      "chapter": 4
+    },
+    {
+      "supports": "Women’s weakness comes from a false education",
+      "citation": "A Vindication of the Rights of Woman, Introduction",
+      "text": "vindication-of-the-rights-of-woman",
+      "chapter": 2
+    },
+    {
+      "supports": "Rights and duties go together",
+      "citation": "A Vindication of the Rights of Woman, chapter 13",
+      "text": "vindication-of-the-rights-of-woman",
+      "chapter": 16
+    },
+    {
+      "supports": "The ‘demon of property’ has shielded injustice",
+      "citation": "A Vindication of the Rights of Men (1790)",
+      "text": "vindication-of-the-rights-of-men",
+      "chapter": 1
+    },
+    {
+      "supports": "Freedom as independence from arbitrary power",
+      "citation": "Sylvana Tomaselli, ‘Mary Wollstonecraft’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
     }
   ]
 }

@@ -25,19 +25,24 @@
   "influenced": [
     {
       "thinker": "hobbes",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Historians disagree about this link. Some see Hobbes as taking up Grotius’s project of founding politics on natural law and rebuilding it; Perez Zagorin argues that he thought little of Grotius on the subject and owed him nothing important."
     },
     {
       "thinker": "locke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Locke recommended On the Law of War and Peace for a young gentleman’s education, to teach him about natural rights and the origins of society. His own politics parts from Grotius on slavery: nobody, Locke held, can consent to another’s absolute power."
     },
     {
       "thinker": "rousseau",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Social Contract Rousseau attacked Grotius for treating what is done as proof of what is right. He rejected the claim that a people may give itself to a king as a person may sell himself into slavery, since such a gift would be void."
     },
     {
       "thinker": "vico",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Vico named Grotius as one of his ‘four authors’ and took from him an interest in natural law joined to history. He objected that Grotius began in the middle, with people already civilised, and missed how law first arose."
     }
   ],
   "keyTakeaways": [
@@ -94,6 +99,48 @@
       "title": "On the Power of Sovereigns concerning Religious Affairs",
       "year": 1647,
       "synopsis": "Written in the years of the Remonstrant controversy and published after his death, it argues that the civil sovereign, not the clergy, holds authority over the public affairs of the church, as a means of keeping religious peace."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, imprisonment, escape in a trunk and death at Rostock",
+      "citation": "Jon Miller, ‘Hugo Grotius’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/grotius/"
+    },
+    {
+      "supports": "Natural law is a dictate of right reason, and ‘cannot be changed even by God himself’",
+      "citation": "On the Law of War and Peace, Book I, chapter 1, section 10",
+      "text": "rights-of-war-and-peace",
+      "chapter": 2
+    },
+    {
+      "supports": "A right is a moral quality of a person",
+      "citation": "On the Law of War and Peace, Book I, chapter 1, section 4",
+      "text": "rights-of-war-and-peace",
+      "chapter": 2
+    },
+    {
+      "supports": "Natural law would keep some validity even if there were no God",
+      "citation": "Jon Miller, ‘Hugo Grotius’, Stanford Encyclopedia of Philosophy, quoting the Prolegomena to On the Law of War and Peace, section 11",
+      "url": "https://plato.stanford.edu/entries/grotius/"
+    },
+    {
+      "supports": "Just causes of war are defence, recovery and punishment, not a neighbour’s growing power",
+      "citation": "On the Law of War and Peace, Book II, chapter 1",
+      "text": "rights-of-war-and-peace",
+      "chapter": 5
+    },
+    {
+      "supports": "Moderation in war: sparing women, children, prisoners and others who do not fight",
+      "citation": "On the Law of War and Peace, Book III, chapter 11",
+      "text": "rights-of-war-and-peace",
+      "chapter": 35
+    },
+    {
+      "supports": "The sea cannot be owned and is open to all nations",
+      "citation": "On the Law of War and Peace, Book II, chapter 2, section 3",
+      "text": "rights-of-war-and-peace",
+      "chapter": 6
     }
   ]
 }

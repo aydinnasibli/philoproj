@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/layout/IntentLink";
 import type { CSSProperties } from "react";
 import { muted, panel } from "./parts";
 import Thumb from "@/components/layout/Thumb";

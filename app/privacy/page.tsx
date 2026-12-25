@@ -16,10 +16,16 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage kicker="Privacy" title="Privacy policy" updated="2026-12-22">
+    <LegalPage kicker="Privacy" title="Privacy policy" updated="2026-12-24">
       <p>
         Nousophia is a map of the world&rsquo;s philosophy that you can read without an account. This page says what
         we collect, why, who else handles it, and how to have it removed. If anything here is unclear, write to <Mail />.
+      </p>
+
+      <h2 id="controller">Who is responsible for your data</h2>
+      <p>
+        Nousophia is run by <strong>Aydin Nasibli</strong>, who decides how and why your data is used (the
+        &ldquo;controller&rdquo; under the GDPR). For anything about your data, write to <Mail />.
       </p>
 
       <h2>Reading without an account</h2>
@@ -88,6 +94,25 @@ export default function PrivacyPage() {
         or others.
       </p>
 
+      <h2 id="legal-basis">Why we are allowed to use it</h2>
+      <p>Under the GDPR and similar laws, each use of your data needs a legal basis. Ours are:</p>
+      <ul>
+        <li>
+          <strong>To provide what you ask for (contract):</strong> your account, notes, highlights, reading places,
+          progress and dialogues. Without an email address or another way to sign in we cannot give you an account;
+          everything else on it is up to you.
+        </li>
+        <li>
+          <strong>Your consent:</strong> analytics cookies and session recordings. You can withdraw it at any time,
+          which does not affect what was recorded before.
+        </li>
+        <li>
+          <strong>Our legitimate interests:</strong> keeping the site secure and working (server logs, message limits)
+          and counting visits without cookies. You can object to this by writing to us.
+        </li>
+      </ul>
+      <p>We make no automated decisions about you that have legal or similarly serious effects.</p>
+
       <h2>Who handles your data</h2>
       <p>We rely on these services. Each handles data only to provide its part of the site:</p>
       <ul>
@@ -99,8 +124,11 @@ export default function PrivacyPage() {
         <li><strong>Upstash</strong> counts requests per account to stop abuse, such as too many messages an hour.</li>
       </ul>
       <p>
-        These companies may process data in the United States and other countries. We share data with anyone else only
-        if the law requires it.
+        PostHog keeps our analytics in the European Union. The other companies may process data in the United States and
+        other countries. Where the law requires protection for data leaving the EEA, the United Kingdom or
+        Switzerland, we rely on the safeguards in these companies&rsquo; data processing terms, such as the European
+        Commission&rsquo;s standard contractual clauses or the EU&ndash;US Data Privacy Framework. Write to us if you
+        want to know which applies. We share data with anyone else only if the law requires it.
       </p>
 
       <h2>How long we keep it</h2>
@@ -114,9 +142,13 @@ export default function PrivacyPage() {
       <p>
         You can change your cookie choice with <CookieSettingsButton className="underline underline-offset-2" />. On your <Link href="/profile">profile</Link> you can correct your name and photo, download everything
         we keep for your account, and delete your account, which also deletes everything tied to it. For anything
-        else, write to <Mail /> from the address on your account. Depending on where you live, you may have further rights under
-        laws such as the GDPR, including the right to object to processing and to complain to your data protection
-        authority; we will honour them.
+        else, write to <Mail /> from the address on your account.
+      </p>
+      <p>
+        If the GDPR or a similar law applies to you, you have the right to see the data we hold about you, to have it
+        corrected or deleted, to receive a copy you can take elsewhere, to have its use restricted, to object to its
+        use, and to withdraw consent. We answer within one month and do not charge for it. You can also complain to the
+        data protection authority where you live.
       </p>
 
       <h2>Children</h2>

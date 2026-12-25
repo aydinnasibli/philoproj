@@ -22,22 +22,26 @@
   "taught": [
     {
       "thinker": "anaximenes",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Anaximenes, called an associate of Anaximander by Theophrastus, kept a single, infinite source of all things. He dropped the idea that it has no definite character and said that it is air."
     }
   ],
   "influenced": [
     {
       "thinker": "heraclitus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Anaximander had called the strife of opposites an injustice that must be paid for. Heraclitus seems to answer him when he says that strife is itself justice, though he does not name Anaximander in what survives."
     },
     {
       "thinker": "pythagoras",
       "strength": "weak",
-      "nature": "disputed"
+      "nature": "disputed",
+      "note": "Iamblichus, some eight centuries later, says Pythagoras visited Anaximander at Miletus. The historian John Burnet thought Pythagoras also adopted his picture of the heavenly bodies as rings of fire enclosed in air, but no early source confirms either claim."
     },
     {
       "thinker": "xenophanes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Theophrastus reportedly made Xenophanes a pupil of Anaximander, which cannot be checked. His verses do show that he knew the Milesians’ accounts of nature and tried to better them, explaining the sky and weather mainly by clouds."
     }
   ],
   "keyTakeaways": [
@@ -87,6 +91,43 @@
       "synopsis": "A short life in Book II of the Lives: his dates from Apollodorus, his map, globe and gnomon, and a brief summary of his teaching, which wrongly makes the earth spherical.",
       "excerpt": "He also was the first discoverer of the gnomon; and he placed some in Lacedæmon on the sun-dials there, as Phavorinus says in his Universal History, and they showed the solstices and the equinoxes; he also made clocks. He was the first person, too, who drew a map of the earth and sea, and he also made a globe; and he published a concise statement of whatever opinions he embraced or entertained; and this treatise was met with by Apollodorus, the Athenian.",
       "url": "https://www.gutenberg.org/ebooks/57342"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, dates and practical inventions",
+      "citation": "John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 12",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "The surviving sentence: things ‘make reparation’ for their injustice",
+      "citation": "Theophrastus, Opinions of the Physicists, fragment 2, quoted by Simplicius; translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 13",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "The boundless as the source of all things",
+      "citation": "Patricia Curd, ‘Presocratic Philosophy’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+    },
+    {
+      "supports": "A boundless element would have destroyed the others",
+      "citation": "Aristotle, Physics, Book III, chapter 5, 204b, translated by R. P. Hardie and R. K. Gaye",
+      "url": "http://classics.mit.edu/Aristotle/physics.3.iii.html"
+    },
+    {
+      "supports": "The earth stays at the centre because it has no reason to move",
+      "citation": "Aristotle, On the Heavens, Book II, chapter 13, 295b, translated by J. L. Stocks",
+      "url": "http://classics.mit.edu/Aristotle/heavens.2.ii.html"
+    },
+    {
+      "supports": "Human beings developed from another kind of animal",
+      "citation": "Pseudo-Plutarch, Miscellanies, fragment 2; translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter I, section 22",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    },
+    {
+      "supports": "The gnomon at Sparta and the first map",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book II, 1–2, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
     }
   ]
 }

@@ -21,13 +21,16 @@
   "taught": [
     {
       "thinker": "arendt",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Arendt’s idea of human plurality, on Sophie Loidolt’s reading, extends what Jaspers had claimed about human existence. She added Heidegger’s idea that we exist with others, and rejected the picture of an isolated self facing the world."
     }
   ],
   "influenced": [
     {
       "thinker": "heidegger",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Heidegger wrote a critical commentary on Jaspers’s Psychology of Worldviews. He objected that its method was still caught in a metaphysics of the subject that goes back to Descartes, and that it wrongly brought Max Weber’s sociology into philosophy."
     }
   ],
   "keyTakeaways": [
@@ -43,7 +46,7 @@
   "biography": [
     "Karl Theodor Jaspers was born on 23 February 1883 in Oldenburg, in north-western Germany near the North Sea, where his ancestors had lived for generations. His father, Carl Wilhelm Jaspers, was a banker and a member of the regional parliament; his mother, Henriette Tantzen, came from a family also active in local politics. He grew up in the liberal, Protestant milieu of the north German middle class, though he later said that no church faith had shaped him. He attended the Altes Gymnasium in Oldenburg. From childhood he suffered from chronic bronchiectasis, and a strict regime of rest and work governed the rest of his life.",
     "He studied law at Heidelberg for three semesters in 1901–02 and then turned to medicine, studying in Berlin, Göttingen and Heidelberg. His dissertation, on homesickness and crime, was submitted in 1908 and he graduated in medicine in 1909. From 1909 to 1915 he worked as a research assistant at the Heidelberg university psychiatric clinic, under Franz Nissl. In 1910 he married Gertrud Mayer, the sister of his friend Ernst Mayer and a member of a Jewish family. In Heidelberg he also came to know Max Weber, whom he admired above all his contemporaries, and the circle around him. In 1913 he published General Psychopathology and qualified as a university teacher in psychology in the philosophy faculty, with Wilhelm Windelband as his supervisor.",
-    "His Psychology of Worldviews (1919) marked his move from psychology to philosophy, and in 1921 he became professor of philosophy at Heidelberg. At about this time he began a friendship with Martin Heidegger, who wrote long critical notes on the Psychology of Worldviews. Hannah Arendt studied with him and took her doctorate under his supervision in 1928 with a thesis on love in Augustine. After a decade of publishing little, he brought out Man in the Modern Age in 1931 and his three-volume Philosophy, dated 1932.",
+    "His Psychology of Worldviews (1919) marked his move from psychology to philosophy, and in 1922 he took over the chair of philosophy at Heidelberg. At about this time he began a friendship with Martin Heidegger, who wrote long critical notes on the Psychology of Worldviews. Hannah Arendt studied with him and took her doctorate under his supervision in 1928 with a thesis on love in Augustine. After a decade of publishing little, he brought out Man in the Modern Age in 1931 and his three-volume Philosophy, dated 1932.",
     "After 1933 his position worsened. His friendship with Heidegger, who became rector of Freiburg that year and joined the Nazi party, broke down. Because his wife was Jewish he was forced to retire in 1937, and in 1938 he was banned from publishing. He had still managed to publish Reason and Existenz (1935), Nietzsche (1936) and a study of Descartes (1937). The couple stayed in Heidelberg, under constant threat of deportation, until American troops occupied the city on 30 March 1945.",
     "After the war he helped to reopen the university and in the winter of 1945–46 lectured on the question of German guilt. At the end of 1945 he wrote a report for the Freiburg denazification committee recommending that Heidegger be suspended from teaching. In 1948 he accepted a chair at Basel. There he wrote The Origin and Goal of History (1949), the radio talks published as Way to Wisdom (1950), The Great Philosophers (1957) and a book on the atomic bomb and the future of humanity, for which he received the Peace Prize of the German Book Trade in 1958, with Arendt giving the address in his honour. Growing critical of the Federal Republic, he gave up his German citizenship and became a Swiss citizen. He died in Basel on 26 February 1969, his wife’s ninetieth birthday.",
     "Jaspers called his thought a philosophy of Existenz. The sciences give us ‘orientation in the world’, but they cannot grasp the world as a whole or the self that does the knowing. The three volumes of Philosophy move from this world orientation to the ‘illumination of Existenz’ — the free self revealed in choice, in limit situations such as death, suffering, struggle and guilt, and in communication with others — and finally to metaphysics, where Existenz relates to Transcendence. Transcendence is never an object of knowledge; it speaks only through ciphers, and the inevitable foundering of every attempt to capture being is itself a cipher.",
@@ -90,6 +93,33 @@
       "title": "Way to Wisdom",
       "year": 1950,
       "synopsis": "Twelve radio talks introducing philosophy as a search rather than a body of doctrine, covering the origins of philosophy, the Encompassing, God, the unconditional imperative and communication. It is the most accessible entry into his thought."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Oldenburg in 1883 and his family",
+      "citation": "Chris Thornhill and Ronny Miron, ‘Karl Jaspers’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/jaspers/"
+    },
+    {
+      "supports": "Limit situations shake us out of our settled ways",
+      "citation": "Chris Thornhill and Ronny Miron, ‘Karl Jaspers’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/jaspers/"
+    },
+    {
+      "supports": "Ciphers point to Transcendence but never give knowledge of it",
+      "citation": "Chris Thornhill and Ronny Miron, ‘Karl Jaspers’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/jaspers/"
+    },
+    {
+      "supports": "We become free through open communication with others",
+      "citation": "Chris Thornhill and Ronny Miron, ‘Karl Jaspers’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/jaspers/"
+    },
+    {
+      "supports": "German guilt, and self-examination as the condition of renewal",
+      "citation": "Chris Thornhill and Ronny Miron, ‘Karl Jaspers’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/jaspers/"
     }
   ]
 }

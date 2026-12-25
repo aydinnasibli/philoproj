@@ -28,15 +28,18 @@
   "influenced": [
     {
       "thinker": "wang-yangming",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Wang Yangming took from Mencius the word liangzhi, a knowledge of right and wrong that nobody has to be taught, and made it the centre of his ethics: moral effort sets this knowledge working but does not create it."
     },
     {
       "thinker": "zhu-xi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Zhu Xi made the Mencius one of his Four Books and wrote a commentary on it. He accepted that human nature is good, but took Mencius to mean the underlying nature in itself, apart from the particular bodies and temperaments in which it appears."
     },
     {
       "thinker": "yi-hwang",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Yi Hwang asked where Mencius’s four sprouts of virtue come from. He traced them to principle (i), which is wholly good, and set them apart from the seven ordinary emotions, which also involve vital force and can go wrong."
     }
   ],
   "keyTakeaways": [
@@ -64,6 +67,43 @@
       "synopsis": "Conversations of Mencius with kings, disciples and opponents, compiled by his disciples and arranged in seven books by Zhao Qi in the second century AD. It contains his arguments that human nature is good, the parables of the child at the well and of Ox Mountain, and his programme of benevolent government; Zhu Xi made it one of the Four Books.",
       "excerpt": "The feeling of commiseration is the principle of benevolence. The feeling of shame and dislike is the principle of righteousness. The feeling of modesty and complaisance is the principle of propriety. The feeling of approving and disapproving is the principle of knowledge. Men have these four principles just as they have their four limbs. When men, having these four principles, yet say of themselves that they cannot develop them, they play the thief with themselves, and he who says of his prince that he cannot develop them, plays the thief with his prince.",
       "url": "https://archive.org/details/fourbooksconfuci00leggiala"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, his travels between courts, and how the book was compiled",
+      "citation": "Bryan Van Norden, ‘Mencius’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mencius/"
+    },
+    {
+      "supports": "Human nature tends to goodness as water flows downwards (the opening quotation)",
+      "citation": "Mencius, 6A2 (Book VI, Part I), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11"
+    },
+    {
+      "supports": "The child about to fall into a well, and the four sprouts",
+      "citation": "Mencius, 2A6 (Book II, Part I), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03"
+    },
+    {
+      "supports": "The bare mountain as an image of neglected good feeling",
+      "citation": "Mencius, 6A8 (Book VI, Part I), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11"
+    },
+    {
+      "supports": "The people matter most in a state and the ruler least",
+      "citation": "Mencius, 7B14 (Book VII, Part II), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14"
+    },
+    {
+      "supports": "Killing the tyrant Zhou was not the murder of a sovereign",
+      "citation": "Mencius, 1B8 (Book I, Part II), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter02"
+    },
+    {
+      "supports": "His case against the followers of Yang Zhu and Mozi",
+      "citation": "Mencius, 3B9 (Book III, Part II), in The Chinese Classics, vol. 2, translated by James Legge",
+      "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter06"
     }
   ]
 }

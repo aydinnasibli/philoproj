@@ -67,7 +67,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
       const outgoing = (type: "mentorship" | "influence") =>
         links
           .filter((l) => l.sourceId === p.id && l.type === type)
-          .map((l) => ({ thinker: thinkerSlug.get(l.targetId)!, strength: l.strength, ...(l.nature && { nature: l.nature }) }));
+          .map((l) => ({ thinker: thinkerSlug.get(l.targetId)!, strength: l.strength, ...(l.nature && { nature: l.nature }), ...(l.note && { note: l.note }) }));
       return canonical("thinkers", {
         slug: p.slug,
         name: p.name,
@@ -91,6 +91,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
         keyTakeaways: p.keyTakeaways,
         biography: toParagraphs(p.fullBiography),
         importantWorks: p.importantWorks,
+        ...(p.sources.length > 0 && { sources: p.sources }),
       }) as ThinkerFile;
     }),
     schools: schools.sort(bySlug).map(
@@ -226,13 +227,14 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       wikipediaUrl: c.wikipediaUrl ?? "",
       importantWorks: c.importantWorks,
       keyTakeaways: c.keyTakeaways,
+      sources: c.sources ?? [],
     };
     rows.push(db.insert(t.philosophers).values({ id: thinkerId, ...row }).onConflictDoUpdate({ target: t.philosophers.id, set: row }));
     later.push(db.delete(t.philosopherLinks).where(eq(t.philosopherLinks.sourceId, thinkerId)));
     const links = [
       ...c.taught.map((l) => ({ ...l, type: "mentorship" as const })),
       ...c.influenced.map((l) => ({ ...l, type: "influence" as const })),
-    ].map((l) => ({ sourceId: thinkerId, targetId: id("thinkers", l.thinker), type: l.type, strength: l.strength, nature: ("nature" in l && l.nature) || ("" as const) }));
+    ].map((l) => ({ sourceId: thinkerId, targetId: id("thinkers", l.thinker), type: l.type, strength: l.strength, nature: ("nature" in l && l.nature) || ("" as const), note: l.note ?? "" }));
     if (links.length) later.push(db.insert(t.philosopherLinks).values(links));
   }
 

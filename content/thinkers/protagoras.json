@@ -24,16 +24,20 @@
     {
       "thinker": "aristotle",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "In Book IV of the Metaphysics Aristotle argues against Protagoras’ claim that whatever seems so to someone is true. People’s beliefs conflict, he says, so the same statement would have to be both true and false."
     },
     {
       "thinker": "democritus",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Democritus argued against his fellow citizen Protagoras that if every appearance is true, then so is the belief that not every appearance is true, and the doctrine refutes itself. The report comes from Plutarch and Sextus Empiricus, centuries later."
     },
     {
       "thinker": "plato",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Plato made Protagoras a speaker in the dialogue named after him and examined his ‘man is the measure’ in the Theaetetus. There he lets Protagoras defend himself, then argues that the claim undermines itself."
     }
   ],
   "keyTakeaways": [
@@ -75,6 +79,48 @@
       "title": "On the Original State of Things",
       "year": 0,
       "synopsis": "Known only from Diogenes Laertius’ list of titles. It has been suggested, without proof, that it contained the account of human origins that Plato gives to Protagoras in the myth of Prometheus and Epimetheus."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, and why he was not Democritus’ pupil",
+      "citation": "Mauro Bonazzi, ‘Protagoras’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/protagoras/"
+    },
+    {
+      "supports": "Man is the measure of all things",
+      "citation": "Plato, Theaetetus 152a, translated by Benjamin Jowett",
+      "url": "https://www.gutenberg.org/ebooks/1726"
+    },
+    {
+      "supports": "The same wind can be cold to one person and not to another",
+      "citation": "Plato, Theaetetus 152b, translated by Benjamin Jowett",
+      "url": "https://www.gutenberg.org/ebooks/1726"
+    },
+    {
+      "supports": "The wise change worse states into better, as doctors do with drugs",
+      "citation": "Plato, Theaetetus 167a, translated by Benjamin Jowett",
+      "url": "https://www.gutenberg.org/ebooks/1726"
+    },
+    {
+      "supports": "Whether the gods exist he could not know",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 51, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Two opposed arguments on every matter",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 51, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "He taught good judgement in private and public affairs",
+      "citation": "Plato, Protagoras 318e, translated by Benjamin Jowett",
+      "url": "https://www.gutenberg.org/ebooks/1591"
+    },
+    {
+      "supports": "Punishment should look to the future, not avenge the past",
+      "citation": "Plato, Protagoras 324a–b, translated by Benjamin Jowett",
+      "url": "https://www.gutenberg.org/ebooks/1591"
     }
   ]
 }

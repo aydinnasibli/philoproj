@@ -22,23 +22,30 @@
   "influenced": [
     {
       "thinker": "aquinas",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Aquinas denied that Anselm’s argument from the idea of God proves that God exists. He argued instead from the world around us, for example from things that change and must have a first cause."
     },
     {
       "thinker": "bonaventure",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bonaventure was the first writer of the thirteenth century to take Anselm’s Proslogion argument seriously. He agreed that nobody can really think God does not exist, and gave a new answer to the island objection: an island is by nature imperfect."
     },
     {
       "thinker": "descartes",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "disputed",
+      "note": "Descartes revived the kind of proof Anselm had invented, but said he did not know Anselm’s version. He started from an inborn idea of God, not from a definition, and seems to have shaped his proof to avoid the old objections."
     },
     {
       "thinker": "duns-scotus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Scotus used Anselm’s test for what may be said of God: whatever it is in every way better to be than not to be. He went further than Anselm, holding that such words must have the same meaning for God as for creatures."
     },
     {
       "thinker": "leibniz",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Leibniz respected Anselm’s argument that a perfect being must exist, but thought it had a gap: it takes for granted that such a being is possible. If that one point were proved, he wrote, the proof would be complete."
     }
   ],
   "keyTakeaways": [
@@ -99,6 +106,48 @@
       "synopsis": "A dialogue with the monk Boso, begun in England and finished in exile in 1098. It argues that human sin is a debt to God’s honour that only one who is both God and man could repay.",
       "excerpt": "If it be necessary, therefore, as it appears, that the heavenly kingdom be made up of men, and this cannot be effected unless the aforesaid satisfaction be made, which none but God can make and none but man ought to make, it is necessary for the God-man to make it.",
       "url": "https://en.wikisource.org/wiki/Cur_Deus_Homo"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth near Aosta in 1033 and his arrival in Normandy in 1059",
+      "citation": "Thomas Williams, ‘Anselm of Canterbury’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/anselm/"
+    },
+    {
+      "supports": "The opening quotation, on believing first so as to understand",
+      "citation": "Proslogion, chapter 1 (Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+    },
+    {
+      "supports": "God cannot even be conceived not to exist",
+      "citation": "Proslogion, chapter 3 (Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+    },
+    {
+      "supports": "Gaunilo’s objection about a lost island",
+      "citation": "Gaunilo, In Behalf of the Fool 6 (Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-gaunilo.asp"
+    },
+    {
+      "supports": "Arguing about salvation ‘as if nothing were known of Christ’",
+      "citation": "Why God Became Man, preface (Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+    },
+    {
+      "supports": "Truth is a kind of rightness, in the will and actions as well as in words",
+      "citation": "Thomas Williams, ‘Anselm of Canterbury’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/anselm/"
+    },
+    {
+      "supports": "Freedom is the power to keep the will right for its own sake",
+      "citation": "On Freedom of Choice 3, quoted in Thomas Williams, ‘Anselm of Canterbury’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/anselm/"
+    },
+    {
+      "supports": "Only someone both divine and human could pay the debt of sin",
+      "citation": "Thomas Williams, ‘Anselm of Canterbury’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/anselm/"
     }
   ]
 }

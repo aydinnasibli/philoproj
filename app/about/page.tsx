@@ -24,20 +24,23 @@ export default function AboutPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
-      <LegalPage kicker="About" title="About Nousophia" updated="2026-12-21">
+      <LegalPage kicker="About" title="About Nousophia" updated="2026-12-24">
         <p>
           Nousophia is a free map of the world&rsquo;s philosophy for curious readers. It shows who taught and
           influenced whom, what each thinker argued, which schools they belonged to, and lets you read the classic
           works themselves, from the Greek, Chinese, Indian, Islamic, Japanese, Korean, African, Latin American and European traditions.
         </p>
         <p>
-          It is an independent project made by the Nousophia team. It belongs to no school of thought and takes no side
+          Nousophia is an independent project. It belongs to no school of thought and takes no side
           in their arguments: the aim is to set each thinker out fairly, in plain English, and to
           point you to their own words.
         </p>
 
-        <h2 id="editorial-policy">How entries are made</h2>
-        <p>Every thinker, school and reading path goes through the same steps before it is published:</p>
+        <h2 id="editorial-policy" className="scroll-mt-24">How entries are made</h2>
+        <p>
+          Entries are edited and published by Nousophia, which answers for what they say. Every thinker, school and
+          reading path goes through the same steps before it is published:
+        </p>
         <ul>
           <li>
             <strong>Drafted from established sources.</strong> Entries follow the standard histories of philosophy and
@@ -60,9 +63,10 @@ export default function AboutPage() {
 
         <h2>Where the texts and portraits come from</h2>
         <p>
-          The books in the <Link href="/library">library</Link> are complete public-domain translations, from{" "}
-          <a href="https://www.gutenberg.org/">Project Gutenberg</a> and the{" "}
-          <a href="https://archive.org/">Internet Archive</a>; each book names its translator. Portraits are public-domain
+          The books in the <Link href="/library">library</Link> are in the public domain in the United States and come from{" "}
+          <a href="https://www.gutenberg.org/">Project Gutenberg</a> and{" "}
+          <a href="https://en.wikisource.org/">Wikisource</a>; each book names its source and, if it is a translation,
+          its translator. Some cannot be opened in countries where they are still in copyright. Portraits are public-domain
           or freely licensed images from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, credited on
           each thinker&rsquo;s page.
         </p>
@@ -74,7 +78,7 @@ export default function AboutPage() {
           and the texts are the record.
         </p>
 
-        <h2 id="corrections">Corrections</h2>
+        <h2 id="corrections" className="scroll-mt-24">Corrections</h2>
         <p>
           If you find a mistake, a missing thinker or a link that should not be there, write to <Mail /> with the page
           and what is wrong. Corrections are made as quickly as we can check them. See also the{" "}

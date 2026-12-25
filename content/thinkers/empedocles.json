@@ -23,25 +23,30 @@
   "taught": [
     {
       "thinker": "gorgias",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Late reports, going back to the biographer Satyrus, make Gorgias of Leontini a pupil of Empedocles, whom Aristotle called the inventor of rhetoric. What exactly Gorgias learned from his fellow Sicilian is not recorded."
     }
   ],
   "influenced": [
     {
       "thinker": "aristotle",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aristotle named Empedocles the first to speak of four material elements and kept earth, water, air and fire in his own physics. He rejected the view that the elements never change into one another, and found fault with Love and Strife as causes."
     },
     {
       "thinker": "democritus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "The link is indirect and uncertain. The historian John Burnet thought that Leucippus, whose atomism Democritus developed, took from Empedocles the idea that bodies have pores through which others act on them."
     },
     {
       "thinker": "lucretius",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Lucretius took Empedocles as his model for putting philosophy into epic verse and praised him as Sicily’s greatest glory. As an atomist he still argued that four elements cannot be the basic stuff of things."
     },
     {
       "thinker": "plato",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Plato mentions Empedocles by name and plays on his ideas. The comic speech of Aristophanes in the Symposium, where split human beings are drawn together by love, reworks Empedocles’ story of Love, Strife and the first creatures."
     }
   ],
   "keyTakeaways": [
@@ -75,6 +80,48 @@
       "year": 0,
       "synopsis": "A religious poem addressed to the citizens of Acragas, in which Empedocles presents himself as a fallen daimon and teaches transmigration, a lost golden age under Love, and abstention from killing animals. Whether it was separate from On Nature is now debated.",
       "url": "https://archive.org/details/cu31924028975923"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, known mostly from a late and unreliable biography",
+      "citation": "K. Scarlett Kingsley and Richard Parry, ‘Empedocles’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/empedocles/"
+    },
+    {
+      "supports": "The leap into Etna and the bronze slipper",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VIII, 69, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
+    },
+    {
+      "supports": "Four roots of all things, named after gods",
+      "citation": "Empedocles, fragment 6, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter V",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas"
+    },
+    {
+      "supports": "Birth and death are only mingling and exchange",
+      "citation": "Empedocles, fragment 8, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter V",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas"
+    },
+    {
+      "supports": "Love and Strife join and separate the limbs of living things",
+      "citation": "Empedocles, fragment 20, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter V",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas"
+    },
+    {
+      "supports": "An exile from the gods for trusting Strife",
+      "citation": "Empedocles, fragment 115, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter V",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas"
+    },
+    {
+      "supports": "He had been a boy, a girl, a bush, a bird and a fish",
+      "citation": "Empedocles, fragment 117, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter V",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas"
+    },
+    {
+      "supports": "The first to speak of four material elements",
+      "citation": "Aristotle, Metaphysics, Book I, chapter 4, 985a, translated by W. D. Ross",
+      "url": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html"
     }
   ]
 }

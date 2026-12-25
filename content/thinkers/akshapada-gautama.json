@@ -23,7 +23,8 @@
     {
       "thinker": "dignaga",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Dignaga attacked the Nyaya Sutra’s list of four means of knowledge. He argued that comparison and the word of a reliable person are not separate sources, since both come down to perception or inference."
     }
   ],
   "keyTakeaways": [
@@ -53,6 +54,48 @@
       "synopsis": "The founding text of the Nyaya school, in five books of two chapters each. It is traditionally ascribed to Gautama, though it may have several layers, and the date is approximate. The excerpt gives sutras 3, 4, 6 and 7 of the first chapter in the 1913 translation by Satish Chandra Vidyabhusana, leaving out the commentary printed between them.",
       "excerpt": "3. Perception, inference, comparison and word (verbal testimony)—these are the means of right knowledge. 4. Perception is that knowledge which arises from the contact of a sense with its object and which is determinate, unnameable and non-erratic. … 6. Comparison is the knowledge of a thing through its similarity to another thing previously well known. 7. Word (verbal testimony) is the instructive assertion of a reliable person.",
       "url": "https://archive.org/details/in.ernet.dli.2015.22382"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The author’s two names, and the estimated date of the text",
+      "citation": "Brendan Gillon, ‘Logic in Classical Indian Philosophy’, Stanford Encyclopedia of Philosophy, section 3.1.3",
+      "url": "https://plato.stanford.edu/entries/logic-india/"
+    },
+    {
+      "supports": "Low debating tactics can protect the truth, like a thorn fence (the opening quotation)",
+      "citation": "Nyaya Sutra 4.2.50, translated by S. C. Vidyabhusana, 1913",
+      "url": "https://archive.org/details/TheNyayaSutrasOfGotama"
+    },
+    {
+      "supports": "The book opens with a list of sixteen topics",
+      "citation": "Matthew R. Dasti, ‘Nyāya’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/nyaya/"
+    },
+    {
+      "supports": "The five parts of an argument",
+      "citation": "Nyaya Sutra 1.1.32, translated by S. C. Vidyabhusana, 1913",
+      "url": "https://archive.org/details/TheNyayaSutrasOfGotama"
+    },
+    {
+      "supports": "What makes a doubt arise",
+      "citation": "Nyaya Sutra 1.1.23, translated by S. C. Vidyabhusana, 1913",
+      "url": "https://archive.org/details/TheNyayaSutrasOfGotama"
+    },
+    {
+      "supports": "Denying every means of knowledge undermines the denial",
+      "citation": "Nyaya Sutra 2.1.12, translated by S. C. Vidyabhusana, 1913",
+      "url": "https://archive.org/details/TheNyayaSutrasOfGotama"
+    },
+    {
+      "supports": "One knower must both see and touch the same thing",
+      "citation": "Matthew R. Dasti, ‘Nyāya’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/nyaya/"
+    },
+    {
+      "supports": "Release comes when error and what follows from it are removed",
+      "citation": "Nyaya Sutra 1.1.2, translated by S. C. Vidyabhusana, 1913",
+      "url": "https://archive.org/details/TheNyayaSutrasOfGotama"
     }
   ]
 }

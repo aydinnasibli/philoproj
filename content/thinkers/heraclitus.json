@@ -23,27 +23,33 @@
   "influenced": [
     {
       "thinker": "hegel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Hegel claimed that his Logic took in every one of Heraclitus’ propositions. Above all he credited Heraclitus with the thought that being and not-being pass into each other, so that becoming is the first concrete truth."
     },
     {
       "thinker": "heidegger",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heidegger went back to Heraclitus for an older sense of truth, as things coming out of hiding rather than statements matching facts, and wrote essays on single fragments about the logos and concealment."
     },
     {
       "thinker": "marcus-aurelius",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Marcus Aurelius quotes Heraclitus in his Meditations and tells himself to keep in mind his saying that earth, water, air and fire turn into one another, using it to accept change and death as part of nature."
     },
     {
       "thinker": "nietzsche",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nietzsche felt closer to Heraclitus than to any other Greek philosopher. He found in him a yes to change, destruction and conflict, and saw traces of his own idea of eternal recurrence in the Stoics who followed Heraclitus."
     },
     {
       "thinker": "plato",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "According to Aristotle, Plato learned from Heraclitus’ follower Cratylus that everything we perceive is always changing and so cannot be known. Plato kept this view of the visible world and looked for knowledge in unchanging Forms."
     },
     {
       "thinker": "zeno-of-citium",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Zeno of Citium drew on Heraclitus for his physics: the logos became a reason running through all of nature, not only a guide to conduct, and fire became the active power that forms the world."
     }
   ],
   "keyTakeaways": [
@@ -93,6 +99,48 @@
       "synopsis": "Aristotle lists Heraclitus among those who made fire the first principle, and reports that Plato took from Cratylus and the Heraclitean doctrines the view that the things we perceive are in constant flux and cannot be known.",
       "excerpt": "The said philosophies were succeeded by the system of Plato, which was for the most part in harmony with them, but had also some distinctive peculiarities by which it was discriminated from the philosophy of the Italians. In his youth Plato had been familiar with Cratylus and with the Heraclitean doctrines, according to which all things perceived by the senses are in incessant flux, and there is no such thing as scientific knowledge of them, and to this part of the doctrine he remained true through life.",
       "url": "https://archive.org/details/aristotlemetaphy00arisuoft"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Little is known of his life, and the stories were made up from his sayings",
+      "citation": "Daniel W. Graham, ‘Heraclitus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/heraclitus/"
+    },
+    {
+      "supports": "Listening to the Word, all things are one",
+      "citation": "Heraclitus, fragment 1 in Bywater’s numbering (Diels–Kranz B50), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter III, section 65",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+    },
+    {
+      "supports": "What is at variance agrees with itself, like the bow and the lyre",
+      "citation": "Heraclitus, fragment 45 in Bywater’s numbering (Diels–Kranz B51), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter III, section 65",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+    },
+    {
+      "supports": "War is common to all and strife is justice",
+      "citation": "Heraclitus, fragment 62 in Bywater’s numbering (Diels–Kranz B80), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter III, section 65",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+    },
+    {
+      "supports": "The world is an ever-living fire",
+      "citation": "Heraclitus, fragment 20 in Bywater’s numbering (Diels–Kranz B30), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter III, section 65",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+    },
+    {
+      "supports": "A river stays the same because its waters change",
+      "citation": "Daniel W. Graham, ‘Heraclitus’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/heraclitus/"
+    },
+    {
+      "supports": "Character is fate",
+      "citation": "Heraclitus, fragment 121 in Bywater’s numbering (Diels–Kranz B119), translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter III, section 65",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+    },
+    {
+      "supports": "His book, left in the temple of Artemis",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 5–6, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
     }
   ]
 }

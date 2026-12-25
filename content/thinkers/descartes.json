@@ -26,61 +26,75 @@
     {
       "thinker": "anne-conway",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Conway learned philosophy through Descartes’s system, taught to her in letters by Henry More. She came to reject its division of mind from body, arguing in her Principles against dualism, though she still admired Descartes’s physics."
     },
     {
       "thinker": "berkeley",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Berkeley worked out his immaterialism while criticising Descartes and others. He took from them the view that what we perceive directly are ideas, then argued that this leaves no reason to believe in a material world behind the ideas."
     },
     {
       "thinker": "husserl",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Husserl credited Descartes with opening a new kind of philosophy by turning to the thinking subject, and named his Cartesian Meditations after him. He thought Descartes had carried out the turn badly and rejected most of his actual doctrines."
     },
     {
       "thinker": "leibniz",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Leibniz was first drawn to the mechanical physics of Descartes, then turned against its idea that body is only extension. Mere extension, he argued, is endlessly divisible and has no activity of its own, so it cannot be a true substance."
     },
     {
       "thinker": "levinas",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Levinas took up Descartes’s idea of an infinite being that exceeds the mind thinking of it. He used it as a precedent for his own claim that goodness comes to us from beyond ourselves and beyond what we can grasp."
     },
     {
       "thinker": "locke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Reading Descartes showed Locke an alternative to the Aristotelian teaching of Oxford. He took over the practice of explaining knowledge through ideas in the mind, but denied Descartes’s claim that some of those ideas are inborn."
     },
     {
       "thinker": "malebranche",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Finding Descartes’s Treatise on Man in 1664 set Malebranche on ten years of Cartesian study. He kept the division of mind from body and the rule of clear ideas, but placed those ideas in God and made God the only real cause."
     },
     {
       "thinker": "margaret-cavendish",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Cavendish had parts of Descartes translated so that she could answer him in her Philosophical Letters. She denied that motion can pass from one body to another, and called it a weak argument that animals lack reason because they cannot speak."
     },
     {
       "thinker": "mary-astell",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Astell urged women to read Descartes instead of romances. In A Serious Proposal to the Ladies she borrowed his definitions of clear and distinct ideas for her own method of thinking, but held that our ideas of God and the soul are clear without being distinct."
     },
     {
       "thinker": "pascal",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Pascal met Descartes in 1647 and disagreed with him over whether a vacuum can exist. In the Pensées he called him ‘useless and uncertain’, and complained that his system needed God only to set the world moving."
     },
     {
       "thinker": "sartre",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Sartre took Descartes’s ‘I think, therefore I am’ as the one certain starting point for existentialism. Unlike Descartes, he held that in finding ourselves this way we also find other people, and that no God has fixed what we are."
     },
     {
       "thinker": "simone-weil",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Weil wrote her student dissertation on Descartes and looked, as he had, for a first certainty. Hers was ‘I can, therefore I am’: we know ourselves through the power to act, and through the limits that power meets."
     },
     {
       "thinker": "spinoza",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Spinoza’s only book published under his own name explains Descartes’ Principles. The Ethics keeps much of Descartes’ vocabulary but turns it against him: there is one substance, not two."
     },
     {
       "thinker": "vico",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Vico rejected Descartes’s rule that clear and distinct ideas are the mark of truth. We know fully only what we have made, he answered, and since the mind did not make itself, seeing itself clearly does not explain what it is."
     }
   ],
   "keyTakeaways": [
@@ -153,6 +167,53 @@
       "synopsis": "Written after his letters with Princess Elisabeth: how the emotions arise from the union of mind and body, and how reason can govern them.",
       "excerpt": "For the rest, the soul may have pleasures of its own, but as to those which are common to it and the body, they depend entirely on the passions, so that the men whom they can most move are capable of partaking most of enjoyment in this life. It is true that such men may also find most bitterness when they do not know how to employ them well, or fortune is contrary to them. But the principal use of prudence or self-control is that it teaches us to be masters of our passions, and to so control and guide them that the evils which they cause are quite bearable, and that we even derive joy from them all.",
       "url": "https://archive.org/details/philosophicalwor01desc"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, from La Haye in 1596 to his death in Stockholm in 1650",
+      "citation": "Gary Hatfield, ‘René Descartes’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/descartes/"
+    },
+    {
+      "supports": "‘I think, therefore I am’, the first certainty after doubt",
+      "citation": "Discourse on the Method, Part IV",
+      "text": "discourse-on-the-method",
+      "chapter": 5
+    },
+    {
+      "supports": "A good mind must be rightly applied",
+      "citation": "Discourse on the Method, Part I",
+      "text": "discourse-on-the-method",
+      "chapter": 2
+    },
+    {
+      "supports": "The first of his four rules: accept only what is clearly known",
+      "citation": "Discourse on the Method, Part II",
+      "text": "discourse-on-the-method",
+      "chapter": 3
+    },
+    {
+      "supports": "Clear and distinct perceptions are true because God is no deceiver",
+      "citation": "Meditations on First Philosophy, Meditation V",
+      "text": "meditations-on-first-philosophy",
+      "chapter": 6
+    },
+    {
+      "supports": "Mind and body are distinct substances",
+      "citation": "Meditations on First Philosophy, Meditation VI",
+      "text": "meditations-on-first-philosophy",
+      "chapter": 7
+    },
+    {
+      "supports": "Princess Elisabeth pressed him on how mind and body interact",
+      "citation": "Lisa Shapiro, ‘Elisabeth, Princess of Bohemia’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+    },
+    {
+      "supports": "Curves expressed as equations in the Geometry",
+      "citation": "Mary Domski, ‘Descartes’ Mathematics’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/descartes-mathematics/"
     }
   ]
 }

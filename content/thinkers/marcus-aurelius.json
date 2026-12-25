@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "shaftesbury",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Shaftesbury kept a private notebook of Stoic exercises shaped by Marcus Aurelius and Epictetus. He also looked back to Marcus’ word koinonoemosune when he explained ‘common sense’ as a sense of the common good."
     }
   ],
   "keyTakeaways": [
@@ -60,6 +61,54 @@
       "excerpt": "Betimes in the morning say to thyself, This day I shalt have to do with an idle curious man, with an unthankful man, a railer, a crafty, false, or an envious man; an unsociable uncharitable man. All these ill qualities have happened unto them, through ignorance of that which is truly good and truly bad.",
       "url": "https://www.gutenberg.org/ebooks/2680",
       "text": "meditations"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: born in 121, emperor from 161 until his death in 180",
+      "citation": "Rachana Kamtekar, ‘Marcus Aurelius’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    },
+    {
+      "supports": "The Meditations are a personal notebook, probably written on campaign",
+      "citation": "John Sellars, ‘Marcus Aurelius’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/marcus/"
+    },
+    {
+      "supports": "‘No longer talk … about the kind of man that a good man ought to be, but be such’",
+      "citation": "Marcus Aurelius, Meditations, Book X, section 18 (often numbered X.16), translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 11
+    },
+    {
+      "supports": "Take away the opinion, and no one will think himself wronged",
+      "citation": "Marcus Aurelius, Meditations, Book IV, section 7, translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 5
+    },
+    {
+      "supports": "People are born to work together, like feet, hands and eyelids",
+      "citation": "Marcus Aurelius, Meditations, Book I, section 15 (often numbered II.1), translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 2
+    },
+    {
+      "supports": "Only the present can be lost, so the longest and shortest lives lose the same",
+      "citation": "Marcus Aurelius, Meditations, Book II, section 12 (often numbered II.14), translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 3
+    },
+    {
+      "supports": "You can retreat into your own mind at any time",
+      "citation": "Marcus Aurelius, Meditations, Book IV, section 3, translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 5
+    },
+    {
+      "supports": "Death made Alexander the Great and his mule-driver equal",
+      "citation": "Marcus Aurelius, Meditations, Book VI, section 22 (often numbered VI.24), translated by Meric Casaubon",
+      "text": "meditations",
+      "chapter": 7
     }
   ]
 }

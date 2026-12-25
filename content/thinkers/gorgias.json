@@ -22,14 +22,16 @@
   "taught": [
     {
       "thinker": "antisthenes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Antisthenes began as a pupil of Gorgias, and ancient readers heard that training in the style of his dialogues. He later gave up rhetoric for philosophy when he met Socrates."
     }
   ],
   "influenced": [
     {
       "thinker": "plato",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Plato named a dialogue after Gorgias and gave him a part in it. There Socrates denies that the rhetoric Gorgias taught is an art at all, and calls it a form of flattery, a mere counterfeit of part of politics."
     }
   ],
   "keyTakeaways": [
@@ -78,6 +80,43 @@
       "title": "Olympic Oration",
       "year": 0,
       "synopsis": "A speech given at the Olympic festival, now lost except for brief reports, urging the Greeks to stop fighting one another and unite against the barbarians — a theme Isocrates later took up."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Embassy to Athens in 427 BC, and the speeches that made his name there",
+      "citation": "C. Francis Higgins, ‘Gorgias’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/gorgias/"
+    },
+    {
+      "supports": "The opening quotation, on what adorns a city, a person and a speech",
+      "citation": "Gorgias, Encomium of Helen, section 1, translated by LaRue Van Hook (1913)",
+      "url": "https://en.wikisource.org/wiki/The_Encomium_on_Helen,_by_Gorgias_(LaRue_Van_Hook_translation)"
+    },
+    {
+      "supports": "Speech as a powerful lord that works on the soul as drugs do on the body",
+      "citation": "C. Francis Higgins, ‘Gorgias’, Internet Encyclopedia of Philosophy, section on rhetorical theory, citing Encomium of Helen 8 and 14",
+      "url": "https://iep.utm.edu/gorgias/"
+    },
+    {
+      "supports": "Nothing exists, cannot be known if it does, and cannot be communicated",
+      "citation": "C. Francis Higgins, ‘Gorgias’, Internet Encyclopedia of Philosophy, section on ontology and epistemology",
+      "url": "https://iep.utm.edu/gorgias/"
+    },
+    {
+      "supports": "Imagining a chariot racing over the sea does not make it real",
+      "citation": "C. Francis Higgins, ‘Gorgias’, Internet Encyclopedia of Philosophy, section on ontology and epistemology, citing fragment B3",
+      "url": "https://iep.utm.edu/gorgias/"
+    },
+    {
+      "supports": "He taught speaking, and laughed at those who promised to teach virtue",
+      "citation": "Plato, Meno 95c, translated by Benjamin Jowett",
+      "url": "http://classics.mit.edu/Plato/meno.html"
+    },
+    {
+      "supports": "His prose style was criticised as too much like poetry",
+      "citation": "Aristotle, Rhetoric, Book III, chapters 1 and 3, translated by J. H. Freese",
+      "url": "https://en.wikisource.org/wiki/Rhetoric_(Freese)/Book_3"
     }
   ]
 }

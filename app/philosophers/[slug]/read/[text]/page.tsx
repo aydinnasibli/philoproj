@@ -62,7 +62,7 @@ export default async function BookPage({ params }: Props) {
       bookFormat: "https://schema.org/EBook",
       wordCount: book.wordCount,
       isAccessibleForFree: true,
-      copyrightNotice: "Public domain",
+      copyrightNotice: "Public domain in the United States",
       image: `${absUrl(base)}/opengraph-image`,
       ...(book.sourceUrl && { isBasedOn: book.sourceUrl }),
       hasPart: book.chapters.map((c) => ({ "@type": "Chapter", name: c.title, position: c.position, url: absUrl(`${base}/${c.position}`) })),
@@ -132,7 +132,7 @@ export default async function BookPage({ params }: Props) {
           </section>
 
           <p className="rd-credit">
-            Public-domain text from{" "}
+            In the public domain in the United States. Text from{" "}
             {book.sourceUrl ? (
               <a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">
                 {book.sourceName || "its source"}

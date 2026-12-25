@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "foucault",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Foucault took Bentham’s plan for the Panopticon, a prison where a guard in a central tower can always see every inmate, as the model of modern disciplinary power. He argued that the same principle works in factories, hospitals and schools."
     },
     {
       "thinker": "mill",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Reading Bentham in his youth gave Mill what he called a creed, with happiness as the test of conduct. He later altered the doctrine, holding against Bentham that pleasures differ in quality and not only in quantity."
     }
   ],
   "keyTakeaways": [
@@ -85,6 +87,43 @@
       "title": "Anarchical Fallacies",
       "year": 1843,
       "synopsis": "A clause-by-clause attack on the French declarations of the rights of man, written in the mid-1790s and first published in English in Bowring’s edition of his works. It argues that rights are creatures of law and that natural rights are ‘nonsense upon stilts’."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth, death and family",
+      "citation": "James E. Crimmins, ‘Jeremy Bentham’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/bentham/"
+    },
+    {
+      "supports": "The opening quote: pain and pleasure rule what we do",
+      "citation": "An Introduction to the Principles of Morals and Legislation, chapter I, paragraph 1",
+      "url": "https://en.wikisource.org/wiki/An_Introduction_to_the_Principles_of_Morals_and_Legislation/Chapter_I"
+    },
+    {
+      "supports": "Right and wrong measured by the greatest happiness",
+      "citation": "James E. Crimmins, ‘Jeremy Bentham’, Stanford Encyclopedia of Philosophy, section 1, quoting A Fragment on Government",
+      "url": "https://plato.stanford.edu/entries/bentham/"
+    },
+    {
+      "supports": "The seven ways of measuring a pleasure or pain",
+      "citation": "An Introduction to the Principles of Morals and Legislation, chapter IV, paragraph 4",
+      "url": "https://en.wikisource.org/wiki/An_Introduction_to_the_Principles_of_Morals_and_Legislation/Chapter_IV"
+    },
+    {
+      "supports": "Punishment is an evil, justified only to prevent a greater one",
+      "citation": "An Introduction to the Principles of Morals and Legislation, chapter XIII, paragraph 2",
+      "url": "https://en.wikisource.org/wiki/An_Introduction_to_the_Principles_of_Morals_and_Legislation/Chapter_XIII"
+    },
+    {
+      "supports": "Natural rights dismissed as nonsense",
+      "citation": "James E. Crimmins, ‘Jeremy Bentham’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/bentham/"
+    },
+    {
+      "supports": "Animals count morally because they can suffer",
+      "citation": "James E. Crimmins, ‘Jeremy Bentham’, Stanford Encyclopedia of Philosophy, section 3, quoting An Introduction to the Principles",
+      "url": "https://plato.stanford.edu/entries/bentham/"
     }
   ]
 }

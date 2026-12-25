@@ -22,103 +22,129 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Adorno kept Kant’s view that art has its own formal autonomy, but tied it to art’s place in society. He rejected Kant’s sharp line between appearances and things in themselves, and rethought moral freedom in materialist terms."
     },
     {
       "thinker": "arendt",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Arendt found an unwritten political philosophy in Kant’s Critique of Judgment. She turned its account of taste into a theory of political judgement, in which we use imagination to think from other people’s standpoints."
     },
     {
       "thinker": "bergson",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bergson argued that Kant treated time as an even medium like space, and so missed real duration, in which moments run into one another. That error, he held, led Kant to place freedom outside the world of time."
     },
     {
       "thinker": "carnap",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Carnap’s early work on space kept Kant’s idea that experience presupposes a spatial form, but denied that this form is Euclidean. He argued that only much more general, topological features of space are presupposed."
     },
     {
       "thinker": "comte",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Comte named Kant, alongside Hume, as a forerunner of his positive philosophy. He credited Kant with distinguishing the subjective from the objective side of all human ideas, and claimed that only positivism developed this fully."
     },
     {
       "thinker": "emerson",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Emerson explained the name of his Transcendentalism from Kant’s use of ‘transcendental’ for forms the mind brings to experience. He mixed this idealism, against Locke’s reliance on the senses, with Neoplatonism and later German thought."
     },
     {
       "thinker": "fichte",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Reading Kant in 1790 changed Fichte’s whole way of thinking, and Kant arranged for his first book to be published. Fichte claimed to keep the spirit of Kant’s philosophy while giving its theoretical and practical halves one common foundation."
     },
     {
       "thinker": "foucault",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Kant looked for what is necessary in features of knowledge that seem accidental. Foucault turned the question round, asking what is accidental and historical in the things the modern human sciences present as necessary."
     },
     {
       "thinker": "frege",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Kant held that arithmetic rests on a pure intuition of time and is not a matter of logic alone. Frege argued against him that the truths of arithmetic are analytic and can be derived from logic."
     },
     {
       "thinker": "gadamer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gadamer argued against Kant that art gives us truth and is not cut off from knowledge. He also reworked some of Kant’s own insights, moving the idea of purposiveness without a purpose from the viewer’s attitude to the play of art itself."
     },
     {
       "thinker": "habermas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Kant’s test of a moral rule can be carried out by one person thinking alone. Habermas recast it as a shared procedure: a norm is valid only if everyone affected could agree to it in real discussion."
     },
     {
       "thinker": "hegel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Hegel accepted Kant’s claim that we know the world through our own reason, but rejected his conclusion that things in themselves are unknowable. For Hegel the same reason is at work in the world, so its contradictions belong there too."
     },
     {
       "thinker": "heidegger",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Heidegger read Kant as the one earlier philosopher who had glimpsed that our understanding of being depends on time. He thought Kant was held back by the traditional concept of time, and lectured on him while pursuing the project of Being and Time."
     },
     {
       "thinker": "husserl",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Husserl called his phenomenology ‘transcendental’ to mark its debt to Kant’s study of how the mind makes objective experience possible. He dropped Kant’s unknowable thing in itself and extended the inquiry to the body and other people."
     },
     {
       "thinker": "isaiah-berlin",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Berlin took from Kant the idea that we make sense of facts through basic concepts and categories, and made these the subject of philosophy. Unlike Kant, he thought that they can change from one time and place to another."
     },
     {
       "thinker": "jaspers",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Jaspers built his Philosophy around Kant’s ideas of reason, matching each level of being to one of them. He read Kant as describing lived experience and spontaneous freedom, against the formal version taught by the neo-Kantians."
     },
     {
       "thinker": "kierkegaard",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "The scholar Michelle Kosch argues that Kierkegaard was answering a debate, begun by Kant and carried on by Fichte and Schelling, about what it means for a person to be free and self-governing."
     },
     {
       "thinker": "kitaro-nishida",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nishida studied Kant at university and worked out his idea of absolute nothingness partly by arguing with him. He held that the knowing subject is not the final starting point, but lies with its objects in a wider ‘place’."
     },
     {
       "thinker": "nietzsche",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nietzsche replaced Kant’s question of how necessary judgements are possible before experience with another: why do we need to believe in them? He also treated the categorical imperative as a sign of what its author was like."
     },
     {
       "thinker": "peirce",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Peirce studied Kant intensely as a student, judged his logic childish, and resolved to devote his life to logic. He still kept Kant’s thing in itself as a mere limiting concept, and held that science deals only with what can appear in experience."
     },
     {
       "thinker": "popper",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Popper followed Kant in holding that observation is never a bare record of facts, since the observer interprets it through a framework of ideas. He concluded that reports of observation can always be mistaken."
     },
     {
       "thinker": "rawls",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Rawls taught Kant’s moral philosophy for years and set out to improve on it. His ‘original position’, where people choose principles of justice, was meant to model Kant’s idea that free and equal persons give themselves the moral law."
     },
     {
       "thinker": "schelling",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Kant left unclear how free minds could arise within a nature ruled by fixed laws. Schelling’s early philosophy of nature tried to close that gap by treating nature as something that itself gives rise to mind."
     },
     {
       "thinker": "schopenhauer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Schopenhauer kept Kant’s view that space, time and causality are forms our minds give to experience, but cut Kant’s twelve categories down to causality alone. He denied that the thing in itself causes our sensations, and identified it with will."
     },
     {
       "thinker": "walter-benjamin",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Benjamin objected that Kant’s idea of experience was modelled on Newtonian physics and so too narrow. In a programme for a ‘coming philosophy’ he wanted to widen it to take in religion, history, art and above all language."
     }
   ],
   "keyTakeaways": [
@@ -203,6 +229,54 @@
       "excerpt": "Now the republican constitution apart from the soundness of its origin, since it arose from the pure source of the concept of right, has also the prospect of attaining the desired result, namely, perpetual peace. And the reason is this. If, as must be so under this constitution, the consent of the subjects is required to determine whether there shall be war or not, nothing is more natural than that they should weigh the matter well, before undertaking such a bad business. For in decreeing war, they would of necessity be resolving to bring down the miseries of war upon their country.",
       "url": "https://www.gutenberg.org/ebooks/50922",
       "text": "perpetual-peace"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth, family and life in Königsberg",
+      "citation": "Michael Rohlf, ‘Immanuel Kant’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    },
+    {
+      "supports": "The opening quote: knowledge needs both sensation and concepts",
+      "citation": "Critique of Pure Reason, Transcendental Logic, Introduction, section I (A51/B75)",
+      "text": "critique-of-pure-reason",
+      "chapter": 5
+    },
+    {
+      "supports": "The ‘Copernican’ reversal: objects conform to our ways of knowing",
+      "citation": "Critique of Pure Reason, Preface to the Second Edition (Bxvi)",
+      "text": "critique-of-pure-reason",
+      "chapter": 2
+    },
+    {
+      "supports": "Space is the form in which we perceive outer things",
+      "citation": "Critique of Pure Reason, Transcendental Aesthetic, section I (A26/B42)",
+      "text": "critique-of-pure-reason",
+      "chapter": 4
+    },
+    {
+      "supports": "Hume interrupted his ‘dogmatic slumber’",
+      "citation": "Prolegomena to Any Future Metaphysics, Introduction (4:260)",
+      "text": "prolegomena",
+      "chapter": 1
+    },
+    {
+      "supports": "The categorical imperative",
+      "citation": "Groundwork of the Metaphysics of Morals, Second Section (4:421)",
+      "text": "groundwork",
+      "chapter": 3
+    },
+    {
+      "supports": "Humanity must be treated as an end, never merely as a means",
+      "citation": "Groundwork of the Metaphysics of Morals, Second Section (4:429)",
+      "text": "groundwork",
+      "chapter": 4
+    },
+    {
+      "supports": "Enlightenment as release from self-incurred immaturity",
+      "citation": "William Bristow, ‘Enlightenment’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/enlightenment/"
     }
   ]
 }

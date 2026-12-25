@@ -22,23 +22,28 @@
   "influenced": [
     {
       "thinker": "bentham",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bentham learned much of his economics from Smith and shared his view that individuals usually judge their own interests best. In Defence of Usury (1787) he turned this against Smith, arguing that legal limits on interest did not fit Smith’s own case for free trade."
     },
     {
       "thinker": "burke",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Burke gave The Theory of Moral Sentiments a warm review in the Annual Register. He accepted Smith’s theory as true in its essentials and praised him for building a whole account of right and wrong on the simple fact of sympathy."
     },
     {
       "thinker": "hegel",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hegel agreed with Smith that in a market people who pursue their own ends also help to satisfy everyone else’s needs, and built this into his account of civil society. He did not accept that the wealth produced would spread to all."
     },
     {
       "thinker": "marx",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Marx credited Smith with seeing labour in general, not just farming or trade, as the source of wealth. He objected that Smith measured value by labour-time only for an imagined early age, and lost hold of the idea once capital, wages and rent came in."
     },
     {
       "thinker": "mill",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mill’s father had him read Smith as a boy and look for the errors in his arguments. In the preface to his Principles of Political Economy, Mill said he wanted to write a book on the plan of The Wealth of Nations, brought up to date with later knowledge."
     }
   ],
   "keyTakeaways": [
@@ -99,6 +104,55 @@
       "title": "Lectures on Rhetoric and Belles Lettres",
       "year": 1763,
       "synopsis": "Student notes of his Glasgow lectures on style and composition, found in 1958 and published in 1963. Smith treats language as the communication of thought and sentiment and favours a plain, clear style."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Kirkcaldy in 1723 and his father’s early death",
+      "citation": "Jack Russell Weinstein, ‘Adam Smith’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/smith/"
+    },
+    {
+      "supports": "The opening quotation about the butcher, the brewer and the baker",
+      "citation": "The Wealth of Nations, Book I, chapter 2",
+      "text": "wealth-of-nations",
+      "chapter": 3
+    },
+    {
+      "supports": "We learn what others feel by imagining ourselves in their place",
+      "citation": "The Theory of Moral Sentiments, Part I, section 1, chapter 1",
+      "text": "theory-of-moral-sentiments",
+      "chapter": 1
+    },
+    {
+      "supports": "Justice holds society up, while beneficence adorns it",
+      "citation": "The Theory of Moral Sentiments, Part II, section 2, chapter 3",
+      "text": "theory-of-moral-sentiments",
+      "chapter": 23
+    },
+    {
+      "supports": "A nation’s wealth comes from its yearly labour",
+      "citation": "The Wealth of Nations, Introduction",
+      "text": "wealth-of-nations",
+      "chapter": 1
+    },
+    {
+      "supports": "The ‘invisible hand’",
+      "citation": "The Wealth of Nations, Book IV, chapter 2",
+      "text": "wealth-of-nations",
+      "chapter": 33
+    },
+    {
+      "supports": "The three duties of the state",
+      "citation": "The Wealth of Nations, Book IV, chapter 9",
+      "text": "wealth-of-nations",
+      "chapter": 47
+    },
+    {
+      "supports": "Repetitive work can stunt the mind",
+      "citation": "The Wealth of Nations, Book V, chapter 1",
+      "text": "wealth-of-nations",
+      "chapter": 52
     }
   ]
 }

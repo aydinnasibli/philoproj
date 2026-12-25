@@ -22,57 +22,70 @@
   "taught": [
     {
       "thinker": "porphyry",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Porphyry arrived in Plotinus’ circle doubting his teaching. After an exchange of essays with Plotinus’ pupil Amelius he changed his mind and read out a retraction, and Plotinus later asked him to edit his writings."
     }
   ],
   "influenced": [
     {
       "thinker": "al-farabi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Al-Farabi filled out Aristotle’s account of God with ideas from Arabic versions of Plotinus. His God is the cause that things exist at all, not only that they move, and everything else comes from it in a descending order."
     },
     {
       "thinker": "al-kindi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Al-Kindi’s circle in ninth-century Baghdad turned parts of Plotinus’ Enneads into Arabic, a text that became known as the Theology of Aristotle. Traces of it appear in al-Kindi’s own case for God as the ‘true One’."
     },
     {
       "thinker": "augustine",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In 386 Augustine read ‘books of the Platonists’ in Latin, which scholars now think included treatises by Plotinus. He says in the Confessions that they taught him to look for a truth that is not bodily."
     },
     {
       "thinker": "avicenna",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Avicenna knew Plotinus only through Arabic extracts that passed under Aristotle’s name, the Theology of Aristotle. He had doubts about who wrote it, but still composed a set of notes on it."
     },
     {
       "thinker": "bergson",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bergson often lectured on Plotinus and had him in mind when he wrote of contemplation. He disagreed on one point: for Bergson, thinking is not contemplation alone but a movement of memory back and forth between contemplation and action."
     },
     {
       "thinker": "camus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Camus wrote his student dissertation at the University of Algiers on Greek philosophy and Christianity, looking at what Augustine owed to Plotinus. His own philosophy, however, did not rest on religion."
     },
     {
       "thinker": "emerson",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Emerson read Plotinus among the Platonists who mattered most to his philosophy. In his essay Nature he also kept his distance, naming Plotinus as a thinker whose distrust of matter had turned into hostility towards it."
     },
     {
       "thinker": "giordano-bruno",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bruno cited Plotinus’ arguments that even the intelligible world has a kind of matter. He also borrowed his comparison of soul to a voice that everyone in a room hears whole, to explain how one soul is present in all things."
     },
     {
       "thinker": "hypatia",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "The church historian Socrates Scholasticus says that Hypatia took over the school of Plato and Plotinus at Alexandria and taught its philosophy to students who travelled far to hear her."
     },
     {
       "thinker": "ibn-arabi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ibn ‘Arabi often used Plotinus’ vocabulary, such as the One and its overflowing, but changed its meaning. For Plotinus the world flows out from the One; for Ibn ‘Arabi it is the One showing itself, not something separate from it."
     },
     {
       "thinker": "proclus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Proclus wrote a commentary on Plotinus’ Enneads and kept his three levels of One, Intellect and Soul. He rejected two of his teachings: that part of the soul stays above, and that matter is evil."
     },
     {
       "thinker": "suhrawardi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Suhrawardi quoted a passage of Plotinus from the Arabic Theology of Aristotle, believing it to be Plato’s. His account of self-awareness, which comes before any split between knower and known, also builds on the Arabic Plotinus."
     }
   ],
   "keyTakeaways": [
@@ -146,6 +159,51 @@
       "synopsis": "All fifty-four of his treatises, published by Porphyry around 301 in six sets of nine, arranged from ethics through the physical world and the soul to Intellect and the One. Almost nothing of his writing has been lost.",
       "excerpt": "It is precisely because there is nothing within the One that all things are from it: in order that Being may be brought about the source must be no Being but Being's generator, in what is to be thought of as the primal act of generation. Seeking nothing, possessing nothing, lacking nothing, the One is perfect and, in our metaphor, has overflowed, and its exuberance has produced the new: this product has turned again to its begetter and been filled and has become its contemplator and so an Intellectual-Principle.",
       "url": "https://en.wikisource.org/wiki/Plotinus_(MacKenna)"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His origins in Egypt and his eleven years with Ammonius in Alexandria",
+      "citation": "Paul Kalligas, ‘Plotinus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/plotinus/"
+    },
+    {
+      "supports": "The opening quotation: ‘Never cease chiselling your statue’",
+      "citation": "Enneads I.6.9 (‘On Beauty’), translated by Stephen MacKenna",
+      "text": "on-beauty",
+      "chapter": 1
+    },
+    {
+      "supports": "Bodies are beautiful by sharing in form",
+      "citation": "Enneads I.6.2 (‘On Beauty’), translated by Stephen MacKenna",
+      "text": "on-beauty",
+      "chapter": 1
+    },
+    {
+      "supports": "The One is the source of all things and is itself none of them, beyond being and thought",
+      "citation": "Enneads VI.9.3 (‘On the Good, or the One’), translated by Stephen MacKenna",
+      "text": "on-the-good-or-the-one",
+      "chapter": 1
+    },
+    {
+      "supports": "Intellect holds its objects within itself rather than grasping something outside",
+      "citation": "Enneads V.5.1, translated by Kenneth Sylvan Guthrie (Plotinos: Complete Works, volume 2)",
+      "url": "https://www.gutenberg.org/ebooks/42931"
+    },
+    {
+      "supports": "Part of the human soul never comes down into the body",
+      "citation": "Enneads IV.8.8, translated by Kenneth Sylvan Guthrie (Plotinos: Complete Works, volume 1)",
+      "url": "https://www.gutenberg.org/ebooks/42930"
+    },
+    {
+      "supports": "Porphyry’s report that he reached union with the One four times",
+      "citation": "Porphyry, Life of Plotinus 23, translated by Kenneth Sylvan Guthrie",
+      "url": "https://www.gutenberg.org/ebooks/42930"
+    },
+    {
+      "supports": "Against the Gnostics he defended the goodness of the visible world",
+      "citation": "Paul Kalligas, ‘Plotinus’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/plotinus/"
     }
   ]
 }

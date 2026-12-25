@@ -23,19 +23,23 @@
   "influenced": [
     {
       "thinker": "descartes",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "The ancient sceptical arguments that Sextus had recorded were back in circulation, and Descartes used doubt of this kind as a tool, against the sceptics’ purpose: he doubted everything he could so as to find something certain, not to go on suspending judgement."
     },
     {
       "thinker": "gassendi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gassendi took seriously the arguments Sextus had collected about the fallibility of the senses. His answer was that knowledge does not need certainty: what the senses report, and what can be inferred from it, may count as knowledge while being only probable."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume met Pyrrhonism in Pierre Bayle’s dictionary article on Pyrrho, and he cites Sextus by name in his second Enquiry. He held that nobody could live by such unlimited doubt, but that a milder scepticism, corrected by common sense, is durable and useful."
     },
     {
       "thinker": "montaigne",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Montaigne took much of the case against human reason in his ‘Apology for Raymond Sebond’ from Sextus, including the division of philosophers into those who claim to have found truth, those who deny it can be found and those still searching. He later turned more to Cicero’s milder scepticism."
     }
   ],
   "keyTakeaways": [
@@ -85,6 +89,43 @@
       "title": "Against the Professors",
       "year": 0,
       "synopsis": "Six books on the liberal arts — grammar, rhetoric, geometry, arithmetic, astrology and music — questioning whether each is a genuine body of knowledge. Usually printed with Against the Dogmatists under the title Against the Mathematicians."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Little or nothing is known of his life, not even when and where he lived",
+      "citation": "Benjamin Morison, ‘Sextus Empiricus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+    },
+    {
+      "supports": "Oppose every argument by one of equal weight",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, section 12, translated in Mary Mills Patrick, Sextus Empiricus and Greek Scepticism (1899)",
+      "url": "https://www.gutenberg.org/ebooks/17556"
+    },
+    {
+      "supports": "Tranquillity came by chance, like Apelles’ painting of a horse’s foam",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, sections 28–29, translated in Mary Mills Patrick, Sextus Empiricus and Greek Scepticism (1899)",
+      "url": "https://www.gutenberg.org/ebooks/17556"
+    },
+    {
+      "supports": "Some say the truth has been found, others that it cannot be, and the sceptic goes on looking",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, sections 1–4, translated in Mary Mills Patrick, Sextus Empiricus and Greek Scepticism (1899)",
+      "url": "https://www.gutenberg.org/ebooks/17556"
+    },
+    {
+      "supports": "The Five Modes: disagreement, regress, relativity, hypothesis and circularity",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, sections 164–169, translated in Benjamin Morison, ‘Sextus Empiricus’, Stanford Encyclopedia of Philosophy, section 3.5.2",
+      "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+    },
+    {
+      "supports": "The sceptic lives by nature, feelings, laws and customs, and the teaching of crafts",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, sections 23–24, translated in Mary Mills Patrick, Sextus Empiricus and Greek Scepticism (1899)",
+      "url": "https://www.gutenberg.org/ebooks/17556"
+    },
+    {
+      "supports": "Sceptical phrases cancel themselves, like purgative drugs",
+      "citation": "Sextus Empiricus, Outlines of Pyrrhonism, Book I, section 206, translated in Mary Mills Patrick, Sextus Empiricus and Greek Scepticism (1899)",
+      "url": "https://www.gutenberg.org/ebooks/17556"
     }
   ]
 }

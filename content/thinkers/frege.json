@@ -21,7 +21,8 @@
   "taught": [
     {
       "thinker": "carnap",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "At Jena Carnap attended all the courses Frege gave, among them two on the concept-script, and took detailed notes in shorthand. Only about ten years later did he see in Frege’s logic a new method for philosophy."
     }
   ],
   "influenced": [
@@ -31,27 +32,35 @@
     },
     {
       "thinker": "austin",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Austin translated Frege’s The Foundations of Arithmetic into English, published in 1950, so that the book could be set for an examination."
     },
     {
       "thinker": "husserl",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "In 1894 Frege reviewed Husserl’s Philosophy of Arithmetic and accused him of turning the meanings of words into psychological ideas. Husserl later gave up psychologism; whether Frege’s criticism was the cause is debated."
     },
     {
       "thinker": "quine",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Frege held that a sentence expresses a thought, distinct from its words. Quine’s doctrine that translation is indeterminate was meant in part to undermine this: two good translations of a sentence could express different thoughts."
     },
     {
       "thinker": "russell",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Russell developed his analysis of mathematics largely on his own, but saw it as an improvement on Frege’s. Frege had taken the notion of a class as basic, which led to contradictions; Russell did without it."
     },
     {
       "thinker": "whitehead",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Frege’s work on defining number in logical terms inspired logicism, the attempt to reduce arithmetic to logic. Whitehead and Russell pursued that programme in Principia Mathematica."
     },
     {
       "thinker": "wittgenstein",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In the Tractatus Wittgenstein set out Frege’s logic in the form now known as truth-tables, and used it to show how every proposition can be broken down into its simplest parts."
     }
   ],
   "keyTakeaways": [
@@ -106,6 +115,48 @@
       "title": "The Thought",
       "year": 1918,
       "synopsis": "The first of his Logical Investigations: thoughts, the senses of sentences, are neither things in the outer world nor ideas in a mind, but belong to a ‘third realm’ and are true or false independently of anyone thinking them."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Wismar in 1848, family and schooling",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "The opening quotation: the context principle of The Foundations of Arithmetic",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "He created modern logic, with quantifiers and a formal system of proof",
+      "citation": "Kevin C. Klement, ‘Gottlob Frege’, Internet Encyclopedia of Philosophy, introduction",
+      "url": "https://iep.utm.edu/frege/"
+    },
+    {
+      "supports": "A concept is a function whose values are truth-values",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 2.1.1",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "A statement of number says something about a concept",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 2.5",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "‘The morning star’ and ‘the evening star’ share a reference but differ in sense",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "Logic is about truth, not about how people happen to think",
+      "citation": "Kevin C. Klement, ‘Gottlob Frege’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/frege/"
+    },
+    {
+      "supports": "Russell’s letter of June 1902 showing a contradiction in the system",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/frege/"
     }
   ]
 }

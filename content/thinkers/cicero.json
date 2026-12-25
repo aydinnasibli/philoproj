@@ -30,43 +30,53 @@
     },
     {
       "thinker": "augustine",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Augustine says in the Confessions that Cicero’s Hortensius, now lost, changed his desires and set him longing for wisdom. In the City of God he used Cicero’s own definition of a republic to argue that Rome had never been one, because it lacked true justice."
     },
     {
       "thinker": "boethius",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Boethius wrote a commentary on Cicero’s Topics, a work on finding arguments. In his own textbook on the subject he set Cicero’s list of types of argument beside that of Themistius and tried to show that the two agree."
     },
     {
       "thinker": "burke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the Reflections Burke quotes, in Latin, a sentence from Cicero’s Dream of Scipio: nothing on earth pleases God more than people united by law in states. Burke calls it a ‘great ancient truth’ and uses it to argue that the state is sacred."
     },
     {
       "thinker": "erasmus",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Erasmus took issue with scholars who copied Cicero’s Latin slavishly. In his Ciceronianus of 1528 he argued that good style must suit its time, place and audience, so a writer has to understand Cicero’s rules, not repeat his phrases."
     },
     {
       "thinker": "grotius",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Grotius cites Cicero’s On Duties when he explains what makes an act unjust. From it he takes the point that robbing another for one’s own gain breaks the law of nature, because society would collapse if everyone did it."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume modelled his Dialogues Concerning Natural Religion on Cicero’s On the Nature of the Gods. As in Cicero, each speaker makes a serious case and no winner is fixed at the start."
     },
     {
       "thinker": "locke",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Locke recommended Cicero’s On Duties, known in English as Tully’s Offices, in his Thoughts Concerning Education. A pupil should read it to learn how to live well, he says, and not merely as a schoolbook for Latin."
     },
     {
       "thinker": "machiavelli",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Cicero had said that force belongs to the lion and fraud to the fox, and that both are unworthy of a human being. Machiavelli took up the same two animals in The Prince, without naming Cicero, and told rulers to imitate them both."
     },
     {
       "thinker": "montaigne",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Montaigne borrowed consolation from Cicero and found his works on how to live the most useful to him. He disliked the style, though: in ‘Of Books’ he complains that long prefaces and definitions smother the substance."
     },
     {
       "thinker": "montesquieu",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Montesquieu wrote a Discourse on Cicero in 1717, praising him as both statesman and philosopher. He valued On Duties for teaching what we owe to society and to ourselves."
     }
   ],
   "keyTakeaways": [
@@ -86,7 +96,7 @@
     "He divorced Terentia around 46 BC, and in February 45 Tullia died after giving birth. Out of grief and political inactivity came an intense burst of writing: the Hortensius, an exhortation to philosophy now lost, the Academica, On Ends, the Tusculan Disputations and On the Nature of the Gods in 45, and On Divination, On Fate, On Old Age, On Friendship and On Duties in 44. After Caesar’s murder on 15 March 44 he attacked Mark Antony in fourteen speeches, the Philippics, and backed the young Octavian. When Octavian, Antony and Lepidus formed the Second Triumvirate in November 43 they proscribed him. He was killed by Antony’s soldiers near his villa at Formiae on 7 December 43 BC, and his head and hands were displayed on the speakers’ platform in the Forum.",
     "Cicero called himself a follower of the New Academy. Following Carneades as interpreted by Philo, he held that nothing can be known with certainty, but that a wise person can act on what is probable, a word (probabile) he used to render the Greek pithanon. The method suited a lawyer: argue on both sides of a question and accept what seems most persuasive. In his dialogues spokesmen for the Epicureans, the Stoics and Antiochus present their cases and are answered, and in ethics Cicero most often leaned towards the Stoics. He modestly told his friend Atticus that these works were largely copies of Greek sources to which he supplied the words, and scholars still debate how original they are.",
     "His political thought joins Greek theory to Roman experience. In On the Republic, a dialogue set in 129 BC and led by Scipio Aemilianus, a commonwealth is the property of a people united by agreement about justice and a common interest, and Rome’s mixed constitution is the best. On the Laws grounds law in a reason shared by gods and humans. On Duties, written for his son, follows the Stoic Panaetius: the four virtues of wisdom, justice, courage and propriety define our duties, and the honourable and the useful never truly conflict.",
-    "His influence was long and wide. Lactantius preserved his passage on natural law, Ambrose modelled a treatise on Christian duties on On Duties, and Augustine recalled in the Confessions that reading the Hortensius at nineteen turned him to philosophy. Petrarch’s discovery of the letters to Atticus at Verona in 1345 helped launch humanism, and On Duties was among the first classical works to be printed, in 1465. Machiavelli turned its lion and fox upside down in The Prince; Locke recommended it for the education of gentlemen; Hume modelled his Dialogues Concerning Natural Religion on On the Nature of the Gods. Most of On the Republic was lost until 1819, when Angelo Mai found large parts of it beneath a copy of Augustine’s commentary on the Psalms in a Vatican manuscript."
+    "His influence was long and wide. Lactantius preserved his passage on natural law, Ambrose modelled a treatise on Christian duties on On Duties, and Augustine recalled in the Confessions that reading the Hortensius in his nineteenth year turned him to philosophy. Petrarch’s discovery of the letters to Atticus at Verona in 1345 helped launch humanism, and On Duties was among the first classical works to be printed, in 1465. Machiavelli turned its lion and fox upside down in The Prince; Locke recommended it for the education of gentlemen; Hume modelled his Dialogues Concerning Natural Religion on On the Nature of the Gods. Most of On the Republic was lost until 1819, when Angelo Mai found large parts of it beneath a copy of Augustine’s commentary on the Psalms in a Vatican manuscript."
   ],
   "importantWorks": [
     {
@@ -156,6 +166,49 @@
       "url": "https://www.gutenberg.org/ebooks/47001",
       "excerpt": "But since, as Plato has admirably expressed it, we are not born for ourselves alone, but our country claims a share of our being, and our friends a share; and since, as the Stoics hold, everything that the earth produces is created for man's use; and as men, too, are born for the sake of men, that they may be able mutually to help one another; in this direction we ought to follow Nature as our guide, to contribute to the general good by an interchange of acts of kindness, by giving and receiving, and thus by our skill, our industry, and our talents to cement human society more closely together, man to man.",
       "text": "on-duties"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: born on 3 January 106 BC, killed on 7 December 43 BC",
+      "citation": "Edward Clayton, ‘Cicero’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+    },
+    {
+      "supports": "‘True law is right reason in agreement with nature’, and binds every nation",
+      "citation": "Cicero, On the Commonwealth, Book III, section 33, translated by C. D. Yonge",
+      "text": "on-the-commonwealth",
+      "chapter": 9
+    },
+    {
+      "supports": "A people is a community joined by agreement about justice and by shared interest",
+      "citation": "Cicero, On the Commonwealth, Book I, section 39, translated by C. D. Yonge",
+      "text": "on-the-commonwealth",
+      "chapter": 4
+    },
+    {
+      "supports": "As an Academic he follows what is probable without claiming certainty",
+      "citation": "Cicero, Academic Questions, Book II, section 8, translated by C. D. Yonge",
+      "text": "academic-questions",
+      "chapter": 3
+    },
+    {
+      "supports": "Force and fraud are both unworthy of a human being, and fraud is the worse",
+      "citation": "Cicero, On Duties, Book I, section 41, translated by Walter Miller",
+      "text": "on-duties",
+      "chapter": 3
+    },
+    {
+      "supports": "What is morally wrong can never be useful",
+      "citation": "Cicero, On Duties, Book III, section 49, translated by Walter Miller",
+      "text": "on-duties",
+      "chapter": 10
+    },
+    {
+      "supports": "Virtue is enough for a happy life, though hard to prove against the blows of fortune",
+      "citation": "Cicero, Tusculan Disputations, Book V, section 1, translated by C. D. Yonge",
+      "text": "tusculan-disputations",
+      "chapter": 10
     }
   ]
 }

@@ -22,67 +22,84 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Adorno took over Marx’s account of commodity fetishism, in which relations between people look like relations between things. Reading Marx as a Hegelian materialist, he held that a critique of capitalism must also be a critique of the ideologies it depends on."
     },
     {
       "thinker": "arendt",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Arendt argued against Marx on two points. He placed labour at the summit of human life, though she thought it belonged to the realm of necessity; and he saw history as a process with a goal, which denies the human power to begin something new."
     },
     {
       "thinker": "de-beauvoir",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Second Sex Beauvoir kept Marx’s point that what people can hope to become depends on the material possibilities open to them. She denied that economics alone explains the position of women, who cannot be treated as mere economic units."
     },
     {
       "thinker": "du-bois",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In Black Reconstruction (1935) Du Bois worked with Marx’s ideas of class and revolution but revised them. He argued that a ‘public and psychological wage’ of whiteness set white workers beside capitalists and against Black workers."
     },
     {
       "thinker": "fanon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Fanon borrowed Marx’s term ‘lumpenproletariat’ and applied it to the colonies. The displaced, the slum dwellers and the subsistence farmers, who give the colonial system nothing, are in his account the greatest threat to it."
     },
     {
       "thinker": "foucault",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Foucault came to Marx through the structuralist reading of his teacher Louis Althusser. In The Order of Things he argued that Marx, like Hegel, could not explain how human beings are at once products of history and its source."
     },
     {
       "thinker": "gramsci",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gramsci rejected the reading of Marxism as a science that predicts history. He took the unity of thought and action to be the guiding idea of Marx’s philosophy and called his own version of historical materialism the ‘philosophy of praxis’."
     },
     {
       "thinker": "habermas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Habermas set out to save the critical purpose of Marx’s social theory while changing its diagnosis. In welfare-state capitalism, he argued, crises come from a loss of political legitimacy and no longer from workers’ growing poverty and class struggle."
     },
     {
       "thinker": "marcuse",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In 1932 Marcuse wrote one of the first reviews of Marx’s newly published 1844 Manuscripts. He found in their account of labour and alienation a view of human nature on which he could build his own critical theory of society."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Merleau-Ponty moved from a cautious, qualified Marxism to rejecting revolutionary politics. He came to think that Marx himself had given up real dialectic for a naturalism that could excuse any act as historically necessary."
     },
     {
       "thinker": "sartre",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Sartre came to regard Marx’s philosophy as the horizon of all thought in his time, one that could not yet be surpassed. In the Critique of Dialectical Reason he tried to join its account of history to existentialism’s concern with concrete lives."
     },
     {
       "thinker": "simone-weil",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Weil adopted Marx’s method of analysing society and his view that the modern state is oppressive. She rejected his confidence that history was leading to revolution, and later made force, not class, the key to history."
     },
     {
       "thinker": "walter-benjamin",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Benjamin turned to Marx’s historical materialism in the 1920s, helped by reading Georg Lukács, but wanted to strip it of its faith in progress. That was a stated aim of his unfinished Arcades Project."
     },
     {
       "thinker": "kwame-nkrumah",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nkrumah based socialism on the Marxist doctrine of dialectical and historical materialism, on which society develops by laws of its own. He therefore rejected the idea of a separate, racially or nationally ‘African’ socialism."
     },
     {
       "thinker": "jose-carlos-mariategui",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mariátegui used Marx’s method to explain Peru’s history through its economy, but held that Marx’s sequence of economic stages, drawn from Europe, did not fit Peru. He also saw no basic conflict between Marxism and religion."
     },
     {
       "thinker": "enrique-dussel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dussel reads Marx as an ethical thinker. He stresses Marx’s ‘living labour’, which has absolute dignity and is the source of all value, and places the living community that performs it outside the capitalist system that feeds on it."
     }
   ],
   "keyTakeaways": [
@@ -157,6 +174,51 @@
       "title": "Critique of the Gotha Programme",
       "year": 1875,
       "synopsis": "Critical notes on the draft programme of the German socialist party united at Gotha in 1875, circulated privately and published by Engels in 1891. It distinguishes a first phase of communist society, in which goods are shared out according to work done, from a higher phase governed by need."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Trier in 1818 and his studies at Bonn and Berlin",
+      "citation": "Friedrich Engels, ‘Karl Marx’ (1869), Marxists Internet Archive",
+      "url": "https://www.marxists.org/archive/marx/bio/marx/eng-1869.htm"
+    },
+    {
+      "supports": "The opening quotation about class struggle",
+      "citation": "Manifesto of the Communist Party, section I",
+      "text": "communist-manifesto",
+      "chapter": 1
+    },
+    {
+      "supports": "Economic life shapes law, politics and thought",
+      "citation": "A Contribution to the Critique of Political Economy, Preface",
+      "text": "critique-of-political-economy",
+      "chapter": 2
+    },
+    {
+      "supports": "The ruling ideas are those of the ruling class",
+      "citation": "Manifesto of the Communist Party, section II",
+      "text": "communist-manifesto",
+      "chapter": 2
+    },
+    {
+      "supports": "Profit comes from surplus value produced by workers",
+      "citation": "Jonathan Wolff and David Leopold, ‘Karl Marx’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "supports": "Four ways in which workers are alienated",
+      "citation": "Jonathan Wolff and David Leopold, ‘Karl Marx’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "supports": "The fetishism of commodities",
+      "citation": "Capital, volume I, chapter 1, section 4",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+    },
+    {
+      "supports": "The point of philosophy is to change the world",
+      "citation": "Theses on Feuerbach, thesis 11",
+      "url": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm"
     }
   ]
 }

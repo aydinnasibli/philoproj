@@ -22,15 +22,18 @@
   "influenced": [
     {
       "thinker": "gadamer",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In Truth and Method, Gadamer turned to Vico’s defence of rhetoric and of common sense (sensus communis), and used it to argue that modern scientific method has limits and that the human sciences rest on an older kind of practical wisdom."
     },
     {
       "thinker": "isaiah-berlin",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Collingwood introduced Berlin to Vico’s work at Oxford. Berlin later wrote Vico and Herder, and drew from the two men the idea that each culture has a character of its own, while holding that some basic sense of good and evil is common to all."
     },
     {
       "thinker": "marx",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In a footnote to Capital, Marx cited Vico’s point that people made human history but not natural history. He used it to argue that a history of technology, the working tools of society, ought to be easier to write than Darwin’s history of plants and animals."
     }
   ],
   "keyTakeaways": [
@@ -77,6 +80,38 @@
       "title": "The Autobiography of Giambattista Vico",
       "year": 1728,
       "synopsis": "Written in the third person at the invitation of Count Gian Artico di Porcía and published in 1728, with a continuation of 1731. It traces his intellectual development, including the ‘four authors’ who shaped him, and is the main source for his life."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Naples in 1668 and the childhood fall that injured his head",
+      "citation": "Alexander Bertland, ‘Giambattista Vico’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/vico/"
+    },
+    {
+      "supports": "The opening quotation: human beings made the world of civil society, so its principles lie in our own minds",
+      "citation": "The New Science of Giambattista Vico, translated by T. G. Bergin and M. H. Fisch (1948), paragraph 331",
+      "url": "https://archive.org/details/in.ernet.dli.2015.215367"
+    },
+    {
+      "supports": "‘The true is the made’",
+      "citation": "Timothy Costelloe, ‘Giambattista Vico’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/vico/"
+    },
+    {
+      "supports": "Philosophy seeks the true and philology the certain",
+      "citation": "The New Science of Giambattista Vico, translated by T. G. Bergin and M. H. Fisch (1948), paragraph 138",
+      "url": "https://archive.org/details/in.ernet.dli.2015.215367"
+    },
+    {
+      "supports": "Every nation passes through ages of gods, heroes and men",
+      "citation": "Timothy Costelloe, ‘Giambattista Vico’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/vico/"
+    },
+    {
+      "supports": "Homer was the Greek people telling their own history",
+      "citation": "Timothy Costelloe, ‘Giambattista Vico’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/vico/"
     }
   ]
 }

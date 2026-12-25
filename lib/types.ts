@@ -63,6 +63,7 @@ export type FullPhilosopher = {
   fullBiography: string;
   avatarUrl: string;
   importantWorks: ThinkerWork[];
+  sources: ThinkerSource[];
   keyTakeaways: string[];
   eraTitle: string;
   eraSlug: string;
@@ -82,6 +83,9 @@ export type FullPhilosopher = {
   /** Who made the portrait and its license, or null when not recorded. */
   portraitCredit: PortraitCredit | null;
 };
+
+/** What a claim on the thinker page rests on; `href` opens the place in the in-app reader. */
+export type ThinkerSource = { supports: string; citation: string; url: string; href: string };
 
 /** A work on the thinker page, with where it can be read: in the app (`read`) or elsewhere (`url`). */
 export type ThinkerWork = {
@@ -151,6 +155,8 @@ export type PersonRef = {
   circa?: Circa;
   /** How the link to the thinker whose page it is stands, when it is more than influence. */
   nature?: LinkNature;
+  /** What passed between the two, in a sentence; empty until written. */
+  note?: string;
 };
 
 export type LineageNode = PhilosopherNode & {

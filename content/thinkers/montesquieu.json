@@ -22,27 +22,33 @@
   "influenced": [
     {
       "thinker": "adam-smith",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Smith’s pupil John Millar reported that in his Glasgow lectures on justice Smith followed a plan suggested by Montesquieu: he traced how law grew step by step from the earliest societies onwards, and how property and ways of making a living changed it."
     },
     {
       "thinker": "arendt",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In The Origins of Totalitarianism, Arendt took up Montesquieu’s idea that each government has a principle that moves people to act: honour in a monarchy, virtue in a republic, fear in a tyranny. A perfect totalitarian state, she argued, would need no such principle."
     },
     {
       "thinker": "burke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Burke called on Montesquieu against the French revolutionaries. In the Reflections he agreed with him that the great lawgivers of antiquity showed their skill in how they classed different kinds of citizens, while the new French legislators treated everyone as people in general."
     },
     {
       "thinker": "hegel",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In the Philosophy of Right, Hegel credited Montesquieu with the true historical and philosophical view of law: laws are not to be studied in isolation, but as parts of a whole that also includes everything else in the character of a nation and its time."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume agreed with The Spirit of the Laws that laws should suit a society’s government, climate, religion and commerce. He rejected Montesquieu’s starting point, that right rests on abstract relations; for Hume, the rules of justice rest on their usefulness."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In The Social Contract, Rousseau accepted Montesquieu’s principle that liberty does not suit every climate, and that a republic needs virtue. He complained that Montesquieu had not seen that sovereign authority is the same in every state."
     }
   ],
   "keyTakeaways": [
@@ -98,6 +104,38 @@
       "title": "Essay on Taste",
       "year": 1757,
       "synopsis": "An unfinished essay written for the Encyclopédie and published there after his death. It treats the pleasures of the mind — curiosity, order, variety, surprise — as the sources of aesthetic judgement."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at La Brède, his schooling and his law degree",
+      "citation": "Hilary Bok, ‘Baron de Montesquieu, Charles-Louis de Secondat’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
+    },
+    {
+      "supports": "The opening quotation, and power checking power",
+      "citation": "The Spirit of the Laws, Book XI, chapter 4, translated by Thomas Nugent, in The Founders’ Constitution (University of Chicago Press)",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html"
+    },
+    {
+      "supports": "No liberty where legislative, executive and judicial powers are joined",
+      "citation": "The Spirit of the Laws, Book XI, chapter 6, translated by Thomas Nugent, in The Founders’ Constitution (University of Chicago Press)",
+      "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch17s9.html"
+    },
+    {
+      "supports": "Laws must fit a people’s government, climate, way of life and customs",
+      "citation": "Hilary Bok, ‘Baron de Montesquieu, Charles-Louis de Secondat’, Stanford Encyclopedia of Philosophy, section 4, quoting The Spirit of the Laws, Book I, chapter 3",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
+    },
+    {
+      "supports": "Liberty is a tranquillity of mind that comes from feeling safe",
+      "citation": "Hilary Bok, ‘Baron de Montesquieu, Charles-Louis de Secondat’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
+    },
+    {
+      "supports": "Commerce cures prejudices and leads towards peace",
+      "citation": "Hilary Bok, ‘Baron de Montesquieu, Charles-Louis de Secondat’, Stanford Encyclopedia of Philosophy, section 4.4",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
     }
   ]
 }

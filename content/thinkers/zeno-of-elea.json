@@ -25,28 +25,34 @@
     {
       "thinker": "aristotle",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Aristotle set out Zeno’s paradoxes of motion in order to answer them. Against the Arrow he argued that time is not made up of indivisible moments, and working through such puzzles shaped his theory of continuous length, time and motion."
     },
     {
       "thinker": "bergson",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Bergson argued that Zeno’s paradoxes confuse motion with the space it covers. A line can be divided without end, but each step Achilles takes is a single act that cannot be cut up, so he does pass the tortoise."
     },
     {
       "thinker": "democritus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Zeno drew absurd results from the idea that anything with size can be divided for ever. Democritus and Leucippus rejected that idea and held that division stops at atoms, which many read as a reply to Zeno."
     },
     {
       "thinker": "gorgias",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gorgias borrowed Zeno’s methods in On What Is Not. He set out opposed possibilities, reduced each to absurdity and reused some of Zeno’s own premises, this time to argue that nothing exists."
     },
     {
       "thinker": "plato",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Plato made Zeno a character in his Parmenides. The dialogue starts from his argument that many things would have to be both like and unlike, and the young Socrates answers it with the theory of Forms."
     },
     {
       "thinker": "russell",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Russell held that Zeno’s arguments had been wrongly dismissed and that modern mathematics vindicates much of them. The arrow is indeed at rest at each instant; Zeno’s mistake was to conclude that nothing ever changes."
     }
   ],
   "keyTakeaways": [
@@ -76,6 +82,48 @@
       "synopsis": "Zeno’s only certainly genuine work, untitled and surviving in a handful of fragments and in reports by Plato, Aristotle and Simplicius. It defended Parmenides by deriving contradictions from the assumption that there are many things, and apparently included the arguments against motion, such as the Achilles and the Arrow, that Aristotle summarises.",
       "url": "https://www.gutenberg.org/ebooks/67097",
       "excerpt": "If things are a many, they must be just as many as they are, and neither more nor less. Now, if they are as many as they are, they will be finite in number. If things are a many, they will be infinite in number; for there will always be other things between them, and others again between these. And so things are infinite in number."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, and the visit to Athens that his dates depend on",
+      "citation": "John Palmer, ‘Zeno of Elea’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/zeno-elea/"
+    },
+    {
+      "supports": "The stories of his plot against a tyrant",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 26–27, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+    },
+    {
+      "supports": "Things that are many must be both small and great",
+      "citation": "Zeno, fragment 1, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VIII, section 160",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Younger_Eleatics"
+    },
+    {
+      "supports": "Between many things there are always others",
+      "citation": "Zeno, fragment 3, translated in John Burnet, Early Greek Philosophy, 3rd edition (1920), Chapter VIII, section 160",
+      "url": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Younger_Eleatics"
+    },
+    {
+      "supports": "The runner who must first reach the half-way point",
+      "citation": "Aristotle, Physics, Book VI, chapter 9, 239b, translated by R. P. Hardie and R. K. Gaye",
+      "url": "http://classics.mit.edu/Aristotle/physics.6.vi.html"
+    },
+    {
+      "supports": "The Achilles: the quickest never overtakes the slowest",
+      "citation": "Aristotle, Physics, Book VI, chapter 9, 239b, translated by R. P. Hardie and R. K. Gaye",
+      "url": "http://classics.mit.edu/Aristotle/physics.6.vi.html"
+    },
+    {
+      "supports": "The flying arrow is at rest at every moment",
+      "citation": "Aristotle, Physics, Book VI, chapter 9, 239b, translated by R. P. Hardie and R. K. Gaye",
+      "url": "http://classics.mit.edu/Aristotle/physics.6.vi.html"
+    },
+    {
+      "supports": "Aristotle called him the inventor of dialectic",
+      "citation": "Diogenes Laertius, Lives of the Eminent Philosophers, Book IX, 25, translated by R. D. Hicks",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
     }
   ]
 }

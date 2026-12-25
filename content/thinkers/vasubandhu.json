@@ -25,7 +25,8 @@
   "taught": [
     {
       "thinker": "dignaga",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dignaga is said to have been Vasubandhu’s pupil. He took over his teacher’s short form of the logical argument and enlarged it, and went through fourteen false replies in debate that Vasubandhu had already listed."
     }
   ],
   "influenced": [
@@ -35,15 +36,18 @@
     },
     {
       "thinker": "fazang",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Fazang took up the Yogacara theory of three natures, which Vasubandhu had set out in a treatise, and developed it in his own work on the teachings of the Huayan school."
     },
     {
       "thinker": "wonhyo",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wŏnhyo studied Yogacara, the school whose main ideas Vasubandhu had set out, in the version taught by Xuanzang, and wrote a critical answer to it. He fitted its storehouse consciousness into his own teaching of One Mind."
     },
     {
       "thinker": "dharmakirti",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Dharmakirti repeated an argument of Vasubandhu’s that everything lasts only for a moment, and added a second argument of his own for the same conclusion."
     }
   ],
   "keyTakeaways": [
@@ -103,6 +107,48 @@
       "title": "Proper Mode of Exposition (Vyakhyayukti)",
       "year": 0,
       "synopsis": "A manual for those who explain Buddhist scripture. It discusses how to state the purpose of a text, gloss its words, connect its parts and answer objections. It also defends the Mahayana sutras against Buddhists who denied that they were the Buddha’s word, arguing that scripture cannot always be taken at face value."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "When he is thought to have lived, and the evidence for it",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "The proposal that there were two Vasubandhus",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "Everything in the three realms is only appearance (the opening quotation)",
+      "citation": "Vasubandhu, Twenty Verses, quoted in Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "Milk as an example of a name for a set of impressions",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "Memory explained by causes, without a self",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "Things end by themselves, because destruction has no cause",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "The case against atoms that have sides",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    },
+    {
+      "supports": "The three natures: fabricated, dependent and perfected",
+      "citation": "Jonathan C. Gold, ‘Vasubandhu’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/vasubandhu/"
     }
   ]
 }

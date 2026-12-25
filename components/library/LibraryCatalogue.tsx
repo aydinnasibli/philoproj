@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/layout/IntentLink";
 import { useState } from "react";
 import { useAuth } from "@clerk/nextjs";
 import { Search } from "lucide-react";

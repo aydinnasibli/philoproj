@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/layout/IntentLink";
 import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { lastName } from "@/lib/thinker-names";
 import { eyebrow, textLink } from "./parts";

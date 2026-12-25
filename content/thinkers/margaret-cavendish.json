@@ -82,5 +82,53 @@
       "excerpt": "But, as to those sorts of Substance, which some Learned Men have imagined; in my opinion, they are but the same sort of Substance that the Vulgar call, Thoughts, and I name, the Rational Parts; which, questionless, are as truly Body, as the grossest Parts in Nature: but, most Human Creatures are so troubled with the Thoughts of Dissolving, and Dis-uniting, that they turn Fancies and Imaginations, into Spirits, or Spiritual Substances;",
       "text": "grounds-of-natural-philosophy"
     }
+  ],
+  "sources": [
+    {
+      "supports": "Her life, exile, marriage and visit to the Royal Society in 1667",
+      "citation": "David Cunning, ‘Margaret Lucas Cavendish’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/margaret-cavendish/"
+    },
+    {
+      "supports": "‘I will endeavour to be, Margaret the First’",
+      "citation": "The Description of a New World, Called the Blazing World, address ‘To all Noble and Worthy Ladies’",
+      "url": "https://digital.library.upenn.edu/women/newcastle/blazing/blazing.html"
+    },
+    {
+      "supports": "Nature is infinite and corporeal, and moves itself",
+      "citation": "Philosophical Letters, preface to the reader",
+      "text": "philosophical-letters",
+      "chapter": 1
+    },
+    {
+      "supports": "Motion never passes from one body to another",
+      "citation": "Philosophical Letters, section I, letter 30",
+      "text": "philosophical-letters",
+      "chapter": 5
+    },
+    {
+      "supports": "Matter has rational, sensitive and inanimate parts, joined in one body",
+      "citation": "Grounds of Natural Philosophy, Part I, chapter 3",
+      "text": "grounds-of-natural-philosophy",
+      "chapter": 2
+    },
+    {
+      "supports": "Animals, vegetables, minerals and elements each perceive in their own way",
+      "citation": "Grounds of Natural Philosophy, Part XI",
+      "text": "grounds-of-natural-philosophy",
+      "chapter": 12
+    },
+    {
+      "supports": "Perception ‘patterns out’ its object",
+      "citation": "Philosophical Letters, section I, letter 4",
+      "text": "philosophical-letters",
+      "chapter": 2
+    },
+    {
+      "supports": "Telescopes and other glasses mislead, and reason must judge",
+      "citation": "The Blazing World, the Empress’s reply to the Bear-men",
+      "text": "the-blazing-world",
+      "chapter": 1
+    }
   ]
 }
