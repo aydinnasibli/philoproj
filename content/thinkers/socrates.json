@@ -189,5 +189,39 @@
       "citation": "Aristotle, Metaphysics, Book XIII, chapter 4, translated by W. D. Ross",
       "url": "http://classics.mit.edu/Aristotle/metaphysics.13.xiii.html"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He wrote nothing. Four short dialogues by Plato follow his last weeks, and they are best read in this order.",
+    "books": [
+      {
+        "text": "euthyphro",
+        "chapter": 2,
+        "open": "the Euthyphro",
+        "why": "On his way to court he meets a man who is sure that he knows what piety is. By the end neither of them does. You see here how Socrates got into trouble."
+      },
+      {
+        "text": "apology",
+        "chapter": 2,
+        "open": "the Apology",
+        "why": "His speech at the trial. He could have said sorry. Instead he tells the jury that he has done the city a favour."
+      },
+      {
+        "text": "crito",
+        "chapter": 2,
+        "open": "the Crito",
+        "why": "A friend has arranged the escape, and the door is as good as open. Socrates asks if it would be right to go."
+      },
+      {
+        "text": "phaedo",
+        "chapter": 3,
+        "open": "the Phaedo",
+        "why": "His last day. The arguments about the soul are hard, but the beginning and the end are as good as anything in literature."
+      }
+    ],
+    "quick": {
+      "text": "phaedo",
+      "chapter": 6,
+      "what": "Read the last pages of the Phaedo, where he drinks the poison."
+    }
+  }
 }

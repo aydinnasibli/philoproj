@@ -1,0 +1,186 @@
+{
+  "slug": "mind-and-body",
+  "title": "Are you more than your body?",
+  "topic": "Mind and body",
+  "status": "published",
+  "position": 17,
+  "summary": "Avicenna imagined a man floating in the dark who still knows that he exists. Lucretius said that the mind is a part of the body like any other. Hobbes and Descartes argue about machines that think.",
+  "sides": [
+    {
+      "thinker": "avicenna",
+      "answer": "Yes. You would know yourself without it."
+    },
+    {
+      "thinker": "lucretius",
+      "answer": "No. The mind is part of it."
+    }
+  ],
+  "opening": [
+    "You decide to lift your arm, and it goes up. Nothing could be more ordinary. Now try to say how it happened. A thought has no weight and no size, and nobody has ever seen one. The arm weighs a few kilos.",
+    "If the mind is a thing of its own, how does it get a grip on the body? And if there is only the body, how can a lump of matter miss somebody, or do sums? The question has become pressing again now that we build machines which answer us."
+  ],
+  "stands": [
+    {
+      "answer": "Yes. The mind is a thing of its own",
+      "thinkers": [
+        "plato",
+        "avicenna",
+        "descartes"
+      ]
+    },
+    {
+      "answer": "They are two, and only God keeps them together",
+      "thinkers": [
+        "malebranche",
+        "leibniz"
+      ]
+    },
+    {
+      "answer": "They are one thing, seen from two sides",
+      "thinkers": [
+        "spinoza"
+      ]
+    },
+    {
+      "answer": "No. Thinking is something that matter does",
+      "thinkers": [
+        "lucretius",
+        "hobbes",
+        "margaret-cavendish"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Could you exist without a body?",
+      "voices": [
+        {
+          "thinker": "avicenna",
+          "answer": "You could know yourself without one",
+          "text": "Imagine that you were created a moment ago, fully grown, floating in empty air. Your eyes are covered and your fingers don’t touch each other. You see, hear and feel nothing. You don’t even know that you have a body. Yet you would be sure that you exist. So this “you”, he says, is something else.",
+          "source": {
+            "label": "The Healing, On the Soul, Book I. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "lucretius",
+          "answer": "No. The mind is a part like the others",
+          "text": "A child’s mind is as unsteady as its legs. Wine makes the tongue and the thoughts trip at the same time. In old age both wear out. A thing that is born, falls ill and gets drunk with the body is made of the same stuff, very fine and quick, and it ends when the body does.",
+          "quote": "nature of mind And even of soul is found to be, as 'twere, A part of man",
+          "source": {
+            "label": "On the Nature of Things, Book III",
+            "text": "on-the-nature-of-things",
+            "chapter": 4
+          }
+        }
+      ]
+    },
+    {
+      "question": "How does a thought move your arm?",
+      "voices": [
+        {
+          "thinker": "malebranche",
+          "answer": "It doesn’t. God does",
+          "text": "You will your arm to rise, but you have no idea which nerves and muscles to use. How could you be the one who moves it? A true cause must bring about its effect without fail, and only God’s will does that. Your wish is only the occasion for him to act.",
+          "source": {
+            "label": "The Search after Truth, Book VI. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "margaret-cavendish",
+          "answer": "It is body, moving itself",
+          "text": "Descartes had put the soul’s seat in a small gland in the middle of the brain. She made fun of the idea. Why look for a driver? Matter moves itself, and the finest part of it thinks. It is mixed into the whole of you, down to the fingertips.",
+          "quote": "there sit like a Spider in a Cobweb",
+          "source": {
+            "label": "Philosophical Letters, Section I",
+            "text": "philosophical-letters",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Are they two things or one?",
+      "voices": [
+        {
+          "thinker": "spinoza",
+          "answer": "One, described in two ways",
+          "text": "There is one event, he says, and you can tell it as a story of thoughts or as a story of bodies. The two stories never cross, so a thought does not push a muscle. And we should not say what bodies can’t do on their own. Nobody has found out yet.",
+          "quote": "mind and body are one and the same thing, conceived first under the attribute of thought, secondly, under the attribute of extension",
+          "source": {
+            "label": "Ethics, Part III, Proposition 2",
+            "text": "ethics",
+            "chapter": 5
+          }
+        },
+        {
+          "thinker": "leibniz",
+          "answer": "Two, set to the same time",
+          "text": "Think of two clocks that always agree. Someone may have joined them, or may keep correcting them. Or they were both made so well at the start that they never drift apart. That is how God made souls and bodies. Neither ever touches the other.",
+          "source": {
+            "label": "His explanation of the “New System” (1696). Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "Could a machine think?",
+      "voices": [
+        {
+          "thinker": "hobbes",
+          "answer": "Why not? Thinking is adding up",
+          "text": "When you reason, you do with words what you do with numbers. Add two names and you have a statement. Add two statements and you have a conclusion. That is something matter in motion can do. He wrote this in 1651, and people who study minds and computers still quote it.",
+          "quote": "Reason, in this sense, is nothing but Reckoning",
+          "source": {
+            "label": "Leviathan, Chapter V",
+            "text": "leviathan",
+            "chapter": 6
+          }
+        },
+        {
+          "thinker": "descartes",
+          "answer": "No. Talk to it and you will see",
+          "text": "A machine could be built to cry out when you touch it. It might do some things better than we do. But it could never answer sensibly to whatever anyone said to it, as even the dullest person can. He called this a certain test. He was writing in 1637.",
+          "quote": "they could never use words or other signs arranged in such a manner as is competent to us in order to declare our thoughts to others",
+          "source": {
+            "label": "Discourse on the Method, Part V",
+            "text": "discourse-on-the-method",
+            "chapter": 6
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "the-self",
+      "why": "Is there a “you” at all?"
+    },
+    {
+      "question": "death",
+      "why": "Does anything outlast the body?"
+    },
+    {
+      "question": "free-will",
+      "why": "If I am a body, do I choose?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Dualism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dualism/"
+    },
+    {
+      "citation": "“Mental Causation”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mental-causation/"
+    },
+    {
+      "citation": "“The Computational Theory of Mind”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/computational-mind/"
+    },
+    {
+      "citation": "“Occasionalism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/occasionalism/"
+    }
+  ]
+}

@@ -201,5 +201,33 @@
       "text": "world-as-will-and-idea",
       "chapter": 17
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He is one of the clearest writers in philosophy, and one of the gloomiest. The essays come first.",
+    "books": [
+      {
+        "text": "studies-in-pessimism",
+        "chapter": 2,
+        "open": "“On the Sufferings of the World”",
+        "why": "The mood of all his work in one essay, with a good deal of dark humour. Be warned that the same volume contains “Of Women”, which is as bad as its reputation."
+      },
+      {
+        "text": "wisdom-of-life",
+        "chapter": 2,
+        "open": "Chapter I",
+        "why": "What makes people happy: what they are, what they have, or what others think of them? Practical advice from a man who did not believe in happiness."
+      },
+      {
+        "text": "world-as-will-and-idea",
+        "chapter": 3,
+        "open": "the First Book",
+        "why": "His main work. It starts with the sentence “The world is my idea” and spends four books on what that means. He expected you to read Kant first."
+      }
+    ],
+    "quick": {
+      "text": "studies-in-pessimism",
+      "chapter": 10,
+      "what": "Read “A Few Parables”, and look for the porcupines on a cold day."
+    }
+  }
 }

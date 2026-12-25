@@ -1,0 +1,191 @@
+{
+  "slug": "right-and-wrong",
+  "title": "What makes an action right?",
+  "topic": "Right and wrong",
+  "status": "published",
+  "position": 12,
+  "summary": "Mill looked at what an action leads to. Kant looked at the reason behind it. Confucius, Aristotle, Hume, Nietzsche, Plato and Hobbes on rules, feelings and being good when nobody is looking.",
+  "sides": [
+    {
+      "thinker": "kant",
+      "answer": "The principle you act on."
+    },
+    {
+      "thinker": "mill",
+      "answer": "The good it does."
+    }
+  ],
+  "opening": [
+    "A shopkeeper gives a child the right change. He is honest because cheats get found out and lose their customers. Next door another shopkeeper does the same thing, because it is the honest thing to do. Did they do equally well?",
+    "If results are what counts, they did. If reasons count, only one of them did something good. Kant used this example himself. A great deal in ethics turns on which way you answer, and a third group says that both sides are looking in the wrong place."
+  ],
+  "stands": [
+    {
+      "answer": "What it leads to",
+      "thinkers": [
+        "mozi",
+        "bentham",
+        "mill"
+      ]
+    },
+    {
+      "answer": "The principle behind it",
+      "thinkers": [
+        "kant"
+      ]
+    },
+    {
+      "answer": "Whether a good person would do it",
+      "thinkers": [
+        "confucius",
+        "mencius",
+        "aristotle"
+      ]
+    },
+    {
+      "answer": "What we feel when we look at it",
+      "thinkers": [
+        "hume",
+        "adam-smith"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Do results count, or intentions?",
+      "voices": [
+        {
+          "thinker": "kant",
+          "answer": "The intention. Results are partly luck",
+          "text": "Someone tries with everything they have to help you, and it fails. The effort was still good. Cleverness and courage can serve a crime, and even happiness can make people arrogant. Only the will to do what is right is good whatever happens.",
+          "quote": "A good will is good not because of what it performs or effects",
+          "source": {
+            "label": "Fundamental Principles of the Metaphysic of Morals, First Section",
+            "text": "groundwork",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "mill",
+          "answer": "The results, for everyone affected",
+          "text": "Morality has to be for something, and what people want in the end is to be happy. So an action is right as far as it makes for happiness, counting everyone. Whoever saves a drowning person does right, even if they were hoping to be paid. The motive tells you about the person.",
+          "quote": "actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness",
+          "source": {
+            "label": "Utilitarianism, Chapter II",
+            "text": "utilitarianism",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is there one rule for every case?",
+      "voices": [
+        {
+          "thinker": "confucius",
+          "answer": "There is one word: reciprocity",
+          "text": "A pupil asked him for a single word to live by. He gave him a word that means putting yourself in the other person’s place. You already know what it is like to be on the receiving end, so start there.",
+          "quote": "What you do not want done to yourself, do not do to others.",
+          "source": {
+            "label": "Analects, Book XV",
+            "text": "confucian-analects",
+            "chapter": 15
+          }
+        },
+        {
+          "thinker": "aristotle",
+          "answer": "No. You have to look and judge",
+          "text": "Doctors and ship captains learn general rules, and then the patient or the weather in front of them is different. Ethics is like that too. You learn to do the right thing, at the right time and in the right way, by practice and with good examples to follow.",
+          "quote": "it must be left in each instance to the individual agents to look to the exigencies of the particular case",
+          "source": {
+            "label": "Nicomachean Ethics, Book II",
+            "text": "nicomachean-ethics",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "Where do right and wrong come from?",
+      "voices": [
+        {
+          "thinker": "hume",
+          "answer": "From feelings that we share",
+          "text": "Look at a murder and list all the facts. You won’t find one called “wrong”. You find it when you turn to yourself and notice how you feel about it. Reason can tell you how to get what you want. It can’t make you care.",
+          "quote": "Morality, therefore, is more properly felt than judged of",
+          "source": {
+            "label": "A Treatise of Human Nature, Book III",
+            "text": "treatise-of-human-nature",
+            "chapter": 73
+          }
+        },
+        {
+          "thinker": "nietzsche",
+          "answer": "From people, and they had their reasons",
+          "text": "“Good” once meant strong, noble, high-born. Then those at the bottom turned it round, he says: the strong were now evil, and to be meek was good. He thought that Europe still lived by this second version and had forgotten that anybody made it.",
+          "quote": "The revolt of the slaves in morals begins",
+          "source": {
+            "label": "On the Genealogy of Morality, First Essay",
+            "text": "genealogy-of-morals",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Why be good if nobody is looking?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Because doing wrong makes you sick",
+          "text": "In the Republic a shepherd finds a ring that makes him invisible, and he uses it to take a kingdom. Would you do any different? Socrates answers that such a man has won nothing. In an unjust soul the wrong part is in charge, and that is like an illness.",
+          "quote": "virtue is the health and beauty and well-being of the soul",
+          "source": {
+            "label": "Republic, Book IV",
+            "text": "republic",
+            "chapter": 15
+          }
+        },
+        {
+          "thinker": "hobbes",
+          "answer": "Because you can’t count on that",
+          "text": "He gives the case to a fool, who says that breaking a promise is sensible whenever it pays. The fool forgets that he needs other people to stay alive. They may miss it once. He can’t plan his life on their mistakes, and when they notice he is on his own.",
+          "quote": "if he be left, or cast out of Society, he perisheth",
+          "source": {
+            "label": "Leviathan, Chapter XV",
+            "text": "leviathan",
+            "chapter": 16
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "lying",
+      "why": "A hard case: is it ever right to lie?"
+    },
+    {
+      "question": "human-nature",
+      "why": "Are we good to begin with?"
+    },
+    {
+      "question": "care-for-others",
+      "why": "Whose happiness counts?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Consequentialism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/consequentialism/"
+    },
+    {
+      "citation": "“Deontological Ethics”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-deontological/"
+    },
+    {
+      "citation": "“Virtue Ethics”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "death",
+  "title": "Should we be afraid of death?",
+  "topic": "Death",
+  "status": "published",
+  "position": 11,
+  "summary": "Epicurus said that death is nothing to us. Pascal said that only a fool can be calm about it. Plato, Lucretius, Montaigne, Spinoza, Zhuangzi and Augustine on dying and on losing someone.",
+  "sides": [
+    {
+      "thinker": "epicurus",
+      "answer": "No. When it comes, you are gone."
+    },
+    {
+      "thinker": "pascal",
+      "answer": "Yes. Everything depends on what follows."
+    }
+  ],
+  "opening": [
+    "You were not there for the Trojan War, and it has never troubled you. After you die there will be centuries that you are not there for either. Why should the second gap be worse than the first?",
+    "Most people feel that it is worse, and have trouble saying why. It may be the pain, or not knowing what follows, or the things left undone. Philosophers have tried to talk us out of the fear, and some have said that we ought to be more afraid than we are."
+  ],
+  "stands": [
+    {
+      "answer": "No. You won’t be there to mind it",
+      "thinkers": [
+        "epicurus",
+        "lucretius"
+      ]
+    },
+    {
+      "answer": "No. The soul goes on",
+      "thinkers": [
+        "plato",
+        "avicenna"
+      ]
+    },
+    {
+      "answer": "No. It is a change like any other in nature",
+      "thinkers": [
+        "zhuangzi",
+        "epictetus",
+        "marcus-aurelius"
+      ]
+    },
+    {
+      "answer": "Don’t look away from it",
+      "thinkers": [
+        "seneca",
+        "montaigne",
+        "pascal",
+        "heidegger"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Is there anything to fear?",
+      "voices": [
+        {
+          "thinker": "epicurus",
+          "answer": "No. You and death never meet",
+          "text": "Good and bad are things we feel, and the dead feel nothing. While you are here, death isn’t. When it is here, you aren’t. If it won’t hurt when it comes, he says, it is silly to let it hurt now.",
+          "quote": "when we are, death is not come, and, when death is come, we are not",
+          "source": {
+            "label": "Letter to Menoeceus",
+            "text": "letter-to-menoeceus",
+            "chapter": 1
+          }
+        },
+        {
+          "thinker": "pascal",
+          "answer": "Yes, so stop looking away",
+          "text": "We sit in a row and watch the others being led off, and we talk about something else. Either there is an eternity after this or there is nothing. How you ought to live depends on which it is. He could not understand people who never tried to find out.",
+          "quote": "Let us imagine a number of men in chains, and all condemned to death",
+          "source": {
+            "label": "Pensées, Section III",
+            "text": "pensees",
+            "chapter": 5
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does any part of you go on?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Yes. The soul can’t die",
+          "text": "The Phaedo is set on the day Socrates drinks the poison. He spends his last hours arguing that the soul brings life to whatever it enters, so it can no more let in death than fire can let in cold. His friends are not all sure that he has proved it. He is calm anyway.",
+          "quote": "beyond question, the soul is immortal and imperishable, and our souls will truly exist in another world!",
+          "source": {
+            "label": "Phaedo",
+            "text": "phaedo",
+            "chapter": 6
+          }
+        },
+        {
+          "thinker": "lucretius",
+          "answer": "No. The mind goes out with the body",
+          "text": "The mind grows up with the body, gets drunk with it, falls ill with it and grows old with it. So it ends with it too. He thought this was good news, because it leaves nobody behind to be punished.",
+          "quote": "Therefore death to us Is nothing, nor concerns us in the least",
+          "source": {
+            "label": "On the Nature of Things, Book III",
+            "text": "on-the-nature-of-things",
+            "chapter": 4
+          }
+        }
+      ]
+    },
+    {
+      "question": "Should you keep it in mind?",
+      "voices": [
+        {
+          "thinker": "montaigne",
+          "answer": "Yes. Think of it until it is ordinary",
+          "text": "Strange things scare us, so make death familiar. Think of it when a horse stumbles or a tile falls. Someone who is ready to go can’t be threatened. Years later he was less sure of this, and noted that farmers who never think about death die just as well.",
+          "quote": "he who has learned to die has unlearned to serve",
+          "source": {
+            "label": "Essays, Book I, “That to Study Philosophy Is to Learn to Die”",
+            "text": "montaigne-essays",
+            "chapter": 19
+          }
+        },
+        {
+          "thinker": "spinoza",
+          "answer": "No. Think about living",
+          "text": "A person ruled by fear does good things in order to escape bad ones. A free person goes straight for the good. So the thought of death has very little to do in their mind.",
+          "quote": "A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.",
+          "source": {
+            "label": "Ethics, Part IV, Proposition 67",
+            "text": "ethics",
+            "chapter": 8
+          }
+        }
+      ]
+    },
+    {
+      "question": "What about the people we lose?",
+      "voices": [
+        {
+          "thinker": "zhuangzi",
+          "answer": "They have changed, as the seasons do",
+          "text": "When his wife died, a friend found him drumming on a bowl and singing. The friend was shocked. Zhuangzi said that he had grieved at first. Then he saw that she had come out of the changing of things and had now gone back into it.",
+          "quote": "passing from one phase to another like the sequence of spring, summer, autumn, and winter",
+          "source": {
+            "label": "Zhuangzi, Chapter XVIII",
+            "text": "zhuangzi",
+            "chapter": 19
+          }
+        },
+        {
+          "thinker": "augustine",
+          "answer": "It darkens everything",
+          "text": "When he was young, a close friend died of a fever. His home town became unbearable, because the friend was in none of the places where he used to be. Looking back, he thought that he had loved a mortal man as if he would never die. He does not make the grief sound any smaller.",
+          "quote": "whatever I beheld was death",
+          "source": {
+            "label": "Confessions, Book IV",
+            "text": "confessions",
+            "chapter": 4
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "the-self",
+      "why": "What is it that ends?"
+    },
+    {
+      "question": "good-life",
+      "why": "If life is short, what is worth doing?"
+    },
+    {
+      "question": "mind-and-body",
+      "why": "Could the mind do without the body?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Death”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/death/"
+    },
+    {
+      "citation": "“Afterlife”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/afterlife/"
+    },
+    {
+      "citation": "“Epicurus”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/"
+    }
+  ]
+}

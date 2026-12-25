@@ -128,5 +128,33 @@
       "excerpt": "Son, to make you know the true state of Salomon's House, I will keep this order. First, I will set forth unto you the end of our foundation. Secondly, the preparations and instruments we have for our works. Thirdly, the several employments and functions whereto our fellows are assigned. And fourthly, the ordinances and rites which we observe. The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible.",
       "text": "new-atlantis"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Read him in small amounts. He thought that some books should only be tasted.",
+    "books": [
+      {
+        "text": "bacon-essays",
+        "chapter": 50,
+        "open": "“Of Studies”",
+        "why": "Two pages on what reading is good for. If you like the way he packs a sentence, there are fifty-eight more essays, on revenge, gardens, envy, travel and love."
+      },
+      {
+        "text": "new-atlantis",
+        "chapter": 2,
+        "open": "the story",
+        "why": "Sailors find an island where the most honoured people are scientists. He imagined a research institute decades before there was one. He never finished it."
+      },
+      {
+        "text": "novum-organum",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "How should we study nature, and what gets in our way? He names four kinds of illusion, which he calls idols. Numbered paragraphs, easy to dip into."
+      }
+    ],
+    "quick": {
+      "text": "bacon-essays",
+      "chapter": 50,
+      "what": "Read “Of Studies”. It takes about three minutes."
+    }
+  }
 }

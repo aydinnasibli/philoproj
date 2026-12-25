@@ -278,5 +278,33 @@
       "citation": "William Bristow, ‘Enlightenment’, Stanford Encyclopedia of Philosophy, introduction",
       "url": "https://plato.stanford.edu/entries/enlightenment/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Nobody finds him easy. Begin with the short book on ethics, and leave the big one until you want it.",
+    "books": [
+      {
+        "text": "groundwork",
+        "chapter": 2,
+        "open": "the First Section",
+        "why": "A shopkeeper, a promise, a person in despair: he starts from examples that anybody can follow and looks for the principle behind them. The whole book is short."
+      },
+      {
+        "text": "prolegomena",
+        "chapter": 1,
+        "open": "the Introduction",
+        "why": "He wrote this because readers had found the first Critique too long and too hard. It gives the same main argument in a fraction of the pages."
+      },
+      {
+        "text": "critique-of-pure-reason",
+        "chapter": 2,
+        "open": "the Preface of 1787",
+        "why": "The book that changed philosophy. This second preface explains what he is trying to do, and compares it with what Copernicus did."
+      }
+    ],
+    "quick": {
+      "text": "groundwork",
+      "chapter": 2,
+      "what": "Read the first page of the First Section, on why only a good will is good without conditions."
+    }
+  }
 }

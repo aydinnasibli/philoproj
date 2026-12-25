@@ -1,0 +1,191 @@
+{
+  "slug": "women-and-men",
+  "title": "Are women and men equal by nature?",
+  "topic": "Women and men",
+  "status": "published",
+  "position": 13,
+  "summary": "Rousseau said that women were made to please men. Wollstonecraft answered him. Plato, Aristotle, Mary Astell, Mill, Condorcet and Kant on ruling, marriage and the vote.",
+  "sides": [
+    {
+      "thinker": "wollstonecraft",
+      "answer": "Yes. Upbringing makes the difference."
+    },
+    {
+      "thinker": "rousseau",
+      "answer": "No. Each was made for a different life."
+    }
+  ],
+  "opening": [
+    "For most of history very few women could study, vote, own property once they were married or choose their work. People who defended this seldom called it unfair. They said that it was natural.",
+    "That is a claim, and it can be tested. If you teach one group and not the other, then point to the difference and call it nature, what have you shown? Women asked this question for centuries before many men took it up. The philosophers on this page did not all come out well."
+  ],
+  "stands": [
+    {
+      "answer": "Yes. Education and custom made the gap",
+      "thinkers": [
+        "christine-de-pizan",
+        "sor-juana",
+        "mary-astell",
+        "condorcet",
+        "wollstonecraft",
+        "harriet-taylor-mill",
+        "mill",
+        "de-beauvoir"
+      ]
+    },
+    {
+      "answer": "The same gifts, but men have more of them",
+      "thinkers": [
+        "plato"
+      ]
+    },
+    {
+      "answer": "No. They are different by nature",
+      "thinkers": [
+        "aristotle",
+        "rousseau",
+        "kant",
+        "schopenhauer"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Is it nature or upbringing?",
+      "voices": [
+        {
+          "thinker": "rousseau",
+          "answer": "Nature. They are meant to be different",
+          "text": "He wrote a famous book on raising a free child, and the child was a boy. The girl, Sophie, comes in the last part, and she is raised to be his wife. A woman should be weak and passive, he says, and made to please a man.",
+          "quote": "A perfect man and a perfect woman should no more be alike in mind than in face",
+          "source": {
+            "label": "Emile, Book V",
+            "text": "emile",
+            "chapter": 24
+          }
+        },
+        {
+          "thinker": "wollstonecraft",
+          "answer": "Upbringing. You taught them to be weak",
+          "text": "Girls learn from the cradle that looks are what matter, and then they are blamed for being shallow. Soldiers, she says, are just as fond of dress and flirting, because they were sent into the world without an education too. Rousseau feared that educated women would lose their power over men. She answered him.",
+          "quote": "I do not wish them to have power over men; but over themselves.",
+          "source": {
+            "label": "A Vindication of the Rights of Woman, Chapter 4",
+            "text": "vindication-of-the-rights-of-woman",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Should women govern?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Yes, the ones who are able",
+          "text": "Nobody asks if a bald man can make shoes. So why ask if a woman can rule? What matters is whether she has the ability, and some women do. They should have the same schooling as the men and share the work of ruling. He still thought that men on the whole would do everything better.",
+          "quote": "the gifts of nature are alike diffused in both",
+          "source": {
+            "label": "Republic, Book V",
+            "text": "republic",
+            "chapter": 16
+          }
+        },
+        {
+          "thinker": "aristotle",
+          "answer": "No. Ruling belongs to men",
+          "text": "He had studied with Plato for about twenty years and rejected this. A woman can reason, he says, but her reason lacks authority. He gives no evidence for it. For two thousand years people quoted him as if he had.",
+          "quote": "the male is by nature superior to the female",
+          "source": {
+            "label": "Politics, Book I",
+            "text": "politics",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "If marriage is unfair, what should be done?",
+      "voices": [
+        {
+          "thinker": "mary-astell",
+          "answer": "Look very hard before you say yes",
+          "text": "In 1700 a wife had almost no rights of her own. Astell, who never married, did not tell wives to rebel. She told single women to see marriage for what it was: choosing a master for life. And she asked the men who loved to talk of liberty why it stopped at their own front door.",
+          "quote": "how is it that all Women are born Slaves?",
+          "source": {
+            "label": "Reflections upon Marriage, the text added in 1706",
+            "text": "reflections-upon-marriage",
+            "chapter": 4
+          }
+        },
+        {
+          "thinker": "mill",
+          "answer": "Change the law",
+          "text": "When he married Harriet Taylor in 1851 he wrote a statement giving up the powers that the law gave him over her. Later he argued that every wife should have the same rights as her husband. A home where one commands and the other obeys, he said, is a school for tyrants.",
+          "quote": "There remain no legal slaves, except the mistress of every house.",
+          "source": {
+            "label": "The Subjection of Women, Chapter IV",
+            "text": "subjection-of-women",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Should women vote?",
+      "voices": [
+        {
+          "thinker": "condorcet",
+          "answer": "Yes. Rights belong to everyone or to no one",
+          "text": "He wrote this in 1790, a year after the French Revolution began. People have rights because they can reason and tell right from wrong, and women can do both. You say that pregnancy gets in the way? Nobody takes the vote from men who get gout every winter.",
+          "quote": "Either no individual of the human species has any true rights, or all have the same",
+          "source": {
+            "label": "On the Admission of Women to the Rights of Citizenship",
+            "text": "on-the-admission-of-women",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "kant",
+          "answer": "No. A voter must depend on nobody",
+          "text": "Only people who support themselves should vote, he says. That leaves out servants, apprentices, children and “all women”. He adds that everyone must be able to work their way up to being a full citizen, and does not explain how a woman could.",
+          "source": {
+            "label": "The Metaphysics of Morals, Doctrine of Right, section 46. Not in the library yet."
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "human-nature",
+      "why": "What else do we call natural?"
+    },
+    {
+      "question": "unjust-laws",
+      "why": "What do you do about a law like this?"
+    },
+    {
+      "question": "property",
+      "why": "Could a wife own anything?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Mary Wollstonecraft”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    },
+    {
+      "citation": "“Mary Astell”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/astell/"
+    },
+    {
+      "citation": "“Feminist Philosophy”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+    },
+    {
+      "citation": "“Equality”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/equality/"
+    }
+  ]
+}

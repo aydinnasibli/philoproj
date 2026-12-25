@@ -121,5 +121,27 @@
       "text": "discourses",
       "chapter": 2
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He was born a slave and never wrote a line. A student took these notes.",
+    "books": [
+      {
+        "text": "enchiridion",
+        "chapter": 1,
+        "open": "the Handbook",
+        "why": "A little book to carry with you. It starts with the one distinction that matters to him: some things are up to us and others aren’t."
+      },
+      {
+        "text": "discourses",
+        "chapter": 2,
+        "open": "the Discourses",
+        "why": "The lessons themselves. Here you get his jokes, his impatience and the students’ questions. This is a selection."
+      }
+    ],
+    "quick": {
+      "text": "enchiridion",
+      "chapter": 1,
+      "what": "Read the first section of the Handbook. The rest of it follows from there."
+    }
+  }
 }

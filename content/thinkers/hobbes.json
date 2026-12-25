@@ -173,5 +173,27 @@
       "text": "leviathan",
       "chapter": 50
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "His spelling is from 1651, and you get used to it within a page.",
+    "books": [
+      {
+        "text": "leviathan",
+        "chapter": 14,
+        "open": "Chapter XIII",
+        "why": "What would life be like with nobody in charge? A few pages, and the most famous line he ever wrote is in them. Read on to Chapter XVIII to see how we get out."
+      },
+      {
+        "text": "de-cive",
+        "chapter": 2,
+        "open": "Chapter I",
+        "why": "The same theory in an earlier and shorter book. It is useful if you want his politics without the hundreds of pages on religion."
+      }
+    ],
+    "quick": {
+      "text": "leviathan",
+      "chapter": 1,
+      "what": "Read the Introduction, where he describes the state as an artificial man."
+    }
+  }
 }

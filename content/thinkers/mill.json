@@ -188,5 +188,33 @@
       "text": "system-of-logic",
       "chapter": 17
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "All of his short books can be read without any preparation. Begin with the famous one.",
+    "books": [
+      {
+        "text": "on-liberty",
+        "chapter": 1,
+        "open": "Chapter I",
+        "why": "When may society stop you from doing what you want? He gives one principle and defends it for the rest of the book. The part on free speech, Chapter II, is the best known."
+      },
+      {
+        "text": "utilitarianism",
+        "chapter": 2,
+        "open": "Chapter II",
+        "why": "What makes an action right? He explains the greatest happiness principle and answers the objections one after another."
+      },
+      {
+        "text": "subjection-of-women",
+        "chapter": 1,
+        "open": "Chapter I",
+        "why": "He argues that the law had made wives into servants, and that nobody could say what women are like until they had been free. It was a brave book in 1869."
+      }
+    ],
+    "quick": {
+      "text": "autobiography",
+      "chapter": 5,
+      "what": "Read how, at twenty, he asked himself if reaching all his goals would make him happy, and heard the answer no."
+    }
+  }
 }

@@ -1,0 +1,178 @@
+{
+  "slug": "lying",
+  "title": "Is it ever right to lie?",
+  "topic": "Lying",
+  "status": "published",
+  "position": 15,
+  "summary": "Kant said never, not even to a murderer at the door. Mill allowed exceptions. Cicero and Machiavelli, Plato and Augustine, Montaigne and Nietzsche on promises, kind lies and the truth.",
+  "sides": [
+    {
+      "thinker": "kant",
+      "answer": "Never. Not even to a murderer."
+    },
+    {
+      "thinker": "mill",
+      "answer": "Sometimes, to prevent great harm."
+    }
+  ],
+  "opening": [
+    "A friend is hiding in your house. A man who wants to kill him knocks at the door and asks if he is there. You could say no. Most people would, without thinking about it for long.",
+    "Kant was asked about this very case, and he answered that you must not lie. Almost everybody since has felt that something went wrong there. It is harder to say what, because once you allow one good lie you need to know where to stop."
+  ],
+  "stands": [
+    {
+      "answer": "Never",
+      "thinkers": [
+        "augustine",
+        "aquinas",
+        "kant"
+      ]
+    },
+    {
+      "answer": "Only when the truth would do great harm",
+      "thinkers": [
+        "grotius",
+        "mill"
+      ]
+    },
+    {
+      "answer": "Those who rule sometimes must",
+      "thinkers": [
+        "plato",
+        "machiavelli"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "May I lie to a murderer?",
+      "voices": [
+        {
+          "thinker": "kant",
+          "answer": "No. The truth is owed to everyone",
+          "text": "If you lie, you answer for what follows. Suppose that your friend has slipped out, and your lie sends the killer into his path. And if anyone may lie when they think it best, nobody’s word is worth anything. You may refuse to answer, but whatever you do say must be true.",
+          "source": {
+            "label": "“On a Supposed Right to Lie from Philanthropy” (1797). Not in the library yet."
+          }
+        },
+        {
+          "thinker": "mill",
+          "answer": "Yes. That is what exceptions are for",
+          "text": "He took lying very seriously. Every lie weakens the trust that people live by. But that is the reason for the rule, so when keeping it would cost a life, the reason is gone. The exception has to be clear and rare, he says, and you should know where it ends.",
+          "quote": "even this rule, sacred as it is, admits of possible exceptions, is acknowledged by all moralists",
+          "source": {
+            "label": "Utilitarianism, Chapter II",
+            "text": "utilitarianism",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Must a leader keep their word?",
+      "voices": [
+        {
+          "thinker": "cicero",
+          "answer": "Yes, even to an enemy",
+          "text": "There are two ways to do wrong, he says: force, like the lion, and fraud, like the fox. Neither is fit for a human being, and fraud is worse. He praises Regulus, who swore to his captors in Carthage that he would come back, and went back, though he expected to be tortured to death.",
+          "quote": "both are wholly unworthy of man, but fraud is the more contemptible",
+          "source": {
+            "label": "On Duties, Book I",
+            "text": "on-duties",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "machiavelli",
+          "answer": "No. Learn from the fox",
+          "text": "He knew his Cicero and turned the line around. A ruler needs both animals: the lion to frighten wolves, and the fox to see the traps. Other people won’t keep faith with him. So he can’t always keep it with them, though he should look as if he does.",
+          "quote": "it is necessary to be a fox to discover the snares and a lion to terrify the wolves",
+          "source": {
+            "label": "The Prince, Chapter XVIII",
+            "text": "the-prince",
+            "chapter": 19
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can a lie do someone good?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Yes, like medicine. Leave it to the doctor",
+          "text": "Drugs can heal or kill, so not everybody should hand them out. In his ideal city only the rulers may lie, and only for the good of the city. They tell the citizens that the god mixed gold, silver or iron into them at birth, so that everyone accepts their place.",
+          "quote": "useful only as a medicine to men",
+          "source": {
+            "label": "Republic, Book III",
+            "text": "republic",
+            "chapter": 13
+          }
+        },
+        {
+          "thinker": "augustine",
+          "answer": "No. Keep silent if you have to",
+          "text": "He tells of a bishop called Firmus, who hid a man that the emperor’s officers were looking for. Firmus said that he could neither lie nor betray him, and torture did not change his answer. The emperor was so impressed that he pardoned the man. Kind lies are smaller sins, Augustine says, but they are sins.",
+          "source": {
+            "label": "On Lying. Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "What is so bad about a lie?",
+      "voices": [
+        {
+          "thinker": "montaigne",
+          "answer": "Our word is all that ties us together",
+          "text": "We can’t see into each other’s heads. Words are the only way across, so a liar cuts the one rope we have. He thought it odd that children are punished for small innocent faults while lying is left to grow.",
+          "quote": "We are not men, nor have other tie upon one another, but by our word.",
+          "source": {
+            "label": "Essays, Book I, “Of Liars”",
+            "text": "montaigne-essays",
+            "chapter": 9
+          }
+        },
+        {
+          "thinker": "nietzsche",
+          "answer": "Less than you think. We live on errors",
+          "text": "Nature has no two things exactly alike, but we count them as if it did. We need such fictions to get through the day. So he asks a question that he thought nobody had dared to ask: why do we want the truth at all? Why not rather untruth?",
+          "quote": "The falseness of an opinion is not for us any objection to it",
+          "source": {
+            "label": "Beyond Good and Evil, Chapter I",
+            "text": "beyond-good-and-evil",
+            "chapter": 2
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "right-and-wrong",
+      "why": "Do results count, or principles?"
+    },
+    {
+      "question": "unjust-laws",
+      "why": "When may you break a rule?"
+    },
+    {
+      "question": "care-for-others",
+      "why": "Do you owe a stranger the truth?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“The Definition of Lying and Deception”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/lying-definition/"
+    },
+    {
+      "citation": "“Kant’s Moral Philosophy”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+      "citation": "“Niccolò Machiavelli”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    }
+  ]
+}

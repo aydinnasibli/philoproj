@@ -306,5 +306,33 @@
       "citation": "On the Soul II.1, 412a, translated by J. A. Smith",
       "url": "http://classics.mit.edu/Aristotle/soul.2.ii.html"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "His books are closer to lecture notes than to finished works. Go slowly, and skip what doesn’t speak to you.",
+    "books": [
+      {
+        "text": "nicomachean-ethics",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "What is a good life made of? He starts from what people actually say about happiness and works from there. It is his most human book. Our edition has a long introduction, so this opens at his own first page."
+      },
+      {
+        "text": "poetics",
+        "chapter": 1,
+        "open": "the Poetics",
+        "why": "Why do we enjoy watching terrible things happen on stage? A short book on tragedy that writers still use. It can be read in an evening."
+      },
+      {
+        "text": "politics",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "The Ethics continued: what kind of city lets people live well? Read it with open eyes, because Book I also contains his defence of slavery."
+      }
+    ],
+    "quick": {
+      "text": "nicomachean-ethics",
+      "chapter": 3,
+      "what": "Read the start of Book II, on how we become good by doing good things."
+    }
+  }
 }

@@ -210,5 +210,28 @@
       "text": "tusculan-disputations",
       "chapter": 10
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He wrote philosophy for busy people, in the form of talks between friends. Pick the subject that you need.",
+    "books": [
+      {
+        "text": "on-friendship-and-old-age",
+        "chapter": 4,
+        "open": "On Old Age",
+        "why": "An old man explains to two young ones why age is not as bad as they think. Warm, short and full of examples."
+      },
+      {
+        "text": "on-duties",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "A long letter to his son on how to behave: with friends, in business and in public life. He wrote it about a year before he was killed. For centuries it was one of the most read books in Europe."
+      },
+      {
+        "text": "tusculan-disputations",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "Five talks on what stands between us and happiness, starting with death. He wrote them in the year his daughter died."
+      }
+    ]
+  }
 }

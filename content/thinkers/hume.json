@@ -196,5 +196,33 @@
       "text": "enquiry-concerning-the-principles-of-morals",
       "chapter": 9
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He wanted to be read by people outside universities, and he rewrote his first book so that they would.",
+    "books": [
+      {
+        "text": "enquiry-concerning-human-understanding",
+        "chapter": 2,
+        "open": "Section II",
+        "why": "Where do our ideas come from, and why do we expect the sun to rise tomorrow? Clear, short sections that build on each other. Section IV is the heart of it."
+      },
+      {
+        "text": "dialogues-concerning-natural-religion",
+        "chapter": 3,
+        "open": "Part 2",
+        "why": "Three friends argue about whether the world shows a designer. He kept it back, and it was printed only after his death. It opens where the argument begins."
+      },
+      {
+        "text": "treatise-of-human-nature",
+        "chapter": 1,
+        "open": "the Introduction",
+        "why": "The big book of his twenties, with everything in it. It is richer than the Enquiry and much harder."
+      }
+    ],
+    "quick": {
+      "text": "treatise-of-human-nature",
+      "chapter": 36,
+      "what": "Read “Of Personal Identity”, where he looks inside himself for a self and can’t find one."
+    }
+  }
 }

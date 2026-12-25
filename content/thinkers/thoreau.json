@@ -138,5 +138,33 @@
       "text": "civil-disobedience",
       "chapter": 1
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Two short pieces show you both sides of him: the citizen and the man by the pond.",
+    "books": [
+      {
+        "text": "civil-disobedience",
+        "chapter": 1,
+        "open": "the essay",
+        "why": "He spent a night in jail for refusing to pay a tax, because of slavery and the war with Mexico. This is his explanation. Gandhi and Martin Luther King both learned from it."
+      },
+      {
+        "text": "walden",
+        "chapter": 4,
+        "open": "“Where I Lived, and What I Lived For”",
+        "why": "Why he went to live in the woods. The book really starts with a long chapter on money, and many people give up there. Start with this one and go back later."
+      },
+      {
+        "text": "maine-woods",
+        "chapter": 2,
+        "open": "“Ktaadn”",
+        "why": "He climbs a mountain in Maine and meets a nature that does not care about him. A good surprise after Walden."
+      }
+    ],
+    "quick": {
+      "text": "walden",
+      "chapter": 4,
+      "what": "Look for the paragraph that begins “I went to the woods”."
+    }
+  }
 }

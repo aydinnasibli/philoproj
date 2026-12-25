@@ -192,5 +192,33 @@
       "citation": "Justin Steinberg, ‘Spinoza’s Political Philosophy’, Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/spinoza-political/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "The Ethics is built like a geometry book. It is easier once you know what he was looking for.",
+    "books": [
+      {
+        "text": "improvement-of-the-understanding",
+        "chapter": 1,
+        "open": "the first pages",
+        "why": "He tells you, in plain words, why money, fame and pleasure had stopped being enough for him. He never finished it. The opening is all you need for now."
+      },
+      {
+        "text": "theologico-political-treatise",
+        "chapter": 1,
+        "open": "the Preface",
+        "why": "A defence of the freedom to think, and a new way of reading the Bible as a book written by people. It was published without his name, and it was banned."
+      },
+      {
+        "text": "ethics",
+        "chapter": 1,
+        "open": "Part I",
+        "why": "His life’s work, with definitions, axioms and proofs. Read the notes and appendices first, because there he speaks more freely."
+      }
+    ],
+    "quick": {
+      "text": "ethics",
+      "chapter": 2,
+      "what": "Read the Appendix to Part I, about why people think that everything was made for them."
+    }
+  }
 }

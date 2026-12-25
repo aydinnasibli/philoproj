@@ -154,5 +154,27 @@
       "text": "wealth-of-nations",
       "chapter": 52
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "People quote the second book and skip the first. He thought that they belonged together.",
+    "books": [
+      {
+        "text": "theory-of-moral-sentiments",
+        "chapter": 1,
+        "open": "Chapter I",
+        "why": "How do we feel for other people when we can’t feel what they feel? He begins with sympathy, and builds a whole account of conscience on it."
+      },
+      {
+        "text": "wealth-of-nations",
+        "chapter": 2,
+        "open": "Book I, Chapter I",
+        "why": "Ten people in a small workshop make tens of thousands of pins a day, because each does one step. It opens with that example. Read Book I and then go where your interest takes you."
+      }
+    ],
+    "quick": {
+      "text": "wealth-of-nations",
+      "chapter": 2,
+      "what": "Read the first chapter, about the pin factory."
+    }
+  }
 }

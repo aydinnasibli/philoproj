@@ -143,5 +143,28 @@
       "citation": "Principal Doctrines 33, in Diogenes Laertius, Lives of Eminent Philosophers, Book X, section 150, translated by R. D. Hicks",
       "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Most of what he wrote is lost. Two letters and one great poem will give you nearly all of it.",
+    "books": [
+      {
+        "text": "letter-to-menoeceus",
+        "chapter": 1,
+        "open": "the letter",
+        "why": "How to be happy, in a few pages: which wishes to follow, which to drop, and why death is nothing to us. It is short enough to read twice."
+      },
+      {
+        "text": "letter-to-herodotus",
+        "chapter": 1,
+        "open": "the letter",
+        "why": "His physics: atoms, empty space and worlds without number. It is dense, because he meant it as a summary for people who already knew the system."
+      },
+      {
+        "text": "on-the-nature-of-things",
+        "chapter": 1,
+        "open": "Book I",
+        "why": "The Roman poet Lucretius put the whole philosophy into verse about two hundred years later. Go to Book III if you want the part on death."
+      }
+    ]
+  }
 }

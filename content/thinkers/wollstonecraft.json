@@ -143,5 +143,28 @@
       "citation": "Sylvana Tomaselli, ‘Mary Wollstonecraft’, Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/wollstonecraft/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "She wrote fast and she was angry, and it still carries you along.",
+    "books": [
+      {
+        "text": "vindication-of-the-rights-of-woman",
+        "chapter": 2,
+        "open": "the Introduction",
+        "why": "Women are not weak by nature, she says. They have been taught to be. The introduction gives you the argument in a few pages, and Chapter 2 carries it on."
+      },
+      {
+        "text": "letters-from-sweden",
+        "chapter": 2,
+        "open": "Letter I",
+        "why": "A journey through Scandinavia with her baby daughter, written as letters to a man who was leaving her. It is her most personal book, and the best written."
+      },
+      {
+        "text": "wrongs-of-woman",
+        "chapter": 3,
+        "open": "Chapter 1",
+        "why": "A novel about a wife locked in a madhouse by her husband. She died before she could finish it, and that makes it hard to follow in places."
+      }
+    ]
+  }
 }

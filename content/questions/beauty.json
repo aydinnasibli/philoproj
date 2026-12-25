@@ -1,0 +1,183 @@
+{
+  "slug": "beauty",
+  "title": "Is beauty in the eye of the beholder?",
+  "topic": "Beauty",
+  "status": "published",
+  "position": 14,
+  "summary": "Voltaire told us to ask a toad. Plato believed in a beauty that never changes. Plotinus, Burke, Hume, Kant, Schopenhauer and Nietzsche on what beauty is and what it does to us.",
+  "sides": [
+    {
+      "thinker": "voltaire",
+      "answer": "Yes. Ask a toad."
+    },
+    {
+      "thinker": "plato",
+      "answer": "No. There is one beauty behind it all."
+    }
+  ],
+  "opening": [
+    "You play a friend the song you love most, and they shrug. You could say that tastes differ and leave it there. But it stings a little. You feel that they have missed something, and that it is really there in the song.",
+    "We talk about beauty in both ways. We say that there is no arguing about taste, and then we argue about it all evening. Is beauty out in the world, waiting to be noticed? Or do we put it there?"
+  ],
+  "stands": [
+    {
+      "answer": "No. It is in the thing, or beyond it",
+      "thinkers": [
+        "plato",
+        "plotinus",
+        "burke"
+      ]
+    },
+    {
+      "answer": "It is in us, but some judgments are better",
+      "thinkers": [
+        "hume",
+        "kant"
+      ]
+    },
+    {
+      "answer": "Yes. Everyone has their own",
+      "thinkers": [
+        "voltaire"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Is there one beauty for everybody?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Yes, and you can climb up to it",
+          "text": "You start by loving one beautiful body, then all of them, then beautiful minds, laws and sciences. If you go on, you may see what they all share: beauty itself, which never fades and looks the same from every side. In the Symposium, Socrates says that a woman called Diotima taught him this.",
+          "quote": "beauty absolute, separate, simple, and everlasting",
+          "source": {
+            "label": "Symposium",
+            "text": "symposium",
+            "chapter": 4
+          }
+        },
+        {
+          "thinker": "voltaire",
+          "answer": "No. The toad loves his toad",
+          "text": "Then ask the devil, he says, and he will tell you that beauty is a pair of horns and four claws. Philosophers will answer you in nonsense. What is lovely in one country is strange in the next, so save yourself the trouble of a long book on the subject.",
+          "quote": "Ask a toad what beauty is … He will answer you that it is his toad wife with two great round eyes issuing from her little head",
+          "source": {
+            "label": "Philosophical Dictionary, “Beauty”",
+            "text": "philosophical-dictionary",
+            "chapter": 14
+          }
+        }
+      ]
+    },
+    {
+      "question": "What makes a thing beautiful?",
+      "voices": [
+        {
+          "thinker": "plotinus",
+          "answer": "Something that shines through it",
+          "text": "People said that beauty is good proportion. But gold is beautiful, and so are lightning and a single note, and they have no parts to be in proportion. And the same face can be lovely one day and not the next. The soul sees in it something like itself, he says, and is glad.",
+          "quote": "beauty is something more than symmetry",
+          "source": {
+            "label": "On Beauty (Ennead I.6)",
+            "text": "on-beauty",
+            "chapter": 1
+          }
+        },
+        {
+          "thinker": "burke",
+          "answer": "It is small, smooth and gently curved",
+          "text": "He also threw out proportion, and usefulness with it: a pig’s snout is very useful. Then he made a list of what is left. Beautiful things tend to be small, smooth, delicate, in clear and mild colours, without sharp angles. They relax the body, and we feel it before we have thought anything.",
+          "quote": "some quality in bodies acting mechanically upon the human mind by the intervention of the senses",
+          "source": {
+            "label": "On the Sublime and Beautiful, Part III",
+            "text": "sublime-and-beautiful",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can you be wrong about it?",
+      "voices": [
+        {
+          "thinker": "hume",
+          "answer": "Yes. Some people judge better",
+          "text": "Beauty is a feeling and is not in the object. But feelings can be trained. A good critic has practice, has compared many works and keeps prejudice out. When such people agree for centuries, as they do about Homer, that is as good a standard as we will get.",
+          "quote": "Euclid has fully explained all the qualities of the circle; but has not in any proposition said a word of its beauty.",
+          "source": {
+            "label": "An Enquiry Concerning the Principles of Morals, Appendix I. The part on critics is from his essay “Of the Standard of Taste”",
+            "text": "enquiry-concerning-the-principles-of-morals",
+            "chapter": 10
+          }
+        },
+        {
+          "thinker": "kant",
+          "answer": "You can’t prove it, but you can ask me to agree",
+          "text": "If I say that I like this wine, I speak for myself. If I say that a rose is beautiful, I expect you to see it too. I have no proof and no rule to show you. I am counting on our minds working in the same way.",
+          "quote": "he judges not merely for himself, but for every one",
+          "source": {
+            "label": "The Critique of Judgement, section 7",
+            "text": "critique-of-judgement",
+            "chapter": 13
+          }
+        }
+      ]
+    },
+    {
+      "question": "What does beauty do to us?",
+      "voices": [
+        {
+          "thinker": "schopenhauer",
+          "answer": "It lets us stop wanting",
+          "text": "We go from one wish to the next and are never done. In front of a painting or a landscape it can all go quiet. For a moment you want nothing from the thing and only look. He thought that this was the best rest we ever get.",
+          "quote": "we keep the Sabbath of the penal servitude of willing",
+          "source": {
+            "label": "The World as Will and Idea, Third Book",
+            "text": "world-as-will-and-idea",
+            "chapter": 13
+          }
+        },
+        {
+          "thinker": "nietzsche",
+          "answer": "It makes us want more",
+          "text": "Did the sculptor Pygmalion want nothing from his statue? He quotes the novelist Stendhal, who called beauty a promise of happiness. As for Schopenhauer, he had a very personal reason to like peace and quiet. He wanted to get away from a torture.",
+          "quote": "Who is right, Kant or Stendhal?",
+          "source": {
+            "label": "On the Genealogy of Morality, Third Essay, section 6",
+            "text": "genealogy-of-morals",
+            "chapter": 5
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "external-world",
+      "why": "Are colours out there, or in us as well?"
+    },
+    {
+      "question": "innate-ideas",
+      "why": "Where did we get the idea of perfection?"
+    },
+    {
+      "question": "right-and-wrong",
+      "why": "Is good and bad a matter of taste too?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Beauty”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauty/"
+    },
+    {
+      "citation": "“Aesthetic Judgment”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aesthetic-judgment/"
+    },
+    {
+      "citation": "“Plotinus”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plotinus/"
+    }
+  ]
+}

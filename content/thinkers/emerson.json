@@ -164,5 +164,33 @@
       "text": "conduct-of-life",
       "chapter": 1
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Don’t look for a system. He wrote sentence by sentence, and you can stop at any one of them.",
+    "books": [
+      {
+        "text": "essays-first-series",
+        "chapter": 2,
+        "open": "“Self-Reliance”",
+        "why": "Trust your own thought, he says, even if it makes you look inconsistent. This is the essay that everybody quotes, and the best door to the rest."
+      },
+      {
+        "text": "nature",
+        "chapter": 1,
+        "open": "Nature",
+        "why": "His first book, short and sometimes strange. Go outside and be alone, he says, and see what the world does to you."
+      },
+      {
+        "text": "essays-second-series",
+        "chapter": 2,
+        "open": "“Experience”",
+        "why": "He wrote it after his little son had died. It is darker than the other essays, and many readers think it is the best of them."
+      }
+    ],
+    "quick": {
+      "text": "essays-second-series",
+      "chapter": 5,
+      "what": "Read “Gifts”, a very short essay on why presents are so difficult."
+    }
+  }
 }

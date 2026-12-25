@@ -223,5 +223,27 @@
       "citation": "Christian Tornau, ‘Augustine of Hippo’, Stanford Encyclopedia of Philosophy, section 7.6",
       "url": "https://plato.stanford.edu/entries/augustine/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Start with his life. His ideas grew out of it.",
+    "books": [
+      {
+        "text": "confessions",
+        "chapter": 1,
+        "open": "Book I",
+        "why": "The story of his life, told to God. He is a restless boy, a thief of pears, an ambitious teacher, and a son who can’t get away from his mother. Books I to IX are the story. After that it turns to memory and time."
+      },
+      {
+        "text": "city-of-god",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "Rome had been sacked, and people blamed the Christians. His answer grew into twenty-two books on history, power and hope. Nobody has to read them all in order."
+      }
+    ],
+    "quick": {
+      "text": "confessions",
+      "chapter": 2,
+      "what": "Read Book II, about the pears he stole although he wasn’t hungry."
+    }
+  }
 }

@@ -124,5 +124,33 @@
       "url": "https://www.gutenberg.org/ebooks/1232",
       "excerpt": "It appears, dearest Zanobi and Luigi, a wonderful thing to those who have considered the matter, that all men, or the larger number of them, who have performed great deeds in the world, and excelled all others in their day, have had their birth and beginning in baseness and obscurity; or have been aggrieved by Fortune in some outrageous way. They have either been exposed to the mercy of wild beasts, or they have had so mean a parentage that in shame they have given themselves out to be sons of Jove or of some other deity."
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "The Prince is only half of him. He also wrote the book on how a free people stays free.",
+    "books": [
+      {
+        "text": "the-prince",
+        "chapter": 16,
+        "open": "Chapter XV",
+        "why": "From here on he tells rulers what really works, and stops pretending. These are the chapters that made his name into an insult. Then go back to the start, since the book is short."
+      },
+      {
+        "text": "discourses-on-livy",
+        "chapter": 2,
+        "open": "Book I, Chapter I",
+        "why": "Here he takes the side of republics. He goes through early Roman history and asks why it worked. It surprises everyone who only knows The Prince."
+      },
+      {
+        "text": "history-of-florence",
+        "chapter": 4,
+        "open": "Book II",
+        "why": "The quarrels of his own city, from its beginnings. It opens at Book II, because Book I is about the rest of Italy."
+      }
+    ],
+    "quick": {
+      "text": "the-prince",
+      "chapter": 18,
+      "what": "Read Chapter XVII: is it better to be loved or feared?"
+    }
+  }
 }

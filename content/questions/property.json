@@ -1,0 +1,189 @@
+{
+  "slug": "property",
+  "title": "Can anything really be yours?",
+  "topic": "Property",
+  "status": "published",
+  "position": 16,
+  "summary": "Locke said that you own what you work on. Rousseau called the first fence the start of our troubles. Thomas More, Aristotle, Adam Smith, Marx, Hegel and Thoreau on owning and sharing.",
+  "sides": [
+    {
+      "thinker": "locke",
+      "answer": "Yes, if you put your work into it."
+    },
+    {
+      "thinker": "rousseau",
+      "answer": "That was the first great trick."
+    }
+  ],
+  "opening": [
+    "Go back far enough, and nobody owned the ground under your home. At some point somebody took it, or fenced it, or said that it was theirs, and others went along with it. Every sale since then rests on that moment.",
+    "Was it fair? If it was, you need to explain how a thing that belonged to nobody can come to belong to somebody. If it wasn’t, you need to explain what we should have done, and who would have looked after the field."
+  ],
+  "stands": [
+    {
+      "answer": "Yes. It is a right",
+      "thinkers": [
+        "locke",
+        "hegel"
+      ]
+    },
+    {
+      "answer": "It is an arrangement that works",
+      "thinkers": [
+        "aristotle",
+        "hume",
+        "adam-smith"
+      ]
+    },
+    {
+      "answer": "It has done more harm than good",
+      "thinkers": [
+        "rousseau",
+        "thomas-more",
+        "marx"
+      ]
+    },
+    {
+      "answer": "The less you own, the better",
+      "thinkers": [
+        "diogenes",
+        "thoreau"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "How did anything become yours?",
+      "voices": [
+        {
+          "thinker": "locke",
+          "answer": "You worked on it",
+          "text": "The earth was given to everyone, he says, but your body and your labour are yours. Pick an apple in the wild and you have added something of your own to it. There is a condition, though. You must leave enough for others, and as good.",
+          "quote": "he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property",
+          "source": {
+            "label": "The Second Treatise of Government, Chapter V",
+            "text": "second-treatise-of-government",
+            "chapter": 6
+          }
+        },
+        {
+          "thinker": "rousseau",
+          "answer": "You said so, and they believed you",
+          "text": "Imagine if someone had pulled up the stakes and shouted that the fruits belong to all and the earth to nobody. Think of the wars that would never have happened, he says. By then, though, it was probably too late. People had come to depend on each other.",
+          "quote": "found people simple enough to believe him, was the real founder of civil society",
+          "source": {
+            "label": "Discourse on the Origin of Inequality, The Second Part",
+            "text": "discourse-on-inequality",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Would it be better to share everything?",
+      "voices": [
+        {
+          "thinker": "thomas-more",
+          "answer": "Yes, says the traveller in his book",
+          "text": "On the island of Utopia nobody owns anything. Anyone may walk into any house, everyone works six hours a day, and chamber pots are made of gold so that nobody will want it. More puts the case in the mouth of a traveller, and has himself object that no one would work. Readers still argue about which side he was on.",
+          "quote": "as long as there is any property, and while money is the standard of all other things, I cannot think that a nation can be governed either justly or happily",
+          "source": {
+            "label": "Utopia, Book I",
+            "text": "utopia",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "aristotle",
+          "answer": "No. Nobody looks after what is everybody’s",
+          "text": "Plato wanted the rulers of his city to own nothing. Aristotle answers with something you may have seen in a shared kitchen. He also says that there is a pleasure in having things of your own, and a greater one in giving them to friends. Let things be owned, and let people be generous with them.",
+          "quote": "what is common to many is taken least care of",
+          "source": {
+            "label": "Politics, Book II",
+            "text": "politics",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is it good for the poor that some are rich?",
+      "voices": [
+        {
+          "thinker": "adam-smith",
+          "answer": "Often, though the rich don’t mean it",
+          "text": "A landlord looks over his fields and in his mind eats the whole harvest. But his stomach is no bigger than a farm worker’s. The rest goes to the people who cook for him, build for him and make his toys. He feeds them without having thought about them at all.",
+          "quote": "without intending it, without knowing it, advance the interest of the society",
+          "source": {
+            "label": "The Theory of Moral Sentiments, Part IV",
+            "text": "theory-of-moral-sentiments",
+            "chapter": 32
+          }
+        },
+        {
+          "thinker": "marx",
+          "answer": "No. They are rich because others are not",
+          "text": "People accused the communists of wanting to abolish property. Most people have none, he and Engels answered. They work, and what they make belongs to somebody else. What should go is the kind of property that lets one person live off another’s work. You can keep your coat.",
+          "quote": "private property is already done away with for nine-tenths of the population",
+          "source": {
+            "label": "The Communist Manifesto, Chapter II, with Friedrich Engels",
+            "text": "communist-manifesto",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does owning things make you free?",
+      "voices": [
+        {
+          "thinker": "hegel",
+          "answer": "Yes. Freedom needs a place in the world",
+          "text": "A will that never touches anything is only a wish. When I make a thing mine, my freedom becomes something real, which others can see and must respect. So he thought that everybody should have some property. How much each one has is another matter.",
+          "source": {
+            "label": "Elements of the Philosophy of Right, sections 41 to 49. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "thoreau",
+          "answer": "No. Your things own you",
+          "text": "He lived for two years in a small house he had built by a pond, and added up what it cost him. He saw neighbours who had inherited farms and would spend their lives paying for them. The price of a thing, he says, is the amount of life you give for it.",
+          "quote": "a man is rich in proportion to the number of things which he can afford to let alone",
+          "source": {
+            "label": "Walden, “Where I Lived, and What I Lived For”",
+            "text": "walden",
+            "chapter": 4
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "unjust-laws",
+      "why": "What if the law protects the wrong side?"
+    },
+    {
+      "question": "good-life",
+      "why": "How much do you need to live well?"
+    },
+    {
+      "question": "care-for-others",
+      "why": "What do I owe people who have less?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Property and Ownership”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/property/"
+    },
+    {
+      "citation": "“Locke’s Political Philosophy”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    },
+    {
+      "citation": "“Jean Jacques Rousseau”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    }
+  ]
+}

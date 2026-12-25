@@ -168,6 +168,10 @@
     {
       "question": "human-nature",
       "why": "How much of you was settled at birth?"
+    },
+    {
+      "question": "mind-and-body",
+      "why": "Is the chooser a mind or a body?"
     }
   ],
   "sources": [

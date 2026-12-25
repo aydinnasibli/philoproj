@@ -172,5 +172,28 @@
       "citation": "Lisa Downing, ‘George Berkeley’, Stanford Encyclopedia of Philosophy, section 1",
       "url": "https://plato.stanford.edu/entries/berkeley/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He said that there is no matter, and that this was plain common sense. Let him convince you in a conversation.",
+    "books": [
+      {
+        "text": "three-dialogues",
+        "chapter": 1,
+        "open": "the First Dialogue",
+        "why": "Hylas believes in matter, and Philonous takes it away from him one step at a time. He wrote it as a dialogue because readers had laughed at the book below."
+      },
+      {
+        "text": "principles-of-human-knowledge",
+        "chapter": 4,
+        "open": "Section 1",
+        "why": "The same case without the characters. The first few sections already hold the main argument, and he then answers objections one by one."
+      },
+      {
+        "text": "new-theory-of-vision",
+        "chapter": 1,
+        "open": "the Essay",
+        "why": "How do we see distance, when all the eye gets is light? His first important book, and the beginning of the rest."
+      }
+    ]
+  }
 }

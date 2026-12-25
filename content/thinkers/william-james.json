@@ -192,5 +192,33 @@
       "text": "varieties-of-religious-experience",
       "chapter": 3
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He was a brilliant speaker, and most of his books began as talks. You can hear it.",
+    "books": [
+      {
+        "text": "pragmatism",
+        "chapter": 3,
+        "open": "Lecture II",
+        "why": "A quarrel about a squirrel on a tree leads him to his main idea: to see what a belief means, ask what difference it makes."
+      },
+      {
+        "text": "will-to-believe",
+        "chapter": 1,
+        "open": "“The Will to Believe”",
+        "why": "May you believe something without enough evidence? Sometimes you may, he says, and he is careful about when."
+      },
+      {
+        "text": "varieties-of-religious-experience",
+        "chapter": 2,
+        "open": "Lecture I",
+        "why": "What happens to people when they have a religious experience? He lets them speak in their own words. It is long, and easy to read in parts."
+      }
+    ],
+    "quick": {
+      "text": "pragmatism",
+      "chapter": 3,
+      "what": "Read the first page of Lecture II, about the squirrel."
+    }
+  }
 }

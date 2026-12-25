@@ -172,6 +172,10 @@
     {
       "question": "good-life",
       "why": "Does caring for others make your own life better?"
+    },
+    {
+      "question": "right-and-wrong",
+      "why": "What makes any action right?"
     }
   ],
   "sources": [

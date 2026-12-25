@@ -215,5 +215,33 @@
       "citation": "Mary Domski, ‘Descartes’ Mathematics’, Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/descartes-mathematics/"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He wrote short books and told them like stories. You can read the first two in a weekend.",
+    "books": [
+      {
+        "text": "discourse-on-the-method",
+        "chapter": 2,
+        "open": "Part I",
+        "why": "He tells you how he lost faith in what he had learned at school and decided to start again. He wrote it in French instead of Latin, so that more people could read it."
+      },
+      {
+        "text": "meditations-on-first-philosophy",
+        "chapter": 2,
+        "open": "the First Meditation",
+        "why": "The same doubt, taken as far as it will go: what if a demon is deceiving me about everything? This translation is from 1680, so the spelling takes a page or two to get used to."
+      },
+      {
+        "text": "principles-of-philosophy",
+        "chapter": 3,
+        "open": "Part I",
+        "why": "His whole system in numbered paragraphs. Good for looking things up once you know the story."
+      }
+    ],
+    "quick": {
+      "text": "discourse-on-the-method",
+      "chapter": 5,
+      "what": "Read Part IV, where he arrives at “I think, therefore I am”."
+    }
+  }
 }

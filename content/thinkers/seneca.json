@@ -168,5 +168,27 @@
       "citation": "Seneca, Moral Letters to Lucilius, Letter 47, section 1, translated by Richard M. Gummere",
       "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "He writes the way a wise friend talks. Everything here is made of short pieces.",
+    "books": [
+      {
+        "text": "minor-dialogues",
+        "chapter": 16,
+        "open": "“On the Shortness of Life”",
+        "why": "We complain that life is short, he says, and then we give it away to anyone who asks. It is the best thing to read first, and it is made for people who are too busy to read it."
+      },
+      {
+        "text": "on-benefits",
+        "chapter": 2,
+        "open": "Book I",
+        "why": "How do you give something without making the other person feel small? And how do you accept it? A longer book on favours and thanks, for when you know his voice."
+      }
+    ],
+    "quick": {
+      "text": "minor-dialogues",
+      "chapter": 16,
+      "what": "Read the first two sections of “On the Shortness of Life”."
+    }
+  }
 }

@@ -220,5 +220,27 @@
       "citation": "Theses on Feuerbach, thesis 11",
       "url": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm"
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Skip the reputation and start with the text that he and Engels wrote for everybody.",
+    "books": [
+      {
+        "text": "communist-manifesto",
+        "chapter": 1,
+        "open": "the first chapter",
+        "why": "Written with Friedrich Engels as a pamphlet, and meant to be read by workers in an evening. It holds the whole view of history in a few pages, with some surprising praise for the middle class."
+      },
+      {
+        "text": "eighteenth-brumaire",
+        "chapter": 2,
+        "open": "the first chapter",
+        "why": "How did Napoleon’s nephew overthrow the French republic, with so many people looking on? Here you see him use his ideas on events that had just happened. It helps to look up the revolution of 1848 first."
+      }
+    ],
+    "quick": {
+      "text": "eighteenth-brumaire",
+      "chapter": 2,
+      "what": "Read the opening, on history happening twice."
+    }
+  }
 }

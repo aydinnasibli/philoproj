@@ -197,5 +197,33 @@
       "text": "a-letter-concerning-toleration",
       "chapter": 1
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "Begin with politics, where he is brief. The great Essay is very long and is best read in pieces.",
+    "books": [
+      {
+        "text": "a-letter-concerning-toleration",
+        "chapter": 1,
+        "open": "the Letter",
+        "why": "Why should the state leave your religion alone? Because it can’t make you believe, he says. The argument is clear and still in use, though he did not extend it to atheists or, it seems, to Catholics."
+      },
+      {
+        "text": "second-treatise-of-government",
+        "chapter": 3,
+        "open": "Chapter II",
+        "why": "People are free and equal before there is any government, so what is a government for? You will recognise parts of the American Declaration of Independence."
+      },
+      {
+        "text": "essay-concerning-human-understanding",
+        "chapter": 6,
+        "open": "Book II, Chapter I",
+        "why": "Where does all our knowledge come from? He answers in one word: experience. It opens there, after the long attack on innate ideas."
+      }
+    ],
+    "quick": {
+      "text": "essay-concerning-human-understanding",
+      "chapter": 33,
+      "what": "Look for the prince who wakes up in the body of a cobbler. Which of them is he now?"
+    }
+  }
 }
