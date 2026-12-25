@@ -26,11 +26,13 @@
   "influenced": [
     {
       "thinker": "al-farabi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Al-Farabi never mentions al-Kindi by name, but he carried on what al-Kindi had begun in Arabic: doing philosophy by working through the books of the Greeks."
     },
     {
       "thinker": "avicenna",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Al-Kindi wrote the first Arabic treatise to sort the kinds of intellect. The scheme became a fixture in later writers, Avicenna among them, though al-Kindi thought that ideas come to us from a higher intellect and gave the senses far less of a role than Avicenna did."
     }
   ],
   "keyTakeaways": [
@@ -93,6 +95,38 @@
       "title": "On Deciphering Cryptographic Messages",
       "year": 0,
       "synopsis": "A treatise attributed to al-Kindi and known from an Istanbul manuscript brought to light in the twentieth century. It explains how to read a secret message by counting how often each sign appears and comparing the result with an ordinary text in the same language. It is the oldest known description of this method."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: the uncertain birth date, schooling in Baghdad and death after 866",
+      "citation": "Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    },
+    {
+      "supports": "The opening quotation, on truth from any nation",
+      "citation": "On First Philosophy, section 1, quoted in Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    },
+    {
+      "supports": "The world had a beginning",
+      "citation": "Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    },
+    {
+      "supports": "Everything with unity depends on one ‘true One’, which language cannot describe",
+      "citation": "Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    },
+    {
+      "supports": "A ‘first intellect’, distinct from the human one, gives the mind its forms",
+      "citation": "Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
+    },
+    {
+      "supports": "Possessions are fleeting, so grief comes from setting one’s heart on them",
+      "citation": "Peter Adamson, ‘al-Kindi’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/al-kindi/"
     }
   ]
 }

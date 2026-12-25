@@ -27,7 +27,8 @@
   "influenced": [
     {
       "thinker": "giordano-bruno",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nicholas of Cusa had used the coincidence of opposites, and the picture of an infinite circle whose edge becomes a straight line, to speak about God. Bruno applied both to the universe itself, which he held to be infinite."
     }
   ],
   "keyTakeaways": [
@@ -87,6 +88,43 @@
       "title": "On Not-Other",
       "year": 1462,
       "synopsis": "A late dialogue proposing ‘not-other’ as the most fitting name for God, since not-other defines both itself and every other thing. It is the most compressed statement of his search for a way of naming God beyond all opposition."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, from Kues on the Moselle to his death at Todi",
+      "citation": "Clyde Lee Miller, ‘Cusanus, Nicolaus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/cusanus/"
+    },
+    {
+      "supports": "Nothing finite has any proportion to the infinite",
+      "citation": "Clyde Lee Miller, ‘Cusanus, Nicolaus’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/cusanus/"
+    },
+    {
+      "supports": "In God the greatest and the least coincide",
+      "citation": "Clyde Lee Miller, ‘Cusanus, Nicolaus’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/cusanus/"
+    },
+    {
+      "supports": "The universe has no fixed centre or boundary",
+      "citation": "Clyde Lee Miller, ‘Cusanus, Nicolaus’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/cusanus/"
+    },
+    {
+      "supports": "The earth is ‘a noble star’",
+      "citation": "Peter Casarella, ‘Nicholas of Cusa’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/nicholas/"
+    },
+    {
+      "supports": "All human assertion is ‘conjecture’",
+      "citation": "On Conjectures, prologue, quoted in Clyde Lee Miller, ‘Cusanus, Nicolaus’, Stanford Encyclopedia of Philosophy, section 2.2.1",
+      "url": "https://plato.stanford.edu/entries/cusanus/"
+    },
+    {
+      "supports": "On the Peace of Faith, written as Constantinople fell",
+      "citation": "Peter Casarella, ‘Nicholas of Cusa’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/nicholas/"
     }
   ]
 }

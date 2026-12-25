@@ -27,20 +27,24 @@
   "influenced": [
     {
       "thinker": "abhinavagupta",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Abhinavagupta’s school worked out its theory of recognition in answer to the logic of Dignaga and Dharmakirti, which was then flourishing in Kashmir."
     },
     {
       "thinker": "wonhyo",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Wonhyo was a master of the Buddhist logic that goes back to Dignaga. Some Koreans even took him for Dignaga reborn."
     },
     {
       "thinker": "dharmakirti",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dharmakirti’s longest work began as a commentary on Dignaga’s Compendium of Means of Knowledge, though it grew into a philosophy of its own. His test of what is real, the power to produce effects, was not in Dignaga."
     },
     {
       "thinker": "kumarila-bhatta",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Kumarila attacked Dignaga’s claim that perception contains no concepts. When we see a cow, he answered, we already see it as a cow."
     }
   ],
   "keyTakeaways": [
@@ -85,6 +89,38 @@
       "title": "Wheel of Reasons (Hetucakradamaru)",
       "year": 0,
       "synopsis": "A very short work, extant in Tibetan, that sets out nine possible relations between a reason and the cases like and unlike the thing to be proved. Two of the nine give a sound proof; the others are contradictory or inconclusive. Each is illustrated with a stock argument, several of them about whether sound is permanent."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His dates, and his place as Dharmakirti’s predecessor",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "The opening quotation, on names and their opposites",
+      "citation": "Compendium of Means of Knowledge, quoted in Theodore Stcherbatsky, Buddhist Logic, vol. 1",
+      "url": "https://archive.org/details/in.ernet.dli.2015.533476"
+    },
+    {
+      "supports": "Perception is free of concepts",
+      "citation": "Monima Chadha, ‘Perceptual Experience and Concepts in Classical Indian Philosophy’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/perception-india/"
+    },
+    {
+      "supports": "The three tests a reason must pass",
+      "citation": "Brendan Gillon, ‘Logic in Classical Indian Philosophy’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/logic-india/"
+    },
+    {
+      "supports": "The wheel of reasons",
+      "citation": "Brendan Gillon, ‘Logic in Classical Indian Philosophy’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/logic-india/"
+    },
+    {
+      "supports": "What we are aware of lies within awareness",
+      "citation": "Christian Coseru, ‘Mind in Indian Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 6.4",
+      "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
     }
   ]
 }

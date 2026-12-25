@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "kuhn",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Kuhn and Quine were both members of the Society of Fellows at Harvard. Kuhn compared his idea that rival theories cannot be fully put into each other’s terms with Quine’s doubts about translation, though the two ideas turned out to be different."
     }
   ],
   "keyTakeaways": [
@@ -75,6 +76,38 @@
       "title": "Pursuit of Truth",
       "year": 1990,
       "synopsis": "A short late summary of his philosophy, covering evidence, reference, meaning, intensional notions and truth, and reconsidering some earlier positions in the light of criticism."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Akron, Ohio, on 25 June 1908",
+      "citation": "Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "supports": "Against the split between truths of meaning and truths of fact",
+      "citation": "Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "supports": "Beliefs meet experience together, not one by one",
+      "citation": "Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "supports": "The study of knowledge is part of science",
+      "citation": "Ontological Relativity and Other Essays, quoted in Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "supports": "What a theory says there is",
+      "citation": "Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 2.4",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "supports": "‘No entity without identity’",
+      "citation": "Ontological Relativity and Other Essays, quoted in Peter Hylton and Gary Kemp, ‘Willard Van Orman Quine’, Stanford Encyclopedia of Philosophy, section 5.2",
+      "url": "https://plato.stanford.edu/entries/quine/"
     }
   ]
 }

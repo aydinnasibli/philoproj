@@ -26,7 +26,8 @@
     },
     {
       "thinker": "thomas-more",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Erasmus and More were close friends. They translated the Greek satirist Lucian together, and Erasmus dedicated The Praise of Folly, whose Latin title plays on More’s name, to him."
     }
   ],
   "keyTakeaways": [
@@ -97,6 +98,39 @@
       "title": "On Free Will",
       "year": 1524,
       "synopsis": "Erasmus’ public break with Luther. Weighing biblical texts on both sides, he argues that the human will plays some part in salvation in cooperation with grace, and that obscure questions call for modesty; Luther replied with The Bondage of the Will (1525)."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Rotterdam, the illegitimate son of a priest",
+      "citation": "Erika Rummel and Eric MacPhail, ‘Desiderius Erasmus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/erasmus/"
+    },
+    {
+      "supports": "The return to the sources of Christianity in their own languages",
+      "citation": "Erika Rummel and Eric MacPhail, ‘Desiderius Erasmus’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/erasmus/"
+    },
+    {
+      "supports": "Learned piety, which he called the ‘philosophy of Christ’",
+      "citation": "Erika Rummel and Eric MacPhail, ‘Desiderius Erasmus’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/erasmus/"
+    },
+    {
+      "supports": "The Praise of Folly, dedicated to Thomas More and named with a pun on More’s name",
+      "citation": "Praise of Folly, dedication to Thomas More, translated by John Wilson",
+      "text": "praise-of-folly",
+      "chapter": 1
+    },
+    {
+      "supports": "His rejection of war, which some called heretical",
+      "citation": "Erika Rummel and Eric MacPhail, ‘Desiderius Erasmus’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/erasmus/"
+    },
+    {
+      "supports": "His polite attack on Luther over free will",
+      "citation": "Erika Rummel and Eric MacPhail, ‘Desiderius Erasmus’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/erasmus/"
     }
   ]
 }

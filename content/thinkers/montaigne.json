@@ -22,19 +22,23 @@
   "influenced": [
     {
       "thinker": "descartes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Descartes followed the path Montaigne had pointed out, learning to judge for himself, and his doubts about the outside world recall the ‘Apology for Raymond Sebond’. He was no disciple, though: he took over no doctrine from him."
     },
     {
       "thinker": "diderot",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Diderot learned from Montaigne, as from Locke, to see how much moral ideas differ from one people to another."
     },
     {
       "thinker": "emerson",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Emerson made Montaigne his example of the sceptic in Representative Men and confessed to a perhaps excessive fondness for him. He admired how completely the man was present in his writing."
     },
     {
       "thinker": "francis-bacon",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bacon took the title of his Essays from Montaigne and quoted him on lying in the first of them. Like him he preferred loose, open pieces that make readers think further to finished systems."
     },
     {
       "thinker": "gassendi",
@@ -42,15 +46,18 @@
     },
     {
       "thinker": "nietzsche",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nietzsche wrote in Ecce Homo that he had something of Montaigne’s mischief in his soul, and perhaps in his body too. In Beyond Good and Evil he set Montaigne’s ‘What do I know?’ beside the wisdom of Socrates."
     },
     {
       "thinker": "pascal",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Pascal agreed with Montaigne that reason cannot settle the deepest questions, and passages of the Pensées are close to being lifted from the Essays. But he read him in order to answer him: where Montaigne was content with doubt, Pascal turned to faith."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rousseau cites Montaigne’s praise of the simple government of Native Americans in his first Discourse, and quotes him on facing pain and death in Emile. In the Confessions he laughs at him for admitting only his likeable faults."
     }
   ],
   "keyTakeaways": [
@@ -115,6 +122,36 @@
       "synopsis": "A tribute to Étienne de La Boétie and an account of perfect friendship as a complete union of two souls, distinct from family ties, marriage and ordinary acquaintance.",
       "url": "https://www.gutenberg.org/ebooks/3600",
       "excerpt": "If a man should importune me to give a reason why I loved him, I find it could no otherwise be expressed, than by making answer: because it was he, because it was I. There is, beyond all that I am able to say, I know not what inexplicable and fated power that brought on this union."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth near Bordeaux in 1533",
+      "citation": "Christopher Edelman, ‘Montaigne, Michel de’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/montaigne/"
+    },
+    {
+      "supports": "The opening quotation: one life shows the whole human condition",
+      "citation": "Essays, Book III, chapter 2, ‘Of Repentance’, translated by Charles Cotton",
+      "text": "montaigne-essays",
+      "chapter": 107
+    },
+    {
+      "supports": "He paints a self that never stops changing",
+      "citation": "Essays, Book III, chapter 2, ‘Of Repentance’, translated by Charles Cotton",
+      "text": "montaigne-essays",
+      "chapter": 107
+    },
+    {
+      "supports": "When he plays with his cat, who is entertaining whom?",
+      "citation": "Essays, Book II, chapter 12, ‘Apology for Raimond Sebond’, translated by Charles Cotton",
+      "text": "montaigne-essays",
+      "chapter": 70
+    },
+    {
+      "supports": "Even conscience is born of custom",
+      "citation": "Essays, quoted in Marc Foglia and Emiliano Ferrari, ‘Michel de Montaigne’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/montaigne/"
     }
   ]
 }

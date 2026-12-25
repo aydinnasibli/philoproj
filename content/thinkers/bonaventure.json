@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "duns-scotus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bonaventure, like most Franciscans before Scotus, held that all created things, angels included, are made of form and some kind of matter. Scotus denied this: matter is not needed for a creature to have potentiality."
     }
   ],
   "keyTakeaways": [
@@ -82,6 +83,38 @@
       "title": "Collations on the Hexaemeron",
       "year": 1273,
       "synopsis": "Conferences on the six days of creation given in Paris at Easter 1273 and left unfinished when he was made a cardinal. They set out his Christ-centred metaphysics and attack the errors of the radical Aristotelians."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His career in Paris, as Minister General and as cardinal",
+      "citation": "Tim Noone, R. E. Houser and Joshua Benson, ‘Bonaventure’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/bonaventure/"
+    },
+    {
+      "supports": "The opening quotation: whoever does not see God in created things is blind",
+      "citation": "Bonaventure, The Journey of the Mind into God, chapter I, section 15 (in another translation)",
+      "url": "https://archive.org/details/St.BonaventureJourneyOfTheMindIntoGod"
+    },
+    {
+      "supports": "At the summit the intellect falls silent and the soul passes over through love",
+      "citation": "Bonaventure, The Journey of the Mind into God, chapter VII, section 4",
+      "url": "https://archive.org/details/St.BonaventureJourneyOfTheMindIntoGod"
+    },
+    {
+      "supports": "Creatures are signs: shadows and vestiges, and minds the image and likeness of God",
+      "citation": "Tim Noone, R. E. Houser and Joshua Benson, ‘Bonaventure’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/bonaventure/"
+    },
+    {
+      "supports": "Divine light works with the mind’s own powers as a ‘regulative and moving cause’",
+      "citation": "Tim Noone, R. E. Houser and Joshua Benson, ‘Bonaventure’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/bonaventure/"
+    },
+    {
+      "supports": "A created world cannot have existed from eternity",
+      "citation": "Thomas J. McKenna, ‘Bonaventure’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/bonaventure/"
     }
   ]
 }

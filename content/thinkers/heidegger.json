@@ -21,45 +21,55 @@
   "taught": [
     {
       "thinker": "arendt",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Arendt went to Marburg to study with Heidegger. She took from him a way of rereading the philosophical tradition that strips away later layers of interpretation to recover the original sense of its concepts."
     },
     {
       "thinker": "gadamer",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Gadamer, once Heidegger’s unpaid assistant at Marburg, took up his account of the expectations we bring to anything we interpret. In Truth and Method he used it to defend ‘prejudice’, in the sense of a prior judgement open to revision, as part of all understanding."
     },
     {
       "thinker": "levinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Levinas attended Heidegger’s seminar at Freiburg in 1928–29 and wrote studies of his thought, but came to oppose him on what philosophy starts from: not the question of being, as in Heidegger, but ethics, the encounter with another person."
     },
     {
       "thinker": "marcuse",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Marcuse returned to Freiburg in 1928 to study with Heidegger after reading Being and Time. For four years he tried to join its account of human existence to Marxism, which he thought had lost sight of the acting individual; they parted in 1932 over Heidegger’s interest in Nazism."
     },
     {
       "thinker": "nishitani-keiji",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nishitani studied with Heidegger from 1937 to 1939, when Heidegger was turning to the problem of nihilism. Nishitani took that problem up himself, but judged that Heidegger still treated nothingness as if it were a kind of thing."
     }
   ],
   "influenced": [
     {
       "thinker": "derrida",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Derrida seems to have adapted his term ‘deconstruction’ from the ‘destruction’ of which Heidegger wrote in Being and Time. He lectured on Heidegger in 1964–65 and returned to him in a series of often critical essays."
     },
     {
       "thinker": "foucault",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Foucault discussed Heidegger in The Order of Things. He credited him, with Nietzsche, with seeing the search for our origins as a meeting with the nothingness of our existence, but thought that explaining human beings through history led to a dead end."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Merleau-Ponty followed Heidegger in widening Husserl’s idea that consciousness is always directed at something. For both, our most basic relation to the world is practical, and comes before conscious acts of thinking about it."
     },
     {
       "thinker": "sartre",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Sartre reread Heidegger closely in the late 1930s and made human ‘being-in-the-world’ his new subject. In Being and Nothingness he took over Dasein as ‘human reality’ and argued that it is necessarily free."
     },
     {
       "thinker": "watsuji-tetsuro",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Watsuji was one of the first to read Being and Time and wrote Climate and Culture in reply. He agreed that we always already find ourselves out in the world, but thought Heidegger had stressed time and the individual at the cost of space and of life with others."
     }
   ],
   "keyTakeaways": [
@@ -122,6 +132,48 @@
       "title": "Contributions to Philosophy",
       "year": 1989,
       "synopsis": "Written privately in 1936–38 and published only in the centenary edition of 1989, it is the most sustained record of his ‘turn’ towards thinking being as an event (Ereignis) rather than through human existence."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Messkirch in 1889 and his father’s trade",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "The rectorship, the Nazi Party and the later teaching ban",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "‘Language is the house of Being’, the opening quotation",
+      "citation": "Letter on Humanism (Gesamtausgabe 9, p. 333), quoted in Mark Wrathall, ‘Heidegger on Language’, supplement to ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/heidegger/language.html"
+    },
+    {
+      "supports": "Being and Time asks what it means for anything to be",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "Things first meet us as tools ready for use",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 2.1.1",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "In everyday life we act as ‘anyone’ would",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 2.2.2",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "Truth is unconcealment before it is correct statement",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 2.7",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "supports": "Modern technology reveals things as stock to be ordered",
+      "citation": "Mark Wrathall, ‘Martin Heidegger’, Stanford Encyclopedia of Philosophy, section 5.2.1",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
     }
   ]
 }

@@ -26,27 +26,33 @@
   "influenced": [
     {
       "thinker": "diderot",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Diderot and d’Alembert honoured Bacon as a founder of the modern age at the front of their Encyclopedia. Diderot admired him for putting experience and experiment at the centre of the search for knowledge."
     },
     {
       "thinker": "hobbes",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "As a young man, around 1620, Hobbes worked for a time as Bacon’s secretary."
     },
     {
       "thinker": "hume",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Hume dated the new start in the study of nature from Bacon and hoped that a ‘science of man’ would now follow it. In his essay on miracles he quotes Bacon’s advice to distrust reports of prodigies."
     },
     {
       "thinker": "kant",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Kant honoured Bacon at the front of the Critique of Pure Reason. In the preface he credits him with giving physics a new direction, an example that metaphysics had still to follow."
     },
     {
       "thinker": "locke",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Locke worked among scientists who followed Bacon in collecting facts carefully before they generalised. The introduction to his Essay takes up Bacon’s plan of writing ‘natural histories’, now applied to the human understanding."
     },
     {
       "thinker": "mill",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Mill thought that Bacon earned the title of founder of inductive philosophy by showing that merely counting agreeing cases proves little. He added that science had since outgrown Bacon’s own rules."
     },
     {
       "thinker": "thomas-reid",
@@ -54,11 +60,13 @@
     },
     {
       "thinker": "vico",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Vico counted Bacon among his four chief authors, with Plato, Tacitus and Grotius. An early speech on methods of study was meant to add to Bacon’s work."
     },
     {
       "thinker": "voltaire",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Voltaire introduced Bacon to French readers in his Letters on England as the father of experimental philosophy. He added that Bacon’s method was a scaffold, no longer needed once the building was up."
     }
   ],
   "keyTakeaways": [
@@ -156,5 +164,42 @@
       "chapter": 50,
       "what": "Read “Of Studies”. It takes about three minutes."
     }
-  }
+  },
+  "sources": [
+    {
+      "supports": "His birth in London on 22 January 1561",
+      "citation": "Markku Peltonen, ‘Francis Bacon’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/"
+    },
+    {
+      "supports": "The opening quotation, on certainties and doubts",
+      "citation": "The Advancement of Learning, Book I",
+      "text": "advancement-of-learning",
+      "chapter": 3
+    },
+    {
+      "supports": "Knowledge is power, because nature is overcome only by obeying it",
+      "citation": "Novum Organum, Book I, aphorism 3",
+      "text": "novum-organum",
+      "chapter": 2
+    },
+    {
+      "supports": "The four idols of the mind",
+      "citation": "Novum Organum, Book I, aphorism 39",
+      "text": "novum-organum",
+      "chapter": 2
+    },
+    {
+      "supports": "Counting agreeing cases is not enough",
+      "citation": "Novum Organum, Book I, aphorism 69",
+      "text": "novum-organum",
+      "chapter": 2
+    },
+    {
+      "supports": "Salomon’s House, where researchers work for human benefit",
+      "citation": "New Atlantis",
+      "text": "new-atlantis",
+      "chapter": 3
+    }
+  ]
 }

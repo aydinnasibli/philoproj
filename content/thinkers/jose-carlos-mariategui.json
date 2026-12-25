@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "enrique-dussel",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Dussel places himself in a line of Latin American thinkers that includes Mariátegui. Against Rousseau, who wanted education to lift pupils out of humble origins, he insists with them that such origins must not be denied or looked down on."
     }
   ],
   "keyTakeaways": [
@@ -71,6 +72,38 @@
       "title": "The Morning Soul",
       "year": 1950,
       "synopsis": "A collection he had planned but did not live to publish; the year is that of its first edition. It gathers essays on culture and on the mood of his age, among them ‘Man and Myth’, which argues that human beings need a shared faith and that the workers’ hope of revolution had become one."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His dates and his place in the thought of his generation",
+      "citation": "Jorge Gracia and Manuel Vargas, ‘Latin American Philosophy’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/latin-american-philosophy/"
+    },
+    {
+      "supports": "The opening quotation: the problem of the Indian is about land",
+      "citation": "Seven Interpretative Essays on Peruvian Reality (1928), essay 2",
+      "url": "https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/essay02.htm"
+    },
+    {
+      "supports": "The idea of inferior races served conquest",
+      "citation": "Seven Interpretative Essays on Peruvian Reality (1928), essay 2",
+      "url": "https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/essay02.htm"
+    },
+    {
+      "supports": "A feudal economy was built on the ruins of the Inca one",
+      "citation": "Seven Interpretative Essays on Peruvian Reality (1928), essay 1",
+      "url": "https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/essay01.htm"
+    },
+    {
+      "supports": "The ayllu, families owning land in common",
+      "citation": "Seven Interpretative Essays on Peruvian Reality (1928), essay 3",
+      "url": "https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/essay03.htm"
+    },
+    {
+      "supports": "Religion and Marxism need not conflict",
+      "citation": "Jorge Gracia and Manuel Vargas, ‘Latin American Philosophy’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/latin-american-philosophy/"
     }
   ]
 }

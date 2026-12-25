@@ -24,7 +24,8 @@
   "influenced": [
     {
       "thinker": "abhinavagupta",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "The philosophers of Abhinavagupta’s school took their main problem from the Buddhist logicians Dignaga and Dharmakirti: how passing moments of awareness can add up to someone who recognises things."
     }
   ],
   "keyTakeaways": [
@@ -74,6 +75,43 @@
       "title": "Santanantarasiddhi (Proof of Other Minds)",
       "year": 0,
       "synopsis": "A short work asking whether someone who thinks that only mind exists can still believe in other people. Dharmakirti answers that such a person can use the same reasoning as everyone else. We see speech and movement like our own, know that ours are caused by intention, and infer another mind behind theirs."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The debate about his dates",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "The opening quotation: action succeeds through right knowledge",
+      "citation": "Nyayabindu I.1, translated in Theodore Stcherbatsky, Buddhist Logic, vol. 2",
+      "url": "https://archive.org/details/in.ernet.dli.2015.126229"
+    },
+    {
+      "supports": "To be real is to have causal powers",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "Real things last only a moment",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "Particular things are grasped only by perception",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "Caste has no basis in nature",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+    },
+    {
+      "supports": "Perception and reasoning come before scripture",
+      "citation": "Tom Tillemans, ‘Dharmakīrti’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/dharmakiirti/"
     }
   ]
 }

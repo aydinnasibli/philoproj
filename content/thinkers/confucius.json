@@ -28,32 +28,39 @@
   "influenced": [
     {
       "thinker": "leibniz",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Reports by Jesuit missionaries made Confucius known in Europe, and Leibniz saw in him a wise man of the Enlightenment."
     },
     {
       "thinker": "mencius",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mencius called himself a follower of Confucius and said that no greater person had ever lived. He gave the Confucian virtues a basis that Confucius had not supplied: a human nature that tends towards goodness."
     },
     {
       "thinker": "mozi",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "The followers of Mozi attacked the Confucians’ costly funerals and long mourning as a waste, and denied that following tradition is enough to make an action right."
     },
     {
       "thinker": "voltaire",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Voltaire praised Confucius as a wise lawgiver who never wanted to deceive people, and wrote that China was ruled by his book of morals. In one of his dialogues a follower of Confucius argues that nobody should ever be deceived."
     },
     {
       "thinker": "wang-bi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Wang Bi and the thinkers around him read Laozi closely, yet most of them still held Confucius to be the highest sage."
     },
     {
       "thinker": "xunzi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Xunzi also claimed to give the true teaching of Confucius, but he took the opposite side to Mencius on human nature. For him goodness has to be learned, through ritual and study of the classics."
     },
     {
       "thinker": "zhu-xi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Zhu Xi made the Analects one of the Four Books on which students in China, Korea and Japan were later examined. He wanted to bring back Confucius’s own concern with improving one’s character, in place of study for the sake of a career."
     }
   ],
   "keyTakeaways": [
@@ -87,6 +94,48 @@
       "title": "The Spring and Autumn Annals (Chunqiu)",
       "year": 0,
       "synopsis": "A terse chronicle of the state of Lu from 722 to 481 BC. From Mencius onward, tradition held that Confucius compiled it and passed judgement on rulers through his choice of words, and later commentaries, above all the Zuo zhuan, were read as unfolding that hidden meaning. Most modern scholars doubt that he was its author."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 551 BC in the state of Lu",
+      "citation": "Mark Csikszentmihalyi, ‘Confucius’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+      "supports": "The opening quotation: one word to live by",
+      "citation": "Analects 15.23, translated by James Legge",
+      "text": "confucian-analects",
+      "chapter": 15
+    },
+    {
+      "supports": "Benevolence means caring for others",
+      "citation": "Mark Csikszentmihalyi, ‘Confucius’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+      "supports": "Punishment teaches people to avoid it, not to feel shame",
+      "citation": "Analects 2.3, translated by James Legge",
+      "text": "confucian-analects",
+      "chapter": 2
+    },
+    {
+      "supports": "Goodness has its root in the family",
+      "citation": "Analects 1.2, translated by James Legge",
+      "text": "confucian-analects",
+      "chapter": 1
+    },
+    {
+      "supports": "Words must match things",
+      "citation": "Analects 13.3, translated by James Legge",
+      "text": "confucian-analects",
+      "chapter": 13
+    },
+    {
+      "supports": "‘A transmitter and not a maker’",
+      "citation": "Analects 7.1, translated by James Legge",
+      "text": "confucian-analects",
+      "chapter": 7
     }
   ]
 }

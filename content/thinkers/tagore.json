@@ -95,5 +95,52 @@
       "year": 1931,
       "synopsis": "His Hibbert Lectures, given at Oxford in 1930. Tagore describes a God who is known in humanity itself, draws on the songs of the Bauls and on his own moments of vision, and argues that human beings are defined by a surplus beyond bodily need. An appendix prints his conversation with Einstein about truth and reality."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His family and the Brahmo Samaj",
+      "citation": "‘Rabindranath Tagore: Biographical’, The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+    },
+    {
+      "supports": "The opening quotation: freedom in a thousand bonds of delight",
+      "citation": "Gitanjali, poem 73",
+      "text": "gitanjali",
+      "chapter": 3
+    },
+    {
+      "supports": "Through love we know that we are more than ourselves",
+      "citation": "Sadhana, chapter 2, ‘Soul Consciousness’",
+      "text": "sadhana",
+      "chapter": 2
+    },
+    {
+      "supports": "The nation is a people organised for a mechanical purpose",
+      "citation": "Nationalism, ‘Nationalism in the West’",
+      "text": "nationalism",
+      "chapter": 1
+    },
+    {
+      "supports": "Political freedom cannot stand on social slavery",
+      "citation": "Nationalism, ‘Nationalism in India’",
+      "text": "nationalism",
+      "chapter": 3
+    },
+    {
+      "supports": "The Angel of Surplus: people reach beyond what they need",
+      "citation": "The Religion of Man, chapter 3, ‘The Surplus in Man’",
+      "url": "https://archive.org/details/zjnd_the-religion-of-man-by-rabindranath-tagore-religion-1961-london-unwin-books"
+    },
+    {
+      "supports": "Truth depends on a universal mind",
+      "citation": "The Religion of Man (1931)",
+      "url": "https://archive.org/details/zjnd_the-religion-of-man-by-rabindranath-tagore-religion-1961-london-unwin-books"
+    },
+    {
+      "supports": "His university, a meeting place for East and West",
+      "citation": "Creative Unity, ‘An Eastern University’",
+      "text": "creative-unity",
+      "chapter": 11
+    }
   ]
 }

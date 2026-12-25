@@ -28,7 +28,8 @@
     {
       "thinker": "averroes",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Averroes wrote The Incoherence of the Incoherence as a direct reply to al-Ghazali and rejected his view that God alone brings about every event. The Decisive Treatise answers his ruling against the philosophers."
     },
     {
       "thinker": "ibn-arabi",
@@ -36,7 +37,8 @@
     },
     {
       "thinker": "ibn-tufayl",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ibn Tufayl quotes al-Ghazali’s verse on an experience that cannot be put into words and counts him among those who reached union with God. He also complains that al-Ghazali says in one book what he denies in another."
     }
   ],
   "keyTakeaways": [
@@ -93,6 +95,53 @@
       "year": 0,
       "synopsis": "A Persian work for a wider readership presenting the teaching of the Revival in shorter form. Self-knowledge is the key to knowledge of God, and in that knowledge lies human happiness.",
       "url": "https://en.wikisource.org/wiki/The_Alchemy_of_Happiness_(Field)"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, and the evidence that he was born in 1055 or 1056",
+      "citation": "Frank Griffel, ‘al-Ghazali’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "supports": "The opening quotation, on his thirst for knowledge",
+      "citation": "The Confessions (Deliverance from Error), translated by Claud Field",
+      "text": "confessions-of-al-ghazali",
+      "chapter": 2
+    },
+    {
+      "supports": "A light from God, not proofs, ended his doubt",
+      "citation": "The Confessions (Deliverance from Error), translated by Claud Field",
+      "text": "confessions-of-al-ghazali",
+      "chapter": 3
+    },
+    {
+      "supports": "Twenty teachings of the philosophers were not proved as they claimed",
+      "citation": "Frank Griffel, ‘al-Ghazali’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "supports": "Fire is not the cause of the cotton’s burning; God is",
+      "citation": "Frank Griffel, ‘al-Ghazali’, Stanford Encyclopedia of Philosophy, section 7.2",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "supports": "Rejecting the astronomers’ account of eclipses harms religion",
+      "citation": "The Confessions (Deliverance from Error), translated by Claud Field",
+      "text": "confessions-of-al-ghazali",
+      "chapter": 7
+    },
+    {
+      "supports": "Defining drunkenness is different from being drunk",
+      "citation": "The Confessions (Deliverance from Error), translated by Claud Field",
+      "text": "confessions-of-al-ghazali",
+      "chapter": 8
+    },
+    {
+      "supports": "Prophecy as a faculty beyond reason",
+      "citation": "The Confessions (Deliverance from Error), translated by Claud Field",
+      "text": "confessions-of-al-ghazali",
+      "chapter": 9
     }
   ]
 }

@@ -34,16 +34,19 @@
     {
       "thinker": "madhva",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Shankara taught that the soul is identical with ultimate reality and only seems separate. Madhva built his school on the opposite claim: God and souls are really different, as everyday experience tells us."
     },
     {
       "thinker": "ramanuja",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Ramanuja turned Shankara’s key idea against him. If separate persons are only a product of ignorance, he asked, who is it that is ignorant? There must already be a person who can be mistaken."
     },
     {
       "thinker": "vivekananda",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Vivekananda admired Shankara’s intellect and his defence of the Vedanta, but thought his heart less great. He said that his own teacher had joined Shankara’s mind to a heart that wept for the poor and the outcast."
     }
   ],
   "keyTakeaways": [
@@ -88,6 +91,45 @@
       "title": "Commentaries on the Upanishads",
       "year": 0,
       "synopsis": "Commentaries on ten principal Upanishads, the longest on the Brihadaranyaka, together with a commentary on Gaudapada’s verses on the Mandukya Upanishad. They harmonise texts that seem to disagree and draw from them the identity of the self with Brahman."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "When he lived",
+      "citation": "Neil Dalal, ‘Śaṅkara’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "supports": "The opening quotation: release is nothing but being Brahman",
+      "citation": "Commentary on the Brahma Sutras, I.1.4, translated by George Thibaut",
+      "text": "brahma-sutra-commentary",
+      "chapter": 20
+    },
+    {
+      "supports": "Mixing up self and not-self",
+      "citation": "Commentary on the Brahma Sutras, introduction, translated by George Thibaut",
+      "text": "brahma-sutra-commentary",
+      "chapter": 19
+    },
+    {
+      "supports": "Reality has two levels, everyday and ultimate",
+      "citation": "Neil Dalal, ‘Śaṅkara’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "supports": "Consciousness is the witness of all mental life",
+      "citation": "Neil Dalal, ‘Śaṅkara’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "supports": "Freedom comes in this life, while still acting",
+      "citation": "Neil Dalal, ‘Śaṅkara’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+      "supports": "Listening, reflection and contemplation lead to freedom",
+      "citation": "Neil Dalal, ‘Śaṅkara’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/shankara/"
     }
   ]
 }

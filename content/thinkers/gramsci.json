@@ -70,5 +70,42 @@
       "year": 1917,
       "synopsis": "A newspaper article on the Bolshevik seizure of power, arguing that the Russian revolution had defied the schema of Marx’s Capital, by which socialism had to wait on mature capitalism. It shows his early rejection of economic determinism in favour of collective will."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Sardinia on 22 January 1891",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "Hegemony, or leading by consent",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "War of manoeuvre and war of position",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "Organic and traditional intellectuals",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "Against Marxism as a mechanical science",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "Passive revolution, a change without an upheaval from below",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    {
+      "supports": "The party as a modern Prince",
+      "citation": "James Martin, ‘Antonio Gramsci’, Stanford Encyclopedia of Philosophy, section 3.6",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    }
   ]
 }

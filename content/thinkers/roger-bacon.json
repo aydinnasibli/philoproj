@@ -80,5 +80,42 @@
       "year": 1292,
       "synopsis": "His last dated work, left unfinished. It returns to the causes of error and contains a developed account of how words and other signs signify."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His life: the pope’s letter of 1266 and the works Bacon wrote in reply",
+      "citation": "Jeremiah Hackett, ‘Roger Bacon’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/roger-bacon/"
+    },
+    {
+      "supports": "The opening quotation; reasoning reaches conclusions, only experience removes doubt",
+      "citation": "Roger Bacon, Opus majus, Part VI, chapter 1, translated by Robert Belle Burke (volume 2)",
+      "url": "https://archive.org/details/opusmajusofroger002065mbp"
+    },
+    {
+      "supports": "The four obstacles to truth",
+      "citation": "Roger Bacon, Opus majus, Part I, chapter 1, translated by Robert Belle Burke (volume 1)",
+      "url": "https://archive.org/details/bwb_C0-ABS-564_1"
+    },
+    {
+      "supports": "All wisdom is one and contained in Scripture",
+      "citation": "Roger Bacon, Opus majus, Part II, translated by Robert Belle Burke (volume 1)",
+      "url": "https://archive.org/details/bwb_C0-ABS-564_1"
+    },
+    {
+      "supports": "Mathematics is the ‘gate and key’ of the sciences",
+      "citation": "Roger Bacon, Opus majus, Part IV, translated by Robert Belle Burke (volume 1)",
+      "url": "https://archive.org/details/bwb_C0-ABS-564_1"
+    },
+    {
+      "supports": "Light is one case of natural agents acting through species, by geometrical rules",
+      "citation": "Pia Antolic-Piper, ‘Roger Bacon’, Internet Encyclopedia of Philosophy, section on the physical relevance of mathematics",
+      "url": "https://iep.utm.edu/roger-bacon/"
+    },
+    {
+      "supports": "The study of Greek, Hebrew and Arabic, and his grammars",
+      "citation": "Jeremiah Hackett, ‘Roger Bacon’, Stanford Encyclopedia of Philosophy, section 5.3",
+      "url": "https://plato.stanford.edu/entries/roger-bacon/"
+    }
   ]
 }

@@ -26,7 +26,8 @@
     {
       "thinker": "ambedkar",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Ambedkar published his Annihilation of Caste with Gandhi’s criticism of it and his own reply. Gandhi fought untouchability but held to inherited callings; Ambedkar answered that nothing would change while people revered the scriptures that teach caste."
     },
     {
       "thinker": "kwame-nkrumah",
@@ -77,6 +78,48 @@
       "year": 1936,
       "synopsis": "Articles in his weekly paper Harijan replying to Ambedkar’s Annihilation of Caste. Gandhi says that caste as practised harms the nation and has no basis in religion, but he defends the ideal of hereditary callings. He argues that a religion should be judged by its best examples and not by its worst.",
       "url": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/appendix_1.html"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Porbandar on 2 October 1869",
+      "citation": "An Autobiography, Part I, chapter 1, translated by Mahadev Desai",
+      "url": "https://www.mkgandhi.org/autobio/chap01.php"
+    },
+    {
+      "supports": "The opening quotation: means and ends are seed and tree",
+      "citation": "Indian Home Rule (Hind Swaraj), chapter 16",
+      "text": "indian-home-rule",
+      "chapter": 17
+    },
+    {
+      "supports": "Passive resistance wins rights by personal suffering",
+      "citation": "Indian Home Rule (Hind Swaraj), chapter 17",
+      "text": "indian-home-rule",
+      "chapter": 18
+    },
+    {
+      "supports": "Self-rule means learning to rule ourselves",
+      "citation": "Indian Home Rule (Hind Swaraj), chapter 14",
+      "text": "indian-home-rule",
+      "chapter": 15
+    },
+    {
+      "supports": "Truth is God, and nobody knows all of it",
+      "citation": "The Mind of Mahatma Gandhi, compiled by R. K. Prabhu and U. R. Rao",
+      "url": "https://www.mkgandhi.org/momgandhi/chap09.php"
+    },
+    {
+      "supports": "Civilisation is a way of acting, not a set of machines",
+      "citation": "Indian Home Rule (Hind Swaraj), chapter 13",
+      "text": "indian-home-rule",
+      "chapter": 14
+    },
+    {
+      "supports": "Religions are different roads to the same point",
+      "citation": "Indian Home Rule (Hind Swaraj), chapter 10",
+      "text": "indian-home-rule",
+      "chapter": 11
     }
   ]
 }

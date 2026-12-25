@@ -16,7 +16,8 @@
   "taught": [
     {
       "thinker": "ayer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ryle was Ayer’s tutor at Oxford. He suggested that Ayer should read Wittgenstein’s Tractatus, and then sent him to Vienna to find out what the philosophers of the Vienna Circle were doing."
     }
   ],
   "influenced": [
@@ -80,6 +81,38 @@
       "title": "On Thinking",
       "year": 1979,
       "synopsis": "Late essays, published after his death and edited by Konstantin Kolenda, on what thinking is when it is not simply the production of results. They include ‘Adverbial Verbs and Verbs of Thinking’ and ‘Thinking and Saying’."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Brighton on 19 August 1900",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ryle/"
+    },
+    {
+      "supports": "Category mistakes make a theory absurd",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/ryle/"
+    },
+    {
+      "supports": "Thinking first cannot be what makes every act intelligent",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/ryle/"
+    },
+    {
+      "supports": "What is wrong with the idea of a hidden mind",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 6.2",
+      "url": "https://plato.stanford.edu/entries/ryle/"
+    },
+    {
+      "supports": "Many mental words are about dispositions",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 8",
+      "url": "https://plato.stanford.edu/entries/ryle/"
+    },
+    {
+      "supports": "Thin and thick descriptions of thinking",
+      "citation": "Julia Tanney, ‘Gilbert Ryle’, Stanford Encyclopedia of Philosophy, section 11",
+      "url": "https://plato.stanford.edu/entries/ryle/"
     }
   ]
 }

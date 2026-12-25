@@ -71,5 +71,37 @@
       "year": 2000,
       "synopsis": "A posthumous collection of his philosophical essays from 1970 to 1993, with an autobiographical interview, edited by James Conant and John Haugeland. It shows his later account of incommensurability as a matter of differing conceptual categories, or lexicons."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Cincinnati on 18 July 1922",
+      "citation": "James A. Marcum, ‘Kuhn, Thomas S.’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/kuhn-ts/"
+    },
+    {
+      "supports": "A paradigm supplies the puzzles and the tools",
+      "citation": "Alexander Bird, ‘Thomas Kuhn’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    },
+    {
+      "supports": "A paradigm as a model of good work",
+      "citation": "Alexander Bird, ‘Thomas Kuhn’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    },
+    {
+      "supports": "Crisis, then revolution",
+      "citation": "Alexander Bird, ‘Thomas Kuhn’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    },
+    {
+      "supports": "Rivals who work in different worlds",
+      "citation": "The Structure of Scientific Revolutions, quoted in Alexander Bird, ‘Thomas Kuhn’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    },
+    {
+      "supports": "Theories do not come closer and closer to the truth",
+      "citation": "Alexander Bird, ‘Thomas Kuhn’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+    }
   ]
 }

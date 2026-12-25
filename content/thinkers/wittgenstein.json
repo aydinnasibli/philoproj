@@ -21,33 +21,41 @@
   "taught": [
     {
       "thinker": "anscombe",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Anscombe attended Wittgenstein’s lectures at Cambridge and said they freed her from phenomenalism. She became his close friend and, after he died, the main English translator of his writings."
     }
   ],
   "influenced": [
     {
       "thinker": "ayer",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ayer read Wittgenstein’s Tractatus at Ryle’s suggestion and at once gave a paper on it in Oxford. It strengthened his view about what makes words meaningful, which he later turned into the principle of verification."
     },
     {
       "thinker": "carnap",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Carnap read the Tractatus with the Vienna Circle. He took from Wittgenstein the view that truths of logic say nothing about the world, and used it to explain how an empiricist can accept logic and mathematics, though Wittgenstein was no empiricist himself."
     },
     {
       "thinker": "foot",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Foot, introduced to Wittgenstein’s work by Anscombe, used his later method of studying how words work in practice. She argued that moral words answer to public standards, so no one can simply decide for themselves what counts as good."
     },
     {
       "thinker": "kuhn",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Kuhn came to Wittgenstein’s work through Stanley Cavell at Berkeley. The later Wittgenstein was one source of Kuhn’s view that a word’s meaning depends on its links with others, and so of his claim that rival theories may not share a common language."
     },
     {
       "thinker": "murdoch",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Murdoch thought that moral philosophers of her day ignored the inner life partly because they misread Wittgenstein’s stress on public criteria for the meaning of words. Against them she defended the moral importance of private thought and attention."
     },
     {
       "thinker": "ryle",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "disputed",
+      "note": "Ryle taught Wittgenstein’s Tractatus at Oxford, but how much he took from him is uncertain. After it appeared the two seem to have worked along similar lines separately, and may have learned from each other."
     }
   ],
   "keyTakeaways": [
@@ -97,6 +105,43 @@
       "title": "On Certainty",
       "year": 1969,
       "synopsis": "Notes from the last eighteen months of his life, prompted by G. E. Moore’s defence of common sense. Some propositions are not known by evidence but stand fast, forming the bedrock on which all knowing and doubting rest."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Vienna, engineering studies and move to Russell",
+      "citation": "Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    },
+    {
+      "supports": "The limits of language as the limits of the world",
+      "citation": "Tractatus Logico-Philosophicus, 5.6, Ogden translation",
+      "url": "https://people.umass.edu/klement/tlp/tlp.html"
+    },
+    {
+      "supports": "The Tractatus ends by calling for silence",
+      "citation": "Tractatus Logico-Philosophicus, 7, quoted in Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    },
+    {
+      "supports": "For most words, meaning is use",
+      "citation": "Philosophical Investigations, section 43, quoted in Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    },
+    {
+      "supports": "Family resemblances instead of one shared feature",
+      "citation": "Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 3.4",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    },
+    {
+      "supports": "Why a wholly private language is impossible",
+      "citation": "Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    },
+    {
+      "supports": "Philosophy shows the fly the way out of the fly-bottle",
+      "citation": "Philosophical Investigations, section 309, quoted in Anat Biletzki and Anat Matar, ‘Ludwig Wittgenstein’, Stanford Encyclopedia of Philosophy, section 3.7",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/"
     }
   ]
 }

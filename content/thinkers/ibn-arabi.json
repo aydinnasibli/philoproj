@@ -26,7 +26,8 @@
   "influenced": [
     {
       "thinker": "mulla-sadra",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mulla Sadra treated Ibn Arabi’s mystical writings as real philosophy, with the force of proof. He drew on them throughout his work and joined their claim that all being is one to the tradition of Avicenna."
     }
   ],
   "keyTakeaways": [
@@ -71,6 +72,43 @@
       "title": "The Description of the Encompassing Circles (Insha al-Dawair)",
       "year": 0,
       "synopsis": "An early, compact treatise that sets out his picture of reality in general terms. Besides God, who exists by nature, and the world, which exists through God, it describes a ‘third thing’ that is neither existent nor non-existent, neither eternal nor new. The human being, who faces both God and the cosmos, stands as the link between them."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Murcia in 1165 and his early education",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "supports": "The boy’s meeting with Averroes",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "supports": "The opening quotation: ‘I follow the religion of Love’",
+      "citation": "The Tarjuman al-Ashwaq, poem XI, translated by Reynold A. Nicholson",
+      "url": "https://archive.org/details/india.history.resource.92698"
+    },
+    {
+      "supports": "He never used the phrase ‘unity of being’",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "supports": "Creatures borrow existence as coloured glass borrows light",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "supports": "Every thing is ‘He/not He’",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+    },
+    {
+      "supports": "God never shows himself twice in the same way",
+      "citation": "William Chittick, ‘Ibn ‘Arabī’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/ibn-arabi/"
     }
   ]
 }

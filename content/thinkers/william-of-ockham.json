@@ -81,5 +81,42 @@
       "year": 1341,
       "synopsis": "Written in 1341–42, it argues that the pope does not hold ‘fullness of power’ in temporal matters, that legitimate secular rule existed before and apart from the Church, and that the empire does not derive from the papacy."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His flight from Avignon in 1328 and excommunication",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 1.3",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "Only universal concepts and words exist, not universal things",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "The razor and its three exceptions: reason, experience and Scripture",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "Only substance and quality are kinds of real thing",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "Intuitive cognition shows whether a thing exists",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 6.2, quoting Ockham",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "A good act is willed because right reason requires it",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 7.1",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+      "supports": "A pope can fall into heresy, and papal power has limits",
+      "citation": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, ‘William of Ockham’, Stanford Encyclopedia of Philosophy, section 8",
+      "url": "https://plato.stanford.edu/entries/ockham/"
+    }
   ]
 }

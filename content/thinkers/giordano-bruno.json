@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "schelling",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Schelling named a dialogue of 1802 after Bruno. It treats Bruno’s view that God and nature are one as a step towards his own idealist philosophy of unity."
     },
     {
       "thinker": "spinoza",
@@ -91,6 +92,39 @@
       "title": "On the Threefold Minimum and Measure",
       "year": 1591,
       "synopsis": "The first of the Latin poems with prose commentary published at Frankfurt in 1591. It argues that bodies and magnitudes are made of minima — the atom, the point and the monad — against the Aristotelian view that matter is infinitely divisible."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Nola, near Naples, in early 1548",
+      "citation": "Dilwyn Knox, ‘Giordano Bruno’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/bruno/"
+    },
+    {
+      "supports": "His execution in Rome on 17 February 1600",
+      "citation": "Paul Richard Blum, ‘Giordano Bruno’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/giordano-bruno/"
+    },
+    {
+      "supports": "Copernicus as the starting point of a ‘new philosophy’",
+      "citation": "Dilwyn Knox, ‘Giordano Bruno’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/bruno/"
+    },
+    {
+      "supports": "An endless universe with countless solar systems",
+      "citation": "Dilwyn Knox, ‘Giordano Bruno’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/bruno/"
+    },
+    {
+      "supports": "Opposites coincide in the infinite, an idea taken from Nicholas of Cusa",
+      "citation": "Dilwyn Knox, ‘Giordano Bruno’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/bruno/"
+    },
+    {
+      "supports": "Actaeon: the hunter becomes the prey",
+      "citation": "The Heroic Enthusiasts, translated by L. Williams",
+      "text": "heroic-enthusiasts",
+      "chapter": 3
     }
   ]
 }

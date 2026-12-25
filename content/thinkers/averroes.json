@@ -26,19 +26,23 @@
   "influenced": [
     {
       "thinker": "aquinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Averroes had held that the intellect that receives thoughts is one for all human beings. Aquinas rejected this, but took over, with changes, Averroes’s account of how some animals can arise from matter without parents."
     },
     {
       "thinker": "duns-scotus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "On what metaphysics is about, Scotus worked out his own answer in debate with Averroes and Avicenna. He held that its subject is being, and that this includes God."
     },
     {
       "thinker": "ibn-khaldun",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Averroes’s writings on logic were part of Ibn Khaldun’s education and are discussed in his Muqaddimah."
     },
     {
       "thinker": "roger-bacon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bacon has long been seen as a pioneer in teaching Aristotle at Paris as Averroes and Avicenna had explained him. He used Averroes even in grammar, where he set nouns apart from verbs by what lasts and what passes."
     }
   ],
   "keyTakeaways": [
@@ -101,6 +105,39 @@
       "title": "Long Commentary on Aristotle’s Metaphysics",
       "year": 1190,
       "synopsis": "A line-by-line commentary on Aristotle’s Metaphysics, including his account of the First Cause and the celestial movers; one of the works that made him ‘the Commentator’ for Latin and Hebrew readers."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: born in Córdoba in 1126 to a family of judges",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "supports": "The opening quotation: truth cannot contradict truth",
+      "citation": "The Decisive Treatise, translated by Mohammad Jamil-ur-Rehman",
+      "text": "philosophy-and-theology-of-averroes",
+      "chapter": 1
+    },
+    {
+      "supports": "Philosophers, theologians and most people reach the truth by different paths",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 6.2",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "supports": "Things act by their own natures, against al-Ghazali",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "supports": "The world has always existed, yet has a First Cause",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "supports": "One intellect shared by all human beings, his final view",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
     }
   ]
 }

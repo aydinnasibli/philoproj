@@ -23,20 +23,24 @@
   "influenced": [
     {
       "thinker": "de-beauvoir",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Beauvoir met Sartre while both were preparing for the same examination, and they talked and worked together from then on. She was long seen as his follower, but her diaries show thoughts of her own, and he often relied on her to work out his."
     },
     {
       "thinker": "fanon",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Fanon used Sartre’s existentialism to think about how people make themselves who they are, but objected that Sartre’s account of Black poetry undermined his own lived experience. Sartre later wrote the preface to The Wretched of the Earth."
     },
     {
       "thinker": "merleau-ponty",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Merleau-Ponty met Sartre as a student and joined his resistance group during the war. In 1945 they founded the journal Les Temps Modernes with Beauvoir, and Merleau-Ponty was its political editor until 1952."
     },
     {
       "thinker": "murdoch",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Murdoch’s first book was about Sartre, and she helped to make him known in Britain. She worked out her own view of morality against his: she denied that values depend only on what we choose, with no moral reality outside us."
     }
   ],
   "keyTakeaways": [
@@ -89,6 +93,38 @@
       "title": "The Words",
       "year": 1964,
       "synopsis": "An account of his childhood, spent largely among his grandfather’s books. It examines, with irony, how a child came to see writing as his salvation, and it appeared in the year he declined the Nobel Prize."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The years of his birth and death",
+      "citation": "Jack Reynolds and Pierre-Jean Renaudie, ‘Jean-Paul Sartre’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/sartre/"
+    },
+    {
+      "supports": "The opening quotation: condemned to be free",
+      "citation": "Existentialism Is a Humanism (1945), translated by Philip Mairet",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+    },
+    {
+      "supports": "Existence comes before essence",
+      "citation": "Existentialism Is a Humanism (1945), translated by Philip Mairet",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+    },
+    {
+      "supports": "Whoever chooses, chooses an image for everybody",
+      "citation": "Existentialism Is a Humanism (1945), translated by Philip Mairet",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+    },
+    {
+      "supports": "The waiter who plays at being a waiter",
+      "citation": "Jack Reynolds and Pierre-Jean Renaudie, ‘Jean-Paul Sartre’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/sartre/"
+    },
+    {
+      "supports": "Scarcity turns people into rivals",
+      "citation": "Jack Reynolds and Pierre-Jean Renaudie, ‘Jean-Paul Sartre’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/sartre/"
     }
   ]
 }

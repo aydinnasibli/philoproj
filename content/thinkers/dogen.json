@@ -30,7 +30,8 @@
     },
     {
       "thinker": "watsuji-tetsuro",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Dogen’s writings were little known until Watsuji’s study The Monk Dogen brought them into philosophical discussion. In Watsuji’s own ethics, giving up the separate self echoes Dogen’s ‘to study the self is to forget the self’."
     },
     {
       "thinker": "nishitani-keiji",
@@ -97,6 +98,38 @@
       "title": "Shobogenzo Zuimonki (Record of Things Heard)",
       "year": 1238,
       "synopsis": "Informal talks written down by his disciple Ejo in the mid-1230s and edited later, so not a work from Dōgen’s own hand. In plain language he urges monks to accept poverty, to remember that death may come at any time, and to put the community’s needs before personal ambition or a reputation for learning."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in 1200 and his journey to China at twenty-four",
+      "citation": "‘Dogen Zenji’, Soto Zen Buddhism, the official site of the Soto school (Sotoshu)",
+      "url": "https://www.sotozen.com/eng/about/Buddha_founders/dogen_zenji.html"
+    },
+    {
+      "supports": "The opening quotation, on forgetting the self",
+      "citation": "Genjokoan (in another translation), quoted in Robert Carter and Erin McCarthy, ‘Watsuji Tetsurō’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/watsuji-tetsuro/"
+    },
+    {
+      "supports": "‘Just sitting’ in place of an elaborate use of koans",
+      "citation": "Shigenori Nagatomo, ‘Japanese Zen Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/japanese-zen/"
+    },
+    {
+      "supports": "Practice and awakening are one",
+      "citation": "Shigenori Nagatomo, ‘Japanese Zen Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/japanese-zen/"
+    },
+    {
+      "supports": "‘Being-time’: things and time cannot be separated",
+      "citation": "Shigenori Nagatomo, ‘Japanese Zen Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 7.3",
+      "url": "https://plato.stanford.edu/entries/japanese-zen/"
+    },
+    {
+      "supports": "Seated meditation under a master as the centre of all Buddhist traditions",
+      "citation": "Thomas Kasulis and Raquel Bouso, ‘Japanese Philosophy’, Stanford Encyclopedia of Philosophy, section 4.2.1",
+      "url": "https://plato.stanford.edu/entries/japanese-philosophy/"
     }
   ]
 }

@@ -23,7 +23,8 @@
     {
       "thinker": "austin",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Ayer and Austin argued for years. Austin made a point of attacking the view that we perceive only sense-data and not things themselves, and Ayer said that he went back to Oxford partly to work against Austin’s growing influence."
     }
   ],
   "keyTakeaways": [
@@ -76,6 +77,38 @@
       "title": "The Central Questions of Philosophy",
       "year": 1973,
       "synopsis": "Based on his Gifford Lectures at St Andrews in 1972–73, it surveys the nature of philosophy, perception, the physical world, persons and religion, and presents physical objects as a theory constructed from what is perceived rather than as constructions out of sense-data."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in London on 29 October 1910",
+      "citation": "Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ayer/"
+    },
+    {
+      "supports": "Statements are analytic or open to verification",
+      "citation": "Language, Truth and Logic, quoted in Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/ayer/"
+    },
+    {
+      "supports": "Metaphysics is nonsense, not merely uncertain",
+      "citation": "Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/ayer/"
+    },
+    {
+      "supports": "Moral judgements express emotion, a view he never gave up",
+      "citation": "Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ayer/"
+    },
+    {
+      "supports": "Things as made up of actual and possible sense experience",
+      "citation": "Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ayer/"
+    },
+    {
+      "supports": "Knowledge needs ‘the right to be sure’",
+      "citation": "The Problem of Knowledge, quoted in Graham Macdonald, Ádám Tamás Tuboly and Nikhil Krishnan, ‘Alfred Jules Ayer’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/ayer/"
     }
   ]
 }

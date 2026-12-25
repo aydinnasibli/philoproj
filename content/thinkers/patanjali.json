@@ -27,7 +27,8 @@
     },
     {
       "thinker": "vivekananda",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Vivekananda’s Raja Yoga of 1896 contains his own free English translation of the Yoga Sutra with a commentary in plain, conversational language. He called Patanjali the highest authority on this kind of yoga."
     }
   ],
   "keyTakeaways": [
@@ -64,6 +65,43 @@
       "synopsis": "The oldest commentary, which explains each sutra and answers objections, often from Buddhists. Tradition credits it to the sage Vyasa; Philipp Maas argues that it was made together with the sutras by Patanjali, while others date it later. The excerpt, on sutra II.15, is from James Haughton Woods’s translation (1914); square brackets are his.",
       "excerpt": "Just as a system of medicine has four divisions, [on] Disease [and on] Cause of Disease [and on] Health [and on] Remedy, so this system also has four divisions, [on] the Round-of-Rebirth [and on] the Cause of the Round-of-Rebirth [and on] Release [and on] the Way to Release.",
       "url": "https://archive.org/details/yogasystemofpata00pata"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The opening quotation, on stilling the mind",
+      "citation": "Yoga Sutra I.2, translated by James Haughton Woods, The Yoga-System of Patanjali (1914)",
+      "url": "https://archive.org/details/yoga-system-of-patanjali-by-james-haughton-woods"
+    },
+    {
+      "supports": "Practice and dispassion together quiet the mind",
+      "citation": "Yoga Sutra I.12–15, translated by James Haughton Woods, The Yoga-System of Patanjali (1914)",
+      "url": "https://archive.org/details/yoga-system-of-patanjali-by-james-haughton-woods"
+    },
+    {
+      "supports": "The five afflictions that keep suffering going",
+      "citation": "Yoga Sutra II.3, translated by James Haughton Woods, The Yoga-System of Patanjali (1914)",
+      "url": "https://archive.org/details/yoga-system-of-patanjali-by-james-haughton-woods"
+    },
+    {
+      "supports": "Friendliness, compassion and joy steady the mind",
+      "citation": "Yoga Sutra I.33, translated by James Haughton Woods, The Yoga-System of Patanjali (1914)",
+      "url": "https://archive.org/details/yoga-system-of-patanjali-by-james-haughton-woods"
+    },
+    {
+      "supports": "Ishvara, a special self untouched by affliction",
+      "citation": "Yoga Sutra I.24, translated by James Haughton Woods, The Yoga-System of Patanjali (1914)",
+      "url": "https://archive.org/details/yoga-system-of-patanjali-by-james-haughton-woods"
+    },
+    {
+      "supports": "The eight limbs of yoga",
+      "citation": "Edwin Bryant, ‘Yoga Sutras of Patanjali’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/yoga/"
+    },
+    {
+      "supports": "Unusual powers come from extreme concentration",
+      "citation": "Edwin Bryant, ‘Yoga Sutras of Patanjali’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/yoga/"
     }
   ]
 }

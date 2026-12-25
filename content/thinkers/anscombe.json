@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "foot",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Foot said that Anscombe introduced her to Wittgenstein’s philosophy when both were at Somerville College, Oxford. They were close friends all their lives, and both turned against the idea that only the good or bad results of an act matter."
     }
   ],
   "keyTakeaways": [
@@ -81,6 +82,48 @@
       "title": "The First Person",
       "year": 1975,
       "synopsis": "An essay arguing that ‘I’ is neither a name nor any other kind of referring expression. Treating it as one, she held, leads straight to Descartes’ view that the self is a mind distinct from the body."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her birth in Limerick on 18 March 1919",
+      "citation": "Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "Her protest against an honour for President Truman",
+      "citation": "Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "Killing the innocent as a means is always murder",
+      "citation": "‘Mr Truman’s Degree’, quoted in Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "Consequentialism, a word she invented",
+      "citation": "Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "One action, many true descriptions",
+      "citation": "Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "A shopping list and a detective’s list",
+      "citation": "Intention, quoted in Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "A cause need not make its effect certain",
+      "citation": "Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
+    },
+    {
+      "supports": "The word ‘I’ does not refer to anything",
+      "citation": "‘The First Person’, quoted in Eric Wiland and Julia Driver, ‘Gertrude Elizabeth Margaret Anscombe’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/anscombe/"
     }
   ]
 }

@@ -26,47 +26,59 @@
     {
       "thinker": "al-ghazali",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Al-Ghazali based a summary of philosophy on one of Avicenna’s books. In the Incoherence of the Philosophers he then attacked the system, condemning among other things the teaching that God does not know individual things as individuals."
     },
     {
       "thinker": "aquinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Aquinas took from Avicenna the idea that being is among the first notions the mind forms. He also followed him in using inner senses, beyond the outer five, to explain how cleverly some animals behave."
     },
     {
       "thinker": "averroes",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Averroes criticised Avicenna for treating existence as something distinct from what a thing is. He drew the argument from al-Farabi’s account of the ways the word ‘being’ is used."
     },
     {
       "thinker": "duns-scotus",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Avicenna had said that a nature such as horseness, taken by itself, is just that nature, neither one nor many. Scotus built on this: a common nature is real in things but needs something further to make it this individual."
     },
     {
       "thinker": "ibn-arabi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Ibn Arabi’s teaching that things have no being of their own restates in his language what Avicenna had argued: everything except the Necessary Existence is merely possible."
     },
     {
       "thinker": "maimonides",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Maimonides calls God the being whose existence is necessary, whose existence and essence are the same, as Avicenna had. In a letter he judged Avicenna’s work subtle and worth studying, though below al-Farabi’s."
     },
     {
       "thinker": "meister-eckhart",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Eckhart read Aristotle partly through Avicenna, whose works he had in Latin. Like Avicenna he held that in God existence and essence are the same."
     },
     {
       "thinker": "mulla-sadra",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Mulla Sadra began from Avicenna’s contrast between God, whose being is simple, and everything else, in which existence and essence are joined. He went on to hold that only existence is real, and that it comes in degrees."
     },
     {
       "thinker": "roger-bacon",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Bacon drew on Avicenna’s Metaphysics for his account of universal and particular natures, and on his theory of the inner senses when he wrote about memory and experience."
     },
     {
       "thinker": "suhrawardi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Suhrawardi was trained in Avicenna’s philosophy and built his own by criticising it. He rejected Avicenna’s account of definition and his view of bodies as matter joined to form, and made light the basic reality."
     },
     {
       "thinker": "ibn-tufayl",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Ibn Tufayl says he wrote Hayy ibn Yaqzan to explain the ‘Eastern philosophy’ that Avicenna had spoken of. He quotes Avicenna’s description of the glimpses of truth that come to a trained soul."
     }
   ],
   "keyTakeaways": [
@@ -127,6 +139,40 @@
       "url": "https://www.gutenberg.org/ebooks/58186",
       "excerpt": "Therefore this outflow unto which the soul reaches is a mental essence, not a body, not in a body, standing of itself, and one which stands towards the rational soul in the stead of light to sight; yet however with this difference, namely that light supplies unto sight the power of perceiving only, and not the perceived form, whereas this essence supplies, exclusively by and through its sole and single self, unto the rational power, the power of perceiving, and brings about therein the perceived forms also, as we have set forth above.",
       "text": "compendium-on-the-soul"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth near Bukhara, perhaps earlier than the traditional year 980",
+      "citation": "Dimitri Gutas, ‘Ibn Sina [Avicenna]’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/"
+    },
+    {
+      "supports": "The opening quotation: the soul does not die with the body",
+      "citation": "Compendium on the Soul, section 9",
+      "text": "compendium-on-the-soul",
+      "chapter": 11
+    },
+    {
+      "supports": "A chain of possible things needs a cause outside it, the Necessary Existent",
+      "citation": "Olga Lizzini, ‘Ibn Sina’s Metaphysics’, Stanford Encyclopedia of Philosophy, section 5.2",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+    },
+    {
+      "supports": "The person suspended in the air who still knows that they exist",
+      "citation": "Alfred Ivry, ‘Arabic and Islamic Psychology and Philosophy of Mind’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+    },
+    {
+      "supports": "An inner sense grasps the wolf’s hostility, which no outer sense perceives",
+      "citation": "Compendium on the Soul",
+      "text": "compendium-on-the-soul",
+      "chapter": 9
+    },
+    {
+      "supports": "In everything but God existence is added to essence",
+      "citation": "Sarah Pessin, ‘The Influence of Islamic Thought on Maimonides’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
     }
   ]
 }

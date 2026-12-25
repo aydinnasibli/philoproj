@@ -57,5 +57,37 @@
       "year": 0,
       "synopsis": "An account of his family, teachers, offices and travels ‘west and east’, one of the most detailed autobiographies in medieval Arabic. It includes the texts of his inaugural lectures in Cairo and his own record of his meetings with Timur outside Damascus."
     }
+  ],
+  "sources": [
+    {
+      "supports": "The opening quotation, on untruth in history",
+      "citation": "The Muqaddimah, Book One, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    },
+    {
+      "supports": "Partisanship as the first reason why historians go wrong",
+      "citation": "The Muqaddimah, Book One, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    },
+    {
+      "supports": "Group feeling comes from blood ties or something like them",
+      "citation": "The Muqaddimah, chapter 2, section 8, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    },
+    {
+      "supports": "Dynasties last three generations as a rule",
+      "citation": "The Muqaddimah, chapter 3, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    },
+    {
+      "supports": "Religion needs group feeling behind it to succeed",
+      "citation": "The Muqaddimah, chapter 3, section 6, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    },
+    {
+      "supports": "Low taxes bring in much, high taxes little",
+      "citation": "The Muqaddimah, chapter 3, section 36, translated by Franz Rosenthal (abridged edition)",
+      "url": "https://archive.org/details/the-muqaddimah-ibn-khaldun-an-introduction-to-history-abridged-edition-2015"
+    }
   ]
 }

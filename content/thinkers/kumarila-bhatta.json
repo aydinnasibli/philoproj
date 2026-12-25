@@ -65,5 +65,42 @@
       "year": 0,
       "synopsis": "A lost work that went over many of the same questions as the Shlokavarttika, including the authority of the Veda and the impossibility of an all-knowing person. Large parts can be recovered because the Buddhist philosopher Shantarakshita quoted them in the eighth century in order to answer them in his Tattvasamgraha."
     }
+  ],
+  "sources": [
+    {
+      "supports": "When he lived, and whom he argued with",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    },
+    {
+      "supports": "The opening quotation, on acting without a purpose",
+      "citation": "Shlokavarttika, translated by Ganganatha Jha (1907)",
+      "url": "https://archive.org/details/fine_slokavartika-of-kumarilabhatta-englishtranslation-ganganathajha-1907-bibliotheca"
+    },
+    {
+      "supports": "A belief stands until something overrides it",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    },
+    {
+      "supports": "We see things as the kinds of things they are",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    },
+    {
+      "supports": "No first agreement can explain how language began",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    },
+    {
+      "supports": "Words for kinds refer to real properties",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    },
+    {
+      "supports": "His arguments against a divine author of the Veda",
+      "citation": "Daniel Arnold, ‘Kumārila’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/kumaarila/"
+    }
   ]
 }

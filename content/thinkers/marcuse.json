@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "habermas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Habermas wrote his long essay on technology and science as ‘ideology’ in Marcuse’s honour. It was also a criticism of him."
     }
   ],
   "keyTakeaways": [
@@ -86,6 +87,43 @@
       "title": "The Aesthetic Dimension",
       "year": 1977,
       "synopsis": "His last book, a critique of orthodox Marxist aesthetics. Art’s political power lies in its form, which estranges us from everyday reality and preserves the image of a different one, not in the class content of its message."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Berlin on 19 July 1898",
+      "citation": "Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
+    },
+    {
+      "supports": "The opening quotation, from the start of One-Dimensional Man",
+      "citation": "One-Dimensional Man, quoted in Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
+    },
+    {
+      "supports": "Repression that serves domination and not life in common",
+      "citation": "Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
+    },
+    {
+      "supports": "Negative thinking, the point of his book on Hegel",
+      "citation": "Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
+    },
+    {
+      "supports": "How words of freedom can be used to keep people down",
+      "citation": "Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
+    },
+    {
+      "supports": "Tolerance that takes sides",
+      "citation": "‘Repressive Tolerance’ (1965)",
+      "url": "https://www.marcuse.org/herbert/publications/1960s/1965-repressive-tolerance-fulltext.html"
+    },
+    {
+      "supports": "Art can free people, and can also be used to rule them",
+      "citation": "Arnold Farr, ‘Herbert Marcuse’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/marcuse/"
     }
   ]
 }

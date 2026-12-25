@@ -21,7 +21,8 @@
   "taught": [
     {
       "thinker": "derrida",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Derrida went to Foucault’s seminar and then criticised his book on the history of madness, above all its reading of Descartes. The essay led to a break between them that never fully healed."
     }
   ],
   "influenced": [],
@@ -79,6 +80,48 @@
       "title": "The Use of Pleasure",
       "year": 1984,
       "synopsis": "The second volume of The History of Sexuality, published with the third, The Care of the Self, weeks before his death. Turning to classical Greece and, in the third volume, imperial Rome, they study how free men shaped their conduct through self-mastery and practices of the self, rather than through a code of prohibitions."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Poitiers on 15 October 1926",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "In knowing we control and in controlling we know",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.4",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "Watching, judging and examining",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.4",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "Archaeology: the hidden rules of what can be thought",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "What seems necessary may only have happened to come about",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "Power that manages life",
+      "citation": "The History of Sexuality, vol. 1, quoted in Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "Where there is power, there is resistance",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "supports": "From telling a priest to telling a doctor",
+      "citation": "Gary Gutting and Johanna Oksala, ‘Michel Foucault’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/foucault/"
     }
   ]
 }

@@ -29,7 +29,8 @@
   "influenced": [
     {
       "thinker": "aquinas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "In the Guide Maimonides argued that philosophy cannot settle whether the world is eternal, and Aquinas came to the same view. The third of Aquinas’s five proofs that God exists, from what is possible and what is necessary, closely follows one in the Guide."
     },
     {
       "thinker": "leibniz",
@@ -37,7 +38,8 @@
     },
     {
       "thinker": "meister-eckhart",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "In his Latin works Eckhart quotes Maimonides more often than anyone but Aristotle, and he read Aristotle himself partly through him."
     },
     {
       "thinker": "spinoza",
@@ -103,6 +105,41 @@
       "title": "Treatise on Resurrection",
       "year": 1191,
       "synopsis": "A reply to critics who accused him of denying the resurrection of the dead. He affirms it as a principle of faith while maintaining that the ultimate reward is the immortal life of the soul."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Córdoba in 1138",
+      "citation": "Kenneth Seeskin, ‘Maimonides’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/maimonides/"
+    },
+    {
+      "supports": "The opening quotation, on negative attributes of God",
+      "citation": "Guide for the Perplexed, Part I, chapter 58, translated by M. Friedländer",
+      "text": "guide-for-the-perplexed",
+      "chapter": 63
+    },
+    {
+      "supports": "Neither creation nor eternity can be demonstrated",
+      "citation": "Kenneth Seeskin, ‘Maimonides’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/maimonides/"
+    },
+    {
+      "supports": "Prophecy flows from God through the Active Intellect",
+      "citation": "Guide for the Perplexed, Part II, chapter 36, translated by M. Friedländer",
+      "text": "guide-for-the-perplexed",
+      "chapter": 118
+    },
+    {
+      "supports": "People bring many evils on themselves and one another",
+      "citation": "Guide for the Perplexed, Part III, chapter 11, translated by M. Friedländer",
+      "text": "guide-for-the-perplexed",
+      "chapter": 142
+    },
+    {
+      "supports": "Thirteen principles that bind every Jew",
+      "citation": "Kenneth Seeskin, ‘Maimonides’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/maimonides/"
     }
   ]
 }

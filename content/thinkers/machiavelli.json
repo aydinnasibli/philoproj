@@ -25,11 +25,13 @@
   "influenced": [
     {
       "thinker": "francis-bacon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bacon praised Machiavelli and writers like him for describing what people do, and not what they ought to do. His essays cite Machiavelli by name, as on the danger of a ruler who takes one side in his country’s quarrels."
     },
     {
       "thinker": "gramsci",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Gramsci used The Prince to explain what a revolutionary party should be: a ‘modern Prince’ which, like Machiavelli’s ruler, plans shrewdly and leads a people in building a state."
     },
     {
       "thinker": "hegel",
@@ -41,7 +43,8 @@
     },
     {
       "thinker": "isaiah-berlin",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Berlin saw in Machiavelli one of the first to break with the belief that all true values fit together. He granted that Machiavelli set only two ways of life against each other and was not a full pluralist."
     },
     {
       "thinker": "montesquieu",
@@ -49,11 +52,13 @@
     },
     {
       "thinker": "nietzsche",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nietzsche counted The Prince, with Thucydides, among the books closest to him, because its author refused to deceive himself and looked for reason in what is real and not in morality."
     },
     {
       "thinker": "rousseau",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Rousseau read The Prince as a book for the people: while seeming to advise rulers, it shows everyone how princes behave."
     },
     {
       "thinker": "spinoza",
@@ -152,5 +157,47 @@
       "chapter": 18,
       "what": "Read Chapter XVII: is it better to be loved or feared?"
     }
-  }
+  },
+  "sources": [
+    {
+      "supports": "His birth in Florence on 3 May 1469",
+      "citation": "Cary Nederman, ‘Niccolò Machiavelli’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    {
+      "supports": "His death on 21 June 1527",
+      "citation": "Cary Nederman, ‘Niccolò Machiavelli’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    {
+      "supports": "Politics as it is, not as people imagine it",
+      "citation": "The Prince, chapter 15, translated by W. K. Marriott",
+      "text": "the-prince",
+      "chapter": 16
+    },
+    {
+      "supports": "Safer to be feared than loved",
+      "citation": "The Prince, chapter 17, translated by W. K. Marriott",
+      "text": "the-prince",
+      "chapter": 18
+    },
+    {
+      "supports": "Good laws need good arms",
+      "citation": "The Prince, chapter 12, translated by W. K. Marriott",
+      "text": "the-prince",
+      "chapter": 13
+    },
+    {
+      "supports": "Rome’s quarrels led to laws that protected freedom",
+      "citation": "Discourses on Livy, Book I, chapter 4, translated by Ninian Hill Thomson",
+      "text": "discourses-on-livy",
+      "chapter": 5
+    },
+    {
+      "supports": "The people judge better than a prince",
+      "citation": "Discourses on Livy, Book I, chapter 58, translated by Ninian Hill Thomson",
+      "text": "discourses-on-livy",
+      "chapter": 59
+    }
+  ]
 }

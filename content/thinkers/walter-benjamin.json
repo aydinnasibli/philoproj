@@ -22,15 +22,18 @@
   "influenced": [
     {
       "thinker": "adorno",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Adorno and Benjamin were close friends, and Adorno’s first lecture as a teacher in Frankfurt, a programme for his own philosophy, owed a great deal to Benjamin. After Benjamin’s death he helped to edit and publish his writings."
     },
     {
       "thinker": "arendt",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "From Benjamin, Arendt took the idea of telling history in fragments: looking for moments when a tradition broke off, and saving what is worth keeping from the past. She also edited the first collection of his essays in English."
     },
     {
       "thinker": "derrida",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "What Derrida wrote about the messianic draws on two of Benjamin’s essays, one about violence and the law, the other about history."
     },
     {
       "thinker": "marcuse",
@@ -92,6 +95,38 @@
       "title": "The Arcades Project",
       "year": 1982,
       "synopsis": "The unfinished work of his last thirteen years, a mass of quotations and notes on nineteenth-century Paris — the arcades, Baudelaire, the flâneur, fashion and the commodity — meant to show the origins of capitalist modernity through ‘dialectical images’. It was published in German in 1982."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Berlin on 15 July 1892",
+      "citation": "Peter Osborne and Matthew Charles, ‘Walter Benjamin’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/benjamin/"
+    },
+    {
+      "supports": "His flight from Paris and his death at Port Bou",
+      "citation": "Peter Osborne and Matthew Charles, ‘Walter Benjamin’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/benjamin/"
+    },
+    {
+      "supports": "Culture and barbarism, the thought of the opening quotation",
+      "citation": "On the Concept of History, section 7, translated by Dennis Redmond",
+      "url": "https://www.marxists.org/reference/archive/benjamin/1940/history.htm"
+    },
+    {
+      "supports": "What reproduction does to the aura of a work of art",
+      "citation": "The Work of Art in the Age of Mechanical Reproduction, section 2, translated by Harry Zohn",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm"
+    },
+    {
+      "supports": "A memory seized in a moment of danger",
+      "citation": "On the Concept of History, section 6, translated by Dennis Redmond",
+      "url": "https://www.marxists.org/reference/archive/benjamin/1940/history.htm"
+    },
+    {
+      "supports": "The angel of history",
+      "citation": "On the Concept of History, section 9, translated by Dennis Redmond",
+      "url": "https://www.marxists.org/reference/archive/benjamin/1940/history.htm"
     }
   ]
 }

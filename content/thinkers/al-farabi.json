@@ -28,15 +28,18 @@
     {
       "thinker": "al-ghazali",
       "strength": "medium",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Al-Farabi had taught, with Aristotle, that the world has no beginning. Al-Ghazali saw this as a threat to the belief that God created the world in time, and in the Incoherence of the Philosophers he denied that the philosophers had proved it."
     },
     {
       "thinker": "averroes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Averroes learned from al-Farabi to treat dialectic as a method of its own beside strict proof. He also used al-Farabi’s analysis of the word ‘being’ against Avicenna, though he argued sharply with both men over logic."
     },
     {
       "thinker": "avicenna",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Avicenna says in his autobiography that he understood Aristotle’s Metaphysics only with al-Farabi’s help. He kept al-Farabi’s view that the science is about being as such, and not first of all about God."
     },
     {
       "thinker": "ibn-khaldun",
@@ -44,7 +47,8 @@
     },
     {
       "thinker": "maimonides",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Maimonides quoted al-Farabi more often in the Guide than anyone else from the Islamic tradition, and ranked him above Avicenna. Like him he describes prophecy as something that flows from God through the Active Intellect."
     },
     {
       "thinker": "mulla-sadra",
@@ -52,7 +56,8 @@
     },
     {
       "thinker": "ibn-tufayl",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In the introduction to Hayy ibn Yaqzan, Ibn Tufayl tells his reader that al-Farabi’s books, most of them on logic, will not give the direct knowledge of God that he is looking for."
     }
   ],
   "keyTakeaways": [
@@ -93,6 +98,43 @@
       "title": "The Enumeration of the Sciences (Ihsaʾ al-ʿulum)",
       "year": 0,
       "synopsis": "A survey of the sciences in Aristotle’s order: language, logic, the mathematical sciences (including music, optics and astronomy), physics, metaphysics, and finally political science together with Islamic law and theology. Translated twice into Latin in the twelfth century, it influenced how scholastics classified knowledge."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life: probably born about 870, died at Damascus in 950 or 951",
+      "citation": "Therese-Anne Druart, ‘al-Farabi’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
+    },
+    {
+      "supports": "The opening quotation, on cooperating to attain happiness",
+      "citation": "The Opinions of the People of the Virtuous City, quoted in Nadja Germann, ‘al-Farabi’s Philosophy of Society and Religion’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    {
+      "supports": "Demonstration belongs to philosophy, dialectic to theologians, rhetoric and poetry to persuasion",
+      "citation": "Therese-Anne Druart, ‘al-Farabi’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
+    },
+    {
+      "supports": "Metaphysics studies what all beings share, such as being and unity",
+      "citation": "Stephen Menn, ‘al-Fārābī’s Metaphysics’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+    },
+    {
+      "supports": "Religion is a set of opinions and actions laid down by a first ruler",
+      "citation": "Nadja Germann, ‘al-Farabi’s Philosophy of Society and Religion’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    {
+      "supports": "His Great Book of Music",
+      "citation": "Therese-Anne Druart, ‘al-Farabi’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
+    },
+    {
+      "supports": "His lost commentary denied the soul’s immortality, three Andalusian philosophers reported",
+      "citation": "Therese-Anne Druart, ‘al-Farabi’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
     }
   ]
 }

@@ -22,17 +22,21 @@
   "taught": [
     {
       "thinker": "fanon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Fanon’s description of what it is like to live in a Black body among white people is written in the manner of Merleau-Ponty and Sartre, though he also drew on Négritude, psychoanalysis, Hegel and Marx."
     },
     {
       "thinker": "foucault",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Foucault went to Merleau-Ponty’s lectures at the École Normale Supérieure and learned from him to ask about the limits of language. Later he argued that Merleau-Ponty’s kind of phenomenology could not solve the problem of what a human being is."
     }
   ],
   "influenced": [
     {
       "thinker": "derrida",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Derrida said that he had never studied Merleau-Ponty, and set his work against his. Yet scholars see how close Merleau-Ponty’s last studies of Husserl are to Derrida’s first ones."
     }
   ],
   "keyTakeaways": [
@@ -95,6 +99,43 @@
       "title": "The Visible and the Invisible",
       "year": 1964,
       "synopsis": "An unfinished manuscript with working notes, edited after his death by Claude Lefort. It criticises earlier philosophies of reflection and sets out a new ontology of ‘flesh’ and the ‘chiasm’, the intertwining of seer and seen."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Rochefort-sur-Mer on 14 March 1908",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+    },
+    {
+      "supports": "We can doubt one perception, never the whole world at once",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+    },
+    {
+      "supports": "The body schema, by which the body knows where it is",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+    },
+    {
+      "supports": "What the phantom limb shows about the body",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+    },
+    {
+      "supports": "Speaking is a gesture of the body",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+    },
+    {
+      "supports": "Freedom is never absolute",
+      "citation": "Jack Reynolds, ‘Merleau-Ponty, Maurice’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/merleau/"
+    },
+    {
+      "supports": "The ‘flesh’ that body and things have in common",
+      "citation": "Ted Toadvine, ‘Maurice Merleau-Ponty’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/"
     }
   ]
 }

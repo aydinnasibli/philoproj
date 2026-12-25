@@ -24,13 +24,15 @@
   "taught": [
     {
       "thinker": "nishitani-keiji",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Nishitani was Nishida’s student. He kept his teacher’s idea of nothingness as the place where things appear as they are, but thought that Nishida had not faced the modern problem of nihilism."
     }
   ],
   "influenced": [
     {
       "thinker": "watsuji-tetsuro",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nishida helped Watsuji to obtain a post at Kyoto University. Watsuji went his own way there: he worked less on Nishida’s philosophy than on the origins of Japanese culture and on ethics."
     }
   ],
   "keyTakeaways": [
@@ -83,6 +85,38 @@
       "title": "The Logic of Place and the Religious Worldview",
       "year": 1945,
       "synopsis": "His last completed essay, finished two months before his death. Religion begins, he argues, when the self becomes a problem to itself through the knowledge that it will die. God and the self are joined by ‘inverse correlation’: they meet through the self-denial of each, and never merge into one."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth near Kanazawa in 1870",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "Experience comes before the individual",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "Everything has its place, and the last place is absolute nothingness",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "Making art shows how seeing and acting are one, his ‘enactive intuition’",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "‘Self-identity of contradictories’: unity that keeps differences",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "The dispute over his wartime writings",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
     }
   ]
 }

@@ -27,7 +27,8 @@
   "influenced": [
     {
       "thinker": "averroes",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Averroes read Ibn Tufayl’s philosophical works, though he was not his pupil."
     }
   ],
   "keyTakeaways": [
@@ -63,6 +64,26 @@
       "title": "Poem on Medicine (Urjuza fi al-Tibb)",
       "year": 0,
       "synopsis": "A poem of about 7,700 verses in the simple rajaz metre, a form that Arabic physicians used so that students could learn a subject by heart. It describes illnesses and their treatment. The surviving manuscript is in Morocco. It is a reminder that its author made his career as a doctor, and that the dissections in his tale come from a medical mind."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The opening quotation: see for yourself, not on trust",
+      "citation": "The Life of Hayy ibn Yaqzan, introduction, translated by Simon Ockley",
+      "text": "hayy-ibn-yaqzan",
+      "chapter": 3
+    },
+    {
+      "supports": "A man born blind learns colours by name, then gains his sight",
+      "citation": "The Life of Hayy ibn Yaqzan, introduction, translated by Simon Ockley",
+      "text": "hayy-ibn-yaqzan",
+      "chapter": 3
+    },
+    {
+      "supports": "The highest state can only be described through images",
+      "citation": "The Life of Hayy ibn Yaqzan, translated by Simon Ockley",
+      "text": "hayy-ibn-yaqzan",
+      "chapter": 6
     }
   ]
 }

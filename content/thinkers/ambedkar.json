@@ -73,5 +73,43 @@
       "year": 1957,
       "synopsis": "His last book, published the year after he died. It arranges the life and teaching of the Buddha as a single narrative in numbered paragraphs, stressing reason, morality and equality. Many of his followers treat it as scripture. Other Buddhists criticise it for leaving out or reinterpreting traditional teachings on karma, rebirth and release."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth at Mhow on 14 April 1891",
+      "citation": "Frances W. Pritchett (Columbia University), ‘Dr. B. R. Ambedkar: timeline, 1890s’",
+      "url": "https://franpritchett.com/00ambedkar/timeline/1890s.html"
+    },
+    {
+      "supports": "His studies at Columbia, where John Dewey taught him",
+      "citation": "Frances W. Pritchett (Columbia University), ‘Dr. B. R. Ambedkar: timeline, 1910s’",
+      "url": "https://franpritchett.com/00ambedkar/timeline/1910s.html"
+    },
+    {
+      "supports": "The opening quotation: caste is a state of the mind",
+      "citation": "Annihilation of Caste (1936), section 20",
+      "url": "https://archive.org/details/annihilation-of-caste-with-a-reply-to-mahatma-gandhi"
+    },
+    {
+      "supports": "Caste divides the labourers, one above the other",
+      "citation": "Annihilation of Caste (1936), section 4",
+      "url": "https://archive.org/details/annihilation-of-caste-with-a-reply-to-mahatma-gandhi"
+    },
+    {
+      "supports": "Marriage within the group is the essence of caste",
+      "citation": "Castes in India: Their Mechanism, Genesis and Development (1916)",
+      "text": "castes-in-india",
+      "chapter": 2
+    },
+    {
+      "supports": "Democracy is shared life and respect for others",
+      "citation": "Annihilation of Caste (1936), section 14",
+      "url": "https://archive.org/details/annihilation-of-caste-with-a-reply-to-mahatma-gandhi"
+    },
+    {
+      "supports": "Principles in place of rules in religion",
+      "citation": "Annihilation of Caste (1936), section 24",
+      "url": "https://archive.org/details/annihilation-of-caste-with-a-reply-to-mahatma-gandhi"
+    }
   ]
 }

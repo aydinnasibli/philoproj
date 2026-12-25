@@ -18,11 +18,13 @@
     {
       "thinker": "derrida",
       "strength": "weak",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "In ‘Signature Event Context’, Derrida discussed Austin’s theory of what we do with words. He objected that Austin set aside words that are quoted or not meant seriously. A long quarrel with the philosopher John Searle followed."
     },
     {
       "thinker": "habermas",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "From Austin and John Searle, Habermas took the idea that speaking is a way of acting. He built his theory of communication on Austin’s point that the same words can state a fact or, for example, give a warning."
     }
   ],
   "keyTakeaways": [
@@ -79,6 +81,43 @@
       "title": "Philosophical Papers",
       "year": 1961,
       "synopsis": "His collected papers, edited after his death by J. O. Urmson and G. J. Warnock, including ‘Other Minds’, ‘Truth’, ‘A Plea for Excuses’, ‘Ifs and Cans’ and ‘Performative Utterances’."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Lancaster on 26 March 1911",
+      "citation": "Guy Longworth, ‘John Langshaw Austin’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
+    },
+    {
+      "supports": "Ordinary language is not the last word, the thought of the opening quotation",
+      "citation": "‘A Plea for Excuses’, quoted in Federica Berdini, ‘Austin, John Langshaw’, Internet Encyclopedia of Philosophy, section 1",
+      "url": "https://iep.utm.edu/john-austin/"
+    },
+    {
+      "supports": "Words that do something, such as naming a ship",
+      "citation": "Federica Berdini, ‘Austin, John Langshaw’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/john-austin/"
+    },
+    {
+      "supports": "Three acts in one utterance",
+      "citation": "Guy Longworth, ‘John Langshaw Austin’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
+    },
+    {
+      "supports": "‘I know’ works much like ‘I promise’",
+      "citation": "Guy Longworth, ‘John Langshaw Austin’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
+    },
+    {
+      "supports": "What excuses teach about freedom and responsibility",
+      "citation": "Guy Longworth, ‘John Langshaw Austin’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
+    },
+    {
+      "supports": "When a statement is true",
+      "citation": "‘Truth’, quoted in Guy Longworth, ‘John Langshaw Austin’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
     }
   ]
 }

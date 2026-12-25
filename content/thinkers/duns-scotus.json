@@ -26,16 +26,19 @@
   "influenced": [
     {
       "thinker": "heidegger",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Heidegger’s habilitation thesis, the work that qualified him to teach at a university, was about Scotus: finished in 1915, it studied his doctrine of categories and of meaning."
     },
     {
       "thinker": "peirce",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Peirce’s general theory of signs goes back to that of Scotus, as later developed by John of St Thomas. Peirce made it a theory of three-way relations between an object, the sign that stands for it and the interpretation the sign produces."
     },
     {
       "thinker": "william-of-ockham",
       "strength": "strong",
-      "nature": "critic"
+      "nature": "critic",
+      "note": "Ockham learned from Scotus on many points but attacked the centre of his metaphysics. He argued against the claims that a nature such as humanity is really common to many things and that it is ‘formally’ distinct from what makes each one individual."
     }
   ],
   "keyTakeaways": [
@@ -88,6 +91,38 @@
       "title": "Quodlibetal Questions",
       "year": 1306,
       "synopsis": "The record of his only quodlibetal disputation as master at Paris, held in Advent 1306 or Lent 1307, on questions ranging from the Trinity and God’s omnipotence to the moral goodness of acts."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, ordination and death at Cologne",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "Praise for his ‘most subtle intellect’ in 1304",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "Some words mean the same of God and of creatures",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "‘Infinite being’ is our best simple concept of God",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "Common natures made individual by ‘thisness’",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 3.3",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "Natural law in the strict sense covers only self-evident necessary truths",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 5.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
     }
   ]
 }

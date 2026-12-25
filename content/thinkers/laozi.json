@@ -34,11 +34,13 @@
     },
     {
       "thinker": "wang-bi",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Wang Bi wrote the most important philosophical commentary on Laozi’s book, and one of the two versions through which it has mainly been read. He found in it the teaching that all things have their root in ‘nothingness’."
     },
     {
       "thinker": "zhuangzi",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "The Zhuangzi tells of meetings between Laozi and Confucius and shares themes with Laozi’s book, such as naturalness. But Zhuangzi did not give up on language as Laozi seems to: he argued with the logicians of his day and doubted only that words simply mirror reality."
     }
   ],
   "keyTakeaways": [
@@ -67,6 +69,48 @@
       "excerpt": "The highest excellence is like (that of) water. The excellence of water appears in its benefiting all things, and in its occupying, without striving (to the contrary), the low place which all men dislike. Hence (its way) is near to (that of) the Tao.",
       "url": "https://www.gutenberg.org/ebooks/216",
       "text": "tao-te-ching"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "The account of his life in Sima Qian’s history",
+      "citation": "Alan Chan, ‘Laozi’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+      "supports": "The Daodejing as an anthology by many hands",
+      "citation": "Alan Chan, ‘Laozi’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+      "supports": "The opening quotation: the Tao that can be trodden",
+      "citation": "Tao Te Ching, chapter 1, translated by James Legge",
+      "text": "tao-te-ching",
+      "chapter": 1
+    },
+    {
+      "supports": "Beauty makes ugliness thinkable",
+      "citation": "Tao Te Ching, chapter 2, translated by James Legge",
+      "text": "tao-te-ching",
+      "chapter": 1
+    },
+    {
+      "supports": "The ruler who prizes nothing rare",
+      "citation": "Tao Te Ching, chapter 3, translated by James Legge",
+      "text": "tao-te-ching",
+      "chapter": 1
+    },
+    {
+      "supports": "The Tao follows its own nature",
+      "citation": "Tao Te Ching, chapter 25, translated by James Legge",
+      "text": "tao-te-ching",
+      "chapter": 1
+    },
+    {
+      "supports": "Soft water overcomes what is hard",
+      "citation": "Tao Te Ching, chapter 78, translated by James Legge",
+      "text": "tao-te-ching",
+      "chapter": 2
     }
   ]
 }

@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "rawls",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Rawls met Berlin during a stay at Oxford as a young teacher, and was influenced by him. Both defended liberalism, but Berlin’s belief that values clash without one right answer also puts a question to theories like that of Rawls."
     }
   ],
   "keyTakeaways": [
@@ -86,6 +87,43 @@
       "title": "The Crooked Timber of Humanity",
       "year": 1990,
       "synopsis": "Essays on utopianism, the Counter-Enlightenment, romanticism and nationalism, edited by Henry Hardy and titled after a sentence of Kant. Its opening essay, ‘The Pursuit of the Ideal’, is his clearest late statement of value pluralism."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Riga in 1909",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "Negative liberty, or not being held back by others",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 5.1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "Positive liberty, and how it can be twisted",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 5.1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "Real values can clash",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "The belief in one true answer, which he called monism",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "A shared human horizon, which keeps pluralism from relativism",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 4.4",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    {
+      "supports": "What he learned from Vico and Herder",
+      "citation": "Joshua L. Cherniss and Henry Hardy, ‘Isaiah Berlin’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/berlin/"
     }
   ]
 }

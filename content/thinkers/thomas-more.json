@@ -22,7 +22,8 @@
   "influenced": [
     {
       "thinker": "francis-bacon",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Bacon’s New Atlantis answers More’s book directly. It mentions a ‘Feigned Commonwealth’ in which couples see each other naked before they marry, a custom of the Utopians, and says that the people of its own island disapprove."
     }
   ],
   "keyTakeaways": [
@@ -81,6 +82,42 @@
       "title": "The Sadness of Christ",
       "year": 1535,
       "synopsis": "A Latin meditation, written in the Tower, on Christ’s agony in the garden of Gethsemane, breaking off at his arrest. It reflects on fear, courage and faithfulness in the face of death."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His execution for high treason on 6 July 1535",
+      "citation": "Gerard B. Wegemer, ‘Thomas More’, Stanford Encyclopedia of Philosophy, section 11",
+      "url": "https://plato.stanford.edu/entries/thomas-more/"
+    },
+    {
+      "supports": "The opening quotation, More’s doubtful last word on Utopia",
+      "citation": "Utopia, Book II, closing paragraph, translated by Gilbert Burnet",
+      "text": "utopia",
+      "chapter": 11
+    },
+    {
+      "supports": "Sheep that ‘devour men’: enclosure drives people to theft",
+      "citation": "Utopia, Book I, translated by Gilbert Burnet",
+      "text": "utopia",
+      "chapter": 2
+    },
+    {
+      "supports": "So many hanged, and still so many thieves",
+      "citation": "Utopia, Book I, translated by Gilbert Burnet",
+      "text": "utopia",
+      "chapter": 2
+    },
+    {
+      "supports": "Utopia has no private property",
+      "citation": "Utopia, Book I, translated by Gilbert Burnet",
+      "text": "utopia",
+      "chapter": 3
+    },
+    {
+      "supports": "As Chancellor he upheld the heresy laws, and six people were executed",
+      "citation": "Gerard B. Wegemer, ‘Thomas More’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/thomas-more/"
     }
   ]
 }

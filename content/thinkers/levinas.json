@@ -23,11 +23,13 @@
   "influenced": [
     {
       "thinker": "derrida",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Derrida’s long essay ‘Violence and Metaphysics’ (1964) was about Levinas. It shows great sympathy for his thought about the other person, but also keeps some distance from it. Derrida returned to him in 1996, in a text about hospitality."
     },
     {
       "thinker": "enrique-dussel",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Dussel took from Levinas the idea that ethics begins when two people meet face to face. He gave it a political and historical setting, asking where one person dominates another and how that can be ended."
     }
   ],
   "keyTakeaways": [
@@ -84,6 +86,38 @@
       "title": "Ethics and Infinity",
       "year": 1982,
       "synopsis": "Radio conversations with Philippe Nemo, a short and accessible account of his life, reading and main ideas, including the face and asymmetrical responsibility. It is widely used as an introduction to his thought."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Kaunas, Lithuania",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    },
+    {
+      "supports": "Ethics comes first in philosophy",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    },
+    {
+      "supports": "The encounter with another person",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    },
+    {
+      "supports": "The face interrupts what I am doing and calls me to account",
+      "citation": "Totality and Infinity, quoted in Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy, section 2.3.1",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    },
+    {
+      "supports": "Being responsible in place of others",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy, section 2.4",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    },
+    {
+      "supports": "Plato’s good and Descartes’ infinite as forerunners",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy, section 2.3.2",
+      "url": "https://plato.stanford.edu/entries/levinas/"
     }
   ]
 }

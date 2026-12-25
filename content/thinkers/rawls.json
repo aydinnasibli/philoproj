@@ -75,5 +75,42 @@
       "year": 2009,
       "synopsis": "His Princeton senior thesis of 1942, an intensely religious study that treats sin and faith in terms of community between persons and with God. Published after his death together with ‘On My Religion’, a short later essay on how he lost his faith."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Baltimore",
+      "citation": "Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+      "supports": "The veil of ignorance",
+      "citation": "Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 4.6",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+      "supports": "The two principles of justice",
+      "citation": "Justice as Fairness, quoted in Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+      "supports": "Inequalities must help those who have least",
+      "citation": "Justice as Fairness, quoted in Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+      "supports": "Nobody deserves the family or the talents they are born with",
+      "citation": "Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+      "supports": "Utilitarianism forgets that people are separate",
+      "citation": "A Theory of Justice, quoted in Henry S. Richardson, ‘Rawls, John’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/rawls/"
+    },
+    {
+      "supports": "Power must be used in ways that all citizens can accept",
+      "citation": "Leif Wenar, ‘John Rawls’, Stanford Encyclopedia of Philosophy, section 3.5",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    }
   ]
 }

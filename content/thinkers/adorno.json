@@ -23,7 +23,8 @@
   "influenced": [
     {
       "thinker": "habermas",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Habermas was Adorno’s student and assistant in Frankfurt. He later objected that Adorno had treated reason as if it were only a tool of control, and set beside it the reason people use when they try to understand one another."
     }
   ],
   "keyTakeaways": [
@@ -86,6 +87,43 @@
       "title": "Kierkegaard: Construction of the Aesthetic",
       "year": 1933,
       "synopsis": "His habilitation thesis, written under Paul Tillich. It reads Kierkegaard’s inward existence as itself shaped by the bourgeois interior and social history, an early example of Adorno’s method of immanent critique."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His birth on 11 September 1903 and his years in Frankfurt",
+      "citation": "Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "No right life in a false one, and ‘the whole is the false’",
+      "citation": "Minima Moralia, quoted in Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 7.1",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "Enlightenment turns back into myth",
+      "citation": "Dialectic of Enlightenment, quoted in Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "What concepts leave out",
+      "citation": "Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "The culture industry stops people from judging for themselves",
+      "citation": "‘Culture Industry Reconsidered’, quoted in Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "Auschwitz, where every person became a specimen",
+      "citation": "Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 7.1",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "supports": "Difficult modern art keeps more of its independence",
+      "citation": "Henry Pickford and Lambert Zuidervaart, ‘Theodor W. Adorno’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/adorno/"
     }
   ]
 }

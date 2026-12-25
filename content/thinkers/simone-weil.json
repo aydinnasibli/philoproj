@@ -22,11 +22,13 @@
   "influenced": [
     {
       "thinker": "camus",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Camus published The Need for Roots in 1949, after Weil’s death, and it was only the first of eleven volumes of hers that he brought out. She was also a model for the rebels he wrote about."
     },
     {
       "thinker": "murdoch",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Murdoch took from Weil the idea of attention, a patient and just way of looking at other people, and the idea that the self has to fall silent before we can see what is real."
     }
   ],
   "keyTakeaways": [
@@ -79,6 +81,43 @@
       "title": "Waiting for God",
       "year": 1950,
       "synopsis": "Letters to Father Perrin and essays edited by him, including her spiritual autobiography, ‘Reflections on the Right Use of School Studies with a View to the Love of God’ and ‘The Love of God and Affliction’. It is the main source for her religious experiences and her reasons for not being baptised."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Her birth in Paris on 3 February 1909",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Force turns a person into a thing",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Affliction joins pain, distress and loss of standing",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Obligations in place of rights",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Uprootedness as a danger to the soul",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Attention means letting go of the ego",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    },
+    {
+      "supports": "Decreation, giving up one’s power out of love",
+      "citation": "A. Rebecca Rozelle-Stone and Benjamin P. Davis, ‘Simone Weil’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
     }
   ]
 }

@@ -76,5 +76,42 @@
       "year": 1977,
       "synopsis": "Written with the neurophysiologist John Eccles. Popper uses his theory of three worlds to defend the view that mind and brain are distinct and interact, against materialist theories of mind."
     }
+  ],
+  "sources": [
+    {
+      "supports": "His birth in Vienna on 28 July 1902",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "A theory is scientific if experience could show it false",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "One counter-example outweighs any number of confirmations",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "There is no pure observation",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "All knowledge stays provisional",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "His defence of democracy against totalitarian ideas",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "supports": "The three worlds",
+      "citation": "Stephen Thornton, ‘Karl Popper’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    }
   ]
 }

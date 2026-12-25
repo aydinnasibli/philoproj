@@ -26,7 +26,8 @@
   "influenced": [
     {
       "thinker": "mulla-sadra",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Suhrawardi had ranked everything by intensity of light. Mulla Sadra kept the idea of degrees but applied it to existence instead, which Suhrawardi had treated as a concept in the mind."
     }
   ],
   "keyTakeaways": [
@@ -74,6 +75,43 @@
       "title": "A Tale of Occidental Exile (Qissat al-Ghurba al-Gharbiyya)",
       "year": 0,
       "synopsis": "A symbolic story in Arabic. The narrator is imprisoned at the bottom of a deep well in the city of Qayrawan, in the west. A hoopoe brings a message from his father, and he sets out by sea for Mount Sinai. The west, where the sun sets, stands for the world of matter, and the journey for the soul’s return to its origin."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "Trained in Avicenna’s philosophy, he founded an ‘Illuminationist’ tradition",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "His birth about 1154 and his studies at Maragha",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "His fall at Aleppo, where he had alienated the religious leaders",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "The opening quotation: nothing is more evident than light",
+      "citation": "Philosophy of Illumination, section 107, quoted in Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 2.2",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "Everything proceeds from the Light of Lights",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "Seeing needs the object’s presence, with nothing in the way",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+      "supports": "A separate ‘world of images’",
+      "citation": "Roxanne Marcotte, ‘Suhrawardi’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/"
     }
   ]
 }

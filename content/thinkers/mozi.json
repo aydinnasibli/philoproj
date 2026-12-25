@@ -70,5 +70,42 @@
       "year": 0,
       "synopsis": "Technical instructions for holding a walled town against siege, of which about half are lost. They deal with ladders, tunnels, flooding, signals and the organisation of defenders. The chapters are later work of the Mohist movement and their date is uncertain. They show how its opposition to conquest was put into practice."
     }
+  ],
+  "sources": [
+    {
+      "supports": "How little is known of his life",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "supports": "The Mozi is a collection by anonymous authors",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "supports": "Care for others’ lives, families and communities as for one’s own",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "supports": "Benefit means wealth, population and social order",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "supports": "Stealing peaches is punished: the argument against war",
+      "citation": "Mozi, chapter 17, translated by Yi-pao Mei, The Works of Motse (1929)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.283868"
+    },
+    {
+      "supports": "Following tradition does not make an action right",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "supports": "Heaven cares impartially for everybody",
+      "citation": "Chris Fraser, ‘Mohism’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    }
   ]
 }

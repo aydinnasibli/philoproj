@@ -28,23 +28,28 @@
   "influenced": [
     {
       "thinker": "hegel",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his lectures on the philosophy of religion Hegel quotes Eckhart’s saying that the eye with which God sees him is the eye with which he sees God. He praised such older theologians for grasping a depth that the Protestant theology of his own day had neglected."
     },
     {
       "thinker": "heidegger",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Heidegger borrowed Eckhart’s word Gelassenheit, ‘letting go’ or ‘releasement’, but adapted it to purposes of his own, which has made Eckhart’s original use of it harder to see."
     },
     {
       "thinker": "nicholas-of-cusa",
-      "strength": "strong"
+      "strength": "strong",
+      "note": "Asked about Eckhart, Nicholas of Cusa defended him: he had never found him saying that creature and creator are the same, and he admired his gifts. Yet he wanted Eckhart’s books kept from the public, who were not ready for them."
     },
     {
       "thinker": "schopenhauer",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Schopenhauer claimed that Eckhart and the Buddha taught the same thing at bottom. The difference, he wrote, was that the Buddha could speak plainly, while Eckhart had to dress his thoughts in Christian myth, which became for him little more than symbol."
     },
     {
       "thinker": "nishitani-keiji",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nishitani welcomed Eckhart’s hints of a Godhead that is absolute nothingness, while noting how far this lies from orthodox Christianity, which treats nothingness only as the lack of being out of which God creates."
     }
   ],
   "keyTakeaways": [
@@ -102,6 +107,48 @@
       "title": "Defence",
       "year": 1326,
       "synopsis": "His Latin reply to the lists of suspect articles drawn up at Cologne, explaining the sense in which he meant them and insisting that he could err but could not be a heretic, since heresy is a matter of the will."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life and origins in Thuringia",
+      "citation": "Amber L. Griffioen, ‘Meister Eckhart’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/meister-eckhart/"
+    },
+    {
+      "supports": "The pope’s bull of 1329 against his teaching",
+      "citation": "Amber L. Griffioen, ‘Meister Eckhart’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/meister-eckhart/"
+    },
+    {
+      "supports": "The opening quotation: the eye with which he sees God",
+      "citation": "Meister Eckhart, sermon ‘Qui audit me’, translated by C. de B. Evans (1924), volume 1",
+      "url": "https://archive.org/details/in.ernet.dli.2015.31707"
+    },
+    {
+      "supports": "‘God’s ground is my ground’, and works done ‘without why’",
+      "citation": "Meister Eckhart, sermon ‘In hoc apparuit caritas Dei’, translated by C. de B. Evans (1924), volume 1",
+      "url": "https://archive.org/details/in.ernet.dli.2015.31707"
+    },
+    {
+      "supports": "Loving God for profit is loving him as one loves a cow",
+      "citation": "Meister Eckhart, German sermons, translated by C. de B. Evans (1924), volume 1",
+      "url": "https://archive.org/details/in.ernet.dli.2015.31707"
+    },
+    {
+      "supports": "Creatures in themselves are nothing",
+      "citation": "Meister Eckhart, German sermons, translated by C. de B. Evans (1924), volume 1",
+      "url": "https://archive.org/details/in.ernet.dli.2015.31707"
+    },
+    {
+      "supports": "God exists because he understands",
+      "citation": "Meister Eckhart, Parisian Questions, question 1, quoted in Amber L. Griffioen, ‘Meister Eckhart’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/meister-eckhart/"
+    },
+    {
+      "supports": "Martha ranked above Mary",
+      "citation": "Amber L. Griffioen, ‘Meister Eckhart’, Stanford Encyclopedia of Philosophy, section 9.3",
+      "url": "https://plato.stanford.edu/entries/meister-eckhart/"
     }
   ]
 }
