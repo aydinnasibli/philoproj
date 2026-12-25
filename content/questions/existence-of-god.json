@@ -1,0 +1,194 @@
+{
+  "slug": "existence-of-god",
+  "title": "Does God exist?",
+  "topic": "The existence of God",
+  "status": "published",
+  "position": 6,
+  "summary": "Anselm thought that the idea of God proves it. Kant said no proof can reach that far. Eight philosophers on design, suffering, betting on God and losing him.",
+  "sides": [
+    {
+      "thinker": "anselm",
+      "answer": "Yes, and thinking alone can prove it."
+    },
+    {
+      "thinker": "kant",
+      "answer": "No proof can reach that far."
+    }
+  ],
+  "opening": [
+    "Most people who ever lived have believed in a god, or in many. They learned it from their parents, their holy books, or something that happened to them. Philosophers asked a narrower question. Put all of that aside for a moment. Can thinking settle it?",
+    "Some believed that it could, starting from the idea of God or from the order of the world. Others answered that the world also contains a great deal of pain, and that has to be explained too. And some said that proof was never the point."
+  ],
+  "stands": [
+    {
+      "answer": "Yes, and reason can show it",
+      "thinkers": [
+        "anselm",
+        "avicenna",
+        "aquinas",
+        "descartes",
+        "leibniz"
+      ]
+    },
+    {
+      "answer": "Reason can’t settle it",
+      "thinkers": [
+        "pascal",
+        "hume",
+        "kant",
+        "william-james"
+      ]
+    },
+    {
+      "answer": "No. We made him ourselves",
+      "thinkers": [
+        "feuerbach",
+        "marx",
+        "nietzsche"
+      ]
+    },
+    {
+      "answer": "The world never needed a creator",
+      "thinkers": [
+        "buddha",
+        "mahavira"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Can an idea prove it?",
+      "voices": [
+        {
+          "thinker": "anselm",
+          "answer": "Yes. The greatest thing must be real",
+          "text": "By “God” we mean something than which nothing greater can be thought. Even a person who denies God has that idea in mind. But if it were only an idea, we could think of something greater, namely the same thing existing. So it can’t be only an idea.",
+          "source": {
+            "label": "Proslogion, Chapter II. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "kant",
+          "answer": "No. Existing adds nothing to an idea",
+          "text": "Describe a hundred coins as fully as you like. When you add that they exist, the description does not get any longer. You are saying that something in the world fits it, and to know that you have to go and look. God can’t be looked for in that way.",
+          "quote": "A hundred real dollars contain no more than a hundred possible dollars.",
+          "source": {
+            "label": "Critique of Pure Reason, on the ontological proof",
+            "text": "critique-of-pure-reason",
+            "chapter": 37
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does the world show a maker?",
+      "voices": [
+        {
+          "thinker": "aquinas",
+          "answer": "Yes. It behaves as if aimed",
+          "text": "Things without minds act in regular ways, and it mostly turns out well. An arrow finds the target only because an archer aimed it. So something with a mind must be directing nature. This is the last of his five ways to God.",
+          "source": {
+            "label": "Summa Theologiae, Part I, Question 2. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "hume",
+          "answer": "It shows much less than you think",
+          "text": "Say that the world does look made. Was there one maker or a team? A master, or a beginner who spoiled it and walked off? Philo, a character in his dialogue, says that the evidence fits all of these. An imperfect world can’t prove a perfect builder.",
+          "quote": "the first rude essay of some infant deity, who afterwards abandoned it, ashamed of his lame performance",
+          "source": {
+            "label": "Dialogues Concerning Natural Religion, Part 5",
+            "text": "dialogues-concerning-natural-religion",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Why would a good God allow suffering?",
+      "voices": [
+        {
+          "thinker": "augustine",
+          "answer": "He didn’t make evil. It is something missing",
+          "text": "Everything that exists is good, so far as it exists. Evil is good going missing, as blindness is the loss of sight. God made no such thing. It came in when free beings turned away from him.",
+          "quote": "all which is corrupted is deprived of good",
+          "source": {
+            "label": "Confessions, Book VII",
+            "text": "confessions",
+            "chapter": 7
+          }
+        },
+        {
+          "thinker": "voltaire",
+          "answer": "Look at Lisbon and say that again",
+          "text": "In 1755 an earthquake, a flood and fires destroyed Lisbon and killed tens of thousands of people. It was All Saints’ Day and the churches were full. Voltaire went on believing in a creator. What he could not stand was hearing that everything happens for the best.",
+          "quote": "If this is the best of possible worlds, what then are the others?",
+          "source": {
+            "label": "Candide, Chapter VI",
+            "text": "candide",
+            "chapter": 7
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can you believe without a proof?",
+      "voices": [
+        {
+          "thinker": "pascal",
+          "answer": "You have to bet, so bet on God",
+          "text": "Reason can’t decide, and you can’t sit the game out, because living without God is a bet as well. So look at the stakes. You risk one short life and may win an eternity. If faith won’t come, he adds, live as believers do and it may follow.",
+          "quote": "If you gain, you gain all; if you lose, you lose nothing.",
+          "source": {
+            "label": "Pensées, Section III",
+            "text": "pensees",
+            "chapter": 5
+          }
+        },
+        {
+          "thinker": "nietzsche",
+          "answer": "That belief is over. Now the sea is open",
+          "text": "He does not try to show that there is no God. He says that educated Europe has stopped believing, and has not noticed how much will fall with the belief, its whole morality included. That is frightening. For a free spirit it is also a dawn.",
+          "quote": "At last the horizon seems open once more, granting even that it is not bright; our ships can at last put out to sea in face of every danger",
+          "source": {
+            "label": "The Joyful Wisdom, Section 343",
+            "text": "joyful-wisdom",
+            "chapter": 11
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "good-life",
+      "why": "What is life for, with or without God?"
+    },
+    {
+      "question": "free-will",
+      "why": "If he knows what you will do, are you free?"
+    },
+    {
+      "question": "innate-ideas",
+      "why": "Where did we get the idea of God?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Ontological Arguments”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+    },
+    {
+      "citation": "“Teleological Arguments for God’s Existence”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/teleological-arguments/"
+    },
+    {
+      "citation": "“The Problem of Evil”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evil/"
+    },
+    {
+      "citation": "“Pascal’s Wager”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/pascal-wager/"
+    }
+  ]
+}

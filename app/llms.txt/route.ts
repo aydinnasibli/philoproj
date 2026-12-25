@@ -1,5 +1,5 @@
 import { cacheLife, cacheTag } from "next/cache";
-import { getEras, getLearningPaths, getLibrary, getSchoolsWithPhilosophers, getThinkerIndex } from "@/lib/content";
+import { getEras, getLearningPaths, getLibrary, getQuestions, getSchoolsWithPhilosophers, getThinkerIndex } from "@/lib/content";
 import { CONTENT_TAGS } from "@/lib/content-tags";
 import { SITE_DESCRIPTION, SITE_NAME, absUrl } from "@/lib/seo";
 import { introText } from "@/lib/long-text";
@@ -13,14 +13,15 @@ const oneLine = (s: string) => s.replace(/\s+/g, " ").trim();
 async function buildLlmsTxt(): Promise<string> {
   "use cache";
   cacheLife("days");
-  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.schools, CONTENT_TAGS.paths, CONTENT_TAGS.eras);
+  cacheTag(CONTENT_TAGS.philosophers, CONTENT_TAGS.schools, CONTENT_TAGS.paths, CONTENT_TAGS.eras, CONTENT_TAGS.questions);
 
-  const [thinkers, eras, schools, paths, books] = await Promise.all([
+  const [thinkers, eras, schools, paths, books, questions] = await Promise.all([
     getThinkerIndex(),
     getEras(),
     getSchoolsWithPhilosophers(),
     getLearningPaths(),
     getLibrary(),
+    getQuestions(),
   ]);
 
   const out: string[] = [
@@ -36,11 +37,17 @@ async function buildLlmsTxt(): Promise<string> {
     "",
     `- [Philosophers](${absUrl("/philosophers")}): every thinker, era by era`,
     `- [Schools of thought](${absUrl("/schools")}): the traditions, their core ideas and key thinkers`,
+    `- [Questions](${absUrl("/questions")}): the big questions, each argued by thinkers who disagree`,
     `- [Lineage](${absUrl("/lineage")}): schools and thinkers on one timeline`,
     `- [Network](${absUrl("/network")}): who shaped whom`,
     `- [Library](${absUrl("/library")}): classic books, most of them complete, in public-domain translations`,
     `- [Learning paths](${absUrl("/paths")}): short guided routes through connected thinkers`,
   ];
+
+  if (questions.length > 0) {
+    out.push("", "## Questions", "");
+    for (const q of questions) out.push(`- [${q.title}](${absUrl(`/questions/${q.slug}`)}): ${oneLine(q.summary)}`);
+  }
 
   if (schools.length > 0) {
     out.push("", "## Schools of thought", "");

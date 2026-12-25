@@ -1,0 +1,193 @@
+{
+  "slug": "the-self",
+  "title": "Is there a self?",
+  "topic": "The self",
+  "status": "published",
+  "position": 2,
+  "summary": "Descartes was sure of nothing before he was sure of himself. The Buddha looked and found only changing parts. Eight thinkers from India and Europe on who you are.",
+  "sides": [
+    {
+      "thinker": "descartes",
+      "answer": "Yes. It is the one thing I cannot doubt."
+    },
+    {
+      "thinker": "buddha",
+      "answer": "No. Look closely and you find only parts."
+    }
+  ],
+  "opening": [
+    "Look at a photograph of yourself at seven. Most of that body has been replaced since, and you may not remember the day at all. Yet you point and say: that is me. What are you pointing at?",
+    "Most of us feel that someone is in here, having the thoughts and making the decisions. Philosophers in India, Greece and Europe went looking for that someone. Some found a soul. Some found a stream of thoughts with nobody in it. And some found one self, shared by everything that lives."
+  ],
+  "stands": [
+    {
+      "answer": "Yes, a soul or mind that lasts",
+      "thinkers": [
+        "plato",
+        "descartes",
+        "thomas-reid",
+        "ramanuja",
+        "madhva",
+        "mahavira"
+      ]
+    },
+    {
+      "answer": "Yes, held together by memory and thought",
+      "thinkers": [
+        "locke",
+        "william-james"
+      ]
+    },
+    {
+      "answer": "Yes, and it is the same one in everybody",
+      "thinkers": [
+        "shankara"
+      ]
+    },
+    {
+      "answer": "No, only changing parts",
+      "thinkers": [
+        "buddha",
+        "nagarjuna",
+        "vasubandhu",
+        "hume"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "What is left when I doubt everything?",
+      "voices": [
+        {
+          "thinker": "descartes",
+          "answer": "The one who is doubting",
+          "text": "He imagined a deceiver strong enough to make every one of his beliefs false. Even then, someone has to be there to be deceived. So before he could be sure of anything else, he was sure that he existed, as something that thinks.",
+          "quote": "whenever this sentence I am, I exist, is spoken or thought of by Me, ’tis necessarily True",
+          "source": {
+            "label": "Meditations on First Philosophy, Second Meditation",
+            "text": "meditations-on-first-philosophy",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "buddha",
+          "answer": "Parts, and none of them is you",
+          "text": "He told his students to go through the candidates one by one: body, feelings, perceptions, habits of mind, consciousness. Each of them changes, and none obeys us. So none can be called “me” or “mine”. He offered this as a relief, because clinging to a self is part of what makes us suffer.",
+          "source": {
+            "label": "The Discourse on the Characteristic of Not-Self, by tradition his second. Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "What do you see when you look inside?",
+      "voices": [
+        {
+          "thinker": "hume",
+          "answer": "A crowd, and nobody in charge",
+          "text": "He looked for himself and kept finding something else: warmth, a colour, a worry, a wish. The mind, he decided, is a bundle of perceptions with no owner behind it. Later, in the appendix to the same book, he admitted that he could not explain what holds the bundle together.",
+          "quote": "I never can catch myself at any time without a perception, and never can observe any thing but the perception.",
+          "source": {
+            "label": "A Treatise of Human Nature, Book I, Part IV",
+            "text": "treatise-of-human-nature",
+            "chapter": 36
+          }
+        },
+        {
+          "thinker": "kant",
+          "answer": "Nothing, but you need it all the same",
+          "text": "He agreed that looking inside will never show you a self. But thoughts that belonged to nobody would not add up to an experience. Each one has to be a thought I could call mine. That much shows that the mind is united. It does not show that there is a soul.",
+          "quote": "The “I think” must accompany all my representations",
+          "source": {
+            "label": "Critique of Pure Reason, Transcendental Deduction",
+            "text": "critique-of-pure-reason",
+            "chapter": 11
+          }
+        }
+      ]
+    },
+    {
+      "question": "Are you still the child in the photograph?",
+      "voices": [
+        {
+          "thinker": "locke",
+          "answer": "Yes, as far back as you remember",
+          "text": "What makes you one person over time is neither your body nor your soul. It is consciousness reaching back. If you can remember doing it from the inside, as you remember this morning, then it was you who did it.",
+          "quote": "it being the same consciousness that makes a man be himself to himself, personal identity depends on that only",
+          "source": {
+            "label": "An Essay Concerning Human Understanding, Book II, Chapter XXVII",
+            "text": "essay-concerning-human-understanding",
+            "chapter": 33
+          }
+        },
+        {
+          "thinker": "thomas-reid",
+          "answer": "Yes, even for the days you forgot",
+          "text": "Picture an old general. He remembers his first battle, and at that battle he remembered being beaten as a schoolboy. The beating itself he has now forgotten. By Locke’s rule he is the young officer, and the officer is the boy, yet he is not the boy. That is absurd. Memory tells us who we are. It does not make us so.",
+          "source": {
+            "label": "Essays on the Intellectual Powers of Man, Essay III. Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is your self yours alone?",
+      "voices": [
+        {
+          "thinker": "shankara",
+          "answer": "No. There is one Self in everyone",
+          "text": "To feel like a separate person is a mistake, like seeing a snake where there is only a rope. Take away the body, the memories and the roles, and pure awareness is left. It is the same in everyone, and it is Brahman, the one reality.",
+          "quote": "there is in reality one universal Self only",
+          "source": {
+            "label": "Commentary on the Brahma Sutras, Book I",
+            "text": "brahma-sutra-commentary",
+            "chapter": 24
+          }
+        },
+        {
+          "thinker": "ramanuja",
+          "answer": "Yes. Souls belong to God and stay distinct",
+          "text": "Every soul is real and has its own life. Souls depend on God as a body depends on the self that moves it, and they never melt into him, even when they are freed. Devotion makes sense because there is someone who loves and someone who is loved.",
+          "quote": "the highest Self is something different from all individual souls",
+          "source": {
+            "label": "Sri Bhashya, Book I",
+            "text": "sri-bhashya",
+            "chapter": 14
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "free-will",
+      "why": "If nobody is in charge, who chooses?"
+    },
+    {
+      "question": "time",
+      "why": "What stays while everything changes?"
+    },
+    {
+      "question": "external-world",
+      "why": "I am sure of myself. What about the rest?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Personal Identity”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/identity-personal/"
+    },
+    {
+      "citation": "“Self-Consciousness”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/self-consciousness/"
+    },
+    {
+      "citation": "“Mind in Indian Buddhist Philosophy”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+    },
+    {
+      "citation": "“Śaṅkara”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/shankara/"
+    }
+  ]
+}

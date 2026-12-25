@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 /*
- * The shape of the content files in content/ (one JSON file per era, thinker, school and path, named
+ * The shape of the content files in content/ (one JSON file per era, thinker, school, path and question, named
  * by its slug, and one folder per book). Items point at each other by slug. Long text is a list of
  * paragraphs; in the database the paragraphs are joined by a blank line.
  *
@@ -81,6 +81,25 @@ export const sourceFile = z.strictObject({
   chapter: z.number().int().min(1).optional(),
 });
 
+/** Which books to read first. The labels (start here, then, save for later) follow from the order. */
+export const startHereFile = z.strictObject({
+  intro: z.string().trim().min(1).max(300),
+  books: z
+    .array(
+      z.strictObject({
+        /** A book in content/books/, of any thinker. */
+        text: slug,
+        chapter: z.number().int().min(1),
+        /** The place it opens at, after "Open": "the First Essay". */
+        open: z.string().trim().min(1).max(60),
+        why: z.string().trim().min(1).max(400),
+      }),
+    )
+    .min(2)
+    .max(4),
+  quick: z.strictObject({ text: slug, chapter: z.number().int().min(1), what: z.string().trim().min(1).max(200) }).optional(),
+});
+
 export const thinkerFile = z.strictObject({
   slug,
   name: z.string().trim().min(1).max(200),
@@ -111,6 +130,7 @@ export const thinkerFile = z.strictObject({
   biography: paragraphs(50_000),
   importantWorks: z.array(workFile).max(50),
   sources: z.array(sourceFile).max(20).optional(),
+  startHere: startHereFile.optional(),
 });
 
 export const schoolFile = z.strictObject({
@@ -153,6 +173,35 @@ export const pathFile = z.strictObject({
   steps: z.array(stepFile).max(100),
 });
 
+const line = (max: number) => z.string().trim().min(1).max(max);
+
+const questionVoice = z.strictObject({
+  thinker: slug,
+  answer: line(80),
+  text: line(500),
+  /** Word for word from the chapter in `source`; "…" marks words left out. The push checks it against the book. */
+  quote: line(400).optional(),
+  source: z.strictObject({ label: line(200), text: slug.optional(), chapter: z.number().int().min(1).optional() }),
+});
+
+/** One page per big question: two thinkers who disagree at the top, then rounds of two. */
+export const questionFile = z.strictObject({
+  slug,
+  title: line(120),
+  /** What philosophers call it: "Free will". */
+  topic: line(60),
+  status,
+  /** Place in the list; the first is the wide one. */
+  position: z.number().int().min(1),
+  summary: line(400),
+  sides: z.array(z.strictObject({ thinker: slug, answer: line(80) })).length(2),
+  opening: z.array(line(800)).min(1).max(4),
+  stands: z.array(z.strictObject({ answer: line(100), thinkers: z.array(slug).min(1) })).min(2).max(4),
+  rounds: z.array(z.strictObject({ question: line(120), voices: z.array(questionVoice).length(2) })).min(2).max(6),
+  related: z.array(z.strictObject({ question: slug, why: line(160) })).max(4),
+  sources: z.array(z.strictObject({ citation: line(300), url: url.optional() })).max(20),
+});
+
 /**
  * content/books/<slug>/book.json. The chapters' text is in 001.txt, 002.txt… next to it, one file per
  * entry of `chapters`, in reading order, in the reader's markup (see text_chapters in db/schema.ts).
@@ -191,18 +240,20 @@ export type WorkFile = z.infer<typeof workFile>;
 export type SchoolFile = z.infer<typeof schoolFile>;
 export type StepFile = z.infer<typeof stepFile>;
 export type PathFile = z.infer<typeof pathFile>;
+export type QuestionFile = z.infer<typeof questionFile>;
 
 export type Content = {
   eras: EraFile[];
   thinkers: ThinkerFile[];
   schools: SchoolFile[];
   paths: PathFile[];
+  questions: QuestionFile[];
 };
 
-export const KINDS = ["eras", "thinkers", "schools", "paths"] as const;
+export const KINDS = ["eras", "thinkers", "schools", "paths", "questions"] as const;
 export type Kind = (typeof KINDS)[number];
 
-export const SCHEMAS = { eras: eraFile, thinkers: thinkerFile, schools: schoolFile, paths: pathFile } as const;
+export const SCHEMAS = { eras: eraFile, thinkers: thinkerFile, schools: schoolFile, paths: pathFile, questions: questionFile } as const;
 
 /* ── Text helpers ──────────────────────────────────────────────────────── */
 
@@ -266,8 +317,19 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
           ...(s.chapter ? { chapter: s.chapter } : {}),
         })),
       }),
+      ...(p.startHere && {
+        startHere: {
+          intro: p.startHere.intro,
+          books: p.startHere.books.map((b) => ({ text: b.text, chapter: b.chapter, open: b.open, why: b.why })),
+          ...(p.startHere.quick && {
+            quick: { text: p.startHere.quick.text, chapter: p.startHere.quick.chapter, what: p.startHere.quick.what },
+          }),
+        },
+      }),
     } satisfies ThinkerFile as Content[K][number];
   }
+  // The body is stored as jsonb, which reorders keys: parsing puts them back in the shape's order.
+  if (kind === "questions") return questionFile.parse(item) as Content[K][number];
   if (kind === "schools") {
     const s = item as SchoolFile;
     return { ...withoutEmpty(s), ledTo: [...s.ledTo].sort() } satisfies SchoolFile as Content[K][number];

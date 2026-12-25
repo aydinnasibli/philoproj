@@ -52,6 +52,37 @@ export type PortraitCredit = { author: string; license: string; licenseUrl?: str
  * `text` (with `chapter`) points at one of the thinker's books in the app; `url` at a page elsewhere.
  */
 export type Source = { supports: string; citation: string; url?: string; text?: string; chapter?: number };
+/**
+ * Which of the thinker's books to read first, in order. `text` is a book in the app (it may be kept under another
+ * thinker, as Plato's Apology is under Socrates), `chapter` where to open it and `open` what that place is called.
+ */
+export type StartHere = {
+  intro: string;
+  books: { text: string; chapter: number; open: string; why: string }[];
+  /** One short passage for a reader with a few minutes. */
+  quick?: { text: string; chapter: number; what: string };
+};
+/**
+ * A question's page, kept as one document (see `questions`). Thinkers and books are named by slug.
+ * `quote` is copied word for word from the chapter it points at ("…" marks words left out); the push checks it.
+ */
+export type QuestionVoice = {
+  thinker: string;
+  answer: string;
+  text: string;
+  quote?: string;
+  /** Where the quote or the argument is: a chapter to open, or a plain note when it cannot be read here. */
+  source: { label: string; text?: string; chapter?: number };
+};
+export type QuestionBody = {
+  /** The two who face each other at the top, with a one-line answer each. */
+  sides: { thinker: string; answer: string }[];
+  opening: string[];
+  stands: { answer: string; thinkers: string[] }[];
+  rounds: { question: string; voices: QuestionVoice[] }[];
+  related: { question: string; why: string }[];
+  sources: { citation: string; url?: string }[];
+};
 export type ImportantWork = { title: string; year: number; synopsis: string; excerpt?: string; url?: string; text?: string };
 /** No longer read: these now live on the works (see ImportantWork). Kept until the column is dropped. */
 export type PrimarySource = { title: string; url: string; description: string; excerpt: string };
@@ -110,6 +141,7 @@ export const philosophers = pgTable(
     importantWorks: jsonb().$type<ImportantWork[]>().notNull().default([]),
     keyTakeaways: jsonb().$type<string[]>().notNull().default([]),
     sources: jsonb().$type<Source[]>().notNull().default([]),
+    startHere: jsonb().$type<StartHere>(),
     /** Deprecated: moved into `importantWorks` (excerpt + url). The site no longer reads it; drop once the new code is live. */
     primarySources: jsonb().$type<PrimarySource[]>().notNull().default([]),
     createdAt: createdAt(),
@@ -214,6 +246,27 @@ export const schools = pgTable(
     /** Identity links for search engines (schema.org sameAs). */
     wikidataId: text().notNull().default(""),
     wikipediaUrl: text().notNull().default(""),
+    createdAt: createdAt(),
+    updatedAt: updatedAt(),
+  },
+  (t) => [index().on(t.status)],
+);
+
+/** The big questions, each a page of thinkers who disagree. Written in content/questions/. */
+export const questions = pgTable(
+  "questions",
+  {
+    id: uuid().primaryKey().defaultRandom(),
+    status: contentStatus().notNull().default("draft"),
+    slug: text().notNull().unique(),
+    /** Place in the list; the first is the wide one. */
+    position: integer().notNull().default(0),
+    /** "Could you have done otherwise?" */
+    title: text().notNull(),
+    /** What philosophers call it: "Free will". */
+    topic: text().notNull(),
+    summary: text().notNull().default(""),
+    body: jsonb().$type<QuestionBody>().notNull(),
     createdAt: createdAt(),
     updatedAt: updatedAt(),
   },

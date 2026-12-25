@@ -218,5 +218,33 @@
       "text": "birth-of-tragedy",
       "chapter": 4
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "The most famous of his books is among the hardest to begin with. This order is kinder.",
+    "books": [
+      {
+        "text": "genealogy-of-morals",
+        "chapter": 2,
+        "open": "the First Essay",
+        "why": "His most connected argument: three essays on where our ideas of good, guilt and self-denial came from. It reads like a case being built, not a collection of sayings. Leave the preface for afterwards."
+      },
+      {
+        "text": "joyful-wisdom",
+        "chapter": 7,
+        "open": "Book Three",
+        "why": "Short numbered pieces you can read in any order. Look for the madman who announces the death of God (125) and, in Book Four, the demon who offers you your life again (341)."
+      },
+      {
+        "text": "thus-spake-zarathustra",
+        "chapter": 2,
+        "open": "the Prologue",
+        "why": "The famous one, written like scripture. Its images open up once you know the ideas behind them, which the first two books give you."
+      }
+    ],
+    "quick": {
+      "text": "joyful-wisdom",
+      "chapter": 10,
+      "what": "Read section 341, about the demon, near the end of Book Four. It is a single paragraph."
+    }
+  }
 }

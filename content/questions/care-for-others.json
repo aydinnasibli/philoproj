@@ -1,0 +1,195 @@
+{
+  "slug": "care-for-others",
+  "title": "Whom should I care for?",
+  "topic": "Care for others",
+  "status": "published",
+  "position": 7,
+  "summary": "Mozi asked for equal care for everyone. Confucius began with the family. Mill, Cicero, Adam Smith, Hume, Porphyry and Descartes on strangers, distance and animals.",
+  "sides": [
+    {
+      "thinker": "mozi",
+      "answer": "Everyone, as you do your own."
+    },
+    {
+      "thinker": "confucius",
+      "answer": "Everyone, starting with your family."
+    }
+  ],
+  "opening": [
+    "Two people are drowning and you can reach only one. One is your mother and the other is a stranger. Nearly everyone knows what they would do. Now make it ten strangers. Or ten thousand, on the other side of the world, whose names you will never hear.",
+    "In ancient China the followers of Confucius and the followers of Mozi argued about this for generations. Should care start at home and grow thinner as it spreads? Or does every life weigh the same? The question came back in Europe, and in the end somebody asked about the animals as well."
+  ],
+  "stands": [
+    {
+      "answer": "Everyone, and equally",
+      "thinkers": [
+        "mozi",
+        "mill"
+      ]
+    },
+    {
+      "answer": "Everyone, but those close to you first",
+      "thinkers": [
+        "confucius",
+        "mencius",
+        "cicero"
+      ]
+    },
+    {
+      "answer": "Everyone who has reason",
+      "thinkers": [
+        "epictetus",
+        "marcus-aurelius",
+        "kant"
+      ]
+    },
+    {
+      "answer": "Everything that can feel",
+      "thinkers": [
+        "mahavira",
+        "porphyry",
+        "bentham",
+        "schopenhauer"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Does family come first?",
+      "voices": [
+        {
+          "thinker": "mozi",
+          "answer": "No. That is how harm starts",
+          "text": "A thief loves his own house and not the house next door, so he robs it. Rulers attack each other’s states for the same reason. If people cared for other families and cities as they do for their own, he says, the stealing and the wars would stop.",
+          "source": {
+            "label": "Mozi, the chapters on inclusive care. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "confucius",
+          "answer": "Yes. That is where you learn to care",
+          "text": "You meet other people first as a son or a daughter, a brother or a sister. What you learn there can reach everyone. His follower Mencius was harder on Mozi: to care for your father exactly as you care for anyone is to have no father.",
+          "quote": "Filial piety and fraternal submission!—are they not the root of all benevolent actions?",
+          "source": {
+            "label": "Analects, Book I, in the words of his pupil You Ruo",
+            "text": "confucian-analects",
+            "chapter": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "Should a stranger count as much as a friend?",
+      "voices": [
+        {
+          "thinker": "mill",
+          "answer": "Yes, when you ask what is right",
+          "text": "Everybody’s happiness counts for the same, your own included. That doesn’t mean thinking about all humanity all day. Most of the good we can do is for the few people near us. But we may not do it by trampling on the rights of someone else.",
+          "quote": "As between his own happiness and that of others, utilitarianism requires him to be as strictly impartial as a disinterested and benevolent spectator.",
+          "source": {
+            "label": "Utilitarianism, Chapter II",
+            "text": "utilitarianism",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "cicero",
+          "answer": "You owe more to those closer to you",
+          "text": "Reason and speech tie all people together, so you owe something even to a stranger: water, a light from your fire, honest advice. But what you have is limited, and there are many in need. So care has an order, and country and parents come first.",
+          "quote": "there are a great many degrees of closeness or remoteness in human society",
+          "source": {
+            "label": "On Duties, Book I",
+            "text": "on-duties",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "What do we feel for people far away?",
+      "voices": [
+        {
+          "thinker": "adam-smith",
+          "answer": "Very little. So listen to your conscience",
+          "text": "Suppose an earthquake swallowed all of China. A kind man in Europe would say something sad and sleep well. Losing a finger would keep him awake. Yet he would be horrified at the thought of trading those lives for his finger. A voice in him says that he is only one among many.",
+          "quote": "If he was to lose his little finger to-morrow, he would not sleep to-night",
+          "source": {
+            "label": "The Theory of Moral Sentiments, Part III",
+            "text": "theory-of-moral-sentiments",
+            "chapter": 29
+          }
+        },
+        {
+          "thinker": "hume",
+          "answer": "A little, and it is enough to build on",
+          "text": "Our sympathy is strongest for those near us. But we learn to correct for distance, as we know that a far-off tower is bigger than it looks. When we call something cruel, we try to speak from a point of view that anyone could share.",
+          "quote": "there is some benevolence, however small, infused into our bosom; some spark of friendship for human kind",
+          "source": {
+            "label": "An Enquiry Concerning the Principles of Morals, Section IX",
+            "text": "enquiry-concerning-the-principles-of-morals",
+            "chapter": 9
+          }
+        }
+      ]
+    },
+    {
+      "question": "Do animals count?",
+      "voices": [
+        {
+          "thinker": "porphyry",
+          "answer": "Yes. They feel, and they think",
+          "text": "His friend had gone back to eating meat, so he wrote him a book. Animals remember, learn, warn each other and look after their young. They have reason, only less of it than we have. If justice is owed to whatever has reason, it is owed to them.",
+          "quote": "Since, however, justice pertains to rational beings, as our opponents say, how is it possible not to admit, that we should also act justly towards brutes?",
+          "source": {
+            "label": "On Abstinence from Animal Food, Book III",
+            "text": "select-works",
+            "chapter": 7
+          }
+        },
+        {
+          "thinker": "descartes",
+          "answer": "No. They work like clocks",
+          "text": "No animal has ever put words together to say what it thinks. So he concluded that animals have no reason, and move as a clock moves, by the way their parts are arranged. In a late letter he did allow that they have life and sensation, and added that his view clears people who eat them of any crime.",
+          "quote": "it rather proves that they are destitute of reason, and that it is nature which acts in them according to the disposition of their organs",
+          "source": {
+            "label": "Discourse on the Method, Part V",
+            "text": "discourse-on-the-method",
+            "chapter": 6
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "human-nature",
+      "why": "Is caring part of what we are?"
+    },
+    {
+      "question": "unjust-laws",
+      "why": "What if the law tells you not to care?"
+    },
+    {
+      "question": "good-life",
+      "why": "Does caring for others make your own life better?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Impartiality”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/impartiality/"
+    },
+    {
+      "citation": "“Mohism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    {
+      "citation": "“Chinese Ethics”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-chinese/"
+    },
+    {
+      "citation": "“The Moral Status of Animals”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/moral-animal/"
+    }
+  ]
+}

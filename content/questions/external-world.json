@@ -1,0 +1,193 @@
+{
+  "slug": "external-world",
+  "title": "Is the world only in the mind?",
+  "topic": "The external world",
+  "status": "published",
+  "position": 5,
+  "summary": "Berkeley said that to exist is to be perceived. G. E. Moore held up his two hands. Eight thinkers on dreams, appearances and whether anything is really out there.",
+  "sides": [
+    {
+      "thinker": "berkeley",
+      "answer": "Yes. To exist is to be perceived."
+    },
+    {
+      "thinker": "moore",
+      "answer": "No. Here is one hand, and here is another."
+    }
+  ],
+  "opening": [
+    "You are looking at a red apple. Light reaches your eye, a signal travels to your brain, and you have an experience of red. The experience is all you ever get. How do you know that there is an apple on the other side of it?",
+    "Nobody worries about this while crossing a road. But try to prove that the world is there, without using anything you have seen, heard or touched, and you will find it surprisingly hard. Philosophers have disagreed about what to do next."
+  ],
+  "stands": [
+    {
+      "answer": "Yes, things exist in minds",
+      "thinkers": [
+        "berkeley",
+        "vasubandhu"
+      ]
+    },
+    {
+      "answer": "There is a world, but we know only how it appears",
+      "thinkers": [
+        "kant",
+        "schopenhauer"
+      ]
+    },
+    {
+      "answer": "No, the world is there without us",
+      "thinkers": [
+        "madhva",
+        "thomas-reid",
+        "moore",
+        "russell"
+      ]
+    },
+    {
+      "answer": "We can’t settle it",
+      "thinkers": [
+        "zhuangzi",
+        "pyrrho",
+        "hume"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Could all this be a dream?",
+      "voices": [
+        {
+          "thinker": "descartes",
+          "answer": "It could, until I prove otherwise",
+          "text": "He was sitting by the fire in his dressing gown. Then he remembered dreaming that he sat by the fire in his dressing gown. Nothing inside a dream marks it as a dream. He pushed the doubt as far as it goes, and later argued his way out of it: a good God would not let us be fooled about everything.",
+          "quote": "I am so far convinced of the difficulty of distinguishing sleep from waking that I am amazed, and this very amazement almost perswades me that I am asleep.",
+          "source": {
+            "label": "Meditations on First Philosophy, First Meditation",
+            "text": "meditations-on-first-philosophy",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "zhuangzi",
+          "answer": "Yes, and which side is the dream?",
+          "text": "He dreamed that he was a butterfly, enjoying itself and knowing nothing of any Zhuangzi. Then he woke up. He offers no proof that would settle the matter, and he does not seem troubled. Things keep turning into other things.",
+          "quote": "Now I do not know whether I was then a man dreaming I was a butterfly, or whether I am now a butterfly dreaming I am a man.",
+          "source": {
+            "label": "Zhuangzi, Chapter II",
+            "text": "zhuangzi",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is anything there when nobody is looking?",
+      "voices": [
+        {
+          "thinker": "berkeley",
+          "answer": "Only if some mind perceives it",
+          "text": "Try to think of a tree that nobody is thinking of. You have just thought of it. We never meet matter itself, only colours, sounds and textures, and those exist in minds. Things do not vanish when you shut your eyes, because God perceives them all.",
+          "quote": "all those bodies which compose the mighty frame of the world, have not any subsistence without a mind",
+          "source": {
+            "label": "A Treatise Concerning the Principles of Human Knowledge",
+            "text": "principles-of-human-knowledge",
+            "chapter": 4
+          }
+        },
+        {
+          "thinker": "moore",
+          "answer": "Yes. Seeing is one thing, the seen is another",
+          "text": "Berkeley’s followers mix up the act of seeing blue with the blue that is seen. Pull them apart and the argument falls. Years later, in a lecture, Moore held up his hands: here is one, and here is another. He was surer of that than of any argument against it.",
+          "quote": "There is, therefore, no question of how we are to ‘get outside the circle of our own ideas and sensations’. Merely to have a sensation is already to be outside that circle.",
+          "source": {
+            "label": "“The Refutation of Idealism”",
+            "text": "refutation-of-idealism",
+            "chapter": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "Do we see things as they really are?",
+      "voices": [
+        {
+          "thinker": "kant",
+          "answer": "No. We see them as minds like ours must",
+          "text": "Space, time and cause are our way of arranging whatever reaches us, like glasses that we can never take off. About the world as it looks through them we can have real knowledge. What things are like without them, no one will ever know.",
+          "quote": "things in themselves, while possessing a real existence, lie beyond its sphere",
+          "source": {
+            "label": "Critique of Pure Reason, Preface to the Second Edition",
+            "text": "critique-of-pure-reason",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "schopenhauer",
+          "answer": "No, with one exception: yourself",
+          "text": "He agreed that the world we see is only how things appear. But you are also one of those things, and you know that one from the inside. When you want something and reach for it, you meet what you really are. He called it will, and thought that it is what everything else is too.",
+          "quote": "what he knows is not a sun and an earth, but only an eye that sees a sun, a hand that feels an earth",
+          "source": {
+            "label": "The World as Will and Idea, First Book",
+            "text": "world-as-will-and-idea",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "If we can’t prove it, should we worry?",
+      "voices": [
+        {
+          "thinker": "hume",
+          "answer": "No. Nature won’t let us doubt for long",
+          "text": "Reason can’t show that things go on existing when we stop perceiving them, and thinking harder makes the doubt worse. What cures it is ordinary life. After a few hours with other people, his own arguments looked cold and strange to him.",
+          "quote": "I dine, I play a game of backgammon, I converse, and am merry with my friends",
+          "source": {
+            "label": "A Treatise of Human Nature, Book I, Conclusion",
+            "text": "treatise-of-human-nature",
+            "chapter": 37
+          }
+        },
+        {
+          "thinker": "russell",
+          "answer": "No. The world is the best explanation",
+          "text": "Life could be a dream. Logic does not forbid it. But if the cat was in one corner and is now in another, the simplest story is that it walked there while you were not looking. That is no proof. It is a good reason.",
+          "quote": "although this is not logically impossible, there is no reason whatever to suppose that it is true",
+          "source": {
+            "label": "The Problems of Philosophy, Chapter II",
+            "text": "problems-of-philosophy",
+            "chapter": 3
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "the-self",
+      "why": "Is the one who looks any more certain?"
+    },
+    {
+      "question": "innate-ideas",
+      "why": "How much does the mind add?"
+    },
+    {
+      "question": "time",
+      "why": "Is time out there, or in us?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Idealism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/idealism/"
+    },
+    {
+      "citation": "“Content Externalism and Skepticism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/skepticism-content-externalism/"
+    },
+    {
+      "citation": "“George Edward Moore”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/moore/"
+    }
+  ]
+}

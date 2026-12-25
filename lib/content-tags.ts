@@ -8,6 +8,7 @@ export const CONTENT_TAGS = {
   philosophers: "content:philosophers",
   schools: "content:schools",
   paths: "content:paths",
+  questions: "content:questions",
 } as const;
 
 export type ContentTag = (typeof CONTENT_TAGS)[keyof typeof CONTENT_TAGS];

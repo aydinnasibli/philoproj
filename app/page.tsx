@@ -5,6 +5,7 @@ import {
   getLearningPaths,
   getLibrary,
   getLineageNodes,
+  getQuestions,
   getSchoolsWithPhilosophers,
 } from "@/lib/content";
 import MosaicHome from "@/components/home/MosaicHome";
@@ -18,6 +19,8 @@ import ForYou from "@/components/home/ForYou";
 import { suggestAfter } from "@/lib/suggest";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
+import QuestionCard from "@/components/questions/QuestionCard";
+import "@/components/questions/questions.css";
 import { buildThread } from "@/lib/thread";
 import { safeJsonLd } from "@/lib/json-ld";
 import { graph, ORG_ID, SITE_DESCRIPTION, SITE_NAME, webPage, social } from "@/lib/seo";
@@ -61,12 +64,13 @@ async function getHomePaths(): Promise<HomePath[]> {
 }
 
 export default async function HomePage() {
-  const [nodes, eras, paths, books, schools] = await Promise.all([
+  const [nodes, eras, paths, books, schools, questions] = await Promise.all([
     getLineageNodes(),
     getEras(),
     getHomePaths(),
     getLibrary(),
     getSchoolsWithPhilosophers(),
+    getQuestions(),
   ]);
 
   // The mosaic: every thinker with a portrait.
@@ -180,10 +184,29 @@ export default async function HomePage() {
         <EraStrata eras={strata} />
       </HomeSection>
 
+      {questions.length > 0 && (
+        <HomeSection
+          id="questions"
+          numeral="III"
+          kicker="Questions"
+          title="Begin with a question"
+          lede="Each one is a debate. Two thinkers who disagree face each other, and you decide."
+          links={[{ href: "/questions", label: `All ${questions.length} questions` }]}
+        >
+          <ul className="qp q-grid">
+            {questions.slice(0, 3).map((q) => (
+              <li key={q.slug}>
+                <QuestionCard question={q} as="h3" />
+              </li>
+            ))}
+          </ul>
+        </HomeSection>
+      )}
+
       {paths.length > 0 && (
         <HomeSection
           id="paths"
-          numeral="III"
+          numeral="IV"
           kicker="Guided study"
           title="Start with a path"
           lede="Guided routes through a question or a tradition, a few thinkers at a time. Each line runs in the order you read them."
@@ -196,7 +219,7 @@ export default async function HomePage() {
       {books.length > 0 && (
         <HomeSection
           id="library"
-          numeral="IV"
+          numeral="V"
           kicker="The library"
           title="Read the books themselves"
           links={[{ href: "/library", label: `All ${books.length} books` }]}
@@ -214,7 +237,7 @@ export default async function HomePage() {
       {schools.length > 0 && (
         <HomeSection
           id="schools"
-          numeral="V"
+          numeral="VI"
           kicker="Schools"
           title="Schools of thought"
           lede={

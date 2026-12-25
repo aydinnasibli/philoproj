@@ -52,6 +52,12 @@ const ThinkersGlyph = () => (
     <path d="M7.4 17.6c.9-2.5 2.6-3.7 4.6-3.7s3.7 1.2 4.6 3.7" />
   </Glyph>
 );
+const QuestionsGlyph = () => (
+  <Glyph>
+    <path d="M8.2 8.6c0-2.6 1.7-4.4 4.1-4.4 2.3 0 4 1.5 4 3.7 0 3.4-4.2 3.6-4.2 7.4" />
+    <circle cx="12.1" cy="19.4" r="1.1" fill="currentColor" stroke="none" />
+  </Glyph>
+);
 const LibraryGlyph = () => (
   <Glyph>
     <path d="M4.5 20V6.5h3.2V20M8.9 20V4h3.2v16M13.3 20.2l2.9-13.6 3.1.7-2.9 13.4" /><path d="M3 20.5h18M4.5 9h3.2M8.9 7h3.2" />
@@ -89,13 +95,14 @@ const NAV_ITEMS = [
   { href: "/lineage", label: "Lineage", hint: "How schools grew from each other", Icon: LineageGlyph },
   { href: "/schools", label: "Schools", hint: "The great traditions", Icon: SchoolsGlyph },
   { href: "/philosophers", label: "Thinkers", hint: "Every portrait, by era", Icon: ThinkersGlyph },
+  { href: "/questions", label: "Questions", hint: "Thinkers who disagree, face to face", Icon: QuestionsGlyph },
   { href: "/library", label: "Library", hint: "Classic books to read here", Icon: LibraryGlyph },
   { href: "/paths", label: "Paths", hint: "Guided reading routes", Icon: PathsGlyph },
   { href: "/my-notes", label: "My Notes", hint: "What you have written", Icon: NotesGlyph },
   { href: "/dialogue", label: "Dialogue", hint: "Talk with a philosopher", Icon: DialogueGlyph },
 ] as const;
 // The reader's own pages sit apart from the ones that explore the canon.
-const OWN_FROM = 7;
+const OWN_FROM = 8;
 
 const focusRing = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400";
 const circle = `touch-target size-[38px] rounded-full grid place-items-center border border-zinc-950/14 dark:border-stone-100/14 text-zinc-600 dark:text-stone-400 cursor-pointer transition-colors duration-200 hover:text-zinc-950 hover:border-zinc-950/30 dark:hover:text-stone-100 dark:hover:border-stone-100/30 ${focusRing}`;
@@ -242,7 +249,7 @@ export default function NavigationSidebar() {
                 <Link
                   href={href}
                   aria-current={isActive ? "page" : undefined}
-                  className={`no-underline relative shrink-0 w-[72px] h-[62px] flex flex-col items-center justify-center gap-[3px] rounded-[10px] transition-colors duration-200 ${focusRing} ${
+                  className={`no-underline relative shrink-0 w-[72px] h-[clamp(52px,6.9vh,62px)] flex flex-col items-center justify-center gap-[3px] rounded-[10px] transition-colors duration-200 ${focusRing} ${
                     isActive ? "text-zinc-950 dark:text-stone-100" : "text-zinc-600 dark:text-stone-400 hover:text-zinc-950 dark:hover:text-stone-100"
                   }`}
                 >

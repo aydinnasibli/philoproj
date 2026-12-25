@@ -17,6 +17,7 @@ import SourceExcerpt from "@/components/profile/SourceExcerpt";
 import LineageTree from "@/components/profile/LineageTree";
 import LifeTimeline, { type LifeSpan } from "@/components/profile/LifeTimeline";
 import ThinkerContents from "@/components/profile/ThinkerContents";
+import StartReading from "@/components/profile/StartReading";
 import WorksPages from "@/components/profile/WorksPages";
 import AskCard, { AskJump } from "@/components/profile/AskCard";
 import IdeasStepper from "@/components/profile/IdeasStepper";
@@ -246,6 +247,9 @@ export default async function PhilosopherPage({ params }: Props) {
         <IdeasStepper ideas={p.keyTakeaways} call={call} />
       ),
     });
+  }
+  if (p.startHere) {
+    sections.push({ id: "start", label: "Where to start", content: <StartReading start={p.startHere} /> });
   }
   if (works.length) {
     const readable = works.some((w) => w.read);

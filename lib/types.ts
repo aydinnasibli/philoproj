@@ -50,6 +50,30 @@ export type EraWithPhilosophers = {
   }[];
 };
 
+export type QuestionPerson = { slug: string; name: string; avatarUrl: string; birthYear: number; deathYear: number; circa: Circa };
+export type QuestionSide = { person: QuestionPerson; answer: string };
+export type QuestionListItem = { slug: string; title: string; topic: string; summary: string; sides: QuestionSide[] };
+export type FullQuestion = QuestionListItem & {
+  updatedAt: string;
+  opening: string[];
+  stands: { answer: string; people: QuestionPerson[] }[];
+  rounds: { question: string; voices: (QuestionSide & { text: string; quote: string; source: string; href: string })[] }[];
+  related: { slug: string; title: string; why: string }[];
+  sources: { citation: string; url: string }[];
+};
+
+export type StartHereBook = {
+  title: string;
+  author: string;
+  thinker: { name: string; avatarUrl: string };
+  href: string;
+  open: string;
+  why: string;
+  /** Words in the whole book, and in the chapter it opens at (0 when that chapter is only part of a longer one). */
+  words: number;
+  chapterWords: number;
+};
+
 export type FullPhilosopher = {
   _id: string;
   name: string;
@@ -64,6 +88,7 @@ export type FullPhilosopher = {
   avatarUrl: string;
   importantWorks: ThinkerWork[];
   sources: ThinkerSource[];
+  startHere: { intro: string; books: StartHereBook[]; quick: { title: string; href: string; what: string } | null } | null;
   keyTakeaways: string[];
   eraTitle: string;
   eraSlug: string;

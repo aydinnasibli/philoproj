@@ -1,0 +1,190 @@
+{
+  "slug": "good-life",
+  "title": "What makes a life go well?",
+  "topic": "The good life",
+  "status": "published",
+  "position": 9,
+  "summary": "Epicurus wanted few wants and a quiet mind. Aristotle wanted a life of doing things well. Epictetus, Schopenhauer, Nietzsche, Thoreau and Marcus Aurelius join in.",
+  "sides": [
+    {
+      "thinker": "epicurus",
+      "answer": "Few wants and a quiet mind."
+    },
+    {
+      "thinker": "aristotle",
+      "answer": "Doing well what humans do best."
+    }
+  ],
+  "opening": [
+    "Ask people what they want from life and you get a list: health, love, enough money, work that means something. Philosophers asked what the list is for. Could you have everything on it and still have missed something? Could you lose most of it and still have lived well?",
+    "Greeks and Romans treated this as the main question of philosophy, and they expected an answer you could use. Some of them gave up a great deal to live by theirs. Two thousand years later the argument was still going, with less certainty that anyone gets to be happy at all."
+  ],
+  "stands": [
+    {
+      "answer": "A quiet mind",
+      "thinkers": [
+        "epicurus",
+        "pyrrho",
+        "seneca",
+        "epictetus"
+      ]
+    },
+    {
+      "answer": "Living and acting well",
+      "thinkers": [
+        "confucius",
+        "aristotle",
+        "marcus-aurelius"
+      ]
+    },
+    {
+      "answer": "Living in a way that is really your own",
+      "thinkers": [
+        "thoreau",
+        "mill",
+        "nietzsche"
+      ]
+    },
+    {
+      "answer": "Wanting less, or nothing",
+      "thinkers": [
+        "buddha",
+        "schopenhauer"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Is it about pleasure?",
+      "voices": [
+        {
+          "thinker": "epicurus",
+          "answer": "Yes, the quiet kind",
+          "text": "The best pleasure is having no pain in your body and no trouble in your mind. It costs very little: plain food, a few friends, and no fear of the gods or of death. Grand desires bring more worry than they are worth.",
+          "quote": "bread and water confer the highest possible pleasure when they are brought to hungry lips",
+          "source": {
+            "label": "Letter to Menoeceus",
+            "text": "letter-to-menoeceus",
+            "chapter": 1
+          }
+        },
+        {
+          "thinker": "aristotle",
+          "answer": "No. It is about what you do",
+          "text": "A good harpist is one who plays well. Human beings have a work of their own too, which is to live by reason. Doing that well, for a whole life, is what happiness is. Pleasure comes with it, the way it does with anything we do well.",
+          "quote": "as it is not one swallow or one fine day that makes a spring, so it is not one day or a short time that makes a man blessed and happy",
+          "source": {
+            "label": "Nicomachean Ethics, Book I",
+            "text": "nicomachean-ethics",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can bad luck ruin it?",
+      "voices": [
+        {
+          "thinker": "epictetus",
+          "answer": "Not if you want only what is yours",
+          "text": "He was born a slave. Your body, your money and your good name can be taken from you, he taught, so they were never really yours. What you make of things is yours. Put your happiness there and nobody can reach it.",
+          "quote": "Men are disturbed not by things, but by the views which they take of things.",
+          "source": {
+            "label": "Enchiridion, Section V",
+            "text": "enchiridion",
+            "chapter": 1
+          }
+        },
+        {
+          "thinker": "aristotle",
+          "answer": "Yes. Some of it is out of your hands",
+          "text": "To live well you need friends, health and enough to live on, and luck has a say in all of these. Priam was a great king, and in old age he saw his sons killed and his city fall. A good person will bear even that nobly. But nobody would call it a happy life.",
+          "quote": "the man who has experienced such fortune and died in wretchedness, no man calls happy",
+          "source": {
+            "label": "Nicomachean Ethics, Book I",
+            "text": "nicomachean-ethics",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is happiness possible at all?",
+      "voices": [
+        {
+          "thinker": "schopenhauer",
+          "answer": "Hardly. We swing between pain and boredom",
+          "text": "Wanting something hurts. Getting it brings a short relief, then boredom, then the next want. Art lets us forget ourselves for a while, and so does compassion. The only real way out is to stop wanting, and very few manage that.",
+          "quote": "life swings like a pendulum backwards and forwards between pain and ennui",
+          "source": {
+            "label": "The World as Will and Idea, Fourth Book",
+            "text": "world-as-will-and-idea",
+            "chapter": 19
+          }
+        },
+        {
+          "thinker": "nietzsche",
+          "answer": "Wrong question. Love the life you have",
+          "text": "As a young man he admired Schopenhauer. Later he thought that this was a tired person’s wisdom. A life with no struggle in it is not worth wishing for. The test is whether you could want all of yours again, the pain included.",
+          "quote": "the fact that a man wishes nothing to be different, either in front of him or behind him, or for all eternity",
+          "source": {
+            "label": "Ecce Homo, “Why I Am So Clever”",
+            "text": "ecce-homo",
+            "chapter": 4
+          }
+        }
+      ]
+    },
+    {
+      "question": "Do you have to get away from it all?",
+      "voices": [
+        {
+          "thinker": "thoreau",
+          "answer": "Yes, at least once",
+          "text": "He built a small house by Walden Pond and lived there for two years, to find out how little a person needs. Most people, he thought, use up their lives paying for things that keep them from living. It was no wilderness, and he often walked into town.",
+          "quote": "I went to the woods because I wished to live deliberately, to front only the essential facts of life",
+          "source": {
+            "label": "Walden, “Where I Lived, and What I Lived For”",
+            "text": "walden",
+            "chapter": 4
+          }
+        },
+        {
+          "thinker": "marcus-aurelius",
+          "answer": "No. Go back into yourself",
+          "text": "He ruled an empire and spent years at war on its borders. He also dreamed of the country, the sea and the hills. Then he told himself that a short while alone with his own mind would do as well, and that he was made to work with other people.",
+          "quote": "A man cannot any whither retire better than to his own soul",
+          "source": {
+            "label": "Meditations, Book IV",
+            "text": "meditations",
+            "chapter": 5
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "care-for-others",
+      "why": "How much of a good life is about others?"
+    },
+    {
+      "question": "free-will",
+      "why": "How much of it is up to you?"
+    },
+    {
+      "question": "existence-of-god",
+      "why": "Does it need a God?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Well-Being”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/well-being/"
+    },
+    {
+      "citation": "“Ancient Ethical Theory”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-ancient/"
+    }
+  ]
+}

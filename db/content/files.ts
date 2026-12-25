@@ -24,7 +24,7 @@ function jsonFiles(kind: Kind): string[] {
  */
 export function readContent(): Content {
   const problems: string[] = [];
-  const content: Content = { eras: [], thinkers: [], schools: [], paths: [] };
+  const content: Content = { eras: [], thinkers: [], schools: [], paths: [], questions: [] };
 
   for (const kind of KINDS) {
     for (const file of jsonFiles(kind)) {
@@ -88,6 +88,14 @@ export function readContent(): Content {
     }
   }
 
+  const questions = new Set(content.questions.map((q) => q.slug));
+  for (const q of content.questions) {
+    const where = `content/questions/${q.slug}.json`;
+    const named = [...q.sides, ...q.rounds.flatMap((r) => r.voices)].map((v) => v.thinker).concat(q.stands.flatMap((s) => s.thinkers));
+    for (const slug of new Set(named)) check(thinkers.has(slug), `${where}: unknown thinker "${slug}"`);
+    for (const r of q.related) check(questions.has(r.question) && r.question !== q.slug, `${where}: related: no other question "${r.question}"`);
+  }
+
   if (problems.length) throw new Error(`The content files have ${problems.length} problem(s):\n  ${problems.join("\n  ")}`);
   return content;
 }
@@ -123,6 +131,20 @@ export function writeContent(content: Content): { written: string[]; removed: st
     }
   }
   return { written, removed };
+}
+
+/** Whether every part of a quote (between "…") appears in the text, in order, ignoring italics, line breaks and quote styles. */
+function isQuotedFrom(quote: string, body: string): boolean {
+  const plain = (s: string) => s.replace(/^[>^] ?/gm, "").replace(/[_"“”‘’']/g, "").replace(/\[\d+\]/g, "").replace(/\s+/g, " ").toLowerCase();
+  const text = plain(body);
+  let from = 0;
+  for (const part of plain(quote).split("…")) {
+    const words = part.trim().replace(/[.,;:]$/, "");
+    const at = text.indexOf(words, from);
+    if (at < 0) return false;
+    from = at + words.length;
+  }
+  return true;
 }
 
 /**
@@ -191,11 +213,29 @@ export function readBooks(content: Content): Book[] {
       if (book?.thinker !== p.slug) problems.push(`content/thinkers/${p.slug}.json: source "${s.supports}": no book "${s.text}" of this thinker`);
       else if (s.chapter && s.chapter > book.chapters.length) problems.push(`content/thinkers/${p.slug}.json: source "${s.supports}": "${s.text}" has no chapter ${s.chapter}`);
     }
+    for (const b of [...(p.startHere?.books ?? []), ...(p.startHere?.quick ? [p.startHere.quick] : [])]) {
+      const book = books.find((x) => x.slug === b.text);
+      if (!book) problems.push(`content/thinkers/${p.slug}.json: startHere: no book "${b.text}" in content/books/`);
+      else if (b.chapter > book.chapters.length) problems.push(`content/thinkers/${p.slug}.json: startHere: "${b.text}" has no chapter ${b.chapter}`);
+    }
     for (const w of p.importantWorks) {
       if (!w.text) continue;
       const of = owner.get(w.text);
       if (!of) problems.push(`content/thinkers/${p.slug}.json: work "${w.title}": no book "${w.text}" in content/books/`);
       else if (of !== p.slug) problems.push(`content/thinkers/${p.slug}.json: work "${w.title}": book "${w.text}" belongs to ${of}`);
+    }
+  }
+
+  for (const q of content.questions) {
+    for (const v of q.rounds.flatMap((r) => r.voices)) {
+      const where = `content/questions/${q.slug}.json: ${v.thinker}`;
+      if (!v.source.text) {
+        if (v.quote) problems.push(`${where}: a quote needs the book and chapter it comes from`);
+        continue;
+      }
+      const body = books.find((b) => b.slug === v.source.text)?.bodies[(v.source.chapter ?? 1) - 1];
+      if (body === undefined) problems.push(`${where}: no chapter ${v.source.chapter ?? 1} in "${v.source.text}"`);
+      else if (v.quote && !isQuotedFrom(v.quote, body)) problems.push(`${where}: the quote is not in "${v.source.text}", chapter ${v.source.chapter ?? 1}`);
     }
   }
 

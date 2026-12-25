@@ -1,0 +1,181 @@
+{
+  "slug": "human-nature",
+  "title": "Are people good by nature?",
+  "topic": "Human nature",
+  "status": "published",
+  "position": 3,
+  "summary": "Mencius thought goodness sprouts by itself. Xunzi thought it has to be made. Hobbes, Rousseau, Adam Smith and others take up the same argument in Europe.",
+  "sides": [
+    {
+      "thinker": "mencius",
+      "answer": "Yes, as surely as water runs downhill."
+    },
+    {
+      "thinker": "xunzi",
+      "answer": "No. Goodness takes work."
+    }
+  ],
+  "opening": [
+    "A small child is crawling towards the edge of a well. You have never met the family, and nobody is watching you. Something in you jumps. Is that what people are really like, under the habits and the manners? Or is it a thin layer over something else?",
+    "A lot hangs on the answer. If people are good, leave them room to grow. If they are not, they will need laws, teachers and perhaps a strong ruler. Chinese thinkers were arguing about this in the fourth century BC. Europe had the same argument two thousand years later."
+  ],
+  "stands": [
+    {
+      "answer": "Good, until something spoils us",
+      "thinkers": [
+        "mencius",
+        "rousseau",
+        "wang-yangming"
+      ]
+    },
+    {
+      "answer": "Driven by our own wants, until something restrains us",
+      "thinkers": [
+        "xunzi",
+        "machiavelli",
+        "hobbes"
+      ]
+    },
+    {
+      "answer": "Neither, or a bit of both",
+      "thinkers": [
+        "confucius",
+        "aristotle",
+        "hume",
+        "adam-smith"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Where does goodness come from?",
+      "voices": [
+        {
+          "thinker": "mencius",
+          "answer": "It sprouts by itself",
+          "text": "Anyone who saw that child would feel alarm, and not to win praise or please the parents. Kindness is already there, he says, as a sprout. It can be cut back, as a hill can be grazed bare, and then people think that nothing ever grew there.",
+          "source": {
+            "label": "Mencius, Books 2A and 6A. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "xunzi",
+          "answer": "It has to be made",
+          "text": "Follow your inborn wants without limit, he says, and you end in quarrels over food, profit and rank. Goodness is made by effort, as a crooked stick is steamed and pressed until it is straight. He is hopeful about it all the same. Anyone in the street could become a sage.",
+          "source": {
+            "label": "Xunzi, chapter 23, “Human Nature Is Bad”. Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "What would people be like without laws?",
+      "voices": [
+        {
+          "thinker": "hobbes",
+          "answer": "At war with one another",
+          "text": "With no power over them, people fight for gain, for safety and for respect. They need not be wicked for this to happen. It is enough that nobody can be sure of the others.",
+          "quote": "the life of man, solitary, poore, nasty, brutish, and short",
+          "source": {
+            "label": "Leviathan, Chapter XIII",
+            "text": "leviathan",
+            "chapter": 14
+          }
+        },
+        {
+          "thinker": "rousseau",
+          "answer": "Alone, at peace and able to feel pity",
+          "text": "Hobbes, he says, described the people of his own day and called it nature. The first humans wanted little and seldom met. They had no reason to make war, and it hurt them to see another suffer. Property and rivalry came later and did the damage.",
+          "quote": "Such is the pure emotion of nature, prior to all kinds of reflection! Such is the force of natural compassion",
+          "source": {
+            "label": "Discourse on Inequality, First Part",
+            "text": "discourse-on-inequality",
+            "chapter": 5
+          }
+        }
+      ]
+    },
+    {
+      "question": "Do we care about anyone but ourselves?",
+      "voices": [
+        {
+          "thinker": "adam-smith",
+          "answer": "Yes. We can’t help it",
+          "text": "We flinch when we see a blow about to land on someone else’s leg. We feel with other people by picturing ourselves in their place. Even the greatest ruffian, he says, is not without it.",
+          "quote": "How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others",
+          "source": {
+            "label": "The Theory of Moral Sentiments, Part I",
+            "text": "theory-of-moral-sentiments",
+            "chapter": 1
+          }
+        },
+        {
+          "thinker": "machiavelli",
+          "answer": "Not once it costs them something",
+          "text": "He told rulers to plan for people as they behave, whatever they ought to be. People promise you everything while the danger is far away. When it comes near, they turn. So a wise prince does not build on their gratitude.",
+          "quote": "they are ungrateful, fickle, false, cowards, covetous, and as long as you succeed they are yours entirely",
+          "source": {
+            "label": "The Prince, Chapter XVII",
+            "text": "the-prince",
+            "chapter": 18
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can a person become good?",
+      "voices": [
+        {
+          "thinker": "aristotle",
+          "answer": "Yes, by practice",
+          "text": "We are born able to be good, and that is all. You become brave by doing brave things, as you become a builder by building. So it matters a great deal which habits you are given as a child.",
+          "quote": "The Virtues then come to be in us neither by nature, nor in despite of nature",
+          "source": {
+            "label": "Nicomachean Ethics, Book II",
+            "text": "nicomachean-ethics",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "schopenhauer",
+          "answer": "No. You only learn who you are",
+          "text": "Experience can teach you better ways to get what you want. It cannot change what you want. Your character was there from the start, and you find out about it slowly, by watching what you do.",
+          "quote": "Insight and knowledge may be attained and lost again; they may be changed, or improved, or destroyed; but will cannot be changed.",
+          "source": {
+            "label": "On Human Nature, “Ethical Reflections”",
+            "text": "on-human-nature",
+            "chapter": 7
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "care-for-others",
+      "why": "If we do feel for others, how far should it reach?"
+    },
+    {
+      "question": "unjust-laws",
+      "why": "What do we owe the laws that hold us back?"
+    },
+    {
+      "question": "free-will",
+      "why": "Can you choose your own character?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Mencius”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mencius/"
+    },
+    {
+      "citation": "“Xunzi”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    {
+      "citation": "“Human Nature”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/human-nature/"
+    }
+  ]
+}

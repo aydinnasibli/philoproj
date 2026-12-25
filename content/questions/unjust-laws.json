@@ -1,0 +1,189 @@
+{
+  "slug": "unjust-laws",
+  "title": "Must I obey an unjust law?",
+  "topic": "Law and conscience",
+  "status": "published",
+  "position": 4,
+  "summary": "Socrates stayed in prison and died. Thoreau went to jail to say no. Hobbes, Cicero, Locke, Burke, Gandhi and Marx on when a law stops binding you.",
+  "sides": [
+    {
+      "thinker": "socrates",
+      "answer": "Yes. I agreed to live under the laws."
+    },
+    {
+      "thinker": "thoreau",
+      "answer": "No. Conscience comes first."
+    }
+  ],
+  "opening": [
+    "In 399 BC Socrates sat in an Athenian prison, waiting to be executed. His old friend Crito had arranged an escape. Socrates would not go. In 1846 Henry Thoreau spent a night in jail in Massachusetts, because he would not pay a tax to a government that allowed slavery.",
+    "Both men thought that the state was in the wrong. One did what it told him and the other refused. If we all keep only the laws we like, there is no law left. If nobody ever refuses, any wrong can be made legal."
+  ],
+  "stands": [
+    {
+      "answer": "Obey, even when it is wrong",
+      "thinkers": [
+        "socrates",
+        "hobbes",
+        "kant"
+      ]
+    },
+    {
+      "answer": "Refuse openly, and accept the price",
+      "thinkers": [
+        "thoreau",
+        "gandhi",
+        "rawls"
+      ]
+    },
+    {
+      "answer": "An unjust law is not really a law",
+      "thinkers": [
+        "cicero",
+        "augustine",
+        "aquinas"
+      ]
+    },
+    {
+      "answer": "Rulers can lose the right to rule",
+      "thinkers": [
+        "mencius",
+        "locke"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Do you owe the state your obedience?",
+      "voices": [
+        {
+          "thinker": "socrates",
+          "answer": "Yes, if you stayed and took its gifts",
+          "text": "He imagined the laws of Athens talking to him. They had raised him and taught him. He could have left at any time, and he never did. Staying was a promise, and being wronged gave him no right to break it. Yet at his trial he said that he would never obey an order to give up philosophy.",
+          "quote": "‘And was that our agreement with you?’ the law would answer; ‘or were you to abide by the sentence of the state?’",
+          "source": {
+            "label": "Crito, by Plato",
+            "text": "crito",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "thoreau",
+          "answer": "You owe it to do what is right",
+          "text": "Some laws make you the agent of a wrong done to someone else. Then, he says, break the law. When a government puts people in prison unjustly, prison is where a just person belongs. He was let out after one night, because somebody paid the tax for him.",
+          "quote": "I think that we should be men first, and subjects afterward.",
+          "source": {
+            "label": "Civil Disobedience",
+            "text": "civil-disobedience",
+            "chapter": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "Can a law be unjust at all?",
+      "voices": [
+        {
+          "thinker": "hobbes",
+          "answer": "No. Justice begins with the law",
+          "text": "Before there is a state, nothing is just or unjust. People then agree to give one power the right to decide, and from that day its law is the measure. A law can still be a bad one, if nobody needed it. But unjust it cannot be.",
+          "quote": "no Law can be Unjust. The Law is made by the Soveraign Power",
+          "source": {
+            "label": "Leviathan, Chapter XXX",
+            "text": "leviathan",
+            "chapter": 31
+          }
+        },
+        {
+          "thinker": "cicero",
+          "answer": "Yes. There is a law above the laws",
+          "text": "Reason teaches everyone the same basic law, in Rome and in Athens, today and later. No senate can repeal it and no vote can make wrong into right. A rule that goes against it only looks like a law.",
+          "quote": "True law is right reason conformable to nature, universal, unchangeable, eternal",
+          "source": {
+            "label": "On the Commonwealth, Book III",
+            "text": "on-the-commonwealth",
+            "chapter": 9
+          }
+        }
+      ]
+    },
+    {
+      "question": "May the people throw out their government?",
+      "voices": [
+        {
+          "thinker": "locke",
+          "answer": "Yes, when it breaks their trust",
+          "text": "People set up a government to protect their lives, their freedom and what they own. Power is lent to it for that purpose. When rulers use it against the people instead, the loan is over, and the people may start again.",
+          "quote": "The people shall be judge; for who shall be judge whether his trustee or deputy acts well, and according to the trust reposed in him, but he who deputes him",
+          "source": {
+            "label": "Second Treatise of Government, Chapter XIX",
+            "text": "second-treatise-of-government",
+            "chapter": 20
+          }
+        },
+        {
+          "thinker": "burke",
+          "answer": "Only as a last resort, and with dread",
+          "text": "A state is older than anyone living in it, and it belongs to the dead and the unborn as well. Each generation may repair it. None has the right to tear it down and begin again from an idea. That, he thought, was what the French were doing in 1790.",
+          "quote": "he should approach to the faults of the state as to the wounds of a father, with pious awe and trembling solicitude",
+          "source": {
+            "label": "Reflections on the Revolution in France",
+            "text": "reflections-on-the-revolution-in-france",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is it right to use force?",
+      "voices": [
+        {
+          "thinker": "gandhi",
+          "answer": "No. Refuse, and take the suffering on yourself",
+          "text": "If you will not obey, break the law in the open and accept the punishment. Then only you are hurt if you turn out to be wrong. A government can deal with violence. It has no answer to people who will not cooperate and are not afraid.",
+          "quote": "The force of arms is powerless when matched against the force of love or the soul.",
+          "source": {
+            "label": "Indian Home Rule (Hind Swaraj), Chapter XVI",
+            "text": "indian-home-rule",
+            "chapter": 17
+          }
+        },
+        {
+          "thinker": "marx",
+          "answer": "Power rarely gives way without it",
+          "text": "The law, in his view, mostly protects the class that owns things, and that class will not vote itself away. The Manifesto, which he wrote with Engels, calls openly for revolution. Late in life he allowed that in a few countries, such as England and America, workers might win by peaceful means.",
+          "quote": "their ends can be attained only by the forcible overthrow of all existing social conditions",
+          "source": {
+            "label": "The Communist Manifesto, Part IV",
+            "text": "communist-manifesto",
+            "chapter": 4
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "human-nature",
+      "why": "Do we need laws because of what we are?"
+    },
+    {
+      "question": "care-for-others",
+      "why": "Whose suffering should make you say no?"
+    },
+    {
+      "question": "good-life",
+      "why": "Socrates chose to die. Did his life go well?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Political Obligation”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/political-obligation/"
+    },
+    {
+      "citation": "“Civil Disobedience”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/civil-disobedience/"
+    }
+  ]
+}

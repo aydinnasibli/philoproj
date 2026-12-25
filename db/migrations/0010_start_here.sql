@@ -1,0 +1,1 @@
+ALTER TABLE "philosophers" ADD COLUMN "start_here" jsonb;

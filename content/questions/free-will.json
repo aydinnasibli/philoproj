@@ -1,0 +1,183 @@
+{
+  "slug": "free-will",
+  "title": "Could you have done otherwise?",
+  "topic": "Free will",
+  "status": "published",
+  "position": 1,
+  "summary": "Spinoza says you only feel free. William James says both roads were open. Eight philosophers argue about fate, causes and choice, in their own words.",
+  "sides": [
+    {
+      "thinker": "spinoza",
+      "answer": "No. You only feel free."
+    },
+    {
+      "thinker": "william-james",
+      "answer": "Yes. Both roads were open."
+    }
+  ],
+  "opening": [
+    "Think of something you did this morning. Now wind the world back to just before, with every atom in its place and every thought in your head the same. Could it have gone differently?",
+    "If everything has a cause, your choice had one too, and it seems the answer is no. Then praise, blame and regret start to look strange. This is the problem of free will. Philosophers have given it three main answers, and none has won."
+  ],
+  "stands": [
+    {
+      "answer": "Not everything is fixed, so you could",
+      "thinkers": [
+        "mozi",
+        "carneades",
+        "lucretius",
+        "augustine",
+        "boethius",
+        "duns-scotus",
+        "thomas-reid",
+        "william-james",
+        "bergson"
+      ]
+    },
+    {
+      "answer": "Everything has a cause, and you are still free",
+      "thinkers": [
+        "chrysippus",
+        "hobbes",
+        "hume"
+      ]
+    },
+    {
+      "answer": "Everything has a cause, and you could not",
+      "thinkers": [
+        "spinoza"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "If everything is fated, what is left to me?",
+      "voices": [
+        {
+          "thinker": "chrysippus",
+          "answer": "Your own shape",
+          "text": "Push a cylinder and it rolls, but it rolls because it is round. The world pushes you in the same way. How you answer comes from your character, and that part is up to you.",
+          "source": {
+            "label": "His books are lost. Cicero reports the argument in On Fate."
+          }
+        },
+        {
+          "thinker": "lucretius",
+          "answer": "Nothing, unless something swerves",
+          "text": "A world of atoms falling in fixed order leaves no room for choice. So he followed Epicurus: now and then an atom turns aside, very slightly, for no reason at all.",
+          "quote": "The atoms must a little swerve at times— But only the least",
+          "source": {
+            "label": "On the Nature of Things, Book II",
+            "text": "on-the-nature-of-things",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does God already know what I will do?",
+      "voices": [
+        {
+          "thinker": "augustine",
+          "answer": "Yes, and you still choose it",
+          "text": "God foresees what you will choose, and he foresees it as your choice. The will is free, and evil comes from turning it the wrong way. Later he came to think that, since the Fall, no one can choose the good unless God’s grace moves them first.",
+          "quote": "I knew as well that I had a will, as that I lived",
+          "source": {
+            "label": "Confessions, Book VII",
+            "text": "confessions",
+            "chapter": 7
+          }
+        },
+        {
+          "thinker": "boethius",
+          "answer": "Yes. Being seen is not being pushed",
+          "text": "He worked this out in prison, before his execution. Watching a man walk does not make him walk. God stands outside time and sees your future the way we see the present.",
+          "quote": "Nor, indeed, can any creature be rational, unless he be endowed with free will",
+          "source": {
+            "label": "The Consolation of Philosophy, Book V",
+            "text": "consolation-of-philosophy",
+            "chapter": 8
+          }
+        }
+      ]
+    },
+    {
+      "question": "If my choice had a cause, was it mine?",
+      "voices": [
+        {
+          "thinker": "spinoza",
+          "answer": "No. You only feel free",
+          "text": "We notice what we want and miss what made us want it. We call that gap freedom. The real kind is understanding why we want what we want.",
+          "quote": "men think themselves free inasmuch as they are conscious of their volitions and desires, and never even dream, in their ignorance, of the causes which have disposed them so to wish and desire",
+          "source": {
+            "label": "Ethics, Part I, Appendix",
+            "text": "ethics",
+            "chapter": 2
+          }
+        },
+        {
+          "thinker": "hume",
+          "answer": "Yes. You did what you chose",
+          "text": "The whole quarrel is about a word. To be free is to act as you choose, without chains. That needs no gap in the order of causes, and anyone who is not a prisoner has it.",
+          "quote": "if we choose to remain at rest, we may; if we choose to move, we also may",
+          "source": {
+            "label": "An Enquiry Concerning Human Understanding, Section VIII",
+            "text": "enquiry-concerning-human-understanding",
+            "chapter": 8
+          }
+        }
+      ]
+    },
+    {
+      "question": "Was the other road really open?",
+      "voices": [
+        {
+          "thinker": "william-james",
+          "answer": "It was open, and that matters",
+          "text": "He pictured walking home by one street, then winding time back and taking the other. No evidence can tell us if both were possible. So he chose the belief that makes sense of effort and regret.",
+          "quote": "both Divinity Avenue and Oxford Street are called; but that only one, and that one either one, shall be chosen",
+          "source": {
+            "label": "“The Dilemma of Determinism”, in The Will to Believe",
+            "text": "will-to-believe",
+            "chapter": 6
+          }
+        },
+        {
+          "thinker": "bergson",
+          "answer": "It was, if all of you was in it",
+          "text": "Both sides had pictured the self as a row of separate states, each pushing the next. A free act is one that expresses the whole person you have become. Most of what we do is habit, so such acts are rare.",
+          "quote": "the outward manifestation of this inner state will be just what is called a free act, since the self alone will have been the author of it",
+          "source": {
+            "label": "Time and Free Will, Chapter III",
+            "text": "time-and-free-will",
+            "chapter": 7
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "the-self",
+      "why": "Who is doing the choosing?"
+    },
+    {
+      "question": "time",
+      "why": "Is the future already there?"
+    },
+    {
+      "question": "human-nature",
+      "why": "How much of you was settled at birth?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Free Will”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/freewill/"
+    },
+    {
+      "citation": "“Compatibilism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/compatibilism/"
+    }
+  ]
+}

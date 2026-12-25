@@ -6,7 +6,7 @@
  *   npm run content:push -- --yes           write it
  *   npm run content:push -- --yes --prune   also delete items that have no file (a thinker's books go with them)
  *
- * Eras, thinkers, schools and paths are written in one transaction; then each changed book in its own.
+ * Eras, thinkers, schools, paths and questions are written in one transaction; then each changed book in its own.
  *
  * The site caches content for weeks: an /admin save clears that cache, this script cannot. Changes
  * show on a deployed site after its next deploy, or after saving any item of the same kind in /admin.

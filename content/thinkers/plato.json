@@ -399,5 +399,33 @@
       "text": "meno",
       "chapter": 4
     }
-  ]
+  ],
+  "startHere": {
+    "intro": "More than twenty of his dialogues can be read here. Three are enough to see what he is doing.",
+    "books": [
+      {
+        "text": "apology",
+        "chapter": 2,
+        "open": "the Apology",
+        "why": "Socrates on trial for his life, explaining why he never stopped asking questions. It is almost all one voice, with no theory to learn first."
+      },
+      {
+        "text": "meno",
+        "chapter": 3,
+        "open": "the Meno",
+        "why": "Can goodness be taught? A short, complete example of how Plato argues, with the scene where an enslaved boy who has never studied geometry works out a problem in it."
+      },
+      {
+        "text": "republic",
+        "chapter": 10,
+        "open": "Book One",
+        "why": "Justice, the ideal city and the cave. It opens here at Plato’s own first page, past the translator’s long introduction."
+      }
+    ],
+    "quick": {
+      "text": "republic",
+      "chapter": 19,
+      "what": "Read the opening of Book Seven, where prisoners in a cave take shadows for the real world."
+    }
+  }
 }

@@ -1,0 +1,186 @@
+{
+  "slug": "time",
+  "title": "What is time?",
+  "topic": "Time",
+  "status": "published",
+  "position": 10,
+  "summary": "Augustine knew what time was until somebody asked. Bergson said that clocks miss it. Plato, Kant, Heraclitus, Parmenides, Maimonides and Averroes on what is passing.",
+  "sides": [
+    {
+      "thinker": "augustine",
+      "answer": "Memory, attention and expectation."
+    },
+    {
+      "thinker": "bergson",
+      "answer": "A flow, which clocks cut into points."
+    }
+  ],
+  "opening": [
+    "The past is gone and the future is not here yet. That leaves the present. But however short you make the present, part of it is already over and part of it is still to come. So where is time?",
+    "Clocks count it, and nobody has ever seen it. Philosophers have looked for it in the turning of the sky and in the human mind. Two of them argued that it does not pass at all, because nothing ever changes."
+  ],
+  "stands": [
+    {
+      "answer": "It is part of the world",
+      "thinkers": [
+        "plato",
+        "aristotle",
+        "maimonides"
+      ]
+    },
+    {
+      "answer": "It is something in us",
+      "thinkers": [
+        "augustine",
+        "kant",
+        "schopenhauer"
+      ]
+    },
+    {
+      "answer": "It is lived before it is measured",
+      "thinkers": [
+        "bergson",
+        "heidegger"
+      ]
+    },
+    {
+      "answer": "Nothing really passes",
+      "thinkers": [
+        "parmenides",
+        "zeno-of-elea"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "What do we measure when we measure time?",
+      "voices": [
+        {
+          "thinker": "augustine",
+          "answer": "Something in the mind",
+          "text": "We say that one song was longer than another. But when we say so, both are over, and what is over does not exist. So we must be measuring what they left in us. The past is there as memory, the present as attention, the future as expectation.",
+          "quote": "What then is time? If no one asks me, I know: if I wish to explain it to one that asketh, I know not",
+          "source": {
+            "label": "Confessions, Book XI",
+            "text": "confessions",
+            "chapter": 12
+          }
+        },
+        {
+          "thinker": "bergson",
+          "answer": "Space. Real time can only be lived",
+          "text": "A clock shows you a hand in one place and then in another. The time you live through has no such gaps. Each moment runs into the next, like the notes of a tune. As soon as you count it, you have laid it out in a line and lost it.",
+          "quote": "Pure duration is the form which the succession of our conscious states assumes when our ego lets itself live",
+          "source": {
+            "label": "Time and Free Will, Chapter II",
+            "text": "time-and-free-will",
+            "chapter": 5
+          }
+        }
+      ]
+    },
+    {
+      "question": "Does anything really change?",
+      "voices": [
+        {
+          "thinker": "heraclitus",
+          "answer": "Everything, and that keeps it going",
+          "text": "You can’t step into the same river twice, later writers have him say, because new water keeps arriving. His own words seem to have gone further. A river stays a river because its water changes. Under all the change there is an order, which he called the logos.",
+          "source": {
+            "label": "Fragments, kept by later writers. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "parmenides",
+          "answer": "Nothing does",
+          "text": "To say that something began, you have to say that once it was not. But nobody can think about what is not. So whatever is has no beginning, no end and no change. Your eyes tell you otherwise. He says to trust the argument.",
+          "source": {
+            "label": "On Nature, a poem of which about 160 lines are left. Not in the library yet."
+          }
+        }
+      ]
+    },
+    {
+      "question": "Did time begin?",
+      "voices": [
+        {
+          "thinker": "maimonides",
+          "answer": "Yes, together with the world",
+          "text": "Time depends on motion, and motion needs things that move. Before there were any things, there was no time either, so nobody can ask what God was doing before. He held this on the authority of scripture, and argued that Aristotle had never proved the opposite.",
+          "quote": "Even time itself is among the things created; for time depends on motion",
+          "source": {
+            "label": "The Guide for the Perplexed, Part II, Chapter XIII",
+            "text": "guide-for-the-perplexed",
+            "chapter": 95
+          }
+        },
+        {
+          "thinker": "averroes",
+          "answer": "No. There was always a before",
+          "text": "A God who never changes would not suddenly start to work. The world depends on him, and it has always been there. Read the Qur’an closely, he adds, and it speaks of a throne, and of water, before our heavens and earth were made.",
+          "quote": "there was a universe before this one, and that is the throne and the water, and a time which existed before that water",
+          "source": {
+            "label": "The Decisive Treatise, in The Philosophy and Theology of Averroes",
+            "text": "philosophy-and-theology-of-averroes",
+            "chapter": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is time out there, or in us?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Out there, in the turning sky",
+          "text": "The maker of the world wanted it to be as much like eternity as a made thing can be. So he set the sun, the moon and the planets moving by number. Days, months and years are parts of that motion, and before the heavens there were none.",
+          "quote": "he resolved to have a moving image of eternity",
+          "source": {
+            "label": "Timaeus",
+            "text": "timaeus",
+            "chapter": 6
+          }
+        },
+        {
+          "thinker": "kant",
+          "answer": "In us. It is how we have any experience",
+          "text": "You can imagine time with nothing in it. You can’t imagine anything happening outside time. That is because time comes with the mind that is looking. Everything we will ever meet is in time. Things as they are apart from us are not.",
+          "quote": "Time is nothing else than the form of the internal sense",
+          "source": {
+            "label": "Critique of Pure Reason, Transcendental Aesthetic",
+            "text": "critique-of-pure-reason",
+            "chapter": 5
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "the-self",
+      "why": "What makes you the same person from day to day?"
+    },
+    {
+      "question": "external-world",
+      "why": "Is the world itself out there, or in us?"
+    },
+    {
+      "question": "free-will",
+      "why": "Is the future already settled?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“Time”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/time/"
+    },
+    {
+      "citation": "“Augustine of Hippo”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+      "citation": "“Henri Bergson”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/bergson/"
+    }
+  ]
+}

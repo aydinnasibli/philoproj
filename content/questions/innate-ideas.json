@@ -1,0 +1,179 @@
+{
+  "slug": "innate-ideas",
+  "title": "Are we born knowing anything?",
+  "topic": "Innate ideas",
+  "status": "published",
+  "position": 8,
+  "summary": "Plato called learning a kind of remembering. Locke said that the mind starts as white paper. Descartes, Hume, Leibniz, Kant and Mill on what we bring with us.",
+  "sides": [
+    {
+      "thinker": "plato",
+      "answer": "Yes. Learning is remembering."
+    },
+    {
+      "thinker": "locke",
+      "answer": "No. The mind starts as white paper."
+    }
+  ],
+  "opening": [
+    "You have never seen a perfect circle, because nobody has ever drawn one. Yet you know exactly what it is. You also know that two and two will make four tomorrow, although you have not been there to check. Where did you get that?",
+    "Either experience gave it to you in some way that is hard to spot, or you had part of it already when you arrived. For more than two thousand years philosophers have taken one side or the other. Today people who study babies and language are still working on it."
+  ],
+  "stands": [
+    {
+      "answer": "Yes, some knowledge is in us from the start",
+      "thinkers": [
+        "mencius",
+        "plato",
+        "descartes",
+        "leibniz"
+      ]
+    },
+    {
+      "answer": "We bring the form, and experience fills it",
+      "thinkers": [
+        "kant"
+      ]
+    },
+    {
+      "answer": "No, it all comes from experience",
+      "thinkers": [
+        "epicurus",
+        "locke",
+        "hume",
+        "mill"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "What is learning?",
+      "voices": [
+        {
+          "thinker": "plato",
+          "answer": "Remembering what the soul once knew",
+          "text": "In the Meno, Socrates asks a slave boy how to draw a square twice as big as another one. He only asks questions, and the boy gets there. Nobody told him the answer. So it was in him already, Socrates says, from before he was born.",
+          "quote": "all enquiry and all learning is but recollection",
+          "source": {
+            "label": "Meno",
+            "text": "meno",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "locke",
+          "answer": "Writing on an empty page",
+          "text": "A child does not arrive with ideas. They come in one by one, through the senses, and through watching our own minds at work. Everything else we think, however grand, is put together out of these.",
+          "quote": "Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished?",
+          "source": {
+            "label": "An Essay Concerning Human Understanding, Book II, Chapter I",
+            "text": "essay-concerning-human-understanding",
+            "chapter": 6
+          }
+        }
+      ]
+    },
+    {
+      "question": "Where does the idea of God come from?",
+      "voices": [
+        {
+          "thinker": "descartes",
+          "answer": "He put it there, like a maker’s mark",
+          "text": "He finds in himself the idea of something infinite and perfect. He is neither, so he can’t have made it up, and his senses never showed him any such thing. He must have been born with it, as a piece of work carries the stamp of the workman.",
+          "quote": "that it may there remain as a stamp impressed by the Workman God on me his Work",
+          "source": {
+            "label": "Meditations on First Philosophy, Third Meditation",
+            "text": "meditations-on-first-philosophy",
+            "chapter": 4
+          }
+        },
+        {
+          "thinker": "hume",
+          "answer": "From ourselves, made larger",
+          "text": "Our ideas are copies of things we have felt or sensed. We can cut the copies up and mix them: gold and a mountain make a golden mountain. Take the goodness and wisdom you find in yourself, remove every limit, and you have the idea of God.",
+          "quote": "all our ideas or more feeble perceptions are copies of our impressions or more lively ones",
+          "source": {
+            "label": "An Enquiry Concerning Human Understanding, Section II",
+            "text": "enquiry-concerning-human-understanding",
+            "chapter": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "Is the mind an empty page or a block of marble?",
+      "voices": [
+        {
+          "thinker": "leibniz",
+          "answer": "Marble, with the veins already there",
+          "text": "A sculptor has to work on the block. But if its veins already trace the shape of Hercules, then Hercules is in the stone in some sense. Truths are in us like that, as leanings that need work to bring out. He wrote this as a reply to Locke, who died in 1704 before he could read it.",
+          "source": {
+            "label": "New Essays on Human Understanding, Preface. Not in the library yet."
+          }
+        },
+        {
+          "thinker": "locke",
+          "answer": "Then “innate” means nothing",
+          "text": "If it only means that we are able to learn something, then every truth we will ever learn is innate. Nobody denies that we are born with abilities. And if it means more than that, children ought to know these truths, and plainly they don’t.",
+          "quote": "it seeming to me near a contradiction to say, that there are truths imprinted on the soul, which it perceives or understands not",
+          "source": {
+            "label": "An Essay Concerning Human Understanding, Book I, Chapter II",
+            "text": "essay-concerning-human-understanding",
+            "chapter": 3
+          }
+        }
+      ]
+    },
+    {
+      "question": "How do we know that two and two make four?",
+      "voices": [
+        {
+          "thinker": "kant",
+          "answer": "The mind supplies the form",
+          "text": "It takes experience to wake the mind up. But experience tells us only how things have been so far, and arithmetic tells us how they must be. That “must” can’t come from outside. It comes from the way a mind like ours puts things together.",
+          "quote": "though all our knowledge begins with experience, it by no means follows that all arises out of experience",
+          "source": {
+            "label": "Critique of Pure Reason, Introduction",
+            "text": "critique-of-pure-reason",
+            "chapter": 3
+          }
+        },
+        {
+          "thinker": "mill",
+          "answer": "From experience, like everything else",
+          "text": "We have seen two things put next to two things so often that we can’t imagine it going wrong. That is a very old and strong habit, he says, and no special kind of truth. Mathematics is simply the best tested thing we have learned by looking.",
+          "quote": "axioms are but a class, the most universal class, of inductions from experience",
+          "source": {
+            "label": "A System of Logic, Book II, Chapter VI",
+            "text": "system-of-logic",
+            "chapter": 18
+          }
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "question": "external-world",
+      "why": "Does the mind copy the world or shape it?"
+    },
+    {
+      "question": "human-nature",
+      "why": "Are we born good, or do we learn it?"
+    },
+    {
+      "question": "existence-of-god",
+      "why": "Can an idea prove that God is real?"
+    }
+  ],
+  "sources": [
+    {
+      "citation": "“The Historical Controversies Surrounding Innateness”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/innateness-history/"
+    },
+    {
+      "citation": "“Rationalism vs. Empiricism”, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+    }
+  ]
+}

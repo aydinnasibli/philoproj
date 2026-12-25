@@ -13,6 +13,7 @@ import {
   KINDS,
   type Kind,
   type PathFile,
+  type QuestionFile,
   type SchoolFile,
   type StepFile,
   type ThinkerFile,
@@ -37,7 +38,7 @@ export type Snapshot = { content: Content; ids: Ids; stepIds: Map<string, string
 /* ── Database → files ──────────────────────────────────────────────────── */
 
 export async function snapshot(db: Db): Promise<Snapshot> {
-  const [eras, thinkers, links, schools, members, schoolLinks, paths, steps] = await Promise.all([
+  const [eras, thinkers, links, schools, members, schoolLinks, paths, steps, questions] = await Promise.all([
     db.select().from(t.eras),
     db.select().from(t.philosophers),
     db.select().from(t.philosopherLinks),
@@ -46,6 +47,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
     db.select().from(t.schoolLinks),
     db.select().from(t.learningPaths),
     db.select().from(t.learningPathSteps).orderBy(asc(t.learningPathSteps.position)),
+    db.select().from(t.questions),
   ]);
 
   const slugOf = <R extends { id: string; slug: string }>(rows: R[]) => new Map(rows.map((r) => [r.id, r.slug]));
@@ -92,6 +94,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
         biography: toParagraphs(p.fullBiography),
         importantWorks: p.importantWorks,
         ...(p.sources.length > 0 && { sources: p.sources }),
+        ...(p.startHere && { startHere: p.startHere }),
       }) as ThinkerFile;
     }),
     schools: schools.sort(bySlug).map(
@@ -132,6 +135,9 @@ export async function snapshot(db: Db): Promise<Snapshot> {
           return { type: "reading", ...base, content: toParagraphs(s.readingContent) };
         }),
     })),
+    questions: questions
+      .sort(bySlug)
+      .map((q) => canonical("questions", { slug: q.slug, title: q.title, topic: q.topic, status: q.status, position: q.position, summary: q.summary, ...q.body }) as QuestionFile),
   };
 
   const idMap = <R extends { id: string; slug: string }>(rows: R[]) => new Map(rows.map((r) => [r.slug, r.id]));
@@ -140,7 +146,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
 
   return {
     content,
-    ids: { eras: idMap(eras), thinkers: idMap(thinkers), schools: idMap(schools), paths: idMap(paths) },
+    ids: { eras: idMap(eras), thinkers: idMap(thinkers), schools: idMap(schools), paths: idMap(paths), questions: idMap(questions) },
     stepIds,
   };
 }
@@ -186,6 +192,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
     thinkers: new Map(snap.ids.thinkers),
     schools: new Map(snap.ids.schools),
     paths: new Map(snap.ids.paths),
+    questions: new Map(snap.ids.questions),
   };
   for (const kind of KINDS) for (const slug of d[kind].added) ids[kind].set(slug, crypto.randomUUID());
   const id = (kind: Kind, slug: string) => ids[kind].get(slug)!;
@@ -228,6 +235,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       importantWorks: c.importantWorks,
       keyTakeaways: c.keyTakeaways,
       sources: c.sources ?? [],
+      startHere: c.startHere ?? null,
     };
     rows.push(db.insert(t.philosophers).values({ id: thinkerId, ...row }).onConflictDoUpdate({ target: t.philosophers.id, set: row }));
     later.push(db.delete(t.philosopherLinks).where(eq(t.philosopherLinks.sourceId, thinkerId)));
@@ -306,8 +314,15 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
     });
   }
 
+  for (const q of pick("questions", files.questions) as QuestionFile[]) {
+    const { slug, title, topic, status, position, summary, ...body } = q;
+    const row = { slug, title, topic, status, position, summary, body };
+    rows.push(db.insert(t.questions).values({ id: id("questions", slug), ...row }).onConflictDoUpdate({ target: t.questions.id, set: row }));
+  }
+
   if (prune) {
     const gone = (kind: Kind) => d[kind].removed.map((slug) => snap.ids[kind].get(slug)!);
+    if (d.questions.removed.length) later.push(db.delete(t.questions).where(inArray(t.questions.id, gone("questions"))));
     if (d.paths.removed.length) later.push(db.delete(t.learningPaths).where(inArray(t.learningPaths.id, gone("paths"))));
     if (d.schools.removed.length) later.push(db.delete(t.schools).where(inArray(t.schools.id, gone("schools"))));
     if (d.thinkers.removed.length) later.push(db.delete(t.philosophers).where(inArray(t.philosophers.id, gone("thinkers"))));
