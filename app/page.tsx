@@ -16,7 +16,9 @@ import Bookshelf, { firstBooks } from "@/components/home/Bookshelf";
 import SchoolPlates from "@/components/home/SchoolPlates";
 import ContinueRow from "@/components/home/ContinueRow";
 import ForYou from "@/components/home/ForYou";
+import { pathOutline } from "@/lib/paths";
 import { suggestAfter } from "@/lib/suggest";
+import type { LearningPathFull } from "@/lib/types";
 import WhereNext from "@/components/home/WhereNext";
 import { HomeSection } from "@/components/home/parts";
 import QuestionCard from "@/components/questions/QuestionCard";
@@ -40,34 +42,34 @@ const homeJsonLd = graph(webPage("WebPage", "/", SITE_NAME, DESCRIPTION, { about
 
 const face = (p: { slug: string; name: string; avatarUrl: string }) => ({ slug: p.slug, name: p.name, avatarUrl: p.avatarUrl });
 
-async function getHomePaths(): Promise<HomePath[]> {
+async function getFullPaths(): Promise<LearningPathFull[]> {
   const list = await getLearningPaths();
-  const full = await Promise.all(list.map((p) => getLearningPathBySlug(p.slug)));
-  return full.flatMap((p) => {
-    if (!p) return [];
-    const seen = new Set<string>();
-    const faces = p.steps.flatMap((s) => {
-      if (s.type !== "philosopher" || !s.philosopher || seen.has(s.philosopher.slug)) return [];
-      seen.add(s.philosopher.slug);
-      return [face(s.philosopher)];
-    });
-    return [{
-      slug: p.slug,
-      title: p.title,
-      description: p.description,
-      difficulty: p.difficulty,
-      estimatedMinutes: p.estimatedMinutes,
-      stepCount: p.stepCount,
-      faces,
-    }];
+  return (await Promise.all(list.map((p) => getLearningPathBySlug(p.slug)))).filter((p) => p !== null);
+}
+
+function toHomePath(p: LearningPathFull): HomePath {
+  const seen = new Set<string>();
+  const faces = p.steps.flatMap((s) => {
+    if (s.type !== "philosopher" || !s.philosopher || seen.has(s.philosopher.slug)) return [];
+    seen.add(s.philosopher.slug);
+    return [face(s.philosopher)];
   });
+  return {
+    slug: p.slug,
+    title: p.title,
+    description: p.description,
+    difficulty: p.difficulty,
+    estimatedMinutes: p.estimatedMinutes,
+    stepCount: p.stepCount,
+    faces,
+  };
 }
 
 export default async function HomePage() {
   const [nodes, eras, paths, books, schools, questions] = await Promise.all([
     getLineageNodes(),
     getEras(),
-    getHomePaths(),
+    getFullPaths(),
     getLibrary(),
     getSchoolsWithPhilosophers(),
     getQuestions(),
@@ -156,7 +158,7 @@ export default async function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(homeJsonLd) }} />
       <MosaicHome thinkers={thinkers} stats={stats} />
-      <ContinueRow books={books} faces={nodes.map((n) => ({ slug: n.slug, avatarUrl: n.avatarUrl }))} />
+      <ContinueRow books={books} faces={nodes.map((n) => ({ slug: n.slug, avatarUrl: n.avatarUrl }))} paths={paths.map(pathOutline)} />
 
       <ForYou books={books} after={after} />
 
@@ -212,7 +214,7 @@ export default async function HomePage() {
           lede="Guided routes through a question or a tradition, a few thinkers at a time. Each line runs in the order you read them."
           links={[{ href: "/paths", label: "All paths" }]}
         >
-          <PathList paths={paths} />
+          <PathList paths={paths.map(toHomePath)} />
         </HomeSection>
       )}
 

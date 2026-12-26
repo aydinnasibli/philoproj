@@ -4,6 +4,8 @@ import { safeJsonLd } from "@/lib/json-ld";
 import Link from "next/link";
 import { getLearningPathBySlug, getLearningPaths } from "@/lib/content";
 import PathStrip from "@/components/paths/PathStrip";
+import YourPaths from "@/components/paths/YourPaths";
+import { pathOutline } from "@/lib/paths";
 
 const TITLE = "Guided Reading Paths Through Philosophy";
 const DESCRIPTION =
@@ -62,11 +64,14 @@ export default async function PathsPage() {
           </div>
         </div>
       ) : (
-        <div className="grid gap-[22px]">
-          {paths.map((path) => (
-            <PathStrip key={path._id} path={path} />
-          ))}
-        </div>
+        <>
+          <YourPaths paths={paths.map(pathOutline)} />
+          <div className="grid gap-[22px]">
+            {paths.map((path) => (
+              <PathStrip key={path._id} path={path} />
+            ))}
+          </div>
+        </>
       )}
     </div>
   );

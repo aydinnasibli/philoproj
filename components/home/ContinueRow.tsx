@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import type { ReadingPlace } from "@/components/reader/reading-place";
 import { bookId, useReading } from "@/components/reader/use-reading";
+import { useMyPaths } from "@/components/paths/use-my-paths";
+import { nextStation, stationHref, type PathOutline } from "@/lib/paths";
 import { readRecent, recentSnapshot, subscribeRecent } from "@/lib/recent";
 import type { LibraryBook } from "@/lib/types";
 import { eyebrow, muted, smallCaps } from "./parts";
@@ -11,11 +13,13 @@ import Thumb from "@/components/layout/Thumb";
 
 type Face = { slug: string; avatarUrl: string };
 
-/* For a reader who has been here before: the book they were reading, the last thinker they opened and the last
- * path they followed, all from this browser. A first visit shows nothing. */
-export default function ContinueRow({ books, faces }: { books: LibraryBook[]; faces: Face[] }) {
+/* For a reader who has been here before: the book they were reading and the last thinker they opened, from this
+ * browser, and the path they are on: from their account the one with a station still to read, or else the last one
+ * opened here. A first visit shows nothing. */
+export default function ContinueRow({ books, faces, paths }: { books: LibraryBook[]; faces: Face[]; paths: PathOutline[] }) {
   const recentRaw = useSyncExternalStore(subscribeRecent, recentSnapshot, () => "");
   const states = useReading(books);
+  const mine = useMyPaths();
 
   let reading: { book: LibraryBook; place: ReadingPlace } | null = null;
   for (const book of books) {
@@ -25,7 +29,21 @@ export default function ContinueRow({ books, faces }: { books: LibraryBook[]; fa
   }
   const recent = recentRaw ? readRecent() : [];
   const thinker = recent.find((v) => v.kind === "thinker");
-  const path = recent.find((v) => v.kind === "path");
+  const started = (mine ?? []).flatMap(({ slug, read }) => {
+    const path = paths.find((p) => p.slug === slug);
+    return path ? [{ path, read, next: nextStation(read, path.stations.length) }] : [];
+  });
+  const onPath = started.find((p) => p.next !== null);
+  const finished = new Set(started.filter((p) => p.next === null).map((p) => p.path.slug));
+  const opened = recent.find((v) => v.kind === "path" && !finished.has(v.slug));
+  const path =
+    onPath && onPath.next !== null
+      ? {
+          title: onPath.path.title,
+          note: `${onPath.read.length} of ${onPath.path.stations.length} read, next: ${onPath.path.stations[onPath.next].name}`,
+          href: stationHref(onPath.path.slug, onPath.next),
+        }
+      : opened && { title: opened.title, note: "Pick up the route", href: `/paths/${opened.slug}` };
   if (!reading && !thinker && !path) return null;
   const avatar = (slug: string) => faces.find((f) => f.slug === slug)?.avatarUrl ?? "";
 
@@ -49,9 +67,7 @@ export default function ContinueRow({ books, faces }: { books: LibraryBook[]; fa
     path && {
       key: "path",
       label: "Your path",
-      title: path.title,
-      note: "Pick up the route",
-      href: `/paths/${path.slug}`,
+      ...path,
       avatar: "",
     },
   ].filter((x) => !!x);

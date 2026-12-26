@@ -3,6 +3,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { and, asc, desc, eq, gt, inArray, isNotNull, sql } from "drizzle-orm";
 import { db, t } from "@/db";
+import type { StartedPath } from "@/lib/paths";
 import { checkRateLimit, RateLimitError, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
 
@@ -121,6 +122,42 @@ export async function getPathProgress(pathSlug: string): Promise<{ completedStep
   const doneSet = new Set(done.map((d) => d.stepId));
   const completedSteps = path.stepIds.flatMap((id, i) => (doneSet.has(id) ? [i] : []));
   return { completedSteps };
+}
+
+/** The published paths the signed-in reader has started, the one read last first, with the stations marked as
+ *  read (counted from 0); null for anonymous visitors. */
+export async function getMyPaths(): Promise<StartedPath[] | null> {
+  const { userId } = await auth();
+  if (!userId) return null;
+  await readLimit(userId, "myPaths");
+
+  const started = db
+    .select({ id: t.learningPathSteps.pathId })
+    .from(t.pathStepCompletions)
+    .innerJoin(t.learningPathSteps, eq(t.learningPathSteps.id, t.pathStepCompletions.stepId))
+    .where(eq(t.pathStepCompletions.userId, userId));
+  const steps = await db
+    .select({ slug: t.learningPaths.slug, readAt: t.pathStepCompletions.completedAt })
+    .from(t.learningPathSteps)
+    .innerJoin(t.learningPaths, eq(t.learningPaths.id, t.learningPathSteps.pathId))
+    .leftJoin(
+      t.pathStepCompletions,
+      and(eq(t.pathStepCompletions.stepId, t.learningPathSteps.id), eq(t.pathStepCompletions.userId, userId)),
+    )
+    .where(and(eq(t.learningPaths.status, "published"), inArray(t.learningPaths.id, started)))
+    .orderBy(asc(t.learningPathSteps.position));
+
+  const paths = new Map<string, { total: number; read: number[]; at: number }>();
+  for (const { slug, readAt } of steps) {
+    const p = paths.get(slug) ?? { total: 0, read: [], at: 0 };
+    if (readAt) {
+      p.read.push(p.total);
+      p.at = Math.max(p.at, readAt.getTime());
+    }
+    p.total += 1;
+    paths.set(slug, p);
+  }
+  return [...paths].sort(([, a], [, b]) => b.at - a.at).map(([slug, p]) => ({ slug, read: p.read }));
 }
 
 /** Slugs of the thinkers the signed-in reader has opened (latest first), read or written about; null for anonymous visitors. */

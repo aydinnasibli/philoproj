@@ -6,6 +6,7 @@ import Link from "next/link";
 import SignInButton from "@/components/auth/SignInButton";
 import type { LearningPathFull } from "@/lib/types";
 import { markStepComplete } from "@/app/progress/actions";
+import { nextStation, stationName } from "@/lib/paths";
 import { recordVisit } from "@/lib/recent";
 import { Face, ghostButton, lifeYears, muted, solidButton } from "@/components/home/parts";
 import { GroupPortrait, toRoman, type PlateSchool } from "@/components/schools/plates";
@@ -41,10 +42,22 @@ export default function PathDetail({
   const [active, setActive] = useState(0);
   const [, startTransition] = useTransition();
   const reel = useRef<HTMLDivElement>(null);
+  // Offered to a reader coming back; marking a first station must not push the page down under them.
+  const returning = completedSteps.length > 0 && completedSteps.length < total;
+  const next = nextStation(completed, total);
 
   useEffect(() => {
     recordVisit("path", path.slug, path.title);
   }, [path.slug, path.title]);
+
+  // On a full load the stations arrive after the browser has looked for the #station in the address.
+  const landed = useRef(false);
+  useEffect(() => {
+    if (landed.current) return;
+    landed.current = true;
+    if (/^#station-\d+$/.test(location.hash) && window.scrollY === 0)
+      document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
+  }, []);
 
   // The station in the middle of the screen is the active one in the reel.
   useEffect(() => {
@@ -110,6 +123,20 @@ export default function PathDetail({
             {path.title}
           </h1>
           <p className="mt-4 mb-0 max-w-[60ch] font-serif text-[clamp(17px,1.35vw,20px)] leading-[1.6] text-zinc-700 dark:text-stone-300">{path.description}</p>
+          {returning && (
+            <div className="mt-6 flex min-h-[46px] flex-wrap items-center gap-x-5 gap-y-3">
+              {next === null ? (
+                <span className="font-sans text-sm text-slate-500 dark:text-stone-400">You have read every station.</span>
+              ) : (
+                <>
+                  <button type="button" onClick={() => go(next)} className={`${solidButton} cursor-pointer`}>
+                    Continue
+                  </button>
+                  <span className="font-sans text-sm text-slate-500 dark:text-stone-400">Next: {stationName(path.steps[next])}</span>
+                </>
+              )}
+            </div>
+          )}
         </div>
         <p className="m-0 font-sans text-sm leading-relaxed text-slate-500 dark:text-stone-400 lg:text-right">
           {total} stations
