@@ -196,8 +196,6 @@ export type LineageNode = PhilosopherNode & {
   birthYear: number;
   deathYear: number;
   circa: Circa;
-  /** The picture is a portrait, not a page of the thinker's book standing in for one. */
-  hasPortrait: boolean;
 };
 
 export type SchoolWithPhilosophers = {

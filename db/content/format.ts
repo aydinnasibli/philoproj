@@ -67,8 +67,6 @@ const portraitCredit = z.strictObject({
   licenseUrl: url.optional(),
   /** The file's page, e.g. on Wikimedia Commons. */
   source: url,
-  /** Only when the picture is not a portrait: what it shows, e.g. "Title page of his dissertation, 1734". */
-  shows: z.string().trim().min(1).max(200).optional(),
 });
 
 /** What a claim on the page rests on: list a source only when the claim was checked against it. */
@@ -309,7 +307,6 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
           license: p.portraitCredit.license,
           ...(p.portraitCredit.licenseUrl ? { licenseUrl: p.portraitCredit.licenseUrl } : {}),
           source: p.portraitCredit.source,
-          ...(p.portraitCredit.shows ? { shows: p.portraitCredit.shows } : {}),
         },
       }),
       importantWorks: p.importantWorks.map((w) => ({

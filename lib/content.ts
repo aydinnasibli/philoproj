@@ -123,7 +123,6 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
         shortSummary: t.philosophers.shortSummary,
         otherNames: t.philosophers.otherNames,
         avatarUrl: t.philosophers.avatarUrl,
-        portraitCredit: t.philosophers.portraitCredit,
         networkX: t.philosophers.networkX,
         networkY: t.philosophers.networkY,
         birthYear: t.philosophers.birthYear,
@@ -174,7 +173,6 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
     birthYear: p.birthYear ?? 0,
     deathYear: p.deathYear ?? 0,
     circa: p.circa,
-    hasPortrait: Boolean(p.avatarUrl) && !p.portraitCredit?.shows,
   }));
 }
 
