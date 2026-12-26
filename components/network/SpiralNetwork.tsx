@@ -119,6 +119,10 @@ const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v
 
 type Engine = {
   travelTo: (i: number, instant?: boolean) => void;
+  /** Travels to a thinker however far away, without easing through everyone in between. */
+  visit: (i: number) => void;
+  /** The index of the thinker in front. */
+  front: () => number;
   travelBy: (d: number) => void;
   /** Something it draws from has changed. */
   redraw: () => void;
@@ -142,7 +146,12 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
   useEffect(() => {
     mineRef.current = map.mine;
     engine.current?.redraw();
-  }, [map.mine]);
+    // The map opens on the newest thinker. Left there, the one in front would be the largest thing on "My map"
+    // without being on it, so go to the reader's own.
+    const here = engine.current?.front();
+    if (!map.mine || here === undefined || map.mine.has(nodes[here].slug)) return;
+    engine.current?.visit(nodes.findIndex((n) => n.slug === map.latest));
+  }, [map.mine, map.latest, nodes]);
 
   const [front, setFront] = useState(N - 1);
   const [selected, setSelected] = useState<string | null>(null);
@@ -562,7 +571,12 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
       dirty = true;
     };
     const travelBy = (d: number) => travelTo(target + d);
-    engine.current = { travelTo, travelBy, redraw: () => { dirty = true; } };
+    const visit = (i: number) => {
+      // Cut to a few short of it, glide the rest.
+      if (Math.abs(i - c) > 8) travelTo(i + (i > c ? -5 : 5), true);
+      travelTo(i);
+    };
+    engine.current = { travelTo, travelBy, visit, front: () => clamp(Math.round(c), 0, N - 1), redraw: () => { dirty = true; } };
 
     // ── Input ──
     const firstMove = () => setMoved(true);
@@ -709,10 +723,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
     setHits(list);
     setHit(k);
     if (!list.length) return;
-    // A long trip would ease through every thinker in between: cut to a few short of the match, glide the rest.
-    const to = list[k];
-    if (Math.abs(to - front) > 8) engine.current?.travelTo(to + (to > front ? -5 : 5), true);
-    engine.current?.travelTo(to);
+    engine.current?.visit(list[k]);
     setMoved(true);
   };
   const runSearch = (value: string) => {

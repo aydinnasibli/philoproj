@@ -1,7 +1,7 @@
 "use server";
 
 import { auth } from "@clerk/nextjs/server";
-import { and, asc, eq, gt, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, asc, desc, eq, gt, inArray, isNotNull, sql } from "drizzle-orm";
 import { db, t } from "@/db";
 import { checkRateLimit, RateLimitError, readLimit } from "@/lib/rateLimit";
 import { isUuid, requireUser } from "@/lib/server-utils";
@@ -123,7 +123,7 @@ export async function getPathProgress(pathSlug: string): Promise<{ completedStep
   return { completedSteps };
 }
 
-/** Slugs of the thinkers the signed-in reader has opened, read or written about; null for anonymous visitors. */
+/** Slugs of the thinkers the signed-in reader has opened (latest first), read or written about; null for anonymous visitors. */
 export async function getMyThinkers(): Promise<string[] | null> {
   const { userId } = await auth();
   if (!userId) return null;
@@ -133,7 +133,8 @@ export async function getMyThinkers(): Promise<string[] | null> {
       .select({ slug: t.philosophers.slug })
       .from(t.philosopherViews)
       .innerJoin(t.philosophers, eq(t.philosophers.id, t.philosopherViews.philosopherId))
-      .where(eq(t.philosopherViews.userId, userId)),
+      .where(eq(t.philosopherViews.userId, userId))
+      .orderBy(desc(t.philosopherViews.lastViewedAt)),
     db
       .selectDistinct({ slug: t.readerBooks.thinker })
       .from(t.readerBooks)

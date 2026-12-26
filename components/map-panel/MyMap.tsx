@@ -10,7 +10,7 @@ import { readRecent } from "@/lib/recent";
 
 type State = { status: "off" | "loading" | "failed" } | { status: "on"; slugs: string[] };
 
-/** The thinkers this browser has seen opened or read, for a reader without an account. */
+/** The thinkers this browser has seen opened (latest first) or read, for a reader without an account. */
 const hereOnly = () => [...readRecent().filter((v) => v.kind === "thinker").map((v) => v.slug), ...storedBooks().map((b) => b.split("/")[0])];
 
 /** "My map": lights up the thinkers the reader has opened, read or written about. */
@@ -42,6 +42,8 @@ export function useMyMap(nodes: { slug: string }[]) {
     total: nodes.length,
     /** The reader's thinkers by slug, or null when the whole map should show as usual. */
     mine: known.size > 0 ? known : null,
+    /** The one of them opened last. */
+    latest: slugs?.find((s) => known.has(s)) ?? null,
   };
 }
 
@@ -81,7 +83,8 @@ export function MyMapStatus({ map, className = "" }: { map: MyMap; className?: s
           : "Nobody is on your map yet. Open a thinker or read a book, and they light up here.")}
       {map.status === "on" && !map.signedIn && (
         <>
-          {" "}It is kept in this browser only.
+          {/* On phones a longer note would cover the thinker in front. */}
+          <span className="max-md:hidden"> It is kept in this browser only.</span>
           <SignInButton className="mt-1 flex min-h-11 cursor-pointer items-center border-0 bg-transparent p-0 font-sans text-[13px] not-italic underline underline-offset-4">
             Sign in to keep it
           </SignInButton>
