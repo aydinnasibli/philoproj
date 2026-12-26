@@ -826,9 +826,10 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
         </h1>
         <div className="mt-2 grid items-start">
         {/* On phones "Back to today" takes the intro's place, so the intro yields whenever it shows,
-            not only once you have scrolled: a link straight to a thinker shows both at once. */}
+            not only once you have scrolled: a link straight to a thinker shows both at once.
+            It goes at once rather than fading, or the two overlap during the fade. */}
         <p
-          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"} ${atToday ? "" : "max-md:opacity-0"} ${map.status === "off" ? "" : "max-md:hidden"}`}
+          className={`[grid-area:1/1] m-0 font-serif italic text-[clamp(0.95rem,1.1vw,1.1rem)] leading-snug text-zinc-600 dark:text-stone-400 transition-opacity duration-700 ${moved ? "opacity-0" : "opacity-100"} ${atToday ? "" : "max-md:invisible"} ${map.status === "off" ? "" : "max-md:hidden"}`}
         >
           <span className="touch:hidden">Scroll</span><span className="hidden touch:inline">Swipe</span> to travel back through all {N} thinkers, newest first. Choose anyone to read about them.
         </p>
