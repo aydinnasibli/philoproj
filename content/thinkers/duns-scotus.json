@@ -3,7 +3,7 @@
   "name": "John Duns Scotus",
   "status": "published",
   "era": "medieval",
-  "birthYear": 1266,
+  "birthYear": 1264,
   "deathYear": 1308,
   "circa": "birth",
   "otherNames": [
@@ -52,10 +52,10 @@
     "Only the commandments about God belong strictly to the natural law; those about our neighbour are ‘very consonant’ with it, and God could dispense from them. Much of morality thus rests on God’s free choice, but the duty to love God is necessary and admits no dispensation."
   ],
   "biography": [
-    "John Duns was born, probably in 1265 or 1266, at Duns in Berwickshire, in the south-east of Scotland; ‘Scotus’ simply means ‘the Scot’. Almost nothing is known of his family. A chronicle of the Scottish Franciscans, which survives only in an eighteenth-century transcription, says that in 1278 his uncle Elias Duns, newly made vicar general of the order in Scotland, took him to Dumfries and gave him the Franciscan habit; scholars disagree about how far to trust it. The first secure date is his ordination as a priest by Oliver Sutton, Bishop of Lincoln, at St Andrew’s Priory, Northampton, on 17 March 1291. Because the minimum age for ordination was twenty-five, his birth is usually placed shortly before March 1266, though even this is an inference.",
-    "He studied philosophy and then theology at Oxford from some time in the 1280s. His early writings include questions on Porphyry’s Isagoge and on Aristotle’s logical works, and questions on Aristotle’s Metaphysics. In the academic year 1298–99 he lectured at Oxford on the Sentences of Peter Lombard, the standard theology textbook, and around 1300 he began revising these lectures into a polished version, the Ordinatio. On 26 July 1300 his name appears among twenty-two Oxford friars presented to John Dalderby, Bishop of Lincoln, for licence to hear confessions.",
+    "John Duns was born, probably in 1263 or 1264, at Duns in Berwickshire, in the south-east of Scotland; ‘Scotus’ simply means ‘the Scot’. Almost nothing is known of his family. A chronicle of the Scottish Franciscans, which survives only in an eighteenth-century transcription, says that in 1278 his uncle Elias Duns, newly made vicar general of the order in Scotland, took him to Dumfries and gave him the Franciscan habit; scholars disagree about how far to trust it. The first secure date is his ordination as a priest by Oliver Sutton, Bishop of Lincoln, at St Andrew’s Priory, Northampton, on 17 March 1291. Because the minimum age for ordination was twenty-five, his birth was long placed in 1265 or 1266, on the guess that he was ordained as soon as he was old enough. A study of the ordination records by Stephen Dumont, published in 2023, suggests that he was a year or two older.",
+    "He probably taught philosophy for two years at the Franciscan house of studies in Cambridge, and was then sent to Paris, in the mid to late 1280s, for the order’s four-year course for future lecturers. He began theology at Oxford around 1290, and his ordination record shows that he was there in 1291. His earliest writings, questions on Porphyry’s Isagoge and on Aristotle’s logical works, probably come from the Cambridge years; his questions on Aristotle’s Metaphysics were also begun early, but he went on revising them. In the academic year 1298–99 he lectured at Oxford on the Sentences of Peter Lombard, the standard theology textbook, and around 1300 he began revising these lectures into a polished version, the Ordinatio. On 26 July 1300 his name appears among twenty-two Oxford friars presented to John Dalderby, Bishop of Lincoln, for licence to hear confessions.",
     "By the autumn of 1302 he was lecturing on the Sentences again, at Paris. His studies were interrupted by the quarrel between King Philip IV of France and Pope Boniface VIII: in June 1303, when the king sought support for an appeal against the pope, Scotus was among some eighty friars who took the pope’s side, and he was expelled from France. The exiles were allowed back in April 1304. On 18 November 1304 the Franciscan Minister General, Gonsalvus of Spain, wrote recommending him as the order’s next master of theology at Paris, praising his ‘most subtle intellect’. He became a master, probably early in 1305, and as regent master held his only quodlibetal disputation, in Advent 1306 or Lent 1307.",
-    "In 1307 the order transferred him to its house of studies at Cologne, where he served as lector; why he was moved is not known. He died at Cologne in 1308, on 8 November according to tradition, aged about forty-two, and was buried in the Franciscan church there. He left much of his work unfinished, including the Ordinatio, and several of his lectures survive only in students’ reports. Other works were wrongly attributed to him, among them the Grammatica speculativa, later shown to be by Thomas of Erfurt.",
+    "In 1307 the order transferred him to its house of studies at Cologne, where he served as lector; why he was moved is not known. He died at Cologne in 1308, on 8 November according to tradition, aged about forty-four, and was buried in the Franciscan church there. He left much of his work unfinished, including the Ordinatio, and several of his lectures survive only in students’ reports. Other works were wrongly attributed to him, among them the Grammatica speculativa, later shown to be by Thomas of Erfurt.",
     "Scotus worked out much of his metaphysics in argument with Henry of Ghent. He held that metaphysics studies being as being and that the concept of being is univocal, the same in meaning whether applied to God or to creatures; otherwise, he argued, nothing we know of creatures could give us a concept of God. Our best concept of God is ‘infinite being’. His proof of God’s existence, set out in the Ordinatio and at greatest length in the Treatise on the First Principle, moves from the possibility of a first cause to its actual existence, shows that the first efficient cause, the final end and the most eminent being are one, and proves that this being is infinite.",
     "He was a realist about universals of a careful kind. A nature such as humanity has a unity of its own, less than numerical unity, and becomes this individual through a positive individuating principle, called in some works haecceitas, ‘thisness’. Nature and thisness are not two separable things but are ‘formally’ distinct, a distinction he also used for God’s attributes and for the soul and its powers. In the theory of knowledge he argued, against Henry, that the unaided intellect can reach certainty without special divine illumination, and he distinguished intuitive cognition, of a thing as present and existing, from abstractive cognition, which does not depend on its presence.",
     "His account of the will is the most distinctive part of his thought. The will is free to choose between opposites, and nothing outside it is the total cause of its act; contingency in the world comes from the free will of God. In ethics he held that only the commandments concerning God are natural law in the strict sense, while the rest of the Decalogue is in harmony with it and could be dispensed by God. In theology he defended the Immaculate Conception, arguing that the most perfect mediator would preserve his mother from original sin rather than free her from it, and he held that the Incarnation was not occasioned by sin but willed by God for its own sake.",
@@ -85,7 +85,7 @@
     {
       "title": "Questions on the Metaphysics of Aristotle",
       "year": 0,
-      "synopsis": "Detailed questions on Aristotle’s Metaphysics, probably begun at Oxford and revised over many years. They contain his argument that the will, not the intellect, is the truly rational power and an important discussion of individuation."
+      "synopsis": "Detailed questions on Aristotle’s Metaphysics, probably begun early in his career and revised over many years. They contain his argument that the will, not the intellect, is the truly rational power and an important discussion of individuation."
     },
     {
       "title": "Quodlibetal Questions",
@@ -94,6 +94,16 @@
     }
   ],
   "sources": [
+    {
+      "supports": "The evidence for his birth in 1263 or 1264",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
+    {
+      "supports": "His years at Cambridge, Paris and Oxford",
+      "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/duns-scotus/"
+    },
     {
       "supports": "His life, ordination and death at Cologne",
       "citation": "Thomas Williams, ‘John Duns Scotus’, Stanford Encyclopedia of Philosophy, section 1.1",
