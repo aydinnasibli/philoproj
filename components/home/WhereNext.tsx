@@ -6,7 +6,7 @@ import { useLayoutEffect, useRef, useState } from "react";
 import Thumb from "@/components/layout/Thumb";
 import { readRecent } from "@/lib/recent";
 import type { ThreadThinker } from "@/lib/thread";
-import { lifeYears, muted, solidButton } from "./parts";
+import { lifeYears, muted, solidButton, textLink } from "./parts";
 
 const PLACES = [
   ["/network", "Network"],
@@ -269,7 +269,7 @@ export default function WhereNext({ thinkers, opening }: { thinkers: ThreadThink
             <button
               type="button"
               onClick={elsewhere}
-              className={`inline-flex min-h-[46px] cursor-pointer items-center rounded-[2px] border-0 bg-transparent p-0 font-sans text-[15px] font-medium text-zinc-900 underline decoration-zinc-950/30 underline-offset-[6px] hover:decoration-current dark:text-stone-200 dark:decoration-stone-100/30 ${ring}`}
+              className={`${textLink} cursor-pointer border-0 bg-transparent p-0`}
             >
               Start somewhere else
             </button>

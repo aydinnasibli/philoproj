@@ -897,7 +897,7 @@ export default function SpiralNetwork({ nodes, schools }: Props) {
           <button
             type="button"
             onClick={() => setSelected(frontNode._id)}
-            className="pointer-events-auto mt-4 inline-flex items-center h-11 px-5 rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-sans text-[13px] cursor-pointer transition-opacity duration-200 hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
+            className="pointer-events-auto mt-4 inline-flex items-center h-11 px-5 md:px-6 rounded-full bg-zinc-950 dark:bg-stone-100 text-stone-50 dark:text-zinc-950 font-cinzel text-[11.5px] tracking-[0.16em] md:tracking-[0.22em] uppercase cursor-pointer transition-opacity duration-200 hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-700 dark:focus-visible:ring-zinc-400"
           >
             Read about {lastName(frontNode)}
           </button>

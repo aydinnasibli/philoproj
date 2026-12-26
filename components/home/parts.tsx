@@ -31,7 +31,13 @@ export const textLink = `font-cinzel text-[10.5px] tracking-[0.2em] uppercase te
 
 export const solidButton = `inline-flex items-center justify-center gap-3 min-h-[46px] px-[26px] rounded-[2px] bg-zinc-950 text-stone-50 dark:bg-stone-50 dark:text-zinc-950 font-cinzel text-[11.5px] tracking-[0.22em] uppercase no-underline shadow-[0_8px_32px_rgba(9,9,11,0.2),0_2px_8px_rgba(9,9,11,0.1)] transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-zinc-800 dark:hover:bg-stone-300 ${focusRing}`;
 
-export const ghostButton = `inline-flex items-center justify-center gap-[9px] min-h-[46px] px-4 rounded-[2px] border border-zinc-950/15 dark:border-stone-100/18 bg-stone-50/60 dark:bg-stone-900/60 text-zinc-900 dark:text-stone-200 font-sans text-sm no-underline transition-[background-color,border-color] duration-200 hover:bg-stone-50 dark:hover:bg-stone-900 hover:border-zinc-950/28 dark:hover:border-stone-100/30 ${focusRing}`;
+const outline = `inline-flex items-center justify-center gap-[9px] min-h-[46px] rounded-[2px] border border-zinc-950/15 dark:border-stone-100/18 bg-stone-50/60 dark:bg-stone-900/60 text-zinc-900 dark:text-stone-200 no-underline transition-[background-color,border-color] duration-200 hover:bg-stone-50 dark:hover:bg-stone-900 hover:border-zinc-950/28 dark:hover:border-stone-100/30 ${focusRing}`;
+
+/** The outlined partner of solidButton: same lettering, so the two read as a pair. */
+export const ghostButton = `${outline} px-5 py-2 text-center font-cinzel text-[11.5px] leading-normal tracking-[0.22em] uppercase`;
+
+/** The outlined button of forms and account pages, in the plain interface font. */
+export const formGhostButton = `${outline} px-4 font-sans text-sm`;
 
 /** A thinker's portrait in a circle, or their initial on a paper medal when there is no portrait. */
 export function Face({

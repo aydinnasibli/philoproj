@@ -6,7 +6,7 @@ import { useRef, useState, type ReactNode } from "react";
 import { useClerk, useReverification, useSession, useUser } from "@clerk/nextjs";
 import { isReverificationCancelledError } from "@clerk/nextjs/errors";
 import SignInButton from "@/components/auth/SignInButton";
-import { eyebrow, ghostButton, solidButton } from "@/components/home/parts";
+import { eyebrow, formGhostButton, solidButton } from "@/components/home/parts";
 import { deleteMyAccount, exportMyData } from "@/app/profile/actions";
 
 type FormEvent = { preventDefault(): void };
@@ -120,7 +120,7 @@ function Profile({ stats }: { stats: ProfileStats }) {
 
         <Section id="year" title="Your year in philosophy">
           <p className={`m-0 ${note}`}>The books you finished, the eras you travelled through and the thinker you kept coming back to.</p>
-          <Link href="/profile/year" className={`${ghostButton} mt-5`}>
+          <Link href="/profile/year" className={`${formGhostButton} mt-5`}>
             Look back on your year
           </Link>
         </Section>
@@ -143,7 +143,7 @@ function Profile({ stats }: { stats: ProfileStats }) {
 
         <Section id="session" title="Sign out">
           <p className={`m-0 ${note}`}>Your notes, highlights and progress stay with your account and are cleared from this browser.</p>
-          <button type="button" onClick={() => signOut({ redirectUrl: "/" })} className={`${ghostButton} mt-5 cursor-pointer`}>
+          <button type="button" onClick={() => signOut({ redirectUrl: "/" })} className={`${formGhostButton} mt-5 cursor-pointer`}>
             Sign out
           </button>
         </Section>
@@ -338,7 +338,7 @@ function PasswordForm() {
         <p id="pw-new-hint" className="mt-1.5 mb-0 font-sans text-[13px] text-zinc-500 dark:text-stone-400">At least 15 characters.</p>
       </div>
       <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button type="submit" disabled={!current || next.length < 15 || busy} className={`${ghostButton} cursor-pointer disabled:cursor-default disabled:opacity-40`}>
+        <button type="submit" disabled={!current || next.length < 15 || busy} className={`${formGhostButton} cursor-pointer disabled:cursor-default disabled:opacity-40`}>
           {busy ? "Changing…" : "Change password"}
         </button>
         <Status msg={msg} />
@@ -372,7 +372,7 @@ function ExportButton() {
 
   return (
     <div className="mt-5 flex flex-wrap items-center gap-4">
-      <button type="button" onClick={download} disabled={busy} className={`${ghostButton} cursor-pointer disabled:opacity-50`}>
+      <button type="button" onClick={download} disabled={busy} className={`${formGhostButton} cursor-pointer disabled:opacity-50`}>
         {busy ? "Preparing…" : "Download your data"}
       </button>
       <Status msg={msg} />
@@ -429,7 +429,7 @@ function DeleteAccount() {
             >
               {busy ? "Deleting…" : "Delete my account for good"}
             </button>
-            <button type="button" onClick={() => { setOpen(false); setTyped(""); setMsg(null); }} className={`${ghostButton} cursor-pointer`}>
+            <button type="button" onClick={() => { setOpen(false); setTyped(""); setMsg(null); }} className={`${formGhostButton} cursor-pointer`}>
               Cancel
             </button>
           </div>

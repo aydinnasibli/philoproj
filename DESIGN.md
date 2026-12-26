@@ -185,7 +185,7 @@ Monochrome on all main surfaces. Confident, not passive. Primary uses Cinzel for
 
 - **Shape:** 2px radius (`rounded-xs`). Not pill, not sharp. Slightly softened.
 - **Primary (main surfaces):** Deep Ink background (`bg-zinc-950`), Vellum text (`text-stone-50`), Cinzel font at `0.7rem` 0.25em tracking uppercase, 14px/40px padding. Shadow: `shadow-[0_8px_32px_rgba(9,9,11,0.2),0_2px_8px_rgba(9,9,11,0.1)]`. Hover: Active Ink (`hover:bg-zinc-900`). Transition: 180ms `cubic-bezier(0.22, 1, 0.36, 1)`.
-- **Ghost (main surfaces):** Transparent background, `border border-zinc-950/[0.15]` border, Deep Ink text, Inter font. Hover: Warm Canvas background (`hover:bg-stone-100`), border to `border-zinc-950/[0.25]`. Transition: 150ms.
+- **Ghost (main surfaces):** Transparent background, `border border-zinc-950/[0.15]` border, Deep Ink text. Beside a primary it takes the same Cinzel label (`ghostButton`), so the two read as a pair; in forms and account pages it uses the interface sans (`formGhostButton`). Hover: Warm Canvas background (`hover:bg-stone-100`), border to `border-zinc-950/[0.25]`. Transition: 150ms.
 - **Focus:** 2px Active Ink outline, 2px offset. `focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900`.
 - **My Notes Primary (exception):** Manuscript Gold background (`bg-[#845400]`), Vellum text, Cinzel label. Hover: Amber Bronze (`hover:bg-[#c47029]`). Same radius and padding as main primary.
 

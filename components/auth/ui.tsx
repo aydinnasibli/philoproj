@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { isClerkAPIResponseError } from "@clerk/nextjs/errors";
 import { LogoTile } from "@/components/brand/Marks";
-import { eyebrow, ghostButton, solidButton } from "@/components/home/parts";
+import { eyebrow, formGhostButton, solidButton } from "@/components/home/parts";
 
 export const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 dark:focus-visible:outline-stone-300";
@@ -11,7 +11,7 @@ export const noteClass = "font-sans text-sm leading-relaxed text-zinc-600 dark:t
 export const textLink = `font-sans text-sm text-zinc-700 dark:text-stone-300 underline underline-offset-4 decoration-zinc-950/25 dark:decoration-stone-100/25 hover:text-zinc-950 dark:hover:text-stone-100 ${focusRing}`;
 export const linkButton = `min-h-11 cursor-pointer bg-transparent border-0 p-0 ${textLink} disabled:cursor-default disabled:opacity-50`;
 export const primaryButton = `${solidButton} w-full cursor-pointer border-0 disabled:cursor-default disabled:opacity-50`;
-export const secondaryButton = `${ghostButton} w-full cursor-pointer disabled:cursor-default disabled:opacity-50`;
+export const secondaryButton = `${formGhostButton} w-full cursor-pointer disabled:cursor-default disabled:opacity-50`;
 
 /** Only same-site paths, so a stored or crafted return address can't send someone to another site. */
 export function safeRedirect(value: string | null | undefined): string {

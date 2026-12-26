@@ -19,7 +19,7 @@
 .rd-by a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .rd-syn { font-family: var(--serif); font-size: clamp(18px, 1.3vw, 21px); line-height: 1.65; color: var(--ink-soft); max-width: 60ch; margin: 22px 0 0; }
 .rd-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 30px; }
-.rd-acts .btn.ghost { gap: 9px; color: var(--ink-2); font-family: var(--sans); }
+.rd-acts .btn.ghost { gap: 9px; color: var(--ink-2); font-family: var(--cinzel); font-size: 11.5px; letter-spacing: 0.22em; text-transform: uppercase; }
 .rd-tl { font-family: var(--cinzel); font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft); text-decoration: underline !important; text-decoration-color: rgb(var(--ink-rgb) / 0.2) !important; text-underline-offset: 6px; min-height: 44px; display: inline-flex; align-items: center; }
 .rd-tl:hover { color: var(--ink); text-decoration-color: currentColor !important; }
 .rd-place { margin: 14px 0 0; font-size: 14px; line-height: 1.5; color: var(--meta); }

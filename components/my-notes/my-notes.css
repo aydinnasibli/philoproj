@@ -26,6 +26,7 @@
 .mn .ink:disabled { opacity: 0.5; cursor: default; }
 .mn .ghost { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 2px; border: 1px solid var(--line-2); background: var(--paper); font-size: 14px; text-decoration: none; transition: border-color 0.2s; }
 .mn .ghost:hover { border-color: var(--ink-2); }
+.mn .ink + .ghost { font-family: var(--cinzel); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; }
 .mn .link { font-family: var(--cinzel); font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 6px; display: inline-flex; align-items: center; min-height: 44px; background: none; border: 0; padding: 0; cursor: pointer; transition: color 0.2s, text-decoration-color 0.2s; }
 .mn .link:hover, .mn .link[aria-pressed="true"] { color: var(--ink); text-decoration-color: currentColor; }
 .mn .face { position: relative; display: inline-block; flex: none; border-radius: 999px; overflow: hidden; background: #27272a; box-shadow: 0 0 0 1px rgba(9, 9, 11, 0.12); }

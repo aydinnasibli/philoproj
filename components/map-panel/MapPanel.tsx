@@ -143,7 +143,7 @@ export default function MapPanel({ open, mapKind, nodes, schools, onOpen, onClos
               </Link>
               <Link
                 href={`/dialogue?with=${encodeURIComponent(thinker.slug)}`}
-                className="inline-flex items-center justify-center gap-3 h-[46px] px-[18px] rounded-xs border border-zinc-950/15 dark:border-stone-100/15 bg-transparent font-sans text-sm text-zinc-900 dark:text-stone-100 no-underline whitespace-nowrap transition-colors duration-200 hover:bg-white hover:border-zinc-950/28 dark:hover:bg-stone-800 dark:hover:border-stone-100/30"
+                className="inline-flex items-center justify-center gap-3 h-[46px] px-[18px] rounded-xs border border-zinc-950/15 dark:border-stone-100/15 bg-transparent font-cinzel text-[11.5px] tracking-[0.22em] uppercase text-zinc-900 dark:text-stone-100 no-underline whitespace-nowrap transition-colors duration-200 hover:bg-white hover:border-zinc-950/28 dark:hover:bg-stone-800 dark:hover:border-stone-100/30"
               >
                 <MessageSquare size={16} strokeWidth={1.6} aria-hidden="true" />
                 Ask a question
