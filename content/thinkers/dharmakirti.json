@@ -26,6 +26,18 @@
       "thinker": "abhinavagupta",
       "strength": "medium",
       "note": "The philosophers of Abhinavagupta’s school took their main problem from the Buddhist logicians Dignaga and Dharmakirti: how passing moments of awareness can add up to someone who recognises things."
+    },
+    {
+      "thinker": "gangesha",
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Buddhism had almost disappeared from India by Gangesha’s time, but his treatment of fallacies still shows the mark of Dharmakirti’s logic, which earlier Nyaya thinkers had fought."
+    },
+    {
+      "thinker": "jayarashi-bhatta",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Jayarashi examines Dharmakirti’s theory of perception and inference step by step and rejects it, as he does with every other theory of knowledge of his time."
     }
   ],
   "keyTakeaways": [

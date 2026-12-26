@@ -1,0 +1,113 @@
+{
+  "slug": "deleuze",
+  "name": "Gilles Deleuze",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1925,
+  "deathYear": 1995,
+  "coreBranch": "Metaphysics",
+  "hookQuote": "I feel myself to be a pure metaphysician.",
+  "shortSummary": "Gilles Deleuze was a French philosopher who wanted to think of the world as difference and change, not as a collection of fixed things. He wrote original studies of Hume, Nietzsche, Bergson and Spinoza, books on film and painting, and, with the psychoanalyst Félix Guattari, two wild volumes on capitalism and desire.",
+  "avatarUrl": "/media/portraits/deleuze-FiVdhQ2HeRaTzTkqjKIcGyu8rCiXBB.jpg",
+  "portraitCredit": {
+    "author": "Thierry Ehrmann (mural at the Abode of Chaos), cropped",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/home_of_chaos/3807342021"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q184226",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Gilles_Deleuze",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Difference comes first. We usually think that there are things, and that they then differ. Deleuze turns this round. A flash of lightning comes from a difference in charge between cloud and ground. Things are what differences produce.",
+    "Philosophers make concepts. They do not discover them ready-made, and they do not merely reflect on what science or art has done. A good concept, like a new tool, lets us do something that we could not do before.",
+    "We think only when something forces us to. The idea that people naturally love truth is flattering and false. Thought begins with a shock, with something we cannot recognise and cannot leave alone.",
+    "What is not actual can still be real. A seed or a crisis contains tendencies which are really there, although nothing yet looks like them. Deleuze calls this the ‘virtual’. It is different from the merely possible, which is only a copy of the real without existence.",
+    "Desire is not a lack. From Plato to Freud, to desire has meant to miss something. For Deleuze and Guattari desire produces and connects. It builds, and it runs through whole societies and not only through families.",
+    "Not all order looks like a tree. A tree has one root and branches that divide. Grass and ginger spread sideways, and any point can connect with any other. Deleuze and Guattari call this a ‘rhizome’, and wrote a book in this form.",
+    "Art thinks as well. A painter thinks in lines and colours and a director in images that move. Their work gives us sensations, freed from the clichés through which we normally see.",
+    "Read philosophers for what they make possible. Deleuze did not ask whether Spinoza or Nietzsche was right about everything. He looked for the problem behind their concepts, and used what he found."
+  ],
+  "biography": [
+    "Gilles Deleuze was born in Paris in 1925 and lived in the same part of the city for almost his whole life. His parents were conservative and middle class. During the German occupation his elder brother was arrested for his work in the resistance and died on a train to a concentration camp. Deleuze discovered literature and philosophy through a teacher in Normandy, where he spent a year of the war, and after the liberation studied at the Sorbonne. He married Fanny Grandjouan, who translated D. H. Lawrence, and they had two children. He disliked travel and conferences, and thought that philosophers work best by writing.",
+    "His generation was reading Hegel, Husserl and Heidegger. Deleuze wrote his first book on Hume. Studies of Nietzsche, Kant, Bergson and Spinoza followed. They are lively and one-sided, because he was looking for allies. He wanted a philosophy without anything above or outside the world, neither God nor a pure subject, and he wanted it to explain how new things arise. Kant had asked what makes experience possible. Deleuze asked what produces this real experience, here and now. From Bergson he took the idea of the virtual, and from Nietzsche the idea that forces come before the things in which they appear.",
+    "Difference and Repetition, his main thesis, appeared in 1968. Since Aristotle, it argues, philosophy has treated difference as something secondary: we first fix what an animal is, and then divide animals into kinds. In this way difference is seen only through sameness. Deleuze wants to think it for itself. The world consists of fields of differences, in intensity, speed or pressure, and stable individuals come out of them as solutions come out of a problem. In the central chapter he attacks what he calls the image of thought, the comfortable belief that thinking means recognising what we already know.",
+    "The Logic of Sense, a year later, reads Lewis Carroll together with the Stoics. Meaning, it says, is neither a thing nor an idea in the head. It is an event on the surface between words and things. In 1969 Deleuze also began to teach at the experimental university at Vincennes, which had grown out of the student revolt, and his weekly seminars there drew crowds until he retired in 1987. In the same period he met Félix Guattari, a psychoanalyst and political activist who worked at an unusual psychiatric clinic.",
+    "Together they wrote Anti-Oedipus in 1972. It sold very well and caused a scandal. They accuse psychoanalysis of locking desire inside the family, and orthodox Marxism of leaving desire out. Capitalism, they argue, sets free all kinds of energies and then binds them again to property, profession and family. The book uses schizophrenia as a clue to how desire works, though the authors say clearly that they do not recommend being ill. The second volume, A Thousand Plateaus, from 1980, has chapters that can be read in any order, about geology, music, wolves, states and nomads.",
+    "In the 1980s Deleuze wrote on the painter Francis Bacon, on his friend Michel Foucault, on Leibniz, and two volumes on cinema. He was not a film critic. He wanted to know what moving images can show about time that nothing else can. The last book with Guattari asks what philosophy is. They answer that philosophy creates concepts, science creates functions, and art creates sensations, and that none of the three rules over the others. By then he was very ill. He had suffered from a disease of the lungs since he was young. He took his own life on 4 November 1995.",
+    "Readers have been enchanted and annoyed. His books are full of borrowed terms from mathematics, biology and geology, and two physicists, Alan Sokal and Jean Bricmont, accused him of using them without sense. Defenders reply that he had studied the history of the calculus seriously. Feminists such as Luce Irigaray and Alice Jardine objected to the idea that everyone should ‘become woman’, just when women were beginning to be heard as women. Alain Badiou claimed that the philosopher of multiplicity was secretly a philosopher of the One. And many have asked how a politics of flowing desire differs from the capitalism it describes.",
+    "His influence outside philosophy is unusually wide. Architects, geographers, film scholars, musicians and anthropologists have all taken words from him, sometimes with more enthusiasm than care. Among philosophers he belongs with Bergson, Whitehead and Spinoza to a line of metaphysicians who take change to be basic. At a time when many announced the end of metaphysics, he said calmly that this had never been his problem. He thought that science has changed our picture of nature and that philosophy still owes it the concepts to match."
+  ],
+  "importantWorks": [
+    {
+      "title": "Nietzsche and Philosophy",
+      "year": 1962,
+      "synopsis": "The study that made his name and helped to change the way Nietzsche was read in France. It presents Nietzsche as a systematic thinker of active and reactive forces, and as an opponent of Hegel."
+    },
+    {
+      "title": "Difference and Repetition",
+      "year": 1968,
+      "synopsis": "His central work and main doctoral thesis. It criticises the way philosophers have subordinated difference to identity, attacks the usual picture of thinking, and builds a metaphysics of differences, problems and virtual structures."
+    },
+    {
+      "title": "The Logic of Sense",
+      "year": 1969,
+      "synopsis": "Thirty-four short ‘series’ on meaning, nonsense and events, starting from Lewis Carroll’s Alice and the Stoics. It asks where sense comes from before a sentence can be true or false."
+    },
+    {
+      "title": "Anti-Oedipus",
+      "year": 1972,
+      "synopsis": "Written with Félix Guattari, the first volume of Capitalism and Schizophrenia. It describes desire as production, criticises Freud’s family drama, and offers a history of societies up to capitalism."
+    },
+    {
+      "title": "A Thousand Plateaus",
+      "year": 1980,
+      "synopsis": "The second volume with Guattari. Its chapters can be read in any order and connect biology, language, music, war and the state. It introduced the rhizome and many other terms now used far beyond philosophy."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, his teachers and his death",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "What he took from Hume, Kant, Nietzsche and Bergson",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "Difference before identity, and being forced to think",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "Sense, Lewis Carroll and the Stoics",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "Desire as production; the rhizome",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 4.1 and 4.2",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "Philosophy, science and art as three ways of thinking",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 4.3 and 5",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "The opening quotation: a pure metaphysician",
+      "citation": "Interview quoted by Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, introduction",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "supports": "Feminist critics and Badiou",
+      "citation": "Daniel Smith, John Protevi and Daniela Voss, ‘Gilles Deleuze’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    }
+  ]
+}

@@ -28,7 +28,8 @@
   "influenced": [
     {
       "thinker": "anscombe",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Anscombe counted Frege among the thinkers from whom she learned most. Three Philosophers (1961), which she wrote with her husband Peter Geach, sets him beside Aristotle and Aquinas."
     },
     {
       "thinker": "austin",
@@ -40,6 +41,12 @@
       "strength": "weak",
       "nature": "disputed",
       "note": "In 1894 Frege reviewed Husserl’s Philosophy of Arithmetic and accused him of turning the meanings of words into psychological ideas. Husserl later gave up psychologism; whether Frege’s criticism was the cause is debated."
+    },
+    {
+      "thinker": "kripke",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Naming and Necessity attacks the view, which Kripke ascribed to Frege and Russell, that a name is tied to its bearer by a description."
     },
     {
       "thinker": "quine",

@@ -26,13 +26,20 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "deleuze",
+      "strength": "strong",
+      "note": "Deleuze wrote two books on Spinoza. He admired him for a philosophy of immanence, in which nothing stands above or outside nature."
+    },
+    {
       "thinker": "feuerbach",
       "strength": "weak",
       "note": "Feuerbach’s first book followed Spinoza’s idea of God as one with everything, and his later criticism of religion claimed the same standpoint as the Theological-Political Treatise."
     },
     {
       "thinker": "fichte",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Fichte wrote that there are only two consistent philosophies, Spinoza’s and his own critical one. Spinoza starts from the thing and loses freedom; Fichte wanted a system just as strict that starts from the free I."
     },
     {
       "thinker": "hegel",
@@ -52,7 +59,8 @@
     },
     {
       "thinker": "nietzsche",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In 1881 Nietzsche wrote to a friend that he had found a forerunner in Spinoza, who denied free will, purposes and evil. He knew him mainly from a history of philosophy, and criticised him in later books."
     },
     {
       "thinker": "schelling",

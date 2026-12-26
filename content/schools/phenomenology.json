@@ -41,6 +41,14 @@
     {
       "thinker": "brentano",
       "key": false
+    },
+    {
+      "thinker": "edith-stein",
+      "key": false
+    },
+    {
+      "thinker": "ricoeur",
+      "key": false
     }
   ],
   "ledTo": [
@@ -76,5 +84,17 @@
     "## The influence of phenomenology",
     "Phenomenology underlies existentialism, hermeneutics, and much of later French philosophy, including Derrida, who began his career writing on Husserl. Hubert Dreyfus used Heidegger and Merleau-Ponty in What Computers Can't Do (1972) to argue that classical artificial intelligence misunderstood human skill. Today phenomenology informs \"embodied\" and \"enactive\" approaches in cognitive science, psychiatry, nursing and qualitative research, wherever the lived perspective of the person matters.",
     "Good places to start are Husserl's short Cartesian Meditations, the opening chapters of Merleau-Ponty's Phenomenology of Perception, and Sarah Bakewell's history At the Existentialist Café (2016)."
+  ],
+  "sources": [
+    {
+      "supports": "Experience studied from the first-person point of view; Husserl, Heidegger, Merleau-Ponty and Sartre; Brentano on mental and physical phenomena; Merleau-Ponty on the body",
+      "citation": "David Woodruff Smith, ‘Phenomenology’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+      "supports": "Levinas on the face of the other",
+      "citation": "David Woodruff Smith, ‘Phenomenology’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    }
   ]
 }

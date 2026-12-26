@@ -70,5 +70,22 @@
       "title": "Existence in motion",
       "description": "Mulla Sadra gathers up Avicenna, Ibn Arabi and the philosophy of illumination. His boldest claim is that change goes all the way down: things alter in their very substance, not only in their qualities."
     }
+  ],
+  "sources": [
+    {
+      "supports": "The Incoherence of the Philosophers: its date, its twenty topics and the three condemned teachings; fire, cotton and causes",
+      "citation": "Frank Griffel, ‘al-Ghazali’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+      "supports": "Averroes’ reply and the Decisive Treatise",
+      "citation": "Fouad Ben Ahmed and Robert Pasnau, ‘Ibn Rushd [Averroes]’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "supports": "Averroes, ‘the Commentator’, in Latin Europe",
+      "citation": "Dag Nikolaus Hasse, ‘Influence of Arabic and Islamic Philosophy on the Latin West’, Stanford Encyclopedia of Philosophy, section 5.4",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+    }
   ]
 }

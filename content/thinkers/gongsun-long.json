@@ -24,7 +24,14 @@
   "wikidataId": "Q1362266",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gongsun_Long",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "xunzi",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "In his chapter on the right use of names Xunzi attacks disputers of Gongsun Long’s kind. Clever sayings such as ‘an ox-and-horse is not a horse’, he says, use names to confuse what is real."
+    }
+  ],
   "keyTakeaways": [
     "His best-known claim is that ‘a white horse is not a horse’. It sounds absurd, but he defends it step by step against an objector who keeps insisting on common sense, and the objector never quite finds the mistake.",
     "Different words pick out different things. ‘Horse’ names a shape and ‘white’ names a colour, so ‘white horse’, which names both together, cannot mean the same as ‘horse’ on its own.",

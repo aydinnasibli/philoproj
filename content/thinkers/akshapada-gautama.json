@@ -13,7 +13,13 @@
   "coreBranch": "Logic",
   "hookQuote": "Wranglings and cavils may be employed to keep up our zeal for truth just as fences of thorny boughs are used to safe-guard the growth of seeds.",
   "shortSummary": "Akshapada Gautama is the name tradition gives to the author of the Nyaya Sutra, the founding text of the Nyaya school of logic in India. The work sets out four means of knowledge, a five-step form of argument and the rules of fair and unfair debate.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/akshapada-gautama-VSvDS202uLvDjYgwfA8qtkpw55XeGF.jpg",
+  "portraitCredit": {
+    "author": "Bavarian State Library, cropped",
+    "license": "Public domain",
+    "source": "https://archive.org/details/10248701bsb",
+    "shows": "No authentic portrait is known. Title page of the Nyaya Sutra, printed in Calcutta in 1865"
+  },
   "networkX": 50,
   "networkY": 50,
   "wikidataId": "Q142352886",
@@ -25,6 +31,17 @@
       "strength": "medium",
       "nature": "critic",
       "note": "Dignaga attacked the Nyaya Sutra’s list of four means of knowledge. He argued that comparison and the word of a reliable person are not separate sources, since both come down to perception or inference."
+    },
+    {
+      "thinker": "gangesha",
+      "strength": "strong",
+      "note": "Gangesha belonged to the school that goes back to the Nyaya Sutra. He kept its four sources of knowledge and its definition of testimony, but treated them problem by problem and no longer as a commentary."
+    },
+    {
+      "thinker": "jayarashi-bhatta",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Jayarashi begins his book by attacking the definition of perception in the Nyaya Sutra. If no source of knowledge can be defined without a circle, he argues, nothing at all can be established."
     }
   ],
   "keyTakeaways": [

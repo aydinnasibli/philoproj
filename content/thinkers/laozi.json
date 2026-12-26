@@ -30,7 +30,9 @@
   "influenced": [
     {
       "thinker": "heidegger",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "In 1946 Heidegger worked with the Chinese scholar Paul Hsiao on a translation of the Laozi, which was never finished. How much the book shaped his own thought is disputed."
     },
     {
       "thinker": "wang-bi",
@@ -41,6 +43,11 @@
       "thinker": "zhuangzi",
       "strength": "medium",
       "note": "The Zhuangzi tells of meetings between Laozi and Confucius and shares themes with Laozi’s book, such as naturalness. But Zhuangzi did not give up on language as Laozi seems to: he argued with the logicians of his day and doubted only that words simply mirror reality."
+    },
+    {
+      "thinker": "han-feizi",
+      "strength": "medium",
+      "note": "The book of Han Feizi contains the oldest known commentaries on the Laozi. It turns the sage who does not act into a ruler who hides his wishes and lets the laws work. Some scholars doubt that Han Fei wrote these chapters."
     }
   ],
   "keyTakeaways": [

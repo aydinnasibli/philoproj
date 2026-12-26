@@ -56,7 +56,8 @@
     },
     {
       "thinker": "sartre",
-      "strength": "strong"
+      "strength": "medium",
+      "note": "As a student Sartre began a novel about Nietzsche. His question of how to live and create values when there is no God comes from Nietzsche, although his theory of freedom has other sources."
     },
     {
       "thinker": "nishitani-keiji",
@@ -67,6 +68,16 @@
       "thinker": "watsuji-tetsuro",
       "strength": "weak",
       "note": "Watsuji wrote his first graduation thesis on Nietzsche. The philosophy faculty, hostile to work on a ‘poet-philosopher’, turned it down, so he had to write another, on Schopenhauer."
+    },
+    {
+      "thinker": "buber",
+      "strength": "medium",
+      "note": "Zarathustra overwhelmed Buber when he was seventeen, and he began to translate it into Polish. The wish for a life that is created and not merely inherited runs through his early work."
+    },
+    {
+      "thinker": "deleuze",
+      "strength": "strong",
+      "note": "Nietzsche and Philosophy (1962) made Deleuze’s name. The idea that forces come before things, and his reading of the eternal return as the return of difference, come from there."
     }
   ],
   "keyTakeaways": [

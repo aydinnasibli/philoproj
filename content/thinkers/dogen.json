@@ -26,7 +26,8 @@
   "influenced": [
     {
       "thinker": "kitaro-nishida",
-      "strength": "medium"
+      "strength": "weak",
+      "note": "Nishida practised Zen for years, though in the Rinzai tradition. In his last essay he quotes Dogen’s words that to study the self is to forget the self."
     },
     {
       "thinker": "watsuji-tetsuro",
@@ -35,7 +36,8 @@
     },
     {
       "thinker": "nishitani-keiji",
-      "strength": "medium"
+      "strength": "medium",
+      "note": "Nishitani gave long lectures on Dogen’s Treasury of the True Dharma Eye and used it in Religion and Nothingness, for example when he writes about time."
     }
   ],
   "keyTakeaways": [

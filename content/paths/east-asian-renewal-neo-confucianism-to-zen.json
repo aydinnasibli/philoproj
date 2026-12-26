@@ -58,5 +58,32 @@
       "title": "The Kyoto School",
       "description": "Nishida’s colleagues and students, Tanabe and Nishitani among them, carried on the discussion of nothingness, religion and history. The page also covers the dispute over their writings during the war."
     }
+  ],
+  "sources": [
+    {
+      "supports": "Buddhism in China and its meeting with Daoist thought",
+      "citation": "Peter Hershock, ‘Chan Buddhism’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+    },
+    {
+      "supports": "Neo-Confucians between Confucius and the Buddhists",
+      "citation": "Justin Tiwald, ‘Song-Ming Confucianism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+    },
+    {
+      "supports": "Dōgen: practice and awakening are one",
+      "citation": "Shigenori Nagatomo, ‘Japanese Zen Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/japanese-zen/"
+    },
+    {
+      "supports": "Nishida, Zen and An Inquiry into the Good",
+      "citation": "John C. Maraldo, ‘Nishida Kitarō’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/"
+    },
+    {
+      "supports": "The circle at Kyoto Imperial University",
+      "citation": "Bret W. Davis, ‘The Kyoto School’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/kyoto-school/"
+    }
   ]
 }

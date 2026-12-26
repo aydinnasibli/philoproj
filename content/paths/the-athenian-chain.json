@@ -46,5 +46,22 @@
       "title": "Where the chain led",
       "description": "Aristotle’s school, the Lyceum, declined after a few generations. His books went on to be studied in Baghdad, Córdoba and Paris for the better part of two thousand years. This page tells how."
     }
+  ],
+  "sources": [
+    {
+      "supports": "The trial of 399 BC and its background; his refusal to escape and his last day",
+      "citation": "Debra Nails and S. Sara Monoson, ‘Socrates’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+      "supports": "From Socrates’ questions to the Forms",
+      "citation": "Richard Kraut, ‘Plato’, Stanford Encyclopedia of Philosophy, section 11",
+      "url": "https://plato.stanford.edu/entries/plato/"
+    },
+    {
+      "supports": "Aristotle’s twenty years in the Academy",
+      "citation": "Christopher Shields, ‘Aristotle’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/aristotle/"
+    }
   ]
 }

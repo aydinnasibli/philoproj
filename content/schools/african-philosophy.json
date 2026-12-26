@@ -29,6 +29,18 @@
     {
       "thinker": "kwasi-wiredu",
       "key": true
+    },
+    {
+      "thinker": "anton-wilhelm-amo",
+      "key": false
+    },
+    {
+      "thinker": "senghor",
+      "key": true
+    },
+    {
+      "thinker": "odera-oruka",
+      "key": true
     }
   ],
   "ledTo": [],
@@ -63,5 +75,22 @@
     "In recent decades philosophers such as Lucius Outlaw and Lewis Gordon have used the name Africana philosophy for this whole conversation. One dispute within it is about race itself. Kwame Anthony Appiah has argued that there are no races in nature, and that Pan-African solidarity should not rest on the idea. Outlaw and others reply that groups formed by a shared history are real enough to matter.",
     "## What remains disputed?",
     "Few now ask whether African philosophy exists. The open questions are whether it should be written in African languages, how to use oral sources, and how to teach it without making it an appendix to Europe. Its accounts of community, language and race are discussed well beyond the continent. A good place to start is Wiredu's short essay \"Democracy and Consensus in African Traditional Politics\", which is free to read online, followed by Du Bois's The Souls of Black Folk."
+  ],
+  "sources": [
+    {
+      "supports": "Anton Wilhelm Amo, taken from Ghana to Germany as a child; Ramose, Metz and others on ubuntu",
+      "citation": "Jonathan O. Chimakonam, ‘History of African Philosophy’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/history-of-african-philosophy/"
+    },
+    {
+      "supports": "Placide Tempels and his Bantu Philosophy; George James’s claim about Egypt and Greece, and the dispute it began",
+      "citation": "Lucius T. Outlaw Jr., ‘Africana Philosophy’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/africana/"
+    },
+    {
+      "supports": "Paul Mbuya Akoko on communalism",
+      "citation": "Dismas Masolo, ‘African Sage Philosophy’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/african-sage/"
+    }
   ]
 }

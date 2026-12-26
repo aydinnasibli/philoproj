@@ -45,6 +45,10 @@
     {
       "thinker": "fanon",
       "key": false
+    },
+    {
+      "thinker": "buber",
+      "key": false
     }
   ],
   "ledTo": [
@@ -84,5 +88,17 @@
     "## The legacy of existentialism",
     "As a movement, existentialism gave way in the 1960s to structuralism, which saw people as shaped by language and social systems more than by free choice. But its influence spread widely. It shaped the theatre of the absurd of Samuel Beckett and Eugène Ionesco, existential psychotherapy, feminist philosophy, Frantz Fanon's account of what it is to be seen as Black in a white world, and the way many people still talk about authenticity, meaning and choice.",
     "Readers new to existentialism often begin with Sartre's lecture Existentialism Is a Humanism, Camus's The Myth of Sisyphus and The Stranger, and Kierkegaard's Fear and Trembling, all short and widely available."
+  ],
+  "sources": [
+    {
+      "supports": "The movement in France and its roots in Kierkegaard and Nietzsche; we make ourselves by what we choose; ‘Hell is other people’; ‘One is not born, but rather becomes, a woman’",
+      "citation": "Kevin Aho, ‘Existentialism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/existentialism/"
+    },
+    {
+      "supports": "Religious existentialists: Marcel, Tillich and Buber",
+      "citation": "Kevin Aho, ‘Existentialism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/existentialism/"
+    }
   ]
 }

@@ -1,0 +1,111 @@
+{
+  "slug": "ricoeur",
+  "name": "Paul Ricoeur",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1913,
+  "deathYear": 2005,
+  "otherNames": [
+    "Paul Ricœur"
+  ],
+  "coreBranch": "Hermeneutics",
+  "hookQuote": "The symbol gives rise to thought.",
+  "shortSummary": "Paul Ricoeur was a French philosopher of interpretation. He held that we cannot know ourselves by looking inwards. We come to understand who we are through symbols, stories and other people. He brought phenomenology, the Bible, psychoanalysis, history and Anglo-American philosophy into one long conversation about human action.",
+  "avatarUrl": "/media/portraits/ricoeur-1c9OKZHaFlF66sUcbUoOWHBTOdO9EA.jpg",
+  "portraitCredit": {
+    "author": "Jmendrik, cropped",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maarten_van_Buuren_and_Paul_Ricoeur_1988.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q192066",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Ric%C5%93ur",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "We know ourselves by a detour. Descartes thought that the mind is open to itself. Ricoeur answers that I find out who I am by interpreting what people have said, written and done, my own actions included.",
+    "A life is understood as a story. Asked who someone is, we tell what has happened to them and what they have done. A story joins accidents and decisions into a whole that can be followed, and it can always be told again differently.",
+    "There are two ways of being the same. A stone stays the same because it does not change. A person who keeps a promise stays the same in spite of having changed. Ricoeur calls the first sameness and the second selfhood.",
+    "Texts leave their authors behind. A letter or a poem can be read by people the writer never thought of. What we should look for is not a secret intention behind the words but the world that they open in front of us.",
+    "Suspicion is part of understanding. Marx, Nietzsche and Freud taught us that consciousness can deceive itself. We must learn from them, and afterwards still ask what a symbol or a story has to say.",
+    "A living metaphor says something new. ‘Man is a wolf’ is false if taken literally, and for this reason it makes us see something. A metaphor is an event in a sentence and more than a decoration.",
+    "Ethics aims at the good life, with and for others, in just institutions. Rules come second. They test our aims, and when rules conflict, we need practical wisdom about the particular case.",
+    "To forgive is not to forget. A society needs a truthful memory, neither manipulated nor frozen. Forgiveness cannot be ordered by a law. It is a gift that separates the person from what they have done."
+  ],
+  "biography": [
+    "Paul Ricoeur was born in Valence in 1913. His mother died soon after his birth, and his father was killed in the First World War in 1915. He and his sister grew up with grandparents and an aunt in Rennes, in a strict Protestant home where the Bible was read every day. As a war orphan he was educated at the expense of the state. In 1939 he was called up, and he spent most of the war as a prisoner in Germany. In the camps he read Karl Jaspers and began to translate Husserl’s Ideas, writing in the margins of the book because he had no paper.",
+    "After the war he taught at Strasbourg and from 1956 at the Sorbonne. His first large work described the will. Sartre had set a free consciousness against dead things. Ricoeur shows that the voluntary and the involuntary belong together: I decide, but with a body, habits and a character that I have not chosen, and freedom includes consent to them. Then he asked how a free being can do evil. Human beings are out of proportion with themselves, he says, finite in their point of view and unlimited in their desire. This makes evil possible. It does not make it necessary.",
+    "Why people actually do evil cannot be read off from any structure. When they try to speak about it, they use symbols such as stain, burden and exile, and myths such as that of Adam. So in 1960, at the end of The Symbolism of Evil, Ricoeur turned to interpretation with a sentence that became famous: the symbol gives rise to thought. The next question was how to interpret. His long book on Freud contrasts two attitudes. One listens to symbols for a meaning that they offer. The other suspects them of hiding something. Freud, Marx and Nietzsche are masters of suspicion, and Ricoeur thought that both attitudes are needed.",
+    "In the 1960s the structuralists claimed that language is a system without a speaker, and Jacques Lacan’s followers attacked the book on Freud. Ricoeur felt out of place in Paris. In 1965 he had moved by choice to the new university at Nanterre, which he hoped would be more open to its students. During the troubles after 1968 he was dean there for a difficult year, and was insulted and attacked. From 1970 he taught for part of every year at the University of Chicago. There he came to know the philosophy of language and action written in English, and it left clear traces in his work.",
+    "The books of these years ask what language can do when it goes beyond single statements. The Rule of Metaphor deals with poetry. Time and Narrative, in three volumes, deals with history and fiction. We live in two times, he argues, the endless time of the clock and the stars, and the lived time of memory and hope. No theory has ever joined them. Stories do so in practice, by making one thing happen because of another and giving a whole a beginning and an end. In this sense time becomes human by being told.",
+    "Oneself as Another, from 1990, gathers his thought about persons. Philosophers have either made the self too strong, as Descartes did, or dissolved it, as Nietzsche did. Ricoeur speaks of a wounded self, which has no proof of its own existence but can vouch for itself: I can speak, act, tell my story and be held responsible. The book ends with what he modestly calls a little ethics. In his eighties he wrote Memory, History, Forgetting. It asks what history owes to the dead, what happens when memory is blocked or commanded, and whether forgiveness is possible after great crimes.",
+    "His manner was generous. He built his own position by explaining other people’s, and tried to show what was right on both sides. Admirers call this fairness, and critics say that he sometimes hides hard choices. Some secular readers suspected that his faith was guiding him in secret, although he took care to keep philosophy and belief apart. Others have asked whether a life really has the shape of a story. The philosopher Galen Strawson says that his own does not, and that it is no worse for that.",
+    "Ricoeur died at his home near Paris in 2005, at the age of ninety-two. His work has been used by historians, theologians, lawyers and nurses. As a student, Emmanuel Macron helped him with the notes for the book on memory, long before he became president of France. Ricoeur remains, with Gadamer, the central figure of modern hermeneutics. They differ in one important way. Gadamer trusted tradition to speak to us. Ricoeur wanted to give criticism its full place, and to explain more in order to understand better."
+  ],
+  "importantWorks": [
+    {
+      "title": "Freedom and Nature",
+      "year": 1950,
+      "synopsis": "The first part of a philosophy of the will. It describes deciding, acting and consenting, and shows how our freedom works with a body, with habits and with a character that we did not choose."
+    },
+    {
+      "title": "The Symbolism of Evil",
+      "year": 1960,
+      "synopsis": "A study of how people have confessed and explained evil, in images of stain, sin and guilt and in Greek, Babylonian and biblical myths. It marks his turn from description to interpretation."
+    },
+    {
+      "title": "Freud and Philosophy",
+      "year": 1965,
+      "synopsis": "A detailed reading of Freud as an interpreter of signs. It places him with Marx and Nietzsche among the masters of suspicion, and asks how suspicion and trust in symbols can be combined."
+    },
+    {
+      "title": "Time and Narrative",
+      "year": 1983,
+      "synopsis": "Three volumes, published from 1983 to 1985. Starting from Augustine on time and Aristotle on plot, they argue that history and fiction shape the time in which human beings live."
+    },
+    {
+      "title": "Oneself as Another",
+      "year": 1990,
+      "synopsis": "Based on his Gifford Lectures. Ten studies on speaking, acting, telling and being responsible. They distinguish sameness from selfhood and lead to an ethics of the good life with others in just institutions."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His childhood, captivity and teaching",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "Freedom, fallibility and evil",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "The opening quotation: the symbol gives rise to thought",
+      "citation": "The Symbolism of Evil, quoted by David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "Texts and the world in front of them; the difference from Gadamer",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "Living metaphors, and time made human by stories",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "Narrative identity, sameness and selfhood, and the ‘little ethics’",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    },
+    {
+      "supports": "Memory, forgetting and forgiveness",
+      "citation": "David Pellauer, Bernard Dauenhauer and Scott Davidson, ‘Paul Ricoeur’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/ricoeur/"
+    }
+  ]
+}

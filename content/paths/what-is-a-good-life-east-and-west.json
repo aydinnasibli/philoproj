@@ -100,5 +100,42 @@
       "title": "Already here",
       "description": "Dōgen’s question as a young monk, tradition says, was why we must practise if we are already awake by nature. End the path with his answer, and with the thought that a good life may not be waiting anywhere else."
     }
+  ],
+  "sources": [
+    {
+      "supports": "Nozick’s experience machine",
+      "citation": "Roger Crisp, ‘Well-Being’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/well-being/"
+    },
+    {
+      "supports": "Eudaimonia and the part played by fortune",
+      "citation": "Richard Kraut, ‘Aristotle’s Ethics’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+    },
+    {
+      "supports": "‘Death is nothing to us’",
+      "citation": "David Konstan, ‘Epicurus’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "supports": "The bodhisattva",
+      "citation": "Charles Goodman and Aaron Schultz, ‘Ethics in Indian Buddhism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
+    },
+    {
+      "supports": "Spinoza: people who live by reason are useful to each other",
+      "citation": "Steven Nadler, ‘Baruch Spinoza’, Stanford Encyclopedia of Philosophy, section 2.5",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "supports": "Zhuangzi and the cook who follows the spaces in the ox",
+      "citation": "Chad Hansen, ‘Zhuangzi’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/zhuangzi/"
+    },
+    {
+      "supports": "Everyone’s happiness counts the same",
+      "citation": "Julia Driver, ‘The History of Utilitarianism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    }
   ]
 }

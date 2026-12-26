@@ -61,6 +61,10 @@
     {
       "thinker": "murdoch",
       "key": false
+    },
+    {
+      "thinker": "kripke",
+      "key": true
     }
   ],
   "ledTo": [
@@ -98,5 +102,22 @@
     "## Analytic philosophy today",
     "The tradition now covers every field. In the second half of the twentieth century Saul Kripke revived talk of necessity and essence, Edmund Gettier's three-page paper of 1963 reopened the question of what knowledge is, John Rawls renewed political philosophy, and philosophers of mind debated consciousness and artificial intelligence with cognitive scientists.",
     "Good places to start are Russell's The Problems of Philosophy and his paper On Denoting, and Moore's The Refutation of Idealism, all in the library here, followed by Wittgenstein's Philosophical Investigations."
+  ],
+  "sources": [
+    {
+      "supports": "The morning star and the evening star: sense and reference; Russell’s letter of 1902 and the contradiction in Frege’s system",
+      "citation": "Edward N. Zalta, ‘Gottlob Frege’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    },
+    {
+      "supports": "‘The present King of France is bald’; Russell’s influence on Wittgenstein, Carnap and the Vienna Circle",
+      "citation": "Andrew David Irvine, ‘Bertrand Russell’, Stanford Encyclopedia of Philosophy, sections 3 and 4",
+      "url": "https://plato.stanford.edu/entries/russell/"
+    },
+    {
+      "supports": "Moore’s defence of common sense",
+      "citation": "Tom Baldwin, ‘George Edward Moore’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/moore/"
+    }
   ]
 }

@@ -17,6 +17,10 @@
     {
       "thinker": "derrida",
       "key": true
+    },
+    {
+      "thinker": "deleuze",
+      "key": true
     }
   ],
   "ledTo": [
@@ -54,5 +58,17 @@
     "## The legacy of post-structuralism",
     "Post-structuralism shaped the humanities in the late twentieth century, especially in English-speaking universities. Deconstruction changed literary criticism; Foucault became one of the most cited authors in the social sciences; and ideas of discourse, construction and performativity are now part of the language of gender studies, postcolonial studies and cultural history.",
     "Good places to start are Foucault's Discipline and Punish, his most readable book, Barthes's short essay The Death of the Author, and Derrida's interview collection Positions."
+  ],
+  "sources": [
+    {
+      "supports": "Lyotard’s The Postmodern Condition; Derrida’s différance; Deleuze and Guattari’s Anti-Oedipus",
+      "citation": "Gary Aylesworth, ‘Postmodernism’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/postmodernism/"
+    },
+    {
+      "supports": "Derrida’s three books of 1967; the Cambridge degree of 1992",
+      "citation": "Leonard Lawlor, ‘Jacques Derrida’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/derrida/"
+    }
   ]
 }

@@ -35,11 +35,14 @@
     },
     {
       "thinker": "hegel",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "In his early essay on the German constitution Hegel defended The Prince as the work of a true political mind, who saw that a divided Italy needed a state before anything else."
     },
     {
       "thinker": "hobbes",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Both separate politics from religion and begin with people as they are. Hobbes never says that he learned this from Machiavelli, so the link rests on likeness more than on evidence."
     },
     {
       "thinker": "isaiah-berlin",
@@ -48,7 +51,9 @@
     },
     {
       "thinker": "montesquieu",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Montesquieu’s book on the greatness and decline of the Romans returns to questions that Machiavelli had raised about Roman liberty and conquest. In The Spirit of the Laws he says that trade is curing Europe of Machiavellism."
     },
     {
       "thinker": "nietzsche",

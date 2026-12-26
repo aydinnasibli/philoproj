@@ -1,0 +1,124 @@
+{
+  "slug": "abu-bakr-al-razi",
+  "name": "Abu Bakr al-Razi",
+  "status": "published",
+  "era": "islamic-world",
+  "birthYear": 865,
+  "deathYear": 925,
+  "otherNames": [
+    "Rhazes",
+    "Razi",
+    "al-Razi",
+    "Abū Bakr al-Rāzī",
+    "Zakariya al-Razi"
+  ],
+  "coreBranch": "Metaphysics",
+  "hookQuote": "Reason … is God’s greatest blessing to us, and there is nothing that surpasses it.",
+  "shortSummary": "Abu Bakr al-Razi was one of the greatest physicians of the Islamic world and one of its boldest philosophers. He taught that five things have always existed, God, Soul, matter, time and place, and he trusted reason above every authority. His enemies said that he rejected all prophets. How far that is true is still disputed.",
+  "avatarUrl": "/media/portraits/abu-bakr-al-razi-Scvl1PZ6qvCPpOezoyNzOBw6Sv3aPu.jpg",
+  "portraitCredit": {
+    "author": "Wellcome Collection",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rhazes_(al-Razi)_(AD_865_-_925)_Wellcome_L0005053_(cropped).jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q169234",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "avicenna",
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Avicenna used the medical works, but thought little of al-Razi as a philosopher, and said that he should have kept to examining urine and stools."
+    },
+    {
+      "thinker": "maimonides",
+      "strength": "weak",
+      "nature": "critic",
+      "note": "In the Guide of the Perplexed (3.12) Maimonides attacks al-Razi’s opinion that there is more evil than good in human life. The mistake, he says, comes from judging the world by one’s own troubles."
+    }
+  ],
+  "keyTakeaways": [
+    "Reason is given to everybody. God did not hand it to a few chosen people. Anyone who uses it can learn how to live, and nobody should accept a belief only because a respected person holds it.",
+    "Love your teachers and correct them. Al-Razi thought Galen the greatest doctor who ever lived, and wrote a whole book of doubts about him. He said that this is what Galen himself would have done.",
+    "The world is good in its design and full of pain. A wise God would not have made it like this alone. Al-Razi’s answer is that a foolish Soul fell in love with matter, and that God helped to make the best of the result.",
+    "Pain can be a lesson. A wise father may let his child enter a garden of thorns so that the child learns. In the same way God let the Soul mix with matter, and gave it reason so that it could find the way out.",
+    "Time and place do not depend on things. If the world were taken away, its place would still be there, and time would go on. Most philosophers around him followed Aristotle, for whom there is no time without motion and no place without bodies.",
+    "Pleasure is relief. Drinking is pleasant because we were thirsty. Whoever chases pleasure must therefore keep looking for new pains to remove, and cannot win.",
+    "Moderation is enough. A philosopher does not have to starve or live in a barrel. Pleasures are allowed if they harm nobody and do not bring more pain than they are worth.",
+    "Do not be cruel to animals. God is just and merciful, and to become like God, as far as we can, means not to cause pain without need. This rule covers beasts of burden as well as people."
+  ],
+  "biography": [
+    "Al-Razi was born in 865 in Rayy, an old Persian city close to modern Tehran, and his name means ‘the man from Rayy’. He directed a hospital there and another in Baghdad. Stories were told about the way he worked: his students saw the patients first, and only cases that defeated them came to him. He read and wrote so much that he damaged his eyes and one of his hands. He died in 925. A later philosopher from the same city, Fakhr al-Din al-Razi, is often confused with him.",
+    "In medicine he belongs among the great names. He wrote the first careful account of the difference between smallpox and measles, and a handbook for the governor of Rayy that was still studied in Europe seven centuries later, where he was called Rhazes. After his death his students put together his notes in an enormous collection, the Comprehensive Book. In it he sets passages from Greek, Indian and Arabic authors beside what he had seen himself. He once treated one group of patients by bleeding and left another group untreated, in order to compare the results.",
+    "Most of his philosophical books are lost, and we know their contents from people who wrote against them. Their reports agree on the main point. Al-Razi held that five things are eternal: God, Soul, matter, time and place. God and Soul are alive and active. Matter consists of atoms, and differences between earth, water, air and fire come from the amount of empty space among the atoms. Time and place had to exist already, since a world can only begin at some time and somewhere.",
+    "The theory answers an old puzzle: why did a wise God create the world at one moment and not at another, and why is there so much suffering in it? Al-Razi replies that the first step was not God’s. The Soul, which is alive but ignorant, desired to be joined to matter. God could have prevented this, but let it happen, because some lessons can be learned only by experience. He ordered the world as well as it could be ordered and gave the Soul reason, by which it may understand its mistake and free itself. Al-Razi believed that he was following Plato, whose Timaeus he knew through Galen. A hostile writer claimed that he had stolen everything from his teacher Iranshahri.",
+    "Two short works on ethics survive complete. The Spiritual Medicine, written as a partner to the handbook for the governor, treats envy, greed, drunkenness, grief and the fear of death as illnesses of the soul. The Philosophical Way of Life is a defence of himself. People had asked how he could call Socrates his model, when Socrates lived in poverty and al-Razi went to court and had a comfortable home. He answers that Socrates was extreme only in his youth, and that the point is to stay within limits. He adds that his life would be judged by his books, and that he had written close to two hundred.",
+    "His view of religion made him notorious. Abu Hatim al-Razi, a missionary of the Ismaili branch of Islam and a fellow citizen, says that they debated in public. According to him, al-Razi argued that a just God would not give knowledge to a few prophets and leave everyone else to depend on them, and that rival prophets lead to war. He also reports a book which denied miracles and the special status of the Quran. If this is accurate, al-Razi was the most radical critic of revelation in the medieval Islamic world.",
+    "Many scholars doubt that it is. Abu Hatim was an enemy and chose his quotations. Another source, the theologian Fakhr al-Din al-Razi, cites him as explaining verses of the Quran in the light of his own philosophy, and in the book on Galen he speaks with respect of the books that God has sent. Perhaps his target was only the Ismaili teaching that believers must follow an infallible leader. The safe conclusion is that he was a strict rationalist, who thought that nothing true in religion could contradict reason and that nobody should believe by imitation.",
+    "His medicine was used for centuries, but his philosophy found few friends. Avicenna, his only rival in the history of Islamic medicine, said that he should have kept to examining urine and stools. Maimonides attacked his claim that the evils of life outweigh the good. Ismaili writers refuted him again and again, and so preserved him. Some modern readers have made him a hero of free thought, others a misunderstood believer. He would have recognised one thing in this dispute: each side has to give its reasons."
+  ],
+  "importantWorks": [
+    {
+      "title": "The Spiritual Medicine",
+      "year": 0,
+      "synopsis": "A book of ethical advice in twenty chapters, dedicated to the governor of Rayy as a companion to a medical handbook. It begins with a praise of reason and goes on to envy, anger, lying, greed, grief and the fear of death.",
+      "url": "https://archive.org/details/TheSpiritualPhysickOfRhazes-ArthurJ.Arberry"
+    },
+    {
+      "title": "The Philosophical Way of Life",
+      "year": 0,
+      "synopsis": "A short defence of himself against people who said that he did not live like Socrates. It argues for moderation, sets limits to pleasure, and asks for kindness to animals."
+    },
+    {
+      "title": "Doubts about Galen",
+      "year": 0,
+      "synopsis": "A critical review of the greatest medical authority of the ancient world. It deals with vision, the soul, pleasure, atoms and the question whether the world had a beginning, and defends the right to criticise one’s teachers."
+    },
+    {
+      "title": "On Smallpox and Measles",
+      "year": 0,
+      "synopsis": "A short medical work that tells the two diseases apart by their signs. It was translated into Latin and several modern languages and is his most famous contribution to medicine."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life in Rayy and Baghdad, and what survives of his books",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "supports": "The opening quotation: reason as the greatest blessing",
+      "citation": "The Spiritual Medicine, chapter 1, in The Spiritual Physick of Rhazes, translated by A. J. Arberry (1950)",
+      "url": "https://archive.org/details/TheSpiritualPhysickOfRhazes-ArthurJ.Arberry"
+    },
+    {
+      "supports": "Five eternal principles, and the story of the foolish Soul",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "supports": "Pleasure as relief, moderation, and kindness to animals",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 3",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "supports": "Doubts about Galen",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "supports": "Did he reject prophecy? The evidence on both sides",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    },
+    {
+      "supports": "His critics, and his fame as a doctor",
+      "citation": "Peter Adamson, ‘Abu Bakr al-Razi’, Stanford Encyclopedia of Philosophy, section 6",
+      "url": "https://plato.stanford.edu/entries/abu-bakr-al-razi/"
+    }
+  ]
+}

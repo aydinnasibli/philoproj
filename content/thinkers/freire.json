@@ -1,0 +1,110 @@
+{
+  "slug": "freire",
+  "name": "Paulo Freire",
+  "status": "published",
+  "era": "latin-america",
+  "birthYear": 1921,
+  "deathYear": 1997,
+  "otherNames": [
+    "Paulo Reglus Neves Freire"
+  ],
+  "coreBranch": "Social Philosophy",
+  "hookQuote": "I’m an intellectual who is not afraid of being loving.",
+  "shortSummary": "Paulo Freire was a Brazilian teacher and philosopher who taught poor farm workers to read by starting from their own lives. He held that education is never neutral: it either trains people to accept the world or helps them to change it. Pedagogy of the Oppressed is among the most widely read books on education.",
+  "avatarUrl": "/media/portraits/freire-idkV5Nh7Tyk5BoEKoSzee5zo62uul1.jpg",
+  "portraitCredit": {
+    "author": "Unknown, Arquivo Nacional (Brazil), cropped",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paulo_Freire_(1963).tif"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q164797",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Paulo_Freire",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Education is not a bank. In much teaching the teacher deposits facts and the students store them. Freire says that this treats people as containers. They learn to repeat and to obey, and stop asking questions.",
+    "Start with a problem, not with an answer. Teacher and students look together at something in their lives that needs explaining, such as why the water is bad or who owns the land. Both sides learn, and both sides teach.",
+    "Reading words and reading the world go together. A farm worker who learns to write ‘brick’ or ‘wage’ can also learn to ask who builds, who pays and who decides. Literacy without this is only a skill for following instructions.",
+    "Oppression damages everyone. The oppressed are kept from becoming fully human, and the oppressor loses humanity by treating others as things. Only the oppressed can free both, because those with power will not give it up by themselves.",
+    "The boss may be inside your head. Freire tells of peasants who captured a landowner but were too afraid to guard him. People who have always obeyed carry their master within them, and can become masters in turn.",
+    "Do not replace one oppressor with another. A revolution that only exchanges the people at the top has failed. The way in which people fight for freedom must already be free.",
+    "Charity can be a trap. Gifts from the powerful leave everything as it was, and even need the injustice in order to look generous. Justice would make such charity unnecessary.",
+    "People can become aware and then act. Freire called this process conscientização. It means seeing that one’s situation was made by human beings, and that human beings can remake it. Hope, for him, is a practical attitude and not a feeling."
+  ],
+  "biography": [
+    "Paulo Freire was born in 1921 in Recife, in the poor north-east of Brazil. The depression of the 1930s ruined his middle-class family, and his father died when he was thirteen. He knew hunger, fell behind at school, and stole food for the family. A headmaster, Aluízio Araújo, let him study for a reduced fee, and to repay this Freire taught Portuguese there from the age of about twenty. He took a degree in law but did not make a career of it. Slavery had ended in Brazil only in 1888, and most of the people around him were descended from slaves.",
+    "From 1947 he worked for ten years at a social service for industrial workers and their families. He tried to talk with parents about beating their children, and learned that a good lecture is useless when it ignores how the listeners live. In the early 1960s the city of Recife and then the national government asked him to organise literacy courses. Only people who could read were allowed to vote, and in the north-east more than half could not. Freire set up ‘culture circles’. There were no teachers and pupils, but coordinators and participants, and lessons began with pictures and words from daily work. A plan for twenty thousand circles was prepared.",
+    "On 1 April 1964 the army took power. The new government considered it subversive to teach the poor to read in this way. Freire was questioned and imprisoned for about seventy days, and then went into exile, which lasted almost sixteen years. After a short stay in Bolivia he worked in Chile for the land reform, and there he wrote Pedagogy of the Oppressed. It appeared in 1968. In Brazil it could not be published until the middle of the 1970s. After a year at Harvard he moved to Geneva, to work for the World Council of Churches, and advised literacy campaigns in newly independent African countries such as Guinea-Bissau.",
+    "The book begins with a claim about what human beings are for: they have a vocation to become more fully human. Oppression blocks this, both for those who suffer it and for those who practise it. Freire then describes the schooling that keeps such a system alive. He calls it the ‘banking’ model. The teacher talks, the students listen; the teacher knows, the students know nothing. What is missing is dialogue. In its place he puts problem-posing education, in which people examine their own situation together and discover that it is not fate.",
+    "He drew on many sources and did not hide it. From Hegel he took the struggle between master and slave, and from Marx the idea that people make their world by work and can misunderstand their own position in it. Frantz Fanon showed him how the colonised take over the colonist’s view of themselves. John Dewey’s belief that a democratic society needs democratic classrooms reached him through the Brazilian reformer Anísio Teixeira. He was also a Catholic, close to the movement that became the theology of liberation, and he spoke without embarrassment of love, humility and faith in people.",
+    "There have been many objections. The prose is heavy. The early books speak only of men; after letters from American women he admitted the fault and changed his language. Teachers complain that he gives few instructions, and he answered that a recipe would contradict what he was saying. Some Marxists found so much dialogue a waste of time. Conservatives accused him of putting politics into the classroom, and he replied that it was always there. A philosophical question remains open too. If the coordinator already knows what the participants should become aware of, how equal is the dialogue?",
+    "He returned to Brazil in 1980, taught at universities in São Paulo and Campinas, and helped to found the Workers’ Party. From 1989 to 1991 he was secretary of education for the city of São Paulo, responsible for more than six hundred schools. He repaired buildings, reformed the curriculum and defended the way in which poor children spoke. His later books correct and defend the first. Pedagogy of Hope looks back on how it was written and read. He died in May 1997.",
+    "His influence is now found far outside literacy work. Teachers, nurses, social workers, priests and theatre groups on every continent have used his method, and ‘critical pedagogy’ has become a field of study. In Brazil he was named patron of education in 2012, and politicians of the right have attacked him ever since. Philosophers have been slower to take him seriously, perhaps because he wrote about classrooms. But he asked an old question in a new way. Plato’s Socrates also refused to pour knowledge into people. Freire wanted to know what that refusal would mean for those who had never been asked for their opinion."
+  ],
+  "importantWorks": [
+    {
+      "title": "Pedagogy of the Oppressed",
+      "year": 1968,
+      "synopsis": "His main work, written in exile in Chile. Four chapters explain how oppression harms both sides, compare the banking model with problem-posing education, describe how to find the themes that matter to a community, and contrast dialogue with manipulation."
+    },
+    {
+      "title": "Education as the Practice of Freedom",
+      "year": 1967,
+      "synopsis": "His first book, begun in prison. It describes Brazil’s passage from a closed society towards a more open one and explains, with pictures and word lists, how the culture circles worked."
+    },
+    {
+      "title": "Cultural Action for Freedom",
+      "year": 1970,
+      "synopsis": "Two essays first published in the Harvard Educational Review. They present adult literacy as a way of understanding one’s situation, and introduced his ideas to readers in the United States."
+    },
+    {
+      "title": "Pedagogy of Hope",
+      "year": 1992,
+      "synopsis": "A return to his most famous book after more than twenty years. It tells where the ideas came from, answers critics, among them feminists, and argues that struggle without hope is impossible."
+    },
+    {
+      "title": "Pedagogy of Freedom",
+      "year": 1996,
+      "synopsis": "The last book published in his lifetime, short and practical. It lists what teaching requires: research, respect for what students know, willingness to take risks, and the belief that change is possible."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His childhood, his school and his studies",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 2",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "What he owed to Hegel, Marx, Dewey, Fanon and others",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 3",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "The literacy campaign, the coup, and prison",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 4",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "The banking model, the inner oppressor, and conscientização",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 5",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "False generosity, and not becoming an oppressor in turn",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 6",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "Exile, return to Brazil, and São Paulo’s schools",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 7 and 8",
+      "url": "https://iep.utm.edu/freire/"
+    },
+    {
+      "supports": "Objections to his style and method",
+      "citation": "Kim Díaz, ‘Paulo Freire (1921–1997)’, Internet Encyclopedia of Philosophy, section 10",
+      "url": "https://iep.utm.edu/freire/"
+    }
+  ]
+}

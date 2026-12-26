@@ -53,6 +53,11 @@
       "note": "In Voice and Phenomenon (1967) Derrida criticised Husserl’s principle that evidence rests on intuition, not on signs. He saw in it a demand for a pure presence untouched by language."
     },
     {
+      "thinker": "edith-stein",
+      "strength": "strong",
+      "note": "Stein wrote her dissertation under Husserl and was his assistant from 1916 to 1918, when she edited the second book of his Ideas and his lectures on time. She kept his method but not his turn to idealism."
+    },
+    {
       "thinker": "gadamer",
       "strength": "medium",
       "nature": "critic",
@@ -72,6 +77,11 @@
       "thinker": "merleau-ponty",
       "strength": "strong",
       "note": "Merleau-Ponty took over Husserl’s distinction between the intentionality of deliberate judgements and decisions and an ‘operative’ kind, which gives the world and our life their unity before we make any judgement."
+    },
+    {
+      "thinker": "ricoeur",
+      "strength": "strong",
+      "note": "Ricoeur translated Husserl’s Ideas while he was a prisoner of war, and his first book describes the will with Husserl’s method. He gave up the hope that consciousness can be clear to itself."
     },
     {
       "thinker": "ryle",

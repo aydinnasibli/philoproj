@@ -120,7 +120,7 @@ export function NotesIndex({ notes, thinkers, search, setSearch, who, setWho, on
               return (
                 <section key={k || "loose"} className="mn-shelf" aria-labelledby={`shelf-${k || "loose"}`}>
                   <div className="mn-who">
-                    <Portrait thinker={t} frame="win" sizes="76px" alt={t ? `Portrait of ${t.name}` : ""} />
+                    <Portrait thinker={t} frame="win" sizes="76px" alt={t ? t.name : ""} />
                     <h2 id={`shelf-${k || "loose"}`}>{t ? t.name : "Loose leaves"}</h2>
                     <span className="yrs">{t ? t.years : "Notes not filed under anyone yet"}</span>
                     {t?.quote ? <q>{t.quote}</q> : <span />}

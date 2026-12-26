@@ -111,11 +111,11 @@ const sourceName = (url: string) => {
   return host === "commons.wikimedia.org" || host === "upload.wikimedia.org" ? "Wikimedia Commons" : host;
 };
 
-/** The portrait's author and license, as image licenses such as CC BY-SA require. */
+/** The picture's author and license, as image licenses such as CC BY-SA require. */
 function PortraitCreditLine({ credit }: { credit: PortraitCredit }) {
   return (
     <p className="tp-credit">
-      Portrait: {credit.author},{" "}
+      {credit.shows ? `${credit.shows}. Image: ` : "Portrait: "}{credit.author},{" "}
       {credit.licenseUrl ? <a href={credit.licenseUrl} rel="license noopener" target="_blank">{credit.license}</a> : credit.license}, via{" "}
       <a href={credit.source} rel="noopener" target="_blank">{sourceName(credit.source)}</a>
     </p>
@@ -420,7 +420,7 @@ export default async function PhilosopherPage({ params }: Props) {
           <header className="tp-mid">
             <figure className="tp-portrait">
               {p.avatarUrl ? (
-                <Image src={p.avatarUrl} alt={`Portrait of ${p.name}`} fill preload sizes="(min-width: 1101px) 230px, 140px" />
+                <Image src={p.avatarUrl} alt={p.portraitCredit?.shows ?? `Portrait of ${p.name}`} fill preload sizes="(min-width: 1101px) 230px, 140px" />
               ) : (
                 <span className="ini-big" aria-hidden="true">{p.name.charAt(0)}</span>
               )}

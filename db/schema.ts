@@ -45,8 +45,11 @@ const updatedAt = () =>
  * that can be read in the app; `url` is where a free copy can be read elsewhere; `excerpt` is a short
  * passage shown with the work. All three are optional: older rows were saved before they existed.
  */
-/** Who made a portrait and under what license, shown under it on the thinker page. */
-export type PortraitCredit = { author: string; license: string; licenseUrl?: string; source: string };
+/**
+ * Who made a portrait and under what license, shown under it on the thinker page. `shows` says what the picture is
+ * when it is not a portrait but, say, a page of the thinker's book.
+ */
+export type PortraitCredit = { author: string; license: string; licenseUrl?: string; source: string; shows?: string };
 /**
  * What a claim on the thinker page rests on. `supports` says which claim; `citation` names the source in full.
  * `text` (with `chapter`) points at one of the thinker's books in the app; `url` at a page elsewhere.
@@ -242,6 +245,7 @@ export const schools = pgTable(
     networkX: real(),
     networkY: real(),
     description: text().notNull().default(""),
+    sources: jsonb().$type<Source[]>().notNull().default([]),
     coreIdeas: jsonb().$type<string[]>().notNull().default([]),
     /** Identity links for search engines (schema.org sameAs). */
     wikidataId: text().notNull().default(""),
@@ -317,6 +321,7 @@ export const learningPaths = pgTable(
     difficulty: pathDifficulty().notNull().default("beginner"),
     estimatedMinutes: integer().notNull().default(0),
     tags: jsonb().$type<string[]>().notNull().default([]),
+    sources: jsonb().$type<Source[]>().notNull().default([]),
     createdAt: createdAt(),
     updatedAt: updatedAt(),
   },

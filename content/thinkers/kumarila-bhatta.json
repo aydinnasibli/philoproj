@@ -9,7 +9,13 @@
   "coreBranch": "Epistemology",
   "hookQuote": "For without some end in view, even a fool does not act.",
   "shortSummary": "Kumarila Bhatta was the leading philosopher of Mimamsa, the Indian school devoted to interpreting Vedic ritual. He argued that beliefs are to be trusted until something shows them false, and used that principle to defend an eternal Veda with no author, human or divine, against Buddhist critics.",
-  "avatarUrl": "",
+  "avatarUrl": "/media/portraits/kumarila-bhatta-1qgP4i4CGJNzoVizJKImCKskXBbsfB.jpg",
+  "portraitCredit": {
+    "author": "Digital Library of India, cropped",
+    "license": "Public domain",
+    "source": "https://archive.org/details/in.ernet.dli.2015.311583",
+    "shows": "No authentic portrait is known. Title page of his Shlokavarttika, printed in Trivandrum in the 1920s"
+  },
   "networkX": 50,
   "networkY": 50,
   "wikidataId": "Q774847",
@@ -17,8 +23,16 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "gangesha",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Gangesha knew the Mimamsa of Kumarila and his successors well. He rejected their view that knowledge certifies itself and that the Veda has no author."
+    },
+    {
       "thinker": "shankara",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Shankara took over much of Kumarila’s method of reading the Vedas and his defence of their authority. He denied his main conclusion: knowledge sets a person free, and ritual action does not."
     }
   ],
   "keyTakeaways": [

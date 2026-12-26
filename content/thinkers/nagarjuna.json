@@ -52,7 +52,8 @@
     },
     {
       "thinker": "nishitani-keiji",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Nishitani built Religion and Nothingness on the idea of emptiness, which goes back to Nagarjuna: nothing exists by itself. He offered it as an answer to modern nihilism."
     },
     {
       "thinker": "jayarashi-bhatta",
@@ -63,6 +64,16 @@
       "thinker": "huineng",
       "strength": "weak",
       "note": "Nagarjuna’s criticism of claims about being and nonbeing prepared the way for the Chan school’s idea of nonduality. The Platform Sutra, ascribed to Huineng, applies that idea to practice: meditation and wisdom are not two things."
+    },
+    {
+      "thinker": "shinran",
+      "strength": "medium",
+      "note": "Shinran counted Nagarjuna as the first of the seven teachers from India to Japan who had handed the Pure Land teaching down to him, and praised him in his hymns."
+    },
+    {
+      "thinker": "kukai",
+      "strength": "medium",
+      "note": "Kukai quotes many works under Nagarjuna’s name. His school counts Nagarjuna among the patriarchs who handed on the esoteric teaching, although historians think that this was another and later person."
     }
   ],
   "keyTakeaways": [

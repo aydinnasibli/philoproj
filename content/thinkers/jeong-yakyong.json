@@ -1,0 +1,109 @@
+{
+  "slug": "jeong-yakyong",
+  "name": "Jeong Yakyong",
+  "status": "published",
+  "era": "korea",
+  "birthYear": 1762,
+  "deathYear": 1836,
+  "otherNames": [
+    "Chŏng Yagyong",
+    "Dasan",
+    "Tasan",
+    "Jeong Yak-yong",
+    "Chong Yagyong"
+  ],
+  "coreBranch": "Ethics",
+  "hookQuote": "I am a man of Joseon, and I gladly write Joseon poems.",
+  "shortSummary": "Jeong Yakyong, known by his pen name Dasan, was a Korean official, engineer and scholar who wrote most of his books in eighteen years of exile. He rejected the abstract metaphysics of Zhu Xi, held that human beings are free to choose good or evil, and measured government by what it does for the poor.",
+  "avatarUrl": "/media/portraits/jeong-yakyong-yurMzBkswZCIdGuG1JhHNmqfXHC8sT.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeong_Yak-yong.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q256246",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Yagyong",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "Learning should be useful. Scholars who argue about the structure of the universe while farmers starve have lost sight of what Confucius taught. Dasan wrote about taxes, law, medicine, land and bridges as well as about virtue.",
+    "An impersonal principle cannot tell us what to do. Zhu Xi had explained the world by Principle, a pattern present in all things. Dasan answered that a pattern has no awareness and no will, and so cannot rule the world or watch over anyone.",
+    "Heaven is someone, not something. Dasan returned to the Lord on High of the oldest Chinese classics, who made the world, governs it and sees what we do in secret. Readers still ask how much of this he owed to Christian books.",
+    "Human nature is a taste. By nature we like what is good and dislike what is shameful, as the tongue likes some foods and not others. This gives us a direction. It does not yet make us good.",
+    "We become good by choosing. The mind has what he calls the power of autonomy: it can weigh two courses and take either. An animal cannot be praised for what it does. A person can, because they could have done otherwise.",
+    "Virtue exists between people. It is not a substance stored in the mind, which one could find by looking inwards. A person becomes kind by acting kindly to a parent, a neighbour or a stranger.",
+    "Rulers exist for the people. In one essay he argues that the first rulers were put in place by those below them, and that what the people have made they can also replace. This was a bold thing to write under a king.",
+    "Judge a government from the village. His handbook for magistrates explains how officials cheat, how taxes are multiplied and how famine relief disappears. Good intentions at court are worth little if the local office is corrupt."
+  ],
+  "biography": [
+    "Jeong Yakyong was born in 1762 at a village on the Han River, near Seoul. His family belonged to the Southerners, a political faction that had long been out of power. At sixteen he read the works of Yi Ik, a scholar who had asked for practical reforms, and decided to follow him. He passed the higher state examination at twenty-eight and entered the service of King Jeongjo, who valued his talent. When the king built a new fortress at Suwon, Jeong designed a crane with pulleys that saved much labour and money. Later the king sent him in disguise to inspect a district near the capital, and he reported a corrupt magistrate.",
+    "As a young man he had also met Christianity. It reached Korea through books, chiefly those that the Jesuit Matteo Ricci had written in Chinese, before any missionary had come. Yi Pyok, a friend of the family and an early teacher of Jeong’s, was among the first converts, and Jeong’s brothers joined him. The state regarded the new religion as a danger, above all because Catholics refused the rites for their ancestors. Jeong withdrew from it in public. His enemies did not let the matter rest.",
+    "King Jeongjo died in 1800, and in the following year a persecution began. Jeong’s brother Yakjong was put to death. Another brother, Yakjeon, was banished to a remote island and never came back. Jeong himself was sent to the far south-west, to Gangjin, and stayed there until 1818. He was forty when his exile began. In its later years he lived in a thatched cottage on a hill where tea grew, called Dasan, ‘Tea Mountain’, and he took his pen name from it. There he taught local students and wrote.",
+    "He wrote on an enormous scale. By his own count there were 232 volumes of commentary on the Confucian classics and 260 of other works, on government, law, geography, medicine and poetry. The commentaries try to recover what Confucius and Mencius meant before later thinkers explained them. His main target is Zhu Xi, whose system had been official doctrine in Korea for four centuries. Zhu Xi had said that Principle is the source of everything and the content of human nature. Jeong notes that the famous diagram of the Supreme Ultimate, on which much of this rested, was drawn more than a thousand years after Confucius. Principle, he argues, is only a feature of things. It has no life of its own.",
+    "In its place he put Sangje, the Lord on High, who creates the world and watches over it. Morality needs a witness: people do right in the dark because they know that they are seen. Historians disagree about this part of his thought. Some see a return to ancient Confucianism. Others see a Christian idea in Confucian dress, and point out that a man who had watched his friends being executed could not write openly. The texts allow both readings.",
+    "His account of moral life is less disputed and perhaps more original. Earlier Confucians asked whether human nature is good. Jeong answered that nature is only an inclination, a liking for the good that everyone has. What decides is something else, the power to weigh and choose. He has been called the first thinker in East Asia to make freedom the foundation of morality. It follows that virtue is not hidden inside us from birth. It comes into being when we act towards other people, and quiet self-examination cannot replace it.",
+    "The same view runs through his political writing. If people are free they are responsible for the institutions they live under. The best known of his books on government, Admonitions on Governing the People, was finished about the time of his release. It takes a magistrate from the day of his appointment to the day he leaves, and describes in detail the tricks by which clerks rob farmers. An early essay proposes that villages should own land in common and share the harvest according to work done. His poems describe hunger from close by.",
+    "He returned to his village at the age of fifty-seven and lived there until his death in 1836. He was never given an important office again, and none of his large reforms was carried out. His writings circulated in manuscript and were printed in full only in the 1930s, when Koreans under Japanese rule were looking for modern ideas in their own past. He then became the great name of what is called Practical Learning. Some scholars warn that this picture makes him too modern. He accepted kingship and rank, and he remained a Confucian who wanted to put the old teaching to work."
+  ],
+  "importantWorks": [
+    {
+      "title": "Admonitions on Governing the People",
+      "year": 1818,
+      "synopsis": "Known as the Mongmin simseo. A handbook for district magistrates in twelve parts, based on his own experience in office and on what he saw as an exile. It describes corruption precisely and asks officials to live simply and protect the weak."
+    },
+    {
+      "title": "Essential Meaning of the Mencius",
+      "year": 1814,
+      "synopsis": "A commentary on Mencius. Here Jeong explains human nature as an inclination to the good, sets out the mind’s power of autonomy, and argues that virtues exist only once they are put into action."
+    },
+    {
+      "title": "Evidential Analysis of the Spring and Autumn Annals",
+      "year": 1812,
+      "synopsis": "A study of ancient rituals that contains his clearest statement about Sangje, the Lord on High, as the maker and ruler of heaven, earth, spirits and human beings. The date is approximate."
+    },
+    {
+      "title": "Discourse on Land",
+      "year": 1799,
+      "synopsis": "A short proposal for land reform. Only those who farm should have land; each village should hold it together and divide the crop according to the days each person has worked. The date is approximate."
+    },
+    {
+      "title": "New Treatise on the Legal System",
+      "year": 1822,
+      "synopsis": "Known as the Heumheum sinseo. A guide to criminal cases, above all homicide, with examples from China and Korea. Its message is that a magistrate holds a human life in his hands and must be afraid of making a mistake."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life in office, his exile and his works",
+      "citation": "Kim Boseong, ‘Jung Yakyong’, Digital Library of Korean Literature, Literature Translation Institute of Korea",
+      "url": "https://library.ltikorea.or.kr/node/446"
+    },
+    {
+      "supports": "The opening quotation, and rulers made by the people",
+      "citation": "Kim Boseong, ‘Jung Yakyong’, Digital Library of Korean Literature, section 3",
+      "url": "https://library.ltikorea.or.kr/node/446"
+    },
+    {
+      "supports": "Yi Pyok, his brothers and the Catholic Church",
+      "citation": "Kevin N. Cawley, ‘Korean Confucianism’, Stanford Encyclopedia of Philosophy, section 6.2",
+      "url": "https://plato.stanford.edu/entries/korean-confucianism/"
+    },
+    {
+      "supports": "Against Principle, and for a Lord on High who creates and rules",
+      "citation": "Kevin N. Cawley, ‘Korean Confucianism’, Stanford Encyclopedia of Philosophy, section 6.2",
+      "url": "https://plato.stanford.edu/entries/korean-confucianism/"
+    },
+    {
+      "supports": "Human nature as inclination, and the power of autonomy",
+      "citation": "‘Korean Philosophy’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/korean-philosophy/"
+    },
+    {
+      "supports": "Reform as a duty that follows from freedom",
+      "citation": "Kevin N. Cawley, ‘Korean Confucianism’, Stanford Encyclopedia of Philosophy, section 6.2",
+      "url": "https://plato.stanford.edu/entries/korean-confucianism/"
+    }
+  ]
+}

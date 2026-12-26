@@ -1,0 +1,94 @@
+{
+  "slug": "anton-wilhelm-amo",
+  "name": "Anton Wilhelm Amo",
+  "status": "published",
+  "era": "early-modern",
+  "birthYear": 1703,
+  "deathYear": 1759,
+  "circa": "both",
+  "otherNames": [
+    "Anton Wilhelm Amo Afer",
+    "Antonius Guilielmus Amo Afer",
+    "Anthony William Amo"
+  ],
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "These words Anton Wilhelm Amo, an African … has put down in everlasting memory of himself.",
+  "shortSummary": "Anton Wilhelm Amo was brought from the Gold Coast to Germany as a small child and became a university philosopher in Halle, Wittenberg and Jena. He argued that the mind acts but does not feel: sensation belongs to the living body. After some forty years in Europe he went back to West Africa.",
+  "avatarUrl": "/media/portraits/anton-wilhelm-amo-iuHG5I9vgjmyTuolNFbVG6p39xYng7.jpg",
+  "portraitCredit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonius_Guilielmus_Amo_Dissertation_1734.jpg",
+    "shows": "No authentic portrait is known. Title page of his dissertation, Wittenberg, 1734"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q595486",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Anton_Wilhelm_Amo",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "The mind does not feel pain. This sounds absurd, but Amo had an argument. To feel is to be affected by something, and only bodies, which have parts, can be affected. A mind has no parts. So what feels is the living body.",
+    "The mind knows what the body feels. When you burn your hand the body has the sensation, and the mind becomes aware of it and decides what to do. The mind is active in this, and nothing is done to it.",
+    "Descartes was not consistent. He separated mind and body sharply, and still wrote as if the mind suffers from what happens to the body. Amo held him to his own principles.",
+    "To live and to exist are different. Whatever lives can feel. The mind therefore exists without being alive in the way that animals and plants are, and what is not alive in this way cannot be killed.",
+    "Philosophy is a habit, not a stock of doctrines. It is the steady effort of mind and will to know things as they are, as clearly and surely as we can, and to become better human beings by doing so.",
+    "Thinking well means being sober. Amo’s book on method warns against prejudice, against words with no clear meaning and against treating an opponent unfairly. An error should be corrected without insult.",
+    "The law can be asked about race. His first public debate, in 1729, was about the rights of Africans in Europe. The text has not come down to us, but the title shows what questions he thought a jurist should put.",
+    "A life can refute a theory. While European writers were beginning to rank peoples by their supposed intelligence, he was lecturing in Latin at German universities. Amo signed himself ‘the African’, and did not hide where he came from."
+  ],
+  "biography": [
+    "Amo was born about 1703 at Axim, on the coast of what is now Ghana. In 1707 a man named Bodel, who had served the Dutch West India Company as a sergeant, took him to Europe. It is not known whether he had been sold, stolen or sent. He came to the court of the dukes of Brunswick-Wolfenbüttel, who had him baptised and gave him their names, Anton and Wilhelm. African children were kept at many German courts as living ornaments. This court did something less usual, and paid for a complete education.",
+    "In 1727 he entered the University of Halle, one of the centres of the German Enlightenment, and studied philosophy and law. In November 1729 he defended a dissertation On the Rights of Moors in Europe. No copy is known, and it may never have been printed. In 1730 he moved to Wittenberg. There, in 1734, he defended the work for which he is remembered, a Latin dissertation on the ‘apatheia’, the absence of feeling, of the human mind. The rector of the university praised it in public and recalled the great African writers of antiquity, such as Augustine and Tertullian.",
+    "The dissertation takes up a problem left by Descartes. If the mind is not a body, how can a wound hurt it? Amo’s answer is that it does not. Sensing means receiving an impression from outside, and the mind, being pure activity without parts, cannot receive one. Sensation belongs to the body, more exactly to the living and organic body. The mind uses the body as a tool and a means. It understands sensations which have arisen there, and it employs them for its own purposes, but it does not undergo them.",
+    "He supports this from Aristotle, from the Bible and from medical books, and quotes Descartes against himself. Later readers have found weak places. In a short text added for debate Amo says that thinking takes place through concepts and sensations, and he cites the old rule that nothing is in the intellect which was not first in the senses. It is hard to see how this fits a mind that never senses. He seems to have been looking for a middle way between two parties of his time. One explained life mechanically, and the other gave the soul control over every process in the body.",
+    "He then returned to Halle as a lecturer. In 1738 he published a longer book, a treatise On the Art of Philosophising Soberly and Accurately. It begins with what knowledge and philosophy are, and goes on to logic, to the forms of error and to the rules for reading and debating fairly. In 1739 he moved to Jena and asked for permission to teach. In a petition he admitted that he was short of money. In May 1740 he wrote a line from Epictetus in a student’s album: whoever adapts to necessity is wise and knows something of the divine. After this there is no trace of him for several years.",
+    "His patrons were dead, and a scholar without private means had few chances. What part hostility to his origin played cannot be proved, but a former fellow student did publish two mocking poems about his supposed love for a German woman. In December 1746 the Dutch West India Company granted him a free passage to the Gold Coast. He travelled home on a ship of the company that had brought him away.",
+    "A Dutch ship’s doctor, David Henri Gallandat, visited him at Axim a few years later. He found a man of about fifty who spoke Hebrew, Greek, Latin, French, German and Dutch, and who was respected by his neighbours as a sage and soothsayer. His father and a sister were living further inland. A brother was a slave in Suriname. Later Amo moved to Fort San Sebastian at Shama, a post of the Dutch company, and he died there. The usual date is about 1759, but there is no certain record.",
+    "He was then mostly forgotten. The Abbé Grégoire named him in 1808 in a book on the achievements of Black writers. In the twentieth century Kwame Nkrumah, who came from the same region, took an interest in him as a philosopher from Ghana, and the historian Burchard Brentjes collected the documents in Halle. Paulin Hountondji wrote a careful essay on him, and warned that Amo’s arguments belong to a German debate and were not a hidden African philosophy. A street in the centre of Berlin that had an insulting name for more than three centuries has been renamed after him."
+  ],
+  "importantWorks": [
+    {
+      "title": "On the Rights of Moors in Europe",
+      "year": 1729,
+      "synopsis": "His first public disputation, held in the law faculty at Halle. The text is lost and was perhaps never printed. A newspaper of the time reported on it."
+    },
+    {
+      "title": "On the Impassivity of the Human Mind",
+      "year": 1734,
+      "synopsis": "Latin dissertation defended at Wittenberg. It argues that sensation and the ability to sense are absent from the mind and present in the living body, against Descartes and others who let the mind suffer with the body."
+    },
+    {
+      "title": "Treatise on the Art of Philosophising Soberly and Accurately",
+      "year": 1738,
+      "synopsis": "His longest book, based on his lectures at Halle. It defines philosophy and its parts, explains the working of the intellect, and gives rules for clear definition, for interpretation and for honest debate."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His journey to Europe, his studies, his petitions and his return",
+      "citation": "Stefanie Bognitz, ‘Anton Wilhelm Amo: A Biography In-Between Worlds’, Janus Unbound 4.1 (2024), pp. 65–76",
+      "url": "https://intersectionalities.mun.ca/index.php/JU/article/download/2842/2318/10313"
+    },
+    {
+      "supports": "The opening quotation, from a student’s album of 1740",
+      "citation": "Stefanie Bognitz, ‘Anton Wilhelm Amo: A Biography In-Between Worlds’, Janus Unbound 4.1 (2024)",
+      "url": "https://intersectionalities.mun.ca/index.php/JU/article/download/2842/2318/10313"
+    },
+    {
+      "supports": "Philosophy as a habit of intellect and will",
+      "citation": "Tractatus (1738), quoted by Stefanie Bognitz in Janus Unbound 4.1 (2024)",
+      "url": "https://intersectionalities.mun.ca/index.php/JU/article/download/2842/2318/10313"
+    },
+    {
+      "supports": "Why the mind does not feel, and the difficulties of the argument",
+      "citation": "Michaela Ott, ‘Zwischen Aristoteles »Peri psyches« und Kants Weiterführung des Apatheia-Gedankens’, in Auf den Spuren von Anton Wilhelm Amo (2021), pp. 43–49",
+      "url": "https://library.oapen.org/handle/20.500.12657/51228"
+    },
+    {
+      "supports": "The lost disputation of 1729",
+      "citation": "Auf den Spuren von Anton Wilhelm Amo: Philosophie und der Ruf nach Interkulturalität (2021), introduction",
+      "url": "https://library.oapen.org/handle/20.500.12657/51228"
+    }
+  ]
+}

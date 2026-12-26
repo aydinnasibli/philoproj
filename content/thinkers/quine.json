@@ -22,6 +22,12 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "kripke",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Quine held that talk of what a thing is necessarily, apart from how it is described, makes no sense. Kripke’s semantics and his examples made such talk respectable again."
+    },
+    {
       "thinker": "kuhn",
       "strength": "medium",
       "note": "Kuhn and Quine were both members of the Society of Fellows at Harvard. Kuhn compared his idea that rival theories cannot be fully put into each other’s terms with Quine’s doubts about translation, though the two ideas turned out to be different."

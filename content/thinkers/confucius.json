@@ -27,6 +27,11 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "jeong-yakyong",
+      "strength": "strong",
+      "note": "Jeong wrote a long commentary on the Analects. He wanted to get behind a thousand years of interpretation to what Confucius had taught about conduct between people."
+    },
+    {
       "thinker": "leibniz",
       "strength": "medium",
       "note": "Reports by Jesuit missionaries made Confucius known in Europe, and Leibniz saw in him a wise man of the Enlightenment."
@@ -61,6 +66,12 @@
       "thinker": "zhu-xi",
       "strength": "strong",
       "note": "Zhu Xi made the Analects one of the Four Books on which students in China, Korea and Japan were later examined. He wanted to bring back Confucius’s own concern with improving one’s character, in place of study for the sake of a career."
+    },
+    {
+      "thinker": "kukai",
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Kukai was educated in the Confucian classics. In his first book he lets a Confucian, a Daoist and a Buddhist speak in turn, and gives the Buddhist the last word."
     }
   ],
   "keyTakeaways": [

@@ -1,0 +1,117 @@
+{
+  "slug": "buber",
+  "name": "Martin Buber",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1878,
+  "deathYear": 1965,
+  "otherNames": [
+    "Mordechai Martin Buber"
+  ],
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "I have no doctrine, but I conduct a conversation.",
+  "shortSummary": "Martin Buber was a Jewish philosopher from Vienna who taught in Frankfurt and Jerusalem. In I and Thou he distinguished two ways of facing the world: we can use and describe what we meet, or we can address it as someone. He retold the stories of the Hasidim, translated the Bible, and defended a state shared by Jews and Arabs.",
+  "avatarUrl": "/media/portraits/buber-Fa05Fn1rrr4wmDlhWNbqvyrQu5L1zM.jpg",
+  "portraitCredit": {
+    "author": "Unknown, Central Zionist Archives",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Buber_portrait.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q84423",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Buber",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "levinas",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Levinas shared Buber’s starting point, the meeting with another person. He objected that the relation is not mutual: the other stands above me and makes a demand on me."
+    }
+  ],
+  "keyTakeaways": [
+    "There is no ‘I’ by itself. I am always the one who is facing something. How I face it decides what sort of ‘I’ I am at that moment, and there are two basic ways of doing it.",
+    "In the first way, I-It, I observe, use and classify. A doctor who reads a chart and a driver who asks for a ticket are doing this. It is needed for life. Buber says that whoever has only this is not fully human.",
+    "In the second way, I-Thou, I turn to the other with my whole being and am addressed in return. The other is then not a sum of qualities. Such meetings cannot be planned, and they do not last.",
+    "What matters happens between people. A conversation is not located in my head or in yours. Buber calls this region ‘the between’, and thinks that philosophy has overlooked it by starting with the single mind.",
+    "One can meet more than human beings in this way. A tree or an animal can stop being an object for a moment. So can a work of art. Through each of these meetings we catch sight of God, the Thou who can never become an It.",
+    "Religion is not a set of statements about God. A person can speak to God and be spoken to. As soon as God becomes a topic, an object with attributes, something has been lost.",
+    "A community is made from below. Buber distrusted the state and put his hope in small groups, cooperatives and neighbourhoods where people know one another. He called the state a necessary force which must not replace life together.",
+    "Two peoples can love the same land. Buber was a Zionist all his life and held that the test of Zionism was its treatment of the Arabs. He proposed one state with equal rights for both."
+  ],
+  "biography": [
+    "Martin Buber was born in Vienna in 1878. His parents separated when he was four, and he was sent to his grandparents in Lemberg, now Lviv in Ukraine. His grandfather Solomon was a well-known editor of old rabbinic texts, and his grandmother Adele loved languages. He later said that he learned early what a failed meeting is, when he understood that his mother would not come back. At fifteen he read Kant, who calmed his fear of infinite space and time, and at seventeen Nietzsche, who swept him away.",
+    "He studied in Vienna, Leipzig, Berlin and Zurich, and among his teachers were Georg Simmel and Wilhelm Dilthey. In Zurich he met Paula Winkler, a writer, who became his wife and helped with his early books. As a student he joined the Zionist movement, where he argued for a renewal of Jewish culture against those who thought only of diplomacy. Then he withdrew to study Hasidism, a movement of popular piety that had spread through the villages of eastern Europe in the eighteenth century. His retellings of its stories, from 1906 on, made him famous among readers of German.",
+    "I and Thou appeared in 1923. It is a short book, closer to poetry than to a treatise. Human beings, it says, speak two basic words. With ‘I-It’ we have experience of things; with ‘I-Thou’ we stand in relation. The two do not divide the world into persons and objects, since people can be treated as things and a tree can be met as a Thou. Every Thou must become an It again when the meeting is over. Only God cannot. Buber does not ask his readers to escape from the world of It. He asks them to notice how much of modern life leaves nothing else.",
+    "In Frankfurt he taught at the university and at the Free Jewish House of Learning, which his friend Franz Rosenzweig had founded. In 1925 the two men began a new German translation of the Hebrew Bible. They wanted readers to hear the breath and the repeated words of the original. When the Nazis came to power Buber lost his post, and he organised adult education for Jews who were being shut out of German schools. In 1938 he emigrated to Jerusalem and became professor of social philosophy there.",
+    "His politics followed from his philosophy. He supported Brit Shalom, a small group founded in 1925, and argued for decades for a common state of Jews and Arabs. After 1948 he accepted the state of Israel and asked it to allow refugees to return. From his friend Gustav Landauer, an anarchist who was murdered in Munich in 1919, he had learned to look for socialism in small communities. In Paths in Utopia he defended this tradition against Marx and Lenin. David Ben-Gurion respected him and did not follow his advice.",
+    "Buber also took part in the debate about existence. He admired Kierkegaard and criticised him. For Kierkegaard the single person stands before God alone, and other people are a distraction. Buber answered that nobody comes to God by walking around their neighbour. He made similar objections to Heidegger. In Eclipse of God, from 1952, he argues that modern philosophy has slowly turned God into an idea in the mind. The eclipse, he says, does not mean that the sun has gone out. Something has come between it and us.",
+    "There were serious critics from the beginning. Rosenzweig complained that Buber had made the I-It too weak an opponent, and had left no room for the good and ordinary world of things. Gershom Scholem, the great historian of Jewish mysticism, showed that the Hasidic tales had been selected and coloured, and that the theoretical books of the movement say something different. Emmanuel Levinas owed much to Buber, but thought that the other person stands above me and makes demands, and is not my partner in a balanced relation. Walter Kaufmann, who translated I and Thou, found its tone false. Recent writers add that Buber spoke about Arabs more often than with them.",
+    "He died in Jerusalem in 1965. University philosophers in the English-speaking world have mostly passed him by, while teachers, theologians, nurses and psychotherapists have read him with care. In 1957 he held a public conversation with the psychologist Carl Rogers about whether a therapist and a patient can meet as equals. Buber thought that they could not do so entirely. That answer is typical of him. He is often quoted as a prophet of togetherness, but he insisted on distance too: only someone who is really other can be met."
+  ],
+  "importantWorks": [
+    {
+      "title": "I and Thou",
+      "year": 1923,
+      "synopsis": "His main work. The first part sets out the two basic attitudes, I-It and I-Thou. The second describes how modern society lets the world of It grow. The third speaks of God as the eternal Thou who can be met through every other meeting."
+    },
+    {
+      "title": "The Tales of Rabbi Nachman",
+      "year": 1906,
+      "synopsis": "Free German versions of stories told by a Hasidic master. The book made him known and opened Hasidism to readers who knew nothing about it. In later collections he kept closer to the sources."
+    },
+    {
+      "title": "Between Man and Man",
+      "year": 1947,
+      "synopsis": "Essays from 1929 to 1939 which explain and develop I and Thou. They include Dialogue, a reply to Kierkegaard on the single person, a lecture on education, and a history of the question ‘What is man?’"
+    },
+    {
+      "title": "Paths in Utopia",
+      "year": 1947,
+      "synopsis": "A history of cooperative and libertarian socialism from the early utopians to the collective villages of Palestine. It argues that a free society must grow out of small communities and cannot be ordered by a state."
+    },
+    {
+      "title": "Eclipse of God",
+      "year": 1952,
+      "synopsis": "Lectures on religion and modern philosophy. Buber discusses Kant, Hegel, Nietzsche, Sartre, Heidegger and the psychology of Jung, and argues that they put an image of God in the place of a God who can be addressed."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His childhood, his teachers, and his move to Jerusalem",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "I-It and I-Thou",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "The opening quotation: a conversation, not a doctrine",
+      "citation": "Quoted by Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "Zionism, a shared state, and the politics of small communities",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "Buber and psychotherapy",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy, section 7",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "Rosenzweig, Scholem, Levinas, Kaufmann and later critics",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy, section 8",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "Who read him, and who did not",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy, section 9",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    }
+  ]
+}

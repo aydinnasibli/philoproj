@@ -32,7 +32,8 @@
   "influenced": [
     {
       "thinker": "dogen",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Dogen is said to have read Vasubandhu’s Treasury of Abhidharma as a child. It was a standard textbook of Buddhist thought, and Zen lists count Vasubandhu among the Indian ancestors of the school."
     },
     {
       "thinker": "fazang",
@@ -48,6 +49,11 @@
       "thinker": "dharmakirti",
       "strength": "weak",
       "note": "Dharmakirti repeated an argument of Vasubandhu’s that everything lasts only for a moment, and added a second argument of his own for the same conclusion."
+    },
+    {
+      "thinker": "shinran",
+      "strength": "medium",
+      "note": "A treatise on the Pure Land ascribed to Vasubandhu was one of Shinran’s main authorities. Shinran placed him among his seven teachers and took a syllable of his name into his own."
     }
   ],
   "keyTakeaways": [

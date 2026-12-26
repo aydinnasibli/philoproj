@@ -36,6 +36,11 @@
       "note": "Bergson argued that Kant treated time as an even medium like space, and so missed real duration, in which moments run into one another. That error, he held, led Kant to place freedom outside the world of time."
     },
     {
+      "thinker": "buber",
+      "strength": "medium",
+      "note": "Buber read Kant’s Prolegomena at fifteen and said that it freed him from his terror of infinite space and time. The four questions of Kant, ending with ‘What is man?’, later guided his study of the human being."
+    },
+    {
       "thinker": "carnap",
       "strength": "medium",
       "note": "Carnap’s early work on space kept Kant’s idea that experience presupposes a spatial form, but denied that this form is Euclidean. He argued that only much more general, topological features of space are presupposed."
@@ -44,6 +49,12 @@
       "thinker": "comte",
       "strength": "weak",
       "note": "Comte named Kant, alongside Hume, as a forerunner of his positive philosophy. He credited Kant with distinguishing the subjective from the objective side of all human ideas, and claimed that only positivism developed this fully."
+    },
+    {
+      "thinker": "deleuze",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Deleuze called his position transcendental empiricism. He kept Kant’s idea of a critique from within, and asked for the conditions of real experience and not only of possible experience."
     },
     {
       "thinker": "emerson",

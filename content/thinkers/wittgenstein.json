@@ -42,6 +42,12 @@
       "note": "Foot, introduced to Wittgenstein’s work by Anscombe, used his later method of studying how words work in practice. She argued that moral words answer to public standards, so no one can simply decide for themselves what counts as good."
     },
     {
+      "thinker": "kripke",
+      "strength": "strong",
+      "nature": "disputed",
+      "note": "Kripke’s book of 1982 finds a sceptical paradox about meaning in the Philosophical Investigations. Many experts deny that it is there. Kripke said that he was presenting the argument as it had struck him."
+    },
+    {
       "thinker": "kuhn",
       "strength": "weak",
       "note": "Kuhn came to Wittgenstein’s work through Stanley Cavell at Berkeley. The later Wittgenstein was one source of Kuhn’s view that a word’s meaning depends on its links with others, and so of his claim that rival theories may not share a common language."

@@ -30,6 +30,12 @@
       "note": "Adorno wrote his postdoctoral thesis, published in 1933, on Kierkegaard. He argued against reading ‘existence’ as something purely individual: Kierkegaard’s inwardness, he claimed, carries the marks of its society, as his images of the bourgeois living room show."
     },
     {
+      "thinker": "buber",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Buber learned from Kierkegaard that faith is a relation and not a theory. He objected that Kierkegaard’s single person turns away from others in order to be alone with God."
+    },
+    {
       "thinker": "camus",
       "strength": "medium",
       "nature": "critic",

@@ -188,7 +188,7 @@ export default function WhereNext({ thinkers, opening }: { thinkers: ThreadThink
                   <Image
                     key={now.slug}
                     src={now.avatarUrl}
-                    alt={`Portrait of ${now.name}`}
+                    alt={now.name}
                     fill
                     sizes="384px"
                     className={`animate-fade-in object-cover object-[50%_20%] ${muted}`}

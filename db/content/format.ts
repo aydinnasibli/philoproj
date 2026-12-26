@@ -67,6 +67,8 @@ const portraitCredit = z.strictObject({
   licenseUrl: url.optional(),
   /** The file's page, e.g. on Wikimedia Commons. */
   source: url,
+  /** Only when the picture is not a portrait: what it shows, e.g. "Title page of his dissertation, 1734". */
+  shows: z.string().trim().min(1).max(200).optional(),
 });
 
 /** What a claim on the page rests on: list a source only when the claim was checked against it. */
@@ -80,6 +82,9 @@ export const sourceFile = z.strictObject({
   text: slug.optional(),
   chapter: z.number().int().min(1).optional(),
 });
+
+/** The same for a school or a path, whose claims rest on works published elsewhere rather than on one thinker's books. */
+const outsideSources = z.array(sourceFile.omit({ text: true, chapter: true })).max(20).optional();
 
 /** Which books to read first. The labels (start here, then, save for later) follow from the order. */
 export const startHereFile = z.strictObject({
@@ -152,6 +157,7 @@ export const schoolFile = z.strictObject({
   ledTo: z.array(slug),
   coreIdeas: z.array(z.string().trim().min(1).max(500)).max(30),
   description: paragraphs(20_000),
+  sources: outsideSources,
 });
 
 const stepBase = { title: z.string().trim().min(1).max(300), description: z.string().max(5000) };
@@ -171,6 +177,7 @@ export const pathFile = z.strictObject({
   estimatedMinutes: z.number().int().min(0).max(10_000),
   tags: z.array(z.string().trim().min(1).max(50)).max(20),
   steps: z.array(stepFile).max(100),
+  sources: outsideSources,
 });
 
 const line = (max: number) => z.string().trim().min(1).max(max);
@@ -280,6 +287,10 @@ function withoutEmpty<T extends { wikidataId?: string; wikipediaUrl?: string }>(
   ) as T;
 }
 
+const orderedSources = (sources: SchoolFile["sources"]) =>
+  // jsonb reorders keys, so rebuild them in a fixed order for pull → push to compare equal.
+  sources?.length ? { sources: sources.map((s) => ({ supports: s.supports, citation: s.citation, ...(s.url ? { url: s.url } : {}) })) } : {};
+
 export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Content[K][number] {
   if (kind === "thinkers") {
     const p = item as ThinkerFile;
@@ -298,6 +309,7 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
           license: p.portraitCredit.license,
           ...(p.portraitCredit.licenseUrl ? { licenseUrl: p.portraitCredit.licenseUrl } : {}),
           source: p.portraitCredit.source,
+          ...(p.portraitCredit.shows ? { shows: p.portraitCredit.shows } : {}),
         },
       }),
       importantWorks: p.importantWorks.map((w) => ({
@@ -332,7 +344,11 @@ export function canonical<K extends Kind>(kind: K, item: Content[K][number]): Co
   if (kind === "questions") return questionFile.parse(item) as Content[K][number];
   if (kind === "schools") {
     const s = item as SchoolFile;
-    return { ...withoutEmpty(s), ledTo: [...s.ledTo].sort() } satisfies SchoolFile as Content[K][number];
+    return { ...withoutEmpty(s), ledTo: [...s.ledTo].sort(), ...orderedSources(s.sources) } satisfies SchoolFile as Content[K][number];
+  }
+  if (kind === "paths") {
+    const p = item as PathFile;
+    return { ...p, ...orderedSources(p.sources) } satisfies PathFile as Content[K][number];
   }
   return item;
 }

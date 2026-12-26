@@ -76,5 +76,32 @@
       "title": "A field of its own",
       "description": "How the questions raised on this path became a branch of philosophy, with its own disputes about knowledge, justice, care and what gender is."
     }
+  ],
+  "sources": [
+    {
+      "supports": "Elisabeth of Bohemia’s question to Descartes",
+      "citation": "Lisa Shapiro, ‘Elisabeth, Princess of Bohemia’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+    },
+    {
+      "supports": "Conway’s book, published without her name",
+      "citation": "Sarah Hutton, ‘Lady Anne Conway’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conway/"
+    },
+    {
+      "supports": "Du Châtelet beyond Voltaire",
+      "citation": "Karen Detlefsen, ‘Émilie du Châtelet’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "supports": "Harriet Taylor Mill and the argument about her share",
+      "citation": "Dale E. Miller, ‘Harriet Taylor Mill’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/harriet-mill/"
+    },
+    {
+      "supports": "Wollstonecraft on what bad schooling does to women",
+      "citation": "Sylvana Tomaselli, ‘Mary Wollstonecraft’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    }
   ]
 }

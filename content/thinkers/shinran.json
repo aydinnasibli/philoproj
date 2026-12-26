@@ -1,0 +1,103 @@
+{
+  "slug": "shinran",
+  "name": "Shinran",
+  "status": "published",
+  "era": "medieval-japan",
+  "birthYear": 1173,
+  "deathYear": 1262,
+  "otherNames": [
+    "Shinran Shonin",
+    "Shinran Shōnin"
+  ],
+  "coreBranch": "Philosophy of Religion",
+  "hookQuote": "Even a good person is born in the Pure Land; how much more an evil one.",
+  "shortSummary": "Shinran was a Japanese Buddhist thinker who left the monastery, married, and taught among farmers and fishermen. He argued that people cannot free themselves by effort or virtue, and that awakening comes as a gift, through trust in Amida Buddha. The school that follows him, Jodo Shinshu, became one of the largest in Japan.",
+  "avatarUrl": "/media/portraits/shinran-J2TLF1BSfEbSan4tosqvh1su3NDf43.jpg",
+  "portraitCredit": {
+    "author": "Unknown (14th century)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinran_(Nara_National_Museum).jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q512934",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinran",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "kitaro-nishida",
+      "strength": "medium",
+      "note": "Nishida grew up near Shin Buddhism and wrote about Shinran. In his last essay he compared the self that gives itself up to God or Buddha with Shinran’s Other Power."
+    }
+  ],
+  "keyTakeaways": [
+    "Nobody can lift themselves out of selfishness by their own effort, because the effort is selfish too. Even the wish to be good is mixed with the wish to count as good. Shinran calls this way of living ‘self-power’, and he thought that it always fails.",
+    "What frees us comes from outside our own plans. He calls it ‘Other Power’: the working of Amida, the Buddha who vowed to bring all beings to awakening in his Pure Land. The right response is to stop calculating and to let it work.",
+    "Trust is not an achievement. Shinran’s word for it is shinjin. If trust were something we produced, it would be one more act of self-power. He therefore says that shinjin is Amida’s own mind, given to us.",
+    "The person who knows that they are bad is closer to freedom than the person who is proud of being good. This is the point of his most famous saying. The proud still rely on themselves; the others have nothing left to rely on.",
+    "Saying the Buddha’s name is not a way to earn merit. Buddhists before him repeated ‘Namu Amida Butsu’ thousands of times. For Shinran the words are the Buddha calling us, and our saying them is a way of giving thanks.",
+    "Awakening is settled now, not at the moment of death. Many people in his time feared that a bad last thought would ruin everything. Shinran taught that, once trust has arisen, a person’s future is decided, although they remain full of desire and anger.",
+    "Good acts still matter, but they come without calculation. When people stop trying to gain something by them, kindness can arise by itself. Shinran asked his followers to pity those who persecuted them and to wish for peace in the world.",
+    "A religious life does not require leaving ordinary life. He was a monk for twenty years, then a husband and father. He called himself neither a monk nor a layman, and taught people whose work, such as fishing and hunting, broke Buddhist rules every day."
+  ],
+  "biography": [
+    "Shinran was born near Kyoto in 1173, at a time of civil war and famine. He was ordained at the age of nine and spent twenty years on Mount Hiei, the great centre of Tendai Buddhism above the capital. The life there promised that study, meditation and strict discipline would lead to awakening. Shinran found that they did not change him. In 1201, aged twenty-nine, he left the mountain and began a retreat of a hundred days at the Rokkaku-do, a temple in Kyoto. Before it ended he went to hear Honen, an older monk who had also come down from Mount Hiei.",
+    "Honen had reduced Buddhist practice to one thing. Anyone could be born after death in the Pure Land, the realm of Amida Buddha, by trusting in Amida’s vow and saying his name: Namu Amida Butsu. Learning, wealth and moral record made no difference. The established temples saw this as an attack on Buddhism itself, and in 1207 they persuaded the court to ban the movement. Four of Honen’s followers were executed. Honen and Shinran were stripped of their priesthood and sent into exile in different provinces.",
+    "Shinran was sent to Echigo, on the cold coast of the Sea of Japan. There he lived with his wife, Eshin-ni, and they had children. From then on he described himself as neither monk nor layman. After about five years he was pardoned, but he did not return to Kyoto. He moved to the Kanto region in the east, taught there for some twenty years, and gathered a large following among ordinary country people. In this period he began his main work, usually called the Kyogyoshinsho, a collection of passages from Buddhist texts with his own comments.",
+    "His thought starts from a difficulty in Honen’s teaching. Honen asked for two things: that people say the name, and that they trust in the vow. His followers then argued over which matters more. If it is the saying, then the more one says it the better, and we are back to earning merit. If it is the trust, then one must somehow produce trust, and that is an effort too. Shinran’s answer is that neither comes from us. The trust that he calls shinjin is the mind of Amida, given to people who could never have made it. The words we say are Amida calling us.",
+    "This led him to a severe view of human beings and a generous view of their chances. When he looked at himself he saw a person full of desire and anger, whose good deeds were mixed with vanity. He thought that this was the human condition, and not his private failing. The saying about the good and the evil person comes from the Tannisho, a short book in which a disciple wrote down his teacher’s words. In it Shinran adds that he follows Honen without any guarantee. If Honen has deceived him and he falls into hell, he says, he will have no regrets, since no other practice was within his reach.",
+    "The teaching was easy to abuse. If evil people are saved, some said, then there is no reason to avoid evil. Shinran rejected this: one does not take poison because there is a medicine. In his letters he asks followers to say the name with the wish that there may be peace in the world, and to feel compassion for the landowners who were trying to suppress them. A different criticism came from Myoe, a monk of the Kegon school. He objected to Honen that Buddhism begins with the resolve to seek awakening for all beings, and that a teaching which sets this resolve aside is no longer Buddhism. Shinran replied that shinjin is that resolve, received instead of made.",
+    "In his early sixties he returned to Kyoto, where he lived simply, wrote hymns and commentaries, and answered letters from the east. His old age was troubled. He broke with his eldest son, Zenran, who had claimed to possess a secret teaching. Shinran died in his ninetieth year, at the end of 1262 by the Japanese calendar. His youngest daughter, Kakushin-ni, cared for his grave, and the memorial there grew into the Hongan-ji, the head temple of the school.",
+    "He never claimed to have founded a school; he believed that he was only repeating Honen. Modern philosophers have read him with new questions. Nishida Kitaro and Tanabe Hajime, of the Kyoto School, both drew on his idea of Other Power, and Tanabe made it the centre of a philosophy of repentance after the Second World War. Readers in the West often compare him with Luther, because both deny that good works can save. The comparison has limits. Amida is not a creator or a judge, and for Shinran the aim is to become a Buddha and to come back to help everyone else."
+  ],
+  "importantWorks": [
+    {
+      "title": "The True Teaching, Practice, and Realization of the Pure Land Way",
+      "year": 1224,
+      "synopsis": "Known as the Kyogyoshinsho. Shinran’s main work, begun in the Kanto region and revised for many years. It collects passages from sutras and from Indian, Chinese, Korean and Japanese teachers, and adds his own comments. Its aim is to show that practice and trust are both given by Amida. The date is the traditional one for the first draft."
+    },
+    {
+      "title": "Hymns of the Pure Land",
+      "year": 1248,
+      "synopsis": "Verses in Japanese, not in the Chinese of learned books, so that people could sing and remember them. They praise Amida and the line of teachers from India to Japan through whom, Shinran believed, the teaching had reached him."
+    },
+    {
+      "title": "A Record in Lament of Divergences",
+      "year": 1290,
+      "synopsis": "Known as the Tannisho. A short book by a disciple, probably Yuien, written some decades after Shinran’s death to correct misunderstandings. The first half records Shinran’s sayings, among them the one about the good and the evil person. It is the best place to start. The date is approximate.",
+      "url": "http://shinranworks.com/related-works-by-other-authors/a-record-in-lament-of-divergences/"
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life from ordination to exile, marriage and return to Kyoto",
+      "citation": "‘The Life of Shinran Shonin’, Higashi Honganji",
+      "url": "https://english.higashihonganji.or.jp/life"
+    },
+    {
+      "supports": "The opening quotation, and following Honen without regret",
+      "citation": "A Record in Lament of Divergences (Tannisho), sections 2 and 3, The Collected Works of Shinran",
+      "url": "http://shinranworks.com/related-works-by-other-authors/a-record-in-lament-of-divergences/"
+    },
+    {
+      "supports": "Self-power, Other Power, and the dispute over saying and trusting",
+      "citation": "Dennis Hirota, ‘Japanese Pure Land Philosophy’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
+    },
+    {
+      "supports": "Trust as Amida’s own mind, and the name as the Buddha’s call",
+      "citation": "Dennis Hirota, ‘Japanese Pure Land Philosophy’, Stanford Encyclopedia of Philosophy, section 4.3",
+      "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
+    },
+    {
+      "supports": "A future settled in the present, and kindness without calculation",
+      "citation": "Dennis Hirota, ‘Japanese Pure Land Philosophy’, Stanford Encyclopedia of Philosophy, section 4.4",
+      "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
+    },
+    {
+      "supports": "Myoe’s criticism of Honen, and the reply",
+      "citation": "Dennis Hirota, ‘Japanese Pure Land Philosophy’, Stanford Encyclopedia of Philosophy, section 4.2",
+      "url": "https://plato.stanford.edu/entries/japanese-pure-land/"
+    }
+  ]
+}

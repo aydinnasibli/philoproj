@@ -58,5 +58,27 @@
       "title": "The synthesis",
       "description": "Read Kant’s own page with one question in mind: if the mind shapes what we can know, what is left of the idea that knowledge should fit the world? Then see how he makes room for freedom and duty."
     }
+  ],
+  "sources": [
+    {
+      "supports": "What the two sides disagreed about",
+      "citation": "Peter Markie and M. Folescu, ‘Rationalism vs. Empiricism’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+    },
+    {
+      "supports": "Hume and Kant’s ‘dogmatic slumber’",
+      "citation": "Graciela De Pierris and Michael Friedman, ‘Kant and Hume on Causality’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+    },
+    {
+      "supports": "Why objects must conform to our knowledge; appearances and things in themselves",
+      "citation": "Michael Rohlf, ‘Immanuel Kant’, Stanford Encyclopedia of Philosophy, sections 2.1 and 2.2",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    },
+    {
+      "supports": "Reason’s two proofs about the beginning of the world",
+      "citation": "Michelle Grier, ‘Kant’s Critique of Metaphysics’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/kant-metaphysics/"
+    }
   ]
 }

@@ -112,6 +112,9 @@ export type FullPhilosopher = {
 /** What a claim on the thinker page rests on; `href` opens the place in the in-app reader. */
 export type ThinkerSource = { supports: string; citation: string; url: string; href: string };
 
+/** What a claim on a school or path page rests on. */
+export type PageSource = { supports: string; citation: string; url: string };
+
 /** A work on the thinker page, with where it can be read: in the app (`read`) or elsewhere (`url`). */
 export type ThinkerWork = {
   title: string;
@@ -193,6 +196,8 @@ export type LineageNode = PhilosopherNode & {
   birthYear: number;
   deathYear: number;
   circa: Circa;
+  /** The picture is a portrait, not a page of the thinker's book standing in for one. */
+  hasPortrait: boolean;
 };
 
 export type SchoolWithPhilosophers = {
@@ -216,6 +221,9 @@ export type SchoolWithPhilosophers = {
   influencedBy: { _id: string; title: string; slug: string }[];
   influencedTo: { _id: string; title: string; slug: string }[];
 };
+
+/** A school on its own page. The map and lineage load every school at once, so sources stay out of that shape. */
+export type FullSchool = SchoolWithPhilosophers & { sources: PageSource[] };
 
 export type SchoolMember = {
   _id: string;
@@ -263,6 +271,7 @@ export type LearningPathListItem = {
 };
 
 export type LearningPathFull = LearningPathListItem & {
+  sources: PageSource[];
   steps: LearningPathStep[];
 };
 

@@ -77,5 +77,37 @@
       "title": "Who was left out?",
       "description": "Dussel dates the beginning of modern Europe to 1492. The confident European ‘I think’, he says, was preceded by an ‘I conquer’. Ethics should start with those whom a system makes its victims."
     }
+  ],
+  "sources": [
+    {
+      "supports": "Mariátegui’s Marxism in Peru",
+      "citation": "Jorge Gracia and Manuel Vargas, ‘Latin American Philosophy’, Stanford Encyclopedia of Philosophy, section 2.3",
+      "url": "https://plato.stanford.edu/entries/latin-american-philosophy/"
+    },
+    {
+      "supports": "Fanon on colonialism and what it does to the mind",
+      "citation": "John Drabinski, ‘Frantz Fanon’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/"
+    },
+    {
+      "supports": "Wiredu: freeing African thought from borrowed concepts",
+      "citation": "Sanya Osha, ‘Wiredu, Kwasi’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/wiredu/"
+    },
+    {
+      "supports": "The philosophy of liberation",
+      "citation": "Eduardo Mendieta, ‘Philosophy of Liberation’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberation/"
+    },
+    {
+      "supports": "The Poona Pact, the cancelled lecture and Annihilation of Caste",
+      "citation": "Frances W. Pritchett (Columbia University), ‘Dr. B. R. Ambedkar: timeline, 1930s’",
+      "url": "https://franpritchett.com/00ambedkar/timeline/1930s.html"
+    },
+    {
+      "supports": "Caste divides the labourers, one above the other",
+      "citation": "Annihilation of Caste (1936), section 4",
+      "url": "https://archive.org/details/annihilation-of-caste-with-a-reply-to-mahatma-gandhi"
+    }
   ]
 }

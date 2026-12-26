@@ -1,0 +1,114 @@
+{
+  "slug": "frederick-douglass",
+  "name": "Frederick Douglass",
+  "status": "published",
+  "era": "modern",
+  "birthYear": 1818,
+  "deathYear": 1895,
+  "circa": "birth",
+  "otherNames": [
+    "Frederick Augustus Washington Bailey"
+  ],
+  "coreBranch": "Political Philosophy",
+  "hookQuote": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+  "shortSummary": "Frederick Douglass escaped from slavery at twenty and became the most famous Black American of his century. In speeches, newspapers and three autobiographies he argued that slavery breaks a moral law that everyone knows, that rights must be claimed and defended, and that America could be a nation of all peoples.",
+  "avatarUrl": "/media/portraits/frederick-douglass-j5NQufIuK0hV2wfGPTBQipae0ZVmuc.jpg",
+  "portraitCredit": {
+    "author": "George Kendall Warren",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q215562",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+  "taught": [],
+  "influenced": [
+    {
+      "thinker": "du-bois",
+      "strength": "strong",
+      "note": "Du Bois saw himself as heir to Douglass. In The Souls of Black Folk he sets Douglass’s demand for full political and social equality against Booker T. Washington’s policy of accommodation."
+    }
+  ],
+  "keyTakeaways": [
+    "Slaves are made, not born. It takes work to turn a person into property: separation from family, hunger, fear and forbidden books. What was made by human beings can be undone by them.",
+    "To forbid reading is to admit that the reader is a person. When his master said that learning would make him unfit to be a slave, young Douglass understood where the road to freedom began.",
+    "No argument is needed to prove that a slave is human. The laws of the South punished slaves for crimes, and nobody makes laws for cattle. The slaveholders had conceded the point themselves.",
+    "Dignity sometimes has to be defended. At sixteen he fought back against a man who was paid to break slaves, and was never whipped again. He thought that a person who cannot resist at all is pitied, and not respected.",
+    "Free speech protects the listener too. When a mob broke up a meeting in Boston, he said that silencing a speaker is a double wrong. It robs one person of the right to speak and all the others of the right to hear.",
+    "Use a nation’s principles against its practice. In 1852 he asked what the Fourth of July could mean to a slave. He called the celebration a fraud and the principles of the Declaration of Independence true, and demanded that they be applied.",
+    "There is one human family. Scientists of his day claimed that the races had been created separately. Douglass answered that this served those who paid for it, and that rights belong to people as human beings.",
+    "A country can be made of many peoples. In 1869 he defended Chinese immigration and described the United States as a ‘composite nation’. The right to move and to settle, he said, does not belong to one race."
+  ],
+  "biography": [
+    "Frederick Bailey was born into slavery on the Eastern Shore of Maryland, probably in February 1818. He never knew the exact date, and in his first book he counts this among the injuries of slavery. His mother was sent to work on another farm and died when he was small. His father was said to be white. At about eight he was sent to Baltimore. His new mistress began to teach him the alphabet until her husband stopped her. After that he learned from white boys in the street, whom he paid with bread. With his first money he bought The Columbian Orator, a schoolbook of speeches, and read a dialogue in it between a master and a slave who wins the argument.",
+    "At sixteen he was hired out for a year to Edward Covey, a farmer who had a name for breaking difficult slaves. For six months Covey whipped him almost every week. Then one day Douglass seized him, and they fought for nearly two hours. Covey never touched him again. He called this the turning point of his life as a slave. In September 1838, with money from Anna Murray, a free Black woman, he took a train north dressed as a sailor. They married in New York and settled in New Bedford, where he took the name Douglass.",
+    "In 1841 he spoke at an anti-slavery meeting, and the followers of William Lloyd Garrison hired him as a lecturer. He was so good that some people doubted that he had ever been a slave. His answer was the Narrative of 1845, with real names and places. The book made him famous and put him in danger, since he could be captured, and he went to Britain and Ireland for almost two years. Friends there bought his freedom. Back in America he moved to Rochester, started his own newspaper, The North Star, and helped fugitives on their way to Canada.",
+    "His basic argument comes from natural law. There is a moral order that human reason can recognise, and by it every person owns themselves. Slavery is therefore a crime, whatever a government says. For years he shared Garrison’s opinion that the Constitution protected slavery and that honest people should have nothing to do with it. In 1851 he changed his mind in public. He now read the Constitution in the light of its stated purposes, justice and liberty, and concluded that it could be used against slavery. Garrison never forgave him. The change made political action possible, and in his view also the use of force against people who hunted slaves.",
+    "The second autobiography, My Bondage and My Freedom, tells the fight with Covey again and draws a lesson from it. Human beings are made in such a way, he writes, that they cannot honour a helpless person, although they can pity one. Philosophers have compared this with Hegel’s struggle between master and slave. It has also been questioned. If dignity depends on resistance, what about those who had no chance to resist? And why does he speak of becoming a ‘man’ when enslaved women resisted as well? His own books contain examples of such women.",
+    "During the Civil War he urged Lincoln to free the slaves and to let them fight, and two of his sons served in the army. After it he argued that freedom without the vote is empty. He had supported votes for women since the first convention at Seneca Falls in 1848. But in 1869, when Congress offered the vote to Black men only, he accepted the offer as a matter of life and death. Elizabeth Cady Stanton and Susan B. Anthony opposed it, and an old alliance broke. He went back to working for women’s suffrage as soon as the amendment had passed.",
+    "He refused to give up on America. Some Black leaders proposed emigration to Africa or the Caribbean, and he opposed them for most of his life. He expected that the races would mix in the end and that colour would stop mattering. When his second wife, Helen Pitts, turned out to be white, there were complaints from both sides. Later critics have found his hope too large and his trust in hard work and self-help too simple for people who were being robbed and murdered. In his last great speech, on lynching, he was himself much darker.",
+    "He held several federal offices, among them that of minister to Haiti, and died in Washington on 20 February 1895 after attending a meeting for women’s rights. Booker T. Washington and W. E. B. Du Bois, who disagreed about almost everything, both claimed him as their forerunner. Du Bois praised him for demanding full equality, and Washington for practical self-help. Political philosophers now read him for his theory of freedom. He had learned what domination is from the inside, and he thought that this gave him something to say about the principles that everyone else was celebrating."
+  ],
+  "importantWorks": [
+    {
+      "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+      "year": 1845,
+      "synopsis": "His first and shortest autobiography, written to prove that he had really been a slave. It describes his childhood, how he learned to read, the fight with Covey and his arrival in the North. It keeps silent about how he escaped, to protect others.",
+      "url": "https://www.gutenberg.org/ebooks/23"
+    },
+    {
+      "title": "What to the Slave Is the Fourth of July?",
+      "year": 1852,
+      "synopsis": "A speech given in Rochester on 5 July 1852. It praises the founders, then turns on the audience and asks what the holiday can mean to people who are bought and sold. It ends by claiming the Constitution for the side of liberty."
+    },
+    {
+      "title": "My Bondage and My Freedom",
+      "year": 1855,
+      "synopsis": "The second autobiography, longer and more reflective. It analyses how slavery deforms masters as well as slaves, retells the fight with Covey as a lesson about dignity, and describes racism in the North.",
+      "url": "https://www.gutenberg.org/ebooks/202"
+    },
+    {
+      "title": "Our Composite Nationality",
+      "year": 1869,
+      "synopsis": "A speech in defence of Chinese immigration. It argues that migration is a human right, that no race owns America, and that a country grows stronger through its variety."
+    },
+    {
+      "title": "Life and Times of Frederick Douglass",
+      "year": 1881,
+      "synopsis": "The third autobiography, enlarged in 1892. It covers the Civil War, his meetings with Lincoln and his years in public office, and tells for the first time how he escaped."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, offices and dates",
+      "citation": "‘Frederick Douglass’, Frederick Douglass National Historic Site, U.S. National Park Service",
+      "url": "https://www.nps.gov/frdo/learn/historyculture/frederickdouglass.htm"
+    },
+    {
+      "supports": "The opening quotation, the fight with Covey, and bread for reading lessons",
+      "citation": "Narrative of the Life of Frederick Douglass (1845), chapters 7 and 10",
+      "url": "https://www.gutenberg.org/ebooks/23"
+    },
+    {
+      "supports": "Slavery as a breach of natural law",
+      "citation": "Ronald Sundstrom, ‘Frederick Douglass’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/frederick-douglass/"
+    },
+    {
+      "supports": "The break with Garrison over the Constitution",
+      "citation": "Ronald Sundstrom, ‘Frederick Douglass’, Stanford Encyclopedia of Philosophy, section 4",
+      "url": "https://plato.stanford.edu/entries/frederick-douglass/"
+    },
+    {
+      "supports": "Dignity and resistance: the second account of the fight",
+      "citation": "Ronald Sundstrom, ‘Frederick Douglass’, Stanford Encyclopedia of Philosophy, section 5 and 6",
+      "url": "https://plato.stanford.edu/entries/frederick-douglass/"
+    },
+    {
+      "supports": "Free speech, one human family, and the composite nation",
+      "citation": "Ronald Sundstrom, ‘Frederick Douglass’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frederick-douglass/"
+    }
+  ]
+}

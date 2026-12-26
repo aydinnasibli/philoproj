@@ -41,6 +41,10 @@
     {
       "thinker": "harriet-taylor-mill",
       "key": false
+    },
+    {
+      "thinker": "frederick-douglass",
+      "key": false
     }
   ],
   "ledTo": [],
@@ -71,5 +75,22 @@
     "Conservatives such as Edmund Burke objected that abstract rights cut people loose from the customs that hold a society together. Marx argued that equal rights under the law hide the power of owners over workers. Communitarians say that liberals imagine a self without family, history or community. Feminists point to unfreedom in the home, which liberals long treated as private. Critics of empire note that several great liberals defended colonial rule. Mill, who worked for the East India Company, wrote in On Liberty itself that despotism is a legitimate way to govern \"barbarians\" if the aim is their improvement.",
     "Many of these criticisms have been made in the name of freedom and equality themselves, which is one reason the tradition keeps changing.",
     "A good place to start is On Liberty, which is short and written for everyone."
+  ],
+  "sources": [
+    {
+      "supports": "Limits on freedom need a justification; old and new liberals on property and freedom; Berlin’s two concepts of liberty; Rawls on inequality and the least well-off",
+      "citation": "Shane D. Courtland, Gerald Gaus and David Schmidtz, ‘Liberalism’, Stanford Encyclopedia of Philosophy, sections 1.1, 1.2, 2.1 and 2.3",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "supports": "Mill on ‘barbarians’ and despotism",
+      "citation": "Shane D. Courtland, Gerald Gaus and David Schmidtz, ‘Liberalism’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "supports": "Locke: belief cannot be forced",
+      "citation": "Alex Tuckness, ‘Locke’s Political Philosophy’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    }
   ]
 }

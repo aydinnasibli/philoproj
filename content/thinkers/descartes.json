@@ -30,6 +30,12 @@
       "note": "Conway learned philosophy through Descartes’s system, taught to her in letters by Henry More. She came to reject its division of mind from body, arguing in her Principles against dualism, though she still admired Descartes’s physics."
     },
     {
+      "thinker": "anton-wilhelm-amo",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Amo accepted that mind and body are different and used this against Descartes. A mind without parts cannot be acted on, so it cannot suffer from what happens to the body, as Descartes had allowed."
+    },
+    {
       "thinker": "berkeley",
       "strength": "medium",
       "note": "Berkeley worked out his immaterialism while criticising Descartes and others. He took from them the view that what we perceive directly are ideas, then argued that this leaves no reason to believe in a material world behind the ideas."
@@ -74,6 +80,12 @@
       "thinker": "pascal",
       "strength": "medium",
       "note": "Pascal met Descartes in 1647 and disagreed with him over whether a vacuum can exist. In the Pensées he called him ‘useless and uncertain’, and complained that his system needed God only to set the world moving."
+    },
+    {
+      "thinker": "ricoeur",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Against Descartes’s certainty of the ‘I think’ Ricoeur set a wounded self, which has to find out who it is through signs, stories and other people."
     },
     {
       "thinker": "sartre",

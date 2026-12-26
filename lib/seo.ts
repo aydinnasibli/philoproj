@@ -126,3 +126,7 @@ export const sameAs = (e: { wikidataId: string; wikipediaUrl: string }) => {
   const links = [e.wikidataId && `https://www.wikidata.org/wiki/${e.wikidataId}`, e.wikipediaUrl].filter(Boolean);
   return links.length ? { sameAs: links } : {};
 };
+
+/** The works a page's claims rest on, for its structured data. */
+export const citations = (sources: { citation: string; url: string }[]) =>
+  sources.map((s) => ({ "@type": "CreativeWork", name: s.citation, ...(s.url && { url: s.url }) }));

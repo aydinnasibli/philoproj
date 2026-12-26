@@ -13,6 +13,10 @@
     {
       "thinker": "akshapada-gautama",
       "key": true
+    },
+    {
+      "thinker": "gangesha",
+      "key": true
     }
   ],
   "ledTo": [],
@@ -51,5 +55,12 @@
     "## What remains influential or disputed",
     "Modern philosophers have returned to Nyaya for its treatment of testimony, its answer to scepticism and its trust in ordinary perception. Comparisons with Aristotle are debated, since the five-step argument is built around evidence and an audience and not around form alone. Its proofs of an eternal self and a divine maker have fewer defenders today, though both are still argued over in Indian philosophy.",
     "A good place to start reading is The Nyaya-sutra: Selections with Early Commentaries, translated by Matthew Dasti and Stephen Phillips, which arranges the text by topic and explains each argument."
+  ],
+  "sources": [
+    {
+      "supports": "What the name means; smoke, fire and the kitchen hearth; the world as an effect that needs a maker; substances: atoms, selves and God; Gangesha’s Jewel",
+      "citation": "Matthew R. Dasti, ‘Nyaya’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/nyaya/"
+    }
   ]
 }

@@ -144,7 +144,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
       </div>
 
       <div className="mn-hero">
-        <Portrait thinker={t} frame="pic" sizes="(min-width: 901px) 34vw, 300px" alt={t ? `Portrait of ${t.name}` : ""} />
+        <Portrait thinker={t} frame="pic" sizes="(min-width: 901px) 34vw, 300px" alt={t ? t.name : ""} />
         <div>
           <div className="cz">{t ? `A note on ${t.name} · ${t.years}` : "A loose leaf"}</div>
           {t?.quote ? (

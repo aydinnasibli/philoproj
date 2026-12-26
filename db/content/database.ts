@@ -116,6 +116,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
           ledTo: schoolLinks.filter((l) => l.sourceId === s.id).map((l) => schoolSlug.get(l.targetId)!),
           coreIdeas: s.coreIdeas,
           description: toParagraphs(s.description),
+          ...(s.sources.length > 0 && { sources: s.sources }),
         }) as SchoolFile,
     ),
     paths: paths.sort(bySlug).map((p) => ({
@@ -134,6 +135,7 @@ export async function snapshot(db: Db): Promise<Snapshot> {
           if (s.type === "school") return { type: "school", school: schoolSlug.get(s.schoolId ?? "") ?? "", ...base };
           return { type: "reading", ...base, content: toParagraphs(s.readingContent) };
         }),
+      ...(p.sources.length > 0 && { sources: p.sources }),
     })),
     questions: questions
       .sort(bySlug)
@@ -258,6 +260,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       networkX: s.networkX,
       networkY: s.networkY,
       description: fromParagraphs(s.description),
+      sources: s.sources ?? [],
       coreIdeas: s.coreIdeas,
       wikidataId: s.wikidataId ?? "",
       wikipediaUrl: s.wikipediaUrl ?? "",
@@ -287,6 +290,7 @@ export async function apply(db: Db, files: Content, snap: Snapshot, d: Diff, { p
       difficulty: p.difficulty,
       estimatedMinutes: p.estimatedMinutes,
       tags: p.tags,
+      sources: p.sources ?? [],
     };
     rows.push(db.insert(t.learningPaths).values({ id: pathId, ...row }).onConflictDoUpdate({ target: t.learningPaths.id, set: row }));
     // A step keeps its id while it stays at the same place in the path, so readers keep their progress.

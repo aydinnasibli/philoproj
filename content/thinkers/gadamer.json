@@ -20,7 +20,13 @@
   "wikidataId": "Q76356",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hans-Georg_Gadamer",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "ricoeur",
+      "strength": "medium",
+      "note": "Ricoeur agreed with Gadamer that to interpret is to make a text one’s own. He gave more room than Gadamer to criticism and to methods of explanation."
+    }
+  ],
   "keyTakeaways": [
     "Understanding is not a technique applied to texts from outside but the basic way human beings exist, always within history and tradition. Gadamer’s philosophical hermeneutics asks what happens whenever anyone understands anything, not how to secure correct interpretations.",
     "Prejudices, in the literal sense of pre-judgements, are conditions of understanding rather than obstacles to it. The Enlightenment’s ‘prejudice against prejudice’ hid the fact that we can only understand from inherited expectations, which the text then tests and corrects.",

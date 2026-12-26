@@ -14,7 +14,14 @@
   "wikidataId": "Q570103",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kwasi_Wiredu",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "odera-oruka",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "The two argued about truth. Wiredu had said that to be true is to be opined from some point of view. Oruka objected that truth would then depend on what people think."
+    }
+  ],
   "keyTakeaways": [
     "Colonialism leaves concepts behind as well as borders. People who learn philosophy in English or French may take over ideas about mind, truth or God without noticing. Wiredu calls the work of examining these inherited ideas ‘conceptual decolonisation’.",
     "A useful test is to restate a philosophical problem in one’s own language. If it still makes sense, it may be a problem for everybody. If it vanishes, it may have come from the grammar of a European language and not from the world.",

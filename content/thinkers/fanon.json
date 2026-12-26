@@ -19,7 +19,13 @@
   "wikidataId": "Q193670",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Frantz_Fanon",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "freire",
+      "strength": "medium",
+      "note": "Fanon showed how the colonised take over the colonist’s view of them. Freire made this into the idea that the oppressed carry the oppressor inside themselves."
+    }
+  ],
   "keyTakeaways": [
     "The inferiority felt by colonised Black people is not an individual neurosis but the product of a social and economic situation, which Fanon called the ‘epidermalisation’ of inferiority. Since its cause is social — a matter of ‘sociogeny’ — its cure must change society as well as the individual.",
     "A Black person in a white world is fixed from outside by the gaze of others before they can define themselves. Drawing on phenomenology, Fanon described how a child’s cry of ‘Look, a Negro!’ breaks up his sense of his own body and replaces it with a ‘racial epidermal schema’.",

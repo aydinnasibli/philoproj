@@ -43,7 +43,9 @@
     },
     {
       "thinker": "ibn-khaldun",
-      "strength": "medium"
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Ibn Khaldun knew the philosophers’ books on the perfect city, of which al-Farabi’s is the best known. He set them aside, because such a city exists only as a supposition, and studied how states really rise and fall."
     },
     {
       "thinker": "maimonides",
@@ -52,7 +54,8 @@
     },
     {
       "thinker": "mulla-sadra",
-      "strength": "medium"
+      "strength": "weak",
+      "note": "When Mulla Sadra writes about prophecy and the good ruler, at the end of The Origin and the Return, he follows al-Farabi’s picture of the virtuous city and its first head."
     },
     {
       "thinker": "ibn-tufayl",

@@ -37,6 +37,12 @@
       "note": "Early in 1922 Carnap read Russell’s Our Knowledge of the External World and found the method he needed: the concepts of science could be constructed by grouping experiences together, not reached by analysing them."
     },
     {
+      "thinker": "kripke",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Russell had said that ordinary names are descriptions in disguise. Kripke replied that Aristotle would still have been Aristotle if none of our descriptions had been true of him."
+    },
+    {
       "thinker": "moore",
       "strength": "weak",
       "note": "Moore took up Russell’s new logic but criticised its account of implication, which made it depend only on whether statements are true or false. He brought in the term ‘entailment’ for what holds when one statement really implies another."

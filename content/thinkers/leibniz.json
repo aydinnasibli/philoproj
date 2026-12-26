@@ -39,6 +39,11 @@
       "note": "Kant was trained in a philosophy descended from Leibniz and later made it a chief target. He charged Leibniz with treating appearances as things in themselves, and with using pure reason to claim knowledge of a world beyond experience."
     },
     {
+      "thinker": "kripke",
+      "strength": "weak",
+      "note": "The expression ‘possible world’ goes back to Leibniz. Kripke used it as a tool for logic, and warned against imagining such worlds as distant places."
+    },
+    {
       "thinker": "russell",
       "strength": "weak",
       "note": "Russell wrote a book on Leibniz in 1900 and saw modern mathematical logic as the fulfilment of his hopes. He also borrowed the picture of minds that each view the world from their own standpoint, to explain how private views make up one space."

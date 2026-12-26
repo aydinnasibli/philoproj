@@ -25,8 +25,15 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "jeong-yakyong",
+      "strength": "strong",
+      "nature": "critic",
+      "note": "Jeong rejected the centre of Zhu Xi’s system. Principle, he argued, has no awareness and no will, and so can neither rule the world nor tell us what to do."
+    },
+    {
       "thinker": "leibniz",
-      "strength": "weak"
+      "strength": "weak",
+      "note": "Leibniz knew Neo-Confucian ideas from reports by missionaries. In the last year of his life he wrote an essay arguing that the Chinese ‘li’, the principle at the centre of Zhu Xi’s system, can be understood as God."
     },
     {
       "thinker": "wang-yangming",

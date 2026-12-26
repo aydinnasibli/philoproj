@@ -75,7 +75,7 @@ export default async function HomePage() {
 
   // The mosaic: every thinker with a portrait.
   const thinkers = nodes
-    .filter((n) => n.avatarUrl)
+    .filter((n) => n.hasPortrait)
     .map((n) => ({ slug: n.slug, name: n.name, avatarUrl: n.avatarUrl, hookQuote: n.hookQuote }));
 
   const byId = new Map(nodes.map((n) => [n._id, n]));
@@ -102,7 +102,7 @@ export default async function HomePage() {
 
   // Today's thinker: someone with a portrait and a quote to show, with who shaped them and whom they shaped.
   const today = nodes
-    .filter((n) => n.avatarUrl && n.hookQuote.trim())
+    .filter((n) => n.hasPortrait && n.hookQuote.trim())
     .map((n) => ({
       slug: n.slug,
       name: n.name,

@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { LibraryBook, SchoolMember, SchoolWithPhilosophers, ThinkerIndexItem } from "@/lib/types";
+import type { FullSchool, LibraryBook, SchoolMember, ThinkerIndexItem } from "@/lib/types";
 import { lifeYears, muted } from "@/components/home/parts";
 import { plateOrder, type PlateSchool } from "@/components/schools/plates";
 import PlateStage from "@/components/schools/PlateStage";
+import SourceList from "@/components/SourceList";
 import { schoolBook, type Plate, type TextRun } from "@/lib/school-book";
 
 type Neighbour = { slug: string; title: string };
@@ -29,7 +30,7 @@ export default function SchoolDetail({
   prev,
   next,
 }: {
-  school: SchoolWithPhilosophers;
+  school: FullSchool;
   /** Every published thinker, so names in the guide can link to their pages. */
   thinkers: ThinkerIndexItem[];
   /** The books by this school's thinkers that can be read here. */
@@ -143,6 +144,13 @@ export default function SchoolDetail({
             <Kin label="Grew from" schools={parents} />
             <Kin label="Led to" schools={heirs} />
           </div>
+        </section>
+      )}
+
+      {school.sources.length > 0 && (
+        <section aria-labelledby="sources" className="page-container pt-[clamp(3.5rem,6vw,6rem)]">
+          <h2 id="sources" className={`${sectionTitle} mb-7`}>Sources</h2>
+          <SourceList sources={school.sources} />
         </section>
       )}
 

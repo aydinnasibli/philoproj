@@ -21,6 +21,11 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "deleuze",
+      "strength": "strong",
+      "note": "Deleuze took from Bergson the ideas of multiplicity and of the virtual, which is real without being actual. He said that he wanted to give modern science the metaphysics that Bergson had found missing."
+    },
+    {
       "thinker": "levinas",
       "strength": "medium",
       "nature": "critic",
@@ -36,6 +41,11 @@
       "thinker": "sartre",
       "strength": "weak",
       "note": "Sartre said that it was Bergson’s Time and Free Will, a book on consciousness and freedom, that drew him to philosophy."
+    },
+    {
+      "thinker": "senghor",
+      "strength": "strong",
+      "note": "Senghor dated a revolution in thought to 1889, the year of Bergson’s first book. From Bergson’s intuition he developed his idea of a reason that comes close to its object and takes part in it."
     },
     {
       "thinker": "whitehead",

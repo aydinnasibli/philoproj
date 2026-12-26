@@ -37,6 +37,12 @@
       "note": "In The Second Sex Beauvoir uses Hegel’s struggle of master and slave to explain how men make woman the ‘Other’. She adds a difference: women, unlike Hegel’s slave, cannot trace the origin of their condition or appeal to a shared history."
     },
     {
+      "thinker": "deleuze",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "For Deleuze Hegel was the best example of a philosophy that understands difference only as opposition and in the end returns everything to identity."
+    },
+    {
       "thinker": "derrida",
       "strength": "medium",
       "note": "Derrida studied Hegel with Jean Hyppolite and returned to him in Glas. He saw him in two ways: as the thinker who summed up a philosophy of full presence, and as the one who began to think difference that cannot be removed."
@@ -61,6 +67,11 @@
       "thinker": "foucault",
       "strength": "weak",
       "note": "Foucault came to Hegel through his teacher Jean Hyppolite. In The Order of Things he set Hegel’s view of history, as a return to our origin that makes us whole, against Nietzsche and Heidegger, who rejected any such fulfilment."
+    },
+    {
+      "thinker": "freire",
+      "strength": "medium",
+      "note": "Freire used Hegel’s master and slave to describe oppressor and oppressed. Each side is unfree, and the change has to come from the side that is dominated."
     },
     {
       "thinker": "gadamer",

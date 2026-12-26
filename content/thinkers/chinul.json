@@ -1,0 +1,100 @@
+{
+  "slug": "chinul",
+  "name": "Chinul",
+  "status": "published",
+  "era": "korea",
+  "birthYear": 1158,
+  "deathYear": 1210,
+  "otherNames": [
+    "Jinul",
+    "Pojo",
+    "Bojo Jinul",
+    "Moguja"
+  ],
+  "coreBranch": "Philosophy of Mind",
+  "hookQuote": "… a frozen pond is entirely water, but the sun’s heat is necessary to melt it.",
+  "shortSummary": "Chinul was a Korean monk who tried to end the quarrel between those who studied Buddhist texts and those who practised meditation. He taught that awakening is sudden, because our mind is already a Buddha’s mind, but that habits change slowly. The Chogye Order, the largest in Korean Buddhism today, honours him as one of its founders.",
+  "avatarUrl": "/media/portraits/chinul-A21SZTdz5JbVpWMeBMXFXFNlYiapnm.jpg",
+  "portraitCredit": {
+    "author": "Unknown (1780)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinul.jpg"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q704894",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinul",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "First see, then practise. Awakening means understanding at once that your own mind is no different from a Buddha’s. After that comes long, patient work, because old habits do not vanish when an insight arrives.",
+    "A frozen pond is water, but you cannot drink it or water a field with it. In the same way an ordinary person is already a Buddha, yet needs practice to become one in daily life. Insight without practice is only a promise.",
+    "Practice without insight goes wrong too. People who begin with rules and exercises, and do not know what their mind is, treat awakening as a distant prize. They press down their thoughts one after another and get tired.",
+    "Do not look for the mind outside the mind. Someone who has never seen their own eyes might think that they have none, and go looking for them. But whoever can see has eyes. What you use to search is what you are searching for.",
+    "Calm and clear attention belong together. Calm alone turns into dullness, and attention alone into restlessness. Chinul founded his community on the joint practice of the two, and thought that each corrects the other.",
+    "Books and silence teach the same thing. What the Buddha said is the teaching, and what the masters passed on in silence is Zen. A tradition that chooses one and despises the other has lost half of itself.",
+    "Texts can wake people up. Chinul had no famous teacher, and his three great insights came while he was reading. He used this experience to defend study against those who said that Zen has no need of words.",
+    "At some point explanation has to stop. In his last years he recommended meditating on a hwadu, a short puzzling phrase from an old Zen story. It leaves reasoning nothing to hold, and can remove even the pride of having understood."
+  ],
+  "biography": [
+    "Chinul was born in 1158 in a district west of Kaesong, the capital of the Koryo kingdom. His family name was Chong, and his father worked in the royal academy. He was a sickly child. When medicine failed, his father promised to give him to the Buddhist order if he recovered. He did, and he entered a temple as a small boy and took the first monastic vows at fifteen. Buddhism was the religion of the state, with rich monasteries and political power. It was also divided. The scholastic schools studied the sutras, the Zen schools meditated, and they had little respect for each other.",
+    "In 1182 he went to the capital to sit the state examinations for monks, and he passed. What he saw there disgusted him. The clergy, he thought, were chasing fame and profit. He and about ten other monks agreed to leave public life and form a community devoted to samadhi and prajna, meditative calm and insight. It took years before they could meet again and begin. Meanwhile he travelled, and lived in small temples in the south.",
+    "Three times in his life a book changed him. The first was the Platform Sutra, with the sayings of the Chinese Zen master Huineng, which he read soon after leaving the capital. The second was a Chinese commentary on the Flower Garland Sutra by Li Tongxuan. Chinul had spent years looking for a passage in the scriptures that agreed with Zen, and here he found it: ordinary people already have the wisdom of the Buddhas and do not notice it. He concluded that the words of the Buddha and the mind of the Zen masters could not contradict each other. The third was a collection of letters and talks by the Chinese master Dahui, read during a retreat on Mount Chiri in the last years of the century. Dahui taught a form of meditation in which one holds on to a hwadu, the key phrase of a puzzling Zen story, until all explaining stops.",
+    "His central teaching is called sudden awakening and gradual cultivation. He took the formula from the Chinese thinker Zongmi. Awakening is sudden, since there is nothing to add to the mind; one only has to recognise it. Chinul describes this mind as empty, calm and aware. The awareness that hears a crow or a magpie is not a thing one can point to, yet nobody can deny it. But a person who sees this in a moment has still spent a lifetime being angry, greedy and afraid. Those habits must be worn away slowly. A baby is born with all the organs of an adult and yet needs years to grow up.",
+    "Others in the Zen tradition thought that this gave away too much. If awakening is complete, they said, there should be nothing left to do. The question is still alive in Korea. In the twentieth century the monk Songchol attacked Chinul’s formula and defended sudden awakening with sudden cultivation, and the dispute divided Korean Buddhists. Chinul had foreseen the objection. He granted that a few people might finish everything at once, but thought that even they had practised in earlier lives.",
+    "The community began formally in 1190, when he published an appeal called Encouragement to Practice. It was open to anyone, monk or layperson and of whatever school, who wanted to practise seriously. It grew so large that it had to move. From 1200 it settled at a site in the south-west, where the buildings were completed in 1205. The king gave it a new name, and the mountain was called Chogye, after the place where Huineng had taught. The monastery, now Songgwang-sa, is still one of the most important in Korea.",
+    "He taught there until his death. In the third month of 1210, after a short illness, he had the drum beaten to call the monks together, put on his ceremonial robe, went up to his seat and invited questions. He answered them one after another. Then he struck the floor with his staff, said that everything was contained in this, and died sitting in his chair. His disciple Hyesim succeeded him, published his last writings, and gave the hwadu method the central place that it has kept in Korean Zen.",
+    "Chinul is often compared with Wonhyo, who five centuries earlier had tried to reconcile the disputes of Korean Buddhism. Both thought that schools quarrel because each takes a part for the whole. Chinul’s solution was the more practical one: a way of life in which reading, sitting and working had their place. Critics say that he forced together ideas that do not fit, since the hwadu is meant to destroy exactly the kind of understanding with which his path begins. He saw this tension and left it in place. Different people, he thought, need different doors."
+  ],
+  "importantWorks": [
+    {
+      "title": "Encouragement to Practice",
+      "year": 1190,
+      "synopsis": "The founding appeal of his community. In questions and answers it defends the joint practice of calm and insight against monks who relied on chanting, on ritual or on hope for a better rebirth. The image of the frozen pond appears here."
+    },
+    {
+      "title": "Secrets on Cultivating the Mind",
+      "year": 1205,
+      "synopsis": "A short dialogue that explains sudden awakening and gradual cultivation to beginners. A questioner asks why he cannot see his own Buddha-nature, and Chinul turns the question back on him. It is his most widely read work. The date is approximate."
+    },
+    {
+      "title": "Admonitions to Beginning Students",
+      "year": 1205,
+      "synopsis": "Rules for the daily life of his monastery: how to eat, speak, study and treat others. It is still given to people who enter Korean monasteries."
+    },
+    {
+      "title": "Excerpts from the Dharma Collection with Personal Notes",
+      "year": 1209,
+      "synopsis": "His longest and most mature book, written the year before he died. It comments on a work by Zongmi, compares the Zen schools, and ends by recommending meditation on the hwadu for those who are ready to go beyond explanations."
+    },
+    {
+      "title": "Resolving Doubts about Observing the Hwadu",
+      "year": 1215,
+      "synopsis": "Published by his disciple Hyesim after his death. It answers readers who feared that the hwadu contradicted the sutras, and explains the difference between words that can be explained and words that must be lived with."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His life, his community and the manner of his death",
+      "citation": "Robert E. Buswell, The Korean Approach to Zen: The Collected Works of Chinul (1983), pp. 20–33"
+    },
+    {
+      "supports": "The opening quotation: the frozen pond",
+      "citation": "Chinul, ‘Encouragement to Practice’, in Robert E. Buswell, The Collected Works of Chinul, p. 102"
+    },
+    {
+      "supports": "Looking for your own eyes",
+      "citation": "Chinul, ‘Secrets on Cultivating the Mind’, in Robert E. Buswell, The Collected Works of Chinul, p. 145"
+    },
+    {
+      "supports": "Sudden awakening, then gradual cultivation",
+      "citation": "Lucy Hyekyung Jee, ‘Korean Buddhism’, Stanford Encyclopedia of Philosophy, section 3.1.2",
+      "url": "https://plato.stanford.edu/entries/korean-buddhism/"
+    },
+    {
+      "supports": "Meditation on a hwadu, the live word",
+      "citation": "Lucy Hyekyung Jee, ‘Korean Buddhism’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/korean-buddhism/"
+    }
+  ]
+}

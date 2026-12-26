@@ -21,6 +21,12 @@
   "taught": [],
   "influenced": [
     {
+      "thinker": "abu-bakr-al-razi",
+      "strength": "weak",
+      "nature": "disputed",
+      "note": "Al-Razi weighs pleasures against the pains that they bring, and some scholars have called him an Epicurean. Others point out that he denies that pleasure is the good. A direct influence has not been shown."
+    },
+    {
       "thinker": "gassendi",
       "strength": "strong",
       "note": "Gassendi rebuilt his account of nature on Epicurus’ atoms and void and his ethics on Epicurus’ goal of tranquillity. He changed both to fit Christian belief: God creates the atoms, and human beings also have an immaterial soul."

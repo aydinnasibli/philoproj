@@ -53,6 +53,14 @@
     {
       "thinker": "ambedkar",
       "key": false
+    },
+    {
+      "thinker": "shinran",
+      "key": false
+    },
+    {
+      "thinker": "chinul",
+      "key": false
     }
   ],
   "ledTo": [
@@ -102,5 +110,22 @@
     "## Buddhism today",
     "Buddhism has several hundred million followers, mostly in Asia. In the West, Buddhist meditation inspired the secular mindfulness programmes developed from 1979 by Jon Kabat-Zinn, and philosophers and cognitive scientists take Buddhist accounts of the self seriously in debates about consciousness.",
     "Good places to start are the Dhammapada, which you can read in full in the library here, the Buddha's first sermon, Turning the Wheel of the Dharma, and, for the later philosophy, Nagarjuna's Fundamental Verses on the Middle Way."
+  ],
+  "sources": [
+    {
+      "supports": "The Buddha’s life and his Shakya family",
+      "citation": "Mark Siderits, ‘Buddha’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+      "supports": "The Eightfold Path; the five aggregates that make up a person; the chain of twelve links",
+      "citation": "Abraham Velez, ‘Buddha’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/buddha/"
+    },
+    {
+      "supports": "Theravada and where it is practised",
+      "citation": "Charles Goodman and Aaron Schultz, ‘Ethics in Indian Buddhism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
+    }
   ]
 }

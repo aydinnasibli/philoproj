@@ -25,6 +25,10 @@
     {
       "thinker": "walter-benjamin",
       "key": false
+    },
+    {
+      "thinker": "buber",
+      "key": true
     }
   ],
   "ledTo": [],
@@ -57,5 +61,42 @@
     "## What makes philosophy Jewish?",
     "There is no agreed answer. Some look to subject matter, others to the use of Jewish sources, others to a style that prefers commentary, question and open disagreement. Many philosophers of Jewish origin, among them Husserl and Wittgenstein, did not see their work as Jewish at all.",
     "A good place to start is Buber's I and Thou, or the opening chapters of the Guide of the Perplexed, which M. Friedländer's translation makes free to read."
+  ],
+  "sources": [
+    {
+      "supports": "Philo and the Greek Bible",
+      "citation": "Carlos Lévy, ‘Philo of Alexandria’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/philo/"
+    },
+    {
+      "supports": "Saadia on reason and revelation",
+      "citation": "Gyongyi Hegedus, ‘Saadya [Saadiah]’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/saadya/"
+    },
+    {
+      "supports": "Judah Halevi and the Kuzari",
+      "citation": "Ehud Krinis, ‘Judah Halevi’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/halevi/"
+    },
+    {
+      "supports": "Maimonides’ life and the Guide of the Perplexed",
+      "citation": "Kenneth Seeskin, ‘Maimonides’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/maimonides/"
+    },
+    {
+      "supports": "The ban on Spinoza in 1656",
+      "citation": "Steven Nadler, ‘Baruch Spinoza’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "supports": "Buber’s I and Thou",
+      "citation": "Michael Zank and Zachary Braiterman, ‘Martin Buber’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+      "supports": "Levinas: the face and responsibility",
+      "citation": "Bettina Bergo, ‘Emmanuel Levinas’, Stanford Encyclopedia of Philosophy, section 2.3.2",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    }
   ]
 }

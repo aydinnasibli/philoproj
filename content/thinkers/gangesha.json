@@ -1,0 +1,101 @@
+{
+  "slug": "gangesha",
+  "name": "Gangesha",
+  "status": "published",
+  "era": "classical-india",
+  "birthYear": 1300,
+  "deathYear": 1350,
+  "circa": "both",
+  "otherNames": [
+    "Gaṅgeśa",
+    "Gaṅgeśa Upādhyāya",
+    "Gangesa",
+    "Gangesha Upadhyaya"
+  ],
+  "coreBranch": "Epistemology",
+  "hookQuote": "When there is a regular pattern, doubt does not occur.",
+  "shortSummary": "Gangesha taught in Mithila, in north-eastern India, in the first half of the fourteenth century. His one great book, the Jewel, asks what knowledge is, how it is produced and how doubt can be answered. It became the central text of New Nyaya, the exact style of argument that Indian philosophers of every school then learned.",
+  "avatarUrl": "/media/portraits/gangesha-uSIWpxrfsqoQR31fvAQQb8R6iEqUF4.jpg",
+  "portraitCredit": {
+    "author": "University of Pennsylvania Libraries, cropped",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item612.html",
+    "shows": "No authentic portrait is known. Two leaves from a later manuscript of his Tattvachintamani"
+  },
+  "networkX": 50,
+  "networkY": 50,
+  "wikidataId": "Q3635187",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Ga%E1%B9%85ge%C5%9Ba",
+  "taught": [],
+  "influenced": [],
+  "keyTakeaways": [
+    "There are four sources of knowledge: perception, inference, comparison and the word of a reliable person. Each chapter of the Jewel examines one of them. A true source never misleads. When we are wrong, something that only looked like a source was at work.",
+    "We may trust what we seem to know until there is a reason not to. Nobody could live otherwise. But this trust can be withdrawn: a piece of shell that looks like silver turns out, when we pick it up, to be only shell.",
+    "A doubt that never affects what you do is not a real doubt. Someone who lights a fire whenever they want smoke cannot honestly claim to doubt that fire causes smoke. Their own behaviour answers the question.",
+    "Certainty is not required for knowledge. A general rule can always meet an exception: people said that everything made of earth can be scratched by iron, until they thought of diamonds. We can still know general rules, and act on them.",
+    "To know something and to know that you know it are two different things. Gangesha argued against the Mimamsa school that knowledge does not certify itself. You see water, you drink, your thirst goes, and then you can infer that what you saw was water.",
+    "Even illusion is made of real things. If you mistake shell for silver, the silver in your mind comes from silver that you have met before. The mistake lies in joining a real quality to the wrong object.",
+    "An inference is only as good as the rule behind it. Smoke proves fire if smoke never occurs without fire. Gangesha examined and rejected more than twenty definitions of this ‘never without’ before he offered his own.",
+    "Look for the hidden condition. Fire seems to prove smoke, but only if the fuel is wet. When an extra condition like this is found, the inference fails. Much of careful thinking consists in searching for such conditions."
+  ],
+  "biography": [
+    "Very little is known about Gangesha’s life. He lived in the first half of the fourteenth century in Mithila, a region in the north-east of India that was famous for its scholars. Family records kept there say that he had a wife, three sons and a daughter. One son, Vardhamana, became a well-known philosopher and wrote commentaries. In his own time Gangesha was given a title that means something like ‘teacher of the world’. He taught both Nyaya, the school of logic and debate, and Mimamsa, the school that interpreted the Vedas and their rituals. The dates given here are only the limits within which scholars place his work.",
+    "His reputation rests on a single work, the Tattvachintamani, or ‘Jewel of Reflection on the Truth’. Its four chapters deal with perception, inference, comparison and testimony, the four sources of knowledge that Nyaya had accepted since its founding text, the Nyaya Sutra. Earlier members of the school wrote commentaries on that text, and commentaries on those. Gangesha started again from the problems. On each question he states the views of opponents, tests one definition after another, and keeps the one that survives.",
+    "He is usually called the founder of Navya Nyaya, or New Nyaya. Specialists are careful with this title. He owed much to Udayana, who had lived about three centuries earlier, and there was no sudden break between the old school and the new. But his book pushed the earlier literature aside. Later thinkers commented on the Jewel and no longer on the sutras. The chapter on inference alone gave rise to a large library, and single sentences from it were debated for generations in Mithila and later in Bengal.",
+    "The basic idea is that knowledge is an awareness that is true and was produced in the right way. The sources of knowledge are defined so that they cannot fail. If I ‘see’ something that is not there, I did not see it; I had an experience that resembled seeing. This is realism with common sense behind it. The world is mostly as it appears, our faculties are mostly in order, and doubt needs a reason just as belief does.",
+    "Sceptics in India attacked inference in particular. However often you have seen smoke with fire, they said, the next case may be different. Gangesha admits that observation alone, even a hundred times over, does not prove a universal rule. He replies that real doubt shows itself in behaviour. A person who regularly turns to fire to get smoke, and to food to end hunger, has shown what they believe. A doubt that is contradicted by everything the doubter does can be set aside. Philosophers today compare this with the pragmatist answer to scepticism.",
+    "Against Mimamsa he defended the view that knowledge can be checked from outside. Mimamsa thinkers held that every piece of knowledge brings its own guarantee, and they used this to protect the authority of the Veda. Gangesha answered that a new experience may leave us unsure, and that we then confirm it by its results or by examining its source. He also held that testimony is a separate source of knowledge. To learn a fact from an honest expert is not to infer it from their honesty; we understand the sentence and simply know.",
+    "He used the same tools for larger questions. The chapter on inference contains long arguments for the existence of a self, for a God who arranged the world, and for the possibility of final liberation. These are defended as inferences like any other, with their hidden conditions examined. Buddhist philosophers, who denied both self and creator, had been the great opponents of early Nyaya. By his time Buddhism had almost disappeared from India, and his main opponents were Hindu schools, although some of his treatment of fallacies still echoes the Buddhist logician Dharmakirti.",
+    "After Gangesha the technical language of New Nyaya spread beyond his school. Writers on law, grammar and poetry used it, as did philosophers who disagreed with everything he believed, because it made it possible to say exactly what was being claimed. The price was difficulty. The style is dense, and critics then and now have found in it more precision than insight. It was little read in Europe before the twentieth century, when scholars noticed how close its questions are to those of modern logic and of the theory of knowledge. The first complete English translation of the Jewel, by Stephen Phillips, appeared in 2020."
+  ],
+  "importantWorks": [
+    {
+      "title": "Jewel of Reflection on the Truth",
+      "year": 1325,
+      "synopsis": "Known as the Tattvachintamani. Gangesha’s only surviving work, in four chapters on perception, inference, comparison and testimony. It gathers several centuries of debate, tests rival definitions one after another, and defends a realist theory of knowledge. It replaced the older commentaries as the main textbook of Nyaya. The date is approximate."
+    }
+  ],
+  "sources": [
+    {
+      "supports": "His time and place, his family and his teaching",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 1",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "The opening quotation, and the answer to the sceptic",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 3.1",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "Drinking the water: how knowledge is confirmed",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 3.2",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "Shell taken for silver: how illusion works",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 4.1",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "The rejected definitions of the rule behind an inference",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 5.1",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "Hidden conditions that defeat an inference",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 5.3",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "Arguments for a self, a God and liberation",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 5.4",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    },
+    {
+      "supports": "Testimony as a source of its own",
+      "citation": "Stephen Phillips, ‘Gaṅgeśa’, Stanford Encyclopedia of Philosophy, section 7.1",
+      "url": "https://plato.stanford.edu/entries/gangesa/"
+    }
+  ]
+}

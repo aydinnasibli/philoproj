@@ -4,7 +4,7 @@ import SchoolDetail from "@/components/schools/SchoolDetail";
 import { toPlate } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
+import { absUrl, breadcrumbs, citations, fitTitle, graph, metaDescription, ORG_ID, sameAs, social, webPage } from "@/lib/seo";
 import { introText } from "@/lib/long-text";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -62,6 +62,7 @@ export default async function SchoolPage({ params }: Props) {
       image: `${absUrl(path)}/opengraph-image`,
       about: { "@type": "Thing", name: school.title, ...(school.tagline && { description: school.tagline }), ...sameAs(school) },
       ...(school.eraRange && { temporalCoverage: school.eraRange }),
+      ...(school.sources.length > 0 && { citation: citations(school.sources) }),
       ...(school.coreIdeas.length > 0 && { keywords: school.coreIdeas.join(", ") }),
       ...(school.philosophers.length > 0 && { mentions: school.philosophers.map(thinkerRef) }),
     },

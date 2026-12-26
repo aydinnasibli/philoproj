@@ -26,7 +26,20 @@
   "wikidataId": "Q272411",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozi",
   "taught": [],
-  "influenced": [],
+  "influenced": [
+    {
+      "thinker": "mencius",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Mencius said that the words of Mozi filled the world and that he had to fight them. Equal care for everyone, he argued, ignores the special love that we owe to our parents."
+    },
+    {
+      "thinker": "xunzi",
+      "strength": "medium",
+      "nature": "critic",
+      "note": "Xunzi attacked Mozi for condemning music and costly ceremonies. A ruler who thinks only of usefulness, he said, does not see how rites and music give form to human feelings."
+    }
+  ],
   "keyTakeaways": [
     "Inclusive care (jian ai) is the best-known Mohist teaching. People should care about the families, cities and states of others as they do about their own. The Mohists traced theft, feuds and invasions to the lack of such care.",
     "The Mohists offered three tests for a doctrine: whether the ancient sage kings acted on it, whether the eyes and ears of the people support it, and whether it brings benefit when it is made policy.",

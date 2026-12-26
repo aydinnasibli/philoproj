@@ -25,7 +25,14 @@
   "influenced": [
     {
       "thinker": "gandhi",
-      "strength": "weak"
+      "strength": "weak",
+      "nature": "critic",
+      "note": "Tagore honoured Gandhi and criticised him in public. In 1921 he warned that non-cooperation and the cult of the spinning wheel could turn into blind obedience. Gandhi answered in an article called The Great Sentinel."
+    },
+    {
+      "thinker": "wittgenstein",
+      "strength": "weak",
+      "note": "Wittgenstein read Tagore’s poems aloud to members of the Vienna Circle when they wanted to discuss logic. He later worked on an English version of Tagore’s play The King of the Dark Chamber."
     }
   ],
   "keyTakeaways": [

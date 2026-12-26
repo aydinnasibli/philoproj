@@ -1,7 +1,7 @@
 import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { and, asc, desc, eq, inArray, or, sql, type SQL } from "drizzle-orm";
-import type { ImportantWork, QuestionBody, StartHere } from "@/db/schema";
+import type { ImportantWork, QuestionBody, Source, StartHere } from "@/db/schema";
 import { alias, type AnyPgColumn } from "drizzle-orm/pg-core";
 import { db, t } from "@/db";
 import { CONTENT_TAGS, PLACEHOLDER_SLUG } from "@/lib/content-tags";
@@ -9,6 +9,7 @@ import type {
   EraBand,
   FullPhilosopher,
   FullQuestion,
+  FullSchool,
   QuestionListItem,
   QuestionPerson,
   InfluenceLink,
@@ -17,6 +18,7 @@ import type {
   LearningPathStep,
   LibraryBook,
   LineageNode,
+  PageSource,
   PhilosopherListItem,
   ReaderChapter,
   ReaderText,
@@ -39,6 +41,9 @@ function pushTo<V>(map: Map<string, V[]>, key: string, value: V) {
   if (list) list.push(value);
   else map.set(key, [value]);
 }
+
+const toPageSources = (sources: Source[]): PageSource[] =>
+  sources.map((s) => ({ supports: s.supports, citation: s.citation, url: s.url ?? "" }));
 
 const birthOrder = sql`${t.philosophers.birthYear} asc nulls last`;
 const schoolOrder = sql`${t.schools.startYear} asc nulls last`;
@@ -118,6 +123,7 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
         shortSummary: t.philosophers.shortSummary,
         otherNames: t.philosophers.otherNames,
         avatarUrl: t.philosophers.avatarUrl,
+        portraitCredit: t.philosophers.portraitCredit,
         networkX: t.philosophers.networkX,
         networkY: t.philosophers.networkY,
         birthYear: t.philosophers.birthYear,
@@ -168,6 +174,7 @@ export async function getLineageNodes(): Promise<LineageNode[]> {
     birthYear: p.birthYear ?? 0,
     deathYear: p.deathYear ?? 0,
     circa: p.circa,
+    hasPortrait: Boolean(p.avatarUrl) && !p.portraitCredit?.shows,
   }));
 }
 
@@ -762,13 +769,16 @@ export async function getEras(): Promise<EraBand[]> {
     }));
 }
 
-export async function getSchoolBySlug(slug: string): Promise<SchoolWithPhilosophers | null> {
+export async function getSchoolBySlug(slug: string): Promise<FullSchool | null> {
   "use cache";
   cacheLife("weeks");
   cacheTag(CONTENT_TAGS.schools, CONTENT_TAGS.philosophers);
   if (slug === PLACEHOLDER_SLUG) return null;
-  const [school] = await loadSchools(eq(t.schools.slug, slug));
-  return school ?? null;
+  const [[school], [row]] = await Promise.all([
+    loadSchools(eq(t.schools.slug, slug)),
+    db.select({ sources: t.schools.sources }).from(t.schools).where(eq(t.schools.slug, slug)).limit(1),
+  ]);
+  return school ? { ...school, sources: toPageSources(row?.sources ?? []) } : null;
 }
 
 /* ── Learning paths ────────────────────────────────────────────────────── */
@@ -857,6 +867,7 @@ export async function getLearningPathBySlug(slug: string): Promise<LearningPathF
     difficulty: path.difficulty,
     estimatedMinutes: path.estimatedMinutes,
     tags: path.tags,
+    sources: toPageSources(path.sources),
     stepCount: steps.length,
     steps: steps.map(
       (s): LearningPathStep => ({

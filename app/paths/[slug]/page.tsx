@@ -2,7 +2,7 @@ import { getLearningPathBySlug, getLearningPathSlugs, getSchoolsWithPhilosophers
 import { toPlate, type PlateSchool } from "@/components/schools/plates";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { absUrl, breadcrumbs, fitTitle, graph, metaDescription, ORG_ID, social, webPage } from "@/lib/seo";
+import { absUrl, breadcrumbs, citations, fitTitle, graph, metaDescription, ORG_ID, social, webPage } from "@/lib/seo";
 import { safeJsonLd } from "@/lib/json-ld";
 import { auth } from "@clerk/nextjs/server";
 import PathDetail from "@/components/paths/PathDetail";
@@ -58,6 +58,7 @@ export default async function LearningPathPage({ params }: Props) {
       timeRequired: `PT${path.estimatedMinutes}M`,
       isAccessibleForFree: true,
       publisher: { "@id": ORG_ID },
+      ...(path.sources.length > 0 && { citation: citations(path.sources) }),
       ...(path.tags.length > 0 && { keywords: path.tags.join(", ") }),
       hasPart: {
         "@type": "ItemList",

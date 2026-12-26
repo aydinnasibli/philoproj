@@ -10,6 +10,7 @@ import { recordVisit } from "@/lib/recent";
 import { Face, ghostButton, lifeYears, muted, solidButton } from "@/components/home/parts";
 import { GroupPortrait, toRoman, type PlateSchool } from "@/components/schools/plates";
 import { LEVEL } from "@/components/paths/PathStrip";
+import SourceList from "@/components/SourceList";
 
 const initial = (name: string) => name.replace(/^The\s+/, "").trim().charAt(0).toUpperCase();
 const paragraphs = (text?: string) => (text ?? "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
@@ -176,7 +177,7 @@ export default function PathDetail({
             {p ? (
               <div className={`${pictureFrame} ${p.avatarUrl ? "bg-zinc-900" : "grid place-items-center bg-stone-50/80 dark:bg-stone-900/80"}`}>
                 {p.avatarUrl ? (
-                  <Image src={p.avatarUrl} alt={`Portrait of ${p.name}`} fill sizes="(min-width: 1024px) 420px, 80vw" className={`object-cover object-[50%_20%] ${muted}`} />
+                  <Image src={p.avatarUrl} alt={p.name} fill sizes="(min-width: 1024px) 420px, 80vw" className={`object-cover object-[50%_20%] ${muted}`} />
                 ) : (
                   <span aria-hidden="true" className="font-serif italic text-[7rem] text-slate-500 dark:text-stone-400">{initial(p.name)}</span>
                 )}
@@ -242,6 +243,13 @@ export default function PathDetail({
           </section>
         );
       })}
+
+      {path.sources.length > 0 && (
+        <section aria-labelledby="sources" className="pt-[clamp(3rem,5vw,5rem)]">
+          <h2 id="sources" className="m-0 mb-7 font-serif italic font-medium text-zinc-950 dark:text-stone-100 text-[clamp(2rem,3vw,2.8rem)] leading-[1.08]">Sources</h2>
+          <SourceList sources={path.sources} />
+        </section>
+      )}
     </div>
   );
 }

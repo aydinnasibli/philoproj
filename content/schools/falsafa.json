@@ -41,6 +41,10 @@
     {
       "thinker": "mulla-sadra",
       "key": false
+    },
+    {
+      "thinker": "abu-bakr-al-razi",
+      "key": false
     }
   ],
   "ledTo": [
@@ -80,5 +84,27 @@
     "## The legacy of falsafa",
     "When scholars in Toledo translated Arabic works in the twelfth century, Latin readers gained much of Aristotle and Avicenna; Averroes's commentaries followed in the early thirteenth, translated mainly in Sicily and southern Italy. These shaped the thought of Albert the Great, Thomas Aquinas, Duns Scotus and the medieval universities. Jewish philosophers working in Arabic, such as Maimonides, belonged to the same world. Dante placed Avicenna and Averroes among the great pagans in Limbo, and Raphael is often said to have included Averroes in his School of Athens.",
     "Good places to start are Averroes's short Decisive Treatise and al-Ghazali's Deliverance from Error, both available in English, and Peter Adamson's Philosophy in the Islamic World."
+  ],
+  "sources": [
+    {
+      "supports": "The Theology of Aristotle and the first translations; ‘Truth does not contradict truth’",
+      "citation": "Cristina D’Ancona, ‘Greek Sources in Arabic and Islamic Philosophy’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
+    },
+    {
+      "supports": "The flying man and Avicenna’s idea of the soul; Averroes on one intellect, and the condemnations of 1270 and 1277",
+      "citation": "Dag Nikolaus Hasse, ‘Influence of Arabic and Islamic Philosophy on the Latin West’, Stanford Encyclopedia of Philosophy, sections 5 and 5.4",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+    },
+    {
+      "supports": "Al-Farabi: the order of the body, the cosmos and the ideal state",
+      "citation": "Therese-Anne Druart, ‘al-Farabi’, Stanford Encyclopedia of Philosophy, section 5",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
+    },
+    {
+      "supports": "Avicenna’s life and works",
+      "citation": "Dimitri Gutas, ‘Ibn Sina [Avicenna]’, Stanford Encyclopedia of Philosophy, section 1.1",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/"
+    }
   ]
 }

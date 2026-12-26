@@ -76,5 +76,32 @@
       "title": "Emptiness after Nietzsche",
       "description": "Nishitani had read Nietzsche and studied in Germany when Heidegger was teaching there. He brings the old idea of emptiness to a modern trouble, the suspicion that nothing matters, and says that the way out leads through it."
     }
+  ],
+  "sources": [
+    {
+      "supports": "How Buddhism reached China",
+      "citation": "Peter Hershock, ‘Chan Buddhism’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+    },
+    {
+      "supports": "Fazang and the ranking of the Buddha’s teachings",
+      "citation": "Bryan Van Norden and Nicholaos Jones, ‘Huayan Buddhism’, Stanford Encyclopedia of Philosophy, section 1.2",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+    },
+    {
+      "supports": "Wonhyo, who stayed in Silla, and his way of ending quarrels",
+      "citation": "Lucy Hyekyung Jee, ‘Korean Buddhism’, Stanford Encyclopedia of Philosophy, section 2.1",
+      "url": "https://plato.stanford.edu/entries/korean-buddhism/"
+    },
+    {
+      "supports": "Nagarjuna’s school in China",
+      "citation": "Richard Hayes, ‘Madhyamaka’, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/madhyamaka/"
+    },
+    {
+      "supports": "Dōgen in Japan",
+      "citation": "Thomas Kasulis and Raquel Bouso, ‘Japanese Philosophy’, Stanford Encyclopedia of Philosophy, section 4.2.1",
+      "url": "https://plato.stanford.edu/entries/japanese-philosophy/"
+    }
   ]
 }

@@ -46,6 +46,11 @@
       "note": "In Intention, Anscombe turned to Aristotle’s account of practical reasoning to show how the reasons for an action form an order of means and ends. Her essay ‘Modern Moral Philosophy’ also looked back to him for ideas of virtue and flourishing."
     },
     {
+      "thinker": "anton-wilhelm-amo",
+      "strength": "weak",
+      "note": "Amo quotes Aristotle in his dissertation. His idea of a mind that is active and cannot be affected has been compared with the active intellect in Aristotle’s On the Soul."
+    },
+    {
       "thinker": "aquinas",
       "strength": "strong",
       "note": "Aquinas wrote commentaries on Aristotle’s main works and adopted his view that virtues are formed by repeated action. He asked more of a virtue than usual, holding that it can never lead to an immoral act."
@@ -164,6 +169,11 @@
       "note": "Proclus learned Aristotle’s logical works by heart as a student and later summed up his theory of motion in the Elements of Physics. He was no peacemaker between the two schools, and defended Plato against Aristotle’s criticisms."
     },
     {
+      "thinker": "ricoeur",
+      "strength": "medium",
+      "note": "Time and Narrative builds on Aristotle’s account of plot in the Poetics, and the ‘little ethics’ on his good life and his practical wisdom."
+    },
+    {
       "thinker": "roger-bacon",
       "strength": "strong",
       "note": "Roger Bacon was among the first masters to lecture in Paris on Aristotle’s natural philosophy and metaphysics. His later idea of an experimental science starts from what Aristotle says about experience, joined to Ibn al-Haytham’s optics."
@@ -177,6 +187,11 @@
       "thinker": "william-of-ockham",
       "strength": "strong",
       "note": "Ockham wrote commentaries on Aristotle’s logic and Physics, and his own Summa of Logic goes through the same subjects in the same order. He cut the ten categories down to two real kinds of thing, substances and qualities."
+    },
+    {
+      "thinker": "sor-juana",
+      "strength": "weak",
+      "note": "Sor Juana was trained in the logic of Aristotle’s followers. In her Reply she jokes that Aristotle would have written much more if he had known how to cook."
     }
   ],
   "keyTakeaways": [

@@ -21,6 +21,10 @@
     {
       "thinker": "nishitani-keiji",
       "key": false
+    },
+    {
+      "thinker": "chinul",
+      "key": true
     }
   ],
   "ledTo": [
@@ -63,5 +67,17 @@
     "## Zen in the modern world",
     "D. T. Suzuki presented Zen to English readers as pure experience beyond history and logic. The Chinese historian Hu Shi replied in 1953 that Zen can only be understood as part of Chinese history, and their exchange still frames the debate. In the Kyoto School, Kitarō Nishida and Keiji Nishitani used Zen practice to rethink the self and nihilism in conversation with Western philosophy.",
     "The claims of an unbroken lineage and of a teaching free of words now find few defenders among historians. What remains influential is Zen's question about the relation between knowing and doing, and its insistence that insight has to show itself in how one lives. A good place to start is the Platform Sutra, followed by Dōgen's short essay Genjokoan."
+  ],
+  "sources": [
+    {
+      "supports": "‘A special transmission outside the scriptures’; Bodhidharma’s two ways of entry; Mazu and the tile that would not become a mirror; Huineng, the Sixth Patriarch",
+      "citation": "Peter Hershock, ‘Chan Buddhism’, Stanford Encyclopedia of Philosophy, sections 2, 3 and 4",
+      "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+    },
+    {
+      "supports": "Zen in Japan: Rinzai and Soto",
+      "citation": "Shigenori Nagatomo, ‘Japanese Zen Buddhist Philosophy’, Stanford Encyclopedia of Philosophy, section 2",
+      "url": "https://plato.stanford.edu/entries/japanese-zen/"
+    }
   ]
 }

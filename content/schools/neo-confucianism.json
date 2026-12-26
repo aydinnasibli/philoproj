@@ -21,6 +21,10 @@
     {
       "thinker": "yi-hwang",
       "key": true
+    },
+    {
+      "thinker": "jeong-yakyong",
+      "key": false
     }
   ],
   "ledTo": [],
@@ -58,5 +62,17 @@
     "## The legacy of Neo-Confucianism",
     "In the Qing dynasty, scholars of \"evidential learning\" criticised the Song and Ming thinkers for speculation and returned to careful study of ancient texts. In the twentieth century, Neo-Confucianism was attacked as the ideology of the old order. Yet it shaped the values of East Asian societies for centuries, and \"New Confucian\" philosophers such as Mou Zongsan have rethought its ideas in dialogue with Western philosophy. Wang Yangming in particular has enjoyed a popular revival in China.",
     "Good places to start are Reflections on Things at Hand, the anthology of Northern Song thought compiled by Zhu Xi and Lü Zuqian, and Wang Yangming's Instructions for Practical Living."
+  ],
+  "sources": [
+    {
+      "supports": "Zhou Dunyi and the Supreme Ultimate; Zhu Xi on principle and vital energy; Wang Yangming on knowledge and action",
+      "citation": "Justin Tiwald, ‘Song-Ming Confucianism’, Stanford Encyclopedia of Philosophy, sections 1, 2.2 and 4.1",
+      "url": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+    },
+    {
+      "supports": "The examinations, until 1905; the Four Books",
+      "citation": "John H. Berthrong, ‘Neo-Confucian Philosophy’, Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/neo-confucian-philosophy/"
+    }
   ]
 }

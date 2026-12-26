@@ -38,6 +38,11 @@
   ],
   "influenced": [
     {
+      "thinker": "abu-bakr-al-razi",
+      "strength": "medium",
+      "note": "The Philosophical Way of Life presents Socrates as al-Razi’s model. It argues that Socrates was an extreme ascetic only when he was young, and later lived with moderation."
+    },
+    {
       "thinker": "arendt",
       "strength": "medium",
       "note": "Arendt built her account of thinking on Socrates’ remark that it is better to disagree with the multitude than to be out of harmony with oneself. She took thinking to be an inner conversation, and traced conscience to it."
@@ -68,6 +73,11 @@
       "note": "Montaigne called Socrates the ‘master of masters’ and his soul the most perfect he knew of. He admired him for drawing his arguments from everyday life, for facing death calmly, and for studying himself until he saw how little he was."
     },
     {
+      "thinker": "odera-oruka",
+      "strength": "medium",
+      "note": "Oruka pointed out that Socrates wrote nothing and drew ideas out of others by questions. He saw his own interviews with Kenyan sages as the same kind of midwifery."
+    },
+    {
       "thinker": "popper",
       "strength": "medium",
       "note": "For Popper, Socrates embodied the critical spirit of the first ‘open society’, democratic Athens, a spirit he accused Plato of betraying. He wanted social reformers to know, like Socrates, how little they know, and to learn from their mistakes."
@@ -91,7 +101,7 @@
   "biography": [
     "Socrates was born in Athens around 470 BC, in the deme of Alopece. His father, Sophroniscus, was a stonemason or sculptor; his mother, Phaenarete, is called a midwife in Plato’s Theaetetus, where Socrates compares his own questioning to a midwife’s work, helping others bring their ideas to birth. He would have had the ordinary education of an Athenian boy. In Plato’s Phaedo he recalls reading the books of Anaxagoras eagerly as a young man, and Diogenes Laertius reports that he studied with Archelaus, a pupil of Anaxagoras.",
     "He served as a hoplite, a heavy-armed infantryman, in the Peloponnesian War: at Potidaea from 432 BC, at Delium in 424 and at Amphipolis in 422. In Plato’s Symposium, Alcibiades describes him walking barefoot on the ice at Potidaea, saving Alcibiades’ life in battle, and retreating calmly from Delium beside the general Laches. He married Xanthippe, probably late in life, and had three sons, Lamprocles, Sophroniscus and Menexenus. He was poor, took no fees, denied that he was anyone’s teacher, and spent his days in the marketplace, gymnasia and private houses talking with whoever would talk with him. He spoke of a daimonion, a divine sign or voice that had come to him since childhood and that warned him off certain actions but never told him what to do.",
-    "Socrates wrote nothing, and everything known about him comes from others. The earliest witness is Aristophanes, whose comedy The Clouds (423 BC) shows him running a ‘thinking-shop’ where he studies the heavens and teaches young men to win arguments right or wrong. Plato, about forty-five years younger, knew him in his last years and made him the main speaker of most of his dialogues, written after his death. The soldier and historian Xenophon recorded conversations in his Memorabilia, Apology and Symposium. Aristotle, born fifteen years after the execution, says that Socrates sought universal definitions in ethics and used inductive arguments, but did not treat the definitions as separate Forms, as Plato did. These portraits differ so much that separating the historical Socrates from his literary images — the ‘Socratic problem’ — has no agreed solution.",
+    "Socrates wrote nothing, and everything known about him comes from others. The earliest witness is Aristophanes, whose comedy The Clouds (423 BC) shows him running a ‘thinking-shop’ where he studies the heavens and teaches young men to win arguments right or wrong. Plato, more than forty years younger, knew him in his last years and made him the main speaker of most of his dialogues, written after his death. The soldier and historian Xenophon recorded conversations in his Memorabilia, Apology and Symposium. Aristotle, born fifteen years after the execution, says that Socrates sought universal definitions in ethics and used inductive arguments, but did not treat the definitions as separate Forms, as Plato did. These portraits differ so much that separating the historical Socrates from his literary images — the ‘Socratic problem’ — has no agreed solution.",
     "In Plato’s Apology, Socrates explains his mission. His friend Chaerephon asked the oracle at Delphi whether anyone was wiser than Socrates, and the priestess answered that no one was. Puzzled, Socrates questioned politicians, poets and craftsmen who had a reputation for wisdom, and found that they believed they knew things they did not. He concluded that his only advantage was that he did not think he knew what he did not know. His method, which scholars call the elenchus, follows from this: he asks a person who claims to know what piety or courage is for a definition, draws out the consequences from the person’s own answers, and shows that they contradict one another. The conversations often end in perplexity, and they made him both admirers and enemies.",
     "His concerns were ethical. He told the jury that he would keep urging every Athenian he met to care less for money, honour and reputation and more for ‘wisdom and truth and the greatest improvement of the soul’. In Plato’s early dialogues he holds that virtue is a kind of knowledge, so that no one does wrong willingly; that one must never return wrong for wrong; and, in the Gorgias, that it is better to suffer injustice than to commit it.",
     "He took part in public life only when duty required. In 406 BC, after the naval victory at Arginusae, he was serving on the presiding committee of the Council and was the only member to oppose the illegal proposal to try the generals together rather than one by one. Under the oligarchy of the Thirty in 404, he refused their order to arrest Leon of Salamis for execution and went home. Yet his associates had included Alcibiades, who defected to Sparta, Critias, the leading figure among the Thirty, and Plato’s uncle Charmides, one of their officials, and after the democracy was restored in 403 that record counted against him.",
