@@ -1,20 +1,21 @@
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useTransition } from "react";
 import { updateNote } from "@/app/my-notes/actions";
-import type { Note, NoteThinker } from "./types";
+import type { Note, NotePath, NoteThinker } from "./types";
 import { Portrait } from "./Portrait";
 import { Prose } from "./Prose";
 import { BUILT_IN_TAGS, byPinThenNewest, dayMonth, fullDate, genId, notePayload, plural, timeAgo, wc } from "./utils";
 
 type SaveState = "idle" | "saving" | "saved" | "error";
 
-/** One note, opened under the portrait of the thinker it is filed under. Edits save themselves. */
-export function NotePage({ note, notes, thinkers, thinkerList, customTags, onChange, onOpen, onClose, onDelete }: {
+/** One note, opened under the portrait of the thinker it is filed under, with the path it belongs to. Edits save themselves. */
+export function NotePage({ note, notes, thinkers, thinkerList, paths, customTags, onChange, onOpen, onClose, onDelete }: {
   note: Note;
   notes: Note[];
   thinkers: Map<string, NoteThinker>;
   /** Every thinker, by name, for "Filed under". */
   thinkerList: NoteThinker[];
+  paths: Map<string, NotePath>;
   customTags: string[];
   onChange: (n: Note) => void;
   onOpen: (id: string) => void;
@@ -22,6 +23,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
   onDelete: () => void;
 }) {
   const t = note.thinker ? thinkers.get(note.thinker) : undefined;
+  const path = note.path ? paths.get(note.path) : undefined;
   const [mode, setMode] = useState<"read" | "write">(() => (note.title || note.body ? "read" : "write"));
   const [focus, setFocus] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -114,7 +116,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
       <nav aria-label="Breadcrumb" className="mn-crumbs">
         <a href="/my-notes" onClick={(e) => { e.preventDefault(); onClose(); }}>My Notes</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">{t ? t.name : "Loose leaves"}</span>
+        <span aria-current="page">{t?.name ?? path?.title ?? "Loose leaves"}</span>
       </nav>
 
       <div className="mn-tools">
@@ -146,7 +148,7 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
       <div className="mn-hero">
         <Portrait thinker={t} frame="pic" sizes="(min-width: 901px) 34vw, 300px" alt={t ? t.name : ""} />
         <div>
-          <div className="cz">{t ? `A note on ${t.name} · ${t.years}` : "A loose leaf"}</div>
+          <div className="cz">{t ? `A note on ${t.name} · ${t.years}` : path ? `From the path ${path.title}` : "A loose leaf"}</div>
           {t?.quote ? (
             <blockquote className="mn-epi">
               <p>“{t.quote}”</p>
@@ -188,11 +190,19 @@ export function NotePage({ note, notes, thinkers, thinkerList, customTags, onCha
                 </Link>
               </>
             )}
+            {path && <Link className="ghost" href={`/paths/${path.slug}`}>Open the path</Link>}
             <label>
               Filed under
               <select value={t ? t.slug : ""} onChange={(e) => change({ thinker: e.target.value || null }, 0)}>
                 <option value="">No one in particular</option>
                 {thinkerList.map((x) => <option key={x.slug} value={x.slug}>{x.name}</option>)}
+              </select>
+            </label>
+            <label>
+              Path
+              <select value={path ? path.slug : ""} onChange={(e) => change({ path: e.target.value || null }, 0)}>
+                <option value="">No path</option>
+                {[...paths.values()].map((x) => <option key={x.slug} value={x.slug}>{x.title}</option>)}
               </select>
             </label>
           </div>

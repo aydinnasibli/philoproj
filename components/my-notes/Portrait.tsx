@@ -1,11 +1,9 @@
 import Image from "next/image";
-import type { NoteThinker } from "./types";
-
 const initial = (name: string) => name.trim().charAt(0).toUpperCase();
 
-/** A thinker's portrait in one of the notes' frames ("win" arch, "pic" mat, "face" circle); loose leaves get a ¶. */
+/** A portrait (a thinker's, or the one a path goes by) in one of the notes' frames ("win" arch, "pic" mat, "face" circle); loose leaves get a ¶. */
 export function Portrait({ thinker, frame, sizes, alt = "", className = "" }: {
-  thinker: NoteThinker | undefined;
+  thinker: { name: string; avatarUrl: string } | undefined;
   frame: "win" | "pic" | "face";
   sizes: string;
   alt?: string;

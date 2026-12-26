@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from "react";
-import type { NoteThinker } from "./types";
+import type { NotePath, NoteThinker } from "./types";
 
-export type Draft = { title: string; body: string; thinker: string | null };
+export type Draft = { title: string; body: string; thinker: string | null; path: string | null };
 
-/** The new-note sheet: a title, the note, and who it is about. ⌘/Ctrl+Enter saves, Esc closes. */
-export function Capture({ initial, thinkerList, placeholder, onSave, onClose }: {
+/** The new-note sheet: a title, the note, who it is about and the path it belongs to. ⌘/Ctrl+Enter saves, Esc closes. */
+export function Capture({ initial, thinkerList, pathList, placeholder, onSave, onClose }: {
   initial: Draft;
   thinkerList: NoteThinker[];
+  pathList: NotePath[];
   placeholder: string;
   /** Resolves when the note exists, or with a message to show when it was refused; rejects on failure. */
   onSave: (d: Draft) => Promise<string | void>;
@@ -84,6 +85,13 @@ export function Capture({ initial, thinkerList, placeholder, onSave, onClose }: 
           <select value={draft.thinker ?? ""} onChange={(e) => setDraft({ ...draft, thinker: e.target.value || null })}>
             <option value="">No one in particular</option>
             {thinkerList.map((t) => <option key={t.slug} value={t.slug}>{t.name}</option>)}
+          </select>
+        </label>
+        <label>
+          Path
+          <select value={draft.path ?? ""} onChange={(e) => setDraft({ ...draft, path: e.target.value || null })}>
+            <option value="">No path</option>
+            {pathList.map((p) => <option key={p.slug} value={p.slug}>{p.title}</option>)}
           </select>
         </label>
         {error && <p className="err" role="alert">{error}</p>}

@@ -372,6 +372,8 @@ export const notes = pgTable(
     // The thinker the note is filed under, by slug. Not a foreign key: a renamed or unpublished
     // thinker leaves the note as a loose leaf instead of blocking the content push.
     thinker: text(),
+    // The learning path it was written on, by slug, for the same reason. A note can have both, either or neither.
+    path: text(),
     pinned: boolean().notNull().default(false),
     wordCount: integer().notNull().default(0),
     createdAt: createdAt(),

@@ -11,7 +11,7 @@ import type { FullPhilosopher, PersonRef } from "@/lib/types";
 import { isLiving, lastName, shortName } from "@/lib/thinker-names";
 import { readingTime } from "@/lib/reading-time";
 import ViewTracker from "@/components/profile/ViewTracker";
-import AddNote from "@/components/profile/AddNote";
+import AddNote from "@/components/my-notes/AddNote";
 import ShareButton from "@/components/profile/ShareButton";
 import SourceExcerpt from "@/components/profile/SourceExcerpt";
 import LineageTree from "@/components/profile/LineageTree";
@@ -441,7 +441,7 @@ export default async function PhilosopherPage({ params }: Props) {
                   Ask {call} a question
                 </AskJump>
               )}
-              <AddNote slug={p.slug} name={shortName(p)} />
+              <AddNote thinker={{ slug: p.slug, name: shortName(p) }} className="btn ghost" />
               <ShareButton slug={p.slug} name={p.name} className="btn ghost" />
               <Link className="btn ghost" href={`/network?thinker=${encodeURIComponent(p.slug)}`}>
                 <Globe size={16} strokeWidth={1.6} aria-hidden="true" />

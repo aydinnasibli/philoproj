@@ -13,3 +13,6 @@ export type NoteThinker = {
   avatarUrl: string;
   quote: string;
 };
+
+/** A learning path a note can belong to, with the first of its thinkers who has a portrait. */
+export type NotePath = { slug: string; title: string; stations: number; avatarUrl: string };

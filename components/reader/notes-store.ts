@@ -84,7 +84,7 @@ export function startNote(title: string, thinker: string) {
   closeNote();
   draftTitle = title;
   const now = Date.now();
-  const note: Note = { id: LOCAL + genId(), title, body: "", tags: [], links: [], marginalia: [], thinker, pinned: false, wordCount: 0, createdAt: now, updatedAt: now };
+  const note: Note = { id: LOCAL + genId(), title, body: "", tags: [], links: [], marginalia: [], thinker, path: null, pinned: false, wordCount: 0, createdAt: now, updatedAt: now };
   set({ notes: [note, ...state.notes], openId: note.id, save: "idle" });
 }
 

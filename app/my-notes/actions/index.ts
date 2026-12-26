@@ -18,6 +18,8 @@ export type NoteData = {
   marginalia: MarginaliaData[];
   /** Slug of the thinker the note is filed under; null for a loose leaf. */
   thinker: string | null;
+  /** Slug of the learning path it was written on, if any. */
+  path: string | null;
   pinned: boolean;
   wordCount: number;
   createdAt: number;
@@ -31,12 +33,13 @@ const marginaliumSchema = z.object({
   createdAt: z.number().finite(),
 });
 
-const thinkerSlug = z.string().regex(/^[a-z0-9-]{1,100}$/, "Invalid thinker").nullable();
+const filedUnder = z.string().regex(/^[a-z0-9-]{1,100}$/, "Invalid thinker or path").nullable();
 
 const noteCreateSchema = z.object({
   title: z.string().max(500).default(""),
   body: z.string().max(200_000).default(""),
-  thinker: thinkerSlug.default(null),
+  thinker: filedUnder.default(null),
+  path: filedUnder.default(null),
 });
 
 const noteUpdateSchema = z.object({
@@ -48,7 +51,9 @@ const noteUpdateSchema = z.object({
     .array(marginaliumSchema)
     .max(200)
     .refine((list) => new Set(list.map((m) => m.id)).size === list.length, "Duplicate marginalia ID"),
-  thinker: thinkerSlug.default(null),
+  thinker: filedUnder.default(null),
+  // A page opened before notes had paths sends none: leave the note's path as it is.
+  path: filedUnder.optional(),
   pinned: z.boolean().default(false),
   wordCount: z.number().optional(),
 });
@@ -72,6 +77,7 @@ function toNote(row: NoteRow): NoteData {
     links: row.links,
     marginalia: row.marginalia,
     thinker: row.thinker,
+    path: row.path,
     pinned: row.pinned,
     wordCount: row.wordCount,
     createdAt: row.createdAt.getTime(),
@@ -96,7 +102,12 @@ export async function listNotes(): Promise<NoteData[]> {
   return rows.map(toNote);
 }
 
-export async function createNote(data: { title: string; body: string; thinker?: string | null }): Promise<ActionResult<NoteData>> {
+export async function createNote(data: {
+  title: string;
+  body: string;
+  thinker?: string | null;
+  path?: string | null;
+}): Promise<ActionResult<NoteData>> {
   return limited(async () => {
     const userId = await requireUser();
     await checkRateLimit(`${userId}:createNote`, 20, 60, {
@@ -120,6 +131,7 @@ export async function createNote(data: { title: string; body: string; thinker?: 
         title: input.title,
         body: input.body,
         thinker: input.thinker,
+        path: input.path,
         wordCount: wc(input.body),
         createdAt: now,
         updatedAt: now,
@@ -148,6 +160,7 @@ export async function updateNote(id: string, data: Omit<NoteData, "id" | "create
         links: input.links,
         marginalia: input.marginalia,
         thinker: input.thinker,
+        path: input.path,
         pinned: input.pinned,
         wordCount: wc(input.body),
         updatedAt: new Date(),

@@ -11,6 +11,7 @@ import { recordVisit } from "@/lib/recent";
 import { Face, ghostButton, lifeYears, muted, solidButton } from "@/components/home/parts";
 import { GroupPortrait, toRoman, type PlateSchool } from "@/components/schools/plates";
 import { LEVEL } from "@/components/paths/PathStrip";
+import AddNote from "@/components/my-notes/AddNote";
 import SourceList from "@/components/SourceList";
 
 const initial = (name: string) => name.replace(/^The\s+/, "").trim().charAt(0).toUpperCase();
@@ -265,6 +266,7 @@ export default function PathDetail({
                     Open {st.school.title}
                   </Link>
                 )}
+                <AddNote thinker={p} path={path} title={st.title} className={`${ghostButton} cursor-pointer`} />
               </div>
             </div>
           </section>

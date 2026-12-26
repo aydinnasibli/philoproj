@@ -26,6 +26,7 @@ export const notePayload = (n: Note) => ({
   links: n.links,
   marginalia: n.marginalia,
   thinker: n.thinker,
+  path: n.path,
   pinned: n.pinned,
   wordCount: wc(n.body),
 });

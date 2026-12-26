@@ -4,23 +4,24 @@ import Link from "next/link";
 import SignInButton from "@/components/auth/SignInButton";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { createNote, deleteNote, listNotes } from "@/app/my-notes/actions";
-import type { Note, NoteThinker } from "./types";
+import type { Note, NotePath, NoteThinker } from "./types";
 import { Capture, type Draft } from "./Capture";
 import { NotePage } from "./NotePage";
-import { NotesIndex } from "./NotesIndex";
+import { NotesIndex, type Shelving } from "./NotesIndex";
 import { getPrompt } from "./utils";
 import "./my-notes.css";
 
 const noteFromUrl = () => new URLSearchParams(window.location.search).get("note");
 
 /**
- * My Notes: every note filed under the thinker it is about. The open note lives in ?note=<id>,
+ * My Notes: every note filed under the thinker it is about, or by the path it was written on. The open note lives in ?note=<id>,
  * pushed with the History API, so Back closes it.
  */
-export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerList, customTags, initialNoteId, startDraft }: {
+export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerList, pathList, customTags, initialNoteId, startDraft }: {
   isAuthenticated: boolean;
   initialNotes: Note[];
   thinkerList: NoteThinker[];
+  pathList: NotePath[];
   customTags: string[];
   initialNoteId: string | null;
   /** Opens the new-note sheet on arrival (from a thinker's "Add a note"). */
@@ -29,11 +30,13 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
   const [notes, setNotes] = useState(initialNotes);
   const [openId, setOpenId] = useState<string | null>(initialNoteId);
   const [search, setSearch] = useState("");
+  const [by, setBy] = useState<Shelving>("thinker");
   const [who, setWho] = useState<string | null>(null);
   const [draft, setDraft] = useState<Draft | null>(startDraft);
   const [failed, setFailed] = useState("");
   const [, startTransition] = useTransition();
   const thinkers = useMemo(() => new Map(thinkerList.map((t) => [t.slug, t])), [thinkerList]);
+  const paths = useMemo(() => new Map(pathList.map((p) => [p.slug, p])), [pathList]);
   const prompt = useMemo(() => getPrompt(), []);
 
   useEffect(() => {
@@ -74,7 +77,7 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
       const tag = document.activeElement?.tagName;
       if (e.key !== "n" || e.metaKey || e.ctrlKey || e.altKey || tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       e.preventDefault();
-      setDraft((d) => d ?? { title: "", body: "", thinker: null });
+      setDraft((d) => d ?? { title: "", body: "", thinker: null, path: null });
     };
     window.addEventListener("keydown", fn);
     return () => window.removeEventListener("keydown", fn);
@@ -143,6 +146,7 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
           notes={notes}
           thinkers={thinkers}
           thinkerList={thinkerList}
+          paths={paths}
           customTags={customTags}
           onChange={(n) => setNotes((p) => p.map((x) => (x.id === n.id ? n : x)))}
           onOpen={open}
@@ -153,16 +157,26 @@ export default function MyNotesClient({ isAuthenticated, initialNotes, thinkerLi
         <NotesIndex
           notes={notes}
           thinkers={thinkers}
+          paths={paths}
+          by={by}
+          setBy={(next) => { setBy(next); setWho(null); }}
           search={search}
           setSearch={setSearch}
           who={who}
           setWho={setWho}
           onOpen={open}
-          onNew={() => setDraft({ title: "", body: "", thinker: who && thinkers.has(who) ? who : null })}
+          onNew={() =>
+            setDraft({
+              title: "",
+              body: "",
+              thinker: by === "thinker" && who && thinkers.has(who) ? who : null,
+              path: by === "path" && who && paths.has(who) ? who : null,
+            })
+          }
         />
       )}
       {draft && (
-        <Capture initial={draft} thinkerList={thinkerList} placeholder={prompt} onSave={saveDraft} onClose={closeDraft} />
+        <Capture initial={draft} thinkerList={thinkerList} pathList={pathList} placeholder={prompt} onSave={saveDraft} onClose={closeDraft} />
       )}
     </div>
   );
